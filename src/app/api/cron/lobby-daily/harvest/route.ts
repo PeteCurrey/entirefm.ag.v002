@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { harvestCandidateStories } from '@/server/lobby-daily/candidate-harvester';
 import { saveCandidates } from '@/server/lobby-daily/store';
+import { validateCronRequest } from '@/server/intelligence/cron-auth';
 
 export const dynamic = 'force-dynamic';
 
@@ -10,13 +11,9 @@ export const dynamic = 'force-dynamic';
 // Protected by CRON_SECRET bearer token.
 // ─────────────────────────────────────────────────────────────────────────────
 export async function GET(req: Request) {
-  // 1. Auth gate
-  const secret = process.env.CRON_SECRET;
-  if (secret) {
-    const authHeader = req.headers.get('authorization') || '';
-    if (authHeader !== `Bearer ${secret}`) {
-      return NextResponse.json({ error: 'Unauthorised' }, { status: 401 });
-    }
+  const auth = validateCronRequest(req);
+  if (!auth.authorized) {
+    return auth.errorResponse!;
   }
 
   const started = Date.now();

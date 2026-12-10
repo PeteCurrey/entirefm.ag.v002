@@ -1,0 +1,38 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# VERCEL DEPLOYMENT EXCLUSIONS
+# ─────────────────────────────────────────────────────────────────────────────
+# These are source/working asset folders. They are NOT served (nothing under
+# public/) and are NOT read by `next build` — only by local-only helper scripts
+# such as scripts/build-location-images.js, which is run by hand.
+#
+# Excluding them keeps ~520MB out of every deployment upload, which cuts build
+# time and keeps the deployment well inside plan limits.
+#
+# WARNING: if you ever move one of these into the Vercel build (e.g. add
+# build-location-images.js to the buildCommand), remove it from this list first
+# or the build will fail on missing files.
+# ─────────────────────────────────────────────────────────────────────────────
+
+Images/
+Video/
+Logo/
+Branding/
+Icons/
+CAFM/
+CAFM Screenshots/
+Contractor Packs/
+client logos/
+CSV's/
+Plans/
+Claude Report/
+
+# Build + dependency output (never upload)
+node_modules/
+.next/
+out/
+build/
+
+# Local env files
+.env
+.env.local
+.env.*.local

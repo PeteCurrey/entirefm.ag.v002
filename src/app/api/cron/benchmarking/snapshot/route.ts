@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { computeAndSnapshotReport } from '@/server/benchmarking/survey-store';
+import { validateCronRequest } from '@/server/intelligence/cron-auth';
 
 export const dynamic = 'force-dynamic';
 
@@ -18,12 +19,9 @@ export async function POST(req: Request) {
 }
 
 async function handleSnapshot(req: Request, runBy: string) {
-  const secret = process.env.CRON_SECRET;
-  if (secret) {
-    const authHeader = req.headers.get('authorization') || '';
-    if (authHeader !== `Bearer ${secret}`) {
-      return NextResponse.json({ error: 'Unauthorised' }, { status: 401 });
-    }
+  const auth = validateCronRequest(req);
+  if (!auth.authorized) {
+    return auth.errorResponse!;
   }
 
   const started = Date.now();

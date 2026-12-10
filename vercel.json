@@ -16,15 +16,15 @@
     },
     {
       "path": "/api/cron/intelligence/regulatory",
-      "schedule": "0 */4 * * *"
+      "schedule": "0 7 * * *"
     },
     {
       "path": "/api/cron/intelligence/general-news",
-      "schedule": "*/30 * * * *"
+      "schedule": "0 6 * * *"
     },
     {
       "path": "/api/cron/intelligence/tenders",
-      "schedule": "20 */12 * * *"
+      "schedule": "20 8 * * *"
     },
     {
       "path": "/api/cron/intelligence/company-watch",
@@ -32,7 +32,7 @@
     },
     {
       "path": "/api/cron/chasing/sweep",
-      "schedule": "*/15 6-19 * * 1-5"
+      "schedule": "0 9 * * 1-5"
     },
     {
       "path": "/api/cron/ppm/generate",
@@ -40,7 +40,7 @@
     },
     {
       "path": "/api/cron/ppm/check-missed",
-      "schedule": "15 3 * * *"
+      "schedule": "15 4 * * *"
     },
     {
       "path": "/api/cron/analytics/monthly-estate-report",

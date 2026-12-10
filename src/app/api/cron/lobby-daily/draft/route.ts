@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { runDailyDraftGeneration } from '@/server/lobby-daily/scheduler';
+import { validateCronRequest } from '@/server/intelligence/cron-auth';
 
 export const dynamic = 'force-dynamic';
 
@@ -9,12 +10,9 @@ export const dynamic = 'force-dynamic';
 // Protected by CRON_SECRET bearer token.
 // ─────────────────────────────────────────────────────────────────────────────
 export async function GET(req: Request) {
-  const secret = process.env.CRON_SECRET;
-  if (secret) {
-    const authHeader = req.headers.get('authorization') || '';
-    if (authHeader !== `Bearer ${secret}`) {
-      return NextResponse.json({ error: 'Unauthorised' }, { status: 401 });
-    }
+  const auth = validateCronRequest(req);
+  if (!auth.authorized) {
+    return auth.errorResponse!;
   }
 
   const started = Date.now();
