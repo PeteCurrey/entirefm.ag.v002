@@ -4,6 +4,7 @@ import React, { useRef, useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, Volume2, VolumeX, ShieldAlert, Sparkles } from 'lucide-react';
+import { mediaUrl } from '@/config/media-cdn';
 
 export function DroneRoofFilmSection() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -26,7 +27,7 @@ export function DroneRoofFilmSection() {
           poster="/images/drone/inspection_poster.png"
           className="w-full h-full object-cover object-center filter brightness-[0.55] contrast-[1.1] scale-105"
         >
-          <source src="/video/drone/inspection.mp4" type="video/mp4" />
+          <source src={mediaUrl('/video/drone/inspection.mp4')} type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-gradient-to-t from-brand-void via-brand-void/30 to-brand-void/60" />
       </div>

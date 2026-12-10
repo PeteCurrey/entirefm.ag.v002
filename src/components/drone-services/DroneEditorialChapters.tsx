@@ -4,6 +4,7 @@ import React, { useRef, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight } from 'lucide-react';
+import { mediaUrl } from '@/config/media-cdn';
 
 interface Chapter {
   number: string;
@@ -23,7 +24,7 @@ const CHAPTERS: Chapter[] = [
     title: 'Inaccessible Fabric Surveyed Safely at Scale',
     narrative: 'High-resolution optical inspection of commercial roofs, parapet copings, rain-screen cladding, and vertical glazing gaskets. Eliminate high-risk working-at-height operations during routine asset condition reviews.',
     mediaType: 'video',
-    videoSrc: '/video/drone/inspection.mp4',
+    videoSrc: mediaUrl('/video/drone/inspection.mp4'),
     imageSrc: '/images/drone/inspection_poster.png',
     links: [
       { label: 'Commercial Drone Inspections', href: '/services/drone-services/drone-inspections' },
@@ -37,7 +38,7 @@ const CHAPTERS: Chapter[] = [
     title: 'Sub-Surface Moisture & Energy Loss Exposed',
     narrative: 'Radiometric FLIR infrared thermography conducted during optimal delta-T windows. Detect water entrapped beneath flat roof membranes, missing insulation cavity sections, and defective solar photovoltaic strings.',
     mediaType: 'video',
-    videoSrc: '/video/drone/thermal.mp4',
+    videoSrc: mediaUrl('/video/drone/thermal.mp4'),
     imageSrc: '/images/drone/thermal_poster.jpg',
     links: [
       { label: 'Thermal Imaging Surveys', href: '/services/drone-services/thermal-imaging' },
@@ -50,7 +51,7 @@ const CHAPTERS: Chapter[] = [
     title: 'Survey-Grade Orthomosaics & Volumetrics',
     narrative: 'RTK-corrected geospatial mapping generating sub-centimetre 2D orthomosaics and digital elevation models. Formatted for direct import into AutoCAD, GIS platforms, and estate masterplanning suites.',
     mediaType: 'video',
-    videoSrc: '/video/drone/surveying.mp4',
+    videoSrc: mediaUrl('/video/drone/surveying.mp4'),
     imageSrc: '/images/drone/surveying_poster.png',
     links: [
       { label: 'Surveying & Geospatial Mapping', href: '/services/drone-services/surveying-mapping' },
@@ -63,7 +64,7 @@ const CHAPTERS: Chapter[] = [
     title: 'Repeat Waypoint Milestone Documentation',
     narrative: 'Autonomous GPS-locked repeat flights recording construction progress, earthworks cut/fill volumetrics, and structural envelope completion across multi-phase development sites.',
     mediaType: 'video',
-    videoSrc: '/video/drone/construction.mp4',
+    videoSrc: mediaUrl('/video/drone/construction.mp4'),
     imageSrc: '/images/drone/construction_poster.png',
     links: [
       { label: 'Construction Progress Monitoring', href: '/services/drone-services/construction-monitoring' },
@@ -86,7 +87,7 @@ const CHAPTERS: Chapter[] = [
     title: 'Navigable 3D Models & High-Level Media',
     narrative: 'Immersive EntireFM 3D digital twins, dense point clouds, and broadcast-quality 6K architectural media for remote asset walkthroughs, stakeholder presentations, and long-term BIM archives.',
     mediaType: 'video',
-    videoSrc: '/video/drone/photography.mp4',
+    videoSrc: mediaUrl('/video/drone/photography.mp4'),
     imageSrc: '/images/drone/photography_poster.png',
     links: [
       { label: 'Digital Twin & 3D Spatial Capture', href: '/services/drone-services/digital-twin-3d-capture' },

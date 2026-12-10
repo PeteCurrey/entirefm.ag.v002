@@ -37,6 +37,7 @@ import {
   ProofAerialPhotography,
   ProofEmergencyInsurance
 } from '@/components/drone-services/subservices/SubServiceVisualProofs';
+import { mediaUrl } from '@/config/media-cdn';
 
 interface TemplateDroneSubServiceProps {
   route: RouteRecord;
@@ -64,7 +65,7 @@ interface ServiceMediaConfig {
 
 const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
   '/services/drone-services/drone-inspections': {
-    videoSrc: '/video/drone/hero.mp4',
+    videoSrc: mediaUrl('/video/drone/hero.mp4'),
     heroPoster: '/images/drone/hero_poster.jpg',
     heroBadge: 'COMMERCIAL AERIAL INSPECTION',
     ctaTitle: 'Plan a Commercial Drone Building Inspection',
@@ -94,7 +95,7 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
   },
 
   '/services/drone-services/roof-inspections': {
-    videoSrc: '/video/drone/inspection.mp4',
+    videoSrc: mediaUrl('/video/drone/inspection.mp4'),
     heroPoster: '/images/drone/inspection_poster.png',
     heroBadge: 'ROOF & GUTTER SURVEYS',
     ctaTitle: 'Plan a Commercial Roof Condition Survey',
@@ -153,7 +154,7 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
   },
 
   '/services/drone-services/thermal-imaging': {
-    videoSrc: '/video/drone/thermal.mp4',
+    videoSrc: mediaUrl('/video/drone/thermal.mp4'),
     heroPoster: '/images/drone/thermal_poster.jpg',
     heroBadge: 'RADIOMETRIC INFRARED THERMOGRAPHY',
     ctaTitle: 'Commission a Radiometric Thermal Survey',
@@ -212,7 +213,7 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
   },
 
   '/services/drone-services/surveying-mapping': {
-    videoSrc: '/video/drone/surveying.mp4',
+    videoSrc: mediaUrl('/video/drone/surveying.mp4'),
     heroPoster: '/images/drone/surveying_poster.png',
     heroBadge: 'GEOSPATIAL ORTHOMOSAICS & GIS',
     ctaTitle: 'Commission a Survey-Grade Drone Mapping Flight',
@@ -242,7 +243,7 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
   },
 
   '/services/drone-services/construction-monitoring': {
-    videoSrc: '/video/drone/construction.mp4',
+    videoSrc: mediaUrl('/video/drone/construction.mp4'),
     heroPoster: '/images/drone/construction_poster.png',
     heroBadge: 'CONSTRUCTION PROGRESS MONITORING',
     ctaTitle: 'Commission Repeat Waypoint Construction Monitoring',
@@ -330,7 +331,7 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
   },
 
   '/services/drone-services/aerial-photography-video': {
-    videoSrc: '/video/drone/photography.mp4',
+    videoSrc: mediaUrl('/video/drone/photography.mp4'),
     heroPoster: '/images/drone/photography_poster.png',
     heroBadge: '6K ARCHITECTURAL CINEMATOGRAPHY',
     ctaTitle: 'Commission High-Level 6K Aerial Cinematography & Stills',

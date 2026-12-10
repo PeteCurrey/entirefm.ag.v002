@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, Volume2, VolumeX, Play, Pause } from 'lucide-react';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
+import { mediaUrl } from '@/config/media-cdn';
 
 export function DroneHeroCinematic() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -60,7 +61,7 @@ export function DroneHeroCinematic() {
             poster="/images/drone/hero_poster.jpg"
             className="w-full h-full object-cover object-center filter brightness-[0.78] contrast-[1.08] scale-105 transition-transform duration-1000"
           >
-            <source src="/video/drone/hero.mp4" type="video/mp4" />
+            <source src={mediaUrl('/video/drone/hero.mp4')} type="video/mp4" />
           </video>
         ) : (
           <Image

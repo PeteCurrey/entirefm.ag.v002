@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import { mediaUrl } from '@/config/media-cdn';
 
 interface ServiceItem {
   id: string;
@@ -23,7 +24,7 @@ const SERVICES: ServiceItem[] = [
     href: '/services/drone-services/drone-inspections',
     summary: 'High-resolution condition assessments for commercial buildings, industrial roofs, and critical infrastructure.',
     previewImage: '/images/drone/inspection_poster.png',
-    previewVideo: '/video/drone/inspection.mp4',
+    previewVideo: mediaUrl('/video/drone/inspection.mp4'),
   },
   {
     id: 'roof-inspections',
@@ -48,7 +49,7 @@ const SERVICES: ServiceItem[] = [
     href: '/services/drone-services/thermal-imaging',
     summary: 'Calibrated infrared thermography exposing trapped moisture, thermal bridging, and HVAC mechanical head pressure.',
     previewImage: '/images/drone/thermal_poster.jpg',
-    previewVideo: '/video/drone/thermal.mp4',
+    previewVideo: mediaUrl('/video/drone/thermal.mp4'),
   },
   {
     id: 'solar-pv-inspections',
@@ -65,7 +66,7 @@ const SERVICES: ServiceItem[] = [
     href: '/services/drone-services/surveying-mapping',
     summary: 'Survey-grade RTK photogrammetry producing georeferenced 2D orthomosaics and digital elevation contours.',
     previewImage: '/images/drone/surveying_poster.png',
-    previewVideo: '/video/drone/surveying.mp4',
+    previewVideo: mediaUrl('/video/drone/surveying.mp4'),
   },
   {
     id: 'construction-monitoring',
@@ -74,7 +75,7 @@ const SERVICES: ServiceItem[] = [
     href: '/services/drone-services/construction-monitoring',
     summary: 'GPS-locked monthly waypoint flights recording groundworks cut/fill volumetrics and envelope milestone progress.',
     previewImage: '/images/drone/construction_poster.png',
-    previewVideo: '/video/drone/construction.mp4',
+    previewVideo: mediaUrl('/video/drone/construction.mp4'),
   },
   {
     id: 'digital-twin-3d-capture',
@@ -99,7 +100,7 @@ const SERVICES: ServiceItem[] = [
     href: '/services/drone-services/aerial-photography-video',
     summary: 'Ultra-high-definition architectural photography and cinematic broadcast-quality video for portfolio marketing.',
     previewImage: '/images/drone/photography_poster.png',
-    previewVideo: '/video/drone/photography.mp4',
+    previewVideo: mediaUrl('/video/drone/photography.mp4'),
   },
   {
     id: 'emergency-insurance-surveys',

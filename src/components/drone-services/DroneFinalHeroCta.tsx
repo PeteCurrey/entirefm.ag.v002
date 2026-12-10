@@ -4,6 +4,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, PhoneCall, Layers, Flame, Construction, Box } from 'lucide-react';
+import { mediaUrl } from '@/config/media-cdn';
 
 export function DroneFinalHeroCta() {
   return (
@@ -21,7 +22,7 @@ export function DroneFinalHeroCta() {
           poster="/images/drone/contact_poster.png"
           className="w-full h-full object-cover object-center filter brightness-[0.45] contrast-[1.15] scale-105"
         >
-          <source src="/video/drone/contact.mp4" type="video/mp4" />
+          <source src={mediaUrl('/video/drone/contact.mp4')} type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-gradient-to-t from-brand-void via-brand-void/60 to-brand-void/80" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_30%,_rgba(6,10,20,0.85)_100%)]" />

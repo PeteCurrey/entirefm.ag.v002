@@ -5,9 +5,10 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, Phone, ArrowDown } from 'lucide-react';
 import { CONTACT_CONFIG } from '@/config/contact';
+import { mediaUrl } from '@/config/media-cdn';
 
 /** EntireFM Facilities Management brand hero video. */
-const HERO_VIDEO = '/video/entirefm-facilities-management.mp4';
+const HERO_VIDEO = mediaUrl('/video/entirefm-facilities-management.mp4');
 
 /** Fallback poster — London Millennium Bridge & St Paul's at night. Shown instantly on first paint
  *  and whenever the video cannot autoplay (reduced-motion, Save-Data, slow network). */

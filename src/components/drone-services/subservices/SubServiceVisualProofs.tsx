@@ -21,6 +21,7 @@ import {
   HardHat
 } from 'lucide-react';
 import dynamic from 'next/dynamic';
+import { mediaUrl } from '@/config/media-cdn';
 
 const GaussianSplatViewer = dynamic(
   () => import('../GaussianSplatViewer').then((mod) => mod.GaussianSplatViewer),
@@ -634,7 +635,7 @@ export function ProofAerialPhotography() {
           poster="/images/drone/photography_poster.png"
           className="w-full h-full object-cover object-center filter brightness-[0.9] contrast-[1.05]"
         >
-          <source src="/video/drone/photography.mp4" type="video/mp4" />
+          <source src={mediaUrl('/video/drone/photography.mp4')} type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent pointer-events-none" />
         <div className="absolute bottom-4 left-4 right-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-white bg-black/60 backdrop-blur-md p-3 rounded-sm border border-white/15">
