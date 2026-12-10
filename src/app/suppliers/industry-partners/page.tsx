@@ -44,7 +44,7 @@ export default function IndustryPartnersPublicPage() {
           title="Bring better ideas"
           subtitle="into real buildings."
           intro="We collaborate directly with equipment manufacturers, controls vendors, IoT sensor developers, and smart FM innovators to optimize asset lifecycles, preserve warranties, and maximize energy efficiency across live UK estates."
-          imageSrc="/images/editorial/entirefm-engineer-chiller-2000w.webp"
+          imageSrc="/images/editorial/entirefm-hvac-refrigerant-check-2000w.webp"
           imageAlt="EntireFM engineering directors collaborating with OEM chiller manufacturer technicians"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Explore OEM Collaboration', href: '/suppliers/apply' }}

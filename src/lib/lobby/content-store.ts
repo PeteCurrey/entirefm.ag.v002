@@ -448,7 +448,7 @@ export const LOBBY_ARTICLES: LobbyArticle[] = [
     publishedAt: '2026-08-27',
     status: 'published',
     contentLifecycle: 'evergreen',
-    heroImage: '/images/editorial/entirefm-facilities-management-meeting-1200w.webp',
+    heroImage: '/images/editorial/entirefm-client-review-1200w.webp',
     heroImageAlt: 'Commercial facilities management handover and mobilisation review meeting',
     readingTimeMinutes: 4,
     featured: true,

@@ -249,7 +249,7 @@ export function TemplateOpportunities() {
               {/* Left Photographic Plate (Col 5) */}
               <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-[380px] overflow-hidden bg-neutral-950">
                 <Image
-                  src="/images/editorial/commercial-building-envelope.jpg"
+                  src="/images/editorial/building-safety-facade-inspection.jpg"
                   alt={featuredOpportunity.title}
                   fill
                   priority

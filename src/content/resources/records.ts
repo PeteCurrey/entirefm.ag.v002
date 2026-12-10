@@ -246,7 +246,7 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
     eyebrow: 'Procurement & Commercial Strategy',
     heroIntro: 'How to specify, tender, and evaluate commercial facilities management contracts: defining scope, asset baselines, SLA frameworks, pricing mechanisms, and bidder evaluation.',
     heroDescription: 'A practical, objective procurement guide for property directors, procurement managers, and estate custodians preparing an FM request for proposal (RFP).',
-    heroImage: '/images/editorial/entirefm-facilities-management-meeting-1200w.webp',
+    heroImage: '/images/editorial/entirefm-client-review-1200w.webp',
     historicIntent: 'Commercial and educational intent for tendering facilities management contracts',
     primaryIntent: 'facilities management tender guide',
     secondaryIntents: ['fm rfp guide', 'how to tender facilities management', 'fm procurement toolkit', 'fm tender questions'],

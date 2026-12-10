@@ -774,7 +774,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
     intro:
       'EntireFM engages specialist mechanical engineering contractors across the UK to service, maintain, and overhaul commercial plantrooms, heating systems, booster pumps, pressurisation vessels, and hydronic infrastructure. Put your business forward for commercial PPM contracts and reactive mechanical repairs.',
     heroImage: {
-      src: '/images/editorial/entirefm-plantroom-valves-survey-2560w.webp',
+      src: '/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp',
       alt: 'Mechanical building services engineer inspecting commercial plantroom valves and pump sets',
     },
     breadcrumbs: [

@@ -35,7 +35,7 @@ export default function HowWeWorkPage() {
           title="How EntireFM Works"
           subtitle="with Suppliers."
           intro="A structured, transparent, and auditable operational journey from registration to scoped approval and performance-monitored service delivery across UK client estates."
-          imageSrc="/images/editorial/entirefm-engineer-chiller-2000w.webp"
+          imageSrc="/images/editorial/entirefm-hvac-refrigerant-check-2000w.webp"
           imageAlt="EntireFM compliance and engineering directors reviewing chiller maintenance"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Start Supplier Application', href: '/suppliers/apply' }}

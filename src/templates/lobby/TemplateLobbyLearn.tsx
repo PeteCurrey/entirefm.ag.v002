@@ -125,7 +125,7 @@ export function TemplateLobbyLearn() {
         <section className="relative bg-neutral-950 text-white overflow-hidden">
           <div
             className="absolute inset-0 bg-cover bg-center opacity-20"
-            style={{ backgroundImage: "url('/assets/lobby/learn-hero.jpg')" }}
+            style={{ backgroundImage: "url('/images/editorial/entirefm-corporate-corridor-2000w.webp')" }}
             aria-hidden="true"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-neutral-950/60 via-neutral-950/80 to-neutral-950" aria-hidden="true" />

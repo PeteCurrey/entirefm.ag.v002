@@ -105,7 +105,7 @@ export function PhysicalToDigitalBridge() {
           {/* Left Column: Real-World Engineering Photo */}
           <div className="lg:col-span-6 relative aspect-[16/10] overflow-hidden rounded-sm border border-slate-200 shadow-sm">
             <Image
-              src="/images/editorial/entirefm-engineer-chiller-2000w.webp"
+              src="/images/editorial/entirefm-hvac-refrigerant-check-2000w.webp"
               alt="EntireFM senior engineering technician conducting chiller plant inspection with calibrated diagnostic tools"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
