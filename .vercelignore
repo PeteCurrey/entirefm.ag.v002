@@ -1,38 +1,45 @@
 # ─────────────────────────────────────────────────────────────────────────────
 # VERCEL DEPLOYMENT EXCLUSIONS
 # ─────────────────────────────────────────────────────────────────────────────
-# These are source/working asset folders. They are NOT served (nothing under
-# public/) and are NOT read by `next build` — only by local-only helper scripts
-# such as scripts/build-location-images.js, which is run by hand.
+# Source/working asset folders at the REPOSITORY ROOT. They are not served and
+# are not read by `next build` — only by local-only helper scripts such as
+# scripts/build-location-images.js, which is run by hand.
 #
-# Excluding them keeps ~520MB out of every deployment upload, which cuts build
-# time and keeps the deployment well inside plan limits.
+# Excluding them keeps ~520MB out of every deployment upload.
 #
-# WARNING: if you ever move one of these into the Vercel build (e.g. add
-# build-location-images.js to the buildCommand), remove it from this list first
-# or the build will fail on missing files.
+# ⚠️  EVERY PATTERN MUST START WITH "/" ⚠️
+# These are .gitignore-style patterns: one WITHOUT a leading slash matches at
+# ANY depth, so a bare `Images/` also matches `public/images/` and strips the
+# site's served media. The leading slash anchors the pattern to the repo root.
+# Matching is case-insensitive in practice, so correct casing is NOT protection.
+#
+# Nothing under public/ may ever be excluded here — that directory IS the
+# served static media.
+#
+# WARNING: if you add one of these folders to the Vercel build, remove it from
+# this list first or the build will fail on missing files.
 # ─────────────────────────────────────────────────────────────────────────────
 
-Images/
-Video/
-Logo/
-Branding/
-Icons/
-CAFM/
-CAFM Screenshots/
-Contractor Packs/
-client logos/
-CSV's/
-Plans/
-Claude Report/
+/Images/
+/Video/
+/Logo/
+/Branding/
+/Icons/
+/CAFM/
+/CAFM Screenshots/
+/Contractor Packs/
+/client logos/
+/CSV's/
+/Plans/
+/Claude Report/
 
 # Build + dependency output (never upload)
-node_modules/
-.next/
-out/
-build/
+/node_modules/
+/.next/
+/out/
+/build/
 
 # Local env files
-.env
-.env.local
-.env.*.local
+/.env
+/.env.local
+/.env.*.local
