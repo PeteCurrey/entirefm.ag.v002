@@ -241,7 +241,7 @@ export function ExploreNavigation({ open, onClose }: ExploreNavigationProps) {
                           <div className="space-y-1">
                             {col.links.map((link) => (
                               <Link
-                                key={link.href}
+                                key={`${link.href}-${link.label}`}
                                 href={link.href}
                                 onClick={onClose}
                                 tabIndex={open ? 0 : -1}
@@ -476,7 +476,7 @@ export function ExploreNavigation({ open, onClose }: ExploreNavigationProps) {
                             </p>
                             <ul className="space-y-1">
                               {column.links.map((link) => (
-                                <li key={link.href}>
+                                <li key={`${link.href}-${link.label}`}>
                                   <Link
                                     href={link.href}
                                     onClick={onClose}

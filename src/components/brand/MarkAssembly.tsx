@@ -44,6 +44,23 @@ import { buildMarkPlates, MARK_BOUNDS } from '@/lib/brand/mark-geometry';
  */
 
 const SESSION_KEY = 'efm.mark.assembled';
+
+/**
+ * The play/skip verdict for this page load, held outside the component.
+ *
+ * React's StrictMode mounts every effect twice in development: run, clean up,
+ * run again. Without this, the first run wrote the session key and the second
+ * run read it back and skipped, so the animation never played in development
+ * at all — and a developer checking the build would reasonably conclude it had
+ * been lost. Deciding once per page load and remembering the verdict here
+ * means the second run picks up where the first left off instead of
+ * disqualifying it.
+ *
+ * It also holds the line we actually want: once per session, not once per
+ * component mount. A header that remounts on a route change does not replay.
+ */
+let verdict: 'play' | 'skip' | null = null;
+
 const PLATES = buildMarkPlates();
 const VIEW_WIDTH = MARK_BOUNDS.maxX - MARK_BOUNDS.minX;
 
@@ -98,18 +115,38 @@ export function MarkAssembly({ target, onLanded }: MarkAssemblyProps) {
   const [flying, setFlying] = useState(false);
 
   useEffect(() => {
-    const skip = () => onLanded();
+    const skip = () => {
+      verdict = 'skip';
+      onLanded();
+    };
 
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return skip();
-    try {
-      if (sessionStorage.getItem(SESSION_KEY)) return skip();
-      sessionStorage.setItem(SESSION_KEY, '1');
-    } catch {
-      // No storage — play it and move on.
+    if (verdict === 'skip') return skip();
+
+    if (verdict === null) {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return skip();
+      try {
+        if (sessionStorage.getItem(SESSION_KEY)) return skip();
+      } catch {
+        // No storage — play it and move on.
+      }
     }
 
     const measured = target.current?.getBoundingClientRect();
     if (!measured || measured.width === 0) return skip();
+
+    // The session is only marked once the mark has been measured and the
+    // flight is genuinely about to start. Claiming it earlier meant a load
+    // that bailed on an unmeasurable header still burned the one chance the
+    // visitor had, and every later page in that session showed nothing.
+    if (verdict === null) {
+      verdict = 'play';
+      try {
+        sessionStorage.setItem(SESSION_KEY, '1');
+      } catch {
+        // No storage — the module-level verdict still holds for this load.
+      }
+    }
+
     setRect(measured);
 
     // Two frames: one to commit the scattered start positions, one to flip to

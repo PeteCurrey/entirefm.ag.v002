@@ -164,8 +164,6 @@ export function HomeHero({ videoSrc = HERO_VIDEO }: HomeHeroProps) {
         className="absolute inset-x-0 bottom-0 -z-10 h-44"
         style={{ background: 'linear-gradient(to top, rgba(11,18,32,.85), transparent)' }}
       />
-      <div aria-hidden="true" className="facet-rule pointer-events-none absolute inset-0 -z-10 opacity-30" />
-
       {/* Copy */}
       <div className="container-wide relative flex flex-1 flex-col justify-center pb-12 sm:pb-16 pt-[calc(var(--header-h)+1.5rem)] sm:pt-[calc(var(--header-h)+2.5rem)] lg:pt-[calc(var(--header-h)+3rem)]">
         <div className="max-w-3xl">
