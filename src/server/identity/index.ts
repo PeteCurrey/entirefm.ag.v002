@@ -13,6 +13,7 @@
 import { createHmac, timingSafeEqual } from 'node:crypto';
 import { cookies } from 'next/headers';
 import { dbQuery } from '../db/client';
+import { isProductionEnvironment } from '@/lib/env/production-guard';
 
 export const AUTH_COOKIE_NAME = 'efm_session';
 
@@ -471,8 +472,51 @@ export const DEFAULT_ROLE_PERMISSIONS: Record<RoleCode, PermissionCode[]> = {
   ],
 };
 
+/**
+ * Dev-only signing key. Used ONLY outside production so that local runs and the
+ * Jest suite work without configuration. Production refuses to fall back.
+ */
+const DEV_ONLY_AUTH_SECRET = 'dev-only-insecure-auth-secret-do-not-deploy';
+let warnedAboutDevAuthSecret = false;
+
+/**
+ * Returns the HMAC key used to sign and verify session tokens.
+ *
+ * SECURITY: this key is the only thing standing between a crafted cookie and a
+ * forged session. A session token is `base64url(JSON) + "." + HMAC`, so anyone
+ * who knows the key can mint a token for any role, including CEO. It must never
+ * fall back to a value that is committed to the repository.
+ *
+ * In production a missing key is a hard failure. Outside production a clearly
+ * labelled dev key is used and a warning is emitted once per process.
+ */
 function getAuthSecret(): string {
-  return process.env.ADMIN_PASSWORD || process.env.AUTH_SECRET || 'entirefm-unified-ops-secret-key-2026';
+  // Precedence is kept as ADMIN_PASSWORD then AUTH_SECRET: reversing it would
+  // change the signing key for any deployment that sets both, invalidating all
+  // live sessions.
+  const configured = process.env.ADMIN_PASSWORD || process.env.AUTH_SECRET;
+  if (configured && configured.trim().length > 0) {
+    return configured;
+  }
+
+  if (isProductionEnvironment()) {
+    throw new Error(
+      '[AUTH] Neither ADMIN_PASSWORD nor AUTH_SECRET is set, so session tokens ' +
+        'cannot be signed securely. Set AUTH_SECRET to a random 32-byte value ' +
+        '(openssl rand -hex 32) in the environment. Refusing to fall back to a ' +
+        'built-in key, which would allow anyone with access to this source to ' +
+        'forge an administrator session.'
+    );
+  }
+
+  if (!warnedAboutDevAuthSecret) {
+    warnedAboutDevAuthSecret = true;
+    console.warn(
+      '[AUTH] No ADMIN_PASSWORD or AUTH_SECRET set — signing sessions with the ' +
+        'insecure dev-only key. Never run this configuration in production.'
+    );
+  }
+  return DEV_ONLY_AUTH_SECRET;
 }
 
 export function createSessionToken(session: UserSession): string {
