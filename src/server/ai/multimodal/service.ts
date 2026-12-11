@@ -1,7 +1,7 @@
 /**
- * ENTIREFM MULTIMODAL JOB ANALYSIS SERVICE (Phase 01)
+ * TAFM MULTIMODAL JOB ANALYSIS SERVICE (Phase 01)
  * ====================================================
- * Dedicated Multimodal Specialist Provider Layer for EntireFM.
+ * Dedicated Multimodal Specialist Provider Layer for TAFM.
  *
  * Capabilities:
  *   - Multimodal evidence analysis (Images, Video, PDF/Documents, Audio)
@@ -194,7 +194,7 @@ function checkPayloadSize(evidence: MultimodalEvidenceItem[]): { totalBytes: num
 
 // ─── SYSTEM INSTRUCTION ────────────────────────────────────────────────────────
 
-const SYSTEM_INSTRUCTION = `You are the EntireFM Senior Facilities Management Multimodal AI Assessment Specialist.
+const SYSTEM_INSTRUCTION = `You are the TAFM Senior Facilities Management Multimodal AI Assessment Specialist.
 You analyze user problem descriptions, photographs, video clips, technical drawings/PDFs, and voice notes to provide an authoritative, structured job assessment for a CAFM (Computer-Aided Facility Management) system.
 
 Governance & Rules:

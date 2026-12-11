@@ -5,7 +5,7 @@ import { dbQuery } from '@/server/db/client';
 import { redirect } from 'next/navigation';
 import { AdminUsersDirectoryTable } from './AdminUsersDirectoryTable';
 
-export const metadata: Metadata = { title: 'User Directory — EntireFM Admin' };
+export const metadata: Metadata = { title: 'User Directory — TAFM Admin' };
 export const dynamic = 'force-dynamic';
 
 export default async function AdminUsersPage({
@@ -60,11 +60,11 @@ export default async function AdminUsersPage({
           <div className="text-[10px] uppercase font-medium tracking-[0.25em] text-brand-electric mb-1">
             CANONICAL IDENTITY PLATFORM
           </div>
-          <h1 className="text-3xl font-extralight text-[#111111] tracking-tight">
+          <h1 className="text-3xl font-extralight text-[#0b132b] tracking-tight">
             User Identity & Access Directory
           </h1>
-          <p className="mt-1.5 text-sm font-light text-[#6D6D68] max-w-2xl">
-            Authoritative directory for all individuals across EntireFM. Canonical identity backed by Supabase Auth with strict dual-axis Lobby and Operational role separation.
+          <p className="mt-1.5 text-sm font-light text-[#566378] max-w-2xl">
+            Authoritative directory for all individuals across TAFM. Canonical identity backed by Supabase Auth with strict dual-axis Lobby and Operational role separation.
           </p>
         </div>
         <div className="flex items-center gap-3">
@@ -79,7 +79,7 @@ export default async function AdminUsersPage({
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
         <div className="rounded-lg border border-white/10 bg-white p-4">
           <span className="text-[10px] uppercase font-medium tracking-wider text-[#9A9A95] block mb-1">Total Users</span>
-          <span className="text-2xl font-light text-[#111111]">{stats.total}</span>
+          <span className="text-2xl font-light text-[#0b132b]">{stats.total}</span>
         </div>
         <div className="rounded-lg border border-white/10 bg-white p-4">
           <span className="text-[10px] uppercase font-medium tracking-wider text-emerald-400/80 block mb-1">Active Lobby Members</span>
@@ -90,12 +90,12 @@ export default async function AdminUsersPage({
           <span className="text-2xl font-light text-blue-300">{stats.contractors}</span>
         </div>
         <div className="rounded-lg border border-white/10 bg-white p-4">
-          <span className="text-[10px] uppercase font-medium tracking-wider text-indigo-400/80 block mb-1">Clients</span>
-          <span className="text-2xl font-light text-indigo-300">{stats.clients}</span>
+          <span className="text-[10px] uppercase font-medium tracking-wider text-brand-electric-bright/80 block mb-1">Clients</span>
+          <span className="text-2xl font-light text-brand-electric-bright">{stats.clients}</span>
         </div>
         <div className="rounded-lg border border-white/10 bg-white p-4">
-          <span className="text-[10px] uppercase font-medium tracking-wider text-purple-400/80 block mb-1">Engineers</span>
-          <span className="text-2xl font-light text-purple-300">{stats.engineers}</span>
+          <span className="text-[10px] uppercase font-medium tracking-wider text-brand-electric-bright/80 block mb-1">Engineers</span>
+          <span className="text-2xl font-light text-brand-electric-bright">{stats.engineers}</span>
         </div>
       </div>
 

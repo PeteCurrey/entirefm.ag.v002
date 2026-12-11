@@ -1,16 +1,16 @@
-# EntireFM Canonical Entity Model & Knowledge Graph
+# TAFM Canonical Entity Model & Knowledge Graph
 
 ## 1. Verified Brand Entity
 - **Legal Entity**: Alkota Group Limited
-- **Trading Name**: EntireFM (trading name of Alkota Group Limited)
-- **Brand / Consumer Identity**: EntireFM
-- **Canonical Website**: `https://www.entirefm.com`
+- **Trading Name**: TAFM (trading name of Alkota Group Limited)
+- **Brand / Consumer Identity**: TAFM
+- **Canonical Website**: `https://www.tafm.co.uk`
 - **Core Entity Type**: Nationwide UK Facilities Management, Mechanical & Electrical Engineering, and Building Maintenance Provider.
-- **Technology Platform**: EntireCAFM (Proprietary live CAFM and building telemetry system operated by EntireFM).
+- **Technology Platform**: TAFM CAFM (Proprietary live CAFM and building telemetry system operated by TAFM).
 
 ## 2. Topical Entity Hierarchy
 ```
-  EntireFM (Organization)
+  TAFM (Organization)
        │
        ├── Services (Commercial Intent)
        │     ├── Hard FM & Engineering (M&E, HVAC, Electrical, Plumbing, Gas)

@@ -10,19 +10,19 @@ import { TalentNetworkSection } from '@/components/careers/TalentNetworkSection'
 import { getVacancies } from '@/server/careers/store';
 
 export const metadata: Metadata = {
-  title: 'Careers & Vacancies | EntireFM Engineering & Operations',
+  title: { absolute: 'Careers & Vacancies | TAFM Engineering & Operations' },
   description:
-    'Explore engineering, facilities management, helpdesk, projects, and digital technology career opportunities at EntireFM. View open vacancies and join our UK talent network.',
+    'Explore engineering, facilities management, helpdesk, projects, and digital technology career opportunities at TAFM. View open vacancies and join our UK talent network.',
   openGraph: {
-    title: 'Careers at EntireFM — Engineering, Facilities Management & Operations',
+    title: 'Careers at TAFM — Engineering, Facilities Management & Operations',
     description:
       'Join our technology-enabled facilities management team. Explore live vacancies across London, Manchester, Midlands, and Yorkshire.',
-    url: 'https://entirefm.com/careers',
-    siteName: 'EntireFM',
+    url: 'https://tafm.co.uk/careers',
+    siteName: 'TAFM',
     type: 'website',
   },
   alternates: {
-    canonical: 'https://entirefm.com/careers',
+    canonical: 'https://tafm.co.uk/careers',
   },
 };
 

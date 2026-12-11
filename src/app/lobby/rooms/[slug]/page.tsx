@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const rooms = await getAllRooms();
   const found = rooms.find((r) => r.slug === slug);
   return {
-    title: `${found ? found.name : 'Live Room'} | The Lobby — EntireFM`,
+    title: `${found ? found.name : 'Live Room'} | The Lobby — TAFM`,
     description: found?.description || 'Live technical FM room.',
   };
 }

@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const formatted = slug.replace(/-/g, ' ').replace(/\b\w/g, (l) => l.toUpperCase());
   return {
-    title: `${formatted} | The Lobby Community — EntireFM`,
+    title: `${formatted} | The Lobby Community — TAFM`,
     description: 'Technical discussion and practitioner answers in The Lobby Community.',
   };
 }

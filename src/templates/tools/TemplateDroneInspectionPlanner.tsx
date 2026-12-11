@@ -30,14 +30,14 @@ export function TemplateDroneInspectionPlanner({
   content,
 }: TemplateDroneInspectionPlannerProps) {
   return (
-    <div className="min-h-screen flex flex-col bg-[#0B1220] text-white relative">
+    <div className="min-h-screen flex flex-col bg-[#0B132B] text-white relative">
       <Header />
 
       {/* Hero Photographic Background behind transparent header */}
       <div className="absolute inset-x-0 top-0 h-[480px] -z-10 overflow-hidden pointer-events-none">
         <Image
-          src="/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp"
-          alt="EntireFM Drone Survey Inspection"
+          src="/images/tafm/tafm-building-safety-facade.jpg"
+          alt="TAFM Drone Survey Inspection"
           fill
           priority
           sizes="100vw"
@@ -45,7 +45,7 @@ export function TemplateDroneInspectionPlanner({
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-b from-[#0B1220]/60 via-[#0B1220]/80 to-[#0B1220]"
+          className="absolute inset-0 bg-gradient-to-b from-[#0B132B]/60 via-[#0B132B]/80 to-[#0B132B]"
         />
       </div>
 
@@ -92,7 +92,7 @@ export function TemplateDroneInspectionPlanner({
                 EXPLORE DRONE CAPABILITIES
               </span>
               <h2 className="text-xl font-light text-white">
-                Learn more about EntireFM Drone Services
+                Learn more about TAFM Drone Services
               </h2>
             </div>
 

@@ -22,7 +22,7 @@ const LIFECYCLE_STEPS = [
     step: '03',
     name: 'REPAIR',
     tagline: 'Self-Delivered Trades',
-    description: 'Direct dispatch of EntireFM qualified trades: commercial roofers, rope-access technicians, HVAC engineers, and mastic specialists.',
+    description: 'Direct dispatch of TAFM qualified trades: commercial roofers, rope-access technicians, HVAC engineers, and mastic specialists.',
   },
   {
     step: '04',
@@ -33,7 +33,7 @@ const LIFECYCLE_STEPS = [
   {
     step: '05',
     name: 'RECORD',
-    tagline: 'EntireCAFM Logbook',
+    tagline: 'TAFM CAFM Logbook',
     description: 'Immutable photographic and spatial evidence permanently logged against the building asset register for statutory compliance and insurer audits.',
   },
 ];
@@ -51,7 +51,7 @@ export function DroneCoreProposition() {
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 text-brand-pink text-xs uppercase tracking-[0.2em] font-semibold">
               <span className="w-6 h-px bg-brand-pink" />
-              <span>THE ENTIREFM DIFFERENTIATOR</span>
+              <span>THE TAFM DIFFERENTIATOR</span>
             </div>
 
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-extralight tracking-tight text-slate-900 leading-[1.1]">
@@ -67,7 +67,7 @@ export function DroneCoreProposition() {
               Most drone companies deliver high-resolution imagery and leave the client to work out what to do next.
             </p>
             <p className="text-slate-900 font-normal">
-              EntireFM is a commercial facilities and engineering company. We inspect the asset, formulate the remedial scope, mobilise the appropriate trade specialists, execute the repair, and verify the completed work.
+              TAFM is a commercial facilities and engineering company. We inspect the asset, formulate the remedial scope, mobilise the appropriate trade specialists, execute the repair, and verify the completed work.
             </p>
           </div>
         </div>
@@ -100,8 +100,8 @@ export function DroneCoreProposition() {
         {/* Real Commercial Estate Context Visual */}
         <div className="relative rounded-sm overflow-hidden bg-slate-900 text-white min-h-[380px] lg:min-h-[440px] flex items-end p-8 sm:p-12">
           <Image
-            src="/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp"
-            alt="EntireFM commercial building aerial survey and physical maintenance"
+            src="/images/tafm/tafm-building-safety-facade.jpg"
+            alt="TAFM commercial building aerial survey and physical maintenance"
             fill
             className="object-cover object-center filter brightness-[0.75] contrast-[1.05]"
             sizes="(max-width: 1200px) 100vw, 1200px"

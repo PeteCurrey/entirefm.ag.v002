@@ -1,5 +1,5 @@
 /**
- * ENTIREFM MIGRATION & IMPORT ARCHITECTURE
+ * TAFM MIGRATION & IMPORT ARCHITECTURE
  * ========================================
  * Isolation layer and transformation adapters for migrating legacy CAFM data
  * into the canonical domain model without compromising schema integrity.

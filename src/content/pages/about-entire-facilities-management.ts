@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/about-entire-facilities-management",
-  "title": "About Entire Facilities Management | Facilities Management & Engineering | Entire FM",
+  "title": "About Total Assured Facilities Management | Facilities Management & Engineering | TAFM",
   "metaDescription": "Specialist commercial about entire facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
-  "h1": "About Entire Facilities Management — Facilities Management & Engineering",
+  "h1": "About Total Assured Facilities Management — Facilities Management & Engineering",
   "eyebrow": "Commercial Estate Operations",
-  "heroIntro": "Entire Facilities Management provides single-source about entire facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+  "heroIntro": "Total Assured Facilities Management provides single-source about entire facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
   "historicIntent": "Historic commercial search intent for about entire facilities management",
   "primaryIntent": "about entire facilities management services",
   "secondaryIntents": [
@@ -28,7 +28,7 @@ const record: ContentRecord = {
   "sector": null,
   "location": null,
   "historicTopics": [
-    "About Entire Facilities Management overview",
+    "About Total Assured Facilities Management overview",
     "Statutory compliance",
     "Preventative maintenance",
     "Contract management"
@@ -42,8 +42,8 @@ const record: ContentRecord = {
   ],
   "sections": [
     {
-      "heading": "Delivering Excellence in About Entire Facilities Management",
-      "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+      "heading": "Delivering Excellence in About Total Assured Facilities Management",
+      "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
     }
   ],
   "capabilities": [
@@ -71,7 +71,7 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "How does EntireFM deliver about entire facilities management contracts?",
+      "question": "How does TAFM deliver about entire facilities management contracts?",
       "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
     }
   ],
@@ -85,7 +85,7 @@ const record: ContentRecord = {
       "url": "/about-entire-facilities-management"
     },
     {
-      "name": "About Entire Facilities Management",
+      "name": "About Total Assured Facilities Management",
       "url": "/about-entire-facilities-management"
     }
   ],

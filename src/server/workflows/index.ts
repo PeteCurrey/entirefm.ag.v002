@@ -1,5 +1,5 @@
 /**
- * ENTIREFM WORKFLOWS & AUTOMATION DOMAIN MODULE (Phase 0M Hardened)
+ * TAFM WORKFLOWS & AUTOMATION DOMAIN MODULE (Phase 0M Hardened)
  * =================================================================
  * Persistent Scheduled Automation Engine & Idempotent Chasing Outbox.
  *

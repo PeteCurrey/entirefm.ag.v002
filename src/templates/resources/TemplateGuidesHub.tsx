@@ -49,7 +49,7 @@ const ALL_EVERGREEN_GUIDES = [
       'The definitive guide to modern commercial facilities management in the UK: Hard vs Soft FM engineering scopes, Total FM contracts, statutory duty-holder obligations, CAFM systems, and performance SLAs.',
     readTime: '18 min read',
     published: 'Updated August 2026',
-    imageSrc: '/images/editorial/entirefm-client-review-2000w.webp',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
     isFlagship: true,
   },
   {
@@ -61,7 +61,7 @@ const ALL_EVERGREEN_GUIDES = [
       'How to structure asset-led planned maintenance programmes, balance statutory inspection frequencies against SFG20 recommendations, and eliminate reactive plant failure across commercial buildings.',
     readTime: '15 min read',
     published: 'Updated August 2026',
-    imageSrc: '/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp',
+    imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     isFlagship: true,
   },
   {
@@ -73,7 +73,7 @@ const ALL_EVERGREEN_GUIDES = [
       'Step-by-step guidance on establishing an ISO 55000 / Uniclass 2015 spatial asset hierarchy, physical QR/NFC tagging, condition grading, and CAFM database normalization.',
     readTime: '14 min read',
     published: 'Updated August 2026',
-    imageSrc: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
+    imageSrc: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
     isFlagship: true,
   },
   {
@@ -85,7 +85,7 @@ const ALL_EVERGREEN_GUIDES = [
       'How to define contract scope, draft output specifications, evaluate contractor pricing schedules, structure emergency KPIs, and manage mobilization handover.',
     readTime: '16 min read',
     published: 'Updated August 2026',
-    imageSrc: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
+    imageSrc: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     isFlagship: true,
   },
 ];
@@ -105,25 +105,25 @@ export function TemplateGuidesHub({ route, content }: TemplateGuidesHubProps) {
   });
 
   return (
-    <div className="bg-[#060A14] text-white min-h-screen font-sans selection:bg-brand-pink selection:text-white">
+    <div className="bg-[#050A16] text-white min-h-screen font-sans selection:bg-brand-pink selection:text-white">
       <Header />
 
       <main id="main" className="flex-grow">
         {/* ========================================================================= */}
         {/* 1. CINEMATIC HERO SECTION (85svh)                                         */}
         {/* ========================================================================= */}
-        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#060A14] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
+        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#050A16] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
           <div className="absolute inset-0 z-0">
             <Image
-              src="/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp"
-              alt="EntireFM technical guidance and engineering library"
+              src="/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
+              alt="TAFM technical guidance and engineering library"
               fill
               priority
               className="w-full h-full object-cover object-center filter brightness-[0.32] contrast-[1.12]"
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#060A14] via-[#060A14]/80 to-[#060A14]/40" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#060A14] via-[#060A14]/90 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#050A16] via-[#050A16]/80 to-[#050A16]/40" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#050A16] via-[#050A16]/90 to-transparent" />
           </div>
 
           <div className="container-custom relative z-10 w-full">
@@ -203,8 +203,8 @@ export function TemplateGuidesHub({ route, content }: TemplateGuidesHubProps) {
                 </div>
                 <div className="lg:col-span-5 relative min-h-[320px] lg:min-h-full bg-slate-950">
                   <Image
-                    src="/images/editorial/entirefm-client-review-2000w.webp"
-                    alt="EntireFM technical facilities management review"
+                    src="/images/tafm/tafm-ppm-asset-survey.jpg"
+                    alt="TAFM technical facilities management review"
                     fill
                     className="object-cover"
                   />
@@ -218,7 +218,7 @@ export function TemplateGuidesHub({ route, content }: TemplateGuidesHubProps) {
         {/* ========================================================================= */}
         {/* 3. DISCIPLINE INDEX & EVERGREEN GUIDES                                    */}
         {/* ========================================================================= */}
-        <section className="py-24 bg-[#0B1220] text-white border-b border-brand-edge-dark">
+        <section className="py-24 bg-[#0B132B] text-white border-b border-brand-edge-dark">
           <div className="container-custom space-y-12">
             
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-white/10 pb-8">
@@ -231,7 +231,7 @@ export function TemplateGuidesHub({ route, content }: TemplateGuidesHubProps) {
                 </h3>
               </div>
               <span className="text-xs text-slate-400 font-light">
-                Written and peer-reviewed by EntireFM building services engineers
+                Written and peer-reviewed by TAFM building services engineers
               </span>
             </div>
 
@@ -333,7 +333,7 @@ export function TemplateGuidesHub({ route, content }: TemplateGuidesHubProps) {
                     Statutory Governance
                   </span>
                   <h4 className="text-2xl font-light text-slate-900 tracking-tight">
-                    EntireFM Statutory Compliance Centre
+                    TAFM Statutory Compliance Centre
                   </h4>
                   <p className="text-sm text-slate-600 leading-relaxed font-light">
                     Clear, authoritative guidance separating statutory obligations from British Standards across Fire Safety, Electrical EICR, Legionella water hygiene, commercial Gas, and F-Gas.

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ROLE PORTALS & CONVERSATIONAL HELPDESK COMMISSIONING SUITE
+ * TAFM ROLE PORTALS & CONVERSATIONAL HELPDESK COMMISSIONING SUITE
  * ===================================================================
  * Complete end-to-end verification covering:
  *   1. Client Portal (/clients):
@@ -21,7 +21,7 @@
  *      - Client -> /clients
  *      - Contractor -> /contractor
  *      - Field Engineer -> /engineer
- *      - EntireFM Internal -> /admin
+ *      - TAFM Internal -> /admin
  *   5. Information Visibility & Internal Notes Protection:
  *      - INTERNAL_ONLY notes strictly excluded from Client, Contractor, Engineer
  *   6. Cross-Portal End-to-End Operational Lifecycle:
@@ -111,11 +111,11 @@ const ENGINEER_A_SESSION: UserSession = {
 
 const ENTIREFM_ADMIN_SESSION: UserSession = {
   personId: 'p-admin-ops',
-  email: 'ops@entirefm.com',
-  name: 'EntireFM Helpdesk Operator',
+  email: 'ops@tafm.co.uk',
+  name: 'TAFM Helpdesk Operator',
   role: 'SUPER_ADMIN',
   orgId: 'org-entirefm',
-  orgName: 'EntireFM Headquarters',
+  orgName: 'TAFM Headquarters',
   orgType: 'ENTIREFM',
   activeApplication: 'ADMIN',
   permissions: ['command:access', 'operations:dispatch', 'operations:write'],
@@ -149,7 +149,7 @@ async function runRolePortalsSuite() {
     return dest === '/engineer';
   });
 
-  await test('1.4 — EntireFM Operations Manager routes directly to /admin', () => {
+  await test('1.4 — TAFM Operations Manager routes directly to /admin', () => {
     const dest = getPostLoginRedirect('OPERATIONS_MANAGER', 'ENTIREFM');
     return dest === '/admin';
   });
@@ -195,7 +195,7 @@ async function runRolePortalsSuite() {
     {
       id: 'm1',
       thread_id: 't1',
-      sender_name: 'EntireFM Helpdesk',
+      sender_name: 'TAFM Helpdesk',
       channel: 'PORTAL',
       visibility: 'CLIENT_VISIBLE',
       body: 'Your work order has been assigned to approved partner Acme Mechanical.',
@@ -206,7 +206,7 @@ async function runRolePortalsSuite() {
     {
       id: 'm2',
       thread_id: 't1',
-      sender_name: 'EntireFM Coordinator',
+      sender_name: 'TAFM Coordinator',
       channel: 'SYSTEM',
       visibility: 'INTERNAL_ONLY',
       body: 'INTERNAL NOTE: Client historically disputes call-out charges. Do not add supplementary fees without manager sign-off.',
@@ -233,19 +233,19 @@ async function runRolePortalsSuite() {
     return !hasInternalNote && visible.length === 1 && visible[0].id === 'm1';
   });
 
-  await test('3.2 — Contractor user CANNOT see EntireFM INTERNAL_ONLY notes', () => {
+  await test('3.2 — Contractor user CANNOT see TAFM INTERNAL_ONLY notes', () => {
     const visible = filterMessagesForCaller(mockThreadMessages, CONTRACTOR_A_SESSION);
     const hasInternalNote = visible.some((m) => m.visibility === 'INTERNAL_ONLY');
     return !hasInternalNote && visible.some((m) => m.id === 'm3');
   });
 
-  await test('3.3 — Field Engineer CANNOT see EntireFM INTERNAL_ONLY notes', () => {
+  await test('3.3 — Field Engineer CANNOT see TAFM INTERNAL_ONLY notes', () => {
     const visible = filterMessagesForCaller(mockThreadMessages, ENGINEER_A_SESSION);
     const hasInternalNote = visible.some((m) => m.visibility === 'INTERNAL_ONLY');
     return !hasInternalNote;
   });
 
-  await test('3.4 — EntireFM Operations Admin CAN see ALL notes including INTERNAL_ONLY', () => {
+  await test('3.4 — TAFM Operations Admin CAN see ALL notes including INTERNAL_ONLY', () => {
     const visible = filterMessagesForCaller(mockThreadMessages, ENTIREFM_ADMIN_SESSION);
     return visible.length === 3 && visible.some((m) => m.visibility === 'INTERNAL_ONLY');
   });

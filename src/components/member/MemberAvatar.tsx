@@ -38,9 +38,9 @@ export function getInitials(name: string): string {
 }
 
 /**
- * Canonical Member Avatar Component for EntireFM & The Lobby.
+ * Canonical Member Avatar Component for TAFM & The Lobby.
  * Renders verified profile picture or falls back gracefully to
- * premium EntireFM brand initials.
+ * premium TAFM brand initials.
  */
 export function MemberAvatar({
   name,

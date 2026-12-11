@@ -21,7 +21,7 @@ export function SLAPill({ resolutionDueAt, isCompleted = false, compact = false 
       case 'WARNING':
         return 'bg-[#FFFBEB] text-[#B45309] border-[#FDE68A]';
       default:
-        return 'bg-[#F0F0EE] text-[#686866] border-[#E4E4E1]';
+        return 'bg-[#EFF0F3] text-[#686866] border-[#E4E7ED]';
     }
   };
 

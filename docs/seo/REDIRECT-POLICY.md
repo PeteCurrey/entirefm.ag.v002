@@ -1,4 +1,4 @@
-# ENTIREFM REDIRECT & MIGRATION POLICY
+# TAFM REDIRECT & MIGRATION POLICY
 **Authority:** Single Source of Truth for URL Redirect Management
 **Status:** ACTIVE & ENFORCED
 
@@ -20,7 +20,7 @@ The only permissible 301/308 redirects in `/config/production-redirects.json` ar
 1. **Protocol Normalisation:**
    - `http://` → `https://`
 2. **Canonical Host Normalisation:**
-   - `https://entirefm.com/*` → `https://www.entirefm.com/*` (Single-hop 301 preserving path & query)
+   - `https://entirefm.com/*` → `https://www.tafm.co.uk/*` (Single-hop 301 preserving path & query)
 3. **Historic Trailing Slash Normalisation:**
    - `/path/` → `/path` (handled automatically)
 4. **Historic Wix Query & Dynamic Asset Normalisation:**
@@ -32,7 +32,7 @@ The only permissible 301/308 redirects in `/config/production-redirects.json` ar
 
 ## 3. STRICTLY PROHIBITED REDIRECTS
 
-The following redirect patterns are **VIOLATIONS** of EntireFM SEO architecture and will cause automated build failures:
+The following redirect patterns are **VIOLATIONS** of TAFM SEO architecture and will cause automated build failures:
 
 1. ✗ **Historic City Page Consolidation:**
    - Example: `/london-facilities-management -> /fm-london` (PROHIBITED: Both must exist as independent 200 pages)

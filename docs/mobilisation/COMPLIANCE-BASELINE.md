@@ -1,8 +1,8 @@
-# EntireFM Statutory Compliance Baseline Specification
+# TAFM Statutory Compliance Baseline Specification
 
 ## 1. Statutory Responsibility Segregation
 Every compliance requirement must be clearly attributed to one responsible party:
-- `ENTIREFM RESPONSIBILITY`
+- `TAFM RESPONSIBILITY`
 - `CLIENT RESPONSIBILITY`
 - `LANDLORD RESPONSIBILITY`
 - `OTHER SUPPLIER`

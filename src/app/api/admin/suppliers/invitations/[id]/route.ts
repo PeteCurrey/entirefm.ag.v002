@@ -1,10 +1,14 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { revokeInvitationCode } from '@/server/invitations/invitation-codes';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export async function PATCH(
   req: NextRequest,
   { params }: { params: Promise<{ id: string }> }
 ) {
+  const guard = await requireAdminApi('supply_chain:write');
+  if (!guard.ok) return guard.response;
+
   try {
     const { id } = await params;
     if (!id) {

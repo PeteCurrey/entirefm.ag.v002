@@ -32,8 +32,8 @@ const WALKTHROUGHS: WalkthroughItem[] = [
     title: 'The Commercial Chiller & Cooling Plant Walkthrough',
     focusArea: 'HVAC & Refrigeration',
     locationType: 'Rooftop Plant Deck / Basement Plantroom',
-    imageSrc: '/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp',
-    imageAlt: 'Two EntireFM HVAC technicians carrying out diagnostic inspection on rooftop commercial chiller condenser bank',
+    imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
+    imageAlt: 'Two TAFM HVAC technicians carrying out diagnostic inspection on rooftop commercial chiller condenser bank',
     summary: 'A structured engineering walk inspecting primary chillers, condenser coil banks, compressor oil levels, and refrigerant sight glasses.',
     keyCheckpoints: [
       'Visual check of compressor vibration damping springs and mounting integrity',
@@ -48,15 +48,15 @@ const WALKTHROUGHS: WalkthroughItem[] = [
     ],
     statutoryStandard: 'UK F-Gas Regulations · BS EN 378 · SFG20 Task Schedule',
     recommendedInterval: 'Monthly inspection + 6-Monthly statutory F-Gas leak testing',
-    fieldAction: 'Log suction pressure, discharge pressure, and compressor current draw directly into EntireCAFM mobile app with timestamped photo of gauge cluster.',
+    fieldAction: 'Log suction pressure, discharge pressure, and compressor current draw directly into TAFM CAFM mobile app with timestamped photo of gauge cluster.',
   },
   {
     id: 'switchgear-inspection',
     title: 'The Main Electrical Switchroom & Distribution Survey',
     focusArea: 'Electrical & Life Safety',
     locationType: 'Sub-Basement LV Switchroom',
-    imageSrc: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
-    imageAlt: 'EntireFM certified electrical engineers in high-visibility PPE surveying commercial switchboard panel meters',
+    imageSrc: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
+    imageAlt: 'TAFM certified electrical engineers in high-visibility PPE surveying commercial switchboard panel meters',
     summary: 'A non-intrusive thermal and visual survey of the main low-voltage (LV) switchboard, sub-distribution panels, and emergency changeover switches.',
     keyCheckpoints: [
       'Infrared thermography scan for loose busbar connections or unbalanced phases',
@@ -78,8 +78,8 @@ const WALKTHROUGHS: WalkthroughItem[] = [
     title: 'The Commercial Heating & Boiler House Inspection',
     focusArea: 'Heating & Gas Safety',
     locationType: 'Central Heating Plantroom',
-    imageSrc: '/images/editorial/entirefm-client-review-2000w.webp',
-    imageAlt: 'EntireFM senior gas engineer reviewing commercial heating system operating pressures and expansion vessel charge',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    imageAlt: 'TAFM senior gas engineer reviewing commercial heating system operating pressures and expansion vessel charge',
     summary: 'Systematic safety survey covering commercial gas boilers, flue dilution systems, expansion vessels, pressurisation units, and primary circulating pumps.',
     keyCheckpoints: [
       'Gas safety slam-shut solenoid valve interlock test with fire alarm system',
@@ -101,8 +101,8 @@ const WALKTHROUGHS: WalkthroughItem[] = [
     title: 'The Vertical Services Riser & Water Hygiene Survey',
     focusArea: 'Water Hygiene & Building Fabric',
     locationType: 'Floor-by-Floor Mechanical Risers',
-    imageSrc: '/images/editorial/entirefm-switchroom-survey-2000w.webp',
-    imageAlt: 'EntireFM building surveyor inspecting fire stopping collars and pipe insulation inside vertical service riser',
+    imageSrc: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
+    imageAlt: 'TAFM building surveyor inspecting fire stopping collars and pipe insulation inside vertical service riser',
     summary: 'Multi-discipline walk inspecting domestic water supply risers, drainage stacks, fire-stopping intumescent collars, and pipe insulation thermal integrity.',
     keyCheckpoints: [
       'Intumescent fire collar and acoustic batt fire-stopping integrity at floor slab penetrations',
@@ -132,7 +132,7 @@ export function TemplateBuildingWalk({ route, content }: TemplateProps) {
   ];
 
   return (
-    <div className="bg-[#060A14] text-white min-h-screen flex flex-col font-sans selection:bg-brand-pink selection:text-white">
+    <div className="bg-[#050A16] text-white min-h-screen flex flex-col font-sans selection:bg-brand-pink selection:text-white">
       <Header />
 
       <main id="main" className="flex-grow">
@@ -149,7 +149,7 @@ export function TemplateBuildingWalk({ route, content }: TemplateProps) {
           technicalTier="Level 2 · Practical Engineering"
           audience="Property Managers, Building Owners &amp; Site Teams"
           standard="SFG20 &amp; CIBSE Maintenance Guides"
-          imageSrc="/images/editorial/entirefm-client-review-2000w.webp"
+          imageSrc="/images/tafm/tafm-ppm-asset-survey.jpg"
         />
 
         <TrustBar />
@@ -250,7 +250,7 @@ export function TemplateBuildingWalk({ route, content }: TemplateProps) {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                   <div className="absolute bottom-3 left-3 right-3 p-2 bg-black/80 backdrop-blur-md rounded-sm border border-white/10 text-[11px] text-slate-300 flex items-center justify-between font-light">
-                    <span>EntireFM Certified Field Survey</span>
+                    <span>TAFM Certified Field Survey</span>
                     <span className="text-brand-pink font-medium uppercase tracking-wider">Verified On Site</span>
                   </div>
                 </div>
@@ -309,8 +309,8 @@ export function TemplateBuildingWalk({ route, content }: TemplateProps) {
 
             {/* Annotated Technical Image Break */}
             <AnnotatedTechnicalImage
-              imageSrc="/images/editorial/entirefm-sheffield-rooftop-survey-1920w.webp"
-              imageAlt="Two EntireFM engineering staff conducting structural and HVAC plant survey on commercial rooftop"
+              imageSrc="/images/tafm/tafm-building-safety-facade.jpg"
+              imageAlt="Two TAFM engineering staff conducting structural and HVAC plant survey on commercial rooftop"
               caption="Commercial Building Envelope & Rooftop Survey — Checking plant anti-vibration mountings, edge protection, and lightning conductors."
             />
           </div>

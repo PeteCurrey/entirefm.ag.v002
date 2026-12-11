@@ -1,9 +1,9 @@
 /**
- * ENTIREFM COMMUNICATIONS DOMAIN MODULE (Phase 0M Production Transactional Email)
+ * TAFM COMMUNICATIONS DOMAIN MODULE (Phase 0M Production Transactional Email)
  * =================================================================================
  * Unified communications threads, multi-role visibility gating,
  * canonical job activity streams, idempotent client/contractor updates,
- * production EntireFM sending domain management, and Resend webhook lifecycle tracking.
+ * production TAFM sending domain management, and Resend webhook lifecycle tracking.
  *
  * Governance:
  *   - INTERNAL_ONLY notes must NEVER appear to clients, contractors, or engineers.
@@ -11,7 +11,7 @@
  *   - PROVIDER_VISIBLE messages are shared with assigned contractors.
  *   - Automated events are strictly idempotent — retries never duplicate messages/emails.
  *   - Delivery State Semantics: POST succeeds -> SENT; DELIVERED is ONLY set via authenticated webhook.
- *   - Production Sending Domain: updates.entirefm.com (Reply-To: helpdesk@entirefm.com).
+ *   - Production Sending Domain: updates.tafm.co.uk (Reply-To: helpdesk@tafm.co.uk).
  */
 
 import { createHmac, randomUUID, timingSafeEqual } from 'node:crypto';
@@ -106,9 +106,9 @@ export interface CommunicationMessage {
  * Production Transactional Email Configuration
  */
 export function getTransactionalEmailConfig() {
-  const domain = process.env.TRANSACTIONAL_EMAIL_DOMAIN || 'updates.entirefm.com';
-  const fromAddress = process.env.TRANSACTIONAL_EMAIL_FROM || `EntireFM Helpdesk <helpdesk@${domain}>`;
-  const replyToAddress = process.env.TRANSACTIONAL_EMAIL_REPLY_TO || 'helpdesk@entirefm.com';
+  const domain = process.env.TRANSACTIONAL_EMAIL_DOMAIN || 'updates.tafm.co.uk';
+  const fromAddress = process.env.TRANSACTIONAL_EMAIL_FROM || `TAFM Helpdesk <helpdesk@${domain}>`;
+  const replyToAddress = process.env.TRANSACTIONAL_EMAIL_REPLY_TO || 'helpdesk@tafm.co.uk';
   const apiKey = process.env.RESEND_API_KEY;
   const webhookSecret = process.env.RESEND_WEBHOOK_SECRET;
 
@@ -162,13 +162,13 @@ export function getOutboundEmailProviderStatus(): {
     configuration_state: 'LIVE',
     domain_verification_state: isDomainVerified ? 'LIVE' : 'PENDING_VERIFICATION',
     is_production_ready: true,
-    notes: `Configured EntireFM production sender: ${config.fromAddress} (Reply-To: ${config.replyToAddress}) on domain ${config.domain}.`,
+    notes: `Configured TAFM production sender: ${config.fromAddress} (Reply-To: ${config.replyToAddress}) on domain ${config.domain}.`,
   };
 }
 
 /**
  * Filter messages based on caller session and role.
- * Enforces strict information boundaries so internal EntireFM notes never leak.
+ * Enforces strict information boundaries so internal TAFM notes never leak.
  */
 export function filterMessagesForCaller(
   messages: CommunicationMessage[],
@@ -300,7 +300,7 @@ export function generateContractorEventMessage(
 
 /**
  * Dispatch an actual email payload via Resend API.
- * Uses verified EntireFM From Address and Monitored Reply-To.
+ * Uses verified TAFM From Address and Monitored Reply-To.
  */
 async function sendOutboundEmailViaProvider(params: {
   to: string;
@@ -315,7 +315,7 @@ async function sendOutboundEmailViaProvider(params: {
 
   try {
     // In test mode / sandbox, allow fallback to onboarding@resend.dev if custom domain not yet verified in Resend dashboard
-    const from = process.env.TRANSACTIONAL_EMAIL_FROM || (process.env.RESEND_API_KEY?.startsWith('re_') && !process.env.TRANSACTIONAL_EMAIL_DOMAIN_VERIFIED ? 'EntireFM Operations <onboarding@resend.dev>' : config.fromAddress);
+    const from = process.env.TRANSACTIONAL_EMAIL_FROM || (process.env.RESEND_API_KEY?.startsWith('re_') && !process.env.TRANSACTIONAL_EMAIL_DOMAIN_VERIFIED ? 'TAFM Operations <onboarding@resend.dev>' : config.fromAddress);
 
     const res = await fetch('https://api.resend.com/emails', {
       method: 'POST',
@@ -359,7 +359,7 @@ export function generateMonthlyEstateReportMessage(data: {
   total_spend_gbp?: number;
   portal_url?: string;
 }): { subject: string; body: string; html: string } {
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://www.entirefm.com';
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://www.tafm.co.uk';
   const portalUrl = data.portal_url || `${baseUrl}/clients/performance`;
   const subject = `Your ${data.org_name} Estate Performance Report — ${data.period_label}`;
 
@@ -379,7 +379,7 @@ View your live interactive estate report, breakdown analytics, and printable PDF
 ${portalUrl}
 
 --
-EntireFM CAFM Operations Autopilot · updates.entirefm.com`;
+TAFM CAFM Operations Autopilot · updates.tafm.co.uk`;
 
   const html = `<!DOCTYPE html>
 <html lang="en">
@@ -447,8 +447,8 @@ EntireFM CAFM Operations Autopilot · updates.entirefm.com`;
     </div>
 
     <div class="footer">
-      <p>EntireFM CAFM Platform · Monitored helpdesk & live operational analytics</p>
-      <p>Need assistance? Contact your account team at helpdesk@entirefm.com</p>
+      <p>TAFM CAFM Platform · Monitored helpdesk & live operational analytics</p>
+      <p>Need assistance? Contact your account team at helpdesk@tafm.co.uk</p>
     </div>
   </div>
 </body>
@@ -608,7 +608,7 @@ export async function emitMonthlyEstateReportEvent(params: {
       id: msgId,
       thread_id: threadId,
       work_order_id: null,
-      sender_name: 'EntireFM Performance Autopilot',
+      sender_name: 'TAFM Performance Autopilot',
       sender_email: config.fromAddress,
       reply_to_email: config.replyToAddress,
       channel: 'EMAIL',
@@ -759,7 +759,7 @@ export async function emitClientCommunicationEvent(params: {
         id: msgId,
         thread_id: threadId,
         work_order_id: params.work_order_id,
-        sender_name: 'EntireFM Helpdesk Autopilot',
+        sender_name: 'TAFM Helpdesk Autopilot',
         sender_email: config.fromAddress,
         reply_to_email: config.replyToAddress,
         channel: 'EMAIL',
@@ -918,7 +918,7 @@ export async function emitContractorCommunicationEvent(params: {
         id: msgId,
         thread_id: threadId,
         work_order_id: params.work_order_id,
-        sender_name: 'EntireFM Dispatch Engine',
+        sender_name: 'TAFM Dispatch Engine',
         sender_email: config.fromAddress,
         reply_to_email: config.replyToAddress,
         channel: 'EMAIL',
@@ -1249,7 +1249,7 @@ export const listCommunicationThreads = listThreads;
 
 /**
  * Emit an Opportunity Response Event (System A).
- * Notifies the opportunity issuer / EntireFM Helpdesk that a contractor has responded with a quote or decline.
+ * Notifies the opportunity issuer / TAFM Helpdesk that a contractor has responded with a quote or decline.
  */
 export async function emitOpportunityResponseEvent(params: {
   opportunity_id: string;
@@ -1310,7 +1310,7 @@ Opportunity: ${params.opportunity_title} (ID: ${params.opportunity_id})
 Supplier: ${params.supplier_name} (ID: ${params.supplier_id})
 Decision: ${params.decision.replace(/_/g, ' ')}
 ${params.quoted_price_gbp != null ? `Quoted Price: £${Number(params.quoted_price_gbp).toFixed(2)} net\n` : ''}${params.decline_reason ? `Decline Reason: ${params.decline_reason}\n` : ''}
-Submitted via EntireFM Supplier Portal. Review responses and proceed to award in the Operations Console.`;
+Submitted via TAFM Supplier Portal. Review responses and proceed to award in the Operations Console.`;
 
   const config = getTransactionalEmailConfig();
   const msgId = randomUUID();
@@ -1433,7 +1433,7 @@ Status: WITHDRAWN
 ${params.reason ? `Reason: ${params.reason}\n` : ''}Withdrawn By: ${params.withdrawn_by}
 
 Notice for ${params.supplier_name}:
-This work opportunity has been withdrawn from the EntireFM contractor marketplace. Any quotes or expressions of interest submitted against this opportunity have been closed. Thank you for your response.`;
+This work opportunity has been withdrawn from the TAFM contractor marketplace. Any quotes or expressions of interest submitted against this opportunity have been closed. Thank you for your response.`;
 
   const config = getTransactionalEmailConfig();
   const msgId = randomUUID();
@@ -1478,7 +1478,7 @@ This work opportunity has been withdrawn from the EntireFM contractor marketplac
         id: msgId,
         thread_id: threadId,
         work_order_id: null,
-        sender_name: 'EntireFM Operations',
+        sender_name: 'TAFM Operations',
         sender_email: config.fromAddress,
         reply_to_email: config.replyToAddress,
         channel: 'PORTAL',

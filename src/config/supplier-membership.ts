@@ -1,7 +1,7 @@
 /**
- * ENTIREFM CANONICAL SUPPLIER MEMBERSHIP CONFIGURATION
+ * TAFM CANONICAL SUPPLIER MEMBERSHIP CONFIGURATION
  * =====================================================
- * Single authoritative source of truth for the EntireFM Supplier Membership
+ * Single authoritative source of truth for the TAFM Supplier Membership
  * commercial model. ALL UI, payment, and application logic must derive from
  * this configuration — never hardcode prices or product names in components.
  *
@@ -16,7 +16,7 @@
 
 export const SUPPLIER_MEMBERSHIP = {
   /** The canonical product name — use this everywhere in UI/comms */
-  name: 'EntireFM Supplier Membership',
+  name: 'TAFM Supplier Membership',
 
   /** Short form for tight UI contexts */
   shortName: 'Supplier Membership',
@@ -65,10 +65,10 @@ export const SUPPLIER_MEMBERSHIP = {
   displayMonthly: '~£7.92 / month before VAT',
 
   /** Description for checkout line item */
-  checkoutDescription: 'Annual supplier membership giving access to the EntireFM supplier platform, compliance infrastructure, operational tools, business tools, and Partner Network.',
+  checkoutDescription: 'Annual supplier membership giving access to the TAFM supplier platform, compliance infrastructure, operational tools, business tools, and Partner Network.',
 
   /** What membership includes — used in platform descriptions */
-  platformDescription: 'One membership gives your business access to the EntireFM supplier platform, compliance infrastructure, operational tools, business tools, intelligence and Partner Network.',
+  platformDescription: 'One membership gives your business access to the TAFM supplier platform, compliance infrastructure, operational tools, business tools, intelligence and Partner Network.',
 
   /** Canonical disclaimer — membership does not buy work */
   disclaimer: 'Membership does not guarantee work. Supplier approval and work allocation remain based on capability, compliance, competency, geography, availability and operational requirements.',
@@ -128,10 +128,10 @@ export const SUPPLIER_MEMBERSHIP = {
     CONNECT: {
       label: 'Connect',
       features: [
-        'EntireFM Partner Network participation',
+        'TAFM Partner Network participation',
         'Supplier profile and network presence',
         'Network communications and engagement',
-        'Consideration for suitable EntireFM requirements',
+        'Consideration for suitable TAFM requirements',
         'Technical and industry engagement opportunities',
       ],
     },
@@ -147,7 +147,7 @@ export const SUPPLIER_MEMBERSHIP = {
     'Business tools & calculators',
     'Contractor Intelligence (Company Watch, alerts)',
     'Events & Technical engagement',
-    'EntireFM Partner Network participation',
+    'TAFM Partner Network participation',
     'Supplier profile within the network',
   ],
 } as const;
@@ -159,7 +159,7 @@ export type ApplicationLifecycleStatus =
   | 'DRAFT'
   | 'PAYMENT_REQUIRED'
   | 'PAYMENT_PENDING'    // Redirected to Stripe, not yet confirmed
-  | 'PAYMENT_COMPLETE'   // Stripe webhook confirmed — under EntireFM review
+  | 'PAYMENT_COMPLETE'   // Stripe webhook confirmed — under TAFM review
   | 'UNDER_REVIEW'
   | 'INFORMATION_REQUIRED'
   | 'APPROVED'
@@ -170,7 +170,7 @@ export type MembershipPaymentStatus =
   | 'UNPAID'
   | 'PENDING'    // Stripe session created, awaiting webhook confirmation
   | 'PAID'
-  | 'WAIVED'     // Authorised EntireFM invitation code — £0 charged, full review still applies
+  | 'WAIVED'     // Authorised TAFM invitation code — £0 charged, full review still applies
   | 'FAILED'
   | 'REFUNDED';
 

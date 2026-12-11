@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 import { TIER1_CITIES } from '@/content/locations/tier1-cities';
 
-export const metadata: Metadata = { title: 'Geographic Search Intelligence & Locations | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Geographic Search Intelligence & Locations | TAFM Admin' };
 
 export default function GeoSearchAdminDashboard() {
   const cities = Object.values(TIER1_CITIES);
@@ -24,7 +24,7 @@ export default function GeoSearchAdminDashboard() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <span className="text-[11px] uppercase tracking-widest text-emerald-400 font-light">
-            ENTIREFM GEOGRAPHIC SEARCH INTELLIGENCE &amp; GEO AUTHORITY
+            TAFM GEOGRAPHIC SEARCH INTELLIGENCE &amp; GEO AUTHORITY
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Location Authority &amp; Cluster Performance</h1>
           <p className="text-sm text-zinc-400">
@@ -63,7 +63,7 @@ export default function GeoSearchAdminDashboard() {
 
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
           <div className="text-zinc-500 text-[10px] uppercase font-medium">SYNTHETIC LOCAL OFFICES</div>
-          <div className="mt-1 text-xl font-light text-purple-400">0 (Strictly Prohibited)</div>
+          <div className="mt-1 text-xl font-light text-brand-electric-bright">0 (Strictly Prohibited)</div>
         </div>
       </div>
 

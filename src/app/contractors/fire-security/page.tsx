@@ -69,7 +69,7 @@ const FIRE_SECURITY_STEPS = [
     step: 5,
     title: 'Technical Desk Review',
     description:
-      'EntireFM reviews your FIA engineering qualifications, smoke detector tester calibrations, and statutory logbook standards.',
+      'TAFM reviews your FIA engineering qualifications, smoke detector tester calibrations, and statutory logbook standards.',
     badge: 'Step 5',
   },
   {
@@ -87,14 +87,14 @@ export default function FireSecurityContractorPage() {
     '@graph': [
       {
         '@type': 'Service',
-        '@id': 'https://www.entirefm.com/contractors/fire-security#service',
+        '@id': 'https://www.tafm.co.uk/contractors/fire-security#service',
         name: 'Commercial Fire and Security Contractor Network',
         serviceType: 'Facilities Management Commercial Fire & Security Contractor Onboarding & Work Allocation',
         description: config.metaDescription,
         provider: {
           '@type': 'Organization',
-          name: 'EntireFM',
-          url: 'https://www.entirefm.com',
+          name: 'TAFM',
+          url: 'https://www.tafm.co.uk',
         },
         areaServed: {
           '@type': 'Country',
@@ -105,22 +105,22 @@ export default function FireSecurityContractorPage() {
           price: '95',
           priceCurrency: 'GBP',
           description: 'Annual Contractor Network Membership (£95+VAT/year)',
-          url: 'https://www.entirefm.com/contractors/join',
+          url: 'https://www.tafm.co.uk/contractors/join',
         },
       },
       {
         '@type': 'BreadcrumbList',
-        '@id': 'https://www.entirefm.com/contractors/fire-security#breadcrumb',
+        '@id': 'https://www.tafm.co.uk/contractors/fire-security#breadcrumb',
         itemListElement: config.breadcrumbs.map((crumb, idx) => ({
           '@type': 'ListItem',
           position: idx + 1,
           name: crumb.name,
-          item: `https://www.entirefm.com${crumb.url}`,
+          item: `https://www.tafm.co.uk${crumb.url}`,
         })),
       },
       {
         '@type': 'FAQPage',
-        '@id': 'https://www.entirefm.com/contractors/fire-security#faq',
+        '@id': 'https://www.tafm.co.uk/contractors/fire-security#faq',
         mainEntity: config.faqs.map((faq) => ({
           '@type': 'Question',
           name: faq.question,
@@ -164,7 +164,7 @@ export default function FireSecurityContractorPage() {
 
         {/* 2. QUICK ANSWER */}
         {config.quickSummary && (
-          <section className="py-12 bg-[#FAFAF8] border-b border-slate-200">
+          <section className="py-12 bg-[#FBFBFA] border-b border-slate-200">
             <div className="container-custom">
               <ContractorQuickAnswer
                 question={config.quickSummary.question}
@@ -190,9 +190,9 @@ export default function FireSecurityContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-xs">
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <BellRing className="w-5 h-5 text-[#EA580C]" />
+                  <BellRing className="w-5 h-5 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">BS 5839-1 Addressable Fire Alarm Servicing</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -200,7 +200,7 @@ export default function FireSecurityContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Activity className="w-5 h-5 text-blue-500" />
                 </div>
@@ -210,7 +210,7 @@ export default function FireSecurityContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Lock className="w-5 h-5 text-emerald-500" />
                 </div>
@@ -220,7 +220,7 @@ export default function FireSecurityContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Camera className="w-5 h-5 text-amber-500" />
                 </div>
@@ -230,17 +230,17 @@ export default function FireSecurityContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Flame className="w-5 h-5 text-purple-500" />
+                  <Flame className="w-5 h-5 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">BS 5266 Emergency Lighting &amp; BAFE Extinguishers</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
-                  Conducting monthly key-switch functional flicker tests alongside annual full 3-hour battery discharge testing of self-contained and central battery emergency lighting systems (often coordinated with our <Link href="/contractors/electrical" className="text-[#EA580C] underline font-medium">commercial electrical contractors</Link> for distribution board isolations). Servicing escape route signage, high-bay luminaire battery packs, and executing annual BAFE SP101 portable fire extinguisher inspections, weight verifications, and refilling.
+                  Conducting monthly key-switch functional flicker tests alongside annual full 3-hour battery discharge testing of self-contained and central battery emergency lighting systems (often coordinated with our <Link href="/contractors/electrical" className="text-[#FF7A00] underline font-medium">commercial electrical contractors</Link> for distribution board isolations). Servicing escape route signage, high-bay luminaire battery packs, and executing annual BAFE SP101 portable fire extinguisher inspections, weight verifications, and refilling.
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <AlertCircle className="w-5 h-5 text-rose-500" />
                 </div>
@@ -269,7 +269,7 @@ export default function FireSecurityContractorPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-xs">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Building2 className="w-4 h-4 text-[#EA580C]" />
+                  <Building2 className="w-4 h-4 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Multi-Storey Corporate Offices</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -299,7 +299,7 @@ export default function FireSecurityContractorPage() {
 
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <ShieldCheck className="w-4 h-4 text-purple-500" />
+                  <ShieldCheck className="w-4 h-4 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Education &amp; Healthcare Campuses</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -344,7 +344,7 @@ export default function FireSecurityContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs font-light">
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
                     <ClipboardCheck className="w-5 h-5 text-emerald-400" />
@@ -355,7 +355,7 @@ export default function FireSecurityContractorPage() {
                   </div>
                 </div>
                 <p className="text-slate-700 leading-relaxed">
-                  Scheduled according to <Link href="/contractor-resources/facilities-management/what-is-ppm" className="text-[#EA580C] underline font-medium">SFG20 maintenance standards</Link> and British Standards to ensure building duty holders satisfy the Regulatory Reform (Fire Safety) Order 2005.
+                  Scheduled according to <Link href="/contractor-resources/facilities-management/what-is-ppm" className="text-[#FF7A00] underline font-medium">SFG20 maintenance standards</Link> and British Standards to ensure building duty holders satisfy the Regulatory Reform (Fire Safety) Order 2005.
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-2">
@@ -373,10 +373,10 @@ export default function FireSecurityContractorPage() {
                 </ul>
               </div>
 
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
-                    <Lock className="w-5 h-5 text-[#EA580C]" />
+                    <Lock className="w-5 h-5 text-[#FF7A00]" />
                   </span>
                   <div>
                     <h3 className="text-lg font-semibold text-slate-900">Reactive Life-Safety &amp; Security Call-Outs</h3>
@@ -388,15 +388,15 @@ export default function FireSecurityContractorPage() {
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Urgent reactive attendance aligned with individual work order priority targets to diagnose loop faults, silence false alarms, and restore life-safety system integrity.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Replacing faulty break-glass units, swollen backup batteries, or defective magnetic shear locks.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Immediate logging in physical fire logbook and issuance of digital test certification.</span>
                   </li>
                 </ul>
@@ -436,8 +436,8 @@ export default function FireSecurityContractorPage() {
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 text-xs font-light">
               <div className="space-y-6">
-                <div className="border-l-2 border-[#EA580C] pl-5 space-y-1.5">
-                  <span className="text-[11px] font-mono font-semibold text-[#EA580C] uppercase tracking-wider">
+                <div className="border-l-2 border-[#FF7A00] pl-5 space-y-1.5">
+                  <span className="text-[11px] font-mono font-semibold text-[#FF7A00] uppercase tracking-wider">
                     SPECIFICATION 01 // THIRD-PARTY ASSURANCE
                   </span>
                   <h3 className="text-base font-semibold text-slate-900">BAFE &amp; NSI Accreditation</h3>
@@ -517,7 +517,7 @@ export default function FireSecurityContractorPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs font-light">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
-                <div className="flex items-center gap-2 text-[#EA580C] font-semibold text-sm">
+                <div className="flex items-center gap-2 text-[#FF7A00] font-semibold text-sm">
                   <ShieldCheck className="w-5 h-5" />
                   <span>Insurance Cover Expectations</span>
                 </div>
@@ -526,15 +526,15 @@ export default function FireSecurityContractorPage() {
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Public Liability:</strong> £5,000,000 indemnity is commonly expected; £10,000,000 is frequently specified on high-occupancy corporate or public-sector portfolios.</span>
                   </li>
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Employers Liability:</strong> £10,000,000 statutory requirement for all businesses employing personnel.</span>
                   </li>
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Efficacy Endorsement:</strong> Failure-to-perform / inefficacy cover is widely required by commercial insurers for fire alarm and security systems.</span>
                   </li>
                 </ul>
@@ -605,10 +605,10 @@ export default function FireSecurityContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs font-light">
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
-                    <FileCheck className="w-5 h-5 text-[#EA580C]" />
+                    <FileCheck className="w-5 h-5 text-[#FF7A00]" />
                   </span>
                   <div>
                     <h3 className="text-lg font-semibold text-slate-900">Method Statements &amp; Safe Systems of Work</h3>
@@ -620,21 +620,21 @@ export default function FireSecurityContractorPage() {
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Working at height risk controls (MEWP/IPAF certification, scaffold towers, or specialised telescopic detector poles).</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Isolation and reinstatement sequences for live panel interfaces and cause-and-effect matrices.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
-                    <span>Explore our practical guide on <Link href="/contractor-resources/rams/how-to-write-rams" className="text-[#EA580C] underline font-medium">how to write compliant RAMS</Link> for facilities engineering.</span>
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
+                    <span>Explore our practical guide on <Link href="/contractor-resources/rams/how-to-write-rams" className="text-[#FF7A00] underline font-medium">how to write compliant RAMS</Link> for facilities engineering.</span>
                   </li>
                 </ul>
               </div>
 
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
                     <ShieldCheck className="w-5 h-5 text-blue-500" />
@@ -658,14 +658,14 @@ export default function FireSecurityContractorPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
-                    <span>Review our technical reference on <Link href="/contractor-resources/risk-assessments/what-is-a-risk-assessment" className="text-[#EA580C] underline font-medium">what constitutes a commercial risk assessment</Link>.</span>
+                    <span>Review our technical reference on <Link href="/contractor-resources/risk-assessments/what-is-a-risk-assessment" className="text-[#FF7A00] underline font-medium">what constitutes a commercial risk assessment</Link>.</span>
                   </li>
                 </ul>
               </div>
             </div>
 
             {/* Professional Responsibility Note */}
-            <div className="rounded-sm border border-slate-200 bg-[#FAFAF8] p-5 text-xs text-slate-500 font-light leading-relaxed max-w-4xl mx-auto text-center">
+            <div className="rounded-sm border border-slate-200 bg-[#FBFBFA] p-5 text-xs text-slate-500 font-light leading-relaxed max-w-4xl mx-auto text-center">
               <strong className="text-slate-800 font-semibold">Professional Competency Notice:</strong> Site-specific RAMS, isolation sequences, and cause-and-effect controls must always be drafted, reviewed, and signed off by the contractor's own qualified competent persons to reflect the specific layout, plant, and operational risks of each individual commercial building.
             </div>
           </div>
@@ -676,19 +676,19 @@ export default function FireSecurityContractorPage() {
           <div className="container-custom space-y-12">
             <ContractorStepByStep
               eyebrow="ONBOARDING ROADMAP"
-              title="How EntireFM's Contractor Network Works"
+              title="How TAFM's Contractor Network Works"
               subtitle="A clear, structured, and transparent process for putting your fire & security business forward."
               steps={FIRE_SECURITY_STEPS}
               columns={2}
             />
 
             {/* Disclaimer Box */}
-            <div className="rounded-sm border border-slate-200 bg-[#FAFAF8] p-6 text-xs text-slate-600 font-light leading-relaxed max-w-4xl mx-auto text-center space-y-2">
+            <div className="rounded-sm border border-slate-200 bg-[#FBFBFA] p-6 text-xs text-slate-600 font-light leading-relaxed max-w-4xl mx-auto text-center space-y-2">
               <p className="font-semibold text-slate-900 uppercase tracking-wider text-[11px]">
                 Transparent Operating Proposition
               </p>
               <p>
-                Membership provides access to EntireFM's approved supplier framework, compliance management tools, and consideration for relevant commercial work orders. Membership does not guarantee contract awards or minimum work volumes.
+                Membership provides access to TAFM's approved supplier framework, compliance management tools, and consideration for relevant commercial work orders. Membership does not guarantee contract awards or minimum work volumes.
               </p>
             </div>
           </div>
@@ -700,17 +700,17 @@ export default function FireSecurityContractorPage() {
             <div className="max-w-3xl space-y-3">
               <span className="eyebrow eyebrow-light">BUSINESS VALUE</span>
               <h2 className="text-3xl sm:text-4xl font-extralight text-slate-900 tracking-tight leading-tight">
-                Why Fire &amp; Security Contractors Join EntireFM
+                Why Fire &amp; Security Contractors Join TAFM
               </h2>
               <p className="text-sm font-light text-slate-600 leading-relaxed">
-                Joining the EntireFM Contractor Network positions your business as a preferred life-safety contractor for commercial facilities management portfolios:
+                Joining the TAFM Contractor Network positions your business as a preferred life-safety contractor for commercial facilities management portfolios:
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-xs font-light">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Building2 className="w-4 h-4 text-[#EA580C]" />
+                  <Building2 className="w-4 h-4 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Commercial Frameworks</h3>
                 <p className="text-slate-600 leading-relaxed">
@@ -740,7 +740,7 @@ export default function FireSecurityContractorPage() {
 
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <FileCheck className="w-4 h-4 text-purple-500" />
+                  <FileCheck className="w-4 h-4 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Streamlined Admin</h3>
                 <p className="text-slate-600 leading-relaxed">
@@ -780,7 +780,7 @@ export default function FireSecurityContractorPage() {
           <ContractorConversionBanner
             eyebrow="APPLY TO JOIN"
             title="Put Your Fire &amp; Security Business Forward for Commercial FM Work"
-            description="Join the EntireFM Contractor Network. Complete the online intake, submit your BAFE/NSI credentials and insurance details, and access commercial facilities management opportunities across the UK. £95+VAT annual membership payable upon application submission."
+            description="Join the TAFM Contractor Network. Complete the online intake, submit your BAFE/NSI credentials and insurance details, and access commercial facilities management opportunities across the UK. £95+VAT annual membership payable upon application submission."
             primaryCtaLabel="Join Contractor Network (£95/yr)"
             primaryCtaHref="/contractors/join"
             secondaryCtaLabel="Find Out How FM Work Works"

@@ -10,7 +10,7 @@ import './globals.css';
 /**
  * CANONICAL TYPOGRAPHY — WORK SANS
  * ================================
- * Work Sans is the official canonical typeface across the EntireFM digital
+ * Work Sans is the official canonical typeface across the TAFM digital
  * ecosystem (public website, CAFM, /admin, /clients, /contractor, /engineer).
  *
  * Weight Hierarchy:

@@ -1,7 +1,7 @@
 /**
  * TALK TO QUOTE — QUOTE DRAFT CREATION ENDPOINT
  * =============================================
- * Converts verified Field Intelligence result / session into a real EntireCAFM
+ * Converts verified Field Intelligence result / session into a real TAFM CAFM
  * Quote record with line items, versions, and audit trails.
  */
 

@@ -56,8 +56,8 @@ export function ServiceBuildingMaintenance({ route, content }: TemplateProps) {
       name: 'Commercial Building Envelope & Roof Maintenance',
       description: 'Systematic maintenance of flat roofs, standing seam cladding, gutters, rainwater downpipes, flashings, and structural expansion joints across commercial properties.',
       tag: 'Envelope & Roofing',
-      imageSrc: '/images/editorial/entirefm-headquarters-exterior-2000w.webp',
-      imageAlt: 'EntireFM commercial building maintenance team inspecting headquarters exterior envelope',
+      imageSrc: '/images/tafm/tafm-hero-building.jpg',
+      imageAlt: 'TAFM commercial building maintenance team inspecting headquarters exterior envelope',
       keyPoints: [
         'Quarterly gutter clearance, hopper vacuuming, and downpipe unblocking',
         'Single-ply membrane, felt, and liquid roof coating leak investigations',
@@ -71,8 +71,8 @@ export function ServiceBuildingMaintenance({ route, content }: TemplateProps) {
       name: 'Internal Building Fabric & Multi-Trade PPM',
       description: 'Carpentry, fire door maintenance, suspended ceiling repairs, raised access flooring adjustments, plastering, and commercial redecoration programmes.',
       tag: 'Internal Fabric PPM',
-      imageSrc: '/images/editorial/entirefm-corporate-corridor-2000w.webp',
-      imageAlt: 'EntireFM building maintenance multi-trade technicians in commercial corporate facility',
+      imageSrc: '/images/tafm/tafm-atrium-corridor.jpg',
+      imageAlt: 'TAFM building maintenance multi-trade technicians in commercial corporate facility',
       keyPoints: [
         'Certified fire door inspections (gap tolerances, drop seals, intumescent strips)',
         'Raised access floor void maintenance and floor tile realignment',
@@ -86,7 +86,7 @@ export function ServiceBuildingMaintenance({ route, content }: TemplateProps) {
       description: 'Chartered building surveyors conducting detailed condition assessments, lifecycle dilapidation forecasts, and forward planned maintenance (PPM) schedules.',
       tag: 'Condition Surveys',
       imageSrc: '/images/locations/derby/facilities-management-derby-rooftop-survey-1600w.webp',
-      imageAlt: 'EntireFM senior technical surveyor evaluating building fabric and plant condition',
+      imageAlt: 'TAFM senior technical surveyor evaluating building fabric and plant condition',
       keyPoints: [
         'Detailed RICS-aligned building fabric condition surveys and defect logs',
         'Forward 5-to-10-year capital expenditure (CapEx) replacement forecasting',
@@ -99,13 +99,13 @@ export function ServiceBuildingMaintenance({ route, content }: TemplateProps) {
       name: '24/7 Multi-Trade Reactive Fabric Triage',
       description: 'Emergency multi-trade response resolving water ingress, structural snags, damaged security glazing, broken doors, and ceiling collapse hazards.',
       tag: '24/7 Reactive Desk',
-      imageSrc: '/images/editorial/entirefm-entirefm-premises-vans-2000w.webp',
-      imageAlt: 'EntireFM rapid response multi-trade mobile fleet stationed for emergency callouts',
+      imageSrc: '/images/tafm/tafm-fleet-van.jpg',
+      imageAlt: 'TAFM rapid response multi-trade mobile fleet stationed for emergency callouts',
       keyPoints: [
         '24/7 national helpdesk coordinating directly employed multi-trade mobile vans',
         'Emergency boarding up, temporary weatherproofing, and glass securing',
         'Rapid water ingress containment and dehumidification deployment',
-        'Digital timestamped photographic job sign-off in EntireCAFM',
+        'Digital timestamped photographic job sign-off in TAFM CAFM',
       ],
       href: '/24-7-fm-support',
     },
@@ -145,7 +145,7 @@ export function ServiceBuildingMaintenance({ route, content }: TemplateProps) {
         'Electronic Moisture & Damp Probes',
         'Digital Asset Condition Barcoding',
         '3D Laser Scanning & Drone Photogrammetry',
-        'EntireCAFM 10-Year Forward CapEx Models',
+        'TAFM CAFM 10-Year Forward CapEx Models',
       ],
     },
   ];
@@ -159,7 +159,7 @@ export function ServiceBuildingMaintenance({ route, content }: TemplateProps) {
     {
       number: '02',
       title: 'SFG20 Fabric Maintenance Schedule',
-      description: 'Configuring periodic gutter clearing, fire door gap checks, roof inspections, and scheduled redecoration windows in EntireCAFM.',
+      description: 'Configuring periodic gutter clearing, fire door gap checks, roof inspections, and scheduled redecoration windows in TAFM CAFM.',
     },
     {
       number: '03',
@@ -184,7 +184,7 @@ export function ServiceBuildingMaintenance({ route, content }: TemplateProps) {
     },
     {
       question: 'Can you provide forward 5-year and 10-year capital expenditure (CapEx) forecasts for our building?',
-      answer: 'Yes. Our building condition surveys generate detailed 5-to-10-year forward CapEx forecasts in EntireCAFM, itemising upcoming roof renewals, cladding repairs, and internal refurbishment budgets.',
+      answer: 'Yes. Our building condition surveys generate detailed 5-to-10-year forward CapEx forecasts in TAFM CAFM, itemising upcoming roof renewals, cladding repairs, and internal refurbishment budgets.',
     },
   ];
 
@@ -224,7 +224,7 @@ export function ServiceBuildingMaintenance({ route, content }: TemplateProps) {
           subheading="Building fabric represents the physical envelope and internal infrastructure of your property asset. Neglected fabric maintenance leads to catastrophic water ingress, tenant disputes, and premature capital depreciation."
           paragraphs={[
             'From bi-annual flat roof maintenance and drone thermal envelope surveys to certified fire door inspections and multi-trade reactive triage, our teams protect every square metre of your property.',
-            'All condition reports and defect records are digitized in EntireCAFM, providing managing agents with clear data for service charge reconciliation and forward CapEx planning.',
+            'All condition reports and defect records are digitized in TAFM CAFM, providing managing agents with clear data for service charge reconciliation and forward CapEx planning.',
           ]}
           bullets={[
             '100% directly employed multi-trade workforce (carpenters, roofers, decorators)',
@@ -232,8 +232,8 @@ export function ServiceBuildingMaintenance({ route, content }: TemplateProps) {
             'BS 8214 certified fire door inspections and gap tolerance audits',
             '24/7 rapid emergency boarding, glazing, and water ingress containment',
           ]}
-          imageSrc="/images/editorial/entirefm-headquarters-exterior-2000w.webp"
-          imageAlt="EntireFM building maintenance team inspecting commercial headquarters"
+          imageSrc="/images/tafm/tafm-hero-building.jpg"
+          imageAlt="TAFM building maintenance team inspecting commercial headquarters"
           imageCaption="Commercial Building Fabric & Envelope Maintenance"
           sideBadge={{ figure: 'SFG20 & RICS', label: 'Fabric Standards' }}
         />
@@ -288,10 +288,10 @@ export function ServiceBuildingMaintenance({ route, content }: TemplateProps) {
           subtitle="Delivering tailored building fabric care for Grade-A corporate offices, retail parks, industrial warehouses, and residential high-rises."
         />
 
-        {/* 10. ENTIRECAFM DIGITAL PORTAL SHOWCASE */}
+        {/* 10. TAFM CAFM DIGITAL PORTAL SHOWCASE */}
         <TechnologyCafmSection
           eyebrow="DIGITAL FABRIC GOVERNANCE"
-          title="Real-Time Building Condition & CapEx in EntireCAFM"
+          title="Real-Time Building Condition & CapEx in TAFM CAFM"
           subtitle="Eliminate disparate paper reports. Track roof surveys, fire door compliance logs, and forward 10-year capital budgets directly from your portal."
         />
 

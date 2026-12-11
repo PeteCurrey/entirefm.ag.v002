@@ -13,9 +13,9 @@ import { CONTRACTOR_LOCATIONS } from "@/lib/data/contractor-locations";
 import { generateRouteMetadata } from "@/lib/metadata/generate-metadata";
 
 export const metadata: Metadata = generateRouteMetadata("/contractors/locations/manchester", {
-  title: "Contractors in Manchester | Commercial FM Contractor Network | EntireFM",
+  title: "Contractors in Manchester | Commercial FM Contractor Network | TAFM",
   description:
-    "Join the EntireFM Contractor Network in Manchester. Manage compliance, commercial RAMS, work orders, and local facilities management opportunities.",
+    "Join the TAFM Contractor Network in Manchester. Manage compliance, commercial RAMS, work orders, and local facilities management opportunities.",
 });
 
 export default function CityContractorPage() {

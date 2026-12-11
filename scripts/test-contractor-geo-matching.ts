@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CONTRACTOR MATCHING & GEOLOCATION TEST SUITE
+ * TAFM CONTRACTOR MATCHING & GEOLOCATION TEST SUITE
  * =====================================================
  * Validates deterministic trade matching, real Haversine geolocation,
  * multi-depot nearest distance resolution, and strict fail-closed eligibility gates.
@@ -39,7 +39,7 @@ function assert(condition: boolean, testName: string, detail?: string) {
 
 async function runAllTests() {
   console.log('\n═══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM CONTRACTOR GEO-MATCHING & FAIL-CLOSED TEST SUITE');
+  console.log('  TAFM CONTRACTOR GEO-MATCHING & FAIL-CLOSED TEST SUITE');
   console.log('═══════════════════════════════════════════════════════════════\n');
 
   // ─────────────────────────────────────────────────────────────

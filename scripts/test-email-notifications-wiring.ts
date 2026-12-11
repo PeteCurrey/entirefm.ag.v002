@@ -1,5 +1,5 @@
 /**
- * ENTIREFM TRANSACTIONAL EMAIL NOTIFICATION INTEGRATION TEST SUITE
+ * TAFM TRANSACTIONAL EMAIL NOTIFICATION INTEGRATION TEST SUITE
  * ==================================================================
  * Tests the email notification fixes across dispatch, quotes, and chasing:
  *
@@ -53,7 +53,7 @@ function assert(condition: boolean, label: string, detail?: string): void {
 
 async function runAllTests() {
   console.log('═══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM TRANSACTIONAL EMAIL NOTIFICATION TEST SUITE');
+  console.log('  TAFM TRANSACTIONAL EMAIL NOTIFICATION TEST SUITE');
   console.log('═══════════════════════════════════════════════════════════════\n');
 
   // Query baseline reference entities from live database
@@ -302,7 +302,7 @@ async function runAllTests() {
 
     const session: UserSession = {
       orgId: '00000000-0000-0000-0000-000000000001',
-      orgName: 'EntireFM Test Ops',
+      orgName: 'TAFM Test Ops',
       orgType: 'ENTIREFM',
       roles: ['ADMIN'],
       scopes: [],
@@ -362,7 +362,7 @@ async function runAllTests() {
 
     const session: UserSession = {
       orgId: '00000000-0000-0000-0000-000000000001',
-      orgName: 'EntireFM Test Ops',
+      orgName: 'TAFM Test Ops',
       orgType: 'ENTIREFM',
       roles: ['ADMIN'],
       scopes: [],

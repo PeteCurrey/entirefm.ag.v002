@@ -1,9 +1,9 @@
 /**
- * ENTIREFM XERO PAYMENT RECONCILIATION SERVICE
+ * TAFM XERO PAYMENT RECONCILIATION SERVICE
  * =============================================
- * Pulls verified payment state from Xero and reconciles it back to EntireCAFM invoices.
+ * Pulls verified payment state from Xero and reconciles it back to TAFM CAFM invoices.
  *
- * Critical rule: Payment status in EntireCAFM is DERIVED from verified Xero data only.
+ * Critical rule: Payment status in TAFM CAFM is DERIVED from verified Xero data only.
  * The frontend cannot arbitrarily mark an invoice as paid — only confirmed Xero data propagates.
  */
 
@@ -27,7 +27,7 @@ export interface PaymentReconciliationResult {
 }
 
 /**
- * Reconciles payment state for a single EntireCAFM invoice against verified Xero data.
+ * Reconciles payment state for a single TAFM CAFM invoice against verified Xero data.
  */
 export async function reconcileInvoicePayment(params: {
   invoiceId: string;

@@ -1,12 +1,12 @@
-# EntireFM Newsletter & Audience Growth System Documentation
+# TAFM Newsletter & Audience Growth System Documentation
 
 ## 1. System Architecture
 
-The **The FM Briefing** audience and distribution engine provides a fully integrated, database-backed newsletter system inside EntireFM Admin:
+The **The FM Briefing** audience and distribution engine provides a fully integrated, database-backed newsletter system inside TAFM Admin:
 
 ```
                       ┌────────────────────────────────────────┐
-                      │     Published EntireFM Content         │
+                      │     Published TAFM Content         │
                       │  (Articles, AI Guides, Tools, Glossaries)│
                       └───────────────────┬────────────────────┘
                                           │

@@ -710,7 +710,7 @@ export function TemplateComplianceChecker({ route, content }: TemplateProps) {
               </div>
 
               {/* Bottom Generate Actions */}
-              <div className="sticky bottom-4 z-20 bg-[#0B1220] border border-slate-800 rounded-sm p-4 sm:p-5 text-white shadow-2xl flex flex-wrap items-center justify-between gap-4">
+              <div className="sticky bottom-4 z-20 bg-[#0B132B] border border-slate-800 rounded-sm p-4 sm:p-5 text-white shadow-2xl flex flex-wrap items-center justify-between gap-4">
                 <div>
                   <div className="text-sm font-normal">
                     {answeredCount === totalQuestions ? 'All Questions Complete' : `${answeredCount}/${totalQuestions} Answered`}
@@ -893,7 +893,7 @@ export function TemplateComplianceChecker({ route, content }: TemplateProps) {
               <ToolConversionCTA
                 toolName="FM Compliance Checker"
                 heading="Need an on-site statutory compliance audit &amp; remedial rectification?"
-                subheading="EntireFM provides full statutory compliance audits, logbook consolidation, and remedial engineering works to identify documentation gaps and verify duty-holder compliance."
+                subheading="TAFM provides full statutory compliance audits, logbook consolidation, and remedial engineering works to identify documentation gaps and verify duty-holder compliance."
                 primaryActionLabel="Request Statutory Compliance Review"
                 primaryActionHref="/contact-us#enquiry"
               />

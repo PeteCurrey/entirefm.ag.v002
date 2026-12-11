@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { getCurrentSession } from '@/server/identity';
 import { recordJourneyStarted } from '@/server/field';
+import { requireEngineerApi, resolveFieldOperativeId } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -8,10 +8,9 @@ export async function POST(
   request: NextRequest,
   context: { params: Promise<{ id: string }> }
 ) {
-  const session = await getCurrentSession();
-  if (!session) {
-    return NextResponse.json({ error: 'Authentication required' }, { status: 401 });
-  }
+  const guard = await requireEngineerApi();
+  if (!guard.ok) return guard.response;
+  const session = guard.session;
 
   const { id } = await context.params;
   const result = await recordJourneyStarted(id, session.personId, session);

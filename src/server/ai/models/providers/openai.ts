@@ -1,5 +1,5 @@
 /**
- * ENTIREFM OPENAI PROVIDER INTEGRATION
+ * TAFM OPENAI PROVIDER INTEGRATION
  * ====================================
  * Connects to OpenAI API using native fetch.
  * Reads OPENAI_API_KEY from server environment.

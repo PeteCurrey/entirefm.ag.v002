@@ -162,7 +162,7 @@ const AI_TECHNOLOGIES_SPECTRUM = [
     category: 'Spatial & Telemetry',
     description: 'Real-time 3D spatial models unifying static BIM geometry with live IoT sensor telemetry and historical maintenance work orders.',
     application: 'Complex hospital campuses, mission-critical datacentres, and multi-tenant headquarters.',
-    accent: 'border-purple-500/40 bg-brand-carbon text-purple-300',
+    accent: 'border-brand-electric/40 bg-brand-carbon text-brand-electric-bright',
   },
 ];
 
@@ -172,15 +172,15 @@ const SUPPORTING_GUIDES = [
     href: '/resources/ai-in-facilities-management/predictive-maintenance',
     category: 'Condition Monitoring',
     description: 'Condition-based monitoring, IoT vibration sensors, BMS telemetry, and PPM optimization across commercial chillers and pumps.',
-    imageSrc: '/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp',
+    imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     readingTime: '9 min read',
   },
   {
     title: 'AI and Next-Gen CAFM Software',
     href: '/resources/ai-in-facilities-management/ai-cafm',
     category: 'Software & Data',
-    description: 'Vector asset search, automated scheduling, predictive SLA risk scoring, and EntireCAFM technology.',
-    imageSrc: '/images/editorial/entirefm-client-review-2000w.webp',
+    description: 'Vector asset search, automated scheduling, predictive SLA risk scoring, and TAFM CAFM technology.',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
     readingTime: '10 min read',
   },
   {
@@ -188,7 +188,7 @@ const SUPPORTING_GUIDES = [
     href: '/resources/ai-in-facilities-management/ai-helpdesk-work-orders',
     category: 'Helpdesk & Triage',
     description: 'Natural language ticket triage, spatial asset mapping, automated dispatch and human safety safeguards.',
-    imageSrc: '/images/editorial/entirefm-engineers-office-testing-1200w.webp',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
     readingTime: '8 min read',
   },
   {
@@ -196,7 +196,7 @@ const SUPPORTING_GUIDES = [
     href: '/resources/ai-in-facilities-management/energy-optimisation',
     category: 'Energy & Sustainability',
     description: 'Dynamic BMS setpoint tuning, weather degree-day forecasting, and occupancy-driven deadband widening.',
-    imageSrc: '/images/editorial/entirefm-hvac-plant-deck-1200w.webp',
+    imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     readingTime: '11 min read',
   },
   {
@@ -204,7 +204,7 @@ const SUPPORTING_GUIDES = [
     href: '/resources/ai-in-facilities-management/digital-twins',
     category: 'Spatial Technology',
     description: 'Spatial hierarchy, real-time telemetry binding, and BIM integration across complex commercial property portfolios.',
-    imageSrc: '/images/editorial/entirefm-switchroom-survey-2000w.webp',
+    imageSrc: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     readingTime: '12 min read',
   },
   {
@@ -212,7 +212,7 @@ const SUPPORTING_GUIDES = [
     href: '/resources/ai-in-facilities-management/computer-vision',
     category: 'Visual Inspection',
     description: 'Radiometric infrared thermography, drone facade surveys, and automated electrical switchgear defect tagging.',
-    imageSrc: '/images/editorial/entirefm-hvac-thermal-survey-1200w.webp',
+    imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
     readingTime: '9 min read',
   },
   {
@@ -220,7 +220,7 @@ const SUPPORTING_GUIDES = [
     href: '/resources/ai-in-facilities-management/ai-compliance',
     category: 'Compliance & Safety',
     description: 'Automated certificate OCR ingestion, EICR C1/C2 defect extraction, and contemporaneous digital statutory logbooks.',
-    imageSrc: '/images/editorial/entirefm-distribution-board-testing-1200w.webp',
+    imageSrc: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
     readingTime: '10 min read',
   },
   {
@@ -228,7 +228,7 @@ const SUPPORTING_GUIDES = [
     href: '/resources/ai-in-facilities-management/fm-data-readiness',
     category: 'Data Infrastructure',
     description: 'Asset register standardization, spatial hierarchy taxonomy, and the 5-step AI readiness pathway.',
-    imageSrc: '/images/editorial/entirefm-corporate-corridor-1200w.webp',
+    imageSrc: '/images/tafm/tafm-atrium-corridor.jpg',
     readingTime: '8 min read',
   },
   {
@@ -236,7 +236,7 @@ const SUPPORTING_GUIDES = [
     href: '/resources/ai-in-facilities-management/ai-governance',
     category: 'Cybersecurity & OT',
     description: 'Operational risk assessment, building automation firewalling, and human-in-the-loop controls.',
-    imageSrc: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
+    imageSrc: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
     readingTime: '11 min read',
   },
   {
@@ -244,7 +244,7 @@ const SUPPORTING_GUIDES = [
     href: '/resources/ai-in-facilities-management/ai-agents',
     category: 'Automation',
     description: 'Multi-step autonomous agents for contractor accreditation chasing, invoice reconciliation, and schedule leveling.',
-    imageSrc: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
+    imageSrc: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     readingTime: '10 min read',
   },
 ];
@@ -272,7 +272,7 @@ export function TemplateAiPillar({ route, content }: TemplateAiPillarProps) {
   ];
 
   return (
-    <div className="bg-[#060A14] text-white min-h-screen flex flex-col font-sans selection:bg-brand-electric selection:text-white">
+    <div className="bg-[#050A16] text-white min-h-screen flex flex-col font-sans selection:bg-brand-electric selection:text-white">
       <Header />
 
       <main id="main" className="flex-grow">
@@ -287,7 +287,7 @@ export function TemplateAiPillar({ route, content }: TemplateAiPillarProps) {
           technicalTier="Level 3 · Strategic Intelligence"
           audience="Estates Directors, Commercial Landlords &amp; Operations Teams"
           standard="UK Statutory &amp; SFG20 Standards"
-          imageSrc="/images/editorial/entirefm-client-review-2000w.webp"
+          imageSrc="/images/tafm/tafm-ppm-asset-survey.jpg"
         />
 
         <TrustBar />
@@ -369,9 +369,9 @@ export function TemplateAiPillar({ route, content }: TemplateAiPillarProps) {
               {/* SECTION 03: PLANT TELEMETRY OVERLAY */}
               <section id="telemetry" className="scroll-mt-32">
                 <AnnotatedTechnicalImage
-                  imageSrc="/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp"
-                  imageAlt="EntireFM engineers inspecting commercial rooftop chiller and condenser plant with live telemetry overlay"
-                  caption="Primary Commercial Chiller Plant (450kW) — Vibration velocity and thermodynamic delta-T telemetry nodes attached to EntireCAFM event bus."
+                  imageSrc="/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
+                  imageAlt="TAFM engineers inspecting commercial rooftop chiller and condenser plant with live telemetry overlay"
+                  caption="Primary Commercial Chiller Plant (450kW) — Vibration velocity and thermodynamic delta-T telemetry nodes attached to TAFM CAFM event bus."
                 />
               </section>
 
@@ -562,7 +562,7 @@ export function TemplateAiPillar({ route, content }: TemplateAiPillarProps) {
 
         <ProposalSection
           headline="Discuss an AI-Enabled Maintenance Contract for Your Estate"
-          subheadline="Speak directly with our technical operations team about deploying EntireCAFM, condition monitoring, and planned preventative maintenance across your commercial property portfolio."
+          subheadline="Speak directly with our technical operations team about deploying TAFM CAFM, condition monitoring, and planned preventative maintenance across your commercial property portfolio."
         />
         <NewsletterSignupSection />
       </main>

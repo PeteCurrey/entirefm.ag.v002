@@ -6,7 +6,7 @@
 
 ---
 
-# EntireFM Final Location Architecture
+# TAFM Final Location Architecture
 
 > **Document:** `/docs/seo-rebuild/FINAL-LOCATION-ARCHITECTURE.md`  
 > **Phase:** 02C — Geographic Strategy & Multi-Page Market Ownership  
@@ -65,7 +65,7 @@ LONDON MARKET ARCHITECTURE
   1. Greater London Estate Management Capabilities (Zone 1 to M25 coverage).
   2. Integrated Service Delivery Matrix (Hard FM + Soft Services + Statutory Compliance).
   3. London Access, Permitting & Emission Zone Compliance (ULEZ compliant fleet, out-of-hours delivery protocols).
-  4. Interactive CAFM Dashboard showcase (`EntireCAFM` live asset tracking).
+  4. Interactive CAFM Dashboard showcase (`TAFM CAFM` live asset tracking).
   5. Verified Client Proof & Accreditations (SafeContractor, BESA, Gas Safe, ISO 9001).
 * **Conversion Mechanism:** Direct "Request London FM Proposal" + "Book London Site Audit" modal.
 * **Schema:** `ProfessionalService` & `LocalBusiness` with `areaServed: "Greater London"`.
@@ -145,7 +145,7 @@ BIRMINGHAM MARKET ARCHITECTURE
 
 ## 5. Lincoln — Tier 1 Major Historic Stronghold (6 Approved Landing Pages)
 
-Lincoln was EntireFM's original operational heartland with extensive indexed page history across multiple commercial sectors. We restore this complete ecosystem.
+Lincoln was TAFM's original operational heartland with extensive indexed page history across multiple commercial sectors. We restore this complete ecosystem.
 
 ```
 LINCOLN MARKET ECOSYSTEM

@@ -30,15 +30,15 @@ const ALL_OTHER_GUIDES = [
     href: '/resources/ai-in-facilities-management/predictive-maintenance',
     category: 'Condition Monitoring',
     description: 'Condition-based monitoring, IoT vibration sensors, BMS telemetry, and PPM optimization across commercial chillers and pumps.',
-    imageSrc: '/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp',
+    imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
   },
   {
     pathKey: 'ai-cafm',
     title: 'AI and Next-Gen CAFM Software',
     href: '/resources/ai-in-facilities-management/ai-cafm',
     category: 'Software & Data',
-    description: 'Vector asset search, automated scheduling, predictive SLA risk scoring, and EntireCAFM technology.',
-    imageSrc: '/images/editorial/entirefm-client-review-2000w.webp',
+    description: 'Vector asset search, automated scheduling, predictive SLA risk scoring, and TAFM CAFM technology.',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
   },
   {
     pathKey: 'ai-helpdesk-work-orders',
@@ -46,7 +46,7 @@ const ALL_OTHER_GUIDES = [
     href: '/resources/ai-in-facilities-management/ai-helpdesk-work-orders',
     category: 'Helpdesk & Triage',
     description: 'Natural language ticket triage, spatial asset mapping, automated dispatch and human safety safeguards.',
-    imageSrc: '/images/editorial/entirefm-engineers-office-testing-1200w.webp',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
   },
   {
     pathKey: 'energy-optimisation',
@@ -54,7 +54,7 @@ const ALL_OTHER_GUIDES = [
     href: '/resources/ai-in-facilities-management/energy-optimisation',
     category: 'Energy & Sustainability',
     description: 'Dynamic BMS setpoint tuning, weather degree-day forecasting, and occupancy-driven deadband widening.',
-    imageSrc: '/images/editorial/entirefm-hvac-plant-deck-1200w.webp',
+    imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
   },
   {
     pathKey: 'digital-twins',
@@ -62,7 +62,7 @@ const ALL_OTHER_GUIDES = [
     href: '/resources/ai-in-facilities-management/digital-twins',
     category: 'Spatial Technology',
     description: 'Spatial hierarchy, real-time telemetry binding, and BIM integration across commercial estates.',
-    imageSrc: '/images/editorial/entirefm-switchroom-survey-2000w.webp',
+    imageSrc: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
   },
   {
     pathKey: 'computer-vision',
@@ -70,7 +70,7 @@ const ALL_OTHER_GUIDES = [
     href: '/resources/ai-in-facilities-management/computer-vision',
     category: 'Visual Inspection',
     description: 'Radiometric infrared thermography, drone facade surveys, and automated electrical switchgear defect tagging.',
-    imageSrc: '/images/editorial/entirefm-hvac-thermal-survey-1200w.webp',
+    imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
   },
   {
     pathKey: 'ai-compliance',
@@ -78,7 +78,7 @@ const ALL_OTHER_GUIDES = [
     href: '/resources/ai-in-facilities-management/ai-compliance',
     category: 'Compliance & Safety',
     description: 'Automated certificate OCR ingestion, EICR C1/C2 defect extraction, and contemporaneous digital statutory logbooks.',
-    imageSrc: '/images/editorial/entirefm-distribution-board-testing-1200w.webp',
+    imageSrc: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
   },
   {
     pathKey: 'fm-data-readiness',
@@ -86,7 +86,7 @@ const ALL_OTHER_GUIDES = [
     href: '/resources/ai-in-facilities-management/fm-data-readiness',
     category: 'Data Infrastructure',
     description: 'Asset register standardization, spatial hierarchy taxonomy, and the 5-step AI readiness pathway.',
-    imageSrc: '/images/editorial/entirefm-corporate-corridor-1200w.webp',
+    imageSrc: '/images/tafm/tafm-atrium-corridor.jpg',
   },
   {
     pathKey: 'ai-governance',
@@ -94,7 +94,7 @@ const ALL_OTHER_GUIDES = [
     href: '/resources/ai-in-facilities-management/ai-governance',
     category: 'Risk & Cybersecurity',
     description: 'Air-gapping life-safety building plant, cryptographic audit logging, and human-in-the-loop permission matrices.',
-    imageSrc: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
+    imageSrc: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
   },
   {
     pathKey: 'ai-agents',
@@ -102,7 +102,7 @@ const ALL_OTHER_GUIDES = [
     href: '/resources/ai-in-facilities-management/ai-agents',
     category: 'Automation',
     description: 'Multi-step autonomous agents for contractor accreditation chasing, invoice reconciliation, and schedule leveling.',
-    imageSrc: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
+    imageSrc: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
   },
 ];
 
@@ -132,7 +132,7 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
   const isAgents = currentSlug === 'ai-agents';
 
   return (
-    <div className="bg-[#060A14] text-white min-h-screen flex flex-col font-sans selection:bg-brand-electric selection:text-white">
+    <div className="bg-[#050A16] text-white min-h-screen flex flex-col font-sans selection:bg-brand-electric selection:text-white">
       <Header />
 
       <main id="main" className="flex-grow">
@@ -149,10 +149,10 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
           standard="UK Statutory &amp; SFG20 Standards"
           imageSrc={
             isPredictive
-              ? '/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp'
+              ? '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg'
               : isDigitalTwins
-              ? '/images/editorial/entirefm-switchroom-survey-2000w.webp'
-              : '/images/editorial/entirefm-client-review-2000w.webp'
+              ? '/images/tafm/tafm-electrical-engineer-switchboard.jpg'
+              : '/images/tafm/tafm-ppm-asset-survey.jpg'
           }
         />
 
@@ -196,8 +196,8 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
 
                 <EditorialImageBreak
                   layout="split-60-40"
-                  imageSrc="/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp"
-                  imageAlt="EntireFM HVAC engineers inspecting commercial rooftop condenser and chiller plant"
+                  imageSrc="/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
+                  imageAlt="TAFM HVAC engineers inspecting commercial rooftop condenser and chiller plant"
                   eyebrow="Plant Criticality Framework"
                   title="Where Predictive Maintenance Makes Financial Sense"
                   description="Deploying IoT vibration sensors across low-cost run-to-failure assets (e.g. standard extraction fans) wastes capital. Condition-based monitoring should be strictly focused on primary chillers, main boiler circulation pumps, and high-occupancy AHUs where unforecasted downtime paralyzes operations."
@@ -221,7 +221,7 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
                   <div className="flex items-center justify-between border-b border-brand-edge-dark pb-4">
                     <div className="flex items-center gap-2 text-brand-pink text-xs uppercase tracking-wider font-medium">
                       <Search className="w-4 h-4" />
-                      <span>EntireCAFM Natural Language Vector Search Engine</span>
+                      <span>TAFM CAFM Natural Language Vector Search Engine</span>
                     </div>
                     <span className="text-[10px] uppercase font-medium px-2.5 py-1 rounded-sm bg-brand-pink/10 text-brand-pink border border-brand-pink/30">
                       Live NLP Query
@@ -254,11 +254,11 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
 
                 <EditorialImageBreak
                   layout="split-40-60"
-                  imageSrc="/images/editorial/entirefm-client-review-2000w.webp"
-                  imageAlt="EntireFM operations manager reviewing EntireCAFM live KPI dashboards with commercial property client"
+                  imageSrc="/images/tafm/tafm-ppm-asset-survey.jpg"
+                  imageAlt="TAFM operations manager reviewing TAFM CAFM live KPI dashboards with commercial property client"
                   eyebrow="Commercial Transparency"
                   title="Transforming CAFM from Database to Copilot"
-                  description="Legacy CAFM systems acted as passive data graveyards requiring hours of manual spreadsheet exports. EntireCAFM unifies live job dispatch, SLA countdowns, and automated compliance into an active operational intelligence hub."
+                  description="Legacy CAFM systems acted as passive data graveyards requiring hours of manual spreadsheet exports. TAFM CAFM unifies live job dispatch, SLA countdowns, and automated compliance into an active operational intelligence hub."
                   technicalCaption="Client Operations Review — Real-time CAFM performance dashboard."
                 />
               </div>
@@ -287,8 +287,8 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
 
                 <EditorialImageBreak
                   layout="split-60-40"
-                  imageSrc="/images/editorial/entirefm-engineers-office-testing-1200w.webp"
-                  imageAlt="EntireFM certified mobile engineers equipped with digital CAFM tablets in commercial office"
+                  imageSrc="/images/tafm/tafm-ppm-asset-survey.jpg"
+                  imageAlt="TAFM certified mobile engineers equipped with digital CAFM tablets in commercial office"
                   eyebrow="Field Mobile Execution"
                   title="Direct Tablet Dispatch to Mobile Fleet"
                   description="Once scoped and approved, work orders route instantly to mobile technicians within the regional cluster. Technicians receive plant asset histories, building access codes, and digital sign-off protocols directly on their mobile devices."
@@ -308,8 +308,8 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
 
                 <EditorialImageBreak
                   layout="split-60-40"
-                  imageSrc="/images/editorial/entirefm-hvac-plant-deck-1200w.webp"
-                  imageAlt="Two EntireFM HVAC engineers walking a commercial rooftop plant deck between air handling units"
+                  imageSrc="/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
+                  imageAlt="Two TAFM HVAC engineers walking a commercial rooftop plant deck between air handling units"
                   eyebrow="HVAC Mechanical Realities"
                   title="Eliminating Simultaneous Heating and Cooling"
                   description="One of the largest sources of energy waste in commercial buildings occurs when BMS controllers inadvertently call for perimeter heating while central AHUs are delivering maximum chilled cooling. AI pattern recognition detects and resolves valve conflicts automatically."
@@ -347,11 +347,11 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
 
                 <EditorialImageBreak
                   layout="split-60-40"
-                  imageSrc="/images/editorial/entirefm-switchroom-survey-2000w.webp"
-                  imageAlt="Two EntireFM engineers surveying plantroom switchgear and asset hierarchy tags"
+                  imageSrc="/images/tafm/tafm-electrical-engineer-switchboard.jpg"
+                  imageAlt="Two TAFM engineers surveying plantroom switchgear and asset hierarchy tags"
                   eyebrow="Asset Ground Truth"
                   title="Why Spatial Accuracy Precedes Digital Twins"
-                  description="A digital twin is only as useful as the underlying physical asset register. EntireFM conducts comprehensive on-site building surveys to barcode, tag, and spatially verify every primary and secondary asset before attaching live telemetry feeds."
+                  description="A digital twin is only as useful as the underlying physical asset register. TAFM conducts comprehensive on-site building surveys to barcode, tag, and spatially verify every primary and secondary asset before attaching live telemetry feeds."
                   technicalCaption="Plantroom Asset Tagging — Grounding digital twins in verified engineering reality."
                 />
               </div>
@@ -362,8 +362,8 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
               <div className="space-y-12">
                 <EditorialImageBreak
                   layout="split-60-40"
-                  imageSrc="/images/editorial/entirefm-hvac-thermal-survey-1200w.webp"
-                  imageAlt="EntireFM technician carrying out infrared thermography scan on commercial electrical switchgear and ductwork"
+                  imageSrc="/images/tafm/tafm-plant-engineering.jpg"
+                  imageAlt="TAFM technician carrying out infrared thermography scan on commercial electrical switchgear and ductwork"
                   eyebrow="Radiometric Inspection"
                   title="Automated Defect Tagging via Computer Vision"
                   description="Infrared thermography scans of high-voltage distribution boards and ductwork expose thermal hotspots caused by loose electrical terminations or failing bearings. Convolutional neural networks automate anomaly detection across thousands of survey images."
@@ -394,8 +394,8 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
 
                 <EditorialImageBreak
                   layout="split-60-40"
-                  imageSrc="/images/editorial/entirefm-distribution-board-testing-1200w.webp"
-                  imageAlt="EntireFM certified electrical engineer conducting fixed wire testing on commercial distribution board"
+                  imageSrc="/images/tafm/tafm-three-phase-eicr-testing.jpg"
+                  imageAlt="TAFM certified electrical engineer conducting fixed wire testing on commercial distribution board"
                   eyebrow="100% Audit Readiness"
                   title="Eliminating Missed Statutory Deadlines"
                   description="Under the Building Safety Act 2022 and Health and Safety at Work Act 1974, commercial duty holders must demonstrate continuous compliance records. Automated document intelligence ensures expirations trigger proactive scheduling 60 days in advance."
@@ -431,11 +431,11 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
 
                 <EditorialImageBreak
                   layout="split-60-40"
-                  imageSrc="/images/editorial/entirefm-corporate-corridor-1200w.webp"
+                  imageSrc="/images/tafm/tafm-atrium-corridor.jpg"
                   imageAlt="Modern commercial corporate corridor with clear asset directory signage"
                   eyebrow="Data Foundations"
                   title="The 5-Step Asset Data Cleansing Protocol"
-                  description="Before deploying predictive algorithms or automated dispatch, EntireFM executes an asset survey to audit physical plant, apply QR asset labels, and verify serial nameplates against single line diagrams."
+                  description="Before deploying predictive algorithms or automated dispatch, TAFM executes an asset survey to audit physical plant, apply QR asset labels, and verify serial nameplates against single line diagrams."
                   technicalCaption="Asset Directory & Spatial Tagging — Foundations for automated CAFM workflows."
                 />
               </div>
@@ -452,8 +452,8 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
 
                 <EditorialImageBreak
                   layout="split-60-40"
-                  imageSrc="/images/editorial/entirefm-switchgear-inspection-2000w.webp"
-                  imageAlt="Two EntireFM certified engineers inspecting high-voltage switchgear plant room"
+                  imageSrc="/images/tafm/tafm-commercial-switchgear-compliance.jpg"
+                  imageAlt="Two TAFM certified engineers inspecting high-voltage switchgear plant room"
                   eyebrow="Operational Safety"
                   title="Air-Gapping Life-Safety Infrastructure"
                   description="Primary fire detection, gas safety shut-off solenoids, emergency lighting circuits, and high-voltage switchgear must never be exposed to direct autonomous cloud control. Human certified engineers retain absolute physical gatekeeper authority."
@@ -479,8 +479,8 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
 
                 <EditorialImageBreak
                   layout="split-60-40"
-                  imageSrc="/images/editorial/entirefm-external-distribution-dusk-2000w.webp"
-                  imageAlt="EntireFM branded service van arriving on commercial site at dusk"
+                  imageSrc="/images/tafm/tafm-electrical-engineer-switchboard.jpg"
+                  imageAlt="TAFM branded service van arriving on commercial site at dusk"
                   eyebrow="Supply Chain Coordination"
                   title="Automating Administrative Drag in Contractor Management"
                   description="Autonomous agents excel at repetitive, rules-based coordination: verifying supplier certifications, checking rate cards against purchase orders, and alerting contract managers to emerging supply chain bottlenecks."
@@ -520,7 +520,7 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
             <RelatedResourceGrid
               eyebrow="Supporting Research"
               title="Related Engineering &amp; Technology Guides"
-              intro="Continue exploring EntireFM's technical research and facilities management operational frameworks."
+              intro="Continue exploring TAFM's technical research and facilities management operational frameworks."
               resources={relatedGuides}
             />
           </div>
@@ -529,7 +529,7 @@ export function TemplateAiGuide({ route, content }: TemplateAiGuideProps) {
         {/* CONVERSION PROPOSAL SECTION */}
         <ProposalSection
           headline="Discuss Technical Facilities Management for Your Property Portfolio"
-          subheadline="Speak with our engineering and operations team about deploying structured planned maintenance, EntireCAFM software, and statutory compliance management across your buildings."
+          subheadline="Speak with our engineering and operations team about deploying structured planned maintenance, TAFM CAFM software, and statutory compliance management across your buildings."
         />
         <NewsletterSignupSection />
       </main>

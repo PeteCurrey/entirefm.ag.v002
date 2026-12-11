@@ -9,7 +9,7 @@ import { SUPPLIER_MEMBERSHIP } from '@/config/supplier-membership';
 /**
  * POST /api/supplier/application/payment/create-checkout
  *
- * Creates a Stripe Checkout Session for the EntireFM Supplier Membership (£95 + VAT / year).
+ * Creates a Stripe Checkout Session for the TAFM Supplier Membership (£95 + VAT / year).
  *
  * COMMERCIAL MODEL: One membership. One price. No tiers. Pricing is resolved
  * server-side only from the canonical config — never from client-supplied amounts.

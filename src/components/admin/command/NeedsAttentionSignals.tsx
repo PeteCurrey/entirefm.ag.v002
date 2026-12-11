@@ -15,9 +15,9 @@ export function NeedsAttentionSignals({ signals }: Props) {
 
   if (signals.length === 0) {
     return (
-      <div className="rounded-[8px] border border-dashed border-[#E8E8E5] bg-[#FFFFFF] p-6 text-center">
+      <div className="rounded-[8px] border border-dashed border-[#E4E7ED] bg-[#FFFFFF] p-6 text-center">
         <div className="text-[11px] font-normal text-[#15803D] uppercase">● All clear</div>
-        <div className="text-[12px] text-[#6D6D68] mt-1">No critical operational exceptions currently detected across the estate.</div>
+        <div className="text-[12px] text-[#566378] mt-1">No critical operational exceptions currently detected across the estate.</div>
       </div>
     );
   }
@@ -35,8 +35,8 @@ export function NeedsAttentionSignals({ signals }: Props) {
               onClick={() => setFilter(f)}
               className={`px-2 py-0.5 rounded-[4px] border font-normal text-[10px] transition-colors ${
                 filter === f
-                  ? 'bg-[#FFFFFF] border-[#E8E8E5] text-[#111111] font-medium shadow-xs'
-                  : 'border-transparent text-[#6D6D68] hover:bg-[#FAFAF8] hover:text-[#111111]'
+                  ? 'bg-[#FFFFFF] border-[#E4E7ED] text-[#0b132b] font-medium shadow-xs'
+                  : 'border-transparent text-[#566378] hover:bg-[#FBFBFA] hover:text-[#0b132b]'
               }`}
             >
               {f}
@@ -49,13 +49,13 @@ export function NeedsAttentionSignals({ signals }: Props) {
         </span>
       </div>
 
-      <div className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] divide-y divide-[#E8E8E5] shadow-xs max-h-[420px] overflow-y-auto">
+      <div className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] divide-y divide-[#E4E7ED] shadow-xs max-h-[420px] overflow-y-auto">
         {filtered.slice(0, 10).map((sig, i) => {
           const statusType = sig.severity === 'CRITICAL' ? 'critical' : sig.severity === 'WARNING' ? 'warning' : 'neutral';
           const indexRank = String(i + 1).padStart(2, '0');
 
           return (
-            <div key={sig.id || i} className="p-3.5 hover:bg-[#FAFAF8] transition-colors flex items-start gap-3">
+            <div key={sig.id || i} className="p-3.5 hover:bg-[#FBFBFA] transition-colors flex items-start gap-3">
               <span className="font-normal text-[11.5px] text-[#9A9A95] pt-0.5 shrink-0">
                 {indexRank}
               </span>
@@ -63,7 +63,7 @@ export function NeedsAttentionSignals({ signals }: Props) {
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-1.5">
                     <StatusDot status={statusType} />
-                    <span className="text-[10px] font-medium uppercase tracking-wider text-[#6D6D68]">
+                    <span className="text-[10px] font-medium uppercase tracking-wider text-[#566378]">
                       {sig.domain}
                     </span>
                   </div>
@@ -72,23 +72,23 @@ export function NeedsAttentionSignals({ signals }: Props) {
                       ? 'bg-[#FEF2F2] text-[#B91C1C] border-[#FECACA]'
                       : sig.severity === 'WARNING'
                       ? 'bg-[#FFFBEB] text-[#B45309] border-[#FDE68A]'
-                      : 'bg-[#FAFAF8] text-[#6D6D68] border-[#E8E8E5]'
+                      : 'bg-[#FBFBFA] text-[#566378] border-[#E4E7ED]'
                   }`}>
                     {sig.severity}
                   </span>
                 </div>
 
-                <div className="text-[12.5px] font-normal text-[#111111] mt-1">
+                <div className="text-[12.5px] font-normal text-[#0b132b] mt-1">
                   {sig.title}
                 </div>
-                <div className="text-[11.5px] text-[#6D6D68] mt-0.5 line-clamp-2 leading-relaxed">
+                <div className="text-[11.5px] text-[#566378] mt-0.5 line-clamp-2 leading-relaxed">
                   {sig.description}
                 </div>
 
                 {sig.href && (
                   <a
                     href={sig.href}
-                    className="inline-flex items-center gap-1 text-[11.5px] text-[#EA580C] hover:text-[#C2410C] hover:underline mt-1.5 font-normal"
+                    className="inline-flex items-center gap-1 text-[11.5px] text-[#FF7A00] hover:text-[#E86A00] hover:underline mt-1.5 font-normal"
                   >
                     <span>Investigate</span>
                     <ArrowRight className="h-3 w-3" />

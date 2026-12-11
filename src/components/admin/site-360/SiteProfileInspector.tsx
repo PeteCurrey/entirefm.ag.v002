@@ -144,9 +144,9 @@ export function SiteProfileInspector({
   };
 
   return (
-    <div className="rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] shadow-[0_1px_3px_rgba(0,0,0,0.02)] overflow-hidden">
+    <div className="rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-[0_1px_3px_rgba(0,0,0,0.02)] overflow-hidden">
       {/* Header */}
-      <div className="border-b border-[#E4E4E1] bg-[#F0F0EE] px-5 py-3 flex items-center justify-between">
+      <div className="border-b border-[#E4E7ED] bg-[#EFF0F3] px-5 py-3 flex items-center justify-between">
         <h3 className="text-[11px] font-normal uppercase tracking-wider text-[#101010]">
           SITE PROFILE & SPECIFICATION
         </h3>
@@ -156,7 +156,7 @@ export function SiteProfileInspector({
           </Badge>
           <button
             onClick={handleOpenModal}
-            className="flex items-center gap-1 text-[11px] font-medium text-[#EA580C] hover:text-[#C2410C] bg-[#FFFFFF] hover:bg-orange-50 border border-[#E4E4E1] rounded-[6px] px-2.5 py-1 transition-colors"
+            className="flex items-center gap-1 text-[11px] font-medium text-[#FF7A00] hover:text-[#E86A00] bg-[#FFFFFF] hover:bg-orange-50 border border-[#E4E7ED] rounded-[6px] px-2.5 py-1 transition-colors"
           >
             <Edit2 className="h-3 w-3" />
             Edit Profile & Link Client
@@ -179,47 +179,47 @@ export function SiteProfileInspector({
       <div className="p-5 space-y-5 text-[12.5px]">
         {/* Specification Fields */}
         <div className="space-y-3">
-          <div className="flex items-center justify-between py-1 border-b border-[#E4E4E1]/60">
+          <div className="flex items-center justify-between py-1 border-b border-[#E4E7ED]/60">
             <span className="text-[#686866]">Reference Code</span>
             <span className="font-medium text-[#101010]">{site.site_code}</span>
           </div>
 
-          <div className="flex items-center justify-between py-1 border-b border-[#E4E4E1]/60">
+          <div className="flex items-center justify-between py-1 border-b border-[#E4E7ED]/60">
             <span className="text-[#686866]">Facility Type</span>
             <span className="font-medium text-[#101010]">
               {site.site_type ? site.site_type.replace(/_/g, ' ') : 'COMMERCIAL'}
             </span>
           </div>
 
-          <div className="flex items-center justify-between py-1 border-b border-[#E4E4E1]/60">
+          <div className="flex items-center justify-between py-1 border-b border-[#E4E7ED]/60">
             <span className="text-[#686866]">Gross Internal Area</span>
             <span className="font-medium text-[#101010]">
               {totalGia > 0 ? `${totalGia.toLocaleString()} m²` : '—'}
             </span>
           </div>
 
-          <div className="flex items-center justify-between py-1 border-b border-[#E4E4E1]/60">
+          <div className="flex items-center justify-between py-1 border-b border-[#E4E7ED]/60">
             <span className="text-[#686866]">Client / Organisation</span>
             <div className="flex items-center gap-1.5">
-              <span className="font-medium text-[#FF6B24]">
-                {site.client_account?.name || site.organisation?.name || 'EntireFM Direct / Unassigned'}
+              <span className="font-medium text-[#FF9440]">
+                {site.client_account?.name || site.organisation?.name || 'TAFM Direct / Unassigned'}
               </span>
               {site.client_account_id && (
-                <span className="text-[10px] bg-orange-100 text-[#EA580C] px-1.5 py-0.2 rounded font-normal">
+                <span className="text-[10px] bg-orange-100 text-[#FF7A00] px-1.5 py-0.2 rounded font-normal">
                   Linked
                 </span>
               )}
             </div>
           </div>
 
-          <div className="flex items-center justify-between py-1 border-b border-[#E4E4E1]/60">
+          <div className="flex items-center justify-between py-1 border-b border-[#E4E7ED]/60">
             <span className="text-[#686866]">Full Address</span>
             <span className="font-normal text-[#101010] text-right">
               {[site.address_line1, site.city, site.postcode].filter(Boolean).join(', ')}
             </span>
           </div>
 
-          <div className="flex items-center justify-between py-1 border-b border-[#E4E4E1]/60">
+          <div className="flex items-center justify-between py-1 border-b border-[#E4E7ED]/60">
             <span className="text-[#686866]">Security Clearance</span>
             <span className="font-normal text-[#101010]">
               {site.security_clearance_required ? 'MANDATORY' : 'STANDARD'}
@@ -229,10 +229,10 @@ export function SiteProfileInspector({
 
         {/* Access Instructions */}
         <div className="space-y-2 pt-1">
-          <h4 className="text-[10.5px] uppercase tracking-wider text-[#9B9B97] font-light">
+          <h4 className="text-[10.5px] uppercase tracking-wider text-[#8B96A7] font-light">
             ACCESS & SITE PROTOCOLS
           </h4>
-          <div className="rounded-[10px] border border-[#E4E4E1] bg-[#F9F9F8] p-3 text-[12px] text-[#686866] leading-relaxed">
+          <div className="rounded-[10px] border border-[#E4E7ED] bg-[#F9F9F8] p-3 text-[12px] text-[#686866] leading-relaxed">
             <p>
               {site.access_instructions ||
                 'Standard site check-in required at main reception for all engineering personnel.'}
@@ -244,17 +244,17 @@ export function SiteProfileInspector({
       {/* Edit Site & Link Client Modal */}
       {isEditModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
-          <div className="bg-[#FFFFFF] rounded-[14px] border border-[#E4E4E1] max-w-lg w-full p-6 space-y-4 shadow-2xl my-8">
-            <div className="flex items-center justify-between pb-3 border-b border-[#E4E4E1]">
+          <div className="bg-[#FFFFFF] rounded-[14px] border border-[#E4E7ED] max-w-lg w-full p-6 space-y-4 shadow-2xl my-8">
+            <div className="flex items-center justify-between pb-3 border-b border-[#E4E7ED]">
               <div>
                 <h3 className="text-base font-semibold text-[#101010]">Edit Site Specification & Client Linkage</h3>
                 <p className="text-xs text-[#686866]">
-                  Update site details, location, and assign or link to a client account in EntireFM CAFM.
+                  Update site details, location, and assign or link to a client account in TAFM CAFM.
                 </p>
               </div>
               <button
                 onClick={() => setIsEditModalOpen(false)}
-                className="text-[#9B9B97] hover:text-[#101010]"
+                className="text-[#8B96A7] hover:text-[#101010]"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -271,15 +271,15 @@ export function SiteProfileInspector({
               {/* Client Linkage Selector */}
               <div className="rounded-[8px] bg-orange-50/60 border border-orange-200 p-3 space-y-1.5">
                 <label className="block text-[#101010] font-semibold flex items-center gap-1.5">
-                  <LinkIcon className="h-3.5 w-3.5 text-[#EA580C]" />
+                  <LinkIcon className="h-3.5 w-3.5 text-[#FF7A00]" />
                   Linked Client Account
                 </label>
                 <select
                   value={form.client_account_id}
                   onChange={(e) => setForm({ ...form, client_account_id: e.target.value })}
-                  className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] font-medium text-[#101010] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] font-medium text-[#101010] focus:border-[#FF7A00] focus:outline-none"
                 >
-                  <option value="">-- EntireFM Direct / Unassigned --</option>
+                  <option value="">-- TAFM Direct / Unassigned --</option>
                   {clientAccounts.map((c) => (
                     <option key={c.id} value={c.id}>
                       {c.name} ({c.account_number || c.account_tier})
@@ -299,7 +299,7 @@ export function SiteProfileInspector({
                     required
                     value={form.name}
                     onChange={(e) => setForm({ ...form, name: e.target.value })}
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
                 <div>
@@ -309,7 +309,7 @@ export function SiteProfileInspector({
                     required
                     value={form.site_code}
                     onChange={(e) => setForm({ ...form, site_code: e.target.value.toUpperCase() })}
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none font-mono"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none font-mono"
                   />
                 </div>
               </div>
@@ -320,7 +320,7 @@ export function SiteProfileInspector({
                   <select
                     value={form.site_type}
                     onChange={(e) => setForm({ ...form, site_type: e.target.value })}
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   >
                     {FACILITY_TYPES.map((t) => (
                       <option key={t.value} value={t.value}>
@@ -334,7 +334,7 @@ export function SiteProfileInspector({
                   <select
                     value={form.status}
                     onChange={(e) => setForm({ ...form, status: e.target.value as any })}
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   >
                     <option value="ACTIVE">ACTIVE</option>
                     <option value="SUSPENDED">SUSPENDED</option>
@@ -350,7 +350,7 @@ export function SiteProfileInspector({
                   required
                   value={form.address_line1}
                   onChange={(e) => setForm({ ...form, address_line1: e.target.value })}
-                  className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                 />
               </div>
 
@@ -362,7 +362,7 @@ export function SiteProfileInspector({
                     required
                     value={form.city}
                     onChange={(e) => setForm({ ...form, city: e.target.value })}
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
                 <div>
@@ -371,7 +371,7 @@ export function SiteProfileInspector({
                     type="text"
                     value={form.county}
                     onChange={(e) => setForm({ ...form, county: e.target.value })}
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
                 <div>
@@ -381,7 +381,7 @@ export function SiteProfileInspector({
                     required
                     value={form.postcode}
                     onChange={(e) => setForm({ ...form, postcode: e.target.value.toUpperCase() })}
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] font-mono focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] font-mono focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
               </div>
@@ -393,7 +393,7 @@ export function SiteProfileInspector({
                   value={form.access_instructions}
                   onChange={(e) => setForm({ ...form, access_instructions: e.target.value })}
                   placeholder="e.g. Check in at reception desk on arrival, keys with security officer..."
-                  className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none resize-none"
+                  className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none resize-none"
                 />
               </div>
 
@@ -403,14 +403,14 @@ export function SiteProfileInspector({
                   id="security_clearance"
                   checked={form.security_clearance_required}
                   onChange={(e) => setForm({ ...form, security_clearance_required: e.target.checked })}
-                  className="rounded border-[#E4E4E1] text-[#EA580C] focus:ring-[#EA580C]"
+                  className="rounded border-[#E4E7ED] text-[#FF7A00] focus:ring-[#FF7A00]"
                 />
                 <label htmlFor="security_clearance" className="text-[12px] text-[#101010]">
                   Mandatory Security Clearance Required for Field Engineers
                 </label>
               </div>
 
-              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4E4E1]">
+              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4E7ED]">
                 <Button
                   variant="secondary"
                   size="sm"

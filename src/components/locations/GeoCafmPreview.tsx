@@ -28,7 +28,7 @@ export function GeoCafmPreview({ city }: GeoCafmPreviewProps) {
             </div>
 
             <p className="text-sm sm:text-base text-brand-mist/80 leading-relaxed font-light">
-              We eliminate compliance uncertainty and spreadsheet chaos. All {city} site assets, 52-week planned maintenance calendars, work orders, and statutory certificates are managed in real time through EntireCAFM.
+              We eliminate compliance uncertainty and spreadsheet chaos. All {city} site assets, 52-week planned maintenance calendars, work orders, and statutory certificates are managed in real time through TAFM CAFM.
             </p>
 
             <div className="space-y-3.5 pt-2">
@@ -66,7 +66,7 @@ export function GeoCafmPreview({ city }: GeoCafmPreviewProps) {
                   <span className="h-2.5 w-2.5 rounded-full bg-rose-500/80 inline-block" />
                   <span className="h-2.5 w-2.5 rounded-full bg-amber-500/80 inline-block" />
                   <span className="h-2.5 w-2.5 rounded-full bg-emerald-500/80 inline-block" />
-                  <span className="ml-2 font-light text-slate-200">EntireCAFM Enterprise // {city.toUpperCase()} DASHBOARD</span>
+                  <span className="ml-2 font-light text-slate-200">TAFM CAFM Enterprise // {city.toUpperCase()} DASHBOARD</span>
                 </div>
                 <div className="flex items-center gap-2 text-[11px] text-slate-400">
                   <span className="h-1.5 w-1.5 rounded-full bg-slate-400" />

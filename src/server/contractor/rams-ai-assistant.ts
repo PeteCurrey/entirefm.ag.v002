@@ -1,5 +1,5 @@
 /**
- * ENTIREFM RAMS AI SAFETY ASSISTANT (CP-05)
+ * TAFM RAMS AI SAFETY ASSISTANT (CP-05)
  * =========================================
  * Controlled, auditable AI assistant for suggesting hazards, drafting method
  * statements, and checking safety omissions.

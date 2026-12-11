@@ -16,18 +16,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const edition = await getEditionBySlug(slug);
 
   if (!edition) {
-    return { title: 'Edition Not Found | The Lobby Daily | EntireFM' };
+    return { title: 'Edition Not Found | The Lobby Daily | TAFM' };
   }
 
   return {
-    title: `${edition.subjectLine} | The Lobby Daily | EntireFM`,
+    title: `${edition.subjectLine} | The Lobby Daily | TAFM`,
     description: edition.preheader,
     robots: {
       index: edition.isIndexableWebEdition,
       follow: true,
     },
     alternates: {
-      canonical: `https://www.entirefm.com/lobby/daily/${edition.slug}`,
+      canonical: `https://www.tafm.co.uk/lobby/daily/${edition.slug}`,
     },
   };
 }
@@ -65,7 +65,7 @@ export default async function LobbyDailyEditionViewPage({ params }: Props) {
               </div>
               <div>
                 <span className="text-[10px] font-bold tracking-[0.2em] text-[#00E599] block uppercase">
-                  ENTIREFM
+                  TAFM
                 </span>
                 <span className="text-xl font-light tracking-wide text-white block">
                   THE LOBBY DAILY
@@ -159,7 +159,7 @@ export default async function LobbyDailyEditionViewPage({ params }: Props) {
                       {item.headline}
                     </a>
                   </h3>
-                  <p className="text-sm text-[#475569] leading-relaxed">
+                  <p className="text-sm text-[#566378] leading-relaxed">
                     {item.oneSentenceSummary}
                   </p>
                   <span className="text-xs text-[#94A3B8] block">
@@ -194,7 +194,7 @@ export default async function LobbyDailyEditionViewPage({ params }: Props) {
                       {story.headline}
                     </a>
                   </h3>
-                  <p className="text-sm text-[#475569] leading-relaxed">
+                  <p className="text-sm text-[#566378] leading-relaxed">
                     {story.summary}
                   </p>
                   <div className="flex items-center justify-between text-xs text-[#94A3B8] pt-1">
@@ -258,7 +258,7 @@ export default async function LobbyDailyEditionViewPage({ params }: Props) {
                       {c.headline}
                     </a>
                   </h4>
-                  <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
+                  <p className="text-xs sm:text-sm text-[#566378] leading-relaxed">
                     {c.summary}
                   </p>
                   <span className="text-xs text-[#94A3B8] block">
@@ -297,7 +297,7 @@ export default async function LobbyDailyEditionViewPage({ params }: Props) {
             <h4 className="text-base font-semibold text-[#0F172A]">
               {edition.onTheHorizon.title} · <span className="text-[#0284C7]">{edition.onTheHorizon.dateOrDeadline}</span>
             </h4>
-            <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
+            <p className="text-xs sm:text-sm text-[#566378] leading-relaxed">
               {edition.onTheHorizon.description}
             </p>
             <span className="text-xs text-[#94A3B8] block">
@@ -311,12 +311,12 @@ export default async function LobbyDailyEditionViewPage({ params }: Props) {
           <section className="p-6 sm:p-8 border-b border-[#E2E2DE]">
             <div className="border border-[#E2E2DE] bg-[#FAFAFA] rounded-sm p-5 space-y-2">
               <span className="text-[10px] font-bold uppercase tracking-widest text-[#00E599] block">
-                ONE USEFUL THING · ENTIREFM RESOURCES
+                ONE USEFUL THING · TAFM RESOURCES
               </span>
               <h3 className="text-base font-semibold text-[#0F172A]">
                 {edition.oneUsefulThing.title}
               </h3>
-              <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
+              <p className="text-xs sm:text-sm text-[#566378] leading-relaxed">
                 {edition.oneUsefulThing.description}
               </p>
               <a
@@ -358,7 +358,7 @@ export default async function LobbyDailyEditionViewPage({ params }: Props) {
             </p>
           </div>
 
-          <div className="pt-3 border-t border-[#1E293B] flex flex-wrap gap-4 text-xs font-normal">
+          <div className="pt-3 border-t border-[#1C2541] flex flex-wrap gap-4 text-xs font-normal">
             <Link href="/lobby/preferences" className="text-[#00E599] hover:underline">
               Manage Preferences
             </Link>
@@ -370,7 +370,7 @@ export default async function LobbyDailyEditionViewPage({ params }: Props) {
             </Link>
           </div>
 
-          <div className="text-[11px] text-[#475569] leading-relaxed pt-2">
+          <div className="text-[11px] text-[#566378] leading-relaxed pt-2">
             {edition.footer.legalEntity}<br />
             {edition.footer.registeredAddress}
           </div>

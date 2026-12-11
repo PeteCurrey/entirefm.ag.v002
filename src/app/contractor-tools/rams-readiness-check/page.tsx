@@ -10,7 +10,7 @@ import { ToolCrossLinks } from '@/components/contractor-tools/ToolCrossLinks';
 import type { ChecklistSection } from '@/components/contractor-tools/ChecklistEngine';
 
 export const metadata: Metadata = generateRouteMetadata('/contractor-tools/rams-readiness-check', {
-  title: 'RAMS Readiness Check — Preparation Checklist for UK Contractors | EntireFM',
+  title: 'RAMS Readiness Check — Preparation Checklist for UK Contractors | TAFM',
   description:
     'Check whether your RAMS preparation covers the areas professional FM clients typically expect. A practical readiness aid for UK contractors, not a legal compliance certificate.',
 });

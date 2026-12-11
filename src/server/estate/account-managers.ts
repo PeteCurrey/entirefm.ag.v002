@@ -1,8 +1,8 @@
 /**
- * ENTIREFM ACCOUNT MANAGER ELIGIBILITY MODULE
+ * TAFM ACCOUNT MANAGER ELIGIBILITY MODULE
  * ============================================
  * Queries the canonical persons + organisation_memberships tables to return
- * active EntireFM internal staff who are eligible to be assigned as an
+ * active TAFM internal staff who are eligible to be assigned as an
  * Account Manager on a Client Account.
  *
  * Eligible internal roles (can manage client relationships):
@@ -37,22 +37,22 @@ export interface EligibleAccountManager {
   email: string;
   phone?: string;
   job_title?: string;
-  /** The role code they hold in the ENTIREFM org */
+  /** The role code they hold in the TAFM org */
   role_code: string;
   /** The human-readable role name */
   role_name: string;
 }
 
 /**
- * Returns active EntireFM internal team members who are eligible to act as
- * Account Managers. Only persons with an ACTIVE membership to an ENTIREFM
+ * Returns active TAFM internal team members who are eligible to act as
+ * Account Managers. Only persons with an ACTIVE membership to a TAFM
  * organisation holding one of the eligible roles are returned.
  *
  * Uses the service role key — safe server-only call.
  */
 export async function listEligibleAccountManagers(): Promise<EligibleAccountManager[]> {
   try {
-    // Query persons who have an active membership in an ENTIREFM org
+    // Query persons who have an active membership in a TAFM org
     // with an eligible role code, and whose person record is ACTIVE.
     const { data, error } = await dbQuery<any[]>(
       `organisation_memberships?select=person_id,role:roles(code,name),person:persons(id,first_name,last_name,email,phone,job_title,status),organisation:organisations(org_type)&status=eq.ACTIVE&organisation.org_type=eq.ENTIREFM&order=joined_at.desc`
@@ -122,7 +122,7 @@ export async function validateAccountManager(
 
     const person = persons[0];
 
-    // Verify they have an active ENTIREFM membership with eligible role
+    // Verify they have an active TAFM membership with eligible role
     const eligibleRoleList = ACCOUNT_MANAGER_ELIGIBLE_ROLES.map((r) =>
       encodeURIComponent(r)
     ).join(',');

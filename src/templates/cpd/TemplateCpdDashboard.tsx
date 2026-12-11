@@ -156,7 +156,7 @@ export function TemplateCpdDashboard() {
     profile?.email ||
     'Member';
 
-  const memberOrganisation = profile?.company || profile?.headline || 'EntireFM Member';
+  const memberOrganisation = profile?.company || profile?.headline || 'TAFM Member';
 
   const lastActivityDate =
     summary?.entries && summary.entries.length > 0
@@ -171,7 +171,7 @@ export function TemplateCpdDashboard() {
         <div className="flex justify-between items-start">
           <div>
             <p className="text-[11px] font-medium tracking-[0.25em] uppercase text-neutral-600">
-              ENTIREFM · THE LOBBY
+              TAFM · THE LOBBY
             </p>
             <h1 className="text-2xl font-light text-neutral-900 mt-1">
               Continuing Professional Development (CPD) Record
@@ -206,7 +206,7 @@ export function TemplateCpdDashboard() {
                 My CPD Activity Log
               </h1>
               <p className="text-sm sm:text-base font-light text-neutral-600 max-w-2xl leading-relaxed">
-                Track professional development activity and verified learning hours across eligible EntireFM Lobby activities and external coursework.
+                Track professional development activity and verified learning hours across eligible TAFM Lobby activities and external coursework.
               </p>
             </div>
 
@@ -486,8 +486,8 @@ export function TemplateCpdDashboard() {
       {/* ── PRINT-ONLY AUDIT FOOTNOTE ───────────────────────────────── */}
       <div className="hidden print:block p-8 border-t border-neutral-300 text-[10px] text-neutral-500 mt-12">
         <p>
-          This Continuous Professional Development record certifies learning activities completed through EntireFM The Lobby and member-declared external training.
-          Authentic audit record generated from EntireFM Lobby Member Services.
+          This Continuous Professional Development record certifies learning activities completed through TAFM The Lobby and member-declared external training.
+          Authentic audit record generated from TAFM Lobby Member Services.
         </p>
       </div>
 

@@ -251,7 +251,7 @@ export async function searchLobby(query: string, options?: { filterGroup?: strin
           id: mem.id,
           group: 'PEOPLE',
           title: mem.display_name,
-          snippet: mem.headline || `${mem.company || 'EntireFM Member'} · ${mem.disciplines.join(', ')}`,
+          snippet: mem.headline || `${mem.company || 'TAFM Member'} · ${mem.disciplines.join(', ')}`,
           href: `/member/profile?id=${mem.id}`,
           badge: mem.badges[0] || 'Member',
           badgeType: 'verified',

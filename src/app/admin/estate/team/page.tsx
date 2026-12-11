@@ -6,8 +6,8 @@ import { dbQuery } from '@/server/db/client';
 import { TeamPageClient, InternalTeamMember } from './TeamPageClient';
 
 export const metadata: Metadata = {
-  title: 'EntireFM Team | Admin Operations',
-  description: 'Manage EntireFM internal personnel, operational capabilities, account managers, and system roles.',
+  title: { absolute: 'TAFM Team | Admin Operations' },
+  description: 'Manage TAFM internal personnel, operational capabilities, account managers, and system roles.',
 };
 
 export const dynamic = 'force-dynamic';

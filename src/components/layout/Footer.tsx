@@ -38,7 +38,7 @@ export function Footer() {
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -right-[10%] -top-[60%] h-[36rem] w-[36rem] rounded-full opacity-25 blur-[110px]"
-          style={{ background: 'radial-gradient(circle, #4F46E5 0%, transparent 68%)' }}
+          style={{ background: 'radial-gradient(circle, #E86A00 0%, transparent 68%)' }}
         />
         <div aria-hidden="true" className="facet-rule pointer-events-none absolute inset-0 opacity-50" />
 
@@ -81,10 +81,10 @@ export function Footer() {
           <div className="grid gap-10 sm:gap-12 lg:grid-cols-[minmax(0,1fr)_2.4fr]">
             {/* Identity */}
             <div>
-              <Link href="/" className="group inline-flex items-center gap-3" aria-label="EntireFM — home">
+              <Link href="/" className="group inline-flex items-center gap-3" aria-label="TAFM — home">
                 <span className="relative block h-9 w-9">
                   <Image
-                    src="/logos/06-crystalline-colour-mark.webp"
+                    src="/logos/tafm-lockup-navy.svg"
                     alt=""
                     fill
                     sizes="36px"
@@ -92,12 +92,12 @@ export function Footer() {
                   />
                 </span>
                 <span className="text-[19px] font-extralight tracking-[0.08em] text-white">
-                  Entire<span className="font-bold text-hero-pink">FM</span>
+                  T<span className="font-bold text-hero-pink">A</span>FM
                 </span>
               </Link>
 
               <p className="mt-5 sm:mt-6 max-w-xs text-[13px] leading-relaxed text-brand-mist/50">
-                EntireFM provides total facilities management,
+                TAFM provides total facilities management,
                 mechanical and electrical engineering, planned maintenance and statutory
                 compliance for UK commercial property.
               </p>
@@ -180,7 +180,7 @@ export function Footer() {
 
             </div>
             <p className="mt-5 max-w-4xl text-[11.5px] leading-relaxed text-brand-mist/25">
-              EntireFM operates under a managed quality framework covering statutory
+              TAFM operates under a managed quality framework covering statutory
               compliance, planned maintenance scheduling and building services delivery.
               Accreditation and certification details are available on request during
               procurement.

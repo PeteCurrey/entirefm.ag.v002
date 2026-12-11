@@ -173,7 +173,7 @@ export function TemplateComplianceIntelligence() {
               />
               <button
                 type="submit"
-                className="absolute right-1.5 bg-[#0B1220] hover:bg-[#1E293B] text-white px-3.5 py-1.5 rounded-[4px] text-xs font-light tracking-wide flex items-center gap-1 transition-colors"
+                className="absolute right-1.5 bg-[#0B132B] hover:bg-[#1C2541] text-white px-3.5 py-1.5 rounded-[4px] text-xs font-light tracking-wide flex items-center gap-1 transition-colors"
               >
                 <span>Ask</span>
                 <Sparkles className="w-3 h-3 text-brand-electric-bright" />
@@ -251,7 +251,7 @@ export function TemplateComplianceIntelligence() {
                 {leadRecord.entirefmTake && (
                   <div className="border-l-2 border-brand-electric pl-4 py-1 space-y-1 bg-white/[0.02]">
                     <span className="text-[10px] uppercase font-medium tracking-wider text-brand-electric-bright">
-                      EntireFM Operational View
+                      TAFM Operational View
                     </span>
                     <p className="text-xs font-light text-neutral-300 leading-relaxed">
                       {leadRecord.entirefmTake}
@@ -681,7 +681,7 @@ export function TemplateComplianceIntelligence() {
       </section>
 
       {/* ── 8. CONTEXTUAL ASK THE LOBBY PROMPT ── */}
-      <section className="bg-[#0B1220] text-white py-16 px-4 sm:px-6 lg:px-8 border-t border-neutral-800">
+      <section className="bg-[#0B132B] text-white py-16 px-4 sm:px-6 lg:px-8 border-t border-neutral-800">
         <div className="max-w-4xl mx-auto text-center space-y-6">
           <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-brand-electric/10 border border-brand-electric/20 text-brand-electric mx-auto">
             <HelpCircle className="w-6 h-6" />
@@ -729,7 +729,7 @@ export function TemplateComplianceIntelligence() {
             How Compliance Watch Works
           </h4>
           <p className="leading-relaxed max-w-4xl text-neutral-500">
-            EntireFM continuously indexes primary legislation, statutory instruments, and guidance published by the Building Safety Regulator, Health and Safety Executive (HSE), Department for Energy Security and Net Zero (DESNZ), Environment Agency, and British Standards Institution (BSI). All intelligence undergoes engineering review before publication.
+            TAFM continuously indexes primary legislation, statutory instruments, and guidance published by the Building Safety Regulator, Health and Safety Executive (HSE), Department for Energy Security and Net Zero (DESNZ), Environment Agency, and British Standards Institution (BSI). All intelligence undergoes engineering review before publication.
           </p>
           <div className="pt-2 flex items-center gap-4 text-neutral-400">
             <span>Primary UK Statutory Feeds</span>

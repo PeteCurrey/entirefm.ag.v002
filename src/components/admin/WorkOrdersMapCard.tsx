@@ -219,8 +219,8 @@ const PRIORITY_ORDER: Record<string, number> = {
 const PRIORITY_COLORS: Record<string, { bg: string; text: string; pinBg: string; border: string }> = {
   P1_CRITICAL: { bg: 'bg-rose-500', text: 'text-white', pinBg: '#E11D48', border: '#BE123C' },
   P2_HIGH: { bg: 'bg-amber-500', text: 'text-white', pinBg: '#D97706', border: '#B45309' },
-  P3_MEDIUM: { bg: 'bg-blue-500', text: 'text-white', pinBg: '#2563EB', border: '#1D4ED8' },
-  P4_LOW: { bg: 'bg-slate-500', text: 'text-white', pinBg: '#64748B', border: '#475569' },
+  P3_MEDIUM: { bg: 'bg-blue-500', text: 'text-white', pinBg: '#FF7A00', border: '#1D4ED8' },
+  P4_LOW: { bg: 'bg-slate-500', text: 'text-white', pinBg: '#64748B', border: '#566378' },
   P5_ROUTINE: { bg: 'bg-zinc-400', text: 'text-white', pinBg: '#71717A', border: '#52525B' },
   P5_SCHEDULED: { bg: 'bg-zinc-400', text: 'text-white', pinBg: '#71717A', border: '#52525B' },
 };
@@ -486,7 +486,7 @@ export function WorkOrdersMapCard({
             : null;
 
           return `
-            <div style="padding: 8px 0; border-top: 1px solid #E4E4E1;">
+            <div style="padding: 8px 0; border-top: 1px solid #E4E7ED;">
               <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px;">
                 <span style="font-weight: 600; font-size: 11px; color: #101010;">${wo.work_order_number}</span>
                 <span style="
@@ -507,7 +507,7 @@ export function WorkOrdersMapCard({
               </div>
               <div style="margin-top: 6px; text-align: right;">
                 <a href="/admin/operations/work-orders/${encodeURIComponent(wo.id)}"
-                  style="font-size: 11px; font-weight: 600; color: #EA580C; text-decoration: none;"
+                  style="font-size: 11px; font-weight: 600; color: #FF7A00; text-decoration: none;"
                   target="_self"
                 >
                   View Order &rarr;
@@ -577,11 +577,11 @@ export function WorkOrdersMapCard({
   };
 
   return (
-    <div className="rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] shadow-xs overflow-hidden transition-all duration-200">
+    <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-xs overflow-hidden transition-all duration-200">
       {/* Header Bar */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between px-4 py-3 border-b border-[#E4E4E1] bg-[#FAFAF8] gap-3">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between px-4 py-3 border-b border-[#E4E7ED] bg-[#FBFBFA] gap-3">
         <div className="flex items-center gap-2.5">
-          <div className="p-1.5 rounded-[6px] bg-[#EA580C]/10 text-[#EA580C] border border-[#EA580C]/20">
+          <div className="p-1.5 rounded-[6px] bg-[#FF7A00]/10 text-[#FF7A00] border border-[#FF7A00]/20">
             <MapPin className="h-4 w-4" />
           </div>
           <div>
@@ -603,11 +603,11 @@ export function WorkOrdersMapCard({
         {/* Status Metrics & Actions */}
         <div className="flex items-center flex-wrap gap-2">
           {/* Plotted Badge */}
-          <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-[6px] bg-white border border-[#E4E4E1] text-[11px]">
+          <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-[6px] bg-white border border-[#E4E7ED] text-[11px]">
             <span className="font-semibold text-[#101010]">{plottedLocations.length}</span>
             <span className="text-[#686866]">Sites</span>
-            <span className="text-[#E4E4E1]">|</span>
-            <span className="font-semibold text-[#EA580C]">{targetWorkOrders.length}</span>
+            <span className="text-[#E4E7ED]">|</span>
+            <span className="font-semibold text-[#FF7A00]">{targetWorkOrders.length}</span>
             <span className="text-[#686866]">Orders Pinned</span>
           </div>
 
@@ -625,7 +625,7 @@ export function WorkOrdersMapCard({
           )}
 
           {/* Toggle Filter Mode */}
-          <div className="flex items-center rounded-[6px] border border-[#E4E4E1] bg-white p-0.5 text-[10.5px]">
+          <div className="flex items-center rounded-[6px] border border-[#E4E7ED] bg-white p-0.5 text-[10.5px]">
             <button
               type="button"
               onClick={() => setFilterMode('OPEN_ONLY')}
@@ -656,7 +656,7 @@ export function WorkOrdersMapCard({
           <button
             type="button"
             onClick={handleResetView}
-            className="p-1 rounded-[6px] border border-[#E4E4E1] bg-white text-[#686866] hover:text-[#101010] hover:bg-[#FAFAF8] transition-colors"
+            className="p-1 rounded-[6px] border border-[#E4E7ED] bg-white text-[#686866] hover:text-[#101010] hover:bg-[#FBFBFA] transition-colors"
             title="Fit all pins"
           >
             <RefreshCw className="h-3.5 w-3.5" />
@@ -666,7 +666,7 @@ export function WorkOrdersMapCard({
           <button
             type="button"
             onClick={() => setIsExpanded(!isExpanded)}
-            className="p-1 rounded-[6px] border border-[#E4E4E1] bg-white text-[#686866] hover:text-[#101010] hover:bg-[#FAFAF8] transition-colors"
+            className="p-1 rounded-[6px] border border-[#E4E7ED] bg-white text-[#686866] hover:text-[#101010] hover:bg-[#FBFBFA] transition-colors"
             title={isExpanded ? 'Compact height' : 'Expand height'}
           >
             {isExpanded ? <Minimize2 className="h-3.5 w-3.5" /> : <Maximize2 className="h-3.5 w-3.5" />}
@@ -676,7 +676,7 @@ export function WorkOrdersMapCard({
           <button
             type="button"
             onClick={() => setIsCollapsed(!isCollapsed)}
-            className="p-1 rounded-[6px] border border-[#E4E4E1] bg-white text-[#686866] hover:text-[#101010] hover:bg-[#FAFAF8] transition-colors"
+            className="p-1 rounded-[6px] border border-[#E4E7ED] bg-white text-[#686866] hover:text-[#101010] hover:bg-[#FBFBFA] transition-colors"
             title={isCollapsed ? 'Show map' : 'Hide map'}
           >
             {isCollapsed ? <ChevronDown className="h-3.5 w-3.5" /> : <ChevronUp className="h-3.5 w-3.5" />}
@@ -690,11 +690,11 @@ export function WorkOrdersMapCard({
           {/* Loading or Error State */}
           {!mapLibraryLoaded && !mapError && (
             <div
-              className={`flex flex-col items-center justify-center bg-[#FAFAF8] text-center ${
+              className={`flex flex-col items-center justify-center bg-[#FBFBFA] text-center ${
                 isExpanded ? 'h-[520px]' : 'h-[360px]'
               }`}
             >
-              <div className="h-9 w-9 rounded-full border border-[#EA580C]/40 bg-[#EA580C]/10 p-2 text-[#EA580C] animate-spin">
+              <div className="h-9 w-9 rounded-full border border-[#FF7A00]/40 bg-[#FF7A00]/10 p-2 text-[#FF7A00] animate-spin">
                 <RefreshCw className="h-full w-full" />
               </div>
               <p className="text-xs text-[#101010] font-medium mt-3">Initialising Cartographic Canvas…</p>
@@ -705,7 +705,7 @@ export function WorkOrdersMapCard({
           {/* Fallback Empty State when no orders are geocoded */}
           {mapLibraryLoaded && plottedLocations.length === 0 && (
             <div className="absolute inset-0 z-10 flex flex-col items-center justify-center bg-white/90 backdrop-blur-xs p-6 text-center">
-              <div className="h-10 w-10 rounded-full border border-[#E4E4E1] bg-[#FAFAF8] flex items-center justify-center text-[#9B9B97]">
+              <div className="h-10 w-10 rounded-full border border-[#E4E7ED] bg-[#FBFBFA] flex items-center justify-center text-[#8B96A7]">
                 <MapPin className="h-5 w-5" />
               </div>
               <h4 className="text-xs font-semibold text-[#101010] mt-2">No Open Work Orders Geocoded</h4>
@@ -716,7 +716,7 @@ export function WorkOrdersMapCard({
               </p>
               <Link
                 href="/admin/estate/sites"
-                className="mt-3 inline-flex items-center gap-1 px-3 py-1 rounded-[6px] text-xs font-medium text-[#EA580C] bg-[#EA580C]/10 hover:bg-[#EA580C]/20 transition-colors"
+                className="mt-3 inline-flex items-center gap-1 px-3 py-1 rounded-[6px] text-xs font-medium text-[#FF7A00] bg-[#FF7A00]/10 hover:bg-[#FF7A00]/20 transition-colors"
               >
                 <Building2 className="h-3 w-3" />
                 Manage Estate Sites &rarr;
@@ -727,14 +727,14 @@ export function WorkOrdersMapCard({
           {/* Leaflet Map Div */}
           <div
             ref={mapContainerRef}
-            className={`w-full bg-[#FAFAF8] ${isExpanded ? 'h-[520px]' : 'h-[360px]'}`}
+            className={`w-full bg-[#FBFBFA] ${isExpanded ? 'h-[520px]' : 'h-[360px]'}`}
             style={{ zIndex: 1 }}
           />
 
           {/* Selected Site Drawer Overlay */}
           {selectedLocation && (
-            <div className="absolute top-3 right-3 z-20 max-w-sm w-full bg-white rounded-[8px] border border-[#E4E4E1] shadow-lg p-3.5 animate-in slide-in-from-top-2 duration-150">
-              <div className="flex items-start justify-between pb-2 border-b border-[#E4E4E1]">
+            <div className="absolute top-3 right-3 z-20 max-w-sm w-full bg-white rounded-[8px] border border-[#E4E7ED] shadow-lg p-3.5 animate-in slide-in-from-top-2 duration-150">
+              <div className="flex items-start justify-between pb-2 border-b border-[#E4E7ED]">
                 <div>
                   <h4 className="text-xs font-semibold text-[#101010]">{selectedLocation.siteName}</h4>
                   <p className="text-[10.5px] text-[#686866]">
@@ -744,7 +744,7 @@ export function WorkOrdersMapCard({
                 <button
                   type="button"
                   onClick={() => setSelectedLocation(null)}
-                  className="text-[#9B9B97] hover:text-[#101010] text-xs font-bold px-1"
+                  className="text-[#8B96A7] hover:text-[#101010] text-xs font-bold px-1"
                 >
                   &times;
                 </button>
@@ -754,7 +754,7 @@ export function WorkOrdersMapCard({
                 {selectedLocation.workOrders.map((wo) => {
                   const pCfg = PRIORITY_COLORS[wo.priority] || PRIORITY_COLORS.P3_MEDIUM;
                   return (
-                    <div key={wo.id} className="p-2 rounded border border-[#E4E4E1] bg-[#FAFAF8] text-xs">
+                    <div key={wo.id} className="p-2 rounded border border-[#E4E7ED] bg-[#FBFBFA] text-xs">
                       <div className="flex items-center justify-between gap-2">
                         <span className="font-semibold text-[#101010] text-[11px]">
                           {wo.work_order_number}
@@ -767,7 +767,7 @@ export function WorkOrdersMapCard({
                         </span>
                       </div>
                       <div className="font-medium text-[#101010] text-[11.5px] mt-1">{wo.title}</div>
-                      <div className="flex items-center justify-between mt-2 pt-1 border-t border-[#E4E4E1] text-[10.5px]">
+                      <div className="flex items-center justify-between mt-2 pt-1 border-t border-[#E4E7ED] text-[10.5px]">
                         <span className="text-[#686866] flex items-center gap-1">
                           <Clock className="h-3 w-3" />
                           {wo.sla_resolution_due_at
@@ -781,7 +781,7 @@ export function WorkOrdersMapCard({
                         </span>
                         <Link
                           href={`/admin/operations/work-orders/${encodeURIComponent(wo.id)}`}
-                          className="text-[#EA580C] font-semibold hover:underline inline-flex items-center gap-0.5"
+                          className="text-[#FF7A00] font-semibold hover:underline inline-flex items-center gap-0.5"
                         >
                           View Order <ExternalLink className="h-2.5 w-2.5" />
                         </Link>

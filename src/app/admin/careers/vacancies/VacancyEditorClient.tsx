@@ -70,7 +70,7 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
       featured: false,
       summary: '',
       overview: '',
-      responsibilities: ['Execute statutory planned preventative maintenance and reactive repairs.', 'Complete mobile work orders via EntireCAFM.'],
+      responsibilities: ['Execute statutory planned preventative maintenance and reactive repairs.', 'Complete mobile work orders via TAFM CAFM.'],
       requirements: ['Proven hands-on commercial facilities maintenance experience.', 'Full clean UK driving licence.'],
       qualificationsRequired: ['City & Guilds Level 3 in relevant discipline', '18th Edition BS 7671 (or relevant trade accreditation)'],
       benefits: ['Fully liveried van & fuel card', 'Company pension scheme', 'Continuous funded CPD accreditations'],
@@ -159,21 +159,21 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
   return (
     <form onSubmit={(e) => handleSubmit(e)} className="space-y-8">
       {/* Top action bar */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E8E8E5] pb-5">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E4E7ED] pb-5">
         <div className="flex items-center gap-3">
           <Link
             href="/admin/careers/vacancies"
-            className="p-2 rounded border border-[#E8E8E5] bg-white text-[#6D6D68] hover:text-[#111111]"
+            className="p-2 rounded border border-[#E4E7ED] bg-white text-[#566378] hover:text-[#0b132b]"
           >
             <ArrowLeft className="w-4 h-4" />
           </Link>
           <div>
             <div className="flex items-center gap-2 mb-1">
-              <span className="text-[11px] font-medium tracking-wider uppercase text-[#6D6D68]">
+              <span className="text-[11px] font-medium tracking-wider uppercase text-[#566378]">
                 {isNew ? 'CREATE NEW VACANCY' : `EDIT: ${initialVacancy?.reference}`}
               </span>
             </div>
-            <h1 className="text-2xl font-light tracking-tight text-[#111111]">
+            <h1 className="text-2xl font-light tracking-tight text-[#0b132b]">
               {formData.title || (isNew ? 'Untitled Vacancy' : initialVacancy?.title)}
             </h1>
           </div>
@@ -189,7 +189,7 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
             <Link
               href={`/careers/${formData.slug}`}
               target="_blank"
-              className="px-3 py-2 text-xs rounded border border-[#E8E8E5] bg-white text-[#111111] hover:bg-[#F9F9F8] flex items-center gap-1"
+              className="px-3 py-2 text-xs rounded border border-[#E4E7ED] bg-white text-[#0b132b] hover:bg-[#F9F9F8] flex items-center gap-1"
             >
               <ExternalLink className="w-3.5 h-3.5" />
               <span>Preview</span>
@@ -199,7 +199,7 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
             type="button"
             onClick={(e) => handleSubmit(e, 'DRAFT')}
             disabled={isSaving}
-            className="px-3.5 py-2 text-xs rounded border border-[#E8E8E5] bg-white text-[#6D6D68] hover:text-[#111111] hover:bg-[#F9F9F8]"
+            className="px-3.5 py-2 text-xs rounded border border-[#E4E7ED] bg-white text-[#566378] hover:text-[#0b132b] hover:bg-[#F9F9F8]"
           >
             Save Draft
           </button>
@@ -207,7 +207,7 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
             type="button"
             onClick={(e) => handleSubmit(e, 'ACTIVE')}
             disabled={isSaving}
-            className="px-4 py-2 text-xs font-normal text-white bg-[#111111] hover:bg-[#222222] rounded flex items-center gap-1.5 shadow-sm"
+            className="px-4 py-2 text-xs font-normal text-white bg-[#0b132b] hover:bg-[#222222] rounded flex items-center gap-1.5 shadow-sm"
           >
             <Save className="w-3.5 h-3.5" />
             <span>Publish Vacancy</span>
@@ -227,12 +227,12 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
         {/* LEFT COLUMN: Main Details (8 cols) */}
         <div className="lg:col-span-8 space-y-6">
           {/* Core Info Card */}
-          <div className="p-6 rounded border border-[#E8E8E5] bg-white space-y-4 shadow-xs">
-            <h2 className="text-sm font-medium text-[#111111]">Job Information</h2>
+          <div className="p-6 rounded border border-[#E4E7ED] bg-white space-y-4 shadow-xs">
+            <h2 className="text-sm font-medium text-[#0b132b]">Job Information</h2>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div className="sm:col-span-2">
-                <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">
+                <label className="block text-[11px] font-medium text-[#566378] mb-1">
                   Job Title <span className="text-rose-500">*</span>
                 </label>
                 <input
@@ -241,12 +241,12 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
                   value={formData.title || ''}
                   onChange={(e) => handleChange('title', e.target.value)}
                   placeholder="e.g. Commercial M&E Mobile Engineer"
-                  className="w-full px-3 py-2 text-xs border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+                  className="w-full px-3 py-2 text-xs border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
                 />
               </div>
 
               <div>
-                <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">
+                <label className="block text-[11px] font-medium text-[#566378] mb-1">
                   Reference Code <span className="text-rose-500">*</span>
                 </label>
                 <input
@@ -254,18 +254,18 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
                   required
                   value={formData.reference || ''}
                   onChange={(e) => handleChange('reference', e.target.value)}
-                  className="w-full px-3 py-2 text-xs border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111] font-normal"
+                  className="w-full px-3 py-2 text-xs border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b] font-normal"
                 />
               </div>
 
               <div>
-                <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">
+                <label className="block text-[11px] font-medium text-[#566378] mb-1">
                   Department <span className="text-rose-500">*</span>
                 </label>
                 <select
                   value={formData.department || 'Engineering'}
                   onChange={(e) => handleChange('department', e.target.value)}
-                  className="w-full px-3 py-2 text-xs border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+                  className="w-full px-3 py-2 text-xs border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
                 >
                   {DEPARTMENTS.map((dept) => (
                     <option key={dept} value={dept}>
@@ -276,7 +276,7 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
               </div>
 
               <div>
-                <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">
+                <label className="block text-[11px] font-medium text-[#566378] mb-1">
                   Location / Region <span className="text-rose-500">*</span>
                 </label>
                 <input
@@ -285,18 +285,18 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
                   value={formData.location || ''}
                   onChange={(e) => handleChange('location', e.target.value)}
                   placeholder="e.g. London & M25 Corridor / Manchester"
-                  className="w-full px-3 py-2 text-xs border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+                  className="w-full px-3 py-2 text-xs border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
                 />
               </div>
 
               <div>
-                <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">
+                <label className="block text-[11px] font-medium text-[#566378] mb-1">
                   Working Arrangement
                 </label>
                 <select
                   value={formData.workingArrangement || 'Field Mobile'}
                   onChange={(e) => handleChange('workingArrangement', e.target.value)}
-                  className="w-full px-3 py-2 text-xs border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+                  className="w-full px-3 py-2 text-xs border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
                 >
                   {WORKING_ARRANGEMENTS.map((wa) => (
                     <option key={wa} value={wa}>
@@ -307,13 +307,13 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
               </div>
 
               <div>
-                <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">
+                <label className="block text-[11px] font-medium text-[#566378] mb-1">
                   Contract Type
                 </label>
                 <select
                   value={formData.contractType || 'Full-time / Permanent'}
                   onChange={(e) => handleChange('contractType', e.target.value)}
-                  className="w-full px-3 py-2 text-xs border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+                  className="w-full px-3 py-2 text-xs border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
                 >
                   {CONTRACT_TYPES.map((ct) => (
                     <option key={ct} value={ct}>
@@ -324,7 +324,7 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
               </div>
 
               <div>
-                <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">
+                <label className="block text-[11px] font-medium text-[#566378] mb-1">
                   Hiring Manager / Team Lead
                 </label>
                 <input
@@ -332,12 +332,12 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
                   value={formData.hiringManager || ''}
                   onChange={(e) => handleChange('hiringManager', e.target.value)}
                   placeholder="e.g. Head of Engineering"
-                  className="w-full px-3 py-2 text-xs border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+                  className="w-full px-3 py-2 text-xs border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
                 />
               </div>
 
               <div className="sm:col-span-2">
-                <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">
+                <label className="block text-[11px] font-medium text-[#566378] mb-1">
                   Salary Guide Display
                 </label>
                 <input
@@ -345,18 +345,18 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
                   value={formData.salaryGuide || ''}
                   onChange={(e) => handleChange('salaryGuide', e.target.value)}
                   placeholder="e.g. £42,000 – £48,000 + Van, Fuel Card & Standby"
-                  className="w-full px-3 py-2 text-xs border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+                  className="w-full px-3 py-2 text-xs border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
                 />
               </div>
             </div>
           </div>
 
           {/* Description & Overview */}
-          <div className="p-6 rounded border border-[#E8E8E5] bg-white space-y-4 shadow-xs">
-            <h2 className="text-sm font-medium text-[#111111]">Job Summary &amp; Overview</h2>
+          <div className="p-6 rounded border border-[#E4E7ED] bg-white space-y-4 shadow-xs">
+            <h2 className="text-sm font-medium text-[#0b132b]">Job Summary &amp; Overview</h2>
 
             <div>
-              <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">
+              <label className="block text-[11px] font-medium text-[#566378] mb-1">
                 Short Summary (Card Preview) <span className="text-rose-500">*</span>
               </label>
               <textarea
@@ -365,12 +365,12 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
                 value={formData.summary || ''}
                 onChange={(e) => handleChange('summary', e.target.value)}
                 placeholder="2-3 sentence overview displayed on job listing cards..."
-                className="w-full px-3 py-2 text-xs border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+                className="w-full px-3 py-2 text-xs border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
               />
             </div>
 
             <div>
-              <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">
+              <label className="block text-[11px] font-medium text-[#566378] mb-1">
                 Detailed Role Overview (Job Page)
               </label>
               <textarea
@@ -378,23 +378,23 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
                 value={formData.overview || ''}
                 onChange={(e) => handleChange('overview', e.target.value)}
                 placeholder="In-depth description of the team, the portfolio, and daily operations..."
-                className="w-full px-3 py-2 text-xs border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+                className="w-full px-3 py-2 text-xs border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
               />
             </div>
           </div>
 
           {/* Dynamic Array Builders */}
-          <div className="p-6 rounded border border-[#E8E8E5] bg-white space-y-6 shadow-xs">
-            <h2 className="text-sm font-medium text-[#111111]">Responsibilities &amp; Requirements</h2>
+          <div className="p-6 rounded border border-[#E4E7ED] bg-white space-y-6 shadow-xs">
+            <h2 className="text-sm font-medium text-[#0b132b]">Responsibilities &amp; Requirements</h2>
 
             {/* Responsibilities */}
             <div className="space-y-2">
               <div className="flex items-center justify-between">
-                <label className="text-[11px] font-medium text-[#6D6D68]">Key Responsibilities</label>
+                <label className="text-[11px] font-medium text-[#566378]">Key Responsibilities</label>
                 <button
                   type="button"
                   onClick={() => addArrayItem('responsibilities')}
-                  className="text-xs text-[#2563EB] hover:underline flex items-center gap-1"
+                  className="text-xs text-[#FF7A00] hover:underline flex items-center gap-1"
                 >
                   <Plus className="w-3 h-3" /> Add Item
                 </button>
@@ -405,7 +405,7 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
                     type="text"
                     value={item}
                     onChange={(e) => handleArrayItemChange('responsibilities', idx, e.target.value)}
-                    className="flex-1 px-3 py-1.5 text-xs border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+                    className="flex-1 px-3 py-1.5 text-xs border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
                   />
                   <button
                     type="button"
@@ -419,13 +419,13 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
             </div>
 
             {/* Requirements */}
-            <div className="space-y-2 pt-4 border-t border-[#E8E8E5]">
+            <div className="space-y-2 pt-4 border-t border-[#E4E7ED]">
               <div className="flex items-center justify-between">
-                <label className="text-[11px] font-medium text-[#6D6D68]">Requirements &amp; Experience</label>
+                <label className="text-[11px] font-medium text-[#566378]">Requirements &amp; Experience</label>
                 <button
                   type="button"
                   onClick={() => addArrayItem('requirements')}
-                  className="text-xs text-[#2563EB] hover:underline flex items-center gap-1"
+                  className="text-xs text-[#FF7A00] hover:underline flex items-center gap-1"
                 >
                   <Plus className="w-3 h-3" /> Add Item
                 </button>
@@ -436,7 +436,7 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
                     type="text"
                     value={item}
                     onChange={(e) => handleArrayItemChange('requirements', idx, e.target.value)}
-                    className="flex-1 px-3 py-1.5 text-xs border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+                    className="flex-1 px-3 py-1.5 text-xs border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
                   />
                   <button
                     type="button"
@@ -450,13 +450,13 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
             </div>
 
             {/* Qualifications */}
-            <div className="space-y-2 pt-4 border-t border-[#E8E8E5]">
+            <div className="space-y-2 pt-4 border-t border-[#E4E7ED]">
               <div className="flex items-center justify-between">
-                <label className="text-[11px] font-medium text-[#6D6D68]">Qualifications &amp; Accreditations</label>
+                <label className="text-[11px] font-medium text-[#566378]">Qualifications &amp; Accreditations</label>
                 <button
                   type="button"
                   onClick={() => addArrayItem('qualificationsRequired')}
-                  className="text-xs text-[#2563EB] hover:underline flex items-center gap-1"
+                  className="text-xs text-[#FF7A00] hover:underline flex items-center gap-1"
                 >
                   <Plus className="w-3 h-3" /> Add Item
                 </button>
@@ -467,7 +467,7 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
                     type="text"
                     value={item}
                     onChange={(e) => handleArrayItemChange('qualificationsRequired', idx, e.target.value)}
-                    className="flex-1 px-3 py-1.5 text-xs border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+                    className="flex-1 px-3 py-1.5 text-xs border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
                   />
                   <button
                     type="button"
@@ -485,15 +485,15 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
         {/* RIGHT COLUMN: Settings & Advisory Matching (4 cols) */}
         <div className="lg:col-span-4 space-y-6">
           {/* Status & Dates */}
-          <div className="p-6 rounded border border-[#E8E8E5] bg-white space-y-4 shadow-xs">
-            <h2 className="text-sm font-medium text-[#111111]">Publishing &amp; Status</h2>
+          <div className="p-6 rounded border border-[#E4E7ED] bg-white space-y-4 shadow-xs">
+            <h2 className="text-sm font-medium text-[#0b132b]">Publishing &amp; Status</h2>
 
             <div>
-              <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">Status</label>
+              <label className="block text-[11px] font-medium text-[#566378] mb-1">Status</label>
               <select
                 value={formData.status || 'DRAFT'}
                 onChange={(e) => handleChange('status', e.target.value)}
-                className="w-full px-3 py-2 text-xs border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+                className="w-full px-3 py-2 text-xs border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
               >
                 <option value="DRAFT">DRAFT (Hidden from Public)</option>
                 <option value="ACTIVE">ACTIVE (Published Live)</option>
@@ -508,62 +508,62 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
                 type="checkbox"
                 checked={formData.featured || false}
                 onChange={(e) => handleChange('featured', e.target.checked)}
-                className="rounded border-[#E8E8E5] text-[#111111] focus:ring-[#111111]"
+                className="rounded border-[#E4E7ED] text-[#0b132b] focus:ring-[#0b132b]"
               />
-              <label htmlFor="feat-role" className="text-xs text-[#111111] font-normal cursor-pointer">
+              <label htmlFor="feat-role" className="text-xs text-[#0b132b] font-normal cursor-pointer">
                 Feature on Public Careers Home
               </label>
             </div>
 
             <div className="pt-2">
-              <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">Posted Date</label>
+              <label className="block text-[11px] font-medium text-[#566378] mb-1">Posted Date</label>
               <input
                 type="date"
                 value={formData.postedDate || ''}
                 onChange={(e) => handleChange('postedDate', e.target.value)}
-                className="w-full px-3 py-2 text-xs border border-[#E8E8E5] rounded text-[#111111]"
+                className="w-full px-3 py-2 text-xs border border-[#E4E7ED] rounded text-[#0b132b]"
               />
             </div>
 
             <div>
-              <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">Closing Date</label>
+              <label className="block text-[11px] font-medium text-[#566378] mb-1">Closing Date</label>
               <input
                 type="date"
                 value={formData.closingDate || ''}
                 onChange={(e) => handleChange('closingDate', e.target.value)}
-                className="w-full px-3 py-2 text-xs border border-[#E8E8E5] rounded text-[#111111]"
+                className="w-full px-3 py-2 text-xs border border-[#E4E7ED] rounded text-[#0b132b]"
               />
             </div>
           </div>
 
           {/* Advisory Candidate Matching Panel */}
           {!isNew && (
-            <div className="p-6 rounded border border-[#E8E8E5] bg-white space-y-4 shadow-xs">
+            <div className="p-6 rounded border border-[#E4E7ED] bg-white space-y-4 shadow-xs">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
-                  <Sparkles className="w-4 h-4 text-[#EA580C]" />
-                  <h2 className="text-sm font-medium text-[#111111]">Talent Pool Matches</h2>
+                  <Sparkles className="w-4 h-4 text-[#FF7A00]" />
+                  <h2 className="text-sm font-medium text-[#0b132b]">Talent Pool Matches</h2>
                 </div>
                 <span className="text-[10px] px-2 py-0.5 rounded bg-[#F4F4F2] text-[#555550]">
                   Advisory Only
                 </span>
               </div>
-              <p className="text-xs text-[#6D6D68] leading-relaxed">
+              <p className="text-xs text-[#566378] leading-relaxed">
                 Deterministic matching based on location, department interests, and certified skills.
               </p>
 
               {matches.length === 0 ? (
-                <div className="p-4 rounded bg-[#F9F9F8] text-center text-xs text-[#6D6D68]">
+                <div className="p-4 rounded bg-[#F9F9F8] text-center text-xs text-[#566378]">
                   No strong candidates currently in talent pool matching this criteria.
                 </div>
               ) : (
-                <div className="space-y-3 divide-y divide-[#E8E8E5]">
+                <div className="space-y-3 divide-y divide-[#E4E7ED]">
                   {matches.map((m) => (
                     <div key={m.candidate.id} className="pt-3 first:pt-0 space-y-1.5">
                       <div className="flex items-center justify-between">
                         <Link
                           href={`/admin/careers/talent-pool?id=${m.candidate.id}`}
-                          className="text-xs font-medium text-[#111111] hover:text-[#2563EB]"
+                          className="text-xs font-medium text-[#0b132b] hover:text-[#FF7A00]"
                         >
                           {m.candidate.firstName} {m.candidate.lastName}
                         </Link>
@@ -571,7 +571,7 @@ export function VacancyEditorClient({ initialVacancy, isNew = false }: VacancyEd
                           {m.score}% Match
                         </span>
                       </div>
-                      <div className="text-[11px] text-[#6D6D68]">
+                      <div className="text-[11px] text-[#566378]">
                         {m.candidate.preferredLocation} · {m.candidate.availability || 'Available'}
                       </div>
                       <div className="space-y-0.5 pt-1">

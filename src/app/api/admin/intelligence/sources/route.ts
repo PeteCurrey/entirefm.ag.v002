@@ -10,6 +10,8 @@ export async function GET(_request: NextRequest) {
 
   try {
     requireAdminSession(session);
+    const permissionDenied = denyWithoutPermission(session, 'enterprise_intelligence:view');
+    if (permissionDenied) return permissionDenied;
   } catch {
     return NextResponse.json({ error: 'Administrator access required' }, { status: 403 });
   }
@@ -32,6 +34,7 @@ export async function GET(_request: NextRequest) {
 }
 
 import { runLiveIngestion } from '@/server/intelligence/intelligence-engine';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 // POST — manual sync trigger running genuine live connector fetch
 export async function POST(request: NextRequest) {
@@ -39,6 +42,8 @@ export async function POST(request: NextRequest) {
 
   try {
     requireAdminSession(session);
+    const permissionDenied = denyWithoutPermission(session, 'enterprise_intelligence:view');
+    if (permissionDenied) return permissionDenied;
   } catch {
     return NextResponse.json({ error: 'Administrator access required' }, { status: 403 });
   }

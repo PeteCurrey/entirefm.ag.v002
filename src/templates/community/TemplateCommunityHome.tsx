@@ -95,7 +95,7 @@ export function TemplateCommunityHome() {
     {
       name: 'Peter Currey',
       initials: 'PC',
-      role: 'Managing Director · EntireFM',
+      role: 'Managing Director · TAFM',
       specialism: 'Contract Mobilisation & Asset Registers',
       signal: 'Founding Member · 14 Discussions',
     },
@@ -436,7 +436,7 @@ export function TemplateCommunityHome() {
             <div className="lg:col-span-4 space-y-8">
               
               {/* 04. CINEMATIC LIVE ROOM ACCENT */}
-              <div className="bg-[#0B1220] text-white rounded-[6px] overflow-hidden p-6 sm:p-7 relative group shadow-sm space-y-4">
+              <div className="bg-[#0B132B] text-white rounded-[6px] overflow-hidden p-6 sm:p-7 relative group shadow-sm space-y-4">
                 <div className="absolute inset-0 opacity-15">
                   <Image
                     src="/images/editorial/commercial-switchgear-compliance.jpg"

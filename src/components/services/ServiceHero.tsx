@@ -52,13 +52,13 @@ export function ServiceHero({
         className="absolute inset-0 -z-10"
         style={{
           background:
-            'linear-gradient(96deg, rgba(11,18,32,0.96) 0%, rgba(11,18,32,0.90) 42%, rgba(11,18,32,0.68) 78%, rgba(11,18,32,0.48) 100%)',
+            'linear-gradient(96deg, rgba(11,19,43,0.96) 0%, rgba(11,19,43,0.90) 42%, rgba(11,19,43,0.68) 78%, rgba(11,19,43,0.48) 100%)',
         }}
       />
       <div
         aria-hidden="true"
         className="absolute inset-x-0 bottom-0 -z-10 h-36"
-        style={{ background: 'linear-gradient(to top, rgba(11,18,32,1), transparent)' }}
+        style={{ background: 'linear-gradient(to top, rgba(11,19,43,1), transparent)' }}
       />
       <div
         aria-hidden="true"

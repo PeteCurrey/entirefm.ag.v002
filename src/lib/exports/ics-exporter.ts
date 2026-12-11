@@ -45,7 +45,7 @@ export function generateIcsCalendar(
   const lines: string[] = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//EntireFM//FM Planning Toolkit//EN',
+    'PRODID:-//TAFM//FM Planning Toolkit//EN',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     `X-WR-CALNAME:${escapeIcsText(calendarName)}`,
@@ -60,7 +60,7 @@ export function generateIcsCalendar(
 
     lines.push(
       'BEGIN:VEVENT',
-      `UID:${escapeIcsText(event.id)}@entirefm.com`,
+      `UID:${escapeIcsText(event.id)}@tafm.co.uk`,
       `DTSTAMP:${dtstamp}`,
       `DTSTART:${formatIcsDate(start)}`,
       `DTEND:${formatIcsDate(end)}`,

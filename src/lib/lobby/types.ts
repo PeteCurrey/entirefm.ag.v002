@@ -122,7 +122,7 @@ export interface EngineersNoteData {
   engineerTip?: string;
 }
 
-/** Specialist fields for Ask EntireFM */
+/** Specialist fields for Ask TAFM */
 export interface AskEntireFMData {
   question: string;
   askedBy: string;

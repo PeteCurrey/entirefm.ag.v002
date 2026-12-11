@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — PROCUREMENT CONNECTOR (OCDS)
+ * TAFM LIVE INTELLIGENCE PLATFORM — PROCUREMENT CONNECTOR (OCDS)
  * ===================================================================
  * Ingests live public sector tenders, framework notices, and contract award
  * notices from Contracts Finder & Find a Tender Service.
@@ -29,7 +29,7 @@ export class ProcurementConnector {
 
       const res = await fetch(url.toString(), {
         headers: {
-          'User-Agent': 'EntireFM-Procurement-Intelligence/1.0 (+https://entirefm.com/lobby)',
+          'User-Agent': 'TAFM-Procurement-Intelligence/1.0 (+https://tafm.co.uk/lobby)',
           Accept: 'application/json',
         },
         signal: AbortSignal.timeout(8000),

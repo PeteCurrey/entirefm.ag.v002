@@ -77,7 +77,7 @@ export async function POST(req: NextRequest) {
     if (action === 'add-note' && id && note) {
       const updated = await addApplicationNote(id, {
         authorName: authorName || session.email || 'Admin User',
-        authorEmail: session.email || 'admin@entirefm.com',
+        authorEmail: session.email || 'admin@tafm.co.uk',
         content: note,
       });
       if (!updated) return NextResponse.json({ error: 'Application not found' }, { status: 404 });

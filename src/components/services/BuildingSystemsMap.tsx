@@ -23,8 +23,8 @@ const SYSTEMS: BuildingSystem[] = [
     name: 'Electrical Distribution & HV/LV Switchgear',
     category: 'POWER INFRASTRUCTURE',
     description: 'Centralised main switchboards, distribution panels, busbars, power factor correction, and sub-circuit monitoring ensuring uninterrupted electrical supply.',
-    imageSrc: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
-    imageAlt: 'EntireFM engineer testing a commercial switchgear board',
+    imageSrc: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
+    imageAlt: 'TAFM engineer testing a commercial switchgear board',
     icon: Zap,
     keyComponents: ['Main LV Switchboards', 'Distribution Boards (DBs)', 'Thermal Imaging Inspection', 'Sub-metering Systems'],
     statutoryStandard: 'BS 7671 IET Wiring Regulations & Periodic EICR Auditing',
@@ -34,8 +34,8 @@ const SYSTEMS: BuildingSystem[] = [
     name: 'Commercial HVAC, Cooling & Ventilation',
     category: 'CLIMATE & AIR QUALITY',
     description: 'Chillers, air handling units (AHUs), VRV/VRF air conditioning, extract fans, and ductwork networks maintaining thermal comfort and fresh air volume.',
-    imageSrc: '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
-    imageAlt: 'EntireFM engineers inspecting rooftop air handling units',
+    imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
+    imageAlt: 'TAFM engineers inspecting rooftop air handling units',
     icon: Wind,
     keyComponents: ['Rooftop Chiller Plant', 'Air Handling Units (AHUs)', 'VRV/VRF Cassettes', 'Extract & LEV Systems'],
     statutoryStandard: 'F-Gas Fluorinated Greenhouse Gas Regulations & TM44 Energy Inspections',
@@ -45,8 +45,8 @@ const SYSTEMS: BuildingSystem[] = [
     name: 'Lighting & Emergency Discharge Systems',
     category: 'ILLUMINATION & COMPLIANCE',
     description: 'Automated architectural lighting, DALI control interfaces, and dedicated battery-backed emergency luminaire networks with automated discharge testing.',
-    imageSrc: '/images/editorial/entirefm-distribution-board-testing-2000w.webp',
-    imageAlt: 'EntireFM engineer testing emergency lighting circuits',
+    imageSrc: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
+    imageAlt: 'TAFM engineer testing emergency lighting circuits',
     icon: Lightbulb,
     keyComponents: ['DALI & PIR Controls', '3-Hour Emergency Luminaires', 'Central Battery Units', 'Exit Signage Arrays'],
     statutoryStandard: 'BS 5266-1 Code of Practice for Emergency Lighting of Premises',
@@ -56,8 +56,8 @@ const SYSTEMS: BuildingSystem[] = [
     name: 'Commercial Boilers, Plantroom & Water Services',
     category: 'HEATING & WATER HYGIENE',
     description: 'Commercial gas boiler plant, pressurisation booster sets, calorifiers, circulation pumps, and water hygiene infrastructure.',
-    imageSrc: '/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp',
-    imageAlt: 'EntireFM engineers servicing plant room pumps and pipework',
+    imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+    imageAlt: 'TAFM engineers servicing plant room pumps and pipework',
     icon: Flame,
     keyComponents: ['Commercial Condensing Boilers', 'Pressurisation Booster Pumps', 'Expansion Vessels', 'Calorifiers & TMVs'],
     statutoryStandard: 'L8 ACoP Legionella Control & Commercial Gas Safety Regulations',
@@ -67,8 +67,8 @@ const SYSTEMS: BuildingSystem[] = [
     name: 'Access Control, Barriers & Automation',
     category: 'SECURITY & BUILDING ACCESS',
     description: 'Integrated keycard access control, automated pedestrian speedlanes, vehicle barrier gates, and BMS system automation interfaces.',
-    imageSrc: '/images/editorial/entirefm-access-control-install-2000w.webp',
-    imageAlt: 'EntireFM engineer installing commercial access control equipment',
+    imageSrc: '/images/tafm/tafm-security-access-control.jpg',
+    imageAlt: 'TAFM engineer installing commercial access control equipment',
     icon: KeyRound,
     keyComponents: ['Contactless Card Readers', 'Automated Rising Barriers', 'Turnstile Speedlanes', 'Intercom & Maglocks'],
     statutoryStandard: 'BS EN 60839 Electronic Access Control Systems Standards',
@@ -78,8 +78,8 @@ const SYSTEMS: BuildingSystem[] = [
     name: 'Fire Detection & Life-Safety Infrastructure',
     category: 'CRITICAL ASSET PROTECTION',
     description: 'Addressable smoke detection networks, manual call points, automatic opening vents (AOV), dry riser testing, and fire damper drop tests.',
-    imageSrc: '/images/editorial/entirefm-engineers-office-testing-2000w.webp',
-    imageAlt: 'EntireFM engineers inspecting critical building life safety interfaces',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    imageAlt: 'TAFM engineers inspecting critical building life safety interfaces',
     icon: ShieldAlert,
     keyComponents: ['Addressable Fire Panels', 'AOV Smoke Ventilation', 'Dry Riser Inlets', 'Fire Damper Drops'],
     statutoryStandard: 'BS 5839 Fire Detection and Alarm Systems for Buildings',
@@ -111,7 +111,7 @@ export function BuildingSystemsMap() {
             Commercial Building Systems Map
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed font-light">
-            Commercial buildings rely on deeply interconnected mechanical, electrical, and public health systems. EntireFM delivers single-contract management across the complete building ecosystem.
+            Commercial buildings rely on deeply interconnected mechanical, electrical, and public health systems. TAFM delivers single-contract management across the complete building ecosystem.
           </p>
         </div>
 

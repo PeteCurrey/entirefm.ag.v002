@@ -12,15 +12,15 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** Facilities Management Services Lincoln | EntireFM
-* **Historic Meta Description:** Deliverying bespoke facilities management services to clients throughout Lincoln with a focus on quality & efficiency. Choose EntireFM, choose excellence.
+* **Historic Title:** Facilities Management Services Lincoln | TAFM
+* **Historic Meta Description:** Deliverying bespoke facilities management services to clients throughout Lincoln with a focus on quality & efficiency. Choose TAFM, choose excellence.
 * **Historic H1:** Facilities Management | Building Maintenance | Property Management | Cleaning Services Lincoln Facilities Management Services
 * **Historic Search Intent:** Target primary commercial and local queries around .
 
 ### Generation 2 (Wix Studio)
-* **Historic Title:** Facilities Management Services Lincoln | EntireFM
-* **Historic Meta Description:** Deliverying bespoke facilities management services to clients throughout Lincoln with a focus on quality & efficiency. Choose EntireFM, choose excellence.
-* **Historic H1:** EntireFM Lincoln - Bespoke Facilities Management Services Facilities management in Lincoln for retail stores & shopping centres. Facilities management in Lincoln for residential apartment blocks, private estates & managing agents. Facilities management in Lincoln for sports & leisure venues. Facilities management in Lincoln for industrial, factory & manufacturing clients. Facilities management in Lincoln for transport, bus & train station clients. Facilities management in Lincoln for office, corporate & commercial sites. Facilities management in Lincoln for warehouse & logistic sites. Facilities management in Lincoln for construction & property development industry. Facilities management in Lincoln for aviation environments & auxiliary sites. Facilities management in Lincoln for truck stops & service stations.
+* **Historic Title:** Facilities Management Services Lincoln | TAFM
+* **Historic Meta Description:** Deliverying bespoke facilities management services to clients throughout Lincoln with a focus on quality & efficiency. Choose TAFM, choose excellence.
+* **Historic H1:** TAFM Lincoln - Bespoke Facilities Management Services Facilities management in Lincoln for retail stores & shopping centres. Facilities management in Lincoln for residential apartment blocks, private estates & managing agents. Facilities management in Lincoln for sports & leisure venues. Facilities management in Lincoln for industrial, factory & manufacturing clients. Facilities management in Lincoln for transport, bus & train station clients. Facilities management in Lincoln for office, corporate & commercial sites. Facilities management in Lincoln for warehouse & logistic sites. Facilities management in Lincoln for construction & property development industry. Facilities management in Lincoln for aviation environments & auxiliary sites. Facilities management in Lincoln for truck stops & service stations.
 
 ---
 

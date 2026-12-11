@@ -1,7 +1,7 @@
 /**
  * CLIENT PORTAL — CLIENT INVOICES
  * Clients see their own invoices only.
- * NEVER expose: supplier invoices, supplier costs, EntireFM margin.
+ * NEVER expose: supplier invoices, supplier costs, TAFM margin.
  */
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';

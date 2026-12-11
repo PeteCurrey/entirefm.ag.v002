@@ -9,7 +9,7 @@ import {
 } from '@/server/suppliers/supplier-auth-store';
 
 export const metadata = {
-  title: 'Partner Network Status | EntireFM Supplier Portal',
+  title: { absolute: 'Partner Network Status | TAFM Supplier Portal' },
   description: 'Manage your Partner Network status, authorized technical scopes, and assurance records.',
 };
 
@@ -54,7 +54,7 @@ export default async function SupplierPortalMembershipPage() {
             <p className="text-xs text-slate-500 font-light">
               {isApproved
                 ? 'Authorized supplier partner status with active digital portal access, document vault storage, and compliance administration.'
-                : 'Technical qualification, document vetting, and compliance review in progress with EntireFM Supplier Management.'}
+                : 'Technical qualification, document vetting, and compliance review in progress with TAFM Supplier Management.'}
             </p>
           </div>
 

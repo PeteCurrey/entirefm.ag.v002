@@ -87,7 +87,7 @@ export function ContractorPlatformPreview() {
   return (
     <div ref={containerRef} className="w-full rounded-md border border-slate-200 bg-white shadow-xl overflow-hidden text-slate-900">
       {/* 1. Browser / App Chrome Bar */}
-      <div className="bg-[#1E293B] px-4 py-3 border-b border-slate-700 flex flex-wrap items-center justify-between gap-3 text-white">
+      <div className="bg-[#1C2541] px-4 py-3 border-b border-slate-700 flex flex-wrap items-center justify-between gap-3 text-white">
         <div className="flex items-center gap-3">
           <div className="flex items-center gap-1.5">
             <span className="w-3 h-3 rounded-full bg-rose-500/80 inline-block" />
@@ -96,9 +96,9 @@ export function ContractorPlatformPreview() {
           </div>
           <div className="h-4 w-px bg-slate-700 hidden sm:block" />
           <div className="flex items-center gap-2 text-xs font-mono text-slate-300">
-            <span className="text-slate-400">platform.entirefm.com</span>
+            <span className="text-slate-400">platform.tafm.co.uk</span>
             <span className="text-slate-600">/</span>
-            <span className="text-[#EA580C] font-semibold">contractor</span>
+            <span className="text-[#FF7A00] font-semibold">contractor</span>
           </div>
         </div>
 
@@ -114,22 +114,22 @@ export function ContractorPlatformPreview() {
       </div>
 
       {/* 2. Platform Navigation Bar */}
-      <div className="bg-[#FAFAF8] border-b border-[#E8E8E5] px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div className="bg-[#FBFBFA] border-b border-[#E4E7ED] px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-3">
           <div className="flex items-center gap-2 shrink-0">
             <CafmBrandMark size="sm" />
             <span className="text-sm font-semibold tracking-tight text-slate-900">
-              Entire<span className="text-[#EA580C]">FM</span>
+              T<span className="text-[#FF7A00]">A</span>FM
             </span>
-            <span className="rounded border border-[#E8E8E5] bg-white px-1.5 py-0.5 text-[9.5px] uppercase font-bold tracking-wider text-slate-600">
+            <span className="rounded border border-[#E4E7ED] bg-white px-1.5 py-0.5 text-[9.5px] uppercase font-bold tracking-wider text-slate-600">
               Contractor
             </span>
           </div>
 
-          <div className="h-4 w-px bg-[#E8E8E5] hidden sm:block" />
+          <div className="h-4 w-px bg-[#E4E7ED] hidden sm:block" />
 
           <div className="hidden sm:flex items-center gap-1.5 text-xs text-slate-600">
-            <Building2 className="w-3.5 h-3.5 text-[#EA580C]" />
+            <Building2 className="w-3.5 h-3.5 text-[#FF7A00]" />
             <span className="font-medium text-slate-900">Apex M&amp;E Ltd</span>
             <span className="text-slate-400 text-[10px] font-mono">(CH: 08492014)</span>
           </div>
@@ -154,7 +154,7 @@ export function ContractorPlatformPreview() {
                 onClick={() => setActiveTab(tab.key as TabKey)}
                 className={`flex items-center gap-1.5 px-3 py-1.5 rounded text-xs font-medium transition-all whitespace-nowrap ${
                   isActive
-                    ? 'bg-[#EA580C] text-white shadow-xs'
+                    ? 'bg-[#FF7A00] text-white shadow-xs'
                     : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200/60'
                 }`}
               >
@@ -167,7 +167,7 @@ export function ContractorPlatformPreview() {
       </div>
 
       {/* 3. Interactive Main View Content */}
-      <div className="p-4 sm:p-6 lg:p-8 bg-[#FAFAF8] min-h-[440px]">
+      <div className="p-4 sm:p-6 lg:p-8 bg-[#FBFBFA] min-h-[440px]">
         {/* VIEW 1: CONTROL CENTRE */}
         {activeTab === 'dashboard' && (
           <div className="space-y-6 animate-in fade-in duration-200">
@@ -175,7 +175,7 @@ export function ContractorPlatformPreview() {
             <div className="rounded-lg border border-slate-200 bg-white p-5 sm:p-6 shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
               <div className="space-y-1">
                 <div className="flex items-center gap-2">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-[#EA580C]">
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-[#FF7A00]">
                     CONTRACTOR OPERATIONS CONTROL
                   </span>
                   <span className="text-[10.5px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">
@@ -191,7 +191,7 @@ export function ContractorPlatformPreview() {
               </div>
 
               <div className="flex items-center gap-2 shrink-0">
-                <span className="text-xs font-medium text-slate-600 px-3 py-2 bg-[#FAFAF8] rounded border border-slate-200">
+                <span className="text-xs font-medium text-slate-600 px-3 py-2 bg-[#FBFBFA] rounded border border-slate-200">
                   Tier: Contractor Member
                 </span>
                 <span className="text-xs font-medium text-emerald-700 px-3 py-2 bg-emerald-50 rounded border border-emerald-200 flex items-center gap-1.5">
@@ -206,7 +206,7 @@ export function ContractorPlatformPreview() {
                 <span className="text-[10px] uppercase font-bold tracking-wider text-slate-400 block">
                   New Job Offers
                 </span>
-                <div className="text-2xl font-bold text-[#EA580C] mt-1 tabular-nums">{pendingCount} Pending</div>
+                <div className="text-2xl font-bold text-[#FF7A00] mt-1 tabular-nums">{pendingCount} Pending</div>
                 <span className="text-[11px] text-slate-500">Requires accept / decline</span>
               </div>
 
@@ -241,14 +241,14 @@ export function ContractorPlatformPreview() {
               <div className="bg-white border border-slate-200 rounded-lg p-5 shadow-xs space-y-3">
                 <div className="flex items-center justify-between border-b border-slate-100 pb-2.5">
                   <div className="flex items-center gap-2">
-                    <Clock className="w-4 h-4 text-[#EA580C]" />
+                    <Clock className="w-4 h-4 text-[#FF7A00]" />
                     <h4 className="text-sm font-semibold text-slate-900">Work Dispatch Pipeline</h4>
                   </div>
                   <span className="text-[11px] text-slate-500">2 matching capability</span>
                 </div>
 
                 <div className="space-y-2.5">
-                  <div className="p-3 rounded border border-slate-200 bg-[#FAFAF8] flex items-center justify-between gap-3">
+                  <div className="p-3 rounded border border-slate-200 bg-[#FBFBFA] flex items-center justify-between gap-3">
                     <div>
                       <div className="text-xs font-semibold text-slate-900">
                         AHU-02 Inverter Drive Fault Investigation
@@ -262,7 +262,7 @@ export function ContractorPlatformPreview() {
                     </span>
                   </div>
 
-                  <div className="p-3 rounded border border-slate-200 bg-[#FAFAF8] flex items-center justify-between gap-3">
+                  <div className="p-3 rounded border border-slate-200 bg-[#FBFBFA] flex items-center justify-between gap-3">
                     <div>
                       <div className="text-xs font-semibold text-slate-900">
                         Quarterly Chiller Glycol &amp; Pressure Inspection
@@ -289,7 +289,7 @@ export function ContractorPlatformPreview() {
                 </div>
 
                 <div className="space-y-2.5">
-                  <div className="p-3 rounded border border-slate-200 bg-[#FAFAF8] flex items-center justify-between">
+                  <div className="p-3 rounded border border-slate-200 bg-[#FBFBFA] flex items-center justify-between">
                     <div className="flex items-center gap-2.5">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                       <div>
@@ -300,7 +300,7 @@ export function ContractorPlatformPreview() {
                     <span className="text-[10.5px] font-mono text-emerald-700 font-medium">VERIFIED</span>
                   </div>
 
-                  <div className="p-3 rounded border border-slate-200 bg-[#FAFAF8] flex items-center justify-between">
+                  <div className="p-3 rounded border border-slate-200 bg-[#FBFBFA] flex items-center justify-between">
                     <div className="flex items-center gap-2.5">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                       <div>
@@ -321,7 +321,7 @@ export function ContractorPlatformPreview() {
           <div className="space-y-6 animate-in fade-in duration-200">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-4">
               <div>
-                <span className="text-[10px] font-bold uppercase tracking-widest text-[#EA580C]">
+                <span className="text-[10px] font-bold uppercase tracking-widest text-[#FF7A00]">
                   DOCUMENT VAULT &amp; VERIFICATION ENGINE
                 </span>
                 <h3 className="text-lg font-bold text-slate-900 mt-0.5">
@@ -358,7 +358,7 @@ export function ContractorPlatformPreview() {
                   </div>
                   <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-600">
                     <span>Renewal: {doc.expiry}</span>
-                    <span className="text-[#EA580C] hover:underline cursor-pointer">View PDF</span>
+                    <span className="text-[#FF7A00] hover:underline cursor-pointer">View PDF</span>
                   </div>
                 </div>
               ))}
@@ -371,7 +371,7 @@ export function ContractorPlatformPreview() {
           <div className="space-y-6 animate-in fade-in duration-200">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-4">
               <div>
-                <span className="text-[10px] font-bold uppercase tracking-widest text-[#EA580C]">
+                <span className="text-[10px] font-bold uppercase tracking-widest text-[#FF7A00]">
                   SAFETY &amp; OPERATIONAL PACKS
                 </span>
                 <h3 className="text-lg font-bold text-slate-900 mt-0.5">
@@ -381,7 +381,7 @@ export function ContractorPlatformPreview() {
                   Generate site-compliant risk assessments, method statements, and operative briefing packs in minutes.
                 </p>
               </div>
-              <button className="text-xs font-bold px-3.5 py-2 rounded bg-[#EA580C] text-white self-start sm:self-auto hover:bg-[#EA580C]/90 transition-all">
+              <button className="text-xs font-bold px-3.5 py-2 rounded bg-[#FF7A00] text-white self-start sm:self-auto hover:bg-[#FF7A00]/90 transition-all">
                 + Create New RAMS
               </button>
             </div>
@@ -402,7 +402,7 @@ export function ContractorPlatformPreview() {
                     APPROVED
                   </span>
                 </div>
-                <div className="p-2.5 rounded bg-[#FAFAF8] border border-slate-100 text-[11px] text-slate-600 space-y-1">
+                <div className="p-2.5 rounded bg-[#FBFBFA] border border-slate-100 text-[11px] text-slate-600 space-y-1">
                   <div>✓ 4 Operatives Signed &amp; Acknowledged</div>
                   <div>✓ Lifting Plan &amp; Slinger Competency Attached</div>
                 </div>
@@ -423,7 +423,7 @@ export function ContractorPlatformPreview() {
                     APPROVED
                   </span>
                 </div>
-                <div className="p-2.5 rounded bg-[#FAFAF8] border border-slate-100 text-[11px] text-slate-600 space-y-1">
+                <div className="p-2.5 rounded bg-[#FBFBFA] border border-slate-100 text-[11px] text-slate-600 space-y-1">
                   <div>✓ 2 Senior Electricians Inducted</div>
                   <div>✓ Lock-Out Tag-Out (LOTO) Matrix Validated</div>
                 </div>
@@ -437,7 +437,7 @@ export function ContractorPlatformPreview() {
           <div className="space-y-6 animate-in fade-in duration-200">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-4">
               <div>
-                <span className="text-[10px] font-bold uppercase tracking-widest text-[#EA580C]">
+                <span className="text-[10px] font-bold uppercase tracking-widest text-[#FF7A00]">
                   FIELD PERSONNEL &amp; QUALIFICATIONS
                 </span>
                 <h3 className="text-lg font-bold text-slate-900 mt-0.5">
@@ -454,7 +454,7 @@ export function ContractorPlatformPreview() {
 
             <div className="overflow-x-auto border border-slate-200 rounded-lg bg-white shadow-xs">
               <table className="w-full text-left text-xs font-sans">
-                <thead className="bg-[#FAFAF8] text-slate-600 uppercase font-semibold text-[10.5px] border-b border-slate-200">
+                <thead className="bg-[#FBFBFA] text-slate-600 uppercase font-semibold text-[10.5px] border-b border-slate-200">
                   <tr>
                     <th className="p-3">Operative Name</th>
                     <th className="p-3">Primary Trade</th>
@@ -493,7 +493,7 @@ export function ContractorPlatformPreview() {
           <div className="space-y-6 animate-in fade-in duration-200">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-4">
               <div>
-                <span className="text-[10px] font-bold uppercase tracking-widest text-[#EA580C]">
+                <span className="text-[10px] font-bold uppercase tracking-widest text-[#FF7A00]">
                   COMMERCIAL TOOLING &amp; PRODUCTIVITY
                 </span>
                 <h3 className="text-lg font-bold text-slate-900 mt-0.5">
@@ -503,7 +503,7 @@ export function ContractorPlatformPreview() {
                   Instant calculations for true hourly labour cost recovery, job gross margin, call-out rates, and travel overheads.
                 </p>
               </div>
-              <span className="text-xs font-bold text-[#EA580C] px-3 py-1.5 rounded bg-orange-50 border border-orange-200 self-start sm:self-auto">
+              <span className="text-xs font-bold text-[#FF7A00] px-3 py-1.5 rounded bg-orange-50 border border-orange-200 self-start sm:self-auto">
                 Included in Membership
               </span>
             </div>
@@ -511,13 +511,13 @@ export function ContractorPlatformPreview() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <div className="p-4 bg-white border border-slate-200 rounded-lg shadow-xs space-y-2.5">
                 <div className="flex items-center gap-2 text-slate-900">
-                  <Calculator className="w-4 h-4 text-[#EA580C]" />
+                  <Calculator className="w-4 h-4 text-[#FF7A00]" />
                   <h4 className="text-xs font-bold">Labour Recovery Rate Model</h4>
                 </div>
                 <p className="text-[11px] text-slate-500 leading-relaxed">
                   Calculate the real overhead recovery requirement per engineer hour including downtime, holiday, van costs, and tooling.
                 </p>
-                <div className="p-2 rounded bg-[#FAFAF8] border border-slate-100 text-[11px] font-mono text-slate-700">
+                <div className="p-2 rounded bg-[#FBFBFA] border border-slate-100 text-[11px] font-mono text-slate-700">
                   Calculated Target: £48.50 / hr
                 </div>
               </div>
@@ -530,7 +530,7 @@ export function ContractorPlatformPreview() {
                 <p className="text-[11px] text-slate-500 leading-relaxed">
                   Simulate material markup, specialist sub-contractors, and blended engineer rates to safeguard project profitability.
                 </p>
-                <div className="p-2 rounded bg-[#FAFAF8] border border-slate-100 text-[11px] font-mono text-emerald-700 font-bold">
+                <div className="p-2 rounded bg-[#FBFBFA] border border-slate-100 text-[11px] font-mono text-emerald-700 font-bold">
                   Target Gross Margin: 32.4%
                 </div>
               </div>
@@ -543,7 +543,7 @@ export function ContractorPlatformPreview() {
                 <p className="text-[11px] text-slate-500 leading-relaxed">
                   Standardise first-hour standby, attendance premiums, and mileage thresholds for 24/7 reactive call-out contracts.
                 </p>
-                <div className="p-2 rounded bg-[#FAFAF8] border border-slate-100 text-[11px] font-mono text-slate-700">
+                <div className="p-2 rounded bg-[#FBFBFA] border border-slate-100 text-[11px] font-mono text-slate-700">
                   OOH Blended Rate: £95.00 / hr
                 </div>
               </div>
@@ -556,7 +556,7 @@ export function ContractorPlatformPreview() {
           <div className="space-y-6 animate-in fade-in duration-200">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-4">
               <div>
-                <span className="text-[10px] font-bold uppercase tracking-widest text-[#EA580C]">
+                <span className="text-[10px] font-bold uppercase tracking-widest text-[#FF7A00]">
                   REGULATORY &amp; TRADE SURVEILLANCE
                 </span>
                 <h3 className="text-lg font-bold text-slate-900 mt-0.5">
@@ -574,7 +574,7 @@ export function ContractorPlatformPreview() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="p-4 bg-white border border-slate-200 rounded-lg shadow-xs space-y-3">
                 <div className="flex items-center justify-between">
-                  <span className="text-[10px] uppercase font-bold text-[#EA580C]">COMPANY WATCH</span>
+                  <span className="text-[10px] uppercase font-bold text-[#FF7A00]">COMPANY WATCH</span>
                   <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-1.5 py-0.5 rounded">
                     GOOD STANDING
                   </span>
@@ -604,11 +604,11 @@ export function ContractorPlatformPreview() {
       <div className="bg-white border-t border-slate-200 px-6 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-600">
         <div className="flex items-center gap-2">
           <span className="h-2 w-2 rounded-full bg-emerald-500 inline-block animate-pulse" />
-          <span>Real-time digital contractor platform included with all EntireFM network memberships.</span>
+          <span>Real-time digital contractor platform included with all TAFM network memberships.</span>
         </div>
         <Link
           href="/suppliers/apply"
-          className="text-[#EA580C] hover:underline font-bold flex items-center gap-1 shrink-0"
+          className="text-[#FF7A00] hover:underline font-bold flex items-center gap-1 shrink-0"
         >
           Apply to Join the Network &rarr;
         </Link>

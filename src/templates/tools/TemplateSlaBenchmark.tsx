@@ -132,14 +132,14 @@ export function TemplateSlaBenchmark({ route, content }: TemplateProps) {
       {
         userInputs,
       },
-      'EntireFM-Commercial-SLA-Benchmark.pdf'
+      'TAFM-Commercial-SLA-Benchmark.pdf'
     );
   };
 
   // Ungated CSV Export
   const handleDownloadCsv = () => {
     const rows = [
-      ['EntireFM Commercial FM SLA & Response Benchmark'],
+      ['TAFM Commercial FM SLA & Response Benchmark'],
       ['Generated Date', new Date().toLocaleDateString('en-GB')],
       ['Estate Alignment Rating', `${evaluations.alignmentPct}%`],
       ['Total Disciplines Evaluated', evaluations.total.toString()],
@@ -165,7 +165,7 @@ export function TemplateSlaBenchmark({ route, content }: TemplateProps) {
       ]),
       [''],
       ['NOTICE', 'Commercial response bands represent standard UK FM Helpdesk practice, not statutory arrival mandates.'],
-      ['ENTIREFM CONTACT', '020 4617 0228 | enquiries@entirefm.com | www.entirefm.com'],
+      ['TAFM CONTACT', '020 4617 0228 | enquiries@tafm.co.uk | www.tafm.co.uk'],
     ];
 
     const csvContent =
@@ -174,7 +174,7 @@ export function TemplateSlaBenchmark({ route, content }: TemplateProps) {
     const encodedUri = encodeURI(csvContent);
     const link = document.createElement('a');
     link.setAttribute('href', encodedUri);
-    link.setAttribute('download', 'EntireFM-SLA-Benchmark-Data.csv');
+    link.setAttribute('download', 'TAFM-SLA-Benchmark-Data.csv');
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -335,7 +335,7 @@ export function TemplateSlaBenchmark({ route, content }: TemplateProps) {
                               }
                               className={`py-1.5 px-1 text-[11px] rounded-xs border text-center transition-all cursor-pointer ${
                                 isSelected
-                                  ? 'bg-[#0B1220] text-white border-[#0B1220] font-medium shadow-2xs'
+                                  ? 'bg-[#0B132B] text-white border-[#0B132B] font-medium shadow-2xs'
                                   : 'bg-slate-50 hover:bg-slate-100 text-slate-700 border-slate-200'
                               }`}
                             >
@@ -433,7 +433,7 @@ export function TemplateSlaBenchmark({ route, content }: TemplateProps) {
                 </div>
 
                 {/* Primary Alignment KPI */}
-                <div className="rounded-sm bg-[#0B1220] p-6 text-white space-y-2 relative overflow-hidden shadow-sm">
+                <div className="rounded-sm bg-[#0B132B] p-6 text-white space-y-2 relative overflow-hidden shadow-sm">
                   <div
                     aria-hidden="true"
                     className="pointer-events-none absolute inset-0 opacity-25"
@@ -615,7 +615,7 @@ export function TemplateSlaBenchmark({ route, content }: TemplateProps) {
           <ToolConversionCTA
             toolName="Commercial FM SLA Benchmark"
             heading="Reviewing your estate FM tender or contractor SLAs?"
-            subheading="EntireFM delivers guaranteed emergency response with direct 24/7 CAFM GPS job tracking, audited first-time fix rates, and dedicated contract managers."
+            subheading="TAFM delivers guaranteed emergency response with direct 24/7 CAFM GPS job tracking, audited first-time fix rates, and dedicated contract managers."
             primaryActionLabel="Request Contract Benchmark"
             primaryActionHref="/contact-us#enquiry"
             secondaryActionLabel="Speak with Technical Ops"

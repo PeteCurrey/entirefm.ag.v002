@@ -76,19 +76,19 @@ export default function ContractorJoinPage() {
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Service',
-              name: 'EntireFM Contractor Network Membership',
+              name: 'TAFM Contractor Network Membership',
               serviceType: 'Contractor Qualification & Network Platform',
               provider: {
                 '@type': 'Organization',
-                name: 'EntireFM',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM',
+                url: 'https://www.tafm.co.uk',
               },
               offers: {
                 '@type': 'Offer',
                 price: '95',
                 priceCurrency: 'GBP',
                 description: 'Annual Contractor Network Membership (£95+VAT/year)',
-                url: 'https://www.entirefm.com/contractors/join',
+                url: 'https://www.tafm.co.uk/contractors/join',
                 availability: 'https://schema.org/InStock',
               },
             }),
@@ -122,7 +122,7 @@ export default function ContractorJoinPage() {
                 What Membership Is — And What It Is Not
               </h2>
               <p className="text-sm font-light text-slate-600 leading-relaxed">
-                We believe in total commercial transparency. Below is an honest summary of the EntireFM Contractor Network proposition.
+                We believe in total commercial transparency. Below is an honest summary of the TAFM Contractor Network proposition.
               </p>
             </div>
 
@@ -139,7 +139,7 @@ export default function ContractorJoinPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-emerald-600 font-bold">•</span>
-                    <span><strong>Operating Portal Access:</strong> EntireCAFM contractor workspace with Document Vault and 90/60/30-day compliance expiry tracking.</span>
+                    <span><strong>Operating Portal Access:</strong> TAFM CAFM contractor workspace with Document Vault and 90/60/30-day compliance expiry tracking.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-emerald-600 font-bold">•</span>
@@ -154,24 +154,24 @@ export default function ContractorJoinPage() {
 
               <div className="p-6 bg-white border border-slate-300 rounded-sm space-y-3 shadow-xs">
                 <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
-                  <AlertCircle className="w-4 h-4 text-[#EA580C] shrink-0" />
+                  <AlertCircle className="w-4 h-4 text-[#FF7A00] shrink-0" />
                   <span>What Membership Does NOT Mean</span>
                 </div>
                 <ul className="space-y-2 text-slate-600 font-light">
                   <li className="flex items-start gap-2">
-                    <span className="text-[#EA580C] font-bold">•</span>
+                    <span className="text-[#FF7A00] font-bold">•</span>
                     <span><strong>No Guaranteed Work:</strong> Membership does NOT guarantee that you will be awarded contracts or receive a set volume of job orders.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-[#EA580C] font-bold">•</span>
-                    <span><strong>No Automatic Client Direct Access:</strong> Work orders are issued through EntireFM operational management, matching specific client requirements.</span>
+                    <span className="text-[#FF7A00] font-bold">•</span>
+                    <span><strong>No Automatic Client Direct Access:</strong> Work orders are issued through TAFM operational management, matching specific client requirements.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-[#EA580C] font-bold">•</span>
+                    <span className="text-[#FF7A00] font-bold">•</span>
                     <span><strong>No Bypass of Quality Standards:</strong> Contractors who fail to uphold service levels, fail to follow RAMS, or let insurances lapse are removed from the active panel.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-[#EA580C] font-bold">•</span>
+                    <span className="text-[#FF7A00] font-bold">•</span>
                     <span><strong>No Hidden Fees:</strong> One single £95 + VAT annual membership. We do not charge per-lead fees or hidden platform deductions.</span>
                   </li>
                 </ul>
@@ -199,34 +199,34 @@ export default function ContractorJoinPage() {
             </Suspense>
 
             {/* Before You Start Checklist */}
-            <div className="bg-[#FAFAF8] border border-slate-200 p-6 sm:p-8 rounded-sm space-y-4 text-xs">
+            <div className="bg-[#FBFBFA] border border-slate-200 p-6 sm:p-8 rounded-sm space-y-4 text-xs">
               <h3 className="text-sm font-semibold text-slate-900">Before You Begin Your Submission:</h3>
               <p className="text-slate-600 font-light">
                 Having the following details readily available will allow you to complete the application in under 15 minutes:
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-slate-700 font-light">
                 <div className="flex items-start gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#EA580C] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#FF7A00] shrink-0 mt-0.5" />
                   <span>Companies House registration number &amp; registered address</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#EA580C] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#FF7A00] shrink-0 mt-0.5" />
                   <span>Operating base postcode &amp; maximum travel radius</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#EA580C] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#FF7A00] shrink-0 mt-0.5" />
                   <span>Public Liability policy details (£5M–£10M limit)</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#EA580C] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#FF7A00] shrink-0 mt-0.5" />
                   <span>Trade competency details (NICEIC, Gas Safe, Refcom, BAFE, etc.)</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#EA580C] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#FF7A00] shrink-0 mt-0.5" />
                   <span>SSIP scheme reference (CHAS, SafeContractor, or Constructionline)</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#EA580C] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#FF7A00] shrink-0 mt-0.5" />
                   <span>Payment card for £95 + VAT annual membership fee</span>
                 </div>
               </div>
@@ -254,7 +254,7 @@ export default function ContractorJoinPage() {
                   className="p-6 bg-white border border-slate-200 rounded-sm space-y-2 flex flex-col justify-between"
                 >
                   <div>
-                    <span className="text-[11px] font-mono font-bold text-[#EA580C] block mb-1">
+                    <span className="text-[11px] font-mono font-bold text-[#FF7A00] block mb-1">
                       PHASE {stage.num}
                     </span>
                     <h3 className="text-base font-semibold text-slate-900">{stage.title}</h3>

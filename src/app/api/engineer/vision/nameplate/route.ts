@@ -25,7 +25,7 @@ export async function POST(request: NextRequest) {
 
   let existingAsset: any = undefined;
   if (assetId) {
-    const { data: assets } = await dbQuery<any[]>(`assets?id=eq.${assetId}&select=manufacturer,model,serial_number`);
+    const { data: assets } = await dbQuery<any[]>(`assets?id=eq.${encodeURIComponent(assetId)}&select=manufacturer,model,serial_number`);
     if (assets && assets.length > 0) existingAsset = assets[0];
   }
 

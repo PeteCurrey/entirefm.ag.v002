@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CANONICAL MODEL ROUTER (Phase 0M)
+ * TAFM CANONICAL MODEL ROUTER (Phase 0M)
  * ==========================================
  * Provider-neutral, resilient AI orchestration router.
  *

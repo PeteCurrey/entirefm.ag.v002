@@ -6,7 +6,7 @@ import { listContractorDocuments } from '@/server/contractor/document-engine';
 import { TemplateLibraryClient } from '@/components/contractor/TemplateLibraryClient';
 
 export const metadata: Metadata = {
-  title: 'Business Documents & Templates — Contractor Business Toolkit | EntireFM',
+  title: { absolute: 'Business Documents & Templates — Contractor Business Toolkit | TAFM' },
   description: 'Editable, reusable trade templates, RAMS, and service reports branded to your business.',
   robots: { index: false, follow: false, nocache: true },
 };

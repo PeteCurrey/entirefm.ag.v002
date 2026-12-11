@@ -23,10 +23,10 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Legal, Data & Governance Centre | EntireFM',
-  description: 'Authoritative UK legal policies, UK GDPR privacy notices, responsible AI transparency, client terms, contractor standards, and corporate governance for EntireFM.',
+  title: { absolute: 'Legal, Data & Governance Centre | TAFM' },
+  description: 'Authoritative UK legal policies, UK GDPR privacy notices, responsible AI transparency, client terms, contractor standards, and corporate governance for TAFM.',
   alternates: {
-    canonical: 'https://www.entirefm.com/legal',
+    canonical: 'https://www.tafm.co.uk/legal',
   },
 };
 
@@ -58,7 +58,7 @@ export default function LegalHubPage() {
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -right-[10%] -top-[50%] h-[36rem] w-[36rem] rounded-full opacity-20 blur-[120px]"
-            style={{ background: 'radial-gradient(circle, #4F46E5 0%, transparent 70%)' }}
+            style={{ background: 'radial-gradient(circle, #E86A00 0%, transparent 70%)' }}
           />
 
           <div className="container-custom relative">
@@ -68,7 +68,7 @@ export default function LegalHubPage() {
                 Legal, Data & Governance Centre
               </h1>
               <p className="text-base text-slate-300 leading-relaxed sm:text-lg font-light">
-                The authoritative legal, privacy, technology ethics, and compliance framework governing EntireFM operations, client contracts, contractor networks, and digital CAFM platforms.
+                The authoritative legal, privacy, technology ethics, and compliance framework governing TAFM operations, client contracts, contractor networks, and digital CAFM platforms.
               </p>
 
               {/* Quick Jump Bar */}
@@ -92,7 +92,7 @@ export default function LegalHubPage() {
           <div className="container-custom">
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 text-xs text-slate-600">
               <div className="flex items-start gap-2.5">
-                <ShieldCheck className="h-4 w-4 shrink-0 text-indigo-600 mt-0.5" />
+                <ShieldCheck className="h-4 w-4 shrink-0 text-brand-electric-ink mt-0.5" />
                 <div>
                   <span className="font-light text-slate-900 block">UK Legal Entity</span>
                   <span>{LEGAL_CONFIG.tradingStatement}</span>
@@ -100,7 +100,7 @@ export default function LegalHubPage() {
               </div>
 
               <div className="flex items-start gap-2.5">
-                <Lock className="h-4 w-4 shrink-0 text-indigo-600 mt-0.5" />
+                <Lock className="h-4 w-4 shrink-0 text-brand-electric-ink mt-0.5" />
                 <div>
                   <span className="font-light text-slate-900 block">Company Registration</span>
                   <span>No. {LEGAL_CONFIG.companyNumber} (England & Wales)</span>
@@ -108,17 +108,17 @@ export default function LegalHubPage() {
               </div>
 
               <div className="flex items-start gap-2.5">
-                <FileText className="h-4 w-4 shrink-0 text-indigo-600 mt-0.5" />
+                <FileText className="h-4 w-4 shrink-0 text-brand-electric-ink mt-0.5" />
                 <div>
                   <span className="font-light text-slate-900 block">Data Protection Officer</span>
-                  <a href={`mailto:${LEGAL_CONFIG.dataProtectionOfficer.email}`} className="text-indigo-600 hover:underline">
+                  <a href={`mailto:${LEGAL_CONFIG.dataProtectionOfficer.email}`} className="text-brand-electric-ink hover:underline">
                     {LEGAL_CONFIG.dataProtectionOfficer.email}
                   </a>
                 </div>
               </div>
 
               <div className="flex items-start gap-2.5">
-                <CheckCircle2 className="h-4 w-4 shrink-0 text-indigo-600 mt-0.5" />
+                <CheckCircle2 className="h-4 w-4 shrink-0 text-brand-electric-ink mt-0.5" />
                 <div>
                   <span className="font-light text-slate-900 block">Supervisory Authority</span>
                   <span>Information Commissioner’s Office (ICO)</span>
@@ -141,7 +141,7 @@ export default function LegalHubPage() {
                 <div key={category.id} id={category.slug} className="scroll-mt-24">
                   {/* Category Header */}
                   <div className="flex items-start gap-3.5 border-b border-slate-200 pb-4">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-tint-50 text-brand-electric-ink">
                       <Icon className="h-5 w-5" />
                     </span>
                     <div>
@@ -160,11 +160,11 @@ export default function LegalHubPage() {
                       <Link
                         key={policy.slug}
                         href={`/legal/${policy.slug}`}
-                        className="group flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-6 shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md"
+                        className="group flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-6 shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-purple hover:shadow-md"
                       >
                         <div className="space-y-3">
                           <div className="flex items-center justify-between">
-                            <span className="text-[11px] font-normal uppercase tracking-wider text-indigo-600">
+                            <span className="text-[11px] font-normal uppercase tracking-wider text-brand-electric-ink">
                               v{policy.version}
                             </span>
                             <span className="text-[11px] text-slate-600">
@@ -172,7 +172,7 @@ export default function LegalHubPage() {
                             </span>
                           </div>
 
-                          <h3 className="text-base font-light text-slate-900 group-hover:text-indigo-600">
+                          <h3 className="text-base font-light text-slate-900 group-hover:text-brand-electric-ink">
                             {policy.title}
                           </h3>
 
@@ -181,7 +181,7 @@ export default function LegalHubPage() {
                           </p>
                         </div>
 
-                        <div className="mt-6 flex items-center gap-1.5 border-t border-slate-100 pt-4 text-xs font-normal text-indigo-600 group-hover:text-indigo-700">
+                        <div className="mt-6 flex items-center gap-1.5 border-t border-slate-100 pt-4 text-xs font-normal text-brand-electric-ink group-hover:text-brand-electric-ink">
                           <span>Read Full Policy</span>
                           <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1" />
                         </div>

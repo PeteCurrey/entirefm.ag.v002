@@ -1,5 +1,5 @@
 /**
- * ENTIRECAFM — XERO INTEGRATION & ACCOUNTING INTEGRITY VERIFICATION SUITE
+ * TAFM CAFM — XERO INTEGRATION & ACCOUNTING INTEGRITY VERIFICATION SUITE
  * =======================================================================
  * Executes a comprehensive battery of production-readiness accounting integrity tests:
  * 1. Cryptographic token security (AES-256-GCM round-trip, tampering, secrets redaction)
@@ -53,7 +53,7 @@ function assert(condition: boolean, testName: string, detail?: string) {
 
 async function runSuite() {
   console.log('================================================================');
-  console.log('ENTIRECAFM — XERO ACCOUNTING INTEGRITY VERIFICATION SUITE');
+  console.log('TAFM CAFM — XERO ACCOUNTING INTEGRITY VERIFICATION SUITE');
   console.log('================================================================\n');
 
   // -------------------------------------------------------------
@@ -82,7 +82,7 @@ async function runSuite() {
   assert(tamperCaught, 'Tampered ciphertext is rejected by GCM authentication tag');
 
   // Test 1.3: Secrets Redaction
-  const leakedLog = `Calling Xero with token eyJhbGciOi.secret_here and secret 9876543210. Redirect: https://www.entirefm.com`;
+  const leakedLog = `Calling Xero with token eyJhbGciOi.secret_here and secret 9876543210. Redirect: https://www.tafm.co.uk`;
   const sanitized = redactSecrets(leakedLog);
   assert(!sanitized.includes('eyJhbGciOi'), 'Bearer tokens redacted from log output');
 
@@ -124,7 +124,7 @@ async function runSuite() {
   console.log('▶ [2/8] OAuth 2.0 URL Generation & Granular Scope Governance:');
 
   process.env.XERO_CLIENT_ID = process.env.XERO_CLIENT_ID || 'dummy_client_id_for_url_test';
-  process.env.XERO_REDIRECT_URI = 'https://www.entirefm.com/api/integrations/xero/callback';
+  process.env.XERO_REDIRECT_URI = 'https://www.tafm.co.uk/api/integrations/xero/callback';
 
   // Test state generation
   const generatedState = generateOAuthState();

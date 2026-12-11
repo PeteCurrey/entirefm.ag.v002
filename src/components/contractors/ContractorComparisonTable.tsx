@@ -74,7 +74,7 @@ export function ContractorComparisonTable({
               <tr
                 key={idx}
                 className={`hover:bg-slate-50/80 transition-colors ${
-                  row.highlight ? 'bg-orange-50/40' : idx % 2 === 1 ? 'bg-[#FAFAF8]' : 'bg-white'
+                  row.highlight ? 'bg-orange-50/40' : idx % 2 === 1 ? 'bg-[#FBFBFA]' : 'bg-white'
                 }`}
               >
                 <td className="p-3.5 sm:p-4 font-semibold text-slate-900">

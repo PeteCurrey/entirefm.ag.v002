@@ -5,7 +5,7 @@ import { ShieldCheck, AlertCircle, Clock, CheckCircle2, Upload, FileText } from 
 import { getSupplierComplianceRadar } from '@/server/suppliers/store';
 
 export const metadata = {
-  title: 'Compliance Radar & Expiries | EntireFM Supplier Portal',
+  title: { absolute: 'Compliance Radar & Expiries | TAFM Supplier Portal' },
   description: 'Track 30/60/90-day certification expiries and maintain continuous work eligibility.',
 };
 

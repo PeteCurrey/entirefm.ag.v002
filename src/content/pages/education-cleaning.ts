@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/education-cleaning",
-  "title": "Education Cleaning Services | School & College Contract Cleaning | Entire FM",
+  "title": "Education Cleaning Services | School & College Contract Cleaning | TAFM",
   "metaDescription": "Specialist facilities management for schools, colleges, and universities across the UK. DBS-vetted staff, term-time compliance, and holiday overhaul works.",
   "h1": "Educational Campus & School Term-Time Contract Cleaning",
   "eyebrow": "Education Sector Scope",
   "heroIntro": "Compliant, reliable facilities management supporting schools, academies, colleges, and university campuses. Ensuring safe learning environments, statutory certification, and disciplined safeguarding.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-facade-detail.jpg",
   "historicIntent": "Historic commercial search intent for education cleaning",
   "primaryIntent": "education cleaning services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Safe, Compliant Learning Environments for Students and Staff",
-      "body": "Educational institutions require absolute rigor in safeguarding, statutory compliance, and budget accountability. EntireFM works closely with school business leaders and estate directors to maintain safe, inspiring learning environments."
+      "body": "Educational institutions require absolute rigor in safeguarding, statutory compliance, and budget accountability. TAFM works closely with school business leaders and estate directors to maintain safe, inspiring learning environments."
     }
   ],
   "capabilities": [

@@ -69,7 +69,7 @@ const EMAIL_PREFS: Array<{
   },
   {
     key: 'marketingEmails',
-    label: 'EntireFM commercial communications',
+    label: 'TAFM commercial communications',
     desc: 'Commercial service capabilities, technical case studies and operational announcements.',
   },
 ];
@@ -329,7 +329,7 @@ export function TemplateMemberSettings() {
                 Sign in to manage settings
               </h1>
               <p className="text-sm font-light text-brand-mist/70 leading-relaxed">
-                An active EntireFM Lobby Membership is required to configure communication and
+                An active TAFM Lobby Membership is required to configure communication and
                 visibility preferences.
               </p>
             </div>
@@ -475,7 +475,7 @@ export function TemplateMemberSettings() {
                   <span className="font-sans font-medium text-xs">Security &amp; Data</span>
                 </div>
                 <p className="font-sans leading-relaxed text-brand-mist/50">
-                  Preferences are stored in accordance with UK GDPR and EntireFM Data Governance
+                  Preferences are stored in accordance with UK GDPR and TAFM Data Governance
                   specifications.
                 </p>
                 <div className="pt-2 border-t border-brand-edge-dark/60">
@@ -497,7 +497,7 @@ export function TemplateMemberSettings() {
                     Email Communications
                   </h2>
                   <p className="text-xs text-brand-mist/70 mt-0.5">
-                    Control which EntireFM intelligence briefings, statutory compliance alerts and
+                    Control which TAFM intelligence briefings, statutory compliance alerts and
                     industry notices you receive.
                   </p>
                 </div>
@@ -709,7 +709,7 @@ export function TemplateMemberSettings() {
                     Privacy &amp; Governance
                   </h2>
                   <p className="text-xs text-brand-mist/70 mt-0.5">
-                    Statutory terms governing your EntireFM Lobby Membership and data rights.
+                    Statutory terms governing your TAFM Lobby Membership and data rights.
                   </p>
                 </div>
 
@@ -743,13 +743,13 @@ export function TemplateMemberSettings() {
                     <span>
                       To request account deletion or submit a Subject Access Request (SAR), contact:{' '}
                       <a
-                        href="mailto:privacy@entirefm.com"
+                        href="mailto:privacy@tafm.co.uk"
                         className="text-brand-mist/80 hover:text-white transition-colors"
                       >
-                        privacy@entirefm.com
+                        privacy@tafm.co.uk
                       </a>
                     </span>
-                    <span className="font-normal text-[10px]">EntireFM Ltd &bull; UK DPA 2018</span>
+                    <span className="font-normal text-[10px]">TAFM Ltd &bull; UK DPA 2018</span>
                   </div>
                 </div>
               </section>
@@ -801,7 +801,7 @@ export function TemplateMemberSettings() {
 }
 
 /**
- * Clean, restrained EntireFM Toggle Switch
+ * Clean, restrained TAFM Toggle Switch
  * Width: 40px, Height: 22px
  */
 function CustomToggle({

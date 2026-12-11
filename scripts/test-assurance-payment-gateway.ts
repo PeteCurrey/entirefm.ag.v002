@@ -10,7 +10,7 @@ import { CANONICAL_PUBLIC_PRICING } from '../src/config/supplier-data';
 
 async function testAssurancePaymentGateway() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER ASSURANCE PAYMENT GATEWAY TEST SUITE       ');
+  console.log('  TAFM SUPPLIER ASSURANCE PAYMENT GATEWAY TEST SUITE       ');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   const testSupplierId = 'sup-test-pay-01';
@@ -93,8 +93,8 @@ async function testAssurancePaymentGateway() {
   }
   console.log(`   ✓ Post-Settlement Submission: Status=SUBMITTED (Ref: ${invPaidSubmit.application_reference})`);
 
-  // 6. Testing Authorised EntireFM Admin Fee Waiver
-  console.log('\n6. Testing Authorised EntireFM Admin Fee Waiver...');
+  // 6. Testing Authorised TAFM Admin Fee Waiver
+  console.log('\n6. Testing Authorised TAFM Admin Fee Waiver...');
   const waiverSupplierId = 'sup-test-pay-waiver';
   await saveSupplierOnboardingDraft(waiverSupplierId, {
     legal_company_name: 'Daikin Applied UK Partner Operations',

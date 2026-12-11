@@ -7,6 +7,7 @@
 import { NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { dbQuery } from '@/server/db/client';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -16,7 +17,10 @@ export async function GET(request: Request) {
     return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
   }
 
-  const url = new URL(request.url);
+  const permissionDenied = denyWithoutPermission(session, 'users:view');
+  if (permissionDenied) return permissionDenied;
+
+    const url = new URL(request.url);
   const search = (url.searchParams.get('search') || '').trim();
   const lobbyFilter = url.searchParams.get('lobby'); // 'member' | 'non_member' | 'pending'
   const opFilter = url.searchParams.get('operational'); // 'CONTRACTOR' | 'CLIENT' | 'ENGINEER' | 'NONE'

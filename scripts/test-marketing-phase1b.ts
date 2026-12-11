@@ -3,7 +3,7 @@ import { ALL_ROUTES, getRoute } from '../src/lib/routes/route-registry';
 
 async function runMarketingPhase1bVerificationSuite() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER MARKETING PHASE 1B VERIFICATION SUITE     ');
+  console.log('  TAFM SUPPLIER MARKETING PHASE 1B VERIFICATION SUITE     ');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   // Test 1: Validate Required Public Routes in Registry
@@ -39,7 +39,7 @@ async function runMarketingPhase1bVerificationSuite() {
   }
 
   const criticalKeywords = [
-    'Who can join the EntireFM Supplier Network?',
+    'Who can join the TAFM Supplier Network?',
     'Do you work with SMEs?',
     'Do I need national coverage to apply?',
     'What is scoped supplier approval?',
@@ -50,7 +50,7 @@ async function runMarketingPhase1bVerificationSuite() {
     'Does paying more mean I receive more work?',
     'Can I pay to become a Preferred Supplier?',
     'How are suppliers paid for completed operational work?',
-    'Are Partner Network fees deducted from money EntireFM owes me',
+    'Are Partner Network fees deducted from money TAFM owes me',
   ];
 
   for (const kw of criticalKeywords) {

@@ -20,13 +20,13 @@ export function PaymentPerformanceBanner() {
           {/* Left Column: Editorial Headline & Commitments */}
           <div className="lg:col-span-6 space-y-6">
             <span className="text-[11px] font-normal uppercase tracking-wider text-brand-pink block font-medium">
-              THE ENTIREFM COMMERCIAL PLEDGE
+              THE TAFM COMMERCIAL PLEDGE
             </span>
             <h2 className="text-3xl sm:text-4xl font-extralight tracking-tight text-white leading-tight">
               Predictable Cashflow. Clear Work Orders. Zero Payment Disputes.
             </h2>
             <p className="text-sm sm:text-base text-slate-300 font-light leading-relaxed">
-              We know what frustrates contractors most: vague job scopes, unapproved variations, slow invoice processing, and late payments. EntireFM eliminates operational friction through digital transparency.
+              We know what frustrates contractors most: vague job scopes, unapproved variations, slow invoice processing, and late payments. TAFM eliminates operational friction through digital transparency.
             </p>
 
             <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -75,7 +75,7 @@ export function PaymentPerformanceBanner() {
                 <span className="text-[10px] font-normal uppercase tracking-wider text-slate-400 block">
                   DIGITAL WORK ORDER PIPELINE
                 </span>
-                <h3 className="text-lg font-light text-white">The EntireCAFM Job Cycle</h3>
+                <h3 className="text-lg font-light text-white">The TAFM CAFM Job Cycle</h3>
               </div>
               <div className="px-2.5 py-1 rounded bg-slate-900 border border-slate-700 text-[11px] text-brand-pink font-light">
                 Zero Paperwork
@@ -99,7 +99,7 @@ export function PaymentPerformanceBanner() {
                 {
                   step: '03',
                   title: 'Photographic Evidence & Worksheet',
-                  desc: 'Before/after photographs and digital client signature recorded on-site and uploaded instantly to EntireCAFM.',
+                  desc: 'Before/after photographs and digital client signature recorded on-site and uploaded instantly to TAFM CAFM.',
                   icon: Zap,
                 },
                 {

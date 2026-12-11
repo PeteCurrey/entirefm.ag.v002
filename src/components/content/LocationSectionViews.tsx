@@ -312,7 +312,7 @@ export function LocationCoverageGrid({
 }
 
 /**
- * 10. WHY BUSINESSES IN [LOCATION] USE ENTIREFM
+ * 10. WHY BUSINESSES IN [LOCATION] USE TAFM
  * High-impact commercial value proposition cards
  */
 export function WhyChooseLocationGrid({ city }: { city: string }) {
@@ -345,7 +345,7 @@ export function WhyChooseLocationGrid({ city }: { city: string }) {
         <div className="max-w-2xl mb-12">
           <span className="badge-technical">Commercial Advantage</span>
           <h2 className="text-display-md text-brand-graphite mt-3">
-            Why Businesses in {city} Choose EntireFM
+            Why Businesses in {city} Choose TAFM
           </h2>
           <p className="mt-4 text-base text-slate-600 leading-relaxed">
             A facilities partner that understands the operational realities of {city} commercial estates — protecting asset value, ensuring statutory safety, and reducing administrative friction.

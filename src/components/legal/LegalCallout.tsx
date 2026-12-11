@@ -22,8 +22,8 @@ export function LegalCallout({
       defaultTitle: 'Important Context',
     },
     important: {
-      bg: 'bg-indigo-50/70 border-indigo-200/80 text-slate-800',
-      iconBg: 'bg-indigo-100 text-indigo-700',
+      bg: 'bg-brand-tint-50/70 border-brand-tint-200/80 text-slate-800',
+      iconBg: 'bg-brand-tint-100 text-brand-electric-ink',
       icon: AlertCircle,
       defaultTitle: 'Key Legal Provision',
     },

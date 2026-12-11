@@ -1,5 +1,5 @@
 /**
- * ENTIREFM XERO API HTTP CLIENT
+ * TAFM XERO API HTTP CLIENT
  * ==============================
  * High-reliability, rate-limit resilient HTTP client for Xero Accounting API 2.0.
  *

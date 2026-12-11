@@ -1,5 +1,5 @@
 /**
- * ENTIREFM OPERATIVE ELIGIBILITY ENGINE (CP-04)
+ * TAFM OPERATIVE ELIGIBILITY ENGINE (CP-04)
  * ============================================
  * Multi-layer deterministic eligibility evaluator for job assignments.
  *
@@ -8,7 +8,7 @@
  *   Evaluates:
  *     1. Contractor Organisation Statutory Compliance & Status
  *     2. Approved Trade Discipline
- *     3. Operative Status & EntireFM Approval
+ *     3. Operative Status & TAFM Approval
  *     4. Task-Specific Competencies
  *     5. Required Statutory Qualifications
  *     6. Mandatory Health & Safety Training Refreshers
@@ -124,7 +124,7 @@ export async function evaluateOperativeEligibility(
   }
 
   // ─────────────────────────────────────────────────────────────
-  // LAYER 2: OPERATIVE LIFECYCLE & ENTIREFM APPROVAL
+  // LAYER 2: OPERATIVE LIFECYCLE & TAFM APPROVAL
   // ─────────────────────────────────────────────────────────────
   if (!operative.isActive || operative.employmentStatus === ('LEFT_COMPANY' as any)) {
     failedChecks.push({
@@ -140,26 +140,26 @@ export async function evaluateOperativeEligibility(
     });
   }
 
-  // Check EntireFM Operative Approval (if required)
+  // Check TAFM Operative Approval (if required)
   const approvalStatus = (operative as any).entirefmApprovalStatus || 'APPROVED';
   if (approvalStatus === 'REJECTED') {
     failedChecks.push({
       code: 'ENTIREFM_APPROVAL_REJECTED',
-      title: 'Operative Approval Rejected by EntireFM',
-      detail: (operative as any).entirefmRejectionReason || 'EntireFM operations has rejected this operative for client site attendance.',
+      title: 'Operative Approval Rejected by TAFM',
+      detail: (operative as any).entirefmRejectionReason || 'TAFM operations has rejected this operative for client site attendance.',
       isHardBlock: true,
     });
   } else if (approvalStatus === 'SUSPENDED') {
     failedChecks.push({
       code: 'ENTIREFM_APPROVAL_SUSPENDED',
-      title: 'Operative Temporarily Suspended by EntireFM',
+      title: 'Operative Temporarily Suspended by TAFM',
       detail: 'Operative attendance is temporarily suspended pending investigation.',
       isHardBlock: true,
     });
   } else if (approvalStatus === 'ENTIREFM_REVIEW_REQUIRED') {
     advisoryWarnings.push({
-      title: 'EntireFM Operative Review Pending',
-      detail: 'Operative credentials are currently in EntireFM review queue. Assignment allowed under supervision.',
+      title: 'TAFM Operative Review Pending',
+      detail: 'Operative credentials are currently in TAFM review queue. Assignment allowed under supervision.',
     });
   }
 

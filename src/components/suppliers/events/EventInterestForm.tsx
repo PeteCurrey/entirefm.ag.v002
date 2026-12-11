@@ -67,34 +67,34 @@ export function EventInterestForm() {
   };
 
   return (
-    <section id="event-interest" className="py-20 lg:py-28 bg-[#FFFFFF] border-b border-[#E8E8E5] scroll-mt-24">
+    <section id="event-interest" className="py-20 lg:py-28 bg-[#FFFFFF] border-b border-[#E4E7ED] scroll-mt-24">
       <div className="container-custom max-w-4xl">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-12 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[4px] bg-[#EA580C]/10 border border-[#EA580C]/20">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C]" />
-            <span className="text-[11px] font-bold uppercase tracking-wider text-[#EA580C]">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[4px] bg-[#FF7A00]/10 border border-[#FF7A00]/20">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00]" />
+            <span className="text-[11px] font-bold uppercase tracking-wider text-[#FF7A00]">
               EVENT REGISTRATION &amp; UPDATES
             </span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[#111111] leading-tight">
+          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[#0b132b] leading-tight">
             Register your interest in the Partner Network Programme
           </h2>
-          <p className="text-sm sm:text-base text-[#6D6D68] font-light leading-relaxed">
+          <p className="text-sm sm:text-base text-[#566378] font-light leading-relaxed">
             Tell us about your organization and the topics most relevant to your engineering team. We will send you priority notifications when session dates and venues are confirmed.
           </p>
         </div>
 
         {status === 'success' ? (
-          <div className="bg-[#FAFAF8] border border-[#A7F3D0] rounded-[8px] p-8 sm:p-12 text-center space-y-4 animate-in fade-in zoom-in-95 duration-400">
+          <div className="bg-[#FBFBFA] border border-[#A7F3D0] rounded-[8px] p-8 sm:p-12 text-center space-y-4 animate-in fade-in zoom-in-95 duration-400">
             <div className="w-12 h-12 rounded-full bg-[#ECFDF5] text-[#065F46] flex items-center justify-center mx-auto">
               <CheckCircle2 className="w-6 h-6" />
             </div>
-            <h3 className="text-xl font-semibold text-[#111111]">
+            <h3 className="text-xl font-semibold text-[#0b132b]">
               Thank you for registering your interest
             </h3>
-            <p className="text-xs sm:text-sm text-[#6D6D68] font-light max-w-lg mx-auto leading-relaxed">
-              We have recorded your details for the EntireFM Partner Network event programme. You will receive priority invitation links and calendar invitations as dates are released.
+            <p className="text-xs sm:text-sm text-[#566378] font-light max-w-lg mx-auto leading-relaxed">
+              We have recorded your details for the TAFM Partner Network event programme. You will receive priority invitation links and calendar invitations as dates are released.
             </p>
             <div className="pt-4">
               <button
@@ -112,18 +112,18 @@ export function EventInterestForm() {
                     notes: '',
                   });
                 }}
-                className="px-5 py-2.5 rounded-[4px] bg-white border border-[#E8E8E5] hover:bg-[#FAFAF8] text-xs font-semibold text-[#111111] transition-colors"
+                className="px-5 py-2.5 rounded-[4px] bg-white border border-[#E4E7ED] hover:bg-[#FBFBFA] text-xs font-semibold text-[#0b132b] transition-colors"
               >
                 Submit another enquiry
               </button>
             </div>
           </div>
         ) : (
-          <form onSubmit={handleSubmit} className="bg-[#FAFAF8] border border-[#E8E8E5] rounded-[8px] p-6 sm:p-10 shadow-xs space-y-6">
+          <form onSubmit={handleSubmit} className="bg-[#FBFBFA] border border-[#E4E7ED] rounded-[8px] p-6 sm:p-10 shadow-xs space-y-6">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div>
-                <label className="block text-xs font-semibold text-[#111111] mb-1.5">
-                  First Name <span className="text-[#EA580C]">*</span>
+                <label className="block text-xs font-semibold text-[#0b132b] mb-1.5">
+                  First Name <span className="text-[#FF7A00]">*</span>
                 </label>
                 <input
                   type="text"
@@ -131,13 +131,13 @@ export function EventInterestForm() {
                   value={formData.firstName}
                   onChange={(e) => setFormData({ ...formData, firstName: e.target.value })}
                   placeholder="e.g. John"
-                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E8E8E5] rounded-[4px] text-[#111111] placeholder:text-[#9A9A95] focus:outline-none focus:ring-1 focus:ring-[#EA580C] focus:border-[#EA580C]"
+                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E4E7ED] rounded-[4px] text-[#0b132b] placeholder:text-[#9A9A95] focus:outline-none focus:ring-1 focus:ring-[#FF7A00] focus:border-[#FF7A00]"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#111111] mb-1.5">
-                  Last Name <span className="text-[#EA580C]">*</span>
+                <label className="block text-xs font-semibold text-[#0b132b] mb-1.5">
+                  Last Name <span className="text-[#FF7A00]">*</span>
                 </label>
                 <input
                   type="text"
@@ -145,13 +145,13 @@ export function EventInterestForm() {
                   value={formData.lastName}
                   onChange={(e) => setFormData({ ...formData, lastName: e.target.value })}
                   placeholder="e.g. Smith"
-                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E8E8E5] rounded-[4px] text-[#111111] placeholder:text-[#9A9A95] focus:outline-none focus:ring-1 focus:ring-[#EA580C] focus:border-[#EA580C]"
+                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E4E7ED] rounded-[4px] text-[#0b132b] placeholder:text-[#9A9A95] focus:outline-none focus:ring-1 focus:ring-[#FF7A00] focus:border-[#FF7A00]"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#111111] mb-1.5">
-                  Company / Organization <span className="text-[#EA580C]">*</span>
+                <label className="block text-xs font-semibold text-[#0b132b] mb-1.5">
+                  Company / Organization <span className="text-[#FF7A00]">*</span>
                 </label>
                 <input
                   type="text"
@@ -159,13 +159,13 @@ export function EventInterestForm() {
                   value={formData.company}
                   onChange={(e) => setFormData({ ...formData, company: e.target.value })}
                   placeholder="e.g. Apex Mechanical Engineering Ltd"
-                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E8E8E5] rounded-[4px] text-[#111111] placeholder:text-[#9A9A95] focus:outline-none focus:ring-1 focus:ring-[#EA580C] focus:border-[#EA580C]"
+                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E4E7ED] rounded-[4px] text-[#0b132b] placeholder:text-[#9A9A95] focus:outline-none focus:ring-1 focus:ring-[#FF7A00] focus:border-[#FF7A00]"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#111111] mb-1.5">
-                  Work Email <span className="text-[#EA580C]">*</span>
+                <label className="block text-xs font-semibold text-[#0b132b] mb-1.5">
+                  Work Email <span className="text-[#FF7A00]">*</span>
                 </label>
                 <input
                   type="email"
@@ -173,12 +173,12 @@ export function EventInterestForm() {
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                   placeholder="john@example.co.uk"
-                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E8E8E5] rounded-[4px] text-[#111111] placeholder:text-[#9A9A95] focus:outline-none focus:ring-1 focus:ring-[#EA580C] focus:border-[#EA580C]"
+                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E4E7ED] rounded-[4px] text-[#0b132b] placeholder:text-[#9A9A95] focus:outline-none focus:ring-1 focus:ring-[#FF7A00] focus:border-[#FF7A00]"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#111111] mb-1.5">
+                <label className="block text-xs font-semibold text-[#0b132b] mb-1.5">
                   Direct Phone
                 </label>
                 <input
@@ -186,12 +186,12 @@ export function EventInterestForm() {
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                   placeholder="07123 456789"
-                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E8E8E5] rounded-[4px] text-[#111111] placeholder:text-[#9A9A95] focus:outline-none focus:ring-1 focus:ring-[#EA580C] focus:border-[#EA580C]"
+                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E4E7ED] rounded-[4px] text-[#0b132b] placeholder:text-[#9A9A95] focus:outline-none focus:ring-1 focus:ring-[#FF7A00] focus:border-[#FF7A00]"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#111111] mb-1.5">
+                <label className="block text-xs font-semibold text-[#0b132b] mb-1.5">
                   Your Role / Job Title
                 </label>
                 <input
@@ -199,18 +199,18 @@ export function EventInterestForm() {
                   value={formData.role}
                   onChange={(e) => setFormData({ ...formData, role: e.target.value })}
                   placeholder="e.g. Managing Director / Lead Engineer"
-                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E8E8E5] rounded-[4px] text-[#111111] placeholder:text-[#9A9A95] focus:outline-none focus:ring-1 focus:ring-[#EA580C] focus:border-[#EA580C]"
+                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E4E7ED] rounded-[4px] text-[#0b132b] placeholder:text-[#9A9A95] focus:outline-none focus:ring-1 focus:ring-[#FF7A00] focus:border-[#FF7A00]"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#111111] mb-1.5">
+                <label className="block text-xs font-semibold text-[#0b132b] mb-1.5">
                   Organization Type
                 </label>
                 <select
                   value={formData.interestType}
                   onChange={(e) => setFormData({ ...formData, interestType: e.target.value })}
-                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E8E8E5] rounded-[4px] text-[#111111] focus:outline-none focus:ring-1 focus:ring-[#EA580C] focus:border-[#EA580C]"
+                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E4E7ED] rounded-[4px] text-[#0b132b] focus:outline-none focus:ring-1 focus:ring-[#FF7A00] focus:border-[#FF7A00]"
                 >
                   <option value="Supplier / Contractor">Supplier / Specialist Contractor</option>
                   <option value="Manufacturer / OEM">Equipment Manufacturer / OEM</option>
@@ -221,13 +221,13 @@ export function EventInterestForm() {
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#111111] mb-1.5">
+                <label className="block text-xs font-semibold text-[#0b132b] mb-1.5">
                   Preferred Regional Location
                 </label>
                 <select
                   value={formData.preferredRegion}
                   onChange={(e) => setFormData({ ...formData, preferredRegion: e.target.value })}
-                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E8E8E5] rounded-[4px] text-[#111111] focus:outline-none focus:ring-1 focus:ring-[#EA580C] focus:border-[#EA580C]"
+                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E4E7ED] rounded-[4px] text-[#0b132b] focus:outline-none focus:ring-1 focus:ring-[#FF7A00] focus:border-[#FF7A00]"
                 >
                   <option value="London & South East">London &amp; South East</option>
                   <option value="Manchester & North West">Manchester &amp; North West</option>
@@ -239,7 +239,7 @@ export function EventInterestForm() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-[#111111] mb-1.5">
+              <label className="block text-xs font-semibold text-[#0b132b] mb-1.5">
                 Specific Technical Topics or Areas of Interest (Optional)
               </label>
               <textarea
@@ -247,7 +247,7 @@ export function EventInterestForm() {
                 value={formData.notes}
                 onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
                 placeholder="e.g. Interested in HVAC chiller technical sessions and sponsoring a regional breakfast..."
-                className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E8E8E5] rounded-[4px] text-[#111111] placeholder:text-[#9A9A95] focus:outline-none focus:ring-1 focus:ring-[#EA580C] focus:border-[#EA580C]"
+                className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-[#E4E7ED] rounded-[4px] text-[#0b132b] placeholder:text-[#9A9A95] focus:outline-none focus:ring-1 focus:ring-[#FF7A00] focus:border-[#FF7A00]"
               />
             </div>
 
@@ -300,7 +300,7 @@ export function EventInterestForm() {
               <button
                 type="submit"
                 disabled={status === 'submitting'}
-                className="w-full sm:w-auto px-6 py-3 rounded-[4px] bg-[#EA580C] hover:bg-[#C2410C] text-white text-xs font-semibold uppercase tracking-wider transition-all inline-flex items-center justify-center gap-2 shadow-xs"
+                className="w-full sm:w-auto px-6 py-3 rounded-[4px] bg-[#FF7A00] hover:bg-[#E86A00] text-white text-xs font-semibold uppercase tracking-wider transition-all inline-flex items-center justify-center gap-2 shadow-xs"
               >
                 <span>{status === 'submitting' ? 'Submitting...' : 'Register for Event Notifications'}</span>
                 <Send className="w-3.5 h-3.5" />

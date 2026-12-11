@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession, requireAdminSession } from '@/server/identity';
 import { acceptRisk } from '@/server/compliance';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -16,6 +17,9 @@ export async function POST(
   } catch (err: any) {
     return NextResponse.json({ error: err.message }, { status: 403 });
   }
+
+  const permissionDenied = denyWithoutPermission(session, 'compliance:risk_accept');
+  if (permissionDenied) return permissionDenied;
 
   const { id } = await context.params;
   const body = await req.json();

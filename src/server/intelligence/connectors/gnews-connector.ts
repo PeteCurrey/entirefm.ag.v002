@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — GNEWS CONNECTOR
+ * TAFM LIVE INTELLIGENCE PLATFORM — GNEWS CONNECTOR
  * ======================================================
  * Server-only discovery engine for UK Facilities Management media.
  * Uses GNEWS_API_KEY.
@@ -58,7 +58,7 @@ export class GNewsConnector {
 
       const res = await fetch(url.toString(), {
         headers: {
-          'User-Agent': 'EntireFM-GNews-Discovery-Bot/1.0 (+https://entirefm.com/lobby)',
+          'User-Agent': 'TAFM-GNews-Discovery-Bot/1.0 (+https://tafm.co.uk/lobby)',
           Accept: 'application/json',
         },
         signal: AbortSignal.timeout(6000),

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SLA TARGET RESOLVER (Phase 0M Truth Closeout)
+ * TAFM SLA TARGET RESOLVER (Phase 0M Truth Closeout)
  * =======================================================
  * Canonical resolution of operational SLA targets from contract and service policies.
  *

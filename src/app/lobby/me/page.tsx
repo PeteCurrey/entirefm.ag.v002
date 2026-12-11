@@ -1,7 +1,7 @@
 import { TemplateMyLobby } from '@/templates/discovery/TemplateMyLobby';
 
 export const metadata = {
-  title: 'My Lobby | EntireFM',
+  title: { absolute: 'My Lobby | TAFM' },
   description: 'Your personal facilities management reading room, saved library, following topics, and activity.',
   robots: { index: false, follow: false },
 };

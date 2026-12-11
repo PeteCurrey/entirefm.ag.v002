@@ -89,7 +89,7 @@ export async function ingestGeneralNewsFeed(): Promise<{
   // 1. Fetch BBC News RSS (Business / General UK)
   try {
     const res = await fetch('http://feeds.bbci.co.uk/news/business/rss.xml', {
-      headers: { 'User-Agent': 'EntireFM-Intelligence-Ingestion/1.0' },
+      headers: { 'User-Agent': 'TAFM-Intelligence-Ingestion/1.0' },
       next: { revalidate: 0 },
     });
     if (res.ok) {
@@ -105,7 +105,7 @@ export async function ingestGeneralNewsFeed(): Promise<{
   // 2. Fetch Sky News RSS (Business / UK)
   try {
     const res = await fetch('https://feeds.skynews.com/feeds/rss/business.xml', {
-      headers: { 'User-Agent': 'EntireFM-Intelligence-Ingestion/1.0' },
+      headers: { 'User-Agent': 'TAFM-Intelligence-Ingestion/1.0' },
       next: { revalidate: 0 },
     });
     if (res.ok) {

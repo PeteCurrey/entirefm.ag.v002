@@ -1,5 +1,5 @@
 /**
- * ENTIREFM — RED-02 ASBESTOS & SAFETY GATE TEST SUITE
+ * TAFM — RED-02 ASBESTOS & SAFETY GATE TEST SUITE
  * ====================================================
  * Verifies that System B dispatch executes the statutory Asbestos Safety Gate
  * BEFORE contractor selection and adheres to strict CAR 2012 / Reg 4 rules:
@@ -36,7 +36,7 @@ function assert(condition: boolean, message: string): void {
 
 async function runAsbestosTests() {
   console.log('═════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM RED-02 ASBESTOS & SAFETY GATE TEST SUITE');
+  console.log('  TAFM RED-02 ASBESTOS & SAFETY GATE TEST SUITE');
   console.log('═════════════════════════════════════════════════════════════════\n');
 
   const futureExpiry = '2027-01-01T00:00:00Z';
@@ -130,8 +130,8 @@ async function runAsbestosTests() {
           relevantAreasCovered: ['Plant Room B'],
           inaccessibleAreasRecorded: [],
           dateMadeAvailableToContractor: '2026-05-02',
-          providedByEntity: 'EntireFM Client',
-          contractorRecipientEntity: 'EntireFM Operations',
+          providedByEntity: 'TAFM Client',
+          contractorRecipientEntity: 'TAFM Operations',
         },
       ],
       humanQhseClearedBy: 'qhse_manager_marcus',
@@ -406,7 +406,7 @@ async function runAsbestosTests() {
           relevantAreasCovered: ['North Elevation Wall'],
           inaccessibleAreasRecorded: [],
           dateMadeAvailableToContractor: '2026-08-02',
-          providedByEntity: 'EntireFM QHSE',
+          providedByEntity: 'TAFM QHSE',
           contractorRecipientEntity: 'Safe Air Ltd',
         },
       ],

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM DATA IMPORT & EXTERNAL PROVENANCE TYPES (Phase 0I-PRE)
+ * TAFM DATA IMPORT & EXTERNAL PROVENANCE TYPES (Phase 0I-PRE)
  * =============================================================
  */
 
@@ -71,7 +71,7 @@ export interface ImportFieldDiff {
   newValue: string | null;
 }
 
-/** Conflict provenance when an EntireFM user has enriched a field after last import */
+/** Conflict provenance when a TAFM user has enriched a field after last import */
 export interface ImportConflictDetail {
   field: string;
   lastImportedValue: string | null;

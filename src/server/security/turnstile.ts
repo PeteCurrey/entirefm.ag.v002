@@ -1,5 +1,5 @@
 /**
- * ENTIREFM REGISTRATION SECURITY — CLOUDFLARE TURNSTILE SERVER VALIDATOR
+ * TAFM REGISTRATION SECURITY — CLOUDFLARE TURNSTILE SERVER VALIDATOR
  * ========================================================================
  * Validates Turnstile tokens server-side using the Cloudflare siteverify API.
  *

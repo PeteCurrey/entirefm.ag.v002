@@ -1,4 +1,4 @@
-# EntireFM Topical Authority Map
+# TAFM Topical Authority Map
 
 ## 1. Structure of Topical Clusters
 This authority map defines the relationship across commercial service pages, interactive tools, statutory compliance guides, glossary terms, and our new evergreen guides:

@@ -55,13 +55,13 @@ export function StepOutputs({ outputs, onChange }: StepOutputsProps) {
               className={`p-4 rounded-sm border text-left transition-all flex items-center justify-between group ${
                 isSelected
                   ? isNotSure 
-                    ? 'bg-purple-950/40 border-purple-400 text-white shadow-glow-sm'
+                    ? 'bg-brand-carbon/40 border-brand-electric-bright text-white shadow-glow-sm'
                     : 'bg-brand-pink/15 border-brand-pink text-white shadow-glow-sm'
                   : 'bg-brand-carbon border-brand-edge-dark text-slate-300 hover:border-white/30 hover:bg-white/[0.04]'
               }`}
             >
               <div className="flex items-center gap-2">
-                {isNotSure && <Sparkles className="w-3.5 h-3.5 text-purple-400 shrink-0" />}
+                {isNotSure && <Sparkles className="w-3.5 h-3.5 text-brand-electric-bright shrink-0" />}
                 <span className="text-xs sm:text-sm font-normal group-hover:text-white transition-colors">
                   {opt.label}
                 </span>
@@ -69,7 +69,7 @@ export function StepOutputs({ outputs, onChange }: StepOutputsProps) {
 
               <div className={`w-4 h-4 rounded-sm border flex items-center justify-center shrink-0 ml-2 transition-colors ${
                 isSelected 
-                  ? isNotSure ? 'border-purple-400 bg-purple-500 text-white' : 'border-brand-pink bg-brand-pink text-white' 
+                  ? isNotSure ? 'border-brand-electric-bright bg-brand-electric text-white' : 'border-brand-pink bg-brand-pink text-white' 
                   : 'border-slate-600 bg-brand-graphite'
               }`}>
                 {isSelected && <Check className="w-3 h-3 stroke-[3]" />}

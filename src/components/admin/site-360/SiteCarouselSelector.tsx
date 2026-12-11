@@ -32,8 +32,8 @@ export function SiteCarouselSelector({
   };
 
   return (
-    <div className="relative rounded-[14px] border border-[#E4E4E1] bg-[#FFFFFF] p-3 shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
-      <div className="flex items-center justify-between px-2 pb-2 border-b border-[#E4E4E1] mb-2 font-medium text-[10.5px] uppercase tracking-wider text-[#686866]">
+    <div className="relative rounded-[14px] border border-[#E4E7ED] bg-[#FFFFFF] p-3 shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+      <div className="flex items-center justify-between px-2 pb-2 border-b border-[#E4E7ED] mb-2 font-medium text-[10.5px] uppercase tracking-wider text-[#686866]">
         <span>ESTATE PORTFOLIO SELECTOR · RAPID DOCK</span>
         <span>{sites.length} PROPERTIES REGISTERED</span>
       </div>
@@ -42,7 +42,7 @@ export function SiteCarouselSelector({
         {/* Scroll Left Button */}
         <button
           onClick={() => scroll('left')}
-          className="absolute -left-2 z-10 flex h-7 w-7 items-center justify-center rounded-full border border-[#E4E4E1] bg-[#FFFFFF] shadow-md hover:bg-[#F5F5F3] text-[#101010]"
+          className="absolute -left-2 z-10 flex h-7 w-7 items-center justify-center rounded-full border border-[#E4E7ED] bg-[#FFFFFF] shadow-md hover:bg-[#F7F7F6] text-[#101010]"
         >
           <ChevronLeft className="h-4 w-4" />
         </button>
@@ -61,15 +61,15 @@ export function SiteCarouselSelector({
                 onClick={() => onSelectSite(site.id)}
                 className={`group relative flex items-center gap-3 rounded-[10px] border p-2 text-left shrink-0 transition-all duration-200 ${
                   isSelected
-                    ? 'border-[#FF6B24] bg-[#FFF7ED] ring-2 ring-[#FF6B24] shadow-sm'
-                    : 'border-[#E4E4E1] bg-[#FFFFFF] hover:border-[#D1D1CD] hover:bg-[#F5F5F3]'
+                    ? 'border-[#FF9440] bg-[#FFF7ED] ring-2 ring-[#FF9440] shadow-sm'
+                    : 'border-[#E4E7ED] bg-[#FFFFFF] hover:border-[#D1D1CD] hover:bg-[#F7F7F6]'
                 }`}
                 style={{ width: '220px' }}
               >
                 {/* Thumbnail Image */}
-                <div className="relative h-12 w-12 rounded-[6px] overflow-hidden bg-[#F0F0EE] shrink-0 border border-[#E4E4E1]">
+                <div className="relative h-12 w-12 rounded-[6px] overflow-hidden bg-[#EFF0F3] shrink-0 border border-[#E4E7ED]">
                   <Image
-                    src={site.heroImageUrl || '/images/EntireFM 01.png'}
+                    src={site.heroImageUrl || '/images/tafm/tafm-building-safety-facade.jpg'}
                     alt={site.name}
                     fill
                     className="object-cover"
@@ -87,7 +87,7 @@ export function SiteCarouselSelector({
 
                 {/* Details */}
                 <div className="min-w-0 flex-1">
-                  <div className="text-[10px] text-[#FF6B24] font-light truncate">
+                  <div className="text-[10px] text-[#FF9440] font-light truncate">
                     {site.site_code}
                   </div>
                   <div className="font-normal text-[12px] text-[#101010] truncate">
@@ -95,7 +95,7 @@ export function SiteCarouselSelector({
                   </div>
                   <div className="text-[10.5px] text-[#686866] truncate mt-0.5 flex items-center gap-1">
                     <span>{site.city}</span>
-                    <span className="text-[#9B9B97]">·</span>
+                    <span className="text-[#8B96A7]">·</span>
                     <span className="font-normal text-[10px]">
                       {site.openJobsCount || 0} jobs
                     </span>
@@ -109,7 +109,7 @@ export function SiteCarouselSelector({
         {/* Scroll Right Button */}
         <button
           onClick={() => scroll('right')}
-          className="absolute -right-2 z-10 flex h-7 w-7 items-center justify-center rounded-full border border-[#E4E4E1] bg-[#FFFFFF] shadow-md hover:bg-[#F5F5F3] text-[#101010]"
+          className="absolute -right-2 z-10 flex h-7 w-7 items-center justify-center rounded-full border border-[#E4E7ED] bg-[#FFFFFF] shadow-md hover:bg-[#F7F7F6] text-[#101010]"
         >
           <ChevronRight className="h-4 w-4" />
         </button>

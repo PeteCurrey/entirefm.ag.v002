@@ -4,7 +4,7 @@ import { listCommunicationThreads } from '@/server/communications';
 import { CommunicationsPageClient } from './CommunicationsPageClient';
 
 export const metadata: Metadata = {
-  title: 'Communications & Inbox | EntireFM Admin',
+  title: { absolute: 'Communications & Inbox | TAFM Admin' },
   description: 'Multi-channel customer, contractor, and engineer communications.',
 };
 

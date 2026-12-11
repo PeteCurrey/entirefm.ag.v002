@@ -1,5 +1,5 @@
 /**
- * ENTIREFM BILLING READINESS EVALUATOR (Phase 0M Addendum)
+ * TAFM BILLING READINESS EVALUATOR (Phase 0M Addendum)
  * =========================================================
  * Evaluates whether a completed Work Order is commercially ready for client invoicing.
  *

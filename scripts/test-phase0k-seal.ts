@@ -1,5 +1,5 @@
 /**
- * ENTIREFM UNIFIED OPERATIONS PLATFORM
+ * TAFM UNIFIED OPERATIONS PLATFORM
  * PHASE 0K — ABSOLUTE FINAL VERIFICATION SEAL SUITE
  * ============================================================================
  * Covers:
@@ -66,7 +66,7 @@ function section(title: string) {
 
 async function run() {
   console.log('======================================================================');
-  console.log('  EntireFM — Phase 0K: Absolute Final Verification Seal Suite');
+  console.log('  TAFM — Phase 0K: Absolute Final Verification Seal Suite');
   console.log('======================================================================\n');
 
   const pgClient = new Client({
@@ -145,7 +145,7 @@ async function run() {
   await pgClient.query(`
     INSERT INTO public.persons (id, first_name, last_name, email, status)
     VALUES 
-      ('${userAdminId}', 'Platform', 'SuperAdmin', 'admin.seal@entirefm.internal', 'ACTIVE'),
+      ('${userAdminId}', 'Platform', 'SuperAdmin', 'admin.seal@tafm.internal', 'ACTIVE'),
       ('${userClientAId}', 'Alice', 'ClientA', 'alice@client-a.com', 'ACTIVE'),
       ('${userClientBId}', 'Bob', 'ClientB', 'bob@client-b.com', 'ACTIVE'),
       ('${userContractorId}', 'Charlie', 'Contractor', 'charlie@aircon.co.uk', 'ACTIVE'),
@@ -261,9 +261,9 @@ async function run() {
     orgType: 'ENTIREFM',
     permissions: ['asset_intelligence:view', 'asset_condition:assess', 'enterprise_intelligence:view', 'finance:view'],
     scopes: [],
-    email: 'admin@entirefm.internal',
+    email: 'admin@tafm.internal',
     name: 'Platform SuperAdmin',
-    orgName: 'EntireFM',
+    orgName: 'TAFM',
     activeApplication: 'admin',
     expiresAt: Date.now() + 86400000,
   } as any;
@@ -327,7 +327,7 @@ async function run() {
   // ─── 1. REMOTE RLS ACCESS MATRIX ──────────────────────────────────────────
   section('1. Remote RLS Access Matrix (Admin, Client A, Client B, Contractor, Engineer, Unauthenticated)');
 
-  // EntireFM Admin
+  // TAFM Admin
   const adminAccessSiteA = canAccessSite(sessionAdmin, siteAId);
   const adminAccessSiteB = canAccessSite(sessionAdmin, siteBId);
   assert('Admin permitted to access Site A', adminAccessSiteA);
@@ -559,7 +559,7 @@ async function run() {
   section('10. Live CEO Command Prediction Refusal');
 
   const ceoPred = await executeCeoQuery({ question: 'Which asset will fail next?', session: sessionAdmin });
-  assert('CEO Command refuses failure prediction with exact canonical text', ceoPred.direct_answer.includes('EntireCAFM does not currently run a validated asset failure-prediction model.'));
+  assert('CEO Command refuses failure prediction with exact canonical text', ceoPred.direct_answer.includes('TAFM CAFM does not currently run a validated asset failure-prediction model.'));
   assert('CEO Command offers deterministic alternatives', ceoPred.direct_answer.includes('repeat failures') || ceoPred.direct_answer.includes('condition'));
 
   // ─── 11. REAL DB-BACKED PERFORMANCE BENCHMARK ─────────────────────────────

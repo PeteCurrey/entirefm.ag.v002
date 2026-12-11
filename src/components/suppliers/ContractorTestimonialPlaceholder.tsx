@@ -52,7 +52,7 @@ export function ContractorTestimonialPlaceholder() {
             What contractors say about the platform.
           </h2>
           <p className="mt-4 text-sm text-slate-600 font-light leading-relaxed">
-            From verified EntireFM contractor network members.
+            From verified TAFM contractor network members.
           </p>
         </div>
 

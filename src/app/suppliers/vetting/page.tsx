@@ -11,9 +11,9 @@ import { ArrowRight, CheckCircle2, ShieldCheck, FileText, AlertTriangle, Buildin
 import { generateRouteMetadata } from '@/lib/metadata/generate-metadata';
 
 export const metadata: Metadata = generateRouteMetadata('/suppliers/vetting', {
-  title: 'Supplier Vetting & Assurance Framework | Risk-Based Governance | EntireFM',
+  title: 'Supplier Vetting & Assurance Framework | Risk-Based Governance | TAFM',
   description:
-    'Learn how EntireFM vets subcontractors and specialist suppliers using a proportionate, risk-based assurance framework covering corporate standing, insurance, health & safety, and trade certifications.',
+    'Learn how TAFM vets subcontractors and specialist suppliers using a proportionate, risk-based assurance framework covering corporate standing, insurance, health & safety, and trade certifications.',
 });
 
 export default function VettingPage() {
@@ -33,9 +33,9 @@ export default function VettingPage() {
           eyebrow="SUPPLY CHAIN GOVERNANCE // RISK-BASED VETTING"
           title="Proportionate vetting."
           subtitle="Uncompromising assurance."
-          intro="EntireFM’s Supplier Assurance Framework establishes verified competence, valid insurances, and robust health and safety systems—proportionate to trade risk and site environment."
-          imageSrc="/images/editorial/entirefm-site-arrival-2000w.webp"
-          imageAlt="EntireFM compliance officers conducting on-site contractor induction"
+          intro="TAFM’s Supplier Assurance Framework establishes verified competence, valid insurances, and robust health and safety systems—proportionate to trade risk and site environment."
+          imageSrc="/images/tafm/tafm-fleet-van.jpg"
+          imageAlt="TAFM compliance officers conducting on-site contractor induction"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Start Supplier Application', href: '/suppliers/apply' }}
           secondaryCta={{ label: 'Review Insurance Thresholds', href: '/suppliers/compliance' }}

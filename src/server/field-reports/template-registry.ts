@@ -1,5 +1,5 @@
 /**
- * ENTIREFM FIELD REPORTING ENGINE — TEMPLATE REGISTRY
+ * TAFM FIELD REPORTING ENGINE — TEMPLATE REGISTRY
  * ====================================================
  * Master Registry for Rev 4.0 Standard Operating Templates.
  */
@@ -38,7 +38,7 @@ export const SEED_TEMPLATES: Array<ReportTemplate & { version: ReportTemplateVer
           { key: '08_photographs', title: '08 Photographic Evidence', attachments: true },
           { key: '09_engineer_signature', title: '09 Engineer Declaration & Sign-Off', required: true },
           { key: '10_client_signature', title: '10 Client / Representative Sign-Off', optional: true },
-          { key: '11_entirefm_closeout', title: '11 EntireFM Review & Close-Out', internal_only: true },
+          { key: '11_entirefm_closeout', title: '11 TAFM Review & Close-Out', internal_only: true },
         ],
       },
       pdf_renderer_key: 'rev4/reactive-job',
@@ -136,7 +136,7 @@ export async function getTemplateByCode(
   if (dbTemplates && dbTemplates.length > 0) {
     const template = dbTemplates[0];
     const { data: dbVersions } = await dbQuery<ReportTemplateVersion[]>(
-      `report_template_versions?report_template_id=eq.${template.id}&is_active=eq.true&order=created_at.desc&limit=1`
+      `report_template_versions?report_template_id=eq.${encodeURIComponent(template.id)}&is_active=eq.true&order=created_at.desc&limit=1`
     );
     if (dbVersions && dbVersions.length > 0) {
       return { template, version: dbVersions[0] };
@@ -162,12 +162,12 @@ export async function getTemplateVersionById(
   }
 
   const { data: dbVersions } = await dbQuery<ReportTemplateVersion[]>(
-    `report_template_versions?id=eq.${versionId}&limit=1`
+    `report_template_versions?id=eq.${encodeURIComponent(versionId)}&limit=1`
   );
   if (dbVersions && dbVersions.length > 0) {
     const version = dbVersions[0];
     const { data: dbTemplates } = await dbQuery<ReportTemplate[]>(
-      `report_templates?id=eq.${version.report_template_id}&limit=1`
+      `report_templates?id=eq.${encodeURIComponent(version.report_template_id)}&limit=1`
     );
     if (dbTemplates && dbTemplates.length > 0) {
       return { template: dbTemplates[0], version };

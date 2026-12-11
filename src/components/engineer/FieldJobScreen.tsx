@@ -451,23 +451,23 @@ export default function FieldJobScreen({
           <AlertOctagon className="w-6 h-6 shrink-0" />
           <div>
             <strong className="block text-sm font-bold">SAFETY STOP-WORK ACTIVE</strong>
-            <span>Critical hazard identified. Equipment isolated and escalated to EntireFM Helpdesk.</span>
+            <span>Critical hazard identified. Equipment isolated and escalated to TAFM Helpdesk.</span>
           </div>
         </div>
       )}
 
       {/* Check-in / Start Work Action Banner */}
       {visit.status === 'ARRIVED' && !visit.is_cancelled && (
-        <div className="bg-brand-carbon border border-purple-500/40 rounded-2xl p-4 flex items-center justify-between gap-3 shadow-xl">
+        <div className="bg-brand-carbon border border-brand-electric/40 rounded-2xl p-4 flex items-center justify-between gap-3 shadow-xl">
           <div>
-            <span className="text-[10px] uppercase text-purple-400 font-bold block">CHECKED IN ON SITE</span>
+            <span className="text-[10px] uppercase text-brand-electric-bright font-bold block">CHECKED IN ON SITE</span>
             <span className="text-xs text-white font-medium">Ready to commence site execution.</span>
           </div>
           <button
             type="button"
             onClick={handleStartWork}
             disabled={isSubmitting}
-            className="bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs py-2.5 px-4 rounded-xl shadow-lg shadow-purple-900/40 transition-all active:scale-95"
+            className="bg-brand-electric hover:bg-brand-electric text-white font-bold text-xs py-2.5 px-4 rounded-xl shadow-lg shadow-brand-carbon/40 transition-all active:scale-95"
             style={{ minHeight: '48px' }}
           >
             Start Work
@@ -853,7 +853,7 @@ export default function FieldJobScreen({
                 className="bg-brand-void hover:bg-brand-electric/15 border border-brand-edge-dark hover:border-brand-electric/40 text-white rounded-xl py-3 px-3 flex items-center justify-center gap-2 transition-colors"
                 style={{ minHeight: '48px' }}
               >
-                <Camera className="w-4 h-4 text-purple-400" />
+                <Camera className="w-4 h-4 text-brand-electric-bright" />
                 <span>Nameplate / Tag</span>
               </button>
             </div>
@@ -1024,7 +1024,7 @@ export default function FieldJobScreen({
               style={{ minHeight: '52px' }}
             >
               <CheckCircle2 className="w-4 h-4" />
-              <span>Submit Service Report to EntireFM</span>
+              <span>Submit Service Report to TAFM</span>
             </button>
           </div>
         </div>

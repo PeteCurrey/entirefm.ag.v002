@@ -93,7 +93,7 @@ async function fetchClaudeDrafting(
   bandName: string,
   apiKey: string
 ): Promise<string | null> {
-  const systemPrompt = `You are the Lead Commercial Surveyor for EntireFM, an authoritative UK facilities management and engineering consultancy.
+  const systemPrompt = `You are the Lead Commercial Surveyor for TAFM, an authoritative UK facilities management and engineering consultancy.
 Write a concise, authoritative "Why This Works" commentary explaining WHY consolidating fragmented multi-contractor FM into an integrated planned delivery model reduces reactive spend, administrative overhead, and unplanned outage risk.
 
 Strict Rules:
@@ -144,7 +144,7 @@ Strict Rules:
 // 3. OPENAI UNIFIED FALLBACK STEP (gpt-4o-mini)
 // ---------------------------------------------------------------------------
 async function fetchOpenAiFallback(bandName: string, apiKey: string): Promise<string | null> {
-  const systemPrompt = `You are a senior UK commercial facilities management consultant for EntireFM.
+  const systemPrompt = `You are a senior UK commercial facilities management consultant for TAFM.
 Write a concise 100–130 word explanation of why consolidating fragmented trade contractors into an integrated planned maintenance model reduces reactive callouts, contractor administration, and equipment outage risks for a ${bandName} portfolio.
 
 Rules:

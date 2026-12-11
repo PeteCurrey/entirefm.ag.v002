@@ -1,6 +1,6 @@
 # How to Publish to The Lobby
 
-This runbook guides EntireFM editorial and engineering staff on how to create, edit, curate, and maintain content in **The Lobby** (`/lobby`).
+This runbook guides TAFM editorial and engineering staff on how to create, edit, curate, and maintain content in **The Lobby** (`/lobby`).
 
 ---
 
@@ -174,7 +174,7 @@ sources: [
 
 ## 8. How to Link an Existing Resource
 
-Add contextual links to existing EntireFM guides or pages:
+Add contextual links to existing TAFM guides or pages:
 
 ```typescript
 relatedResources: [
@@ -275,7 +275,7 @@ While the **Briefing Wire** and **Compliance Watch** are powered by automated li
 | **The Engineer's Note** | `engineers-note` | **Bi-weekly (fortnightly)** | Technical diagnostics and field engineering best practices. |
 | **One Useful Thing** | `useful-thing` | **Monthly** | High-utility downloadable spreadsheets, checklists, or calculators. |
 | **From The Field** | `from-the-field` | **Bi-weekly** | Photographic site defect challenge and resolution. |
-| **Ask EntireFM** | `ask-entirefm` | **Bi-weekly** | Practical operational Q&A addressing duty-holder questions. |
+| **Ask TAFM** | `ask-entirefm` | **Bi-weekly** | Practical operational Q&A addressing duty-holder questions. |
 | **Worth Attending** | `worth-attending` | **Monthly / Per Event** | Upcoming CPD webinars, seminars, and technical conferences. |
 
 ### How to Publish and Rotate Curated Content

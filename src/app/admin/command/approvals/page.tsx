@@ -4,7 +4,7 @@ import { listPendingApprovals } from '@/server/commercial';
 import { ApprovalsPageClient } from './ApprovalsPageClient';
 
 export const metadata: Metadata = {
-  title: 'Approvals & Authorizations | EntireFM Admin',
+  title: { absolute: 'Approvals & Authorizations | TAFM Admin' },
   description: 'Manage pending financial approvals, variation requests, and completion sign-offs.',
 };
 

@@ -1,4 +1,4 @@
-# EntireFM Full-Site SEO & Search Performance Audit
+# TAFM Full-Site SEO & Search Performance Audit
 
 ## 1. Executive Summary & Verification Matrix
 
@@ -8,7 +8,7 @@
 | **Historic Protected Routes** | **229** | **100% HTTP 200 (Zero Redirected/Consolidated)** |
 | **Total 301/308 Redirects** | **414** | **100% Single-Hop Validated (0 Loops/Chains)** |
 | **Broken Internal Links** | **0** | **Clean** |
-| **Canonical Domain** | `https://www.entirefm.com` | **100% Consistent Across All Records** |
+| **Canonical Domain** | `https://www.tafm.co.uk` | **100% Consistent Across All Records** |
 | **XML Sitemaps** | `/sitemap.xml` + 4 Grouped Sitemaps | **100% In Sync with Production Manifest** |
 | **TypeScript Compilation** | `npx tsc --noEmit` | **0 Errors** |
 | **Production Build** | `next build` | **Clean Production Compilation** |

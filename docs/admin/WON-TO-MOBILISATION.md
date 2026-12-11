@@ -1,4 +1,4 @@
-# EntireFM Won Opportunity to Operations Mobilisation Handoff
+# TAFM Won Opportunity to Operations Mobilisation Handoff
 
 ## 1. Handoff Architecture
 
@@ -6,7 +6,7 @@ When an opportunity moves to `WON`, the system automatically executes a structur
 
 1. **State Mutation**: Opportunity transitions to `WON` and `mobilisation_status` is updated to `HANDED_OFF`.
 2. **Operations Task Creation**: An urgent mobilisation onboarding task is generated for the Operations Director:
-   - Contract creation in EntireCAFM
+   - Contract creation in TAFM CAFM
    - Site profile generation
    - Asset register intake and SFG20 PPM schedule setup
    - 24/7 Helpdesk triage rules and client portal invitation

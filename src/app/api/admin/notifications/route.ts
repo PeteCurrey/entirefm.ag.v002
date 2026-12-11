@@ -1,8 +1,12 @@
 import { NextResponse } from 'next/server';
 import { listNotifications, getNotificationCounts, createNotification, syncOperationalNotifications } from '@/server/notifications';
 import { NotificationCategory } from '@/server/notifications/types';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export async function GET(request: Request) {
+  const guard = await requireAdminApi('operations:read');
+  if (!guard.ok) return guard.response;
+
   try {
     const { searchParams } = new URL(request.url);
     const category = (searchParams.get('category') as NotificationCategory) || 'ALL';
@@ -30,6 +34,9 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
+  const guard = await requireAdminApi('operations:write');
+  if (!guard.ok) return guard.response;
+
   try {
     const body = await request.json();
     const notification = await createNotification(body);

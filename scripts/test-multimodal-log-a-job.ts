@@ -1,5 +1,5 @@
 /**
- * ENTIREFM MULTIMODAL LOG A JOB TEST SUITE (Phase 01)
+ * TAFM MULTIMODAL LOG A JOB TEST SUITE (Phase 01)
  * ===================================================
  * Automated tests for:
  *   1. Multimodal AI Job Analysis Service
@@ -25,7 +25,7 @@ import { dbQuery } from '../src/server/db/client';
 
 async function runTestSuite() {
   console.log('===============================================================');
-  console.log('🧪 RUNNING ENTIREFM MULTIMODAL AI & LOG A JOB TEST SUITE (PHASE 01)');
+  console.log('🧪 RUNNING TAFM MULTIMODAL AI & LOG A JOB TEST SUITE (PHASE 01)');
   console.log('===============================================================\n');
 
   let passed = 0;

@@ -23,7 +23,7 @@ export function ImportStepper({ currentStep }: ImportStepperProps) {
   const currentIndex = steps.findIndex((s) => s.key === currentStep);
 
   return (
-    <div className="rounded-[12px] border border-[#E4E4E1] bg-[#FFFFFF] p-4 shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+    <div className="rounded-[12px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
       <div className="flex items-center justify-between overflow-x-auto gap-2">
         {steps.map((step, idx) => {
           const Icon = step.icon;
@@ -38,15 +38,15 @@ export function ImportStepper({ currentStep }: ImportStepperProps) {
                     isCompleted
                       ? 'bg-[#15803D] text-white'
                       : isCurrent
-                      ? 'bg-[#FF6B24] text-white ring-4 ring-[#FF6B24]/20'
-                      : 'bg-[#F0F0EE] text-[#9B9B97]'
+                      ? 'bg-[#FF9440] text-white ring-4 ring-[#FF9440]/20'
+                      : 'bg-[#EFF0F3] text-[#8B96A7]'
                   }`}
                 >
                   {isCompleted ? <Check className="h-3.5 w-3.5" /> : <Icon className="h-3.5 w-3.5" />}
                 </div>
                 <span
                   className={`text-[12.5px] font-normal ${
-                    isCurrent ? 'text-[#101010]' : isCompleted ? 'text-[#15803D]' : 'text-[#9B9B97]'
+                    isCurrent ? 'text-[#101010]' : isCompleted ? 'text-[#15803D]' : 'text-[#8B96A7]'
                   }`}
                 >
                   {step.label}
@@ -55,7 +55,7 @@ export function ImportStepper({ currentStep }: ImportStepperProps) {
               {idx < steps.length - 1 && (
                 <div
                   className={`h-0.5 w-8 shrink-0 rounded-full transition-colors ${
-                    idx < currentIndex ? 'bg-[#15803D]' : 'bg-[#E4E4E1]'
+                    idx < currentIndex ? 'bg-[#15803D]' : 'bg-[#E4E7ED]'
                   }`}
                 />
               )}

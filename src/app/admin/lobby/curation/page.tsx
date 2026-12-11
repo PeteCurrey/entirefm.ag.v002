@@ -4,7 +4,7 @@ import { getLobbyHomepageCuration, checkCurationStaleness } from '@/lib/lobby/cu
 import { AdminCurationClient } from './AdminCurationClient';
 
 export const metadata: Metadata = {
-  title: 'Homepage Editorial Curation | Admin | EntireFM',
+  title: { absolute: 'Homepage Editorial Curation | Admin | TAFM' },
   description: 'Manage homepage feature slots, rotation schedules, and staleness monitoring for The Lobby.',
 };
 

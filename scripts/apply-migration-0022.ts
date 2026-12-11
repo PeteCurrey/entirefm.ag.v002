@@ -8,7 +8,7 @@ import pg from 'pg';
 const { Client } = pg;
 
 const sql = readFileSync(
-  '/Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/supabase/migrations/0022_compliance_intelligence_audit_readiness.sql',
+  '/Users/petercurrey/Desktop/Websites/TAFM.AG.V002/supabase/migrations/0022_compliance_intelligence_audit_readiness.sql',
   'utf8'
 );
 

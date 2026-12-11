@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { listCampaigns } from '@/server/newsletter/store';
 import { Mail, Plus, CheckCircle2, Clock, AlertTriangle } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Newsletter Campaigns | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Newsletter Campaigns | TAFM Admin' };
 
 export default async function CampaignsListPage() {
   const campaigns = await listCampaigns();
@@ -20,7 +20,7 @@ export default async function CampaignsListPage() {
         <div className="flex gap-2">
           <Link
             href="/admin/newsletter/new"
-            className="text-xs bg-pink-600 hover:bg-pink-500 text-white font-light px-3.5 py-2 rounded-lg flex items-center gap-1.5 shadow-sm"
+            className="text-xs bg-brand-indigo hover:bg-brand-electric text-white font-light px-3.5 py-2 rounded-lg flex items-center gap-1.5 shadow-sm"
           >
             <Plus className="h-3.5 w-3.5" /> New Campaign
           </Link>

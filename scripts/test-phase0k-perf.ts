@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PHASE 0K — PERFORMANCE BENCHMARK SUITE
+ * TAFM PHASE 0K — PERFORMANCE BENCHMARK SUITE
  * =================================================
  * 1. Insert representative performance dataset via direct pgClient.
  * 2. Benchmark 8 domain service paths + CEO Command (20 iterations each).
@@ -49,9 +49,9 @@ const adminSession: UserSession = {
     'command:ceo', 'command:access',
   ],
   scopes: [],
-  email: 'perf@entirefm.internal',
+  email: 'perf@tafm.internal',
   name: 'Perf Test Admin',
-  orgName: 'EntireFM',
+  orgName: 'TAFM',
   activeApplication: 'admin',
   expiresAt: Date.now() + 86400000,
 } as any;
@@ -77,7 +77,7 @@ async function bench(fn: () => Promise<unknown>, iterations = BENCH_ITERATIONS) 
 // ─── Main ─────────────────────────────────────────────────────────────────────
 async function run() {
   console.log('\n══════════════════════════════════════════════════════════════════');
-  console.log('  EntireFM — Phase 0K: Performance Benchmark Suite');
+  console.log('  TAFM — Phase 0K: Performance Benchmark Suite');
   console.log('══════════════════════════════════════════════════════════════════\n');
 
   const pgClient = new Client({
@@ -107,7 +107,7 @@ async function run() {
     // Person
     await pgClient.query(
       `INSERT INTO persons (id, first_name, last_name, email, status) VALUES ($1,$2,$3,$4,$5) ON CONFLICT (id) DO NOTHING`,
-      [PERF_PERSON_ID, 'Perf', 'TestEngineer', 'perf@entirefm.local', 'ACTIVE']
+      [PERF_PERSON_ID, 'Perf', 'TestEngineer', 'perf@tafm.local', 'ACTIVE']
     );
 
     // ── Assets (500, batched 50 at a time) ───────────────────────────────

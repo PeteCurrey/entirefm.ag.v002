@@ -55,16 +55,16 @@ const PILLARS: Pillar[] = [
     Icon: Briefcase,
     href: '/contractor/work',
     ctaLabel: 'Work Queue',
-    eyebrowColor: 'text-[#EA580C]',
-    iconColor: 'text-[#EA580C]',
-    markerColor: 'bg-[#EA580C]',
+    eyebrowColor: 'text-[#FF7A00]',
+    iconColor: 'text-[#FF7A00]',
+    markerColor: 'bg-[#FF7A00]',
     delayMs: 80,
   },
   {
     number: '03',
     eyebrow: 'PRESENT YOUR BUSINESS',
     headline: 'Put your business in front of a professional FM operation.',
-    body: 'Maintain a complete, professional supplier profile within the EntireFM contractor network. Trade disciplines, service areas, capabilities, certifications and contact information — all current and in one place.',
+    body: 'Maintain a complete, professional supplier profile within the TAFM contractor network. Trade disciplines, service areas, capabilities, certifications and contact information — all current and in one place.',
     items: [
       'Company profile & registration detail',
       'Trade disciplines & service capabilities',
@@ -85,7 +85,7 @@ const PILLARS: Pillar[] = [
     number: '04',
     eyebrow: 'BE PART OF THE NETWORK',
     headline: 'More than compliance. A place to do business.',
-    body: 'Your EntireFM membership brings together the tools to stay ready, manage work professionally and maintain your position in the EntireFM supplier network — with eligibility for applicable work where requirements align.',
+    body: 'Your TAFM membership brings together the tools to stay ready, manage work professionally and maintain your position in the TAFM supplier network — with eligibility for applicable work where requirements align.',
     items: [
       'Verified partner status in the network',
       'Work eligibility where applicable',
@@ -97,9 +97,9 @@ const PILLARS: Pillar[] = [
     Icon: Globe,
     href: '/contractor/intelligence',
     ctaLabel: 'Intelligence Centre',
-    eyebrowColor: 'text-violet-600',
-    iconColor: 'text-violet-600',
-    markerColor: 'bg-violet-500',
+    eyebrowColor: 'text-brand-electric-ink',
+    iconColor: 'text-brand-electric-ink',
+    markerColor: 'bg-brand-electric',
     delayMs: 240,
   },
 ];
@@ -116,7 +116,7 @@ export function ContractorFourPillars() {
             One platform. Four operating capabilities.
           </h2>
           <p className="mt-4 text-sm sm:text-base text-slate-600 font-light leading-relaxed max-w-2xl">
-            EntireFM gives contractors more than a compliance checklist. It provides the infrastructure to operate professionally, manage work end-to-end, present a credible business and maintain a position in the EntireFM supply chain.
+            TAFM gives contractors more than a compliance checklist. It provides the infrastructure to operate professionally, manage work end-to-end, present a credible business and maintain a position in the TAFM supply chain.
           </p>
         </div>
 

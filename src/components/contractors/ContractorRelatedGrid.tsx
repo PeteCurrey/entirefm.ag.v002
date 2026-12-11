@@ -58,11 +58,11 @@ export function ContractorRelatedGrid({
               <Link
                 key={idx}
                 href={item.href}
-                className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm hover:border-[#EA580C]/40 hover:bg-white hover:shadow-xs transition-all flex flex-col justify-between space-y-3 group"
+                className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm hover:border-[#FF7A00]/40 hover:bg-white hover:shadow-xs transition-all flex flex-col justify-between space-y-3 group"
               >
                 <div className="space-y-2">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="p-1.5 bg-slate-100 text-slate-700 rounded-sm group-hover:bg-[#EA580C] group-hover:text-white transition-colors">
+                    <span className="p-1.5 bg-slate-100 text-slate-700 rounded-sm group-hover:bg-[#FF7A00] group-hover:text-white transition-colors">
                       <Icon className="w-4 h-4" />
                     </span>
                     {item.badge && (
@@ -72,7 +72,7 @@ export function ContractorRelatedGrid({
                     )}
                   </div>
 
-                  <h4 className="text-sm font-semibold text-slate-900 group-hover:text-[#EA580C] transition-colors leading-snug">
+                  <h4 className="text-sm font-semibold text-slate-900 group-hover:text-[#FF7A00] transition-colors leading-snug">
                     {item.title}
                   </h4>
 
@@ -81,7 +81,7 @@ export function ContractorRelatedGrid({
                   </p>
                 </div>
 
-                <div className="pt-2 border-t border-slate-200/60 flex items-center gap-1 text-xs font-medium text-[#EA580C]">
+                <div className="pt-2 border-t border-slate-200/60 flex items-center gap-1 text-xs font-medium text-[#FF7A00]">
                   <span>Read Guide</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </div>

@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/facilities-management-for/residential-facilities-management",
-  "title": "Residential Estate Facilities Management | Gated Community FM | Entire FM",
+  "title": "Residential Estate Facilities Management | Gated Community FM | TAFM",
   "metaDescription": "Facilities management for residential apartment blocks, Build-to-Rent (BTR) communities, and gated estates across the UK. Communal M&E, fire doors, and cleaning.",
   "h1": "Private Residential Estate & Gated Community Facilities Management",
   "eyebrow": "Residential Sector Scope",
   "heroIntro": "Proactive facilities management and building maintenance for apartment developments, Build-to-Rent (BTR) portfolios, and private residential estates. Managing communal plant, life safety, and resident satisfaction.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
   "historicIntent": "Historic commercial search intent for facilities management for/residential facilities management",
   "primaryIntent": "facilities management for/residential facilities management services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Protecting Resident Wellbeing and Estate Standards",
-      "body": "Residential estates require respectful, proactive care to maintain leaseholder satisfaction and building safety. EntireFM manages communal mechanical services, fire safety, and daily cleaning across modern residential portfolios."
+      "body": "Residential estates require respectful, proactive care to maintain leaseholder satisfaction and building safety. TAFM manages communal mechanical services, fire safety, and daily cleaning across modern residential portfolios."
     }
   ],
   "capabilities": [

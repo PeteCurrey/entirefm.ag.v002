@@ -11,7 +11,7 @@ export function ComplianceRadarGraphic() {
             CONTINUOUS GOVERNANCE &amp; ACCREDITATION MONITORING
           </span>
           <h2 className="mt-3 text-3xl sm:text-4xl font-extralight tracking-tight text-white leading-tight">
-            The EntireFM Dynamic Compliance Radar
+            The TAFM Dynamic Compliance Radar
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-300 font-light leading-relaxed">
             We do not believe in once-a-year paper audits that get filed away and forgotten. Our automated compliance radar proactively tracks every insurance schedule, Gas Safe licence, and CSCS card in real time to prevent sudden job dispatch blocks.

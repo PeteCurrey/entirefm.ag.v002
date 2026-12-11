@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CEO COMMAND — COMPREHENSIVE TEST SUITE (Phase 0I)
+ * TAFM CEO COMMAND — COMPREHENSIVE TEST SUITE (Phase 0I)
  * ===========================================================
  * Tests all 84 Phase 0I requirements against the live clean Supabase instance.
  *
@@ -69,11 +69,11 @@ function makeSession(role: UserSession['role'], orgType: UserSession['orgType'] 
   return {
     personId: '00000000-0000-0000-0000-000000000099',
     authUserId: 'auth-test-99',
-    email: `${role.toLowerCase()}@entirefm.test`,
+    email: `${role.toLowerCase()}@tafm.test`,
     name: `Test ${role}`,
     role,
     orgId: '00000000-0000-0000-0000-000000000001',
-    orgName: 'EntireFM Internal',
+    orgName: 'TAFM Internal',
     orgType,
     activeApplication: 'admin' as const,
     permissions: [...rolePerms, ...extraPerms] as any,

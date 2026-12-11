@@ -1,5 +1,5 @@
 /**
- * EntireFM Phase 0D Comprehensive Test Suite:
+ * TAFM Phase 0D Comprehensive Test Suite:
  * PPM Autopilot & AI Asset Register Verification
  *
  * Scenarios:
@@ -62,9 +62,9 @@ const dbAvailable = isDbConfigured();
 const adminSession: UserSession = {
   personId: 'usr-admin-001',
   orgId: 'org-entirefm',
-  orgName: 'EntireFM',
+  orgName: 'TAFM',
   orgType: 'ENTIREFM',
-  email: 'admin@entirefm.com',
+  email: 'admin@tafm.co.uk',
   name: 'Test Administrator',
   role: 'HELP_DESK_OPERATOR',
   permissions: ['operations:admin', 'estate:manage'] as any,
@@ -74,7 +74,7 @@ const adminSession: UserSession = {
 
 async function runTests() {
   console.log('\n======================================================');
-  console.log('⚡ ENTIREFM PHASE 0D: PPM AUTOPILOT & ASSET REGISTER');
+  console.log('⚡ TAFM PHASE 0D: PPM AUTOPILOT & ASSET REGISTER');
   console.log(`   Database Connection: ${dbAvailable ? 'ONLINE' : 'OFFLINE (Local Logic & Schema Mode)'}`);
   console.log('======================================================\n');
 

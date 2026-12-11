@@ -69,7 +69,7 @@ const HVAC_STEPS = [
     step: 5,
     title: 'Technical Desk Review',
     description:
-      'EntireFM conducts due diligence on your F-Gas registrations, scale calibration certs, and health & safety documentation.',
+      'TAFM conducts due diligence on your F-Gas registrations, scale calibration certs, and health & safety documentation.',
     badge: 'Step 5',
   },
   {
@@ -98,8 +98,8 @@ export default function HvacContractorPage() {
               serviceType: 'Facilities Management Commercial HVAC Contractor Onboarding & Work Allocation',
               provider: {
                 '@type': 'Organization',
-                name: 'EntireFM',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM',
+                url: 'https://www.tafm.co.uk',
               },
               areaServed: {
                 '@type': 'Country',
@@ -110,7 +110,7 @@ export default function HvacContractorPage() {
                 price: '95',
                 priceCurrency: 'GBP',
                 description: 'Annual Contractor Network Membership (£95+VAT/year)',
-                url: 'https://www.entirefm.com/contractors/join',
+                url: 'https://www.tafm.co.uk/contractors/join',
               },
             }),
           }}
@@ -136,7 +136,7 @@ export default function HvacContractorPage() {
 
         {/* 2. QUICK ANSWER */}
         {config.quickSummary && (
-          <section className="py-12 bg-[#FAFAF8] border-b border-slate-200">
+          <section className="py-12 bg-[#FBFBFA] border-b border-slate-200">
             <div className="container-custom">
               <ContractorQuickAnswer
                 question={config.quickSummary.question}
@@ -162,9 +162,9 @@ export default function HvacContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-xs">
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Wind className="w-5 h-5 text-[#EA580C]" />
+                  <Wind className="w-5 h-5 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">VRF / VRV Multi-Split Maintenance</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -172,7 +172,7 @@ export default function HvacContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Thermometer className="w-5 h-5 text-blue-500" />
                 </div>
@@ -182,7 +182,7 @@ export default function HvacContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Layers className="w-5 h-5 text-emerald-500" />
                 </div>
@@ -192,7 +192,7 @@ export default function HvacContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Gauge className="w-5 h-5 text-amber-500" />
                 </div>
@@ -202,9 +202,9 @@ export default function HvacContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Activity className="w-5 h-5 text-purple-500" />
+                  <Activity className="w-5 h-5 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">BMS Controls &amp; Trend/Tridium Integration</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -212,7 +212,7 @@ export default function HvacContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Wrench className="w-5 h-5 text-rose-500" />
                 </div>
@@ -241,7 +241,7 @@ export default function HvacContractorPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-xs">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Building2 className="w-4 h-4 text-[#EA580C]" />
+                  <Building2 className="w-4 h-4 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Corporate Offices</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -271,7 +271,7 @@ export default function HvacContractorPage() {
 
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <ShieldCheck className="w-4 h-4 text-purple-500" />
+                  <ShieldCheck className="w-4 h-4 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Industrial &amp; Cleanrooms</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -296,7 +296,7 @@ export default function HvacContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs font-light">
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
                     <ClipboardCheck className="w-5 h-5 text-emerald-400" />
@@ -307,7 +307,7 @@ export default function HvacContractorPage() {
                   </div>
                 </div>
                 <p className="text-slate-700 leading-relaxed">
-                  Scheduled according to <Link href="/contractor-resources/facilities-management/what-is-ppm" className="text-[#EA580C] underline font-medium">SFG20 maintenance schedules</Link> and manufacturer guidelines to maintain seasonal energy efficiency, prevent compressor burnouts, and satisfy building insurance warranties.
+                  Scheduled according to <Link href="/contractor-resources/facilities-management/what-is-ppm" className="text-[#FF7A00] underline font-medium">SFG20 maintenance schedules</Link> and manufacturer guidelines to maintain seasonal energy efficiency, prevent compressor burnouts, and satisfy building insurance warranties.
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-2">
@@ -325,10 +325,10 @@ export default function HvacContractorPage() {
                 </ul>
               </div>
 
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
-                    <Flame className="w-5 h-5 text-[#EA580C]" />
+                    <Flame className="w-5 h-5 text-[#FF7A00]" />
                   </span>
                   <div>
                     <h3 className="text-lg font-semibold text-slate-900">Reactive Cooling &amp; Heating Restorations</h3>
@@ -340,15 +340,15 @@ export default function HvacContractorPage() {
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Priority 1 attendance (2 to 4 hours) for critical comms rooms and executive trading floors.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Deployment of temporary spot coolers / portable AC units where major parts require ordering.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Clear technical diagnosis, OEM part numbering, and rapid formal quotation for client approval.</span>
                   </li>
                 </ul>
@@ -387,7 +387,7 @@ export default function HvacContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs font-light">
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold">
                   01
                 </div>
@@ -397,7 +397,7 @@ export default function HvacContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold">
                   02
                 </div>
@@ -407,7 +407,7 @@ export default function HvacContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold">
                   03
                 </div>
@@ -417,7 +417,7 @@ export default function HvacContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold">
                   04
                 </div>
@@ -427,7 +427,7 @@ export default function HvacContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold">
                   05
                 </div>
@@ -437,7 +437,7 @@ export default function HvacContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold">
                   06
                 </div>
@@ -465,21 +465,21 @@ export default function HvacContractorPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs font-light">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
-                <div className="flex items-center gap-2 text-[#EA580C] font-semibold text-sm">
+                <div className="flex items-center gap-2 text-[#FF7A00] font-semibold text-sm">
                   <ShieldCheck className="w-5 h-5" />
                   <span>Statutory Insurance</span>
                 </div>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Public Liability:</strong> Minimum £5,000,000 (£10,000,000 for high-level plant decks).</span>
                   </li>
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Employers Liability:</strong> £10,000,000 statutory minimum for all employers.</span>
                   </li>
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Efficacy &amp; Product Liability:</strong> Endorsements for refrigerant handling and system efficacy.</span>
                   </li>
                 </ul>
@@ -535,19 +535,19 @@ export default function HvacContractorPage() {
           <div className="container-custom space-y-12">
             <ContractorStepByStep
               eyebrow="ONBOARDING ROADMAP"
-              title="How EntireFM's Contractor Network Works"
+              title="How TAFM's Contractor Network Works"
               subtitle="A clear, structured, and transparent process for putting your HVAC contracting business forward."
               steps={HVAC_STEPS}
               columns={2}
             />
 
             {/* Disclaimer Box */}
-            <div className="rounded-sm border border-slate-200 bg-[#FAFAF8] p-6 text-xs text-slate-600 font-light leading-relaxed max-w-4xl mx-auto text-center space-y-2">
+            <div className="rounded-sm border border-slate-200 bg-[#FBFBFA] p-6 text-xs text-slate-600 font-light leading-relaxed max-w-4xl mx-auto text-center space-y-2">
               <p className="font-semibold text-slate-900 uppercase tracking-wider text-[11px]">
                 Transparent Operating Proposition
               </p>
               <p>
-                Membership provides access to EntireFM's approved supplier framework, compliance management tools, and consideration for relevant commercial work orders. Membership does not guarantee contract awards or minimum work volumes.
+                Membership provides access to TAFM's approved supplier framework, compliance management tools, and consideration for relevant commercial work orders. Membership does not guarantee contract awards or minimum work volumes.
               </p>
             </div>
           </div>
@@ -559,17 +559,17 @@ export default function HvacContractorPage() {
             <div className="max-w-3xl space-y-3">
               <span className="eyebrow eyebrow-light">BUSINESS VALUE</span>
               <h2 className="text-3xl sm:text-4xl font-extralight text-slate-900 tracking-tight leading-tight">
-                Why HVAC Contractors Join EntireFM
+                Why HVAC Contractors Join TAFM
               </h2>
               <p className="text-sm font-light text-slate-600 leading-relaxed">
-                Joining the EntireFM Contractor Network connects your engineering business with commercial facilities management opportunities:
+                Joining the TAFM Contractor Network connects your engineering business with commercial facilities management opportunities:
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-xs font-light">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Building2 className="w-4 h-4 text-[#EA580C]" />
+                  <Building2 className="w-4 h-4 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Commercial Frameworks</h3>
                 <p className="text-slate-600 leading-relaxed">
@@ -599,7 +599,7 @@ export default function HvacContractorPage() {
 
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <FileCheck className="w-4 h-4 text-purple-500" />
+                  <FileCheck className="w-4 h-4 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Structured Job Orders</h3>
                 <p className="text-slate-600 leading-relaxed">
@@ -639,7 +639,7 @@ export default function HvacContractorPage() {
           <ContractorConversionBanner
             eyebrow="APPLY TO JOIN"
             title="Put Your HVAC Business Forward for Commercial FM Work"
-            description="Join the EntireFM Contractor Network. Submit your company Refcom credentials, engineer certifications, and access commercial facilities management opportunities across the UK. £95+VAT annual membership payable upon application submission."
+            description="Join the TAFM Contractor Network. Submit your company Refcom credentials, engineer certifications, and access commercial facilities management opportunities across the UK. £95+VAT annual membership payable upon application submission."
             primaryCtaLabel="Join Contractor Network (£95/yr)"
             primaryCtaHref="/contractors/join"
             secondaryCtaLabel="Find Out How FM Work Works"

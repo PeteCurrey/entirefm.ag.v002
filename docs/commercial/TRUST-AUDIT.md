@@ -1,5 +1,5 @@
 # TRUST ARCHITECTURE & EVIDENCE AUDIT
-## EntireFM SEO Rebuild — Phase 07
+## TAFM SEO Rebuild — Phase 07
 **Generated:** 2026-08-22  
 **Authority:** Audit of distributed trust components, accreditations, client evidence, and claims verification.
 

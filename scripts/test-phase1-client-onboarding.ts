@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PHASE 1 VERIFICATION TEST SUITE
+ * TAFM PHASE 1 VERIFICATION TEST SUITE
  * ========================================
  * Tests:
  * 1. Absence of mock/hardcoded personnel in UI components
@@ -37,7 +37,7 @@ function assert(category: string, name: string, condition: boolean, detail?: str
 
 async function runTests() {
   console.log('\n===============================================================');
-  console.log('ENTIREFM PHASE 1: CLIENT ONBOARDING & TEAM MANAGEMENT TESTS');
+  console.log('TAFM PHASE 1: CLIENT ONBOARDING & TEAM MANAGEMENT TESTS');
   console.log('===============================================================\n');
 
   // --------------------------------------------------------------------------
@@ -211,7 +211,7 @@ async function runTests() {
   const sidebarContent = fs.readFileSync(sidebarPath, 'utf8');
   assert(
     'SIDEBAR',
-    'AdminSidebar links to EntireFM Team (/admin/estate/team)',
+    'AdminSidebar links to TAFM Team (/admin/estate/team)',
     sidebarContent.includes('/admin/estate/team')
   );
 

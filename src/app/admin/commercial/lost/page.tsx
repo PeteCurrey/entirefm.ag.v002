@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { listOpportunities } from '@/server/commercial/pipeline';
 import { XCircle, ArrowRight, ShieldAlert } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Lost Opportunity Intelligence | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Lost Opportunity Intelligence | TAFM Admin' };
 
 export default async function LostOpportunitiesPage() {
   const opps = await listOpportunities('LOST');

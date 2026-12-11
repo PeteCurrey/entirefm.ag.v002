@@ -17,17 +17,17 @@ export function AdminHeader({ session }: { session: UserSession }) {
   };
 
   return (
-    <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-[#E8E8E5] bg-[#FFFFFF] px-6">
+    <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-[#E4E7ED] bg-[#FFFFFF] px-6">
 
       {/* Global Search & Telemetry */}
       <div className="flex items-center gap-4 flex-1 max-w-2xl">
         <button
           onClick={triggerCommandPalette}
-          className="flex items-center gap-3 w-full max-w-md rounded-[6px] border border-[#E8E8E5] bg-[#FAFAF8] px-3 py-1.5 text-left text-[12.5px] text-[#6D6D68] transition-all hover:border-[#D4D4D0] hover:bg-[#FFFFFF] hover:text-[#111111]"
+          className="flex items-center gap-3 w-full max-w-md rounded-[6px] border border-[#E4E7ED] bg-[#FBFBFA] px-3 py-1.5 text-left text-[12.5px] text-[#566378] transition-all hover:border-[#CFD5E0] hover:bg-[#FFFFFF] hover:text-[#0b132b]"
         >
           <Search className="h-3.5 w-3.5 text-[#9A9A95] shrink-0" />
           <span className="truncate">Search sites, assets, jobs, engineers, documents…</span>
-          <kbd className="ml-auto shrink-0 rounded-[4px] border border-[#E8E8E5] bg-[#FFFFFF] px-1.5 py-0.5 font-normal text-[10px] text-[#9A9A95]">
+          <kbd className="ml-auto shrink-0 rounded-[4px] border border-[#E4E7ED] bg-[#FFFFFF] px-1.5 py-0.5 font-normal text-[10px] text-[#9A9A95]">
             ⌘K
           </kbd>
         </button>
@@ -51,7 +51,7 @@ export function AdminHeader({ session }: { session: UserSession }) {
         {/* Central Notification Centre */}
         <NotificationCentreDropdown />
 
-        <div className="h-4 w-px bg-[#E8E8E5]" />
+        <div className="h-4 w-px bg-[#E4E7ED]" />
 
         {/* Global Authoritative Creation Menu */}
         <GlobalCreateDropdown session={session} />
@@ -60,18 +60,18 @@ export function AdminHeader({ session }: { session: UserSession }) {
         <Link
           href="/"
           target="_blank"
-          className="inline-flex items-center gap-1 text-[12px] font-normal text-[#6D6D68] hover:text-[#111111] transition-colors"
+          className="inline-flex items-center gap-1 text-[12px] font-normal text-[#566378] hover:text-[#0b132b] transition-colors"
         >
           <span className="hidden md:inline">Public Site</span>
           <ExternalLink className="h-3.5 w-3.5 text-[#9A9A95]" />
         </Link>
 
-        <div className="h-4 w-px bg-[#E8E8E5]" />
+        <div className="h-4 w-px bg-[#E4E7ED]" />
 
         {/* User Role Badge */}
         <div className="flex items-center gap-1.5">
-          <div className="h-2 w-2 rounded-full bg-[#EA580C]" />
-          <span className="text-[11.5px] font-normal text-[#6D6D68]">
+          <div className="h-2 w-2 rounded-full bg-[#FF7A00]" />
+          <span className="text-[11.5px] font-normal text-[#566378]">
             {session.role}
           </span>
         </div>

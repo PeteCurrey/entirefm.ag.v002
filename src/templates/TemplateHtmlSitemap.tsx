@@ -38,7 +38,7 @@ export function TemplateHtmlSitemap() {
             <div className="max-w-3xl space-y-4">
               <span className="badge-gold">Website Navigation Directory</span>
               <h1 className="text-display-xl text-white">
-                EntireFM Website Directory & HTML Sitemap
+                TAFM Website Directory & HTML Sitemap
               </h1>
               <p className="max-w-2xl text-[1.0625rem] leading-relaxed text-brand-mist/80">
                 Explore our full organic architecture across facilities management services, sector frameworks, regional hubs, and specialist engineering pages.

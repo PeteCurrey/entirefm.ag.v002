@@ -1,5 +1,5 @@
 /**
- * ENTIREFM DIGITAL ASSET QR & LABEL GENERATION ENGINE
+ * TAFM DIGITAL ASSET QR & LABEL GENERATION ENGINE
  * ====================================================
  * High-precision, zero-dependency QR Matrix & SVG Label Generator.
  * Standard ISO/IEC 18004 compliant QR matrix encoding.
@@ -192,11 +192,11 @@ export interface AssetLabelData {
 /**
  * Generates a high-resolution, print-ready SVG Asset Label with QR Code, Barcode, and CAFM metadata.
  */
-export function generatePrintableAssetLabelSvg(asset: AssetLabelData, baseUrl = 'https://entirefm.com'): string {
+export function generatePrintableAssetLabelSvg(asset: AssetLabelData, baseUrl = 'https://tafm.co.uk'): string {
   const assetId = asset.id || (asset as any).assetId || 'asset';
   const assetRef = asset.asset_reference || (asset as any).assetReference || asset.name || 'AST-REF';
   const assetName = asset.name || (asset as any).assetName || 'Asset Name';
-  const siteName = asset.site_name || (asset as any).siteName || 'EntireFM Estate';
+  const siteName = asset.site_name || (asset as any).siteName || 'TAFM Estate';
   const category = asset.category || (asset as any).categoryName || 'ASSET';
 
   const qrUrl = asset.qr_code_url || `${baseUrl}/asset/${assetId}`;
@@ -245,7 +245,7 @@ export function generatePrintableAssetLabelSvg(asset: AssetLabelData, baseUrl = 
 /**
  * Generates an A4 Printable Sticker Sheet layout containing multiple asset labels.
  */
-export function generateBatchLabelSheetHtml(assets: AssetLabelData[], baseUrl = 'https://entirefm.com'): string {
+export function generateBatchLabelSheetHtml(assets: AssetLabelData[], baseUrl = 'https://tafm.co.uk'): string {
   const labelsHtml = assets.map((a) => {
     const svg = generatePrintableAssetLabelSvg(a, baseUrl);
     return `<div class="asset-label-item">${svg}</div>`;
@@ -255,7 +255,7 @@ export function generateBatchLabelSheetHtml(assets: AssetLabelData[], baseUrl = 
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>EntireFM Asset Labels Sheet</title>
+  <title>TAFM Asset Labels Sheet</title>
   <style>
     @page { size: A4; margin: 10mm; }
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f8fafc; margin: 0; padding: 10mm; }
@@ -273,7 +273,7 @@ export function generateBatchLabelSheetHtml(assets: AssetLabelData[], baseUrl = 
 </head>
 <body>
   <div class="no-print print-header">
-    <h1>EntireFM CAFM — Printable Asset Tag Sheet</h1>
+    <h1>TAFM CAFM — Printable Asset Tag Sheet</h1>
     <p>Generated on ${new Date().toLocaleString('en-GB')} · ${assets.length} labels in batch</p>
     <button onclick="window.print()" style="margin-top: 10px; padding: 8px 18px; background: #0284c7; color: #fff; border: none; border-radius: 6px; font-weight: 600; cursor: pointer;">Print Labels (Ctrl+P)</button>
   </div>

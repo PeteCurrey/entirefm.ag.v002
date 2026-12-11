@@ -1,5 +1,5 @@
 /**
- * ENTIREFM JOB LIFECYCLE ORCHESTRATOR ENGINE (Phase 0M Addendum)
+ * TAFM JOB LIFECYCLE ORCHESTRATOR ENGINE (Phase 0M Addendum)
  * ===============================================================
  * Central state machine deriving operational truth, client-safe projections,
  * continuous SLA status, completion validation, and billing readiness handoff.

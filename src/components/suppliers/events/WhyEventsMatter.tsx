@@ -16,7 +16,7 @@ const PILLARS = [
     icon: Network,
     title: 'Relationships',
     subtitle: 'Build the right connections',
-    body: 'The contractors who grow their business are often the ones who know the right people. EntireFM events are designed to put you in the same room as operations managers, contract managers, and other specialist contractors.',
+    body: 'The contractors who grow their business are often the ones who know the right people. TAFM events are designed to put you in the same room as operations managers, contract managers, and other specialist contractors.',
   },
   {
     number: '03',
@@ -36,13 +36,13 @@ const PILLARS = [
 
 export function WhyEventsMatter() {
   return (
-    <section className="py-20 lg:py-28 bg-[#111111] text-white border-b border-[#2A2A2A]">
+    <section className="py-20 lg:py-28 bg-[#0b132b] text-white border-b border-[#2A2A2A]">
       <div className="container-custom">
         {/* Header */}
         <div className="max-w-2xl mb-14 space-y-4">
           <div className="inline-flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C]" />
-            <span className="text-[11px] font-bold uppercase tracking-wider text-[#EA580C]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00]" />
+            <span className="text-[11px] font-bold uppercase tracking-wider text-[#FF7A00]">
               WHY IT MATTERS
             </span>
           </div>
@@ -50,7 +50,7 @@ export function WhyEventsMatter() {
             Membership should open doors, not just provide a login.
           </h2>
           <p className="text-sm sm:text-base text-[#9A9A95] font-light leading-relaxed">
-            The EntireFM partner programme is built on the belief that contractors at every level deserve access to the same quality of information, relationships, and development that the largest FM businesses take for granted.
+            The TAFM partner programme is built on the belief that contractors at every level deserve access to the same quality of information, relationships, and development that the largest FM businesses take for granted.
           </p>
         </div>
 
@@ -61,11 +61,11 @@ export function WhyEventsMatter() {
             return (
               <div
                 key={pillar.number}
-                className="group p-6 rounded-[8px] bg-[#FFFFFF08] border border-[#FFFFFF12] hover:bg-[#FFFFFF0F] hover:border-[#EA580C]/30 transition-all duration-300"
+                className="group p-6 rounded-[8px] bg-[#FFFFFF08] border border-[#FFFFFF12] hover:bg-[#FFFFFF0F] hover:border-[#FF7A00]/30 transition-all duration-300"
               >
                 <div className="flex items-start justify-between mb-4">
-                  <div className="p-2.5 rounded-[6px] bg-[#EA580C]/15 border border-[#EA580C]/20">
-                    <Icon className="w-5 h-5 text-[#EA580C]" />
+                  <div className="p-2.5 rounded-[6px] bg-[#FF7A00]/15 border border-[#FF7A00]/20">
+                    <Icon className="w-5 h-5 text-[#FF7A00]" />
                   </div>
                   <span className="text-[10px] font-bold text-[#3D3D3D] tabular-nums tracking-widest">
                     {pillar.number}
@@ -73,7 +73,7 @@ export function WhyEventsMatter() {
                 </div>
 
                 <h3 className="text-lg font-semibold text-white mb-1">{pillar.title}</h3>
-                <p className="text-[11px] font-semibold uppercase tracking-wider text-[#EA580C] mb-3">
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-[#FF7A00] mb-3">
                   {pillar.subtitle}
                 </p>
                 <p className="text-xs text-[#9A9A95] font-light leading-relaxed">{pillar.body}</p>

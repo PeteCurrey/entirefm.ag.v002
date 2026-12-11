@@ -55,6 +55,19 @@ function getRobots(route: RouteRecord): Metadata['robots'] {
  * Generate base metadata for any route in the registry.
  * Automatically looks up ContentRecord for unique title and metaDescription.
  */
+/**
+ * The card every share of this site renders: TAFM on Deep Navy, over the
+ * strapline. Declared once here rather than per page, because a page that
+ * forgets it falls back to whatever the platform scrapes, which before the
+ * rebrand meant no image at all.
+ */
+const OG_IMAGE = {
+  url: '/logos/tafm-og-default.png',
+  width: 1200,
+  height: 630,
+  alt: 'TAFM — Total Assured Facilities Management',
+} as const;
+
 export function generateRouteMetadata(
   path: string,
   overrides?: {
@@ -72,7 +85,7 @@ export function generateRouteMetadata(
   // Fallback for unknown routes (404)
   if (!route) {
     return {
-      title: 'Page Not Found | Entire FM',
+      title: 'Page Not Found | TAFM',
       description: 'The requested page could not be found.',
       robots: { index: false, follow: false },
     };
@@ -82,16 +95,16 @@ export function generateRouteMetadata(
   const canonicalUrl = getCanonicalUrl(canonicalTarget);
   const robots = getRobots(route);
 
-  const title = overrides?.title ?? content?.title ?? `Page: ${path} | Entire FM`;
+  const title = overrides?.title ?? content?.title ?? `Page: ${path} | TAFM`;
   const description =
     overrides?.description ??
     content?.metaDescription ??
-    `Entire FM provides facilities management, mechanical and electrical engineering, and property maintenance services for ${path}.`;
+    `TAFM provides facilities management, mechanical and electrical engineering, and property maintenance services for ${path}.`;
 
   return {
-    // `absolute` bypasses the root layout's '%s | Entire FM' template.
+    // `absolute` bypasses the root layout's '%s | TAFM' template.
     // Content titles already carry the brand, and letting the template also
-    // apply produced a doubled '| Entire FM | Entire FM' suffix sitewide.
+    // apply produced a doubled '| TAFM | TAFM' suffix sitewide.
     title: { absolute: title },
     description,
     robots,
@@ -102,12 +115,14 @@ export function generateRouteMetadata(
       title: overrides?.openGraphTitle ?? content?.title ?? title,
       description: overrides?.openGraphDescription ?? content?.metaDescription ?? description,
       url: canonicalUrl,
-      siteName: 'Entire FM',
+      siteName: 'TAFM',
       type: 'website',
       locale: 'en_GB',
+      images: [OG_IMAGE],
     },
     twitter: {
       card: 'summary_large_image',
+      images: [OG_IMAGE.url],
       title: overrides?.openGraphTitle ?? content?.title ?? title,
       description: overrides?.openGraphDescription ?? content?.metaDescription ?? description,
     },
@@ -120,17 +135,22 @@ export function generateRouteMetadata(
 export const defaultMetadata: Metadata = {
   metadataBase: new URL(PRODUCTION_CANONICAL_HOST),
   title: {
-    default: 'Entire FM | Total Facilities Management',
-    template: '%s | Entire FM',
+    default: 'TAFM | Total Facilities Management',
+    template: '%s | TAFM',
   },
   description:
-    'Entire FM provides integrated Hard FM, Soft FM, cleaning, PPM, and specialist facilities management services across the UK.',
+    'TAFM provides integrated Hard FM, Soft FM, cleaning, PPM, and specialist facilities management services across the UK.',
   robots: canIndexStaticBuild()
     ? { index: true, follow: true }
     : { index: false, follow: false },
   openGraph: {
-    siteName: 'Entire FM',
+    siteName: 'TAFM',
     type: 'website',
     locale: 'en_GB',
+    images: [OG_IMAGE],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: [OG_IMAGE.url],
   },
 };

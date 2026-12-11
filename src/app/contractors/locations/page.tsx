@@ -8,9 +8,9 @@ import { generateRouteMetadata } from "@/lib/metadata/generate-metadata";
 import { MapPin, ArrowRight, ShieldCheck, Building2, Compass, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = generateRouteMetadata("/contractors/locations", {
-  title: "Contractor Network Locations UK | Regional FM Opportunities | EntireFM",
+  title: "Contractor Network Locations UK | Regional FM Opportunities | TAFM",
   description:
-    "Explore the EntireFM Regional Contractor Network. Commercial facilities management contractor opportunities and platform coverage across Sheffield, Manchester, Leeds, Nottingham and surrounding areas.",
+    "Explore the TAFM Regional Contractor Network. Commercial facilities management contractor opportunities and platform coverage across Sheffield, Manchester, Leeds, Nottingham and surrounding areas.",
 });
 
 const REGIONS = [
@@ -23,7 +23,7 @@ const REGIONS = [
     tier: "Tier 2 — Strategic Expansion Zones",
     badge: "EXPANSION ONBOARDING",
     locations: [],
-    note: "EntireFM is pre-registering trade contractors across Birmingham & the West Midlands, Liverpool, and Newcastle in preparation for upcoming commercial client mobilisations.",
+    note: "TAFM is pre-registering trade contractors across Birmingham & the West Midlands, Liverpool, and Newcastle in preparation for upcoming commercial client mobilisations.",
   },
 ];
 
@@ -44,12 +44,12 @@ export default function ContractorLocationsHub() {
         <LocationHero
           locationName="UK Regional"
           region="Operating Hubs"
-          eyebrow="ENTIREFM CONTRACTOR NETWORK"
-          title="Find Your Regional EntireFM Contractor Network"
+          eyebrow="TAFM CONTRACTOR NETWORK"
+          title="Find Your Regional TAFM Contractor Network"
           subtitle="Operating platform, compliance management &amp; regional commercial FM delivery."
-          intro="EntireFM works with specialist trade contractors across key commercial hubs. Explore regional requirements, active contractor disciplines, and commercial opportunities in your area."
-          imageSrc="/images/editorial/entirefm-hero-headquarters-2560w.webp"
-          imageAlt="EntireFM UK regional commercial contractor network"
+          intro="TAFM works with specialist trade contractors across key commercial hubs. Explore regional requirements, active contractor disciplines, and commercial opportunities in your area."
+          imageSrc="/images/tafm/tafm-hero-building.jpg"
+          imageAlt="TAFM UK regional commercial contractor network"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: "Apply to Join the Network", href: "/contractors/join" }}
           secondaryCta={{ label: "View Membership (£95/yr)", href: "/contractors" }}
@@ -74,11 +74,11 @@ export default function ContractorLocationsHub() {
                 <Link
                   key={loc.slug}
                   href={`/contractors/locations/${loc.slug}`}
-                  className="bg-[#FAFAF8] border border-slate-200 rounded-sm p-6 space-y-4 shadow-xs hover:-translate-y-1 hover:border-[#EA580C]/50 hover:bg-white hover:shadow-card transition-all group flex flex-col justify-between"
+                  className="bg-[#FBFBFA] border border-slate-200 rounded-sm p-6 space-y-4 shadow-xs hover:-translate-y-1 hover:border-[#FF7A00]/50 hover:bg-white hover:shadow-card transition-all group flex flex-col justify-between"
                 >
                   <div className="space-y-3">
                     <div className="flex items-center justify-between">
-                      <span className="p-2.5 bg-slate-900 text-white rounded-sm group-hover:bg-[#EA580C] transition-colors">
+                      <span className="p-2.5 bg-slate-900 text-white rounded-sm group-hover:bg-[#FF7A00] transition-colors">
                         <MapPin className="w-5 h-5" />
                       </span>
                       <span className="text-[10px] font-mono text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-sm font-bold">
@@ -87,7 +87,7 @@ export default function ContractorLocationsHub() {
                     </div>
 
                     <div className="space-y-1">
-                      <h3 className="text-xl font-semibold text-slate-900 group-hover:text-[#EA580C] transition-colors leading-snug">
+                      <h3 className="text-xl font-semibold text-slate-900 group-hover:text-[#FF7A00] transition-colors leading-snug">
                         {loc.name}
                       </h3>
                       <p className="text-xs font-mono text-slate-500">{loc.county} &bull; {loc.region}</p>
@@ -102,7 +102,7 @@ export default function ContractorLocationsHub() {
                     <div className="text-[11px] text-slate-500 font-mono">
                       {loc.activeDisciplines.length} Active Trades Recruited
                     </div>
-                    <div className="flex items-center gap-1 text-xs font-medium text-[#EA580C]">
+                    <div className="flex items-center gap-1 text-xs font-medium text-[#FF7A00]">
                       <span>Explore {loc.name} Network</span>
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                     </div>
@@ -112,17 +112,17 @@ export default function ContractorLocationsHub() {
             </div>
 
             {/* Expansion Notice */}
-            <div className="rounded-sm border border-slate-200 bg-[#FAFAF8] p-6 sm:p-8 space-y-4 shadow-xs">
+            <div className="rounded-sm border border-slate-200 bg-[#FBFBFA] p-6 sm:p-8 space-y-4 shadow-xs">
               <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
-                <Compass className="w-4 h-4 text-[#EA580C]" />
+                <Compass className="w-4 h-4 text-[#FF7A00]" />
                 <span>Strategic Expansion Regions (Tier 2)</span>
               </div>
               <p className="text-xs text-slate-600 font-light leading-relaxed max-w-3xl">
-                EntireFM is currently pre-registering trade contractors across <strong>Birmingham &amp; West Midlands, Liverpool, and Newcastle</strong>. Contractors in these areas can join the platform now to establish verified compliance in advance of commercial contract mobilisations.
+                TAFM is currently pre-registering trade contractors across <strong>Birmingham &amp; West Midlands, Liverpool, and Newcastle</strong>. Contractors in these areas can join the platform now to establish verified compliance in advance of commercial contract mobilisations.
               </p>
               <Link
                 href="/contractors/join"
-                className="inline-flex items-center gap-1 text-xs font-bold text-[#EA580C] hover:underline"
+                className="inline-flex items-center gap-1 text-xs font-bold text-[#FF7A00] hover:underline"
               >
                 Pre-Register for Expansion Regions &rarr;
               </Link>

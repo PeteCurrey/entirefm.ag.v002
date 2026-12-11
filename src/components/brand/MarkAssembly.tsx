@@ -2,14 +2,20 @@
 
 import React, { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { buildMarkPlates, MARK_BOUNDS } from '@/lib/brand/mark-geometry';
+import {
+  CAP_HEIGHT,
+  TAFM_ORANGE,
+  WORDMARK_ACCENT,
+  WORDMARK_STROKES,
+  WORDMARK_WIDTH,
+} from '@/lib/brand/tafm-mark-geometry';
 
 /**
- * ARRIVAL ANIMATION — FRAGMENTS FLY INTO THE HEADER
- * =================================================
- * The mark's plates are scattered across the viewport, then converge and lock
- * into the header logo, which is sitting there as a wireframe waiting for
- * them.
+ * ARRIVAL ANIMATION — THE LOCKUP ASSEMBLES IN THE HEADER
+ * ======================================================
+ * The strokes of T, A, F and M are scattered across the viewport, then
+ * converge and lock into the header logo, which is sitting there at low
+ * opacity waiting for them. The orange stroke through the A arrives last.
  *
  * WHY THIS REPLACED THE FULL-SCREEN INTRO
  * ---------------------------------------
@@ -29,11 +35,18 @@ import { buildMarkPlates, MARK_BOUNDS } from '@/lib/brand/mark-geometry';
  * ---------------------
  * One fixed SVG covers the viewport in CSS pixel coordinates. A single group
  * transform maps the mark's model space onto the measured header rect, so
- * every plate can be positioned in model units and still land pixel-accurate
+ * every stroke can be positioned in model units and still land pixel-accurate
  * on the header logo, whatever size or position that logo happens to be.
  *
- * The flight itself is a per-plate CSS transform with a staggered delay. No
+ * The flight itself is a per-stroke CSS transform with a staggered delay. No
  * animation loop, no per-frame work — the compositor runs the whole thing.
+ *
+ * WHY TWELVE PIECES AND NOT TWENTY-FOUR
+ * -------------------------------------
+ * The mark this replaced was a faceted form with twenty-four plates, and the
+ * animation read as a swarm of dust. These are letter strokes: each one is
+ * recognisably a bar or a diagonal on its way somewhere, so the stagger is
+ * slower and the scatter wider than the swarm needed.
  *
  * FAILURE IS QUIET
  * ----------------
@@ -43,7 +56,7 @@ import { buildMarkPlates, MARK_BOUNDS } from '@/lib/brand/mark-geometry';
  * no state in which the visitor is left looking at a wireframe.
  */
 
-const SESSION_KEY = 'efm.mark.assembled';
+const SESSION_KEY = 'tafm.mark.assembled';
 
 /**
  * The play/skip verdict for this page load, held outside the component.
@@ -61,17 +74,40 @@ const SESSION_KEY = 'efm.mark.assembled';
  */
 let verdict: 'play' | 'skip' | null = null;
 
-const PLATES = buildMarkPlates();
-const VIEW_WIDTH = MARK_BOUNDS.maxX - MARK_BOUNDS.minX;
+/**
+ * Every stroke of the lockup, in landing order, with the orange last. The
+ * orange arriving after the letters is the point of the animation — the
+ * word is built, then it is lit.
+ *
+ * The centroid is only the origin each stroke rotates and scales about, so
+ * the letter's own midpoint is close enough; it does not have to be the true
+ * area centroid, and solving for one would buy nothing visible.
+ */
+const PIECES = [
+  ...WORDMARK_STROKES.map((d, i) => ({
+    index: i,
+    d,
+    fill: 'currentColor',
+    centroid: [WORDMARK_WIDTH / 2, CAP_HEIGHT / 2] as const,
+  })),
+  {
+    index: WORDMARK_STROKES.length,
+    d: WORDMARK_ACCENT,
+    fill: TAFM_ORANGE,
+    centroid: [112, 62] as const,
+  },
+];
 
-/** Flight time for a single plate. */
+const VIEW_WIDTH = WORDMARK_WIDTH;
+
+/** Flight time for a single stroke. */
 const FLY_MS = 1150;
-/** Gap between consecutive plates setting off. */
-const STAGGER_MS = 26;
-/** Beat before the first plate moves, so the wireframe is seen first. */
+/** Gap between consecutive strokes setting off. */
+const STAGGER_MS = 58;
+/** Beat before the first stroke moves, so the wireframe is seen first. */
 const LEAD_IN_MS = 260;
 
-const TOTAL_MS = LEAD_IN_MS + FLY_MS + PLATES.length * STAGGER_MS + 120;
+const TOTAL_MS = LEAD_IN_MS + FLY_MS + PIECES.length * STAGGER_MS + 120;
 
 /**
  * Deterministic scatter. A seeded hash rather than Math.random so the same
@@ -85,20 +121,17 @@ function scatter(index: number) {
     return x - Math.floor(x);
   };
   // Biased towards arriving from below and from the sides, because the header
-  // is at the top: fragments should look like they came off the page.
+  // is at the top: the strokes should look like they came off the page.
   const angle = Math.PI * (0.08 + rand(1) * 0.84);
   const distance = 20 + rand(2) * 40;
   return {
     ox: Math.cos(angle) * distance * 1.6,
     oy: -Math.sin(angle) * distance,
     rotate: (rand(3) - 0.5) * 200,
-    // Fragments START LARGER and shrink into place. The first attempt had them
-    // starting smaller, which is the intuitive reading of "flying in from a
-    // distance" and was invisible in practice: a plate is about four pixels
-    // across once it has landed, so anything below full size sets off as a
-    // sub-pixel speck and the whole animation reads as faint dust. Coming in
-    // oversized also carries the right idea — these are pieces of something
-    // big that resolve down into a small mark.
+    // Strokes START LARGER and shrink into place. Coming in oversized carries
+    // the right idea — these are pieces of something architectural that
+    // resolve down into a small mark — and at the header's 44px it is the
+    // only direction of travel that is legible at all.
     scale: 2.8 + rand(4) * 3.4,
   };
 }
@@ -106,7 +139,7 @@ function scatter(index: number) {
 interface MarkAssemblyProps {
   /** The header's mark element — measured to work out where to land. */
   target: React.RefObject<HTMLElement | null>;
-  /** Called when the plates have landed, or when the animation is skipped. */
+  /** Called when the strokes have landed, or when the animation is skipped. */
   onLanded: () => void;
 }
 
@@ -168,41 +201,41 @@ export function MarkAssembly({ target, onLanded }: MarkAssemblyProps) {
 
   if (!rect || typeof document === 'undefined') return null;
 
-  // Model space → viewport pixels. The mark is laid out around the origin, so
-  // the centre of the header rect is the origin, and one model unit is the
-  // rect's width divided by the mark's own width. The negative y flips the
-  // model's upward axis to SVG's downward one.
+  // Model space → viewport pixels. Unlike the mark this replaced, the TAFM
+  // geometry is already in SVG's coordinate system — origin top-left, y
+  // downward — so the mapping is a straight translate-and-scale with no axis
+  // flip, and one model unit is the rect's width over the mark's own width.
   const scale = rect.width / VIEW_WIDTH;
-  const cx = rect.left + rect.width / 2;
-  const cy = rect.top + rect.height / 2;
+  const ox0 = rect.left;
+  const oy0 = rect.top + (rect.height - CAP_HEIGHT * scale) / 2;
 
   return createPortal(
     <svg
       aria-hidden="true"
-      className="pointer-events-none fixed inset-0 z-[60] h-full w-full"
+      className="pointer-events-none fixed inset-0 z-[60] h-full w-full text-white"
       style={{ contain: 'strict' }}
     >
-      <g transform={`translate(${cx} ${cy}) scale(${scale} ${-scale})`}>
-        {PLATES.map((plate) => {
-          const { ox, oy, rotate, scale: k } = scatter(plate.index);
-          const [px, py] = plate.centroid;
+      <g transform={`translate(${ox0} ${oy0}) scale(${scale})`}>
+        {PIECES.map((piece) => {
+          const { ox, oy, rotate, scale: k } = scatter(piece.index);
+          const [px, py] = piece.centroid;
           const rest = `translate(${px}px, ${py}px) translate(${-px}px, ${-py}px)`;
           const start =
             `translate(${px + ox}px, ${py + oy}px) rotate(${rotate}deg) ` +
             `scale(${k}) translate(${-px}px, ${-py}px)`;
 
           return (
-            <polygon
-              key={plate.index}
-              points={plate.points.map(([x, y]) => `${x},${y}`).join(' ')}
-              fill={plate.fill}
+            <path
+              key={piece.index}
+              d={piece.d}
+              fill={piece.fill}
               style={{
                 transform: flying ? rest : start,
                 opacity: flying ? 1 : 0,
                 transition:
                   `transform ${FLY_MS}ms cubic-bezier(0.16, 0.84, 0.3, 1) ` +
-                  `${LEAD_IN_MS + plate.index * STAGGER_MS}ms, ` +
-                  `opacity 240ms ease-out ${LEAD_IN_MS + plate.index * STAGGER_MS}ms`,
+                  `${LEAD_IN_MS + piece.index * STAGGER_MS}ms, ` +
+                  `opacity 240ms ease-out ${LEAD_IN_MS + piece.index * STAGGER_MS}ms`,
               }}
             />
           );

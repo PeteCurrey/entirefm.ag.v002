@@ -14,7 +14,7 @@ import { computeSlaStatus } from '@/server/work';
 import { WorkOrderDetailClient } from '@/components/work-orders/WorkOrderDetailClient';
 
 export const metadata: Metadata = {
-  title: 'Work Order Details — EntireFM Client Portal',
+  title: { absolute: 'Work Order Details — TAFM Client Portal' },
   robots: { index: false, follow: false, nocache: true },
 };
 

@@ -58,7 +58,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
 
   '/access-control': base({
     path: '/access-control',
-    title: 'Access Control Systems | Installation & Maintenance | EntireFM',
+    title: 'Access Control Systems | Installation & Maintenance | TAFM',
     metaDescription:
       'Commercial access control installation, maintenance and fault response: door entry, fobs, readers, barriers and integration with fire and intruder systems.',
     h1: 'Commercial Access Control Systems',
@@ -66,7 +66,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
     heroIntro:
       'Access control fails quietly until the day it fails loudly: a reader that stops writing to the audit log, a fail-safe door that has quietly become fail-secure, or a leaver whose fob still opens the plant room.',
     heroDescription:
-      'EntireFM installs, maintains and repairs commercial access control, and keeps it correctly interfaced with fire detection so egress works when it matters.',
+      'TAFM installs, maintains and repairs commercial access control, and keeps it correctly interfaced with fire detection so egress works when it matters.',
     historicIntent: 'Historic access control service intent from the Wix estate',
     primaryIntent: 'commercial access control systems',
     secondaryIntents: ['access control installation', 'door entry system maintenance', 'access control repair'],
@@ -93,7 +93,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
       },
       {
         heading: 'Leaver management is a security control, not admin',
-        body: 'Access rights that outlive employment are one of the most common findings in commercial security audits. Where EntireFM holds the maintenance contract, credential removal can be built into the service rather than left to whoever remembers.',
+        body: 'Access rights that outlive employment are one of the most common findings in commercial security audits. Where TAFM holds the maintenance contract, credential removal can be built into the service rather than left to whoever remembers.',
       },
     ],
     capabilities: [
@@ -113,7 +113,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
 
   '/emergency-light-testing': base({
     path: '/emergency-light-testing',
-    title: 'Emergency Lighting Testing | Monthly & Annual | EntireFM',
+    title: 'Emergency Lighting Testing | Monthly & Annual | TAFM',
     metaDescription:
       'Emergency lighting testing to BS 5266: monthly function tests, annual 3-hour duration tests, certification, remedial repairs and a compliant logbook.',
     h1: 'Emergency Lighting Testing and Certification',
@@ -121,7 +121,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
     heroIntro:
       'Emergency lighting is one of the few compliance obligations where the evidence matters as much as the equipment: an untested luminaire and an untested record are treated the same way after an incident.',
     heroDescription:
-      'EntireFM carries out monthly function testing and annual full-duration testing to BS 5266, with certification, defect reporting and remedial repair under one contract.',
+      'TAFM carries out monthly function testing and annual full-duration testing to BS 5266, with certification, defect reporting and remedial repair under one contract.',
     historicIntent: 'Historic emergency lighting testing intent from the Wix estate',
     primaryIntent: 'emergency lighting testing',
     secondaryIntents: ['emergency light testing', 'BS 5266 testing', 'emergency lighting certificate', 'emergency lighting compliance'],
@@ -167,7 +167,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
 
   '/truck-mount-crane-hire': base({
     path: '/truck-mount-crane-hire',
-    title: 'Truck Mount Crane Hire | Contract Lifts | EntireFM',
+    title: 'Truck Mount Crane Hire | Contract Lifts | TAFM',
     metaDescription:
       'Truck-mounted crane hire for restricted-access and street-side lifts, covering rooftop plant, contract lifts under BS 7121, appointed person and lift planning.',
     h1: 'Truck Mount Crane Hire',
@@ -175,7 +175,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
     heroIntro:
       'Truck-mounted cranes exist for the lifts that a conventional crane cannot reach, such as tight street frontages, restricted yards, and rooftop plant replacement where the only viable set-up point is the public highway.',
     heroDescription:
-      'EntireFM provides truck-mounted crane hire with lift planning, appointed person and traffic management, most often for plant replacement on occupied commercial buildings.',
+      'TAFM provides truck-mounted crane hire with lift planning, appointed person and traffic management, most often for plant replacement on occupied commercial buildings.',
     historicIntent: 'Historic truck mount crane hire intent from the Wix estate',
     primaryIntent: 'truck mount crane hire',
     secondaryIntents: ['lorry loader crane hire', 'contract lift', 'rooftop plant lift', 'crane hire for plant replacement'],
@@ -211,7 +211,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
 
   '/sheffield': base({
     path: '/sheffield',
-    title: 'Crane Hire Sheffield | Contract Lifts | EntireFM',
+    title: 'Crane Hire Sheffield | Contract Lifts | TAFM',
     metaDescription:
       'Crane hire in Sheffield for rooftop plant replacement and restricted-access lifts, including contract lifts, appointed person, lift planning and traffic management.',
     h1: 'Crane Hire in Sheffield',
@@ -234,7 +234,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
         heading: 'Sheffield-specific constraints',
         body: 'Gradient is the recurring issue. Crane set-up needs level, load-bearing ground, and a great many Sheffield sites have neither immediately adjacent to the lift point. Older Lower Don Valley industrial buildings also frequently have unknown roof loadings and legacy structures, which needs establishing before a plant lift is planned rather than discovered on the day.',
       },
-      { heading: 'Contract lift or crane hire', body: 'For plant replacement on an occupied building, a contract lift (where EntireFM plans the lift and supplies the appointed person) is normally the correct arrangement. Basic crane hire leaves that duty with the client.' },
+      { heading: 'Contract lift or crane hire', body: 'For plant replacement on an occupied building, a contract lift (where TAFM plans the lift and supplies the appointed person) is normally the correct arrangement. Basic crane hire leaves that duty with the client.' },
     ],
     capabilities: [
       { name: 'Contract lifts', description: 'Lift planning, appointed person and supervision under BS 7121 across Sheffield.', tag: 'BS 7121' },
@@ -253,7 +253,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
 
   '/chesterfield': base({
     path: '/chesterfield',
-    title: 'Crane Hire Chesterfield | Contract Lifts | EntireFM',
+    title: 'Crane Hire Chesterfield | Contract Lifts | TAFM',
     metaDescription:
       'Crane hire in Chesterfield and north Derbyshire, providing contract lifts, rooftop plant replacement, restricted-access lifting, appointed person and lift planning.',
     h1: 'Crane Hire in Chesterfield',
@@ -276,7 +276,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
         heading: 'Chesterfield-specific constraints',
         body: 'The historic town centre has narrow approaches and a conservation area around the parish church, which limits crane size and set-up options close to the core. Outside the centre the constraint reverses: the industrial estates have space, but the rural approach roads to sites further into Derbyshire restrict vehicle size and add real travel time to an emergency lift.',
       },
-      { heading: 'Contract lift or crane hire', body: 'For plant replacement on an occupied building a contract lift is normally correct, with EntireFM planning the lift and supplying the appointed person under BS 7121.' },
+      { heading: 'Contract lift or crane hire', body: 'For plant replacement on an occupied building a contract lift is normally correct, with TAFM planning the lift and supplying the appointed person under BS 7121.' },
     ],
     capabilities: [
       { name: 'Contract lifts', description: 'Lift planning, appointed person and supervision under BS 7121.', tag: 'BS 7121' },
@@ -297,7 +297,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
 
   '/arena-facilities-management-1': base({
     path: '/arena-facilities-management-1',
-    title: 'Arena & Venue Facilities Management | EntireFM',
+    title: 'Arena & Venue Facilities Management | TAFM',
     metaDescription:
       'Facilities management for arenas and live venues, covering event-day readiness, overnight turnarounds, crowd-load plant, and maintenance that fits an immovable calendar.',
     h1: 'Arena and Live Venue Facilities Management',
@@ -305,7 +305,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
     heroIntro:
       'An arena cannot move its event date. That single fact changes every maintenance decision: work happens in the gaps between events, or it does not happen at all.',
     heroDescription:
-      'EntireFM maintains arenas and live venues around the event calendar, with overnight turnarounds, event-day standby cover and planned work scheduled into dark periods.',
+      'TAFM maintains arenas and live venues around the event calendar, with overnight turnarounds, event-day standby cover and planned work scheduled into dark periods.',
     historicIntent: 'Historic arena facilities management intent from the Wix estate',
     primaryIntent: 'arena facilities management',
     secondaryIntents: ['venue facilities management', 'stadium facilities management', 'event venue maintenance'],
@@ -344,7 +344,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
 
   '/facilities-management-industries': base({
     path: '/facilities-management-industries',
-    title: 'Facilities Management by Industry | Sectors | EntireFM',
+    title: 'Facilities Management by Industry | Sectors | TAFM',
     metaDescription:
       'Facilities management by industry: industrial, logistics, retail, healthcare, education, hospitality, aviation and commercial property, each with its own compliance profile.',
     h1: 'Facilities Management by Industry',
@@ -352,7 +352,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
     heroIntro:
       'Sector experience matters where it changes the compliance profile and the tolerance for disruption. In a warehouse a two-hour outage is a nuisance; in a clinical environment it is an incident.',
     heroDescription:
-      'An index of the industries EntireFM works in, and what tends to drive the maintenance requirement in each.',
+      'An index of the industries TAFM works in, and what tends to drive the maintenance requirement in each.',
     historicIntent: 'Historic sector index intent from the Wix estate',
     primaryIntent: 'facilities management industries',
     secondaryIntents: ['facilities management sectors', 'fm by industry', 'industry facilities management'],
@@ -385,7 +385,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
 
   '/facilities-management-glossary': base({
     path: '/facilities-management-glossary',
-    title: 'Facilities Management Glossary | FM Terms Explained | EntireFM',
+    title: 'Facilities Management Glossary | FM Terms Explained | TAFM',
     metaDescription:
       'A plain-English glossary of facilities management terms: PPM, SFG20, L8, LOLER, SLA, NTE, CAFM, hard and soft services, and what each actually means in practice.',
     h1: 'Facilities Management Glossary',
@@ -450,17 +450,17 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
 
   '/account-registration': base({
     path: '/account-registration',
-    title: 'Client Account Registration | EntireFM',
+    title: 'Client Account Registration | TAFM',
     metaDescription:
-      'Register for an EntireFM client account to log jobs, track progress, access compliance certificates and view planned maintenance schedules for your sites.',
+      'Register for a TAFM client account to log jobs, track progress, access compliance certificates and view planned maintenance schedules for your sites.',
     h1: 'Client Account Registration',
     eyebrow: 'Client access',
     heroIntro:
       'A client account gives site contacts a direct route to log and track jobs, rather than depending on whoever happens to pick up an email.',
     heroDescription:
-      'Registration is for existing EntireFM contract clients. If you are not yet a client, the contact route is the right starting point.',
+      'Registration is for existing TAFM contract clients. If you are not yet a client, the contact route is the right starting point.',
     historicIntent: 'Historic client account registration intent from the Wix estate',
-    primaryIntent: 'entirefm account registration',
+    primaryIntent: 'tafm account registration',
     secondaryIntents: ['client account registration', 'fm client portal registration'],
     pageType: 'company',
     historicTopics: ['Account registration', 'Client portal'],
@@ -479,7 +479,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
       },
       {
         heading: 'Who can register',
-        body: 'Registration is available to named contacts at organisations holding an EntireFM contract. Access is granted per site, so a managing agent with several buildings sees only the sites they are responsible for.',
+        body: 'Registration is available to named contacts at organisations holding a TAFM contract. Access is granted per site, so a managing agent with several buildings sees only the sites they are responsible for.',
       },
     ],
     relatedRoutes: ['/client-login/account-registration', '/client-login', '/portal', '/helpdesk', '/contact-us'],
@@ -488,17 +488,17 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
 
   '/portal': base({
     path: '/portal',
-    title: 'Client Portal | Jobs, PPM & Compliance Records | EntireFM',
+    title: 'Client Portal | Jobs, PPM & Compliance Records | TAFM',
     metaDescription:
-      'The EntireFM client portal: log and track jobs, view PPM schedules, download compliance certificates and see spend and performance across your sites.',
-    h1: 'EntireFM Client Portal',
+      'The TAFM client portal: log and track jobs, view PPM schedules, download compliance certificates and see spend and performance across your sites.',
+    h1: 'TAFM Client Portal',
     eyebrow: 'Client access',
     heroIntro:
       'Most FM frustration comes from not knowing where something has got to. The portal exists to remove that, bringing job status, maintenance schedules and compliance records into one place without having to ask.',
     heroDescription:
       'Available to contract clients, with access granted per site so each contact sees the buildings they are responsible for.',
     historicIntent: 'Historic client portal intent from the Wix estate',
-    primaryIntent: 'entirefm client portal',
+    primaryIntent: 'tafm client portal',
     secondaryIntents: ['fm client portal', 'facilities management portal login', 'client login'],
     pageType: 'company',
     historicTopics: ['Client portal', 'Job tracking', 'Compliance records'],
@@ -506,7 +506,7 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
     sections: [
       {
         heading: 'What the portal covers',
-        body: 'The portal reflects the same operational record EntireFM works from, rather than a separate client-facing summary compiled afterwards.',
+        body: 'The portal reflects the same operational record TAFM works from, rather than a separate client-facing summary compiled afterwards.',
         bullets: [
           'Job logging, status and completion evidence',
           'Planned maintenance schedules and completion status',
@@ -533,14 +533,14 @@ export const RECOVERED_PAGES: Record<string, ContentRecord> = {
 
   '/search': base({
     path: '/search',
-    title: 'Search | EntireFM',
+    title: 'Search | TAFM',
     metaDescription:
-      'Search EntireFM for facilities management services, sectors, locations and compliance guidance across the site.',
-    h1: 'Search EntireFM',
+      'Search TAFM for facilities management services, sectors, locations and compliance guidance across the site.',
+    h1: 'Search TAFM',
     eyebrow: 'Site search',
     heroIntro: 'Find services, sectors, locations and compliance guidance across the site.',
     historicIntent: 'Historic site search intent from the Wix estate',
-    primaryIntent: 'entirefm site search',
+    primaryIntent: 'tafm site search',
     pageType: 'company',
     historicTopics: ['Site search'],
     requiredSections: ['hero', 'body'],
@@ -584,13 +584,13 @@ const HOME_VARIANTS: Array<{ path: string; label: string; estate: string }> = [
 for (const variant of HOME_VARIANTS) {
   RECOVERED_PAGES[variant.path] = base({
     path: variant.path,
-    title: 'Entire FM | Total Facilities Management & Engineering',
+    title: 'TAFM | Total Facilities Management & Engineering',
     metaDescription:
-      'EntireFM provides total facilities management, mechanical and electrical engineering, planned maintenance and statutory compliance for UK commercial property.',
+      'TAFM provides total facilities management, mechanical and electrical engineering, planned maintenance and statutory compliance for UK commercial property.',
     h1: 'Total Facilities Management and Specialist Engineering',
-    eyebrow: 'EntireFM',
+    eyebrow: 'TAFM',
     heroIntro:
-      'EntireFM maintains commercial property across the UK, delivering planned maintenance, mechanical and electrical engineering, statutory compliance and reactive cover under one contract.',
+      'TAFM maintains commercial property across the UK, delivering planned maintenance, mechanical and electrical engineering, statutory compliance and reactive cover under one contract.',
     heroDescription:
       'Hard and soft services, coordinated through a single point of accountability.',
     historicIntent: `Historic homepage variant (${variant.label}) retained on ${variant.estate}`,
@@ -601,7 +601,7 @@ for (const variant of HOME_VARIANTS) {
     requiredSections: ['hero', 'body', 'cta'],
     sections: [
       {
-        heading: 'What EntireFM does',
+        heading: 'What TAFM does',
         body: 'Planned maintenance, reactive repairs, mechanical and electrical engineering, statutory compliance, cleaning and specialist services, all held under one contract so responsibility for a problem does not move between suppliers while a building sits unusable.',
         bullets: [
           'Planned preventative maintenance built from a real asset survey',
@@ -614,7 +614,7 @@ for (const variant of HOME_VARIANTS) {
       },
       {
         heading: 'About this page',
-        body: `This is a retained homepage variant (${variant.label}) from ${variant.estate}, kept live so the URL and any links to it continue to work. The current EntireFM homepage is the canonical version of this content.`,
+        body: `This is a retained homepage variant (${variant.label}) from ${variant.estate}, kept live so the URL and any links to it continue to work. The current TAFM homepage is the canonical version of this content.`,
       },
     ],
     relatedRoutes: ['/', '/services', '/sectors', '/locations', '/contact-us'],

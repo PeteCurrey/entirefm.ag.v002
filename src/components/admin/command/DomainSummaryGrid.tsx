@@ -12,10 +12,10 @@ const DOMAIN_LINKS: Record<string, string> = {
   FINANCE: '/admin/finance',
   COMPLIANCE: '/admin/compliance',
   OPERATIONS: '/admin/operations',
-  PPM: '/admin/planned-maintenance',
-  SUPPLY_CHAIN: '/admin/supply-chain',
+  PPM: '/admin/planned-maintenance/plans',
+  SUPPLY_CHAIN: '/admin/suppliers',
   CLIENTS: '/admin/estate/clients',
-  AI_AUTOMATION: '/admin/platform/ai',
+  AI_AUTOMATION: '/admin/ai/control',
   PLATFORM_HEALTH: '/admin',
 };
 
@@ -42,11 +42,11 @@ export function DomainSummaryGrid({ metrics, session }: Props) {
         const href = DOMAIN_LINKS[domain] || '/admin';
         return (
           <a key={domain} href={href}
-            className="block rounded-lg border border-[#E8E8E5] bg-white shadow-sm hover:bg-white hover:border-[#E8E8E5] transition-colors p-4 group">
-            <div className="text-[9px] font-medium text-[#111111]/35 uppercase tracking-widest mb-2">
+            className="block rounded-lg border border-[#E4E7ED] bg-white shadow-sm hover:bg-[#FBFBFA] hover:border-[#E4E7ED] transition-colors p-4 group">
+            <div className="text-[9px] font-medium text-[#0b132b]/35 uppercase tracking-widest mb-2">
               {DOMAIN_LABELS[domain] || domain}
             </div>
-            <div className="text-[13px] font-light text-[#111111] group-hover:text-brand-orange transition-colors">
+            <div className="text-[13px] font-light text-[#0b132b] group-hover:text-brand-orange transition-colors">
               {accessible.length} metric{accessible.length === 1 ? '' : 's'}
             </div>
             <div className="text-[10px] text-[#9A9A95] mt-1">

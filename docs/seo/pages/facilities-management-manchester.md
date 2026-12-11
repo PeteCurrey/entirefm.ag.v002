@@ -12,14 +12,14 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** Facilities Management Manchester | EntireFM
-* **Historic Meta Description:** Entire Facilities Management Manchester. A leading provider of facilities management & support services. Seamless FM integration to create great a workplace.
-* **Historic H1:** EntireFM | Core Facilities Management Services Manchester
+* **Historic Title:** Facilities Management Manchester | TAFM
+* **Historic Meta Description:** Total Assured Facilities Management Manchester. A leading provider of facilities management & support services. Seamless FM integration to create great a workplace.
+* **Historic H1:** TAFM | Core Facilities Management Services Manchester
 * **Historic Search Intent:** Target primary commercial and local queries around .
 
 ### Generation 2 (Wix Studio)
-* **Historic Title:** Facilities Management Manchester | EntireFM
-* **Historic Meta Description:** Entire Facilities Management Manchester. A leading provider of facilities management & FM support services. Seamless FM integration to create great a workplace.clients across a diverse range of industries.
+* **Historic Title:** Facilities Management Manchester | TAFM
+* **Historic Meta Description:** Total Assured Facilities Management Manchester. A leading provider of facilities management & FM support services. Seamless FM integration to create great a workplace.clients across a diverse range of industries.
 * **Historic H1:** Manchester's Dedicated Facilities Management Company Facilities management in Manchester supporting industrial, factory & manufacturing clients. Facilities management in Sheffield for industrial, factory & manufacturing clients. Facilities management in Sheffield for industrial, factory & manufacturing clients. Facilities management in M anchester for retail stores & shopping centres. Facilities management in M anchester for residential apartment blocks, private estates & managing agents. Facilities management in M anchester for sports & leisure venues. Facilities management in M anchester for warehouse & logistic sites. Facilities management for aviation environments & airport auxiliary sites. Facilities management for construction & property development in M anchester. Facilities management for truck stops & service stations in M anchester. Facilities management in M anchester for schools and education sites. Facilities management in M anchester for healthcare clients. Facilities Management
 
 ---

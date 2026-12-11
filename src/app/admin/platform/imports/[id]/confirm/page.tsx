@@ -49,7 +49,7 @@ export default function ConfirmImportPage() {
       <ImportStepper currentStep="CONFIRM" batchId={id} />
 
       {/* Summary */}
-      <div className="rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] p-6 space-y-4 shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+      <div className="rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] p-6 space-y-4 shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
         <div className="flex items-center gap-3">
           <ShieldCheck className="h-6 w-6 text-[#15803D]" />
           <h2 className="font-extralight text-[#101010] text-[15px]">Import Summary</h2>
@@ -63,8 +63,8 @@ export default function ConfirmImportPage() {
             { label: 'Errors (Skipped)', value: batch?.error_rows },
             { label: 'Duplicates (Skipped)', value: batch?.duplicate_rows },
           ].map(({ label, value }) => (
-            <div key={label} className="rounded-[8px] bg-[#F5F5F3] border border-[#E4E4E1] p-2.5">
-              <div className="text-[10px] uppercase text-[#9B9B97]">{label}</div>
+            <div key={label} className="rounded-[8px] bg-[#F7F7F6] border border-[#E4E7ED] p-2.5">
+              <div className="text-[10px] uppercase text-[#8B96A7]">{label}</div>
               <div className="text-[14px] font-normal text-[#101010] mt-0.5">{value ?? '—'}</div>
             </div>
           ))}
@@ -83,7 +83,7 @@ export default function ConfirmImportPage() {
                 {batch?.entity_type === 'CLIENT' && (
                   <li>No portal login invitations will be sent automatically. Invite clients separately from the Clients management page.</li>
                 )}
-                <li>This action creates EntireCAFM records with a full audit trail. It can be rolled back from Import History immediately after.</li>
+                <li>This action creates TAFM CAFM records with a full audit trail. It can be rolled back from Import History immediately after.</li>
                 <li>AI has assisted in column mapping only. You are the authorised human committing this import.</li>
               </ul>
             </div>
@@ -96,7 +96,7 @@ export default function ConfirmImportPage() {
             type="checkbox"
             checked={confirmed}
             onChange={(e) => setConfirmed(e.target.checked)}
-            className="h-4 w-4 accent-[#FF6B24]"
+            className="h-4 w-4 accent-[#FF9440]"
           />
           <span className="text-[13px] font-normal text-[#101010]">
             I have reviewed the data and authorise this import of {batch?.valid_rows} records.

@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   "/24-7-fm-support": {
     "path": "/24-7-fm-support",
-    "title": "24 7 Fm Support | Facilities Management & Engineering | Entire FM",
+    "title": "24 7 Fm Support | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial 24 7 fm support across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "24 7 Fm Support — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source 24 7 fm support for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source 24 7 fm support for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for 24 7 fm support",
     "primaryIntent": "24 7 fm support services",
     "secondaryIntents": [
@@ -43,7 +43,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in 24 7 Fm Support",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -71,7 +71,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver 24 7 fm support contracts?",
+        "question": "How does TAFM deliver 24 7 fm support contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -105,13 +105,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/about-entire-facilities-management": {
     "path": "/about-entire-facilities-management",
-    "title": "About Entire Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "About Total Assured Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial about entire facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
-    "h1": "About Entire Facilities Management — Facilities Management & Engineering",
+    "h1": "About Total Assured Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source about entire facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source about entire facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Historic commercial search intent for about entire facilities management",
     "primaryIntent": "about entire facilities management services",
     "secondaryIntents": [
@@ -123,7 +123,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sector": null,
     "location": null,
     "historicTopics": [
-      "About Entire Facilities Management overview",
+      "About Total Assured Facilities Management overview",
       "Statutory compliance",
       "Preventative maintenance",
       "Contract management"
@@ -137,8 +137,8 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     ],
     "sections": [
       {
-        "heading": "Delivering Excellence in About Entire Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "heading": "Delivering Excellence in About Total Assured Facilities Management",
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -166,7 +166,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver about entire facilities management contracts?",
+        "question": "How does TAFM deliver about entire facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -180,7 +180,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
         "url": "/about-entire-facilities-management"
       },
       {
-        "name": "About Entire Facilities Management",
+        "name": "About Total Assured Facilities Management",
         "url": "/about-entire-facilities-management"
       }
     ],
@@ -200,13 +200,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/accessibility-statement": {
     "path": "/accessibility-statement",
-    "title": "Accessibility Statement | Entire FM",
-    "metaDescription": "Official accessibility statement documentation and legal governance for EntireFM.",
+    "title": "Accessibility Statement | TAFM",
+    "metaDescription": "Official accessibility statement documentation and legal governance for TAFM.",
     "h1": "Accessibility Statement",
     "eyebrow": "Legal & Corporate Governance",
-    "heroIntro": "Official statutory and corporate policies governing EntireFM operations, data privacy, and service delivery standards.",
+    "heroIntro": "Official statutory and corporate policies governing TAFM operations, data privacy, and service delivery standards.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for accessibility statement",
     "primaryIntent": "accessibility statement services",
     "secondaryIntents": [
@@ -233,7 +233,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Corporate Transparency & Governance",
-        "body": "EntireFM operates under rigorous legal compliance frameworks ensuring transparent customer service and high ethical standards."
+        "body": "TAFM operates under rigorous legal compliance frameworks ensuring transparent customer service and high ethical standards."
       }
     ],
     "capabilities": [
@@ -251,8 +251,8 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "Who is the Data Protection Officer for EntireFM?",
-        "answer": "Our Data Protection compliance team can be contacted directly at privacy@entirefm.com for any subject access or data inquiries."
+        "question": "Who is the Data Protection Officer for TAFM?",
+        "answer": "Our Data Protection compliance team can be contacted directly at privacy@tafm.co.uk for any subject access or data inquiries."
       }
     ],
     "breadcrumbs": [
@@ -285,13 +285,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/aerial-drone-building-inspection": {
     "path": "/aerial-drone-building-inspection",
-    "title": "Aerial Drone Building Inspections | High-Level Surveys | Entire FM",
+    "title": "Aerial Drone Building Inspections | High-Level Surveys | TAFM",
     "metaDescription": "Commercial drone building inspections and roof surveys across the UK. High-resolution imaging, thermal anomaly detection, and safe high-reach assessments.",
     "h1": "Aerial Drone Building Inspections & Roof Surveys",
     "eyebrow": "Specialist High-Reach Surveys",
     "heroIntro": "Safe, rapid, and high-resolution aerial drone inspections for commercial roofs, cladding, chimneys, and high-reach structures without expensive scaffolding or cherry pickers.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp",
+    "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
     "historicIntent": "Historic commercial search intent for aerial drone building inspection",
     "primaryIntent": "aerial drone building inspection services",
     "secondaryIntents": [
@@ -318,7 +318,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Safe, Cost-Effective High-Level Building Assessments",
-        "body": "Inspecting commercial roofs traditionally requires expensive access equipment, road permits, and working at height risks. EntireFM uses drone surveys to capture comprehensive structural imagery in hours rather than days, directly integrated with our full Drone Services division and remedial maintenance engineering."
+        "body": "Inspecting commercial roofs traditionally requires expensive access equipment, road permits, and working at height risks. TAFM uses drone surveys to capture comprehensive structural imagery in hours rather than days, directly integrated with our full Drone Services division and remedial maintenance engineering."
       }
     ],
     "capabilities": [
@@ -384,13 +384,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/airport-facilities-management": {
     "path": "/airport-facilities-management",
-    "title": "Airport Facilities Management | Terminal & Airside Engineering | Entire FM",
+    "title": "Airport Facilities Management | Terminal & Airside Engineering | TAFM",
     "metaDescription": "Specialist facilities management for airports, train stations, and transport hubs. Security-vetted engineering, passenger flow cleaning, and critical power.",
     "h1": "Airport & Aviation Terminal Facilities Management",
     "eyebrow": "Transport Sector Scope",
     "heroIntro": "High-security facilities management and engineering support designed for airports, train stations, bus interchanges, and multimodal transport hubs. Supporting passenger flow, security compliance, and continuous power uptime.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
     "historicIntent": "Historic commercial search intent for airport facilities management",
     "primaryIntent": "airport facilities management services",
     "secondaryIntents": [
@@ -417,7 +417,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "High-Security Operational Discipline for Transport Infrastructure",
-        "body": "Transport hubs must maintain uninterrupted passenger flow and adhere to strict aviation and rail safety regulations. EntireFM provides security-cleared personnel and rapid engineering support to maintain terminal operations."
+        "body": "Transport hubs must maintain uninterrupted passenger flow and adhere to strict aviation and rail safety regulations. TAFM provides security-cleared personnel and rapid engineering support to maintain terminal operations."
       }
     ],
     "capabilities": [
@@ -445,7 +445,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "Can EntireFM provide airside-cleared facilities staff for UK airports?",
+        "question": "Can TAFM provide airside-cleared facilities staff for UK airports?",
         "answer": "Yes. We supply fully airside-badged and vetted engineering technicians and cleaning operatives for airport estate operations."
       }
     ],
@@ -479,13 +479,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/arena-facilities-management": {
     "path": "/arena-facilities-management",
-    "title": "Arena Facilities Management | Entertainment Complex FM | Entire FM",
+    "title": "Arena Facilities Management | Entertainment Complex FM | TAFM",
     "metaDescription": "Total facilities management for sports stadiums, concert arenas, and leisure complexes. High-capacity cleaning, crowd safety systems, turnstiles, and pitch lighting.",
     "h1": "Arena & Large Entertainment Complex Facilities Management",
     "eyebrow": "Sports & Entertainment Scope",
     "heroIntro": "High-capacity facilities management and building engineering built for sports stadiums, concert arenas, and entertainment complexes. Managing rapid event turnarounds, turnstiles, and crowd safety infrastructure.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
     "historicIntent": "Historic commercial search intent for arena facilities management",
     "primaryIntent": "arena facilities management services",
     "secondaryIntents": [
@@ -512,7 +512,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Built for High-Capacity Crowds and High-Stakes Events",
-        "body": "Large venues require meticulous pre-event safety testing and rapid post-event turnaround. EntireFM coordinates engineering and cleaning armies that ensure stadiums are compliant before doors open and immaculate after the crowds depart."
+        "body": "Large venues require meticulous pre-event safety testing and rapid post-event turnaround. TAFM coordinates engineering and cleaning armies that ensure stadiums are compliant before doors open and immaculate after the crowds depart."
       }
     ],
     "capabilities": [
@@ -540,7 +540,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "Can EntireFM handle multi-day festival and tournament turnarounds?",
+        "question": "Can TAFM handle multi-day festival and tournament turnarounds?",
         "answer": "Yes. We deploy rotating 24-hour cleaning and engineering crews to maintain venue standards across multi-day sporting events and concerts."
       }
     ],
@@ -574,13 +574,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/best-facilities-management-company": {
     "path": "/best-facilities-management-company",
-    "title": "Best Facilities Management Company | Facilities Management & Engineering | Entire FM",
+    "title": "Best Facilities Management Company | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial best facilities management company across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Best Facilities Management Company — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source best facilities management company for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source best facilities management company for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Historic commercial search intent for best facilities management company",
     "primaryIntent": "best facilities management company services",
     "secondaryIntents": [
@@ -607,7 +607,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Best Facilities Management Company",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -635,7 +635,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver best facilities management company contracts?",
+        "question": "How does TAFM deliver best facilities management company contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -669,13 +669,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/birmingham-facilities-management": {
     "path": "/birmingham-facilities-management",
-    "title": "Birmingham Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Birmingham Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial birmingham facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Birmingham Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source birmingham facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source birmingham facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for birmingham facilities management",
     "primaryIntent": "birmingham facilities management services",
     "secondaryIntents": [
@@ -702,7 +702,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Birmingham Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -730,7 +730,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver birmingham facilities management contracts?",
+        "question": "How does TAFM deliver birmingham facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -764,13 +764,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/blog": {
     "path": "/blog",
-    "title": "Blog | Facilities Management & Engineering | Entire FM",
+    "title": "Blog | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial blog across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Blog — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source blog for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source blog for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for blog",
     "primaryIntent": "blog services",
     "secondaryIntents": [
@@ -797,7 +797,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Blog",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -825,7 +825,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver blog contracts?",
+        "question": "How does TAFM deliver blog contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -859,13 +859,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/bms-maintenance-london": {
     "path": "/bms-maintenance-london",
-    "title": "BMS Maintenance London | Building Controls & Energy Optimisation | EntireFM",
+    "title": "BMS Maintenance London | Building Controls & Energy Optimisation | TAFM",
     "metaDescription": "Building Management System (BMS) maintenance, sensor calibration, HVAC optimisation, and telemetry monitoring for London commercial buildings.",
     "h1": "BMS Maintenance & Building Controls in London",
     "eyebrow": "Smart Building Technology & Controls",
-    "heroIntro": "EntireFM delivers specialist Building Management System (BMS) maintenance, controls optimisation, and remote monitoring for commercial properties across London.",
+    "heroIntro": "TAFM delivers specialist Building Management System (BMS) maintenance, controls optimisation, and remote monitoring for commercial properties across London.",
     "heroDescription": "From Trend, Tridium, and Siemens control architectures to sensor calibration, plant sequencing, and energy reduction audits, our controls engineers ensure your BMS keeps commercial buildings comfortable, efficient, and cost-effective.",
-    "heroImage": "/images/editorial/entirefm-hvac-thermal-survey-2000w.webp",
+    "heroImage": "/images/tafm/tafm-plant-engineering.jpg",
     "historicIntent": "Commercial search intent for BMS maintenance in London",
     "primaryIntent": "bms maintenance london",
     "secondaryIntents": [
@@ -894,11 +894,11 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Optimising BMS Performance & Eliminating Energy Waste",
-        "body": "A poorly configured BMS causes fighting between heating and cooling systems, erratic zone temperatures, and inflated energy bills. EntireFM conducts seasonal fine-tuning, sensor calibration, and setpoint optimisation to restore peak operational efficiency."
+        "body": "A poorly configured BMS causes fighting between heating and cooling systems, erratic zone temperatures, and inflated energy bills. TAFM conducts seasonal fine-tuning, sensor calibration, and setpoint optimisation to restore peak operational efficiency."
       },
       {
-        "heading": "Integration with EntireCAFM & Predictive Diagnostics",
-        "body": "We connect BMS telemetry with our EntireCAFM portal to monitor critical plant run-hours, generate automated alarm alerts, and shift from reactive callouts to predictive condition-based maintenance."
+        "heading": "Integration with TAFM CAFM & Predictive Diagnostics",
+        "body": "We connect BMS telemetry with our TAFM CAFM portal to monitor critical plant run-hours, generate automated alarm alerts, and shift from reactive callouts to predictive condition-based maintenance."
       }
     ],
     "capabilities": [
@@ -934,7 +934,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
         "answer": "Optimising setpoints, fixing stuck damper actuators, adjusting occupancy schedules, and calibrating temperature sensors typically reduces HVAC energy consumption by 15% to 25%."
       },
       {
-        "question": "Can BMS alarms automatically trigger service tickets in EntireCAFM?",
+        "question": "Can BMS alarms automatically trigger service tickets in TAFM CAFM?",
         "answer": "Yes. Integrated building telemetry can generate automated work orders when plant trips or out-of-tolerance temperatures occur, speeding up resolution."
       }
     ],
@@ -968,13 +968,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/bocker-crane-hire": {
     "path": "/bocker-crane-hire",
-    "title": "Bocker Crane Hire | Facilities Management & Engineering | Entire FM",
+    "title": "Bocker Crane Hire | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial bocker crane hire across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Bocker Crane Hire — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source bocker crane hire for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source bocker crane hire for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for bocker crane hire",
     "primaryIntent": "bocker crane hire services",
     "secondaryIntents": [
@@ -1001,7 +1001,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Bocker Crane Hire",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -1029,7 +1029,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver bocker crane hire contracts?",
+        "question": "How does TAFM deliver bocker crane hire contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -1063,13 +1063,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/bolton-facilities-management": {
     "path": "/bolton-facilities-management",
-    "title": "Bolton Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Bolton Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial bolton facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Bolton Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source bolton facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source bolton facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for bolton facilities management",
     "primaryIntent": "bolton facilities management services",
     "secondaryIntents": [
@@ -1096,7 +1096,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Bolton Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -1124,7 +1124,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver bolton facilities management contracts?",
+        "question": "How does TAFM deliver bolton facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -1158,13 +1158,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/bradford-facilities-management": {
     "path": "/bradford-facilities-management",
-    "title": "Bradford Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Bradford Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial bradford facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Bradford Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source bradford facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source bradford facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
     "historicIntent": "Historic commercial search intent for bradford facilities management",
     "primaryIntent": "bradford facilities management services",
     "secondaryIntents": [
@@ -1191,7 +1191,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Bradford Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -1219,7 +1219,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver bradford facilities management contracts?",
+        "question": "How does TAFM deliver bradford facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -1253,13 +1253,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/building-inspecting-testing": {
     "path": "/building-inspecting-testing",
-    "title": "Building Inspecting Testing | Facilities Management & Engineering | Entire FM",
+    "title": "Building Inspecting Testing | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial building inspecting testing across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Building Inspecting Testing — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source building inspecting testing for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source building inspecting testing for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for building inspecting testing",
     "primaryIntent": "building inspecting testing services",
     "secondaryIntents": [
@@ -1286,7 +1286,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Building Inspecting Testing",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -1314,7 +1314,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver building inspecting testing contracts?",
+        "question": "How does TAFM deliver building inspecting testing contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -1348,13 +1348,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/building-maintenance": {
     "path": "/building-maintenance",
-    "title": "Commercial Building Fabric Maintenance | Property Repairs | Entire FM",
+    "title": "Commercial Building Fabric Maintenance | Property Repairs | TAFM",
     "metaDescription": "Comprehensive commercial building fabric maintenance. Internal and external property repairs, roofing, carpentry, glazing, ceilings, and multi-trade works.",
     "h1": "Commercial Building Fabric Maintenance & Repairs",
     "eyebrow": "Building Fabric Services",
     "heroIntro": "Proactive and reactive fabric maintenance protecting structural integrity, tenant presentation, and asset value across commercial and industrial building portfolios.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for building maintenance",
     "primaryIntent": "building maintenance services",
     "secondaryIntents": [
@@ -1381,7 +1381,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Preserving Asset Quality Through Proactive Fabric Care",
-        "body": "Neglected building fabric leads to water ingress, accelerated wear, and higher dilapidation liabilities. EntireFM provides multi-trade fabric maintenance that keeps commercial properties secure, weather-tight, and visually pristine."
+        "body": "Neglected building fabric leads to water ingress, accelerated wear, and higher dilapidation liabilities. TAFM provides multi-trade fabric maintenance that keeps commercial properties secure, weather-tight, and visually pristine."
       }
     ],
     "capabilities": [
@@ -1443,13 +1443,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/bury-facilities-management": {
     "path": "/bury-facilities-management",
-    "title": "Bury Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Bury Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial bury facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Bury Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source bury facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source bury facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for bury facilities management",
     "primaryIntent": "bury facilities management services",
     "secondaryIntents": [
@@ -1476,7 +1476,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Bury Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -1504,7 +1504,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver bury facilities management contracts?",
+        "question": "How does TAFM deliver bury facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -1538,13 +1538,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/caretaker": {
     "path": "/caretaker",
-    "title": "On-Site Caretaker & Building Warden Services | Entire FM",
+    "title": "On-Site Caretaker & Building Warden Services | TAFM",
     "metaDescription": "Professional corporate concierge and dedicated on-site caretakers for commercial offices, residential developments, and business parks.",
     "h1": "On-Site Caretaking & Building Warden Services",
     "eyebrow": "Workplace & Facility Support",
     "heroIntro": "High-caliber corporate concierge, front-of-house receptionists, and on-site building caretakers managing visitor access, building security, deliveries, and day-to-day facilities tasks.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
     "historicIntent": "Historic commercial search intent for caretaker",
     "primaryIntent": "caretaker services",
     "secondaryIntents": [
@@ -1571,7 +1571,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Elevating Tenant Experience and Building Management",
-        "body": "Having a dependable on-site presence ensures that minor building issues are resolved before they escalate, visitors receive a premium welcome, and contractors are supervised effectively. EntireFM delivers vetted, trained concierge and caretaking personnel."
+        "body": "Having a dependable on-site presence ensures that minor building issues are resolved before they escalate, visitors receive a premium welcome, and contractors are supervised effectively. TAFM delivers vetted, trained concierge and caretaking personnel."
       }
     ],
     "capabilities": [
@@ -1633,13 +1633,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/carpark-management": {
     "path": "/carpark-management",
-    "title": "Carpark Management | Facilities Management & Engineering | Entire FM",
+    "title": "Carpark Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial carpark management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Carpark Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source carpark management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source carpark management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for carpark management",
     "primaryIntent": "carpark management services",
     "secondaryIntents": [
@@ -1666,7 +1666,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Carpark Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -1694,7 +1694,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver carpark management contracts?",
+        "question": "How does TAFM deliver carpark management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -1728,13 +1728,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/case-studies": {
     "path": "/case-studies",
-    "title": "Case Studies | Facilities Management & Engineering | Entire FM",
+    "title": "Case Studies | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial case studies across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Case Studies — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source case studies for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source case studies for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-fleet-van.jpg",
     "historicIntent": "Historic commercial search intent for case studies",
     "primaryIntent": "case studies services",
     "secondaryIntents": [
@@ -1761,7 +1761,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Case Studies",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -1789,7 +1789,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver case studies contracts?",
+        "question": "How does TAFM deliver case studies contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -1823,13 +1823,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/chesterfield-facilities-management": {
     "path": "/chesterfield-facilities-management",
-    "title": "Chesterfield Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Chesterfield Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial chesterfield facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Chesterfield Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source chesterfield facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source chesterfield facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for chesterfield facilities management",
     "primaryIntent": "chesterfield facilities management services",
     "secondaryIntents": [
@@ -1856,7 +1856,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Chesterfield Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -1884,7 +1884,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver chesterfield facilities management contracts?",
+        "question": "How does TAFM deliver chesterfield facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -1918,13 +1918,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/cleaning-services": {
     "path": "/cleaning-services",
-    "title": "Cleaning Services | Facilities Management & Engineering | Entire FM",
+    "title": "Cleaning Services | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial cleaning services across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Cleaning Services — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source cleaning services for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source cleaning services for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-london-commercial-estates.jpg",
     "historicIntent": "Historic commercial search intent for cleaning services",
     "primaryIntent": "cleaning services services",
     "secondaryIntents": [
@@ -1951,7 +1951,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Cleaning Services",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -1979,7 +1979,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver cleaning services contracts?",
+        "question": "How does TAFM deliver cleaning services contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -2013,13 +2013,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/client-login/account-registration": {
     "path": "/client-login/account-registration",
-    "title": "Client Login/Account Registration | Facilities Management & Engineering | Entire FM",
+    "title": "Client Login/Account Registration | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial client login/account registration across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Client Login/Account Registration — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source client login/account registration for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source client login/account registration for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for client login/account registration",
     "primaryIntent": "client login/account registration services",
     "secondaryIntents": [
@@ -2046,7 +2046,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Client Login/Account Registration",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -2074,7 +2074,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver client login/account registration contracts?",
+        "question": "How does TAFM deliver client login/account registration contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -2108,13 +2108,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/client-login": {
     "path": "/client-login",
-    "title": "Client Login | Facilities Management & Engineering | Entire FM",
+    "title": "Client Login | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial client login across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Client Login — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source client login for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source client login for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-facade-detail.jpg",
     "historicIntent": "Historic commercial search intent for client login",
     "primaryIntent": "client login services",
     "secondaryIntents": [
@@ -2141,7 +2141,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Client Login",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -2169,7 +2169,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver client login contracts?",
+        "question": "How does TAFM deliver client login contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -2203,13 +2203,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-building-maintenance-london": {
     "path": "/commercial-building-maintenance-london",
-    "title": "Commercial Building Maintenance London | Fabric & Planned Repairs | EntireFM",
+    "title": "Commercial Building Maintenance London | Fabric & Planned Repairs | TAFM",
     "metaDescription": "Planned and reactive building fabric maintenance across London commercial estates: roofing, doors, glazing, drainage, and property preservation.",
     "h1": "Commercial Building Maintenance in London",
     "eyebrow": "Fabric Maintenance & Property Preservation",
-    "heroIntro": "EntireFM provides complete building fabric maintenance and proactive property upkeep for commercial landlords, corporate occupiers, and managing agents across London.",
+    "heroIntro": "TAFM provides complete building fabric maintenance and proactive property upkeep for commercial landlords, corporate occupiers, and managing agents across London.",
     "heroDescription": "From roof inspections and gutter clearance to automatic door servicing, fire door compliance checks, glazing repairs, and internal fabric upkeep, our multi-skilled maintenance teams keep commercial premises safe, weatherproof, and attractive.",
-    "heroImage": "/images/editorial/entirefm-corporate-corridor-2000w.webp",
+    "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
     "historicIntent": "Commercial search intent for building maintenance in London",
     "primaryIntent": "commercial building maintenance london",
     "secondaryIntents": [
@@ -2238,11 +2238,11 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Preserving Commercial Asset Value & Structural Integrity",
-        "body": "Building fabric degradation leads to costly water ingress, tenant disputes, and dilapidation liabilities. EntireFM implements structured fabric inspection programmes to identify and resolve maintenance issues early."
+        "body": "Building fabric degradation leads to costly water ingress, tenant disputes, and dilapidation liabilities. TAFM implements structured fabric inspection programmes to identify and resolve maintenance issues early."
       },
       {
         "heading": "Statutory Fabric Audits & Fire Door Inspection",
-        "body": "We conduct regular fire door surveys, automatic barrier testing, and emergency exit hardware audits, logging photographic evidence and certification in EntireCAFM."
+        "body": "We conduct regular fire door surveys, automatic barrier testing, and emergency exit hardware audits, logging photographic evidence and certification in TAFM CAFM."
       }
     ],
     "capabilities": [
@@ -2312,13 +2312,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-cleaning-birmingham": {
     "path": "/commercial-cleaning-birmingham",
-    "title": "Commercial Cleaning Birmingham | Commercial Specialist Services | Entire FM",
+    "title": "Commercial Cleaning Birmingham | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional commercial cleaning across Birmingham and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Commercial Cleaning in Birmingham & Surrounding Districts",
     "eyebrow": "Birmingham Regional Service Area",
     "heroIntro": "Professional, reliable commercial cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Birmingham and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for commercial cleaning birmingham",
     "primaryIntent": "commercial cleaning birmingham services",
     "secondaryIntents": [
@@ -2345,7 +2345,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Commercial Cleaning Solutions Across Birmingham",
-        "body": "Maintaining high workplace presentation and hygiene standards in Birmingham requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Birmingham requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -2407,13 +2407,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-cleaning-chesterfield": {
     "path": "/commercial-cleaning-chesterfield",
-    "title": "Commercial Cleaning Chesterfield | Commercial Specialist Services | Entire FM",
+    "title": "Commercial Cleaning Chesterfield | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional commercial cleaning across Chesterfield and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Commercial Cleaning in Chesterfield & Surrounding Districts",
     "eyebrow": "Chesterfield Regional Service Area",
     "heroIntro": "Professional, reliable commercial cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Chesterfield and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
     "historicIntent": "Historic commercial search intent for commercial cleaning chesterfield",
     "primaryIntent": "commercial cleaning chesterfield services",
     "secondaryIntents": [
@@ -2440,7 +2440,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Commercial Cleaning Solutions Across Chesterfield",
-        "body": "Maintaining high workplace presentation and hygiene standards in Chesterfield requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Chesterfield requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -2502,13 +2502,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-cleaning-leeds": {
     "path": "/commercial-cleaning-leeds",
-    "title": "Commercial Cleaning Leeds | Commercial Specialist Services | Entire FM",
+    "title": "Commercial Cleaning Leeds | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional commercial cleaning across Leeds and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Commercial Cleaning in Leeds & Surrounding Districts",
     "eyebrow": "Leeds Regional Service Area",
     "heroIntro": "Professional, reliable commercial cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Leeds and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     "historicIntent": "Historic commercial search intent for commercial cleaning leeds",
     "primaryIntent": "commercial cleaning leeds services",
     "secondaryIntents": [
@@ -2535,7 +2535,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Commercial Cleaning Solutions Across Leeds",
-        "body": "Maintaining high workplace presentation and hygiene standards in Leeds requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Leeds requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -2597,13 +2597,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-cleaning-lincoln": {
     "path": "/commercial-cleaning-lincoln",
-    "title": "Commercial Cleaning Lincoln | Commercial Specialist Services | Entire FM",
+    "title": "Commercial Cleaning Lincoln | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional commercial cleaning across Lincoln and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Commercial Cleaning in Lincoln & Surrounding Districts",
     "eyebrow": "Lincoln Regional Service Area",
     "heroIntro": "Professional, reliable commercial cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Lincoln and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for commercial cleaning lincoln",
     "primaryIntent": "commercial cleaning lincoln services",
     "secondaryIntents": [
@@ -2630,7 +2630,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Commercial Cleaning Solutions Across Lincoln",
-        "body": "Maintaining high workplace presentation and hygiene standards in Lincoln requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Lincoln requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -2692,13 +2692,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-cleaning-london": {
     "path": "/commercial-cleaning-london",
-    "title": "Commercial Cleaning London | Commercial Specialist Services | Entire FM",
+    "title": "Commercial Cleaning London | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional commercial cleaning across London and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Commercial Cleaning in London & Surrounding Districts",
     "eyebrow": "London Regional Service Area",
     "heroIntro": "Professional, reliable commercial cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout London and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
     "historicIntent": "Historic commercial search intent for commercial cleaning london",
     "primaryIntent": "commercial cleaning london services",
     "secondaryIntents": [
@@ -2725,7 +2725,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Commercial Cleaning Solutions Across London",
-        "body": "Maintaining high workplace presentation and hygiene standards in London requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in London requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -2788,13 +2788,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-cleaning-manchester": {
     "path": "/commercial-cleaning-manchester",
-    "title": "Commercial Cleaning Manchester | Commercial Specialist Services | Entire FM",
+    "title": "Commercial Cleaning Manchester | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional commercial cleaning across Manchester and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Commercial Cleaning in Manchester & Surrounding Districts",
     "eyebrow": "Manchester Regional Service Area",
     "heroIntro": "Professional, reliable commercial cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Manchester and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
     "historicIntent": "Historic commercial search intent for commercial cleaning manchester",
     "primaryIntent": "commercial cleaning manchester services",
     "secondaryIntents": [
@@ -2821,7 +2821,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Commercial Cleaning Solutions Across Manchester",
-        "body": "Maintaining high workplace presentation and hygiene standards in Manchester requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Manchester requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -2883,13 +2883,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-cleaning-nottingham": {
     "path": "/commercial-cleaning-nottingham",
-    "title": "Commercial Cleaning Nottingham | Commercial Specialist Services | Entire FM",
+    "title": "Commercial Cleaning Nottingham | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional commercial cleaning across Nottingham and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Commercial Cleaning in Nottingham & Surrounding Districts",
     "eyebrow": "Nottingham Regional Service Area",
     "heroIntro": "Professional, reliable commercial cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Nottingham and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for commercial cleaning nottingham",
     "primaryIntent": "commercial cleaning nottingham services",
     "secondaryIntents": [
@@ -2916,7 +2916,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Commercial Cleaning Solutions Across Nottingham",
-        "body": "Maintaining high workplace presentation and hygiene standards in Nottingham requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Nottingham requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -2978,13 +2978,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-cleaning-sheffield": {
     "path": "/commercial-cleaning-sheffield",
-    "title": "Commercial Cleaning Sheffield | Commercial Specialist Services | Entire FM",
+    "title": "Commercial Cleaning Sheffield | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional commercial cleaning across Sheffield and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Commercial Cleaning in Sheffield & Surrounding Districts",
     "eyebrow": "Sheffield Regional Service Area",
     "heroIntro": "Professional, reliable commercial cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Sheffield and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
     "historicIntent": "Historic commercial search intent for commercial cleaning sheffield",
     "primaryIntent": "commercial cleaning sheffield services",
     "secondaryIntents": [
@@ -3011,7 +3011,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Commercial Cleaning Solutions Across Sheffield",
-        "body": "Maintaining high workplace presentation and hygiene standards in Sheffield requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Sheffield requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -3073,13 +3073,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-eicr-testing-london": {
     "path": "/commercial-eicr-testing-london",
-    "title": "Commercial EICR Testing London | Fixed Wire Inspection | EntireFM",
+    "title": "Commercial EICR Testing London | Fixed Wire Inspection | TAFM",
     "metaDescription": "Accredited commercial EICR testing and fixed wire electrical inspections across London. BS 7671 compliance, defect coding, remedials, and digital certificate vault.",
     "h1": "Commercial EICR & Fixed Wire Testing in London",
     "eyebrow": "Statutory Electrical Inspection",
-    "heroIntro": "EntireFM provides accredited commercial Electrical Installation Condition Reports (EICR) and fixed wire testing for commercial properties throughout London.",
-    "heroDescription": "Our certified electrical testing engineers inspect distribution panels, sub-mains, and final circuits to BS 7671 (18th Edition) standards, delivering transparent defect reporting, remedial rectification, and digital certificate archiving in EntireCAFM.",
-    "heroImage": "/images/editorial/entirefm-switchroom-survey-2000w.webp",
+    "heroIntro": "TAFM provides accredited commercial Electrical Installation Condition Reports (EICR) and fixed wire testing for commercial properties throughout London.",
+    "heroDescription": "Our certified electrical testing engineers inspect distribution panels, sub-mains, and final circuits to BS 7671 (18th Edition) standards, delivering transparent defect reporting, remedial rectification, and digital certificate archiving in TAFM CAFM.",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Commercial search intent for EICR and electrical testing in London",
     "primaryIntent": "commercial eicr testing london",
     "secondaryIntents": [
@@ -3133,7 +3133,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
       },
       {
         "name": "Digital Certification Archive",
-        "description": "Instant access to full EICR schedules and test data via EntireCAFM.",
+        "description": "Instant access to full EICR schedules and test data via TAFM CAFM.",
         "tag": "Compliance Vault"
       }
     ],
@@ -3182,13 +3182,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-electrical-maintenance-london": {
     "path": "/commercial-electrical-maintenance-london",
-    "title": "Commercial Electrical Maintenance London | Switchgear & Lighting | EntireFM",
+    "title": "Commercial Electrical Maintenance London | Switchgear & Lighting | TAFM",
     "metaDescription": "Certified commercial electrical maintenance across London: switchgear servicing, distribution board testing, emergency lighting, and electrical compliance.",
     "h1": "Commercial Electrical Maintenance in London",
     "eyebrow": "Electrical Engineering & Compliance",
-    "heroIntro": "EntireFM delivers certified commercial electrical maintenance for offices, multi-tenant developments, data centres, and industrial estates across London.",
+    "heroIntro": "TAFM delivers certified commercial electrical maintenance for offices, multi-tenant developments, data centres, and industrial estates across London.",
     "heroDescription": "From periodic switchgear maintenance and thermal imaging surveys to emergency lighting discharge testing and rapid fault-finding, our qualified electricians ensure safe, energy-efficient, and compliant electrical infrastructure.",
-    "heroImage": "/images/editorial/entirefm-distribution-board-testing-2000w.webp",
+    "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
     "historicIntent": "Commercial search intent for electrical maintenance in London",
     "primaryIntent": "commercial electrical maintenance london",
     "secondaryIntents": [
@@ -3217,11 +3217,11 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Comprehensive Commercial Electrical Infrastructure Care",
-        "body": "Electrical failures cause severe business disruption. EntireFM schedules proactive electrical PPM, thermographic scanning, and load monitoring to detect loose connections, overloaded circuits, and component fatigue before power loss occurs."
+        "body": "Electrical failures cause severe business disruption. TAFM schedules proactive electrical PPM, thermographic scanning, and load monitoring to detect loose connections, overloaded circuits, and component fatigue before power loss occurs."
       },
       {
         "heading": "BS 7671 Compliance & Statutory Certification",
-        "body": "All electrical testing is executed by certified engineers working to BS 7671 standards. EICRs, remedial action logs, and minor works certificates are digitally archived in EntireCAFM for immediate compliance evidence."
+        "body": "All electrical testing is executed by certified engineers working to BS 7671 standards. EICRs, remedial action logs, and minor works certificates are digitally archived in TAFM CAFM for immediate compliance evidence."
       }
     ],
     "capabilities": [
@@ -3292,13 +3292,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-facilities-management": {
     "path": "/commercial-facilities-management",
-    "title": "Commercial Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Commercial Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial commercial facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Commercial Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source commercial facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source commercial facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-facade-detail.jpg",
     "historicIntent": "Historic commercial search intent for commercial facilities management",
     "primaryIntent": "commercial facilities management services",
     "secondaryIntents": [
@@ -3325,7 +3325,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Commercial Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -3353,7 +3353,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver commercial facilities management contracts?",
+        "question": "How does TAFM deliver commercial facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -3388,13 +3388,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-fm-lincoln": {
     "path": "/commercial-fm-lincoln",
-    "title": "Commercial Fm Lincoln | Facilities Management & Engineering | Entire FM",
+    "title": "Commercial Fm Lincoln | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial commercial fm lincoln across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Commercial Fm Lincoln — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source commercial fm lincoln for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source commercial fm lincoln for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     "historicIntent": "Historic commercial search intent for commercial fm lincoln",
     "primaryIntent": "commercial fm lincoln services",
     "secondaryIntents": [
@@ -3421,7 +3421,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Commercial Fm Lincoln",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -3449,7 +3449,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver commercial fm lincoln contracts?",
+        "question": "How does TAFM deliver commercial fm lincoln contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -3483,13 +3483,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-plumbing-london": {
     "path": "/commercial-plumbing-london",
-    "title": "Commercial Plumbing Maintenance London | Plant & Pipework | EntireFM",
+    "title": "Commercial Plumbing Maintenance London | Plant & Pipework | TAFM",
     "metaDescription": "B2B commercial plumbing maintenance across London: booster sets, plant room pipework, commercial water heaters, drainage, and emergency leak repairs.",
     "h1": "Commercial Plumbing Maintenance in London",
     "eyebrow": "Commercial Public Health Engineering",
-    "heroIntro": "EntireFM delivers commercial plumbing, plant-room pipework servicing, and reactive drainage solutions for business premises throughout London.",
+    "heroIntro": "TAFM delivers commercial plumbing, plant-room pipework servicing, and reactive drainage solutions for business premises throughout London.",
     "heroDescription": "From cold water booster pumps, commercial calorifiers, and RPZ valves to sanitary drainage, leak detection, and scheduled washroom maintenance, our commercial plumbers support offices, hotels, hospitals, and industrial facilities.",
-    "heroImage": "/images/editorial/entirefm-plumbing-pressure-test-2000w.webp",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Commercial search intent for commercial plumbing in London",
     "primaryIntent": "commercial plumbing maintenance london",
     "secondaryIntents": [
@@ -3550,7 +3550,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "What commercial plumbing services does EntireFM provide in London?",
+        "question": "What commercial plumbing services does TAFM provide in London?",
         "answer": "We service commercial booster sets, plant room pipework, water storage tanks, commercial calorifiers, RPZ valves, TMVs, commercial sanitaryware, and provide 24/7 emergency leak response."
       },
       {
@@ -3593,13 +3593,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/commercial-water-hygiene-london": {
     "path": "/commercial-water-hygiene-london",
-    "title": "Commercial Water Hygiene London | Legionella L8 Compliance | EntireFM",
+    "title": "Commercial Water Hygiene London | Legionella L8 Compliance | TAFM",
     "metaDescription": "ACOP L8 water hygiene management, Legionella risk assessments, temperature monitoring, and tank disinfections for commercial estates and tall buildings across London.",
     "h1": "Commercial Water Hygiene & Legionella Control in London",
     "eyebrow": "Water Hygiene & ACOP L8 Compliance",
-    "heroIntro": "EntireFM provides certified commercial water hygiene management, Legionella risk assessments, and monitoring services across London commercial property.",
+    "heroIntro": "TAFM provides certified commercial water hygiene management, Legionella risk assessments, and monitoring services across London commercial property.",
     "heroDescription": "From high-rise office towers with complex booster systems to multi-site industrial estates, our water hygiene specialists implement rigorous ACOP L8 compliance schemes, temperature testing, water sampling, and calorifier descaling.",
-    "heroImage": "/images/editorial/entirefm-plumbing-booster-set-2000w.webp",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Commercial search intent for water hygiene and Legionella in London",
     "primaryIntent": "commercial water hygiene london",
     "secondaryIntents": [
@@ -3628,11 +3628,11 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Controlling Legionella in Complex London Water Systems",
-        "body": "London commercial property often features extensive pipe runs, cold water storage tanks, and intermittently tenanted floors that create dead-legs and temperature stratification. EntireFM implements proactive monitoring to prevent bacterial proliferation."
+        "body": "London commercial property often features extensive pipe runs, cold water storage tanks, and intermittently tenanted floors that create dead-legs and temperature stratification. TAFM implements proactive monitoring to prevent bacterial proliferation."
       },
       {
         "heading": "Complete ACOP L8 & HSG274 Compliance Management",
-        "body": "We conduct comprehensive Legionella Risk Assessments (LRA), establish written control schemes, and record all monthly sentinel temperature tests digitally in EntireCAFM for complete audit protection."
+        "body": "We conduct comprehensive Legionella Risk Assessments (LRA), establish written control schemes, and record all monthly sentinel temperature tests digitally in TAFM CAFM for complete audit protection."
       }
     ],
     "capabilities": [
@@ -3669,7 +3669,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
       },
       {
         "question": "How are water test results and lab certificates stored?",
-        "answer": "All water hygiene inspection sheets and UKAS laboratory sampling certificates are uploaded to your EntireCAFM dashboard, accessible 24/7 during HSE or local authority audits."
+        "answer": "All water hygiene inspection sheets and UKAS laboratory sampling certificates are uploaded to your TAFM CAFM dashboard, accessible 24/7 during HSE or local authority audits."
       }
     ],
     "breadcrumbs": [
@@ -3702,13 +3702,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/concierge-services": {
     "path": "/concierge-services",
-    "title": "Corporate Concierge & Front-of-House Reception Services | Entire FM",
+    "title": "Corporate Concierge & Front-of-House Reception Services | TAFM",
     "metaDescription": "Professional corporate concierge and dedicated on-site caretakers for commercial offices, residential developments, and business parks.",
     "h1": "Corporate Concierge & Front-of-House Reception Services",
     "eyebrow": "Workplace & Facility Support",
     "heroIntro": "High-caliber corporate concierge, front-of-house receptionists, and on-site building caretakers managing visitor access, building security, deliveries, and day-to-day facilities tasks.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
     "historicIntent": "Historic commercial search intent for concierge services",
     "primaryIntent": "concierge services services",
     "secondaryIntents": [
@@ -3735,7 +3735,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Elevating Tenant Experience and Building Management",
-        "body": "Having a dependable on-site presence ensures that minor building issues are resolved before they escalate, visitors receive a premium welcome, and contractors are supervised effectively. EntireFM delivers vetted, trained concierge and caretaking personnel."
+        "body": "Having a dependable on-site presence ensures that minor building issues are resolved before they escalate, visitors receive a premium welcome, and contractors are supervised effectively. TAFM delivers vetted, trained concierge and caretaking personnel."
       }
     ],
     "capabilities": [
@@ -3797,13 +3797,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/construction-facilities-management": {
     "path": "/construction-facilities-management",
-    "title": "Construction Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Construction Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial construction facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Construction Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source construction facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source construction facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for construction facilities management",
     "primaryIntent": "construction facilities management services",
     "secondaryIntents": [
@@ -3830,7 +3830,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Construction Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -3858,7 +3858,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver construction facilities management contracts?",
+        "question": "How does TAFM deliver construction facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -3892,13 +3892,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/contact-us": {
     "path": "/contact-us",
-    "title": "Contact Us | Facilities Management & Engineering | Entire FM",
+    "title": "Contact Us | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial contact us across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Contact Us — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source contact us for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source contact us for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for contact us",
     "primaryIntent": "contact us services",
     "secondaryIntents": [
@@ -3925,7 +3925,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Contact Us",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -3953,7 +3953,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver contact us contracts?",
+        "question": "How does TAFM deliver contact us contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -3987,13 +3987,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/contract-cleaning-chesterfield": {
     "path": "/contract-cleaning-chesterfield",
-    "title": "Contract Cleaning Chesterfield | Commercial Specialist Services | Entire FM",
+    "title": "Contract Cleaning Chesterfield | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional contract cleaning across Chesterfield and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Contract Cleaning in Chesterfield & Surrounding Districts",
     "eyebrow": "Chesterfield Regional Service Area",
     "heroIntro": "Professional, reliable contract cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Chesterfield and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Historic commercial search intent for contract cleaning chesterfield",
     "primaryIntent": "contract cleaning chesterfield services",
     "secondaryIntents": [
@@ -4020,7 +4020,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Contract Cleaning Solutions Across Chesterfield",
-        "body": "Maintaining high workplace presentation and hygiene standards in Chesterfield requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Chesterfield requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -4082,13 +4082,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/contract-cleaning-leeds": {
     "path": "/contract-cleaning-leeds",
-    "title": "Contract Cleaning Leeds | Commercial Specialist Services | Entire FM",
+    "title": "Contract Cleaning Leeds | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional contract cleaning across Leeds and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Contract Cleaning in Leeds & Surrounding Districts",
     "eyebrow": "Leeds Regional Service Area",
     "heroIntro": "Professional, reliable contract cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Leeds and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-plant-engineering.jpg",
     "historicIntent": "Historic commercial search intent for contract cleaning leeds",
     "primaryIntent": "contract cleaning leeds services",
     "secondaryIntents": [
@@ -4115,7 +4115,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Contract Cleaning Solutions Across Leeds",
-        "body": "Maintaining high workplace presentation and hygiene standards in Leeds requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Leeds requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -4177,13 +4177,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/contract-cleaning-lincoln": {
     "path": "/contract-cleaning-lincoln",
-    "title": "Contract Cleaning Lincoln | Commercial Cleaning Contractors | Entire FM",
+    "title": "Contract Cleaning Lincoln | Commercial Cleaning Contractors | TAFM",
     "metaDescription": "Professional contract cleaning across Lincoln and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Contract Commercial Cleaning in Lincoln",
     "eyebrow": "Lincoln Regional Service Area",
     "heroIntro": "Professional, reliable contract cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Lincoln and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for contract cleaning lincoln",
     "primaryIntent": "contract cleaning lincoln services",
     "secondaryIntents": [
@@ -4210,7 +4210,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Contract Cleaning Solutions Across Lincoln",
-        "body": "Maintaining high workplace presentation and hygiene standards in Lincoln requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Lincoln requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -4272,13 +4272,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/contract-cleaning-london": {
     "path": "/contract-cleaning-london",
-    "title": "Contract Cleaning London | Commercial Office & Estate Cleaning | Entire FM",
+    "title": "Contract Cleaning London | Commercial Office & Estate Cleaning | TAFM",
     "metaDescription": "Professional contract cleaning across London and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Contract Commercial Cleaning in London",
     "eyebrow": "London Regional Service Area",
     "heroIntro": "Professional, reliable contract cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout London and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for contract cleaning london",
     "primaryIntent": "contract cleaning london services",
     "secondaryIntents": [
@@ -4305,7 +4305,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Contract Cleaning Solutions Across London",
-        "body": "Maintaining high workplace presentation and hygiene standards in London requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in London requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -4367,13 +4367,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/contract-cleaning-manchester": {
     "path": "/contract-cleaning-manchester",
-    "title": "Contract Cleaning Manchester | Commercial Cleaning Services | Entire FM",
+    "title": "Contract Cleaning Manchester | Commercial Cleaning Services | TAFM",
     "metaDescription": "Professional contract cleaning across Manchester and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Contract Commercial Cleaning in Manchester",
     "eyebrow": "Manchester Regional Service Area",
     "heroIntro": "Professional, reliable contract cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Manchester and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for contract cleaning manchester",
     "primaryIntent": "contract cleaning manchester services",
     "secondaryIntents": [
@@ -4400,7 +4400,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Contract Cleaning Solutions Across Manchester",
-        "body": "Maintaining high workplace presentation and hygiene standards in Manchester requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Manchester requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -4462,13 +4462,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/contract-cleaning-sheffield": {
     "path": "/contract-cleaning-sheffield",
-    "title": "Contract Cleaning Sheffield | Commercial Specialist Services | Entire FM",
+    "title": "Contract Cleaning Sheffield | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional contract cleaning across Sheffield and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Contract Cleaning in Sheffield & Surrounding Districts",
     "eyebrow": "Sheffield Regional Service Area",
     "heroIntro": "Professional, reliable contract cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Sheffield and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for contract cleaning sheffield",
     "primaryIntent": "contract cleaning sheffield services",
     "secondaryIntents": [
@@ -4495,7 +4495,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Contract Cleaning Solutions Across Sheffield",
-        "body": "Maintaining high workplace presentation and hygiene standards in Sheffield requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Sheffield requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -4557,13 +4557,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/contract-cleaning": {
     "path": "/contract-cleaning",
-    "title": "Contract Cleaning | Facilities Management & Engineering | Entire FM",
+    "title": "Contract Cleaning | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial contract cleaning across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Contract Cleaning — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source contract cleaning for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source contract cleaning for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for contract cleaning",
     "primaryIntent": "contract cleaning services",
     "secondaryIntents": [
@@ -4590,7 +4590,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Contract Cleaning",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -4618,7 +4618,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver contract cleaning contracts?",
+        "question": "How does TAFM deliver contract cleaning contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -4652,13 +4652,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/copy-of-helpdesk-registration": {
     "path": "/copy-of-helpdesk-registration",
-    "title": "Copy Of Helpdesk Registration | Facilities Management & Engineering | Entire FM",
+    "title": "Copy Of Helpdesk Registration | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial copy of helpdesk registration across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Copy Of Helpdesk Registration — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source copy of helpdesk registration for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source copy of helpdesk registration for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for copy of helpdesk registration",
     "primaryIntent": "copy of helpdesk registration services",
     "secondaryIntents": [
@@ -4685,7 +4685,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Copy Of Helpdesk Registration",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -4713,7 +4713,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver copy of helpdesk registration contracts?",
+        "question": "How does TAFM deliver copy of helpdesk registration contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -4747,13 +4747,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/copy-of-industrial-cleaning": {
     "path": "/copy-of-industrial-cleaning",
-    "title": "Specialist Industrial Cleaning Services | Factory Sanitisation | Entire FM",
+    "title": "Specialist Industrial Cleaning Services | Factory Sanitisation | TAFM",
     "metaDescription": "Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.",
     "h1": "Specialist Industrial & Heavy Plant Cleaning",
     "eyebrow": "Industrial Sector Scope",
     "heroIntro": "Heavy-duty facilities management and engineering support tailored to manufacturing plants, factories, and industrial processing estates. Maximising production uptime and maintaining rigorous health and safety compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
     "historicIntent": "Historic commercial search intent for copy of industrial cleaning",
     "primaryIntent": "copy of industrial cleaning services",
     "secondaryIntents": [
@@ -4780,7 +4780,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Engineered for Heavy Manufacturing and Continuous Production",
-        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
+        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
       }
     ],
     "capabilities": [
@@ -4842,13 +4842,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/copy-of-what-is-facilities-manageme": {
     "path": "/copy-of-what-is-facilities-manageme",
-    "title": "Copy Of What Is Facilities Manageme | Facilities Management & Engineering | Entire FM",
+    "title": "Copy Of What Is Facilities Manageme | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial copy of what is facilities manageme across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Copy Of What Is Facilities Manageme — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source copy of what is facilities manageme for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source copy of what is facilities manageme for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for copy of what is facilities manageme",
     "primaryIntent": "copy of what is facilities manageme services",
     "secondaryIntents": [
@@ -4875,7 +4875,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Copy Of What Is Facilities Manageme",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -4903,7 +4903,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver copy of what is facilities manageme contracts?",
+        "question": "How does TAFM deliver copy of what is facilities manageme contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -4937,13 +4937,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/derby-facilities-management": {
     "path": "/derby-facilities-management",
-    "title": "Derby Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Derby Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial derby facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Derby Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source derby facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source derby facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
     "historicIntent": "Historic commercial search intent for derby facilities management",
     "primaryIntent": "derby facilities management services",
     "secondaryIntents": [
@@ -4970,7 +4970,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Derby Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -4998,7 +4998,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver derby facilities management contracts?",
+        "question": "How does TAFM deliver derby facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -5032,13 +5032,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/doncaster-facilities-management": {
     "path": "/doncaster-facilities-management",
-    "title": "Doncaster Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Doncaster Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial doncaster facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Doncaster Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source doncaster facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source doncaster facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     "historicIntent": "Historic commercial search intent for doncaster facilities management",
     "primaryIntent": "doncaster facilities management services",
     "secondaryIntents": [
@@ -5065,7 +5065,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Doncaster Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -5093,7 +5093,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver doncaster facilities management contracts?",
+        "question": "How does TAFM deliver doncaster facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -5127,13 +5127,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/education-cleaning": {
     "path": "/education-cleaning",
-    "title": "Education Cleaning Services | School & College Contract Cleaning | Entire FM",
+    "title": "Education Cleaning Services | School & College Contract Cleaning | TAFM",
     "metaDescription": "Specialist facilities management for schools, colleges, and universities across the UK. DBS-vetted staff, term-time compliance, and holiday overhaul works.",
     "h1": "Educational Campus & School Term-Time Contract Cleaning",
     "eyebrow": "Education Sector Scope",
     "heroIntro": "Compliant, reliable facilities management supporting schools, academies, colleges, and university campuses. Ensuring safe learning environments, statutory certification, and disciplined safeguarding.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
     "historicIntent": "Historic commercial search intent for education cleaning",
     "primaryIntent": "education cleaning services",
     "secondaryIntents": [
@@ -5160,7 +5160,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Safe, Compliant Learning Environments for Students and Staff",
-        "body": "Educational institutions require absolute rigor in safeguarding, statutory compliance, and budget accountability. EntireFM works closely with school business leaders and estate directors to maintain safe, inspiring learning environments."
+        "body": "Educational institutions require absolute rigor in safeguarding, statutory compliance, and budget accountability. TAFM works closely with school business leaders and estate directors to maintain safe, inspiring learning environments."
       }
     ],
     "capabilities": [
@@ -5222,13 +5222,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/education-facilities-management": {
     "path": "/education-facilities-management",
-    "title": "Education Facilities Management | School & University FM | Entire FM",
+    "title": "Education Facilities Management | School & University FM | TAFM",
     "metaDescription": "Specialist facilities management for schools, colleges, and universities across the UK. DBS-vetted staff, term-time compliance, and holiday overhaul works.",
     "h1": "Education Facilities Management & Campus Building Services",
     "eyebrow": "Education Sector Scope",
     "heroIntro": "Compliant, reliable facilities management supporting schools, academies, colleges, and university campuses. Ensuring safe learning environments, statutory certification, and disciplined safeguarding.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for education facilities management",
     "primaryIntent": "education facilities management services",
     "secondaryIntents": [
@@ -5255,7 +5255,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Safe, Compliant Learning Environments for Students and Staff",
-        "body": "Educational institutions require absolute rigor in safeguarding, statutory compliance, and budget accountability. EntireFM works closely with school business leaders and estate directors to maintain safe, inspiring learning environments."
+        "body": "Educational institutions require absolute rigor in safeguarding, statutory compliance, and budget accountability. TAFM works closely with school business leaders and estate directors to maintain safe, inspiring learning environments."
       }
     ],
     "capabilities": [
@@ -5317,13 +5317,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/employment-portal": {
     "path": "/employment-portal",
-    "title": "Employment Portal | Facilities Management & Engineering | Entire FM",
+    "title": "Employment Portal | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial employment portal across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Employment Portal — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source employment portal for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source employment portal for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-fleet-van.jpg",
     "historicIntent": "Historic commercial search intent for employment portal",
     "primaryIntent": "employment portal services",
     "secondaryIntents": [
@@ -5350,7 +5350,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Employment Portal",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -5378,7 +5378,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver employment portal contracts?",
+        "question": "How does TAFM deliver employment portal contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -5412,13 +5412,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/external-cleaning-birmingham": {
     "path": "/external-cleaning-birmingham",
-    "title": "Contract Cleaning Birmingham | Commercial Specialist Services | Entire FM",
+    "title": "Contract Cleaning Birmingham | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional contract cleaning across Birmingham and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Contract Cleaning in Birmingham & Surrounding Districts",
     "eyebrow": "Birmingham Regional Service Area",
     "heroIntro": "Professional, reliable contract cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Birmingham and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for external cleaning birmingham",
     "primaryIntent": "external cleaning birmingham services",
     "secondaryIntents": [
@@ -5445,7 +5445,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Contract Cleaning Solutions Across Birmingham",
-        "body": "Maintaining high workplace presentation and hygiene standards in Birmingham requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Birmingham requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -5507,13 +5507,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/external-cleaning-lincoln": {
     "path": "/external-cleaning-lincoln",
-    "title": "External Cleaning Lincoln | Cladding & Grounds Jet Washing | Entire FM",
+    "title": "External Cleaning Lincoln | Cladding & Grounds Jet Washing | TAFM",
     "metaDescription": "Professional contract cleaning across Lincoln and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "External Grounds, Cladding & Pressure Cleaning in Lincoln",
     "eyebrow": "Lincoln Regional Service Area",
     "heroIntro": "Professional, reliable contract cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Lincoln and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for external cleaning lincoln",
     "primaryIntent": "external cleaning lincoln services",
     "secondaryIntents": [
@@ -5540,7 +5540,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Contract Cleaning Solutions Across Lincoln",
-        "body": "Maintaining high workplace presentation and hygiene standards in Lincoln requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Lincoln requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -5602,13 +5602,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/external-cleaning-london": {
     "path": "/external-cleaning-london",
-    "title": "External Cleaning London | Facade & Cladding Jet Washing | Entire FM",
+    "title": "External Cleaning London | Facade & Cladding Jet Washing | TAFM",
     "metaDescription": "Professional contract cleaning across London and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "External Facade, Cladding & Grounds Cleaning in London",
     "eyebrow": "London Regional Service Area",
     "heroIntro": "Professional, reliable contract cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout London and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
     "historicIntent": "Historic commercial search intent for external cleaning london",
     "primaryIntent": "external cleaning london services",
     "secondaryIntents": [
@@ -5635,7 +5635,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Contract Cleaning Solutions Across London",
-        "body": "Maintaining high workplace presentation and hygiene standards in London requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in London requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -5697,13 +5697,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/external-cleaning-manchester": {
     "path": "/external-cleaning-manchester",
-    "title": "External Cleaning Manchester | Cladding & Grounds Jet Wash | Entire FM",
+    "title": "External Cleaning Manchester | Cladding & Grounds Jet Wash | TAFM",
     "metaDescription": "Professional contract cleaning across Manchester and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "External Grounds, Cladding & Jet Washing in Manchester",
     "eyebrow": "Manchester Regional Service Area",
     "heroIntro": "Professional, reliable contract cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Manchester and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for external cleaning manchester",
     "primaryIntent": "external cleaning manchester services",
     "secondaryIntents": [
@@ -5730,7 +5730,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Contract Cleaning Solutions Across Manchester",
-        "body": "Maintaining high workplace presentation and hygiene standards in Manchester requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Manchester requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -5792,13 +5792,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-birmingham": {
     "path": "/facilities-management-birmingham",
-    "title": "Facilities Management Birmingham | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Birmingham | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management birmingham across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Birmingham — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management birmingham for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management birmingham for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-facade-detail.jpg",
     "historicIntent": "Historic commercial search intent for facilities management birmingham",
     "primaryIntent": "facilities management birmingham services",
     "secondaryIntents": [
@@ -5825,7 +5825,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Birmingham",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -5853,7 +5853,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management birmingham contracts?",
+        "question": "How does TAFM deliver facilities management birmingham contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -5887,13 +5887,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-blog": {
     "path": "/facilities-management-blog",
-    "title": "Facilities Management Blog | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Blog | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management blog across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Blog — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management blog for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management blog for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-hero-building.jpg",
     "historicIntent": "Historic commercial search intent for facilities management blog",
     "primaryIntent": "facilities management blog services",
     "secondaryIntents": [
@@ -5920,7 +5920,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Blog",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -5948,7 +5948,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management blog contracts?",
+        "question": "How does TAFM deliver facilities management blog contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -5982,13 +5982,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-bolton": {
     "path": "/facilities-management-bolton",
-    "title": "Facilities Management Bolton | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Bolton | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management bolton across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Bolton — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management bolton for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management bolton for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
     "historicIntent": "Historic commercial search intent for facilities management bolton",
     "primaryIntent": "facilities management bolton services",
     "secondaryIntents": [
@@ -6015,7 +6015,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Bolton",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -6043,7 +6043,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management bolton contracts?",
+        "question": "How does TAFM deliver facilities management bolton contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -6077,13 +6077,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-bradford": {
     "path": "/facilities-management-bradford",
-    "title": "Facilities Management Bradford | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Bradford | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management bradford across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Bradford — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management bradford for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management bradford for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
     "historicIntent": "Historic commercial search intent for facilities management bradford",
     "primaryIntent": "facilities management bradford services",
     "secondaryIntents": [
@@ -6110,7 +6110,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Bradford",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -6138,7 +6138,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management bradford contracts?",
+        "question": "How does TAFM deliver facilities management bradford contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -6172,13 +6172,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-bury": {
     "path": "/facilities-management-bury",
-    "title": "Facilities Management Bury | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Bury | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management bury across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Bury — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management bury for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management bury for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-plant-engineering.jpg",
     "historicIntent": "Historic commercial search intent for facilities management bury",
     "primaryIntent": "facilities management bury services",
     "secondaryIntents": [
@@ -6205,7 +6205,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Bury",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -6233,7 +6233,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management bury contracts?",
+        "question": "How does TAFM deliver facilities management bury contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -6267,13 +6267,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-chesterfield": {
     "path": "/facilities-management-chesterfield",
-    "title": "Facilities Management Chesterfield | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Chesterfield | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management chesterfield across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Chesterfield — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management chesterfield for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management chesterfield for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-fleet-van.jpg",
     "historicIntent": "Historic commercial search intent for facilities management chesterfield",
     "primaryIntent": "facilities management chesterfield services",
     "secondaryIntents": [
@@ -6300,7 +6300,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Chesterfield",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -6328,7 +6328,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management chesterfield contracts?",
+        "question": "How does TAFM deliver facilities management chesterfield contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -6362,13 +6362,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-derby": {
     "path": "/facilities-management-derby",
-    "title": "Facilities Management Derby | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Derby | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management derby across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Derby — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management derby for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management derby for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-plant-engineering.jpg",
     "historicIntent": "Historic commercial search intent for facilities management derby",
     "primaryIntent": "facilities management derby services",
     "secondaryIntents": [
@@ -6395,7 +6395,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Derby",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -6423,7 +6423,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management derby contracts?",
+        "question": "How does TAFM deliver facilities management derby contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -6457,13 +6457,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-doncaster": {
     "path": "/facilities-management-doncaster",
-    "title": "Facilities Management Doncaster | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Doncaster | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management doncaster across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Doncaster — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management doncaster for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management doncaster for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for facilities management doncaster",
     "primaryIntent": "facilities management doncaster services",
     "secondaryIntents": [
@@ -6490,7 +6490,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Doncaster",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -6518,7 +6518,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management doncaster contracts?",
+        "question": "How does TAFM deliver facilities management doncaster contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -6552,13 +6552,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/construction-facilities-management": {
     "path": "/facilities-management-for/construction-facilities-management",
-    "title": "Facilities Management For/Construction Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management For/Construction Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management for/construction facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management For/Construction Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management for/construction facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management for/construction facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/construction facilities management",
     "primaryIntent": "facilities management for/construction facilities management services",
     "secondaryIntents": [
@@ -6585,7 +6585,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management For/Construction Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -6613,7 +6613,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management for/construction facilities management contracts?",
+        "question": "How does TAFM deliver facilities management for/construction facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -6647,13 +6647,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/education-%26-schools-facilities-management": {
     "path": "/facilities-management-for/education-%26-schools-facilities-management",
-    "title": "Schools Facilities Management | Academy Trust Building Care | Entire FM",
+    "title": "Schools Facilities Management | Academy Trust Building Care | TAFM",
     "metaDescription": "Specialist facilities management for schools, colleges, and universities across the UK. DBS-vetted staff, term-time compliance, and holiday overhaul works.",
     "h1": "Schools & Multi-Academy Trust Facilities Management",
     "eyebrow": "Education Sector Scope",
     "heroIntro": "Compliant, reliable facilities management supporting schools, academies, colleges, and university campuses. Ensuring safe learning environments, statutory certification, and disciplined safeguarding.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/education %26 schools facilities management",
     "primaryIntent": "facilities management for/education %26 schools facilities management services",
     "secondaryIntents": [
@@ -6680,7 +6680,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Safe, Compliant Learning Environments for Students and Staff",
-        "body": "Educational institutions require absolute rigor in safeguarding, statutory compliance, and budget accountability. EntireFM works closely with school business leaders and estate directors to maintain safe, inspiring learning environments."
+        "body": "Educational institutions require absolute rigor in safeguarding, statutory compliance, and budget accountability. TAFM works closely with school business leaders and estate directors to maintain safe, inspiring learning environments."
       }
     ],
     "capabilities": [
@@ -6742,13 +6742,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/healthcare-facilities-management": {
     "path": "/facilities-management-for/healthcare-facilities-management",
-    "title": "Medical Clinic Facilities Management | Healthcare Estate FM | Entire FM",
+    "title": "Medical Clinic Facilities Management | Healthcare Estate FM | TAFM",
     "metaDescription": "Specialist non-clinical facilities management for medical centres, private clinics, dental practices, and healthcare offices across the UK.",
     "h1": "Medical Clinic & Health Centre Facilities Management",
     "eyebrow": "Healthcare Estate Scope",
     "heroIntro": "Rigorous non-clinical facilities management and building maintenance for medical centres, outpatient clinics, care facilities, and dental practices. Ensuring strict hygiene, air quality, and statutory compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/healthcare facilities management",
     "primaryIntent": "facilities management for/healthcare facilities management services",
     "secondaryIntents": [
@@ -6775,7 +6775,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Maintaining Safe, Hygienic Environments for Patient Care",
-        "body": "Healthcare buildings require heightened hygiene, clean indoor air, and flawless compliance documentation. EntireFM provides specialised non-clinical estate support tailored to medical practices and health centres."
+        "body": "Healthcare buildings require heightened hygiene, clean indoor air, and flawless compliance documentation. TAFM provides specialised non-clinical estate support tailored to medical practices and health centres."
       }
     ],
     "capabilities": [
@@ -6837,13 +6837,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/hotels-%26-resort-facilities-management": {
     "path": "/facilities-management-for/hotels-%26-resort-facilities-management",
-    "title": "Hotels & Resort Facilities Management | Luxury Estate FM | Entire FM",
+    "title": "Hotels & Resort Facilities Management | Luxury Estate FM | TAFM",
     "metaDescription": "Discreet facilities management for hotels, resorts, and hospitality venues. 24/7 guest comfort maintenance, kitchen extraction, HVAC, and front-of-house care.",
     "h1": "Resort & Luxury Hotel Facilities Management",
     "eyebrow": "Hospitality Sector Scope",
     "heroIntro": "Discreet, 24/7 facilities management and engineering maintenance for luxury hotels, boutique resorts, and hospitality venues. Protecting guest comfort, ratings, and operational continuity.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-facade-detail.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/hotels %26 resort facilities management",
     "primaryIntent": "facilities management for/hotels %26 resort facilities management services",
     "secondaryIntents": [
@@ -6870,7 +6870,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Flawless Guest Experiences Powered by Invisible Engineering",
-        "body": "In hospitality, maintenance issues directly affect online reviews and revenue. EntireFM operates around the clock to ensure plant runs quietly, public spaces look immaculate, and guest rooms remain comfortable."
+        "body": "In hospitality, maintenance issues directly affect online reviews and revenue. TAFM operates around the clock to ensure plant runs quietly, public spaces look immaculate, and guest rooms remain comfortable."
       }
     ],
     "capabilities": [
@@ -6932,13 +6932,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/industrial-facilities-management": {
     "path": "/facilities-management-for/industrial-facilities-management",
-    "title": "Industrial Estate Facilities Management | Heavy Plant FM | Entire FM",
+    "title": "Industrial Estate Facilities Management | Heavy Plant FM | TAFM",
     "metaDescription": "Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.",
     "h1": "Industrial Estate & Factory Facilities Management",
     "eyebrow": "Industrial Sector Scope",
     "heroIntro": "Heavy-duty facilities management and engineering support tailored to manufacturing plants, factories, and industrial processing estates. Maximising production uptime and maintaining rigorous health and safety compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/industrial facilities management",
     "primaryIntent": "facilities management for/industrial facilities management services",
     "secondaryIntents": [
@@ -6965,7 +6965,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Engineered for Heavy Manufacturing and Continuous Production",
-        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
+        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
       }
     ],
     "capabilities": [
@@ -7027,13 +7027,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/leisure-centre-facilities-management": {
     "path": "/facilities-management-for/leisure-centre-facilities-management",
-    "title": "Facilities Management For/Leisure Centre Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management For/Leisure Centre Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management for/leisure centre facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management For/Leisure Centre Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management for/leisure centre facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management for/leisure centre facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/leisure centre facilities management",
     "primaryIntent": "facilities management for/leisure centre facilities management services",
     "secondaryIntents": [
@@ -7060,7 +7060,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management For/Leisure Centre Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -7088,7 +7088,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management for/leisure centre facilities management contracts?",
+        "question": "How does TAFM deliver facilities management for/leisure centre facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -7122,13 +7122,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/logistics-%26-distribution-facilities-management": {
     "path": "/facilities-management-for/logistics-%26-distribution-facilities-management",
-    "title": "Logistics & Distribution Facilities Management | Supply Hub FM | Entire FM",
+    "title": "Logistics & Distribution Facilities Management | Supply Hub FM | TAFM",
     "metaDescription": "Total facilities management for distribution centres, warehouses, and logistics hubs. Dock levellers, high-bay lighting, slab maintenance, and roller shutters.",
     "h1": "Distribution Hub & Supply Chain Facilities Management",
     "eyebrow": "Distribution & Logistics Scope",
     "heroIntro": "Specialist facilities management built for 24/7 distribution centres, parcel hubs, and high-bay warehouses. Keeping loading bays operational, yards secure, and warehouse lighting bright.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-fleet-van.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/logistics %26 distribution facilities management",
     "primaryIntent": "facilities management for/logistics %26 distribution facilities management services",
     "secondaryIntents": [
@@ -7155,7 +7155,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Supporting 24/7 Logistics Throughput and Supply Chain Continuity",
-        "body": "Modern distribution networks operate around the clock. When a dock leveller fails or a shutter jams, lorries queue and delivery windows are missed. EntireFM delivers dependable planned maintenance and fast reactive repairs to keep logistics hubs operating."
+        "body": "Modern distribution networks operate around the clock. When a dock leveller fails or a shutter jams, lorries queue and delivery windows are missed. TAFM delivers dependable planned maintenance and fast reactive repairs to keep logistics hubs operating."
       }
     ],
     "capabilities": [
@@ -7217,13 +7217,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/managing-agent-facilities-management": {
     "path": "/facilities-management-for/managing-agent-facilities-management",
-    "title": "Managing Agent Facilities Management | Portfolio Compliance | Entire FM",
+    "title": "Managing Agent Facilities Management | Portfolio Compliance | TAFM",
     "metaDescription": "Integrated facilities management tailored for commercial managing agents and institutional landlords. Digital compliance dashboards, service charge control, and tenant liaison.",
     "h1": "Facilities Management for Commercial Managing Agents",
     "eyebrow": "Managing Agent Scope",
     "heroIntro": "Transparent, multi-disciplinary facilities management built specifically for commercial managing agents, surveyors, and property management companies. Digital compliance, SLA tracking, and service charge efficiency.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/managing agent facilities management",
     "primaryIntent": "facilities management for/managing agent facilities management services",
     "secondaryIntents": [
@@ -7250,7 +7250,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Empowering Managing Agents with Total Compliance Visibility",
-        "body": "Managing agents face constant pressure to protect asset value, reduce service charges, and satisfy tenant demands. EntireFM acts as your reliable delivery partner, taking direct responsibility for statutory compliance across your entire commercial portfolio."
+        "body": "Managing agents face constant pressure to protect asset value, reduce service charges, and satisfy tenant demands. TAFM acts as your reliable delivery partner, taking direct responsibility for statutory compliance across your entire commercial portfolio."
       }
     ],
     "capabilities": [
@@ -7312,13 +7312,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/offices%2C-corporate-%26-co-working": {
     "path": "/facilities-management-for/offices%2C-corporate-%26-co-working",
-    "title": "Facilities Management For/Offices%2C Corporate %26 Co Working | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management For/Offices%2C Corporate %26 Co Working | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management for/offices%2c corporate %26 co working across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management For/Offices%2C Corporate %26 Co Working — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management for/offices%2c corporate %26 co working for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management for/offices%2c corporate %26 co working for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-london-commercial-estates.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/offices%2c corporate %26 co working",
     "primaryIntent": "facilities management for/offices%2c corporate %26 co working services",
     "secondaryIntents": [
@@ -7345,7 +7345,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management For/Offices%2C Corporate %26 Co Working",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -7373,7 +7373,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management for/offices%2c corporate %26 co working contracts?",
+        "question": "How does TAFM deliver facilities management for/offices%2c corporate %26 co working contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -7407,13 +7407,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/residential-facilities-management": {
     "path": "/facilities-management-for/residential-facilities-management",
-    "title": "Residential Estate Facilities Management | Gated Community FM | Entire FM",
+    "title": "Residential Estate Facilities Management | Gated Community FM | TAFM",
     "metaDescription": "Facilities management for residential apartment blocks, Build-to-Rent (BTR) communities, and gated estates across the UK. Communal M&E, fire doors, and cleaning.",
     "h1": "Private Residential Estate & Gated Community Facilities Management",
     "eyebrow": "Residential Sector Scope",
     "heroIntro": "Proactive facilities management and building maintenance for apartment developments, Build-to-Rent (BTR) portfolios, and private residential estates. Managing communal plant, life safety, and resident satisfaction.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/residential facilities management",
     "primaryIntent": "facilities management for/residential facilities management services",
     "secondaryIntents": [
@@ -7440,7 +7440,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Protecting Resident Wellbeing and Estate Standards",
-        "body": "Residential estates require respectful, proactive care to maintain leaseholder satisfaction and building safety. EntireFM manages communal mechanical services, fire safety, and daily cleaning across modern residential portfolios."
+        "body": "Residential estates require respectful, proactive care to maintain leaseholder satisfaction and building safety. TAFM manages communal mechanical services, fire safety, and daily cleaning across modern residential portfolios."
       }
     ],
     "capabilities": [
@@ -7502,13 +7502,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/restaurant-%26-hospitality-facilities-management": {
     "path": "/facilities-management-for/restaurant-%26-hospitality-facilities-management",
-    "title": "Facilities Management For/Restaurant %26 Hospitality Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management For/Restaurant %26 Hospitality Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management for/restaurant %26 hospitality facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management For/Restaurant %26 Hospitality Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management for/restaurant %26 hospitality facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management for/restaurant %26 hospitality facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/restaurant %26 hospitality facilities management",
     "primaryIntent": "facilities management for/restaurant %26 hospitality facilities management services",
     "secondaryIntents": [
@@ -7535,7 +7535,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management For/Restaurant %26 Hospitality Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -7563,7 +7563,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management for/restaurant %26 hospitality facilities management contracts?",
+        "question": "How does TAFM deliver facilities management for/restaurant %26 hospitality facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -7597,13 +7597,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/retail-%26-shopping-centre-facilities-management": {
     "path": "/facilities-management-for/retail-%26-shopping-centre-facilities-management",
-    "title": "Shopping Centre Facilities Management | Retail Park FM | Entire FM",
+    "title": "Shopping Centre Facilities Management | Retail Park FM | TAFM",
     "metaDescription": "Specialist retail facilities management for shopping centres, high-street chains, and retail parks. Out-of-hours maintenance, customer hygiene, and HVAC care.",
     "h1": "Shopping Centre & Retail Park Facilities Management",
     "eyebrow": "Sector Specialist Scope",
     "heroIntro": "Specialist facilities management engineered for retail environments. Delivering out-of-hours maintenance, HVAC temperature stability, customer washroom hygiene, and reactive emergency support across UK retail estates.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/retail %26 shopping centre facilities management",
     "primaryIntent": "facilities management for/retail %26 shopping centre facilities management services",
     "secondaryIntents": [
@@ -7630,7 +7630,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Protecting Footfall, Brand Presentation & Trading Continuity",
-        "body": "Retail environments demand high uptime and immaculate visual standards. A failure in climate control or washroom plumbing directly harms customer dwell time and sales. EntireFM provides multi-site retail maintenance with dedicated account managers and rapid reactive support."
+        "body": "Retail environments demand high uptime and immaculate visual standards. A failure in climate control or washroom plumbing directly harms customer dwell time and sales. TAFM provides multi-site retail maintenance with dedicated account managers and rapid reactive support."
       }
     ],
     "capabilities": [
@@ -7692,13 +7692,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/sports-venue-facilities-management": {
     "path": "/facilities-management-for/sports-venue-facilities-management",
-    "title": "Sports Venue Facilities Management | Athletics & Stadium FM | Entire FM",
+    "title": "Sports Venue Facilities Management | Athletics & Stadium FM | TAFM",
     "metaDescription": "Total facilities management for sports stadiums, concert arenas, and leisure complexes. High-capacity cleaning, crowd safety systems, turnstiles, and pitch lighting.",
     "h1": "Sports Venue & Athletics Facilities Management",
     "eyebrow": "Sports & Entertainment Scope",
     "heroIntro": "High-capacity facilities management and building engineering built for sports stadiums, concert arenas, and entertainment complexes. Managing rapid event turnarounds, turnstiles, and crowd safety infrastructure.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-facade-detail.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/sports venue facilities management",
     "primaryIntent": "facilities management for/sports venue facilities management services",
     "secondaryIntents": [
@@ -7725,7 +7725,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Built for High-Capacity Crowds and High-Stakes Events",
-        "body": "Large venues require meticulous pre-event safety testing and rapid post-event turnaround. EntireFM coordinates engineering and cleaning armies that ensure stadiums are compliant before doors open and immaculate after the crowds depart."
+        "body": "Large venues require meticulous pre-event safety testing and rapid post-event turnaround. TAFM coordinates engineering and cleaning armies that ensure stadiums are compliant before doors open and immaculate after the crowds depart."
       }
     ],
     "capabilities": [
@@ -7753,7 +7753,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "Can EntireFM handle multi-day festival and tournament turnarounds?",
+        "question": "Can TAFM handle multi-day festival and tournament turnarounds?",
         "answer": "Yes. We deploy rotating 24-hour cleaning and engineering crews to maintain venue standards across multi-day sporting events and concerts."
       }
     ],
@@ -7787,13 +7787,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/stadium-%26-arena-facilities-management": {
     "path": "/facilities-management-for/stadium-%26-arena-facilities-management",
-    "title": "Stadium & Arena Facilities Management | High-Capacity Venue FM | Entire FM",
+    "title": "Stadium & Arena Facilities Management | High-Capacity Venue FM | TAFM",
     "metaDescription": "Total facilities management for sports stadiums, concert arenas, and leisure complexes. High-capacity cleaning, crowd safety systems, turnstiles, and pitch lighting.",
     "h1": "Stadium & Major Arena Facilities Management",
     "eyebrow": "Sports & Entertainment Scope",
     "heroIntro": "High-capacity facilities management and building engineering built for sports stadiums, concert arenas, and entertainment complexes. Managing rapid event turnarounds, turnstiles, and crowd safety infrastructure.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/stadium %26 arena facilities management",
     "primaryIntent": "facilities management for/stadium %26 arena facilities management services",
     "secondaryIntents": [
@@ -7820,7 +7820,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Built for High-Capacity Crowds and High-Stakes Events",
-        "body": "Large venues require meticulous pre-event safety testing and rapid post-event turnaround. EntireFM coordinates engineering and cleaning armies that ensure stadiums are compliant before doors open and immaculate after the crowds depart."
+        "body": "Large venues require meticulous pre-event safety testing and rapid post-event turnaround. TAFM coordinates engineering and cleaning armies that ensure stadiums are compliant before doors open and immaculate after the crowds depart."
       }
     ],
     "capabilities": [
@@ -7848,7 +7848,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "Can EntireFM handle multi-day festival and tournament turnarounds?",
+        "question": "Can TAFM handle multi-day festival and tournament turnarounds?",
         "answer": "Yes. We deploy rotating 24-hour cleaning and engineering crews to maintain venue standards across multi-day sporting events and concerts."
       }
     ],
@@ -7882,13 +7882,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-for/warehouse-%26-distribution": {
     "path": "/facilities-management-for/warehouse-%26-distribution",
-    "title": "Warehouse & Distribution Facilities Management | Fulfilment FM | Entire FM",
+    "title": "Warehouse & Distribution Facilities Management | Fulfilment FM | TAFM",
     "metaDescription": "Total facilities management for distribution centres, warehouses, and logistics hubs. Dock levellers, high-bay lighting, slab maintenance, and roller shutters.",
     "h1": "High-Bay Warehouse & Fulfilment Centre Facilities Management",
     "eyebrow": "Distribution & Logistics Scope",
     "heroIntro": "Specialist facilities management built for 24/7 distribution centres, parcel hubs, and high-bay warehouses. Keeping loading bays operational, yards secure, and warehouse lighting bright.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Historic commercial search intent for facilities management for/warehouse %26 distribution",
     "primaryIntent": "facilities management for/warehouse %26 distribution services",
     "secondaryIntents": [
@@ -7915,7 +7915,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Supporting 24/7 Logistics Throughput and Supply Chain Continuity",
-        "body": "Modern distribution networks operate around the clock. When a dock leveller fails or a shutter jams, lorries queue and delivery windows are missed. EntireFM delivers dependable planned maintenance and fast reactive repairs to keep logistics hubs operating."
+        "body": "Modern distribution networks operate around the clock. When a dock leveller fails or a shutter jams, lorries queue and delivery windows are missed. TAFM delivers dependable planned maintenance and fast reactive repairs to keep logistics hubs operating."
       }
     ],
     "capabilities": [
@@ -7977,13 +7977,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-grimsby": {
     "path": "/facilities-management-grimsby",
-    "title": "Facilities Management Grimsby | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Grimsby | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management grimsby across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Grimsby — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management grimsby for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management grimsby for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-hero-building.jpg",
     "historicIntent": "Historic commercial search intent for facilities management grimsby",
     "primaryIntent": "facilities management grimsby services",
     "secondaryIntents": [
@@ -8010,7 +8010,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Grimsby",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -8038,7 +8038,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management grimsby contracts?",
+        "question": "How does TAFM deliver facilities management grimsby contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -8072,13 +8072,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-in-telford": {
     "path": "/facilities-management-in-telford",
-    "title": "Facilities Management In Telford | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management In Telford | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management in telford across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management In Telford — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management in telford for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management in telford for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for facilities management in telford",
     "primaryIntent": "facilities management in telford services",
     "secondaryIntents": [
@@ -8105,7 +8105,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management In Telford",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -8133,7 +8133,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management in telford contracts?",
+        "question": "How does TAFM deliver facilities management in telford contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -8167,13 +8167,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-in-the-midlands": {
     "path": "/facilities-management-in-the-midlands",
-    "title": "Facilities Management In The Midlands | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management In The Midlands | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management in the midlands across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management In The Midlands — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management in the midlands for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management in the midlands for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-plant-engineering.jpg",
     "historicIntent": "Historic commercial search intent for facilities management in the midlands",
     "primaryIntent": "facilities management in the midlands services",
     "secondaryIntents": [
@@ -8200,7 +8200,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management In The Midlands",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -8228,7 +8228,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management in the midlands contracts?",
+        "question": "How does TAFM deliver facilities management in the midlands contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -8262,13 +8262,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-leeds": {
     "path": "/facilities-management-leeds",
-    "title": "Facilities Management Leeds | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Leeds | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management leeds across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Leeds — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management leeds for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management leeds for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-hero-building.jpg",
     "historicIntent": "Historic commercial search intent for facilities management leeds",
     "primaryIntent": "facilities management leeds services",
     "secondaryIntents": [
@@ -8295,7 +8295,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Leeds",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -8323,7 +8323,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management leeds contracts?",
+        "question": "How does TAFM deliver facilities management leeds contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -8357,13 +8357,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-lincoln": {
     "path": "/facilities-management-lincoln",
-    "title": "Facilities Management Lincoln | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Lincoln | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management lincoln across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Lincoln — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management lincoln for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management lincoln for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for facilities management lincoln",
     "primaryIntent": "facilities management lincoln services",
     "secondaryIntents": [
@@ -8390,7 +8390,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Lincoln",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -8418,7 +8418,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management lincoln contracts?",
+        "question": "How does TAFM deliver facilities management lincoln contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -8452,13 +8452,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-liverpool": {
     "path": "/facilities-management-liverpool",
-    "title": "Facilities Management Liverpool | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Liverpool | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management liverpool across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Liverpool — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management liverpool for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management liverpool for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for facilities management liverpool",
     "primaryIntent": "facilities management liverpool services",
     "secondaryIntents": [
@@ -8485,7 +8485,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Liverpool",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -8513,7 +8513,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management liverpool contracts?",
+        "question": "How does TAFM deliver facilities management liverpool contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -8547,13 +8547,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-london": {
     "path": "/facilities-management-london",
-    "title": "Facilities Management London | Commercial FM Services | Entire FM",
+    "title": "Facilities Management London | Commercial FM Services | TAFM",
     "metaDescription": "Commercial facilities management in London: planned preventative maintenance, M&E engineering, statutory compliance and reactive cover across Greater London.",
     "h1": "Facilities Management in London",
     "eyebrow": "London Regional Operations",
     "heroIntro": "London commercial property carries the tightest access rules, the heaviest compliance load and the least tolerance for disruption of any UK market.",
-    "heroDescription": "EntireFM maintains commercial property across London, delivering planned maintenance, mechanical and electrical engineering, statutory compliance and reactive cover scheduled around local site constraints.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroDescription": "TAFM maintains commercial property across London, delivering planned maintenance, mechanical and electrical engineering, statutory compliance and reactive cover scheduled around local site constraints.",
+    "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
     "historicIntent": "Historic commercial search intent for facilities management london",
     "primaryIntent": "facilities management london",
     "secondaryIntents": [
@@ -8585,7 +8585,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "What Makes Facilities Management in London Different",
-        "body": "Managing commercial facilities in London demands direct coordination with stringent access restrictions, congestion zones, and rigorous statutory standards. EntireFM provides engineered FM solutions structured around how London premises actually operate."
+        "body": "Managing commercial facilities in London demands direct coordination with stringent access restrictions, congestion zones, and rigorous statutory standards. TAFM provides engineered FM solutions structured around how London premises actually operate."
       },
       {
         "heading": "Comprehensive Hard & Soft FM Delivery Across London",
@@ -8617,16 +8617,16 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "Which areas of London does EntireFM cover?",
-        "answer": "EntireFM covers all commercial districts across Greater London and within the M25 corridor, including the City of London, Canary Wharf, West End, Southwark, King's Cross, and outer commercial corridors."
+        "question": "Which areas of London does TAFM cover?",
+        "answer": "TAFM covers all commercial districts across Greater London and within the M25 corridor, including the City of London, Canary Wharf, West End, Southwark, King's Cross, and outer commercial corridors."
       },
       {
         "question": "How are emergency callouts and out-of-hours response managed in London?",
         "answer": "Emergency response times are agreed per site during contract mobilisation based on asset criticality. Dedicated mobile engineering teams handle urgent HVAC, electrical, plumbing, and safety repairs 24/7."
       },
       {
-        "question": "How does EntireFM ensure statutory compliance across London commercial property?",
-        "answer": "Every site plant asset is surveyed, barcoded, and registered in EntireCAFM. All EICR, CP12 gas safety, fire alarm, and L8 water hygiene certifications are digitally maintained and accessible around the clock."
+        "question": "How does TAFM ensure statutory compliance across London commercial property?",
+        "answer": "Every site plant asset is surveyed, barcoded, and registered in TAFM CAFM. All EICR, CP12 gas safety, fire alarm, and L8 water hygiene certifications are digitally maintained and accessible around the clock."
       }
     ],
     "breadcrumbs": [
@@ -8670,11 +8670,11 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-manchester": {
     "path": "/facilities-management-manchester",
-    "title": "Facilities Management Manchester | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Manchester | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management manchester across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Manchester — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management manchester for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management manchester for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
     "heroImage": "/images/locations/manchester/facilities-management-manchester-hero-2000w.webp",
     "historicIntent": "Historic commercial search intent for facilities management manchester",
@@ -8703,7 +8703,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Manchester",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -8731,7 +8731,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management manchester contracts?",
+        "question": "How does TAFM deliver facilities management manchester contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -8765,13 +8765,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-midlands": {
     "path": "/facilities-management-midlands",
-    "title": "Facilities Management Midlands | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Midlands | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management midlands across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Midlands — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management midlands for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management midlands for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for facilities management midlands",
     "primaryIntent": "facilities management midlands services",
     "secondaryIntents": [
@@ -8798,7 +8798,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Midlands",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -8826,7 +8826,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management midlands contracts?",
+        "question": "How does TAFM deliver facilities management midlands contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -8860,13 +8860,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-nottingham": {
     "path": "/facilities-management-nottingham",
-    "title": "Facilities Management Nottingham | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Nottingham | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management nottingham across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Nottingham — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management nottingham for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management nottingham for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-fleet-van.jpg",
     "historicIntent": "Historic commercial search intent for facilities management nottingham",
     "primaryIntent": "facilities management nottingham services",
     "secondaryIntents": [
@@ -8893,7 +8893,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Nottingham",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -8921,7 +8921,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management nottingham contracts?",
+        "question": "How does TAFM deliver facilities management nottingham contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -8955,13 +8955,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-offices": {
     "path": "/facilities-management-offices",
-    "title": "Facilities Management Offices | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Offices | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management offices across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Offices — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management offices for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management offices for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for facilities management offices",
     "primaryIntent": "facilities management offices services",
     "secondaryIntents": [
@@ -8988,7 +8988,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Offices",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -9016,7 +9016,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management offices contracts?",
+        "question": "How does TAFM deliver facilities management offices contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -9050,13 +9050,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-oxford": {
     "path": "/facilities-management-oxford",
-    "title": "Facilities Management Oxford | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Oxford | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management oxford across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Oxford — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management oxford for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management oxford for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
     "historicIntent": "Historic commercial search intent for facilities management oxford",
     "primaryIntent": "facilities management oxford services",
     "secondaryIntents": [
@@ -9083,7 +9083,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Oxford",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -9111,7 +9111,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management oxford contracts?",
+        "question": "How does TAFM deliver facilities management oxford contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -9145,13 +9145,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-preston": {
     "path": "/facilities-management-preston",
-    "title": "Facilities Management Preston | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Preston | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management preston across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Preston — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management preston for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management preston for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for facilities management preston",
     "primaryIntent": "facilities management preston services",
     "secondaryIntents": [
@@ -9178,7 +9178,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Preston",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -9206,7 +9206,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management preston contracts?",
+        "question": "How does TAFM deliver facilities management preston contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -9240,13 +9240,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-rotherham": {
     "path": "/facilities-management-rotherham",
-    "title": "Facilities Management Rotherham | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Rotherham | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management rotherham across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Rotherham — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management rotherham for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management rotherham for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
     "historicIntent": "Historic commercial search intent for facilities management rotherham",
     "primaryIntent": "facilities management rotherham services",
     "secondaryIntents": [
@@ -9273,7 +9273,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Rotherham",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -9301,7 +9301,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management rotherham contracts?",
+        "question": "How does TAFM deliver facilities management rotherham contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -9335,13 +9335,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-services-london": {
     "path": "/facilities-management-services-london",
-    "title": "Facilities Management Services London | EntireFM",
+    "title": "Facilities Management Services London | TAFM",
     "metaDescription": "Integrated hard and soft facilities management services across London, including M&E engineering, SFG20 planned maintenance, compliance, and 24/7 reactive cover.",
     "h1": "Facilities Management Services in London",
     "eyebrow": "Commercial Service Scope",
-    "heroIntro": "EntireFM delivers single-source Hard and Soft facilities management services across Greater London, providing proactive engineering, statutory compliance, and tailored estate support.",
+    "heroIntro": "TAFM delivers single-source Hard and Soft facilities management services across Greater London, providing proactive engineering, statutory compliance, and tailored estate support.",
     "heroDescription": "From SFG20 planned preventative maintenance and mechanical & electrical engineering to commercial cleaning, specialist fabric care, and 24/7 emergency response, our mobile engineering fleet and central helpdesk support commercial property across all London boroughs.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Commercial search intent for facilities management services in London",
     "primaryIntent": "facilities management services london",
     "secondaryIntents": [
@@ -9398,7 +9398,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
       },
       {
         "heading": "SFG20 Planned Maintenance & Digital Compliance Vault",
-        "body": "Every service contract begins with an on-site asset condition audit. We barcode physical plant, register serial numbers in EntireCAFM, and build an SFG20-aligned 52-week compliance calendar. All statutory certificates and photographic service records are stored in your client portal with 24/7 audit readiness."
+        "body": "Every service contract begins with an on-site asset condition audit. We barcode physical plant, register serial numbers in TAFM CAFM, and build an SFG20-aligned 52-week compliance calendar. All statutory certificates and photographic service records are stored in your client portal with 24/7 audit readiness."
       },
       {
         "heading": "24/7 London Mobile Emergency Response Desk",
@@ -9422,7 +9422,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
         "tag": "Asset Care"
       },
       {
-        "name": "EntireCAFM Digital Management",
+        "name": "TAFM CAFM Digital Management",
         "description": "Live client dashboard for job tracking, statutory certificate archives, and transparent service charge data.",
         "tag": "Technology"
       },
@@ -9440,15 +9440,15 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "What facilities management services does EntireFM offer in London?",
-        "answer": "EntireFM provides full Hard and Soft FM across London, including planned preventative maintenance (SFG20), M&E engineering, commercial HVAC, fixed wire electrical testing, commercial cleaning, washroom care, fire safety testing, and 24/7 reactive repairs under one contract."
+        "question": "What facilities management services does TAFM offer in London?",
+        "answer": "TAFM provides full Hard and Soft FM across London, including planned preventative maintenance (SFG20), M&E engineering, commercial HVAC, fixed wire electrical testing, commercial cleaning, washroom care, fire safety testing, and 24/7 reactive repairs under one contract."
       },
       {
         "question": "How do you manage statutory compliance for London commercial buildings?",
-        "answer": "All building plant is logged in our EntireCAFM portal. We schedule and execute statutory audits for electrical (EICR), gas (CP12), fire detection, and water hygiene (L8), filing digital certificates directly against each asset for audit readiness."
+        "answer": "All building plant is logged in our TAFM CAFM portal. We schedule and execute statutory audits for electrical (EICR), gas (CP12), fire detection, and water hygiene (L8), filing digital certificates directly against each asset for audit readiness."
       },
       {
-        "question": "Can EntireFM handle multi-site commercial portfolios across Greater London?",
+        "question": "Can TAFM handle multi-site commercial portfolios across Greater London?",
         "answer": "Yes. We manage multi-building estates and dispersed property portfolios across London, providing unified service level agreements, consistent engineering standards, and centralised monthly reporting for managing agents and landlords."
       },
       {
@@ -9502,13 +9502,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-services": {
     "path": "/facilities-management-services",
-    "title": "Facilities Management Services | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Services | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management services across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Services — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management services for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management services for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for facilities management services",
     "primaryIntent": "facilities management services services",
     "secondaryIntents": [
@@ -9535,7 +9535,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Services",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -9563,7 +9563,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management services contracts?",
+        "question": "How does TAFM deliver facilities management services contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -9597,13 +9597,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-sheffield": {
     "path": "/facilities-management-sheffield",
-    "title": "Facilities Management Sheffield | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Sheffield | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management sheffield across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Sheffield — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management sheffield for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management sheffield for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-plant-engineering.jpg",
     "historicIntent": "Historic commercial search intent for facilities management sheffield",
     "primaryIntent": "facilities management sheffield services",
     "secondaryIntents": [
@@ -9630,7 +9630,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Sheffield",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -9658,7 +9658,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management sheffield contracts?",
+        "question": "How does TAFM deliver facilities management sheffield contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -9692,13 +9692,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-team": {
     "path": "/facilities-management-team",
-    "title": "Facilities Management Team | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Team | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management team across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Team — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management team for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management team for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
     "historicIntent": "Historic commercial search intent for facilities management team",
     "primaryIntent": "facilities management team services",
     "secondaryIntents": [
@@ -9725,7 +9725,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Team",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -9753,7 +9753,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management team contracts?",
+        "question": "How does TAFM deliver facilities management team contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -9787,13 +9787,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-telford": {
     "path": "/facilities-management-telford",
-    "title": "Facilities Management Telford | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Telford | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management telford across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Telford — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management telford for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management telford for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for facilities management telford",
     "primaryIntent": "facilities management telford services",
     "secondaryIntents": [
@@ -9820,7 +9820,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Telford",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -9848,7 +9848,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management telford contracts?",
+        "question": "How does TAFM deliver facilities management telford contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -9882,13 +9882,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/facilities-management-wigan": {
     "path": "/facilities-management-wigan",
-    "title": "Facilities Management Wigan | Facilities Management & Engineering | Entire FM",
+    "title": "Facilities Management Wigan | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial facilities management wigan across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Facilities Management Wigan — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source facilities management wigan for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source facilities management wigan for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for facilities management wigan",
     "primaryIntent": "facilities management wigan services",
     "secondaryIntents": [
@@ -9915,7 +9915,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Facilities Management Wigan",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -9943,7 +9943,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver facilities management wigan contracts?",
+        "question": "How does TAFM deliver facilities management wigan contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -9977,13 +9977,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fire-emergency-systems-london": {
     "path": "/fire-emergency-systems-london",
-    "title": "Commercial Fire Alarm & Emergency Lighting London | EntireFM",
+    "title": "Commercial Fire Alarm & Emergency Lighting London | TAFM",
     "metaDescription": "Statutory fire alarm maintenance, emergency lighting discharge testing, and life safety systems servicing across London commercial property to BS 5839 and BS 5266.",
     "h1": "Fire & Emergency Systems Maintenance in London",
     "eyebrow": "Life Safety & Statutory Compliance",
-    "heroIntro": "EntireFM delivers certified maintenance for commercial fire alarms, emergency lighting, smoke ventilation, and life safety systems across Greater London.",
+    "heroIntro": "TAFM delivers certified maintenance for commercial fire alarms, emergency lighting, smoke ventilation, and life safety systems across Greater London.",
     "heroDescription": "Ensuring full compliance with BS 5839 and BS 5266, our qualified fire safety technicians perform scheduled testing, detector calibration, battery discharge audits, and 24/7 reactive repairs to safeguard occupants and property.",
-    "heroImage": "/images/editorial/entirefm-switchgear-inspection-2000w.webp",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Commercial search intent for fire and emergency systems in London",
     "primaryIntent": "fire emergency systems maintenance london",
     "secondaryIntents": [
@@ -10012,7 +10012,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Comprehensive Life Safety Compliance & Risk Reduction",
-        "body": "Under the Regulatory Reform (Fire Safety) Order, commercial dutyholders must ensure fire detection and emergency escape systems are routinely tested and maintained. EntireFM manages all scheduled testing and keeps digital logbooks audit-ready."
+        "body": "Under the Regulatory Reform (Fire Safety) Order, commercial dutyholders must ensure fire detection and emergency escape systems are routinely tested and maintained. TAFM manages all scheduled testing and keeps digital logbooks audit-ready."
       },
       {
         "heading": "Multi-Discipline Fire & Life Safety Systems Servicing",
@@ -10036,7 +10036,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
         "tag": "Ventilation"
       },
       {
-        "name": "Digital Logbook in EntireCAFM",
+        "name": "Digital Logbook in TAFM CAFM",
         "description": "All test dates, detector locations, and defect remedial certificates held in one digital portal.",
         "tag": "Logbooks"
       }
@@ -10086,13 +10086,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fire-emergency-systems": {
     "path": "/fire-emergency-systems",
-    "title": "Fire & Life Safety Emergency Systems | Alarm & Detection FM | Entire FM",
+    "title": "Fire & Life Safety Emergency Systems | Alarm & Detection FM | TAFM",
     "metaDescription": "Statutory maintenance for commercial fire alarm systems, emergency lighting, smoke vents, and safety-critical infrastructure across UK properties.",
     "h1": "Fire Alarm & Emergency Life Safety Systems Maintenance",
     "eyebrow": "Life Safety & Compliance",
     "heroIntro": "Complete statutory maintenance and periodic testing for commercial fire alarms, emergency lighting, automated smoke vents, and life-safety building infrastructure.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for fire emergency systems",
     "primaryIntent": "fire emergency systems services",
     "secondaryIntents": [
@@ -10119,7 +10119,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Uncompromising Life Safety Compliance",
-        "body": "Building safety legislation places strict legal duties on dutyholders to maintain fire and life safety systems in working order. EntireFM coordinates all required testing regimes, records digital logbooks, and provides immediate rectification for detected faults."
+        "body": "Building safety legislation places strict legal duties on dutyholders to maintain fire and life safety systems in working order. TAFM coordinates all required testing regimes, records digital logbooks, and provides immediate rectification for detected faults."
       }
     ],
     "capabilities": [
@@ -10181,13 +10181,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-birmingham": {
     "path": "/fm-birmingham",
-    "title": "Fm Birmingham | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Birmingham | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm birmingham across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Birmingham — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm birmingham for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm birmingham for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for fm birmingham",
     "primaryIntent": "fm birmingham services",
     "secondaryIntents": [
@@ -10214,7 +10214,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Birmingham",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -10242,7 +10242,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm birmingham contracts?",
+        "question": "How does TAFM deliver fm birmingham contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -10276,13 +10276,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-bolton": {
     "path": "/fm-bolton",
-    "title": "Fm Bolton | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Bolton | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm bolton across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Bolton — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm bolton for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm bolton for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-fleet-van.jpg",
     "historicIntent": "Historic commercial search intent for fm bolton",
     "primaryIntent": "fm bolton services",
     "secondaryIntents": [
@@ -10309,7 +10309,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Bolton",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -10337,7 +10337,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm bolton contracts?",
+        "question": "How does TAFM deliver fm bolton contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -10371,13 +10371,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-bradford": {
     "path": "/fm-bradford",
-    "title": "Fm Bradford | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Bradford | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm bradford across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Bradford — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm bradford for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm bradford for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     "historicIntent": "Historic commercial search intent for fm bradford",
     "primaryIntent": "fm bradford services",
     "secondaryIntents": [
@@ -10404,7 +10404,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Bradford",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -10432,7 +10432,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm bradford contracts?",
+        "question": "How does TAFM deliver fm bradford contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -10466,13 +10466,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-bury": {
     "path": "/fm-bury",
-    "title": "Fm Bury | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Bury | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm bury across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Bury — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm bury for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm bury for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     "historicIntent": "Historic commercial search intent for fm bury",
     "primaryIntent": "fm bury services",
     "secondaryIntents": [
@@ -10499,7 +10499,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Bury",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -10527,7 +10527,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm bury contracts?",
+        "question": "How does TAFM deliver fm bury contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -10561,13 +10561,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-chesterfield": {
     "path": "/fm-chesterfield",
-    "title": "Fm Chesterfield | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Chesterfield | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm chesterfield across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Chesterfield — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm chesterfield for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm chesterfield for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for fm chesterfield",
     "primaryIntent": "fm chesterfield services",
     "secondaryIntents": [
@@ -10594,7 +10594,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Chesterfield",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -10622,7 +10622,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm chesterfield contracts?",
+        "question": "How does TAFM deliver fm chesterfield contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -10656,13 +10656,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-client-info": {
     "path": "/fm-client-info",
-    "title": "Fm Client Info | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Client Info | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm client info across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Client Info — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm client info for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm client info for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for fm client info",
     "primaryIntent": "fm client info services",
     "secondaryIntents": [
@@ -10689,7 +10689,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Client Info",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -10717,7 +10717,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm client info contracts?",
+        "question": "How does TAFM deliver fm client info contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -10751,13 +10751,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-derby": {
     "path": "/fm-derby",
-    "title": "Fm Derby | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Derby | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm derby across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Derby — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm derby for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm derby for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for fm derby",
     "primaryIntent": "fm derby services",
     "secondaryIntents": [
@@ -10784,7 +10784,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Derby",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -10812,7 +10812,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm derby contracts?",
+        "question": "How does TAFM deliver fm derby contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -10846,13 +10846,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-doncaster": {
     "path": "/fm-doncaster",
-    "title": "Fm Doncaster | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Doncaster | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm doncaster across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Doncaster — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm doncaster for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm doncaster for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-hero-building.jpg",
     "historicIntent": "Historic commercial search intent for fm doncaster",
     "primaryIntent": "fm doncaster services",
     "secondaryIntents": [
@@ -10879,7 +10879,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Doncaster",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -10907,7 +10907,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm doncaster contracts?",
+        "question": "How does TAFM deliver fm doncaster contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -10941,13 +10941,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-grimsby": {
     "path": "/fm-grimsby",
-    "title": "Fm Grimsby | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Grimsby | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm grimsby across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Grimsby — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm grimsby for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm grimsby for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
     "historicIntent": "Historic commercial search intent for fm grimsby",
     "primaryIntent": "fm grimsby services",
     "secondaryIntents": [
@@ -10974,7 +10974,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Grimsby",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -11002,7 +11002,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm grimsby contracts?",
+        "question": "How does TAFM deliver fm grimsby contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -11036,13 +11036,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-leeds": {
     "path": "/fm-leeds",
-    "title": "Fm Leeds | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Leeds | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm leeds across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Leeds — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm leeds for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm leeds for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
     "historicIntent": "Historic commercial search intent for fm leeds",
     "primaryIntent": "fm leeds services",
     "secondaryIntents": [
@@ -11069,7 +11069,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Leeds",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -11097,7 +11097,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm leeds contracts?",
+        "question": "How does TAFM deliver fm leeds contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -11131,13 +11131,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-lincoln": {
     "path": "/fm-lincoln",
-    "title": "Fm Lincoln | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Lincoln | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm lincoln across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Lincoln — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm lincoln for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm lincoln for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for fm lincoln",
     "primaryIntent": "fm lincoln services",
     "secondaryIntents": [
@@ -11164,7 +11164,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Lincoln",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -11192,7 +11192,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm lincoln contracts?",
+        "question": "How does TAFM deliver fm lincoln contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -11226,13 +11226,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-liverpool": {
     "path": "/fm-liverpool",
-    "title": "Fm Liverpool | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Liverpool | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm liverpool across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Liverpool — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm liverpool for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm liverpool for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for fm liverpool",
     "primaryIntent": "fm liverpool services",
     "secondaryIntents": [
@@ -11259,7 +11259,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Liverpool",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -11287,7 +11287,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm liverpool contracts?",
+        "question": "How does TAFM deliver fm liverpool contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -11321,13 +11321,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-london": {
     "path": "/fm-london",
-    "title": "Outsourced Facilities Management London | EntireFM",
-    "metaDescription": "Outsource hard FM, soft FM, compliance, PPM and reactive maintenance across your London estate under one accountable EntireFM service model.",
+    "title": "Outsourced Facilities Management London | TAFM",
+    "metaDescription": "Outsource hard FM, soft FM, compliance, PPM and reactive maintenance across your London estate under one accountable TAFM service model.",
     "h1": "Outsourced Facilities Management in London",
     "eyebrow": "Single-Source FM Contracts",
     "heroIntro": "Consolidate multiple trade contractors and fragmented supplier relationships across London commercial estates into a single accountable facilities management contract.",
-    "heroDescription": "EntireFM delivers integrated hard FM, soft FM, planned maintenance, and statutory compliance under a unified operating model with defined SLAs, transparent EntireCAFM reporting, and structured contract mobilisation.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroDescription": "TAFM delivers integrated hard FM, soft FM, planned maintenance, and statutory compliance under a unified operating model with defined SLAs, transparent TAFM CAFM reporting, and structured contract mobilisation.",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for fm london",
     "primaryIntent": "outsourced facilities management london",
     "secondaryIntents": [
@@ -11349,7 +11349,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
       "Supplier consolidation and single accountability",
       "Integrated hard and soft FM delivery",
       "Contract mobilisation and site onboarding",
-      "EntireCAFM technology and compliance visibility",
+      "TAFM CAFM technology and compliance visibility",
       "Service level agreements and KPI governance"
     ],
     "requiredSections": [
@@ -11362,7 +11362,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Consolidating Fragmented Trade Suppliers Under Single Accountability",
-        "body": "Managing a spread of separate contractors (such as mechanical engineers, electrical contractors, cleaning agencies, fire technicians, and water hygiene providers) inflates administrative overhead and creates dangerous compliance blindspots. EntireFM replaces fragmented supply with a single accountable contract, ensuring full operational ownership across all London premises with zero responsibility shifting between subcontractors."
+        "body": "Managing a spread of separate contractors (such as mechanical engineers, electrical contractors, cleaning agencies, fire technicians, and water hygiene providers) inflates administrative overhead and creates dangerous compliance blindspots. TAFM replaces fragmented supply with a single accountable contract, ensuring full operational ownership across all London premises with zero responsibility shifting between subcontractors."
       },
       {
         "heading": "Integrated Hard and Soft FM Delivery Across London Estates",
@@ -11370,11 +11370,11 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
       },
       {
         "heading": "Structured Contract Mobilisation and Site Onboarding Process",
-        "body": "A successful outsourced FM partnership begins with meticulous contract mobilisation. Our proven 8-step transition framework eliminates service disruption when taking over from incumbent providers: comprehensive plant verification surveys, statutory compliance audits, digital asset barcoding in EntireCAFM, SFG20 PPM schedule setup, contractual SLA agreements, TUPE/subcontractor transition management, 24/7 reactive escalation configuration, and client portal governance kickoff."
+        "body": "A successful outsourced FM partnership begins with meticulous contract mobilisation. Our proven 8-step transition framework eliminates service disruption when taking over from incumbent providers: comprehensive plant verification surveys, statutory compliance audits, digital asset barcoding in TAFM CAFM, SFG20 PPM schedule setup, contractual SLA agreements, TUPE/subcontractor transition management, 24/7 reactive escalation configuration, and client portal governance kickoff."
       },
       {
-        "heading": "EntireCAFM Technology, Real-Time SLA Tracking and Compliance Visibility",
-        "body": "Every outsourced contract is powered by EntireCAFM. Property managers, building operators, and financial controllers receive real-time visibility over work order status, engineer attendance tracking with time-stamped proof of work, statutory certification archives, quotations, and asset maintenance history."
+        "heading": "TAFM CAFM Technology, Real-Time SLA Tracking and Compliance Visibility",
+        "body": "Every outsourced contract is powered by TAFM CAFM. Property managers, building operators, and financial controllers receive real-time visibility over work order status, engineer attendance tracking with time-stamped proof of work, statutory certification archives, quotations, and asset maintenance history."
       },
       {
         "heading": "Contract Governance, KPI Management and Executive Reporting",
@@ -11386,7 +11386,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
       },
       {
         "heading": "Procurement Simplification and Commercial Transparency",
-        "body": "Consolidating FM suppliers under EntireFM drastically reduces vendor management overhead, simplifies accounts payable into consolidated monthly billing, and delivers transparent, audit-ready expenditure reporting."
+        "body": "Consolidating FM suppliers under TAFM drastically reduces vendor management overhead, simplifies accounts payable into consolidated monthly billing, and delivers transparent, audit-ready expenditure reporting."
       }
     ],
     "capabilities": [
@@ -11406,7 +11406,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
         "tag": "Mobilisation"
       },
       {
-        "name": "EntireCAFM Portal & Digital Vault",
+        "name": "TAFM CAFM Portal & Digital Vault",
         "description": "Live work-order tracking, 100% digital compliance certificate archiving, and real-time KPI dashboards.",
         "tag": "Technology"
       }
@@ -11414,8 +11414,8 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does outsourcing multiple FM disciplines to EntireFM benefit London organisations?",
-        "answer": "Consolidating multiple trade contractors under a single EntireFM contract reduces procurement overhead, eliminates responsibility shifting, and unifies all maintenance, compliance, and cleaning under one SLA-governed operating model with transparent CAFM reporting."
+        "question": "How does outsourcing multiple FM disciplines to TAFM benefit London organisations?",
+        "answer": "Consolidating multiple trade contractors under a single TAFM contract reduces procurement overhead, eliminates responsibility shifting, and unifies all maintenance, compliance, and cleaning under one SLA-governed operating model with transparent CAFM reporting."
       },
       {
         "question": "How is contract mobilisation and incumbent supplier handover handled in London?",
@@ -11423,14 +11423,14 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
       },
       {
         "question": "How do SLA governance and KPI reporting work under an integrated contract?",
-        "answer": "Service levels, response windows (e.g. P1 emergency 2-4h), and completion targets are contractually defined and tracked in real time through our EntireCAFM portal with time-stamped proof-of-work documentation."
+        "answer": "Service levels, response windows (e.g. P1 emergency 2-4h), and completion targets are contractually defined and tracked in real time through our TAFM CAFM portal with time-stamped proof-of-work documentation."
       },
       {
         "question": "Can existing specialist subcontractors be retained within an outsourced model?",
         "answer": "Yes. Where incumbent specialist contractors perform well, they can be retained within our managed supply chain structure under unified compliance, health & safety, and invoicing governance."
       },
       {
-        "question": "How does EntireFM's outsourced model support multi-site London estates?",
+        "question": "How does TAFM's outsourced model support multi-site London estates?",
         "answer": "We provide portfolio-wide asset registers, consistent PPM standards, centralised helpdesk dispatch, and property-by-property cost reconciliation across all London and M25 locations."
       }
     ],
@@ -11472,11 +11472,11 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-manchester": {
     "path": "/fm-manchester",
-    "title": "Fm Manchester | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Manchester | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm manchester across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Manchester — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm manchester for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm manchester for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
     "heroImage": "/images/locations/manchester/facilities-management-manchester-hero-2000w.webp",
     "historicIntent": "Historic commercial search intent for fm manchester",
@@ -11505,7 +11505,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Manchester",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -11533,7 +11533,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm manchester contracts?",
+        "question": "How does TAFM deliver fm manchester contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -11567,13 +11567,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-matlock": {
     "path": "/fm-matlock",
-    "title": "Fm Matlock | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Matlock | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm matlock across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Matlock — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm matlock for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm matlock for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for fm matlock",
     "primaryIntent": "fm matlock services",
     "secondaryIntents": [
@@ -11600,7 +11600,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Matlock",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -11628,7 +11628,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm matlock contracts?",
+        "question": "How does TAFM deliver fm matlock contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -11662,13 +11662,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-nottingham": {
     "path": "/fm-nottingham",
-    "title": "Fm Nottingham | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Nottingham | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm nottingham across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Nottingham — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm nottingham for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm nottingham for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
     "historicIntent": "Historic commercial search intent for fm nottingham",
     "primaryIntent": "fm nottingham services",
     "secondaryIntents": [
@@ -11695,7 +11695,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Nottingham",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -11723,7 +11723,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm nottingham contracts?",
+        "question": "How does TAFM deliver fm nottingham contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -11757,13 +11757,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-oxford": {
     "path": "/fm-oxford",
-    "title": "Fm Oxford | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Oxford | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm oxford across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Oxford — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm oxford for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm oxford for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-facade-detail.jpg",
     "historicIntent": "Historic commercial search intent for fm oxford",
     "primaryIntent": "fm oxford services",
     "secondaryIntents": [
@@ -11790,7 +11790,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Oxford",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -11818,7 +11818,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm oxford contracts?",
+        "question": "How does TAFM deliver fm oxford contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -11852,13 +11852,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-preston": {
     "path": "/fm-preston",
-    "title": "Fm Preston | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Preston | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm preston across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Preston — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm preston for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm preston for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
     "historicIntent": "Historic commercial search intent for fm preston",
     "primaryIntent": "fm preston services",
     "secondaryIntents": [
@@ -11885,7 +11885,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Preston",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -11913,7 +11913,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm preston contracts?",
+        "question": "How does TAFM deliver fm preston contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -11947,13 +11947,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-rotherham": {
     "path": "/fm-rotherham",
-    "title": "Fm Rotherham | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Rotherham | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm rotherham across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Rotherham — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm rotherham for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm rotherham for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
     "historicIntent": "Historic commercial search intent for fm rotherham",
     "primaryIntent": "fm rotherham services",
     "secondaryIntents": [
@@ -11980,7 +11980,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Rotherham",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -12008,7 +12008,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm rotherham contracts?",
+        "question": "How does TAFM deliver fm rotherham contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -12042,13 +12042,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-services-sheffield": {
     "path": "/fm-services-sheffield",
-    "title": "Fm Services Sheffield | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Services Sheffield | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm services sheffield across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Services Sheffield — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm services sheffield for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm services sheffield for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-fleet-van.jpg",
     "historicIntent": "Historic commercial search intent for fm services sheffield",
     "primaryIntent": "fm services sheffield services",
     "secondaryIntents": [
@@ -12075,7 +12075,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Services Sheffield",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -12103,7 +12103,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm services sheffield contracts?",
+        "question": "How does TAFM deliver fm services sheffield contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -12137,13 +12137,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-sheffield": {
     "path": "/fm-sheffield",
-    "title": "Fm Sheffield | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Sheffield | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm sheffield across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Sheffield — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm sheffield for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm sheffield for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
     "historicIntent": "Historic commercial search intent for fm sheffield",
     "primaryIntent": "fm sheffield services",
     "secondaryIntents": [
@@ -12170,7 +12170,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Sheffield",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -12198,7 +12198,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm sheffield contracts?",
+        "question": "How does TAFM deliver fm sheffield contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -12232,13 +12232,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-supply-chain": {
     "path": "/fm-supply-chain",
-    "title": "Fm Supply Chain | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Supply Chain | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm supply chain across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Supply Chain — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm supply chain for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm supply chain for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for fm supply chain",
     "primaryIntent": "fm supply chain services",
     "secondaryIntents": [
@@ -12265,7 +12265,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Supply Chain",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -12293,7 +12293,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm supply chain contracts?",
+        "question": "How does TAFM deliver fm supply chain contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -12327,13 +12327,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-supply-form": {
     "path": "/fm-supply-form",
-    "title": "Fm Supply Form | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Supply Form | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm supply form across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Supply Form — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm supply form for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm supply form for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for fm supply form",
     "primaryIntent": "fm supply form services",
     "secondaryIntents": [
@@ -12360,7 +12360,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Supply Form",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -12388,7 +12388,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm supply form contracts?",
+        "question": "How does TAFM deliver fm supply form contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -12422,13 +12422,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-support-n-contact/facilities-management-glossary": {
     "path": "/fm-support-n-contact/facilities-management-glossary",
-    "title": "Fm Support N Contact/Facilities Management Glossary | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Support N Contact/Facilities Management Glossary | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm support n contact/facilities management glossary across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Support N Contact/Facilities Management Glossary — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm support n contact/facilities management glossary for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm support n contact/facilities management glossary for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
     "historicIntent": "Historic commercial search intent for fm support n contact/facilities management glossary",
     "primaryIntent": "fm support n contact/facilities management glossary services",
     "secondaryIntents": [
@@ -12455,7 +12455,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Support N Contact/Facilities Management Glossary",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -12483,7 +12483,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm support n contact/facilities management glossary contracts?",
+        "question": "How does TAFM deliver fm support n contact/facilities management glossary contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -12517,13 +12517,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-support-n-contact": {
     "path": "/fm-support-n-contact",
-    "title": "Fm Support N Contact | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Support N Contact | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm support n contact across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Support N Contact — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm support n contact for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm support n contact for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
     "historicIntent": "Historic commercial search intent for fm support n contact",
     "primaryIntent": "fm support n contact services",
     "secondaryIntents": [
@@ -12550,7 +12550,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Support N Contact",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -12578,7 +12578,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm support n contact contracts?",
+        "question": "How does TAFM deliver fm support n contact contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -12612,13 +12612,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-technical-services": {
     "path": "/fm-technical-services",
-    "title": "Fm Technical Services | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Technical Services | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm technical services across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Technical Services — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm technical services for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm technical services for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for fm technical services",
     "primaryIntent": "fm technical services services",
     "secondaryIntents": [
@@ -12645,7 +12645,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Technical Services",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -12673,7 +12673,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm technical services contracts?",
+        "question": "How does TAFM deliver fm technical services contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -12707,13 +12707,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-telford": {
     "path": "/fm-telford",
-    "title": "Fm Telford | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Telford | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm telford across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Telford — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm telford for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm telford for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for fm telford",
     "primaryIntent": "fm telford services",
     "secondaryIntents": [
@@ -12740,7 +12740,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Telford",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -12768,7 +12768,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm telford contracts?",
+        "question": "How does TAFM deliver fm telford contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -12802,13 +12802,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/fm-wigan": {
     "path": "/fm-wigan",
-    "title": "Fm Wigan | Facilities Management & Engineering | Entire FM",
+    "title": "Fm Wigan | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial fm wigan across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Fm Wigan — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source fm wigan for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source fm wigan for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for fm wigan",
     "primaryIntent": "fm wigan services",
     "secondaryIntents": [
@@ -12835,7 +12835,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Fm Wigan",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -12863,7 +12863,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver fm wigan contracts?",
+        "question": "How does TAFM deliver fm wigan contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -12897,13 +12897,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/gates-barriers": {
     "path": "/gates-barriers",
-    "title": "Automated Gates & Vehicle Barriers | Perimeter Access | Entire FM",
+    "title": "Automated Gates & Vehicle Barriers | Perimeter Access | TAFM",
     "metaDescription": "Planned maintenance and force testing for automated gates, rising arm barriers, turnstiles, and bollards. Statutory safety compliance across commercial premises.",
     "h1": "Automated Gates, Barriers & Perimeter Access Control",
     "eyebrow": "Perimeter Security & Automation",
     "heroIntro": "Statutory safety maintenance, force testing, and reactive repairs for commercial automated gates, vehicle barriers, pedestrian turnstiles, and security bollards.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
     "historicIntent": "Historic commercial search intent for gates barriers",
     "primaryIntent": "gates barriers services",
     "secondaryIntents": [
@@ -12930,7 +12930,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Safety Regulations for Powered Gates and Vehicle Barriers",
-        "body": "Automated gates and barriers are classified as machinery and carry strict legal maintenance requirements under the Supply of Machinery (Safety) Regulations. EntireFM ensures all safety sensors, anti-crush devices, and physical mechanisms remain compliant and safe."
+        "body": "Automated gates and barriers are classified as machinery and carry strict legal maintenance requirements under the Supply of Machinery (Safety) Regulations. TAFM ensures all safety sensors, anti-crush devices, and physical mechanisms remain compliant and safe."
       }
     ],
     "capabilities": [
@@ -12992,13 +12992,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/grimsby-facilities-management": {
     "path": "/grimsby-facilities-management",
-    "title": "Grimsby Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Grimsby Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial grimsby facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Grimsby Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source grimsby facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source grimsby facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for grimsby facilities management",
     "primaryIntent": "grimsby facilities management services",
     "secondaryIntents": [
@@ -13025,7 +13025,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Grimsby Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -13053,7 +13053,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver grimsby facilities management contracts?",
+        "question": "How does TAFM deliver grimsby facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -13087,13 +13087,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/grounds-maintenance": {
     "path": "/grounds-maintenance",
-    "title": "Grounds Maintenance | Facilities Management & Engineering | Entire FM",
+    "title": "Grounds Maintenance | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial grounds maintenance across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Grounds Maintenance — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source grounds maintenance for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source grounds maintenance for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for grounds maintenance",
     "primaryIntent": "grounds maintenance services",
     "secondaryIntents": [
@@ -13120,7 +13120,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Grounds Maintenance",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -13148,7 +13148,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver grounds maintenance contracts?",
+        "question": "How does TAFM deliver grounds maintenance contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -13182,13 +13182,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/hard-facilities-management-london": {
     "path": "/hard-facilities-management-london",
-    "title": "Hard Facilities Management London | Engineering & Plant Maintenance | EntireFM",
+    "title": "Hard Facilities Management London | Engineering & Plant Maintenance | TAFM",
     "metaDescription": "Specialist Hard FM and technical building engineering across London. Mechanical, electrical, HVAC, statutory compliance, and planned plant maintenance.",
     "h1": "Hard Facilities Management in London",
     "eyebrow": "Technical Building Engineering",
-    "heroIntro": "EntireFM delivers technical Hard Facilities Management across London commercial property, maintaining critical mechanical, electrical, and public health infrastructure to defined SFG20 specifications.",
+    "heroIntro": "TAFM delivers technical Hard Facilities Management across London commercial property, maintaining critical mechanical, electrical, and public health infrastructure to defined SFG20 specifications.",
     "heroDescription": "From high-density office towers in the City and Canary Wharf to industrial logistics hubs across the M25 corridor, our directly employed engineering teams take full accountability for plant reliability, statutory compliance, and reactive emergency cover.",
-    "heroImage": "/images/editorial/entirefm-switchgear-inspection-2000w.webp",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Commercial search intent for hard facilities management in London",
     "primaryIntent": "hard facilities management london",
     "secondaryIntents": [
@@ -13217,11 +13217,11 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Technical Hard FM Delivery Across London Commercial Estates",
-        "body": "Hard facilities management is only as dependable as the engineering beneath it. EntireFM provides single-source engineering management covering mechanical systems, electrical distribution, commercial HVAC, gas, water hygiene, and life-safety plant under one accountable contract."
+        "body": "Hard facilities management is only as dependable as the engineering beneath it. TAFM provides single-source engineering management covering mechanical systems, electrical distribution, commercial HVAC, gas, water hygiene, and life-safety plant under one accountable contract."
       },
       {
         "heading": "SFG20-Aligned Maintenance & Statutory Governance",
-        "body": "We baseline every asset during mobilisation, mapping statutory requirements (EICR, CP12, L8, BS 5839) into EntireCAFM to generate an auditable 52-week maintenance calendar with photographic proof of attendance."
+        "body": "We baseline every asset during mobilisation, mapping statutory requirements (EICR, CP12, L8, BS 5839) into TAFM CAFM to generate an auditable 52-week maintenance calendar with photographic proof of attendance."
       }
     ],
     "capabilities": [
@@ -13258,7 +13258,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
       },
       {
         "question": "How is statutory testing evidenced for audits?",
-        "answer": "Every inspection certificate and test sheet is barcoded and filed against the physical asset in our EntireCAFM client portal, providing instant digital proof of compliance."
+        "answer": "Every inspection certificate and test sheet is barcoded and filed against the physical asset in our TAFM CAFM client portal, providing instant digital proof of compliance."
       }
     ],
     "breadcrumbs": [
@@ -13293,13 +13293,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/hard-services": {
     "path": "/hard-services",
-    "title": "Hard Services | Facilities Management & Engineering | Entire FM",
+    "title": "Hard Services | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial hard services across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Hard Services — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source hard services for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source hard services for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Historic commercial search intent for hard services",
     "primaryIntent": "hard services services",
     "secondaryIntents": [
@@ -13326,7 +13326,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Hard Services",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -13354,7 +13354,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver hard services contracts?",
+        "question": "How does TAFM deliver hard services contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -13389,13 +13389,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/healthcare-facilities-management": {
     "path": "/healthcare-facilities-management",
-    "title": "Healthcare Facilities Management | Medical & Clinic FM | Entire FM",
+    "title": "Healthcare Facilities Management | Medical & Clinic FM | TAFM",
     "metaDescription": "Specialist non-clinical facilities management for medical centres, private clinics, dental practices, and healthcare offices across the UK.",
     "h1": "Healthcare Facilities Management & Clinical Estate Maintenance",
     "eyebrow": "Healthcare Estate Scope",
     "heroIntro": "Rigorous non-clinical facilities management and building maintenance for medical centres, outpatient clinics, care facilities, and dental practices. Ensuring strict hygiene, air quality, and statutory compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-plant-engineering.jpg",
     "historicIntent": "Historic commercial search intent for healthcare facilities management",
     "primaryIntent": "healthcare facilities management services",
     "secondaryIntents": [
@@ -13422,7 +13422,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Maintaining Safe, Hygienic Environments for Patient Care",
-        "body": "Healthcare buildings require heightened hygiene, clean indoor air, and flawless compliance documentation. EntireFM provides specialised non-clinical estate support tailored to medical practices and health centres."
+        "body": "Healthcare buildings require heightened hygiene, clean indoor air, and flawless compliance documentation. TAFM provides specialised non-clinical estate support tailored to medical practices and health centres."
       }
     ],
     "capabilities": [
@@ -13484,13 +13484,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/helpdesk-registration": {
     "path": "/helpdesk-registration",
-    "title": "Helpdesk Registration | Facilities Management & Engineering | Entire FM",
+    "title": "Helpdesk Registration | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial helpdesk registration across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Helpdesk Registration — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source helpdesk registration for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source helpdesk registration for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for helpdesk registration",
     "primaryIntent": "helpdesk registration services",
     "secondaryIntents": [
@@ -13517,7 +13517,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Helpdesk Registration",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -13545,7 +13545,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver helpdesk registration contracts?",
+        "question": "How does TAFM deliver helpdesk registration contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -13579,13 +13579,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/helpdesk": {
     "path": "/helpdesk",
-    "title": "Helpdesk | Facilities Management & Engineering | Entire FM",
+    "title": "Helpdesk | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial helpdesk across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Helpdesk — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source helpdesk for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source helpdesk for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-hero-building.jpg",
     "historicIntent": "Historic commercial search intent for helpdesk",
     "primaryIntent": "helpdesk services",
     "secondaryIntents": [
@@ -13612,7 +13612,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Helpdesk",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -13640,7 +13640,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver helpdesk contracts?",
+        "question": "How does TAFM deliver helpdesk contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -13674,13 +13674,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/": {
     "path": "/",
-    "title": "Home | Facilities Management & Engineering | Entire FM",
+    "title": "Home | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial home across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Home — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source home for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source home for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
     "historicIntent": "Historic commercial search intent for home",
     "primaryIntent": "home services",
     "secondaryIntents": [
@@ -13707,7 +13707,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Home",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -13735,7 +13735,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver home contracts?",
+        "question": "How does TAFM deliver home contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -13766,13 +13766,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/hot-tub-relocation": {
     "path": "/hot-tub-relocation",
-    "title": "Commercial Spa & Hot Tub Relocation Services | Entire FM",
+    "title": "Commercial Spa & Hot Tub Relocation Services | TAFM",
     "metaDescription": "Specialist commercial hot tub and spa relocation services. Precision crane lifts, transport, disconnection, and reconnection across the UK.",
     "h1": "Commercial Spa & Hot Tub Relocation Services",
     "eyebrow": "Specialist Plant Relocation",
     "heroIntro": "Specialist crane lifting, transport, and decommissioning services for commercial hot tubs, swim spas, and hydrotherapy plant across hotels, holiday parks, and leisure facilities.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     "historicIntent": "Historic commercial search intent for hot tub relocation",
     "primaryIntent": "hot tub relocation services",
     "secondaryIntents": [
@@ -13799,7 +13799,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Expert Handling for Heavy Commercial Spa Assets",
-        "body": "Moving large hot tubs and commercial swim spas requires specialist lifting equipment, heavy transport, and qualified electrical disconnection. EntireFM provides complete turnkey relocation services with full insurance coverage."
+        "body": "Moving large hot tubs and commercial swim spas requires specialist lifting equipment, heavy transport, and qualified electrical disconnection. TAFM provides complete turnkey relocation services with full insurance coverage."
       }
     ],
     "capabilities": [
@@ -13861,13 +13861,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/hotel-facilities-management": {
     "path": "/hotel-facilities-management",
-    "title": "Hotel & Hospitality Facilities Management | Guest Experience FM | Entire FM",
+    "title": "Hotel & Hospitality Facilities Management | Guest Experience FM | TAFM",
     "metaDescription": "Discreet facilities management for hotels, resorts, and hospitality venues. 24/7 guest comfort maintenance, kitchen extraction, HVAC, and front-of-house care.",
     "h1": "Hotel & Hospitality Facilities Management",
     "eyebrow": "Hospitality Sector Scope",
     "heroIntro": "Discreet, 24/7 facilities management and engineering maintenance for luxury hotels, boutique resorts, and hospitality venues. Protecting guest comfort, ratings, and operational continuity.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
     "historicIntent": "Historic commercial search intent for hotel facilities management",
     "primaryIntent": "hotel facilities management services",
     "secondaryIntents": [
@@ -13894,7 +13894,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Flawless Guest Experiences Powered by Invisible Engineering",
-        "body": "In hospitality, maintenance issues directly affect online reviews and revenue. EntireFM operates around the clock to ensure plant runs quietly, public spaces look immaculate, and guest rooms remain comfortable."
+        "body": "In hospitality, maintenance issues directly affect online reviews and revenue. TAFM operates around the clock to ensure plant runs quietly, public spaces look immaculate, and guest rooms remain comfortable."
       }
     ],
     "capabilities": [
@@ -13956,13 +13956,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/hvac-contractor": {
     "path": "/hvac-contractor",
-    "title": "Commercial HVAC Contractor | Heating, Ventilation & Air Conditioning | Entire FM",
+    "title": "Commercial HVAC Contractor | Heating, Ventilation & Air Conditioning | TAFM",
     "metaDescription": "Specialist commercial HVAC contractor providing heating, ventilation, VRV/VRF air conditioning maintenance, F-Gas compliance, and TM44 inspections nationwide.",
     "h1": "Commercial HVAC Contractor: Heating, Ventilation & Air Conditioning",
     "eyebrow": "Climate & Environmental Engineering",
     "heroIntro": "Certified commercial HVAC contractor delivering installation, planned maintenance, and rapid emergency repairs for commercial heating, chillers, air handling units, and VRV/VRF air conditioning systems.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
     "historicIntent": "Historic commercial search intent for hvac contractor",
     "primaryIntent": "hvac contractor services",
     "secondaryIntents": [
@@ -13989,7 +13989,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Specialist Climate Engineering for Commercial Estates",
-        "body": "Maintaining optimal indoor environmental quality, temperature stability, and energy efficiency requires specialist HVAC expertise. EntireFM provides planned preventative maintenance and reactive engineering for offices, retail centres, healthcare facilities, and industrial manufacturing plants.",
+        "body": "Maintaining optimal indoor environmental quality, temperature stability, and energy efficiency requires specialist HVAC expertise. TAFM provides planned preventative maintenance and reactive engineering for offices, retail centres, healthcare facilities, and industrial manufacturing plants.",
         "bullets": [
           "Engineers equipped with electronic refrigerant recovery and leak detection equipment",
           "Planned filter and belt maintenance schedules preventing premature compressor and motor burnouts",
@@ -14071,13 +14071,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/hvac-london": {
     "path": "/hvac-london",
-    "title": "Commercial HVAC Maintenance London | Chillers & Air Conditioning | EntireFM",
+    "title": "Commercial HVAC Maintenance London | Chillers & Air Conditioning | TAFM",
     "metaDescription": "Commercial HVAC servicing across London: chillers, VRF/VRV air conditioning, AHUs, heat pumps, F-Gas inspections, TM44 compliance, and emergency breakdown attendance.",
     "h1": "Commercial HVAC & Air Conditioning in London",
     "eyebrow": "Commercial Climate Engineering",
-    "heroIntro": "EntireFM provides comprehensive commercial HVAC, air conditioning, and ventilation maintenance for corporate offices, retail spaces, and commercial buildings across London.",
+    "heroIntro": "TAFM provides comprehensive commercial HVAC, air conditioning, and ventilation maintenance for corporate offices, retail spaces, and commercial buildings across London.",
     "heroDescription": "From rooftop chillers and VRF systems in Central London towers to air handling units (AHUs), commercial heat pumps, and F-Gas compliance logging, our certified HVAC engineers ensure optimal indoor air quality, thermal comfort, and energy efficiency.",
-    "heroImage": "/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp",
+    "heroImage": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
     "historicIntent": "Commercial search intent for HVAC in London",
     "primaryIntent": "commercial hvac maintenance london",
     "secondaryIntents": [
@@ -14107,7 +14107,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Commercial HVAC & Chiller Maintenance for London Commercial Estates",
-        "body": "London summer heat islands and high-density office occupancy place intense demands on cooling plant. EntireFM conducts seasonal servicing, coil cleaning, refrigerant leak checks, and airflow balancing to maintain peak performance."
+        "body": "London summer heat islands and high-density office occupancy place intense demands on cooling plant. TAFM conducts seasonal servicing, coil cleaning, refrigerant leak checks, and airflow balancing to maintain peak performance."
       },
       {
         "heading": "F-Gas Regulations & TM44 Energy Inspections",
@@ -14144,7 +14144,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
       },
       {
         "question": "How do you handle F-Gas compliance for London commercial buildings?",
-        "answer": "Our REFCOM-certified engineers conduct mandatory periodic leak testing, maintain digital F-Gas registers in EntireCAFM, and log all refrigerant additions and recoveries."
+        "answer": "Our REFCOM-certified engineers conduct mandatory periodic leak testing, maintain digital F-Gas registers in TAFM CAFM, and log all refrigerant additions and recoveries."
       },
       {
         "question": "Do you offer emergency callouts for critical cooling failures?",
@@ -14182,13 +14182,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/industrial-cleaning-birmingham": {
     "path": "/industrial-cleaning-birmingham",
-    "title": "Industrial Cleaning Birmingham | Factory & Plant Jet Wash | Entire FM",
+    "title": "Industrial Cleaning Birmingham | Factory & Plant Jet Wash | TAFM",
     "metaDescription": "Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.",
     "h1": "Industrial Cleaning & Plant Decontamination in Birmingham",
     "eyebrow": "Industrial Sector Scope",
     "heroIntro": "Heavy-duty facilities management and engineering support tailored to manufacturing plants, factories, and industrial processing estates. Maximising production uptime and maintaining rigorous health and safety compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
     "historicIntent": "Historic commercial search intent for industrial cleaning birmingham",
     "primaryIntent": "industrial cleaning birmingham services",
     "secondaryIntents": [
@@ -14215,7 +14215,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Engineered for Heavy Manufacturing and Continuous Production",
-        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
+        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
       }
     ],
     "capabilities": [
@@ -14277,13 +14277,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/industrial-cleaning-chesterfield": {
     "path": "/industrial-cleaning-chesterfield",
-    "title": "Industrial Cleaning Chesterfield | Factory & Workshop Cleaning | Entire FM",
+    "title": "Industrial Cleaning Chesterfield | Factory & Workshop Cleaning | TAFM",
     "metaDescription": "Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.",
     "h1": "Industrial Cleaning & Plant Decontamination in Chesterfield",
     "eyebrow": "Industrial Sector Scope",
     "heroIntro": "Heavy-duty facilities management and engineering support tailored to manufacturing plants, factories, and industrial processing estates. Maximising production uptime and maintaining rigorous health and safety compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
     "historicIntent": "Historic commercial search intent for industrial cleaning chesterfield",
     "primaryIntent": "industrial cleaning chesterfield services",
     "secondaryIntents": [
@@ -14310,7 +14310,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Engineered for Heavy Manufacturing and Continuous Production",
-        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
+        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
       }
     ],
     "capabilities": [
@@ -14372,13 +14372,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/industrial-cleaning-derby": {
     "path": "/industrial-cleaning-derby",
-    "title": "Industrial Cleaning Derby | Manufacturing Plant Cleaning | Entire FM",
+    "title": "Industrial Cleaning Derby | Manufacturing Plant Cleaning | TAFM",
     "metaDescription": "Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.",
     "h1": "Industrial Cleaning & Plant Decontamination in Derby",
     "eyebrow": "Industrial Sector Scope",
     "heroIntro": "Heavy-duty facilities management and engineering support tailored to manufacturing plants, factories, and industrial processing estates. Maximising production uptime and maintaining rigorous health and safety compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-facade-detail.jpg",
     "historicIntent": "Historic commercial search intent for industrial cleaning derby",
     "primaryIntent": "industrial cleaning derby services",
     "secondaryIntents": [
@@ -14405,7 +14405,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Engineered for Heavy Manufacturing and Continuous Production",
-        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
+        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
       }
     ],
     "capabilities": [
@@ -14467,13 +14467,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/industrial-cleaning-leeds": {
     "path": "/industrial-cleaning-leeds",
-    "title": "Industrial Cleaning Leeds | Factory & Logistics Cleaning | Entire FM",
+    "title": "Industrial Cleaning Leeds | Factory & Logistics Cleaning | TAFM",
     "metaDescription": "Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.",
     "h1": "Industrial Cleaning & Plant Decontamination in Leeds",
     "eyebrow": "Industrial Sector Scope",
     "heroIntro": "Heavy-duty facilities management and engineering support tailored to manufacturing plants, factories, and industrial processing estates. Maximising production uptime and maintaining rigorous health and safety compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-facade-detail.jpg",
     "historicIntent": "Historic commercial search intent for industrial cleaning leeds",
     "primaryIntent": "industrial cleaning leeds services",
     "secondaryIntents": [
@@ -14500,7 +14500,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Engineered for Heavy Manufacturing and Continuous Production",
-        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
+        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
       }
     ],
     "capabilities": [
@@ -14562,13 +14562,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/industrial-cleaning-lincoln": {
     "path": "/industrial-cleaning-lincoln",
-    "title": "Industrial Cleaning Lincoln | Engineering & Workshop Cleaning | Entire FM",
+    "title": "Industrial Cleaning Lincoln | Engineering & Workshop Cleaning | TAFM",
     "metaDescription": "Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.",
     "h1": "Industrial Cleaning & Plant Decontamination in Lincoln",
     "eyebrow": "Industrial Sector Scope",
     "heroIntro": "Heavy-duty facilities management and engineering support tailored to manufacturing plants, factories, and industrial processing estates. Maximising production uptime and maintaining rigorous health and safety compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-fleet-van.jpg",
     "historicIntent": "Historic commercial search intent for industrial cleaning lincoln",
     "primaryIntent": "industrial cleaning lincoln services",
     "secondaryIntents": [
@@ -14595,7 +14595,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Engineered for Heavy Manufacturing and Continuous Production",
-        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
+        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
       }
     ],
     "capabilities": [
@@ -14657,13 +14657,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/industrial-cleaning-london": {
     "path": "/industrial-cleaning-london",
-    "title": "Industrial Cleaning London | Warehouses & Plant Decontamination | EntireFM",
+    "title": "Industrial Cleaning London | Warehouses & Plant Decontamination | TAFM",
     "metaDescription": "Specialist industrial cleaning across London and Park Royal corridors: warehouse scrubbing, high-level structural cleaning, plant degreasing, and shutdown decontamination.",
     "h1": "Industrial Cleaning & Plant Maintenance in London",
     "eyebrow": "Heavy-Duty Industrial Cleaning",
-    "heroIntro": "EntireFM provides specialist industrial cleaning for logistics hubs, distribution centres, manufacturing units, and commercial trade parks across London and the M25 corridor.",
+    "heroIntro": "TAFM provides specialist industrial cleaning for logistics hubs, distribution centres, manufacturing units, and commercial trade parks across London and the M25 corridor.",
     "heroDescription": "From high-level beam vacuuming and structural steelwork degreasing to industrial ride-on floor scrubbing, builder cleans, and factory shutdown deep cleans, our certified operatives work to strict RAMS and safety standards.",
-    "heroImage": "/images/editorial/entirefm-totem-headquarters-2000w.webp",
+    "heroImage": "/images/tafm/tafm-facade-detail.jpg",
     "historicIntent": "Commercial search intent for industrial cleaning in London",
     "primaryIntent": "industrial cleaning london",
     "secondaryIntents": [
@@ -14692,7 +14692,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Specialist Equipment for Demanding Industrial Environments",
-        "body": "Industrial spaces require heavy-duty machinery. EntireFM deploys industrial scrubber-dryers, pressure washers, and IPAF-certified high-level access teams to deep-clean warehouses, workshops, and distribution hubs."
+        "body": "Industrial spaces require heavy-duty machinery. TAFM deploys industrial scrubber-dryers, pressure washers, and IPAF-certified high-level access teams to deep-clean warehouses, workshops, and distribution hubs."
       },
       {
         "heading": "Rigorous Health, Safety & RAMS Governance",
@@ -14766,13 +14766,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/industrial-cleaning-manchester": {
     "path": "/industrial-cleaning-manchester",
-    "title": "Industrial Cleaning Manchester | Manufacturing & Warehouse Cleaning | Entire FM",
+    "title": "Industrial Cleaning Manchester | Manufacturing & Warehouse Cleaning | TAFM",
     "metaDescription": "Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.",
     "h1": "Industrial Cleaning & Plant Decontamination in Manchester",
     "eyebrow": "Industrial Sector Scope",
     "heroIntro": "Heavy-duty facilities management and engineering support tailored to manufacturing plants, factories, and industrial processing estates. Maximising production uptime and maintaining rigorous health and safety compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
     "historicIntent": "Historic commercial search intent for industrial cleaning manchester",
     "primaryIntent": "industrial cleaning manchester services",
     "secondaryIntents": [
@@ -14799,7 +14799,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Engineered for Heavy Manufacturing and Continuous Production",
-        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
+        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
       }
     ],
     "capabilities": [
@@ -14861,13 +14861,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/industrial-cleaning-nottingham": {
     "path": "/industrial-cleaning-nottingham",
-    "title": "Industrial Cleaning Nottingham | Factory & Warehouse Cleaning | Entire FM",
+    "title": "Industrial Cleaning Nottingham | Factory & Warehouse Cleaning | TAFM",
     "metaDescription": "Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.",
     "h1": "Industrial Cleaning & Plant Decontamination in Nottingham",
     "eyebrow": "Industrial Sector Scope",
     "heroIntro": "Heavy-duty facilities management and engineering support tailored to manufacturing plants, factories, and industrial processing estates. Maximising production uptime and maintaining rigorous health and safety compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
     "historicIntent": "Historic commercial search intent for industrial cleaning nottingham",
     "primaryIntent": "industrial cleaning nottingham services",
     "secondaryIntents": [
@@ -14894,7 +14894,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Engineered for Heavy Manufacturing and Continuous Production",
-        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
+        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
       }
     ],
     "capabilities": [
@@ -14956,13 +14956,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/industrial-cleaning-sheffield": {
     "path": "/industrial-cleaning-sheffield",
-    "title": "Industrial Cleaning Sheffield | Steelworks & Manufacturing Cleaning | Entire FM",
+    "title": "Industrial Cleaning Sheffield | Steelworks & Manufacturing Cleaning | TAFM",
     "metaDescription": "Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.",
     "h1": "Industrial Cleaning & Plant Decontamination in Sheffield",
     "eyebrow": "Industrial Sector Scope",
     "heroIntro": "Heavy-duty facilities management and engineering support tailored to manufacturing plants, factories, and industrial processing estates. Maximising production uptime and maintaining rigorous health and safety compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for industrial cleaning sheffield",
     "primaryIntent": "industrial cleaning sheffield services",
     "secondaryIntents": [
@@ -14989,7 +14989,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Engineered for Heavy Manufacturing and Continuous Production",
-        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
+        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
       }
     ],
     "capabilities": [
@@ -15051,13 +15051,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/industrial-cleaning": {
     "path": "/industrial-cleaning",
-    "title": "Industrial Cleaning Contractors | Plant & Warehouse Decontamination | Entire FM",
+    "title": "Industrial Cleaning Contractors | Plant & Warehouse Decontamination | TAFM",
     "metaDescription": "Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.",
     "h1": "Industrial Cleaning & Factory Decontamination Services",
     "eyebrow": "Industrial Sector Scope",
     "heroIntro": "Heavy-duty facilities management and engineering support tailored to manufacturing plants, factories, and industrial processing estates. Maximising production uptime and maintaining rigorous health and safety compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for industrial cleaning",
     "primaryIntent": "industrial cleaning services",
     "secondaryIntents": [
@@ -15084,7 +15084,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Engineered for Heavy Manufacturing and Continuous Production",
-        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
+        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
       }
     ],
     "capabilities": [
@@ -15146,13 +15146,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/industrial-facilities-management": {
     "path": "/industrial-facilities-management",
-    "title": "Industrial Facilities Management | Factory & Plant Maintenance | Entire FM",
+    "title": "Industrial Facilities Management | Factory & Plant Maintenance | TAFM",
     "metaDescription": "Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.",
     "h1": "Industrial Facilities Management & Manufacturing Plant Maintenance",
     "eyebrow": "Industrial Sector Scope",
     "heroIntro": "Heavy-duty facilities management and engineering support tailored to manufacturing plants, factories, and industrial processing estates. Maximising production uptime and maintaining rigorous health and safety compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     "historicIntent": "Historic commercial search intent for industrial facilities management",
     "primaryIntent": "industrial facilities management services",
     "secondaryIntents": [
@@ -15179,7 +15179,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Engineered for Heavy Manufacturing and Continuous Production",
-        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
+        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
       }
     ],
     "capabilities": [
@@ -15241,13 +15241,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/industrial-fm-lincoln": {
     "path": "/industrial-fm-lincoln",
-    "title": "Industrial FM Lincoln | Manufacturing & Plant Maintenance | Entire FM",
+    "title": "Industrial FM Lincoln | Manufacturing & Plant Maintenance | TAFM",
     "metaDescription": "Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.",
     "h1": "Industrial Facilities Management & Factory Maintenance in Lincoln",
     "eyebrow": "Industrial Sector Scope",
     "heroIntro": "Heavy-duty facilities management and engineering support tailored to manufacturing plants, factories, and industrial processing estates. Maximising production uptime and maintaining rigorous health and safety compliance.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Historic commercial search intent for industrial fm lincoln",
     "primaryIntent": "industrial fm lincoln services",
     "secondaryIntents": [
@@ -15274,7 +15274,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Engineered for Heavy Manufacturing and Continuous Production",
-        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
+        "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
       }
     ],
     "capabilities": [
@@ -15336,13 +15336,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/internal-cleaning": {
     "path": "/internal-cleaning",
-    "title": "Internal Cleaning | Facilities Management & Engineering | Entire FM",
+    "title": "Internal Cleaning | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial internal cleaning across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Internal Cleaning — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source internal cleaning for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source internal cleaning for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-facade-detail.jpg",
     "historicIntent": "Historic commercial search intent for internal cleaning",
     "primaryIntent": "internal cleaning services",
     "secondaryIntents": [
@@ -15369,7 +15369,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Internal Cleaning",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -15397,7 +15397,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver internal cleaning contracts?",
+        "question": "How does TAFM deliver internal cleaning contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -15431,13 +15431,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/items": {
     "path": "/items",
-    "title": "Items | Facilities Management & Engineering | Entire FM",
+    "title": "Items | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial items across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Items — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source items for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source items for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     "historicIntent": "Historic commercial search intent for items",
     "primaryIntent": "items services",
     "secondaryIntents": [
@@ -15464,7 +15464,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Items",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -15492,7 +15492,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver items contracts?",
+        "question": "How does TAFM deliver items contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -15526,13 +15526,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/job-board": {
     "path": "/job-board",
-    "title": "Job Board | Facilities Management & Engineering | Entire FM",
+    "title": "Job Board | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial job board across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Job Board — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source job board for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source job board for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for job board",
     "primaryIntent": "job board services",
     "secondaryIntents": [
@@ -15559,7 +15559,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Job Board",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -15587,7 +15587,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver job board contracts?",
+        "question": "How does TAFM deliver job board contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -15621,13 +15621,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/landmark-facilities-management": {
     "path": "/landmark-facilities-management",
-    "title": "Landmark Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Landmark Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial landmark facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Landmark Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source landmark facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source landmark facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for landmark facilities management",
     "primaryIntent": "landmark facilities management services",
     "secondaryIntents": [
@@ -15654,7 +15654,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Landmark Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -15682,7 +15682,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver landmark facilities management contracts?",
+        "question": "How does TAFM deliver landmark facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -15716,13 +15716,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/landscaping": {
     "path": "/landscaping",
-    "title": "Landscaping | Facilities Management & Engineering | Entire FM",
+    "title": "Landscaping | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial landscaping across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Landscaping — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source landscaping for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source landscaping for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-london-commercial-estates.jpg",
     "historicIntent": "Historic commercial search intent for landscaping",
     "primaryIntent": "landscaping services",
     "secondaryIntents": [
@@ -15749,7 +15749,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Landscaping",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -15777,7 +15777,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver landscaping contracts?",
+        "question": "How does TAFM deliver landscaping contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -15811,13 +15811,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/leeds-facilities-management": {
     "path": "/leeds-facilities-management",
-    "title": "Leeds Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Leeds Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial leeds facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Leeds Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source leeds facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source leeds facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Historic commercial search intent for leeds facilities management",
     "primaryIntent": "leeds facilities management services",
     "secondaryIntents": [
@@ -15844,7 +15844,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Leeds Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -15872,7 +15872,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver leeds facilities management contracts?",
+        "question": "How does TAFM deliver leeds facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -15906,13 +15906,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/lincoln-facilities-management-areas": {
     "path": "/lincoln-facilities-management-areas",
-    "title": "Lincoln Facilities Management Areas | Facilities Management & Engineering | Entire FM",
+    "title": "Lincoln Facilities Management Areas | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial lincoln facilities management areas across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Lincoln Facilities Management Areas — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source lincoln facilities management areas for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source lincoln facilities management areas for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for lincoln facilities management areas",
     "primaryIntent": "lincoln facilities management areas services",
     "secondaryIntents": [
@@ -15939,7 +15939,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Lincoln Facilities Management Areas",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -15967,7 +15967,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver lincoln facilities management areas contracts?",
+        "question": "How does TAFM deliver lincoln facilities management areas contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -16001,13 +16001,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/lincoln-facilities-management": {
     "path": "/lincoln-facilities-management",
-    "title": "Lincoln Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Lincoln Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial lincoln facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Lincoln Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source lincoln facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source lincoln facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
     "historicIntent": "Historic commercial search intent for lincoln facilities management",
     "primaryIntent": "lincoln facilities management services",
     "secondaryIntents": [
@@ -16034,7 +16034,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Lincoln Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -16062,7 +16062,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver lincoln facilities management contracts?",
+        "question": "How does TAFM deliver lincoln facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -16096,13 +16096,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/liverpool-facilities-management": {
     "path": "/liverpool-facilities-management",
-    "title": "Liverpool Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Liverpool Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial liverpool facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Liverpool Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source liverpool facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source liverpool facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for liverpool facilities management",
     "primaryIntent": "liverpool facilities management services",
     "secondaryIntents": [
@@ -16129,7 +16129,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Liverpool Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -16157,7 +16157,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver liverpool facilities management contracts?",
+        "question": "How does TAFM deliver liverpool facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -16191,13 +16191,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/locations": {
     "path": "/locations",
-    "title": "Locations | Facilities Management & Engineering | Entire FM",
+    "title": "Locations | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial locations across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Locations — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source locations for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source locations for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for locations",
     "primaryIntent": "locations services",
     "secondaryIntents": [
@@ -16224,7 +16224,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Locations",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -16252,7 +16252,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver locations contracts?",
+        "question": "How does TAFM deliver locations contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -16286,13 +16286,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/logistics-facilities-management": {
     "path": "/logistics-facilities-management",
-    "title": "Logistics Facilities Management | Distribution Centre FM | Entire FM",
+    "title": "Logistics Facilities Management | Distribution Centre FM | TAFM",
     "metaDescription": "Total facilities management for distribution centres, warehouses, and logistics hubs. Dock levellers, high-bay lighting, slab maintenance, and roller shutters.",
     "h1": "Logistics Park & Distribution Centre Facilities Management",
     "eyebrow": "Distribution & Logistics Scope",
     "heroIntro": "Specialist facilities management built for 24/7 distribution centres, parcel hubs, and high-bay warehouses. Keeping loading bays operational, yards secure, and warehouse lighting bright.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Historic commercial search intent for logistics facilities management",
     "primaryIntent": "logistics facilities management services",
     "secondaryIntents": [
@@ -16319,7 +16319,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Supporting 24/7 Logistics Throughput and Supply Chain Continuity",
-        "body": "Modern distribution networks operate around the clock. When a dock leveller fails or a shutter jams, lorries queue and delivery windows are missed. EntireFM delivers dependable planned maintenance and fast reactive repairs to keep logistics hubs operating."
+        "body": "Modern distribution networks operate around the clock. When a dock leveller fails or a shutter jams, lorries queue and delivery windows are missed. TAFM delivers dependable planned maintenance and fast reactive repairs to keep logistics hubs operating."
       }
     ],
     "capabilities": [
@@ -16381,13 +16381,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/london-facilities-management-areas": {
     "path": "/london-facilities-management-areas",
-    "title": "London Facilities Management Areas | Facilities Management & Engineering | Entire FM",
+    "title": "London Facilities Management Areas | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial london facilities management areas across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "London Facilities Management Areas — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source london facilities management areas for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source london facilities management areas for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
     "historicIntent": "Historic commercial search intent for london facilities management areas",
     "primaryIntent": "london facilities management areas services",
     "secondaryIntents": [
@@ -16414,7 +16414,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in London Facilities Management Areas",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -16442,7 +16442,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver london facilities management areas contracts?",
+        "question": "How does TAFM deliver london facilities management areas contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -16476,13 +16476,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/london-facilities-management": {
     "path": "/london-facilities-management",
-    "title": "London Facilities Management | Multi-Site Estates | Entire FM",
+    "title": "London Facilities Management | Multi-Site Estates | TAFM",
     "metaDescription": "Multi-site facilities management across London and Greater London. Consistent standards, one reporting line and coordinated maintenance across every site.",
     "h1": "London Facilities Management for Multi-Site Estates",
     "eyebrow": "Estate Portfolio Management",
     "heroIntro": "Managing multiple commercial properties across London creates distinct operational challenges, requiring consistent standards, unified compliance, and transparent service-charge accounting across disparate sites.",
-    "heroDescription": "EntireFM partners with commercial landlords, managing agents, and multi-location operators across Greater London and the M25 corridor, delivering coordinated Hard & Soft FM under a unified service model.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroDescription": "TAFM partners with commercial landlords, managing agents, and multi-location operators across Greater London and the M25 corridor, delivering coordinated Hard & Soft FM under a unified service model.",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Historic commercial search intent for london facilities management",
     "primaryIntent": "multi-site facilities management london",
     "secondaryIntents": [
@@ -16513,11 +16513,11 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Unified Facilities Management for London Commercial Portfolios",
-        "body": "Operating multiple London buildings with separate local contractors introduces quality variance and compliance risk. EntireFM standardises asset registers, planned maintenance cycles, and tenant helpdesk response across your entire London portfolio."
+        "body": "Operating multiple London buildings with separate local contractors introduces quality variance and compliance risk. TAFM standardises asset registers, planned maintenance cycles, and tenant helpdesk response across your entire London portfolio."
       },
       {
         "heading": "Service Charge Transparency & Managing Agent Support",
-        "body": "We understand managing agent requirements: all works, statutory certificates, and subcontractor attendances are logged against individual property codes in EntireCAFM, giving asset managers audit-ready service charge reporting."
+        "body": "We understand managing agent requirements: all works, statutory certificates, and subcontractor attendances are logged against individual property codes in TAFM CAFM, giving asset managers audit-ready service charge reporting."
       }
     ],
     "capabilities": [
@@ -16545,12 +16545,12 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM support managing agents and commercial landlords in London?",
+        "question": "How does TAFM support managing agents and commercial landlords in London?",
         "answer": "We provide single-source Hard & Soft FM across multi-tenanted and multi-building portfolios, delivering clear service charge breakdowns, proactive compliance tracking, and direct tenant communication."
       },
       {
         "question": "Can sites be dynamically added or removed from our London portfolio contract?",
-        "answer": "Yes. When new properties are acquired or leases expire, our mobilisation team conducts condition audits and integrates or offboards assets in EntireCAFM seamlessly."
+        "answer": "Yes. When new properties are acquired or leases expire, our mobilisation team conducts condition audits and integrates or offboards assets in TAFM CAFM seamlessly."
       },
       {
         "question": "How is compliance reported across multiple London properties?",
@@ -16594,11 +16594,11 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/manchester-facilities-management": {
     "path": "/manchester-facilities-management",
-    "title": "Manchester Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Manchester Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial manchester facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Manchester Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source manchester facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source manchester facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
     "heroImage": "/images/locations/manchester/facilities-management-manchester-hero-2000w.webp",
     "historicIntent": "Historic commercial search intent for manchester facilities management",
@@ -16627,7 +16627,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Manchester Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -16655,7 +16655,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver manchester facilities management contracts?",
+        "question": "How does TAFM deliver manchester facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -16689,11 +16689,11 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/manchester-facilities-managment": {
     "path": "/manchester-facilities-managment",
-    "title": "Manchester Facilities Managment | Facilities Management & Engineering | Entire FM",
+    "title": "Manchester Facilities Managment | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial manchester facilities managment across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Manchester Facilities Managment — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source manchester facilities managment for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source manchester facilities managment for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
     "heroImage": "/images/locations/manchester/facilities-management-manchester-hero-2000w.webp",
     "historicIntent": "Historic commercial search intent for manchester facilities managment",
@@ -16722,7 +16722,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Manchester Facilities Managment",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -16750,7 +16750,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver manchester facilities managment contracts?",
+        "question": "How does TAFM deliver manchester facilities managment contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -16784,13 +16784,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/manchester-office-cleaning": {
     "path": "/manchester-office-cleaning",
-    "title": "Office Cleaning Manchester | Commercial Specialist Services | Entire FM",
+    "title": "Office Cleaning Manchester | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional office cleaning across Manchester and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Office Cleaning in Manchester & Surrounding Districts",
     "eyebrow": "Manchester Regional Service Area",
     "heroIntro": "Professional, reliable office cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Manchester and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
     "historicIntent": "Historic commercial search intent for manchester office cleaning",
     "primaryIntent": "manchester office cleaning services",
     "secondaryIntents": [
@@ -16817,7 +16817,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Office Cleaning Solutions Across Manchester",
-        "body": "Maintaining high workplace presentation and hygiene standards in Manchester requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Manchester requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -16879,13 +16879,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/mechanical-electrical/access-control": {
     "path": "/mechanical-electrical/access-control",
-    "title": "Mechanical Electrical/Access Control | Facilities Management & Engineering | Entire FM",
+    "title": "Mechanical Electrical/Access Control | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial mechanical electrical/access control across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Mechanical Electrical/Access Control — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source mechanical electrical/access control for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source mechanical electrical/access control for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
     "historicIntent": "Historic commercial search intent for mechanical electrical/access control",
     "primaryIntent": "mechanical electrical/access control services",
     "secondaryIntents": [
@@ -16912,7 +16912,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Mechanical Electrical/Access Control",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -16940,7 +16940,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver mechanical electrical/access control contracts?",
+        "question": "How does TAFM deliver mechanical electrical/access control contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -16974,13 +16974,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/mechanical-electrical/emergency-light-testing": {
     "path": "/mechanical-electrical/emergency-light-testing",
-    "title": "Mechanical Electrical/Emergency Light Testing | Facilities Management & Engineering | Entire FM",
+    "title": "Mechanical Electrical/Emergency Light Testing | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial mechanical electrical/emergency light testing across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Mechanical Electrical/Emergency Light Testing — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source mechanical electrical/emergency light testing for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source mechanical electrical/emergency light testing for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
     "historicIntent": "Historic commercial search intent for mechanical electrical/emergency light testing",
     "primaryIntent": "mechanical electrical/emergency light testing services",
     "secondaryIntents": [
@@ -17007,7 +17007,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Mechanical Electrical/Emergency Light Testing",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -17035,7 +17035,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver mechanical electrical/emergency light testing contracts?",
+        "question": "How does TAFM deliver mechanical electrical/emergency light testing contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -17069,13 +17069,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/mechanical-electrical-london": {
     "path": "/mechanical-electrical-london",
-    "title": "Mechanical & Electrical Maintenance London | Commercial M&E | EntireFM",
+    "title": "Mechanical & Electrical Maintenance London | Commercial M&E | TAFM",
     "metaDescription": "Direct commercial M&E engineering services across London. Plant room servicing, electrical distribution, HVAC, boilers, pumps, and 24/7 reactive cover.",
     "h1": "Mechanical & Electrical Maintenance in London",
     "eyebrow": "Direct Engineering Fleet",
-    "heroIntro": "EntireFM provides comprehensive Mechanical & Electrical (M&E) building maintenance for commercial facilities across Greater London and the M25 corridor.",
-    "heroDescription": "Our certified mobile engineering fleet maintains heating plant, electrical switchgear, ventilation, air conditioning, and emergency systems to defined SFG20 specifications, backed by live EntireCAFM portal reporting.",
-    "heroImage": "/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp",
+    "heroIntro": "TAFM provides comprehensive Mechanical & Electrical (M&E) building maintenance for commercial facilities across Greater London and the M25 corridor.",
+    "heroDescription": "Our certified mobile engineering fleet maintains heating plant, electrical switchgear, ventilation, air conditioning, and emergency systems to defined SFG20 specifications, backed by live TAFM CAFM portal reporting.",
+    "heroImage": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
     "historicIntent": "Commercial search intent for mechanical and electrical maintenance in London",
     "primaryIntent": "mechanical electrical maintenance london",
     "secondaryIntents": [
@@ -17104,11 +17104,11 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Integrated Building Engineering for London Commercial Property",
-        "body": "Modern London commercial buildings rely on interconnected mechanical and electrical services. EntireFM delivers unified technical maintenance, eliminating communication gaps between trade contractors."
+        "body": "Modern London commercial buildings rely on interconnected mechanical and electrical services. TAFM delivers unified technical maintenance, eliminating communication gaps between trade contractors."
       },
       {
         "heading": "Direct Engineers & SFG20 Compliance Schedules",
-        "body": "Work is delivered by directly employed, qualified technicians working to SFG20 maintenance standards. Digital job sheets and statutory certificates are archived in EntireCAFM."
+        "body": "Work is delivered by directly employed, qualified technicians working to SFG20 maintenance standards. Digital job sheets and statutory certificates are archived in TAFM CAFM."
       }
     ],
     "capabilities": [
@@ -17136,12 +17136,12 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "What M&E services does EntireFM deliver across London?",
+        "question": "What M&E services does TAFM deliver across London?",
         "answer": "We deliver planned preventative maintenance, statutory testing, minor installations, and 24/7 reactive repairs for commercial electrical distribution, HVAC, heating, plumbing, and life safety plant."
       },
       {
         "question": "How are M&E contracts mobilised in London?",
-        "answer": "Mobilisation begins with a physical asset survey. Every item of plant is barcoded, registered in EntireCAFM, and assigned a defined SFG20 maintenance schedule."
+        "answer": "Mobilisation begins with a physical asset survey. Every item of plant is barcoded, registered in TAFM CAFM, and assigned a defined SFG20 maintenance schedule."
       },
       {
         "question": "Do you manage listed and conservation-area buildings in London?",
@@ -17179,13 +17179,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/mechanical-electrical": {
     "path": "/mechanical-electrical",
-    "title": "Mechanical & Electrical Engineering Contractors | M&E Services | Entire FM",
+    "title": "Mechanical & Electrical Engineering Contractors | M&E Services | TAFM",
     "metaDescription": "Specialist commercial Mechanical & Electrical (M&E) engineering contractors. Power distribution, switchgear, HVAC, lighting compliance, and reactive support.",
     "h1": "Mechanical & Electrical (M&E) Engineering Contractors",
     "eyebrow": "Hard FM & Building Engineering",
     "heroIntro": "Complete commercial building engineering services. We manage, maintain, and certify complex mechanical and electrical infrastructure across corporate estates and industrial facilities.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
     "historicIntent": "Historic commercial search intent for mechanical electrical",
     "primaryIntent": "mechanical electrical services",
     "secondaryIntents": [
@@ -17212,7 +17212,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Total Mechanical & Electrical Asset Lifecycle Care",
-        "body": "EntireFM acts as the primary M&E contractor for commercial property owners, managing agents, and facility directors. Our multi-skilled engineering teams take complete responsibility for building services, ensuring continuous operational availability, statutory safety certification, and optimised energy efficiency.",
+        "body": "TAFM acts as the primary M&E contractor for commercial property owners, managing agents, and facility directors. Our multi-skilled engineering teams take complete responsibility for building services, ensuring continuous operational availability, statutory safety certification, and optimised energy efficiency.",
         "bullets": [
           "Full statutory compliance management with digital certification via our CAFM portal",
           "Direct engineering delivery model reducing sub-contractor markups and response delays",
@@ -17222,7 +17222,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
       },
       {
         "heading": "Reactive Engineering & Breakdown Support",
-        "body": "When critical plant fails, building operations stop. EntireFM operates a central technical operations desk coordinating engineer dispatch for power outages, HVAC failures, boiler breakdowns, and water leaks across all UK operational regions."
+        "body": "When critical plant fails, building operations stop. TAFM operates a central technical operations desk coordinating engineer dispatch for power outages, HVAC failures, boiler breakdowns, and water leaks across all UK operational regions."
       }
     ],
     "capabilities": [
@@ -17260,7 +17260,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "What is included in an EntireFM Mechanical & Electrical contract?",
+        "question": "What is included in a TAFM Mechanical & Electrical contract?",
         "answer": "Our M&E contracts cover electrical distribution, emergency lighting, commercial gas, heating plant, air conditioning, ventilation, water hygiene, access control, and reactive callout support."
       },
       {
@@ -17303,13 +17303,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/media-digital-displays": {
     "path": "/media-digital-displays",
-    "title": "Media Digital Displays | Facilities Management & Engineering | Entire FM",
+    "title": "Media Digital Displays | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial media digital displays across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Media Digital Displays — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source media digital displays for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source media digital displays for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for media digital displays",
     "primaryIntent": "media digital displays services",
     "secondaryIntents": [
@@ -17336,7 +17336,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Media Digital Displays",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -17364,7 +17364,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver media digital displays contracts?",
+        "question": "How does TAFM deliver media digital displays contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -17398,13 +17398,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/medical-cleaning": {
     "path": "/medical-cleaning",
-    "title": "Medical Cleaning | Facilities Management & Engineering | Entire FM",
+    "title": "Medical Cleaning | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial medical cleaning across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Medical Cleaning — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source medical cleaning for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source medical cleaning for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-facade-detail.jpg",
     "historicIntent": "Historic commercial search intent for medical cleaning",
     "primaryIntent": "medical cleaning services",
     "secondaryIntents": [
@@ -17431,7 +17431,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Medical Cleaning",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -17459,7 +17459,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver medical cleaning contracts?",
+        "question": "How does TAFM deliver medical cleaning contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -17493,13 +17493,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/mobile-crane-hire/chesterfield": {
     "path": "/mobile-crane-hire/chesterfield",
-    "title": "Mobile Crane Hire/Chesterfield | Facilities Management & Engineering | Entire FM",
+    "title": "Mobile Crane Hire/Chesterfield | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial mobile crane hire/chesterfield across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Mobile Crane Hire/Chesterfield — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source mobile crane hire/chesterfield for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source mobile crane hire/chesterfield for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
     "historicIntent": "Historic commercial search intent for mobile crane hire/chesterfield",
     "primaryIntent": "mobile crane hire/chesterfield services",
     "secondaryIntents": [
@@ -17526,7 +17526,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Mobile Crane Hire/Chesterfield",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -17554,7 +17554,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver mobile crane hire/chesterfield contracts?",
+        "question": "How does TAFM deliver mobile crane hire/chesterfield contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -17588,13 +17588,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/mobile-crane-hire/sheffield": {
     "path": "/mobile-crane-hire/sheffield",
-    "title": "Mobile Crane Hire/Sheffield | Facilities Management & Engineering | Entire FM",
+    "title": "Mobile Crane Hire/Sheffield | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial mobile crane hire/sheffield across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Mobile Crane Hire/Sheffield — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source mobile crane hire/sheffield for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source mobile crane hire/sheffield for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-fleet-van.jpg",
     "historicIntent": "Historic commercial search intent for mobile crane hire/sheffield",
     "primaryIntent": "mobile crane hire/sheffield services",
     "secondaryIntents": [
@@ -17621,7 +17621,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Mobile Crane Hire/Sheffield",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -17649,7 +17649,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver mobile crane hire/sheffield contracts?",
+        "question": "How does TAFM deliver mobile crane hire/sheffield contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -17683,13 +17683,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/mobile-crane-hire/truck-mount-crane-hire": {
     "path": "/mobile-crane-hire/truck-mount-crane-hire",
-    "title": "Mobile Crane Hire/Truck Mount Crane Hire | Facilities Management & Engineering | Entire FM",
+    "title": "Mobile Crane Hire/Truck Mount Crane Hire | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial mobile crane hire/truck mount crane hire across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Mobile Crane Hire/Truck Mount Crane Hire — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source mobile crane hire/truck mount crane hire for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source mobile crane hire/truck mount crane hire for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
     "historicIntent": "Historic commercial search intent for mobile crane hire/truck mount crane hire",
     "primaryIntent": "mobile crane hire/truck mount crane hire services",
     "secondaryIntents": [
@@ -17716,7 +17716,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Mobile Crane Hire/Truck Mount Crane Hire",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -17744,7 +17744,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver mobile crane hire/truck mount crane hire contracts?",
+        "question": "How does TAFM deliver mobile crane hire/truck mount crane hire contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -17778,13 +17778,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/mobile-crane-hire": {
     "path": "/mobile-crane-hire",
-    "title": "Mobile Crane Hire | Facilities Management & Engineering | Entire FM",
+    "title": "Mobile Crane Hire | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial mobile crane hire across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Mobile Crane Hire — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source mobile crane hire for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source mobile crane hire for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for mobile crane hire",
     "primaryIntent": "mobile crane hire services",
     "secondaryIntents": [
@@ -17811,7 +17811,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Mobile Crane Hire",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -17839,7 +17839,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver mobile crane hire contracts?",
+        "question": "How does TAFM deliver mobile crane hire contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -17873,13 +17873,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/nottingham-facilities-management": {
     "path": "/nottingham-facilities-management",
-    "title": "Nottingham Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Nottingham Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial nottingham facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Nottingham Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source nottingham facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source nottingham facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for nottingham facilities management",
     "primaryIntent": "nottingham facilities management services",
     "secondaryIntents": [
@@ -17906,7 +17906,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Nottingham Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -17934,7 +17934,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver nottingham facilities management contracts?",
+        "question": "How does TAFM deliver nottingham facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -17968,13 +17968,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/office-cleaning-lincoln": {
     "path": "/office-cleaning-lincoln",
-    "title": "Office Cleaning Lincoln | Commercial Specialist Services | Entire FM",
+    "title": "Office Cleaning Lincoln | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional office cleaning across Lincoln and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Office Cleaning in Lincoln & Surrounding Districts",
     "eyebrow": "Lincoln Regional Service Area",
     "heroIntro": "Professional, reliable office cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Lincoln and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     "historicIntent": "Historic commercial search intent for office cleaning lincoln",
     "primaryIntent": "office cleaning lincoln services",
     "secondaryIntents": [
@@ -18001,7 +18001,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Office Cleaning Solutions Across Lincoln",
-        "body": "Maintaining high workplace presentation and hygiene standards in Lincoln requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Lincoln requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -18063,13 +18063,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/office-cleaning-london": {
     "path": "/office-cleaning-london",
-    "title": "Commercial Office Cleaning London | Corporate Workspace Care | EntireFM",
+    "title": "Commercial Office Cleaning London | Corporate Workspace Care | TAFM",
     "metaDescription": "High-standard corporate office cleaning across London: scheduled daily contracts, supervisor KPI scoring, eco-friendly COSHH products, and daytime janitorial support.",
     "h1": "Commercial Office Cleaning in London",
     "eyebrow": "Corporate Workspace Care",
-    "heroIntro": "EntireFM delivers reliable, high-standard commercial office cleaning tailored to headquarters, financial institutions, tech workspaces, and multi-tenant business centres throughout London.",
+    "heroIntro": "TAFM delivers reliable, high-standard commercial office cleaning tailored to headquarters, financial institutions, tech workspaces, and multi-tenant business centres throughout London.",
     "heroDescription": "From daily evening cleans and daytime janitorial presence to carpet extraction, machine floor scrubbing, and touchless washroom care, our vetted and supervised cleaning operatives maintain spotless commercial environments.",
-    "heroImage": "/images/editorial/entirefm-reception-2000w.webp",
+    "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     "historicIntent": "Commercial search intent for office cleaning in London",
     "primaryIntent": "commercial office cleaning london",
     "secondaryIntents": [
@@ -18098,7 +18098,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Creating Immaculate Working Environments for London Businesses",
-        "body": "First impressions matter. EntireFM provides dependable, high-specification cleaning contracts structured around your working hours, with dedicated area managers and digital KPI scorecards."
+        "body": "First impressions matter. TAFM provides dependable, high-specification cleaning contracts structured around your working hours, with dedicated area managers and digital KPI scorecards."
       },
       {
         "heading": "Sustainable Cleaning & Full COSHH Compliance",
@@ -18123,7 +18123,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
       },
       {
         "name": "Supervisor Audits & Client Portal",
-        "description": "Weekly quality inspections scored digitally and available in EntireCAFM.",
+        "description": "Weekly quality inspections scored digitally and available in TAFM CAFM.",
         "tag": "Quality Scoring"
       }
     ],
@@ -18172,13 +18172,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/office-cleaning": {
     "path": "/office-cleaning",
-    "title": "Office Cleaning | Facilities Management & Engineering | Entire FM",
+    "title": "Office Cleaning | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial office cleaning across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Office Cleaning — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source office cleaning for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source office cleaning for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-plant-engineering.jpg",
     "historicIntent": "Historic commercial search intent for office cleaning",
     "primaryIntent": "office cleaning services",
     "secondaryIntents": [
@@ -18205,7 +18205,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Office Cleaning",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -18233,7 +18233,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver office cleaning contracts?",
+        "question": "How does TAFM deliver office cleaning contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -18267,13 +18267,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/oxford-facilities-management": {
     "path": "/oxford-facilities-management",
-    "title": "Oxford Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Oxford Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial oxford facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Oxford Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source oxford facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source oxford facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for oxford facilities management",
     "primaryIntent": "oxford facilities management services",
     "secondaryIntents": [
@@ -18300,7 +18300,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Oxford Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -18328,7 +18328,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver oxford facilities management contracts?",
+        "question": "How does TAFM deliver oxford facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -18362,13 +18362,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/plumbing-gas": {
     "path": "/plumbing-gas",
-    "title": "Commercial Plumbing & Gas Services | Plant Room Maintenance | Entire FM",
+    "title": "Commercial Plumbing & Gas Services | Plant Room Maintenance | TAFM",
     "metaDescription": "Commercial plumbing and gas engineering services across the UK. Boiler room maintenance, gas safety certification, water heaters, and pipework distribution.",
     "h1": "Commercial Plumbing & Gas Engineering Services",
     "eyebrow": "Building Services Engineering",
     "heroIntro": "Certified commercial plumbing and gas engineers delivering planned maintenance, statutory safety certification, and emergency breakdown repairs for commercial plant rooms and sanitary systems.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for plumbing gas",
     "primaryIntent": "plumbing gas services",
     "secondaryIntents": [
@@ -18395,7 +18395,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Gas & Water Infrastructure for Commercial Premises",
-        "body": "Commercial plumbing and gas systems require strict regulatory compliance and preventative maintenance to prevent business disruption, flooding, and health hazards. EntireFM manages all commercial pipework, heating plant, and sanitary infrastructure with qualified engineers."
+        "body": "Commercial plumbing and gas systems require strict regulatory compliance and preventative maintenance to prevent business disruption, flooding, and health hazards. TAFM manages all commercial pipework, heating plant, and sanitary infrastructure with qualified engineers."
       }
     ],
     "capabilities": [
@@ -18462,13 +18462,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/portfolio": {
     "path": "/portfolio",
-    "title": "Portfolio | Facilities Management & Engineering | Entire FM",
+    "title": "Portfolio | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial portfolio across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Portfolio — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source portfolio for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source portfolio for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-fleet-van.jpg",
     "historicIntent": "Historic commercial search intent for portfolio",
     "primaryIntent": "portfolio services",
     "secondaryIntents": [
@@ -18495,7 +18495,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Portfolio",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -18523,7 +18523,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver portfolio contracts?",
+        "question": "How does TAFM deliver portfolio contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -18557,13 +18557,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/post/facilities-management-in-different-sectors-similarities-differences-and-the-need-for-agility": {
     "path": "/post/facilities-management-in-different-sectors-similarities-differences-and-the-need-for-agility",
-    "title": "Post/Facilities Management In Different Sectors Similarities Differences And The Need For Agility | Facilities Management & Engineering | Entire FM",
+    "title": "Post/Facilities Management In Different Sectors Similarities Differences And The Need For Agility | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial post/facilities management in different sectors similarities differences and the need for agility across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Post/Facilities Management In Different Sectors Similarities Differences And The Need For Agility — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source post/facilities management in different sectors similarities differences and the need for agility for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source post/facilities management in different sectors similarities differences and the need for agility for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Historic commercial search intent for post/facilities management in different sectors similarities differences and the need for agility",
     "primaryIntent": "post/facilities management in different sectors similarities differences and the need for agility services",
     "secondaryIntents": [
@@ -18590,7 +18590,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Post/Facilities Management In Different Sectors Similarities Differences And The Need For Agility",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -18618,7 +18618,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver post/facilities management in different sectors similarities differences and the need for agility contracts?",
+        "question": "How does TAFM deliver post/facilities management in different sectors similarities differences and the need for agility contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -18652,13 +18652,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/post/facilities-management-services-in-lincoln": {
     "path": "/post/facilities-management-services-in-lincoln",
-    "title": "Post/Facilities Management Services In Lincoln | Facilities Management & Engineering | Entire FM",
+    "title": "Post/Facilities Management Services In Lincoln | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial post/facilities management services in lincoln across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Post/Facilities Management Services In Lincoln — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source post/facilities management services in lincoln for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source post/facilities management services in lincoln for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for post/facilities management services in lincoln",
     "primaryIntent": "post/facilities management services in lincoln services",
     "secondaryIntents": [
@@ -18685,7 +18685,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Post/Facilities Management Services In Lincoln",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -18713,7 +18713,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver post/facilities management services in lincoln contracts?",
+        "question": "How does TAFM deliver post/facilities management services in lincoln contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -18747,13 +18747,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/post/facilities-management-to-birmingham": {
     "path": "/post/facilities-management-to-birmingham",
-    "title": "Post/Facilities Management To Birmingham | Facilities Management & Engineering | Entire FM",
+    "title": "Post/Facilities Management To Birmingham | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial post/facilities management to birmingham across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Post/Facilities Management To Birmingham — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source post/facilities management to birmingham for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source post/facilities management to birmingham for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-plant-engineering.jpg",
     "historicIntent": "Historic commercial search intent for post/facilities management to birmingham",
     "primaryIntent": "post/facilities management to birmingham services",
     "secondaryIntents": [
@@ -18780,7 +18780,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Post/Facilities Management To Birmingham",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -18808,7 +18808,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver post/facilities management to birmingham contracts?",
+        "question": "How does TAFM deliver post/facilities management to birmingham contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -18842,13 +18842,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/post/the-importance-of-regular-maintenance-and-inspections-1": {
     "path": "/post/the-importance-of-regular-maintenance-and-inspections-1",
-    "title": "Post/The Importance Of Regular Maintenance And Inspections 1 | Facilities Management & Engineering | Entire FM",
+    "title": "Post/The Importance Of Regular Maintenance And Inspections 1 | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial post/the importance of regular maintenance and inspections 1 across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Post/The Importance Of Regular Maintenance And Inspections 1 — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source post/the importance of regular maintenance and inspections 1 for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source post/the importance of regular maintenance and inspections 1 for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for post/the importance of regular maintenance and inspections 1",
     "primaryIntent": "post/the importance of regular maintenance and inspections 1 services",
     "secondaryIntents": [
@@ -18875,7 +18875,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Post/The Importance Of Regular Maintenance And Inspections 1",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -18903,7 +18903,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver post/the importance of regular maintenance and inspections 1 contracts?",
+        "question": "How does TAFM deliver post/the importance of regular maintenance and inspections 1 contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -18937,13 +18937,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/post/the-importance-of-regular-maintenance-and-inspections": {
     "path": "/post/the-importance-of-regular-maintenance-and-inspections",
-    "title": "Post/The Importance Of Regular Maintenance And Inspections | Facilities Management & Engineering | Entire FM",
+    "title": "Post/The Importance Of Regular Maintenance And Inspections | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial post/the importance of regular maintenance and inspections across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Post/The Importance Of Regular Maintenance And Inspections — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source post/the importance of regular maintenance and inspections for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source post/the importance of regular maintenance and inspections for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-plant-engineering.jpg",
     "historicIntent": "Historic commercial search intent for post/the importance of regular maintenance and inspections",
     "primaryIntent": "post/the importance of regular maintenance and inspections services",
     "secondaryIntents": [
@@ -18970,7 +18970,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Post/The Importance Of Regular Maintenance And Inspections",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -18998,7 +18998,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver post/the importance of regular maintenance and inspections contracts?",
+        "question": "How does TAFM deliver post/the importance of regular maintenance and inspections contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -19032,13 +19032,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/post/what-are-hard-services-in-facilities-management-1": {
     "path": "/post/what-are-hard-services-in-facilities-management-1",
-    "title": "Post/What Are Hard Services In Facilities Management 1 | Facilities Management & Engineering | Entire FM",
+    "title": "Post/What Are Hard Services In Facilities Management 1 | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial post/what are hard services in facilities management 1 across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Post/What Are Hard Services In Facilities Management 1 — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source post/what are hard services in facilities management 1 for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source post/what are hard services in facilities management 1 for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for post/what are hard services in facilities management 1",
     "primaryIntent": "post/what are hard services in facilities management 1 services",
     "secondaryIntents": [
@@ -19065,7 +19065,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Post/What Are Hard Services In Facilities Management 1",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -19093,7 +19093,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver post/what are hard services in facilities management 1 contracts?",
+        "question": "How does TAFM deliver post/what are hard services in facilities management 1 contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -19127,13 +19127,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/post/what-are-hard-services-in-facilities-management": {
     "path": "/post/what-are-hard-services-in-facilities-management",
-    "title": "Post/What Are Hard Services In Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Post/What Are Hard Services In Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial post/what are hard services in facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Post/What Are Hard Services In Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source post/what are hard services in facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source post/what are hard services in facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for post/what are hard services in facilities management",
     "primaryIntent": "post/what are hard services in facilities management services",
     "secondaryIntents": [
@@ -19160,7 +19160,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Post/What Are Hard Services In Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -19188,7 +19188,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver post/what are hard services in facilities management contracts?",
+        "question": "How does TAFM deliver post/what are hard services in facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -19222,13 +19222,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/post/what-are-hard-services": {
     "path": "/post/what-are-hard-services",
-    "title": "Post/What Are Hard Services | Facilities Management & Engineering | Entire FM",
+    "title": "Post/What Are Hard Services | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial post/what are hard services across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Post/What Are Hard Services — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source post/what are hard services for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source post/what are hard services for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for post/what are hard services",
     "primaryIntent": "post/what are hard services services",
     "secondaryIntents": [
@@ -19255,7 +19255,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Post/What Are Hard Services",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -19283,7 +19283,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver post/what are hard services contracts?",
+        "question": "How does TAFM deliver post/what are hard services contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -19317,13 +19317,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/post/what-is-facilities-management-1-1": {
     "path": "/post/what-is-facilities-management-1-1",
-    "title": "Post/What Is Facilities Management 1 1 | Facilities Management & Engineering | Entire FM",
+    "title": "Post/What Is Facilities Management 1 1 | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial post/what is facilities management 1 1 across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Post/What Is Facilities Management 1 1 — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source post/what is facilities management 1 1 for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source post/what is facilities management 1 1 for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Historic commercial search intent for post/what is facilities management 1 1",
     "primaryIntent": "post/what is facilities management 1 1 services",
     "secondaryIntents": [
@@ -19350,7 +19350,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Post/What Is Facilities Management 1 1",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -19378,7 +19378,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver post/what is facilities management 1 1 contracts?",
+        "question": "How does TAFM deliver post/what is facilities management 1 1 contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -19412,13 +19412,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/post/what-is-facilities-management-1": {
     "path": "/post/what-is-facilities-management-1",
-    "title": "Post/What Is Facilities Management 1 | Facilities Management & Engineering | Entire FM",
+    "title": "Post/What Is Facilities Management 1 | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial post/what is facilities management 1 across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Post/What Is Facilities Management 1 — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source post/what is facilities management 1 for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source post/what is facilities management 1 for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
     "historicIntent": "Historic commercial search intent for post/what is facilities management 1",
     "primaryIntent": "post/what is facilities management 1 services",
     "secondaryIntents": [
@@ -19445,7 +19445,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Post/What Is Facilities Management 1",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -19473,7 +19473,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver post/what is facilities management 1 contracts?",
+        "question": "How does TAFM deliver post/what is facilities management 1 contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -19507,13 +19507,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/post/what-is-facilities-management": {
     "path": "/post/what-is-facilities-management",
-    "title": "Post/What Is Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Post/What Is Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial post/what is facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Post/What Is Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source post/what is facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source post/what is facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
     "historicIntent": "Historic commercial search intent for post/what is facilities management",
     "primaryIntent": "post/what is facilities management services",
     "secondaryIntents": [
@@ -19540,7 +19540,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Post/What Is Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -19568,7 +19568,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver post/what is facilities management contracts?",
+        "question": "How does TAFM deliver post/what is facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -19602,13 +19602,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/ppm-london": {
     "path": "/ppm-london",
-    "title": "Planned Preventative Maintenance London | SFG20 PPM | EntireFM",
-    "metaDescription": "Asset-led planned preventative maintenance across London. SFG20 task specifications, digital asset tagging, 52-week compliance calendars, and EntireCAFM visibility.",
+    "title": "Planned Preventative Maintenance London | SFG20 PPM | TAFM",
+    "metaDescription": "Asset-led planned preventative maintenance across London. SFG20 task specifications, digital asset tagging, 52-week compliance calendars, and TAFM CAFM visibility.",
     "h1": "Planned Preventative Maintenance (PPM) in London",
     "eyebrow": "Asset-Led Maintenance Methodology",
-    "heroIntro": "EntireFM delivers structured Planned Preventative Maintenance (PPM) tailored to commercial property portfolios across Greater London.",
-    "heroDescription": "Moving away from generic checklist maintenance, our asset-led approach barcodes every plant asset, applies SFG20 task specifications, and creates an indisputable 52-week compliance schedule backed by live EntireCAFM portal proof.",
-    "heroImage": "/images/editorial/entirefm-rooftop-plant-night-2000w.webp",
+    "heroIntro": "TAFM delivers structured Planned Preventative Maintenance (PPM) tailored to commercial property portfolios across Greater London.",
+    "heroDescription": "Moving away from generic checklist maintenance, our asset-led approach barcodes every plant asset, applies SFG20 task specifications, and creates an indisputable 52-week compliance schedule backed by live TAFM CAFM portal proof.",
+    "heroImage": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
     "historicIntent": "Commercial search intent for PPM in London",
     "primaryIntent": "planned preventative maintenance london",
     "secondaryIntents": [
@@ -19641,8 +19641,8 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
         "body": "In dense London commercial buildings, unexpected plant breakdowns cause immediate tenant disruption and expensive out-of-hours callouts. Proactive maintenance extends asset lifecycles, cuts energy consumption, and prevents statutory non-compliance."
       },
       {
-        "heading": "The 5-Step EntireFM PPM Delivery Model",
-        "body": "Asset Condition Survey → Digital Barcode Tagging → SFG20 Task Assignment → 52-Week Maintenance Calendar → Live EntireCAFM Evidence Logging."
+        "heading": "The 5-Step TAFM PPM Delivery Model",
+        "body": "Asset Condition Survey → Digital Barcode Tagging → SFG20 Task Assignment → 52-Week Maintenance Calendar → Live TAFM CAFM Evidence Logging."
       }
     ],
     "capabilities": [
@@ -19671,11 +19671,11 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "faqs": [
       {
         "question": "How is a PPM maintenance schedule structured for London buildings?",
-        "answer": "We begin with an on-site asset condition survey, barcoding all mechanical and electrical plant into EntireCAFM, and assigning SFG20 task specifications across a 52-week calendar."
+        "answer": "We begin with an on-site asset condition survey, barcoding all mechanical and electrical plant into TAFM CAFM, and assigning SFG20 task specifications across a 52-week calendar."
       },
       {
         "question": "What tools and digital visibility do clients receive?",
-        "answer": "Clients access the EntireCAFM client portal with real-time job status, planned visit schedules, statutory certificate vaults, and transparent cost tracking."
+        "answer": "Clients access the TAFM CAFM client portal with real-time job status, planned visit schedules, statutory certificate vaults, and transparent cost tracking."
       },
       {
         "question": "How does planned maintenance reduce commercial service charge costs?",
@@ -19713,13 +19713,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/ppm": {
     "path": "/ppm",
-    "title": "Planned Preventative Maintenance (PPM) | Structured Building Care | Entire FM",
+    "title": "Planned Preventative Maintenance (PPM) | Structured Building Care | TAFM",
     "metaDescription": "Strategic Planned Preventative Maintenance (PPM) contracts. Protect building assets, ensure statutory compliance, and eliminate breakdown costs across UK commercial portfolios.",
     "h1": "Planned Preventative Maintenance (PPM) Contracts",
     "eyebrow": "Strategic Asset Management",
     "heroIntro": "Structured Planned Preventative Maintenance (PPM) engineered to preserve building fabric, extend mechanical plant lifespan, and maintain statutory compliance across your commercial estate.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-fleet-van.jpg",
     "historicIntent": "Historic commercial search intent for ppm",
     "primaryIntent": "ppm services",
     "secondaryIntents": [
@@ -19746,7 +19746,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Preventative Maintenance vs Costly Reactive Failure",
-        "body": "Unplanned plant breakdowns disrupt business operations, alienate tenants, and cost significantly more than structured maintenance. EntireFM builds bespoke PPM schedules tailored to your building usage, equipment age, and statutory obligations."
+        "body": "Unplanned plant breakdowns disrupt business operations, alienate tenants, and cost significantly more than structured maintenance. TAFM builds bespoke PPM schedules tailored to your building usage, equipment age, and statutory obligations."
       }
     ],
     "capabilities": [
@@ -19809,13 +19809,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/pressure-washing-birmingham": {
     "path": "/pressure-washing-birmingham",
-    "title": "Pressure Washing & External Surface Care Birmingham | Commercial Specialist Services | Entire FM",
+    "title": "Pressure Washing & External Surface Care Birmingham | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional pressure washing & external surface care across Birmingham and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Pressure Washing & External Surface Care in Birmingham & Surrounding Districts",
     "eyebrow": "Birmingham Regional Service Area",
     "heroIntro": "Professional, reliable pressure washing & external surface care tailored to corporate offices, commercial facilities, and industrial premises throughout Birmingham and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for pressure washing birmingham",
     "primaryIntent": "pressure washing birmingham services",
     "secondaryIntents": [
@@ -19842,7 +19842,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Pressure Washing & External Surface Care Solutions Across Birmingham",
-        "body": "Maintaining high workplace presentation and hygiene standards in Birmingham requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Birmingham requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -19904,13 +19904,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/pressure-washing-lincoln": {
     "path": "/pressure-washing-lincoln",
-    "title": "Pressure Washing & External Surface Care Lincoln | Commercial Specialist Services | Entire FM",
+    "title": "Pressure Washing & External Surface Care Lincoln | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional pressure washing & external surface care across Lincoln and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Pressure Washing & External Surface Care in Lincoln & Surrounding Districts",
     "eyebrow": "Lincoln Regional Service Area",
     "heroIntro": "Professional, reliable pressure washing & external surface care tailored to corporate offices, commercial facilities, and industrial premises throughout Lincoln and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
     "historicIntent": "Historic commercial search intent for pressure washing lincoln",
     "primaryIntent": "pressure washing lincoln services",
     "secondaryIntents": [
@@ -19937,7 +19937,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Pressure Washing & External Surface Care Solutions Across Lincoln",
-        "body": "Maintaining high workplace presentation and hygiene standards in Lincoln requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Lincoln requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -19999,13 +19999,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/pressure-washing-london": {
     "path": "/pressure-washing-london",
-    "title": "Pressure Washing & External Surface Care London | Commercial Specialist Services | Entire FM",
+    "title": "Pressure Washing & External Surface Care London | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional pressure washing & external surface care across London and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Pressure Washing & External Surface Care in London & Surrounding Districts",
     "eyebrow": "London Regional Service Area",
     "heroIntro": "Professional, reliable pressure washing & external surface care tailored to corporate offices, commercial facilities, and industrial premises throughout London and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     "historicIntent": "Historic commercial search intent for pressure washing london",
     "primaryIntent": "pressure washing london services",
     "secondaryIntents": [
@@ -20032,7 +20032,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Pressure Washing & External Surface Care Solutions Across London",
-        "body": "Maintaining high workplace presentation and hygiene standards in London requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in London requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -20094,13 +20094,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/pressure-washing-manchester": {
     "path": "/pressure-washing-manchester",
-    "title": "Pressure Washing & External Surface Care Manchester | Commercial Specialist Services | Entire FM",
+    "title": "Pressure Washing & External Surface Care Manchester | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional pressure washing & external surface care across Manchester and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Pressure Washing & External Surface Care in Manchester & Surrounding Districts",
     "eyebrow": "Manchester Regional Service Area",
     "heroIntro": "Professional, reliable pressure washing & external surface care tailored to corporate offices, commercial facilities, and industrial premises throughout Manchester and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
     "historicIntent": "Historic commercial search intent for pressure washing manchester",
     "primaryIntent": "pressure washing manchester services",
     "secondaryIntents": [
@@ -20127,7 +20127,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Pressure Washing & External Surface Care Solutions Across Manchester",
-        "body": "Maintaining high workplace presentation and hygiene standards in Manchester requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Manchester requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -20189,13 +20189,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/pressure-washing-sheffield": {
     "path": "/pressure-washing-sheffield",
-    "title": "Pressure Washing & External Surface Care Sheffield | Commercial Specialist Services | Entire FM",
+    "title": "Pressure Washing & External Surface Care Sheffield | Commercial Specialist Services | TAFM",
     "metaDescription": "Professional pressure washing & external surface care across Sheffield and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
     "h1": "Pressure Washing & External Surface Care in Sheffield & Surrounding Districts",
     "eyebrow": "Sheffield Regional Service Area",
     "heroIntro": "Professional, reliable pressure washing & external surface care tailored to corporate offices, commercial facilities, and industrial premises throughout Sheffield and surrounding business corridors.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-london-commercial-estates.jpg",
     "historicIntent": "Historic commercial search intent for pressure washing sheffield",
     "primaryIntent": "pressure washing sheffield services",
     "secondaryIntents": [
@@ -20222,7 +20222,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Reliable Pressure Washing & External Surface Care Solutions Across Sheffield",
-        "body": "Maintaining high workplace presentation and hygiene standards in Sheffield requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+        "body": "Maintaining high workplace presentation and hygiene standards in Sheffield requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
       }
     ],
     "capabilities": [
@@ -20284,13 +20284,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/pressure-washing": {
     "path": "/pressure-washing",
-    "title": "Pressure Washing | Facilities Management & Engineering | Entire FM",
+    "title": "Pressure Washing | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial pressure washing across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Pressure Washing — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source pressure washing for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source pressure washing for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for pressure washing",
     "primaryIntent": "pressure washing services",
     "secondaryIntents": [
@@ -20317,7 +20317,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Pressure Washing",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -20345,7 +20345,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver pressure washing contracts?",
+        "question": "How does TAFM deliver pressure washing contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -20379,13 +20379,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/preston-facilities-management": {
     "path": "/preston-facilities-management",
-    "title": "Preston Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Preston Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial preston facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Preston Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source preston facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source preston facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for preston facilities management",
     "primaryIntent": "preston facilities management services",
     "secondaryIntents": [
@@ -20412,7 +20412,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Preston Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -20440,7 +20440,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver preston facilities management contracts?",
+        "question": "How does TAFM deliver preston facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -20474,13 +20474,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/privacy-policy": {
     "path": "/privacy-policy",
-    "title": "Privacy Policy | Entire FM",
-    "metaDescription": "Official privacy policy documentation and legal governance for EntireFM.",
+    "title": "Privacy Policy | TAFM",
+    "metaDescription": "Official privacy policy documentation and legal governance for TAFM.",
     "h1": "Privacy Policy",
     "eyebrow": "Legal & Corporate Governance",
-    "heroIntro": "Official statutory and corporate policies governing EntireFM operations, data privacy, and service delivery standards.",
+    "heroIntro": "Official statutory and corporate policies governing TAFM operations, data privacy, and service delivery standards.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for privacy policy",
     "primaryIntent": "privacy policy services",
     "secondaryIntents": [
@@ -20507,7 +20507,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Corporate Transparency & Governance",
-        "body": "EntireFM operates under rigorous legal compliance frameworks ensuring transparent customer service and high ethical standards."
+        "body": "TAFM operates under rigorous legal compliance frameworks ensuring transparent customer service and high ethical standards."
       }
     ],
     "capabilities": [
@@ -20525,8 +20525,8 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "Who is the Data Protection Officer for EntireFM?",
-        "answer": "Our Data Protection compliance team can be contacted directly at privacy@entirefm.com for any subject access or data inquiries."
+        "question": "Who is the Data Protection Officer for TAFM?",
+        "answer": "Our Data Protection compliance team can be contacted directly at privacy@tafm.co.uk for any subject access or data inquiries."
       }
     ],
     "breadcrumbs": [
@@ -20559,13 +20559,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/property-manager-fm-services": {
     "path": "/property-manager-fm-services",
-    "title": "Property Manager Facilities Management | Commercial Surveyors FM | Entire FM",
+    "title": "Property Manager Facilities Management | Commercial Surveyors FM | TAFM",
     "metaDescription": "Integrated facilities management tailored for commercial managing agents and institutional landlords. Digital compliance dashboards, service charge control, and tenant liaison.",
     "h1": "Facilities Management for Property Managers & Surveyors",
     "eyebrow": "Managing Agent Scope",
     "heroIntro": "Transparent, multi-disciplinary facilities management built specifically for commercial managing agents, surveyors, and property management companies. Digital compliance, SLA tracking, and service charge efficiency.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for property manager fm services",
     "primaryIntent": "property manager fm services services",
     "secondaryIntents": [
@@ -20592,7 +20592,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Empowering Managing Agents with Total Compliance Visibility",
-        "body": "Managing agents face constant pressure to protect asset value, reduce service charges, and satisfy tenant demands. EntireFM acts as your reliable delivery partner, taking direct responsibility for statutory compliance across your entire commercial portfolio."
+        "body": "Managing agents face constant pressure to protect asset value, reduce service charges, and satisfy tenant demands. TAFM acts as your reliable delivery partner, taking direct responsibility for statutory compliance across your entire commercial portfolio."
       }
     ],
     "capabilities": [
@@ -20654,13 +20654,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/public-sector-facilities-management": {
     "path": "/public-sector-facilities-management",
-    "title": "Public Sector Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Public Sector Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial public sector facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Public Sector Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source public sector facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source public sector facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
     "historicIntent": "Historic commercial search intent for public sector facilities management",
     "primaryIntent": "public sector facilities management services",
     "secondaryIntents": [
@@ -20687,7 +20687,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Public Sector Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -20715,7 +20715,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver public sector facilities management contracts?",
+        "question": "How does TAFM deliver public sector facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -20749,13 +20749,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/reactive-cleaning-services": {
     "path": "/reactive-cleaning-services",
-    "title": "Reactive Cleaning Services | Facilities Management & Engineering | Entire FM",
+    "title": "Reactive Cleaning Services | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial reactive cleaning services across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Reactive Cleaning Services — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source reactive cleaning services for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source reactive cleaning services for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for reactive cleaning services",
     "primaryIntent": "reactive cleaning services services",
     "secondaryIntents": [
@@ -20782,7 +20782,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Reactive Cleaning Services",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -20810,7 +20810,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver reactive cleaning services contracts?",
+        "question": "How does TAFM deliver reactive cleaning services contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -20844,13 +20844,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/reactive-maintenance-london": {
     "path": "/reactive-maintenance-london",
-    "title": "Reactive Maintenance London | 24/7 Emergency Commercial Repairs | EntireFM",
+    "title": "Reactive Maintenance London | 24/7 Emergency Commercial Repairs | TAFM",
     "metaDescription": "Contracted 24/7 reactive maintenance and emergency repairs across Greater London. Rapid dispatch mobile engineers for electrical, HVAC, and plumbing failures.",
     "h1": "24/7 Reactive Maintenance in London",
     "eyebrow": "24/7 Emergency Operations",
-    "heroIntro": "EntireFM provides contracted 24/7 reactive maintenance and emergency engineering response for commercial property owners and managing agents across London.",
+    "heroIntro": "TAFM provides contracted 24/7 reactive maintenance and emergency engineering response for commercial property owners and managing agents across London.",
     "heroDescription": "When critical building services fail, our central operations desk coordinates immediate engineer dispatch across Greater London and the M25 corridor, managing emergencies with defined SLAs, live tracking, and digital job completion proof.",
-    "heroImage": "/images/editorial/entirefm-site-arrival-2000w.webp",
+    "heroImage": "/images/tafm/tafm-fleet-van.jpg",
     "historicIntent": "Commercial search intent for reactive maintenance in London",
     "primaryIntent": "reactive maintenance london",
     "secondaryIntents": [
@@ -20879,10 +20879,10 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Structured Emergency Response & Incident Prioritisation",
-        "body": "Not all breakdowns are equal. EntireFM categorises reactive jobs by severity (Emergency, Urgent, Routine), ensuring immediate dispatch for power failures, major water leaks, or safety hazards while keeping operational costs controlled."
+        "body": "Not all breakdowns are equal. TAFM categorises reactive jobs by severity (Emergency, Urgent, Routine), ensuring immediate dispatch for power failures, major water leaks, or safety hazards while keeping operational costs controlled."
       },
       {
-        "heading": "End-to-End Visibility via EntireCAFM Helpdesk",
+        "heading": "End-to-End Visibility via TAFM CAFM Helpdesk",
         "body": "Tenants and property managers can log issues online or via our 24/7 emergency telephone hotline. Every job tracks arrival timestamp, parts used, photographic evidence, and engineer sign-off in real time."
       }
     ],
@@ -20954,13 +20954,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/residential-cleaning": {
     "path": "/residential-cleaning",
-    "title": "Residential Block Cleaning | Communal Area Contract Cleaning | Entire FM",
+    "title": "Residential Block Cleaning | Communal Area Contract Cleaning | TAFM",
     "metaDescription": "Facilities management for residential apartment blocks, Build-to-Rent (BTR) communities, and gated estates across the UK. Communal M&E, fire doors, and cleaning.",
     "h1": "Residential Block Communal Area Contract Cleaning",
     "eyebrow": "Residential Sector Scope",
     "heroIntro": "Proactive facilities management and building maintenance for apartment developments, Build-to-Rent (BTR) portfolios, and private residential estates. Managing communal plant, life safety, and resident satisfaction.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
     "historicIntent": "Historic commercial search intent for residential cleaning",
     "primaryIntent": "residential cleaning services",
     "secondaryIntents": [
@@ -20987,7 +20987,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Protecting Resident Wellbeing and Estate Standards",
-        "body": "Residential estates require respectful, proactive care to maintain leaseholder satisfaction and building safety. EntireFM manages communal mechanical services, fire safety, and daily cleaning across modern residential portfolios."
+        "body": "Residential estates require respectful, proactive care to maintain leaseholder satisfaction and building safety. TAFM manages communal mechanical services, fire safety, and daily cleaning across modern residential portfolios."
       }
     ],
     "capabilities": [
@@ -21049,13 +21049,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/residential-facilities-management": {
     "path": "/residential-facilities-management",
-    "title": "Residential Block Facilities Management | BTR & Estate FM | Entire FM",
+    "title": "Residential Block Facilities Management | BTR & Estate FM | TAFM",
     "metaDescription": "Facilities management for residential apartment blocks, Build-to-Rent (BTR) communities, and gated estates across the UK. Communal M&E, fire doors, and cleaning.",
     "h1": "Residential Block & BTR Estate Facilities Management",
     "eyebrow": "Residential Sector Scope",
     "heroIntro": "Proactive facilities management and building maintenance for apartment developments, Build-to-Rent (BTR) portfolios, and private residential estates. Managing communal plant, life safety, and resident satisfaction.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-washroom-hygiene.jpg",
     "historicIntent": "Historic commercial search intent for residential facilities management",
     "primaryIntent": "residential facilities management services",
     "secondaryIntents": [
@@ -21082,7 +21082,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Protecting Resident Wellbeing and Estate Standards",
-        "body": "Residential estates require respectful, proactive care to maintain leaseholder satisfaction and building safety. EntireFM manages communal mechanical services, fire safety, and daily cleaning across modern residential portfolios."
+        "body": "Residential estates require respectful, proactive care to maintain leaseholder satisfaction and building safety. TAFM manages communal mechanical services, fire safety, and daily cleaning across modern residential portfolios."
       }
     ],
     "capabilities": [
@@ -21144,13 +21144,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/residential-fm-lincoln": {
     "path": "/residential-fm-lincoln",
-    "title": "Residential FM Lincoln | Apartment & Block Maintenance | Entire FM",
+    "title": "Residential FM Lincoln | Apartment & Block Maintenance | TAFM",
     "metaDescription": "Facilities management for residential apartment blocks, Build-to-Rent (BTR) communities, and gated estates across the UK. Communal M&E, fire doors, and cleaning.",
     "h1": "Residential Block Facilities Management in Lincoln",
     "eyebrow": "Residential Sector Scope",
     "heroIntro": "Proactive facilities management and building maintenance for apartment developments, Build-to-Rent (BTR) portfolios, and private residential estates. Managing communal plant, life safety, and resident satisfaction.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for residential fm lincoln",
     "primaryIntent": "residential fm lincoln services",
     "secondaryIntents": [
@@ -21177,7 +21177,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Protecting Resident Wellbeing and Estate Standards",
-        "body": "Residential estates require respectful, proactive care to maintain leaseholder satisfaction and building safety. EntireFM manages communal mechanical services, fire safety, and daily cleaning across modern residential portfolios."
+        "body": "Residential estates require respectful, proactive care to maintain leaseholder satisfaction and building safety. TAFM manages communal mechanical services, fire safety, and daily cleaning across modern residential portfolios."
       }
     ],
     "capabilities": [
@@ -21239,13 +21239,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/resources": {
     "path": "/resources",
-    "title": "Resources | Facilities Management & Engineering | Entire FM",
+    "title": "Resources | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial resources across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Resources — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source resources for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source resources for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for resources",
     "primaryIntent": "resources services",
     "secondaryIntents": [
@@ -21272,7 +21272,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Resources",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -21300,7 +21300,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver resources contracts?",
+        "question": "How does TAFM deliver resources contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -21334,13 +21334,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/restaurant-facilities-management": {
     "path": "/restaurant-facilities-management",
-    "title": "Restaurant Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Restaurant Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial restaurant facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Restaurant Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source restaurant facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source restaurant facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for restaurant facilities management",
     "primaryIntent": "restaurant facilities management services",
     "secondaryIntents": [
@@ -21367,7 +21367,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Restaurant Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -21395,7 +21395,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver restaurant facilities management contracts?",
+        "question": "How does TAFM deliver restaurant facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -21429,13 +21429,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/retail-cleaning": {
     "path": "/retail-cleaning",
-    "title": "Retail Cleaning Services | High-Footfall Store Cleaning | Entire FM",
+    "title": "Retail Cleaning Services | High-Footfall Store Cleaning | TAFM",
     "metaDescription": "Specialist retail facilities management for shopping centres, high-street chains, and retail parks. Out-of-hours maintenance, customer hygiene, and HVAC care.",
     "h1": "Retail Store & Commercial Shopping Concourse Cleaning",
     "eyebrow": "Sector Specialist Scope",
     "heroIntro": "Specialist facilities management engineered for retail environments. Delivering out-of-hours maintenance, HVAC temperature stability, customer washroom hygiene, and reactive emergency support across UK retail estates.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-plant-engineering.jpg",
     "historicIntent": "Historic commercial search intent for retail cleaning",
     "primaryIntent": "retail cleaning services",
     "secondaryIntents": [
@@ -21462,7 +21462,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Protecting Footfall, Brand Presentation & Trading Continuity",
-        "body": "Retail environments demand high uptime and immaculate visual standards. A failure in climate control or washroom plumbing directly harms customer dwell time and sales. EntireFM provides multi-site retail maintenance with dedicated account managers and rapid reactive support."
+        "body": "Retail environments demand high uptime and immaculate visual standards. A failure in climate control or washroom plumbing directly harms customer dwell time and sales. TAFM provides multi-site retail maintenance with dedicated account managers and rapid reactive support."
       }
     ],
     "capabilities": [
@@ -21524,13 +21524,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/retail-facilities-management": {
     "path": "/retail-facilities-management",
-    "title": "Retail Facilities Management | High-Footfall FM Services | Entire FM",
+    "title": "Retail Facilities Management | High-Footfall FM Services | TAFM",
     "metaDescription": "Specialist retail facilities management for shopping centres, high-street chains, and retail parks. Out-of-hours maintenance, customer hygiene, and HVAC care.",
     "h1": "Retail Facilities Management & Store Building Services",
     "eyebrow": "Sector Specialist Scope",
     "heroIntro": "Specialist facilities management engineered for retail environments. Delivering out-of-hours maintenance, HVAC temperature stability, customer washroom hygiene, and reactive emergency support across UK retail estates.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
     "historicIntent": "Historic commercial search intent for retail facilities management",
     "primaryIntent": "retail facilities management services",
     "secondaryIntents": [
@@ -21557,7 +21557,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Protecting Footfall, Brand Presentation & Trading Continuity",
-        "body": "Retail environments demand high uptime and immaculate visual standards. A failure in climate control or washroom plumbing directly harms customer dwell time and sales. EntireFM provides multi-site retail maintenance with dedicated account managers and rapid reactive support."
+        "body": "Retail environments demand high uptime and immaculate visual standards. A failure in climate control or washroom plumbing directly harms customer dwell time and sales. TAFM provides multi-site retail maintenance with dedicated account managers and rapid reactive support."
       }
     ],
     "capabilities": [
@@ -21619,13 +21619,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/retail-fm-lincoln": {
     "path": "/retail-fm-lincoln",
-    "title": "Retail FM Lincoln | Store & Shopping Park Maintenance | Entire FM",
+    "title": "Retail FM Lincoln | Store & Shopping Park Maintenance | TAFM",
     "metaDescription": "Specialist retail facilities management for shopping centres, high-street chains, and retail parks. Out-of-hours maintenance, customer hygiene, and HVAC care.",
     "h1": "Retail Facilities Management in Lincoln & Surrounding Retail Parks",
     "eyebrow": "Sector Specialist Scope",
     "heroIntro": "Specialist facilities management engineered for retail environments. Delivering out-of-hours maintenance, HVAC temperature stability, customer washroom hygiene, and reactive emergency support across UK retail estates.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
     "historicIntent": "Historic commercial search intent for retail fm lincoln",
     "primaryIntent": "retail fm lincoln services",
     "secondaryIntents": [
@@ -21652,7 +21652,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Protecting Footfall, Brand Presentation & Trading Continuity",
-        "body": "Retail environments demand high uptime and immaculate visual standards. A failure in climate control or washroom plumbing directly harms customer dwell time and sales. EntireFM provides multi-site retail maintenance with dedicated account managers and rapid reactive support."
+        "body": "Retail environments demand high uptime and immaculate visual standards. A failure in climate control or washroom plumbing directly harms customer dwell time and sales. TAFM provides multi-site retail maintenance with dedicated account managers and rapid reactive support."
       }
     ],
     "capabilities": [
@@ -21714,13 +21714,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/rotherham-facilities-management": {
     "path": "/rotherham-facilities-management",
-    "title": "Rotherham Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Rotherham Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial rotherham facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Rotherham Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source rotherham facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source rotherham facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-hero-building.jpg",
     "historicIntent": "Historic commercial search intent for rotherham facilities management",
     "primaryIntent": "rotherham facilities management services",
     "secondaryIntents": [
@@ -21747,7 +21747,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Rotherham Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -21775,7 +21775,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver rotherham facilities management contracts?",
+        "question": "How does TAFM deliver rotherham facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -21809,13 +21809,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/safety-critical-emergency-systems": {
     "path": "/safety-critical-emergency-systems",
-    "title": "Safety-Critical Emergency Systems | Compliance Engineering | Entire FM",
+    "title": "Safety-Critical Emergency Systems | Compliance Engineering | TAFM",
     "metaDescription": "Statutory maintenance for commercial fire alarm systems, emergency lighting, smoke vents, and safety-critical infrastructure across UK properties.",
     "h1": "Safety-Critical & Emergency Compliance Engineering",
     "eyebrow": "Life Safety & Compliance",
     "heroIntro": "Complete statutory maintenance and periodic testing for commercial fire alarms, emergency lighting, automated smoke vents, and life-safety building infrastructure.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
     "historicIntent": "Historic commercial search intent for safety critical emergency systems",
     "primaryIntent": "safety critical emergency systems services",
     "secondaryIntents": [
@@ -21842,7 +21842,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Uncompromising Life Safety Compliance",
-        "body": "Building safety legislation places strict legal duties on dutyholders to maintain fire and life safety systems in working order. EntireFM coordinates all required testing regimes, records digital logbooks, and provides immediate rectification for detected faults."
+        "body": "Building safety legislation places strict legal duties on dutyholders to maintain fire and life safety systems in working order. TAFM coordinates all required testing regimes, records digital logbooks, and provides immediate rectification for detected faults."
       }
     ],
     "capabilities": [
@@ -21904,13 +21904,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/sectors": {
     "path": "/sectors",
-    "title": "Sectors | Facilities Management & Engineering | Entire FM",
+    "title": "Sectors | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial sectors across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Sectors — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source sectors for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source sectors for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     "historicIntent": "Historic commercial search intent for sectors",
     "primaryIntent": "sectors services",
     "secondaryIntents": [
@@ -21937,7 +21937,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Sectors",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -21965,7 +21965,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver sectors contracts?",
+        "question": "How does TAFM deliver sectors contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -21999,13 +21999,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/security-services": {
     "path": "/security-services",
-    "title": "Security Services | Facilities Management & Engineering | Entire FM",
+    "title": "Security Services | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial security services across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Security Services — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source security services for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source security services for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
     "historicIntent": "Historic commercial search intent for security services",
     "primaryIntent": "security services services",
     "secondaryIntents": [
@@ -22032,7 +22032,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Security Services",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -22060,7 +22060,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver security services contracts?",
+        "question": "How does TAFM deliver security services contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -22094,13 +22094,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/service-station-fm": {
     "path": "/service-station-fm",
-    "title": "Service Station Fm | Facilities Management & Engineering | Entire FM",
+    "title": "Service Station Fm | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial service station fm across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Service Station Fm — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source service station fm for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source service station fm for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-plant-engineering.jpg",
     "historicIntent": "Historic commercial search intent for service station fm",
     "primaryIntent": "service station fm services",
     "secondaryIntents": [
@@ -22127,7 +22127,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Service Station Fm",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -22155,7 +22155,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver service station fm contracts?",
+        "question": "How does TAFM deliver service station fm contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -22189,13 +22189,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/services": {
     "path": "/services",
-    "title": "Services | Facilities Management & Engineering | Entire FM",
+    "title": "Services | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial services across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Services — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source services for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source services for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-fleet-van.jpg",
     "historicIntent": "Historic commercial search intent for services",
     "primaryIntent": "services services",
     "secondaryIntents": [
@@ -22222,7 +22222,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Services",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -22250,7 +22250,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver services contracts?",
+        "question": "How does TAFM deliver services contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -22284,13 +22284,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/sheffield-facilities-management": {
     "path": "/sheffield-facilities-management",
-    "title": "Sheffield Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Sheffield Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial sheffield facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Sheffield Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source sheffield facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source sheffield facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-facade-detail.jpg",
     "historicIntent": "Historic commercial search intent for sheffield facilities management",
     "primaryIntent": "sheffield facilities management services",
     "secondaryIntents": [
@@ -22317,7 +22317,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Sheffield Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -22345,7 +22345,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver sheffield facilities management contracts?",
+        "question": "How does TAFM deliver sheffield facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -22379,13 +22379,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/soft-facilities-management-london": {
     "path": "/soft-facilities-management-london",
-    "title": "Soft Facilities Management London | Workplace & Cleaning Services | EntireFM",
+    "title": "Soft Facilities Management London | Workplace & Cleaning Services | TAFM",
     "metaDescription": "Professional Soft FM services across London commercial property: commercial cleaning, grounds care, security, washroom management, and workplace support.",
     "h1": "Soft Facilities Management in London",
     "eyebrow": "Workplace & Environmental Care",
-    "heroIntro": "EntireFM delivers high-standard Soft Facilities Management tailored to commercial offices, business centres, retail destinations, and multi-tenant estates across London.",
+    "heroIntro": "TAFM delivers high-standard Soft Facilities Management tailored to commercial offices, business centres, retail destinations, and multi-tenant estates across London.",
     "heroDescription": "From daily office cleaning and specialist floor scrubbing to external grounds maintenance, washroom hygiene, and front-of-house support, we maintain pristine working environments backed by digital KPI auditing.",
-    "heroImage": "/images/editorial/entirefm-reception-2000w.webp",
+    "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     "historicIntent": "Commercial search intent for soft facilities management in London",
     "primaryIntent": "soft facilities management london",
     "secondaryIntents": [
@@ -22414,7 +22414,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Tailored Workplace Presentation & Hygiene Standards",
-        "body": "Workplace quality directly impacts tenant satisfaction and brand reputation. EntireFM delivers dependable Soft FM services managed by local supervisors using modern equipment and sustainable COSHH-compliant materials."
+        "body": "Workplace quality directly impacts tenant satisfaction and brand reputation. TAFM delivers dependable Soft FM services managed by local supervisors using modern equipment and sustainable COSHH-compliant materials."
       },
       {
         "heading": "Integrated Soft Services Under One Management Model",
@@ -22439,19 +22439,19 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
       },
       {
         "name": "Quality KPI Scoring & CAFM Logs",
-        "description": "Digital supervisor audits with real-time scoring visible in EntireCAFM.",
+        "description": "Digital supervisor audits with real-time scoring visible in TAFM CAFM.",
         "tag": "Quality Control"
       }
     ],
     "assetTypes": [],
     "faqs": [
       {
-        "question": "What soft FM services does EntireFM provide in London?",
+        "question": "What soft FM services does TAFM provide in London?",
         "answer": "We deliver commercial office cleaning, contract cleaning, specialist floor scrubbing, window cleaning, washroom hygiene services, grounds maintenance, and waste management."
       },
       {
         "question": "How do you ensure cleaning quality across multiple London locations?",
-        "answer": "Area supervisors conduct regular digital quality audits, scoring hygiene standards against agreed KPIs with reports uploaded directly to your EntireCAFM dashboard."
+        "answer": "Area supervisors conduct regular digital quality audits, scoring hygiene standards against agreed KPIs with reports uploaded directly to your TAFM CAFM dashboard."
       },
       {
         "question": "Can Soft FM be bundled with Hard FM engineering?",
@@ -22490,13 +22490,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/soft-services": {
     "path": "/soft-services",
-    "title": "Soft Services | Facilities Management & Engineering | Entire FM",
+    "title": "Soft Services | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial soft services across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Soft Services — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source soft services for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source soft services for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     "historicIntent": "Historic commercial search intent for soft services",
     "primaryIntent": "soft services services",
     "secondaryIntents": [
@@ -22523,7 +22523,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Soft Services",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -22551,7 +22551,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver soft services contracts?",
+        "question": "How does TAFM deliver soft services contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -22586,13 +22586,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/sport-centre-facilities-management": {
     "path": "/sport-centre-facilities-management",
-    "title": "Sports Centre & Leisure Facilities Management | Leisure FM | Entire FM",
+    "title": "Sports Centre & Leisure Facilities Management | Leisure FM | TAFM",
     "metaDescription": "Total facilities management for sports stadiums, concert arenas, and leisure complexes. High-capacity cleaning, crowd safety systems, turnstiles, and pitch lighting.",
     "h1": "Sports Centre & Leisure Facilities Management",
     "eyebrow": "Sports & Entertainment Scope",
     "heroIntro": "High-capacity facilities management and building engineering built for sports stadiums, concert arenas, and entertainment complexes. Managing rapid event turnarounds, turnstiles, and crowd safety infrastructure.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for sport centre facilities management",
     "primaryIntent": "sport centre facilities management services",
     "secondaryIntents": [
@@ -22619,7 +22619,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Built for High-Capacity Crowds and High-Stakes Events",
-        "body": "Large venues require meticulous pre-event safety testing and rapid post-event turnaround. EntireFM coordinates engineering and cleaning armies that ensure stadiums are compliant before doors open and immaculate after the crowds depart."
+        "body": "Large venues require meticulous pre-event safety testing and rapid post-event turnaround. TAFM coordinates engineering and cleaning armies that ensure stadiums are compliant before doors open and immaculate after the crowds depart."
       }
     ],
     "capabilities": [
@@ -22647,7 +22647,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "Can EntireFM handle multi-day festival and tournament turnarounds?",
+        "question": "Can TAFM handle multi-day festival and tournament turnarounds?",
         "answer": "Yes. We deploy rotating 24-hour cleaning and engineering crews to maintain venue standards across multi-day sporting events and concerts."
       }
     ],
@@ -22681,13 +22681,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/telford-facilities-management": {
     "path": "/telford-facilities-management",
-    "title": "Telford Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Telford Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial telford facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Telford Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source telford facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source telford facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for telford facilities management",
     "primaryIntent": "telford facilities management services",
     "secondaryIntents": [
@@ -22714,7 +22714,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Telford Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -22742,7 +22742,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver telford facilities management contracts?",
+        "question": "How does TAFM deliver telford facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -22776,13 +22776,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/terms-and-conditions": {
     "path": "/terms-and-conditions",
-    "title": "Terms And Conditions | Entire FM",
-    "metaDescription": "Official terms and conditions documentation and legal governance for EntireFM.",
+    "title": "Terms And Conditions | TAFM",
+    "metaDescription": "Official terms and conditions documentation and legal governance for TAFM.",
     "h1": "Terms And Conditions",
     "eyebrow": "Legal & Corporate Governance",
-    "heroIntro": "Official statutory and corporate policies governing EntireFM operations, data privacy, and service delivery standards.",
+    "heroIntro": "Official statutory and corporate policies governing TAFM operations, data privacy, and service delivery standards.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
     "historicIntent": "Historic commercial search intent for terms and conditions",
     "primaryIntent": "terms and conditions services",
     "secondaryIntents": [
@@ -22809,7 +22809,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Corporate Transparency & Governance",
-        "body": "EntireFM operates under rigorous legal compliance frameworks ensuring transparent customer service and high ethical standards."
+        "body": "TAFM operates under rigorous legal compliance frameworks ensuring transparent customer service and high ethical standards."
       }
     ],
     "capabilities": [
@@ -22827,8 +22827,8 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "Who is the Data Protection Officer for EntireFM?",
-        "answer": "Our Data Protection compliance team can be contacted directly at privacy@entirefm.com for any subject access or data inquiries."
+        "question": "Who is the Data Protection Officer for TAFM?",
+        "answer": "Our Data Protection compliance team can be contacted directly at privacy@tafm.co.uk for any subject access or data inquiries."
       }
     ],
     "breadcrumbs": [
@@ -22861,13 +22861,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/tier-one-facilities-management": {
     "path": "/tier-one-facilities-management",
-    "title": "Tier One Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Tier One Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial tier one facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Tier One Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source tier one facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source tier one facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
     "historicIntent": "Historic commercial search intent for tier one facilities management",
     "primaryIntent": "tier one facilities management services",
     "secondaryIntents": [
@@ -22894,7 +22894,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Tier One Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -22922,7 +22922,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver tier one facilities management contracts?",
+        "question": "How does TAFM deliver tier one facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -22956,13 +22956,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/tierone-facilities-managment": {
     "path": "/tierone-facilities-managment",
-    "title": "Tierone Facilities Managment | Facilities Management & Engineering | Entire FM",
+    "title": "Tierone Facilities Managment | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial tierone facilities managment across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Tierone Facilities Managment — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source tierone facilities managment for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source tierone facilities managment for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Historic commercial search intent for tierone facilities managment",
     "primaryIntent": "tierone facilities managment services",
     "secondaryIntents": [
@@ -22989,7 +22989,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Tierone Facilities Managment",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -23017,7 +23017,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver tierone facilities managment contracts?",
+        "question": "How does TAFM deliver tierone facilities managment contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -23051,13 +23051,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/transport-facilities-management": {
     "path": "/transport-facilities-management",
-    "title": "Transport Facilities Management | Transit Hubs & Rail Terminals | Entire FM",
+    "title": "Transport Facilities Management | Transit Hubs & Rail Terminals | TAFM",
     "metaDescription": "Total facilities management for sports stadiums, concert arenas, and leisure complexes. High-capacity cleaning, crowd safety systems, turnstiles, and pitch lighting.",
     "h1": "Transport Network & Interchange Facilities Management",
     "eyebrow": "Sports & Entertainment Scope",
     "heroIntro": "High-capacity facilities management and building engineering built for sports stadiums, concert arenas, and entertainment complexes. Managing rapid event turnarounds, turnstiles, and crowd safety infrastructure.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for transport facilities management",
     "primaryIntent": "transport facilities management services",
     "secondaryIntents": [
@@ -23084,7 +23084,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Built for High-Capacity Crowds and High-Stakes Events",
-        "body": "Large venues require meticulous pre-event safety testing and rapid post-event turnaround. EntireFM coordinates engineering and cleaning armies that ensure stadiums are compliant before doors open and immaculate after the crowds depart."
+        "body": "Large venues require meticulous pre-event safety testing and rapid post-event turnaround. TAFM coordinates engineering and cleaning armies that ensure stadiums are compliant before doors open and immaculate after the crowds depart."
       }
     ],
     "capabilities": [
@@ -23112,7 +23112,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "Can EntireFM handle multi-day festival and tournament turnarounds?",
+        "question": "Can TAFM handle multi-day festival and tournament turnarounds?",
         "answer": "Yes. We deploy rotating 24-hour cleaning and engineering crews to maintain venue standards across multi-day sporting events and concerts."
       }
     ],
@@ -23146,13 +23146,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/vending-supplier": {
     "path": "/vending-supplier",
-    "title": "Vending Supplier | Facilities Management & Engineering | Entire FM",
+    "title": "Vending Supplier | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial vending supplier across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Vending Supplier — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source vending supplier for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source vending supplier for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-facade-detail.jpg",
     "historicIntent": "Historic commercial search intent for vending supplier",
     "primaryIntent": "vending supplier services",
     "secondaryIntents": [
@@ -23179,7 +23179,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Vending Supplier",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -23207,7 +23207,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver vending supplier contracts?",
+        "question": "How does TAFM deliver vending supplier contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -23241,13 +23241,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/warehouse-facilities-management": {
     "path": "/warehouse-facilities-management",
-    "title": "Warehouse Facilities Management | Industrial Storage Care | Entire FM",
+    "title": "Warehouse Facilities Management | Industrial Storage Care | TAFM",
     "metaDescription": "Total facilities management for distribution centres, warehouses, and logistics hubs. Dock levellers, high-bay lighting, slab maintenance, and roller shutters.",
     "h1": "Warehouse Facilities Management & Storage Depot Maintenance",
     "eyebrow": "Distribution & Logistics Scope",
     "heroIntro": "Specialist facilities management built for 24/7 distribution centres, parcel hubs, and high-bay warehouses. Keeping loading bays operational, yards secure, and warehouse lighting bright.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
     "historicIntent": "Historic commercial search intent for warehouse facilities management",
     "primaryIntent": "warehouse facilities management services",
     "secondaryIntents": [
@@ -23274,7 +23274,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Supporting 24/7 Logistics Throughput and Supply Chain Continuity",
-        "body": "Modern distribution networks operate around the clock. When a dock leveller fails or a shutter jams, lorries queue and delivery windows are missed. EntireFM delivers dependable planned maintenance and fast reactive repairs to keep logistics hubs operating."
+        "body": "Modern distribution networks operate around the clock. When a dock leveller fails or a shutter jams, lorries queue and delivery windows are missed. TAFM delivers dependable planned maintenance and fast reactive repairs to keep logistics hubs operating."
       }
     ],
     "capabilities": [
@@ -23336,13 +23336,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/washroom-management": {
     "path": "/washroom-management",
-    "title": "Washroom Management | Facilities Management & Engineering | Entire FM",
+    "title": "Washroom Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial washroom management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Washroom Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source washroom management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source washroom management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
     "historicIntent": "Historic commercial search intent for washroom management",
     "primaryIntent": "washroom management services",
     "secondaryIntents": [
@@ -23369,7 +23369,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Washroom Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -23397,7 +23397,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver washroom management contracts?",
+        "question": "How does TAFM deliver washroom management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -23431,13 +23431,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/what-is-facilities-management": {
     "path": "/what-is-facilities-management",
-    "title": "What Is Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "What Is Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial what is facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "What Is Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source what is facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source what is facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for what is facilities management",
     "primaryIntent": "what is facilities management services",
     "secondaryIntents": [
@@ -23464,7 +23464,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in What Is Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -23492,7 +23492,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver what is facilities management contracts?",
+        "question": "How does TAFM deliver what is facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -23526,13 +23526,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/wigan-facilities-management": {
     "path": "/wigan-facilities-management",
-    "title": "Wigan Facilities Management | Facilities Management & Engineering | Entire FM",
+    "title": "Wigan Facilities Management | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial wigan facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Wigan Facilities Management — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source wigan facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source wigan facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-security-access-control.jpg",
     "historicIntent": "Historic commercial search intent for wigan facilities management",
     "primaryIntent": "wigan facilities management services",
     "secondaryIntents": [
@@ -23559,7 +23559,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Wigan Facilities Management",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -23587,7 +23587,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver wigan facilities management contracts?",
+        "question": "How does TAFM deliver wigan facilities management contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -23621,13 +23621,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/window-cleaning": {
     "path": "/window-cleaning",
-    "title": "Window Cleaning | Facilities Management & Engineering | Entire FM",
+    "title": "Window Cleaning | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial window cleaning across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Window Cleaning — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source window cleaning for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source window cleaning for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-facade-detail.jpg",
     "historicIntent": "Historic commercial search intent for window cleaning",
     "primaryIntent": "window cleaning services",
     "secondaryIntents": [
@@ -23654,7 +23654,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Window Cleaning",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -23682,7 +23682,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver window cleaning contracts?",
+        "question": "How does TAFM deliver window cleaning contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],
@@ -23716,13 +23716,13 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
   },
   "/working-at-heights": {
     "path": "/working-at-heights",
-    "title": "Working At Heights | Facilities Management & Engineering | Entire FM",
+    "title": "Working At Heights | Facilities Management & Engineering | TAFM",
     "metaDescription": "Specialist commercial working at heights across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
     "h1": "Working At Heights — Facilities Management & Engineering",
     "eyebrow": "Commercial Estate Operations",
-    "heroIntro": "Entire Facilities Management provides single-source working at heights for commercial property owners, managing agents, and industrial estates nationwide.",
+    "heroIntro": "Total Assured Facilities Management provides single-source working at heights for commercial property owners, managing agents, and industrial estates nationwide.",
     "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-    "heroImage": "/branding/EntireFM Branding 001.png",
+    "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
     "historicIntent": "Historic commercial search intent for working at heights",
     "primaryIntent": "working at heights services",
     "secondaryIntents": [
@@ -23749,7 +23749,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "sections": [
       {
         "heading": "Delivering Excellence in Working At Heights",
-        "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+        "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
       }
     ],
     "capabilities": [
@@ -23777,7 +23777,7 @@ export const CONTENT_DATABASE: Record<string, ContentRecord> = {
     "assetTypes": [],
     "faqs": [
       {
-        "question": "How does EntireFM deliver working at heights contracts?",
+        "question": "How does TAFM deliver working at heights contracts?",
         "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
       }
     ],

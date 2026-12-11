@@ -3,16 +3,16 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 export const LOBBY_CONTENT: Record<string, ContentRecord> = {
   '/lobby': {
     path: '/lobby',
-    title: 'The Lobby | FM Intelligence, Compliance & Engineering | EntireFM',
+    title: 'The Lobby | FM Intelligence, Compliance & Engineering | TAFM',
     metaDescription:
       'The daily briefing room for UK facilities management professionals: regulatory updates, engineering notes, compliance watch, practical tools, Q&A, and industry intelligence.',
     h1: 'THE LOBBY: The Daily Briefing Room for Facilities Professionals',
     eyebrow: 'FM Intelligence & Editorial Authority',
     heroIntro:
-      'Know what has changed. Understand what matters. Access practical tools. The Lobby is EntireFM’s editorial, regulatory intelligence, and professional knowledge destination for UK estate custodians.',
+      'Know what has changed. Understand what matters. Access practical tools. The Lobby is TAFM’s editorial, regulatory intelligence, and professional knowledge destination for UK estate custodians.',
     heroDescription:
       'Engineered for facilities managers, property directors, building services engineers, and duty holders who require prioritised signal, statutory clarity, and operational utility.',
-    heroImage: '/images/editorial/entirefm-client-review-2000w.webp',
+    heroImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
     historicIntent: 'Facilities management industry intelligence, compliance updates, and practical engineering resources',
     primaryIntent: 'the lobby facilities management',
     secondaryIntents: [
@@ -66,7 +66,7 @@ export const LOBBY_CONTENT: Record<string, ContentRecord> = {
       '/tools/compliance-checker',
     ],
     conversionGoal:
-      'Establish EntireFM as the undisputed digital authority and daily destination for UK facilities management professionals.',
+      'Establish TAFM as the undisputed digital authority and daily destination for UK facilities management professionals.',
     verificationRequirements: [
       'Zero unverified statutory claims',
       'Direct functional links to existing tools and resources',

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CAREERS SYSTEM INTEGRATION TEST
+ * TAFM CAREERS SYSTEM INTEGRATION TEST
  * ========================================
  * Validates the public and admin careers domain logic:
  *  - Vacancy retrieval & filtering
@@ -28,7 +28,7 @@ import {
 
 async function runTests() {
   console.log('══════════════════════════════════════════════════════');
-  console.log('  ENTIREFM CAREERS & RECRUITMENT SYSTEM TEST SUITE    ');
+  console.log('  TAFM CAREERS & RECRUITMENT SYSTEM TEST SUITE    ');
   console.log('══════════════════════════════════════════════════════\n');
 
   let passed = 0;

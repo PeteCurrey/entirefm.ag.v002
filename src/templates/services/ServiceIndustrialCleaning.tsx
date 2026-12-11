@@ -54,8 +54,8 @@ export function ServiceIndustrialCleaning({ route, content }: TemplateProps) {
       name: 'Factory Floor Degreasing & Machine Scrubbing',
       description: 'Heavy-duty ride-on scrubbing, chemical oil/grease emulsification, epoxy floor restoration, and walkway line demarcation for active assembly lines.',
       tag: 'Heavy Floors',
-      imageSrc: '/images/editorial/entirefm-site-arrival-2000w.webp',
-      imageAlt: 'EntireFM industrial team and vehicle at a commercial manufacturing plant',
+      imageSrc: '/images/tafm/tafm-fleet-van.jpg',
+      imageAlt: 'TAFM industrial team and vehicle at a commercial manufacturing plant',
       keyPoints: [
         'Epoxy resin-safe alkaline and solvent degreasing',
         'Forklift tire mark and hydraulic fluid removal',
@@ -69,8 +69,8 @@ export function ServiceIndustrialCleaning({ route, content }: TemplateProps) {
       name: 'High-Level Girders, Trusses & Crane Tracks',
       description: 'Specialist dust and combustible lint extraction from overhead steelwork, roof trusses, crane rails, busbars, and high-bay lighting without disrupting production.',
       tag: 'High-Level Access',
-      imageSrc: '/images/editorial/entirefm-rooftop-plant-night-2000w.webp',
-      imageAlt: 'EntireFM team working at height in industrial environment',
+      imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
+      imageAlt: 'TAFM team working at height in industrial environment',
       keyPoints: [
         'IPAF 3a/3b scissor and articulated boom operators',
         'ATEX-certified explosion-proof vacuum systems',
@@ -82,8 +82,8 @@ export function ServiceIndustrialCleaning({ route, content }: TemplateProps) {
       name: 'Factory Shutdown Maintenance Windows',
       description: 'Concentrated 24/7 industrial cleaning overhauls scheduled during summer/Christmas plant closures, bank holidays, and retooling shutdowns.',
       tag: 'Shutdown Care',
-      imageSrc: '/images/editorial/entirefm-engineers-office-testing-2000w.webp',
-      imageAlt: 'EntireFM team carrying out concentrated plant maintenance',
+      imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+      imageAlt: 'TAFM team carrying out concentrated plant maintenance',
       keyPoints: [
         'Complete machinery cell and robotic enclosure washdown',
         'Conveyor, chain, and roller residue stripping',
@@ -94,8 +94,8 @@ export function ServiceIndustrialCleaning({ route, content }: TemplateProps) {
       name: 'Industrial Extraction & LEV Duct Cleaning',
       description: 'Deep internal degreasing of manufacturing extraction systems, local exhaust ventilation (LEV) ductwork, spray booths, and cyclone hoppers.',
       tag: 'LEV & Air',
-      imageSrc: '/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp',
-      imageAlt: 'EntireFM technicians servicing extraction ductwork',
+      imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+      imageAlt: 'TAFM technicians servicing extraction ductwork',
       keyPoints: [
         'TR19 compliant internal ductwork degreasing',
         'Spray booth wall stripping and overspray removal',
@@ -106,8 +106,8 @@ export function ServiceIndustrialCleaning({ route, content }: TemplateProps) {
       name: 'External Cladding & Loading Bay Pressure Washing',
       description: 'Hot-water rotary surface washing of composite cladding panels, dock leveller pits, perimeter yards, and high-volume gutter clearance.',
       tag: 'Exterior Fabric',
-      imageSrc: '/images/editorial/entirefm-entirefm-premises-vans-2000w.webp',
-      imageAlt: 'EntireFM fleet equipped with hot-water pressure washers',
+      imageSrc: '/images/tafm/tafm-fleet-van.jpg',
+      imageAlt: 'TAFM fleet equipped with hot-water pressure washers',
       keyPoints: [
         'High-flow rotary surface pressure cleaners',
         'Loading dock shelter and bumper chemical wash',
@@ -119,8 +119,8 @@ export function ServiceIndustrialCleaning({ route, content }: TemplateProps) {
       name: 'Silo, Tank & Confined Space Decontamination',
       description: 'Certified entry teams equipped with gas detectors, breathing apparatus, and recovery harnesses for deep sanitisation of industrial storage vessels.',
       tag: 'Confined Space',
-      imageSrc: '/images/editorial/entirefm-headquarters-exterior-2000w.webp',
-      imageAlt: 'EntireFM specialist safety equipment and fleet',
+      imageSrc: '/images/tafm/tafm-hero-building.jpg',
+      imageAlt: 'TAFM specialist safety equipment and fleet',
       keyPoints: [
         'City & Guilds confined space trained operatives',
         'Continuous 4-gas atmosphere monitoring',
@@ -172,7 +172,7 @@ export function ServiceIndustrialCleaning({ route, content }: TemplateProps) {
     title: r.replace(/^\//, '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
     path: r,
     category: 'Specialist Cleaning Discipline',
-    description: `Explore EntireFM capabilities for ${r.replace(/^\//, '').replace(/-/g, ' ')}.`,
+    description: `Explore TAFM capabilities for ${r.replace(/^\//, '').replace(/-/g, ' ')}.`,
   }));
 
   const faqs = (content.faqs && content.faqs.length > 0)
@@ -203,8 +203,8 @@ export function ServiceIndustrialCleaning({ route, content }: TemplateProps) {
           title="Industrial Cleaning & Factory Decontamination"
           highlightedTitle="Services"
           intro="Heavy-duty facilities management and decontamination support tailored to manufacturing plants, factories, and industrial processing estates. Maximizing production uptime and maintaining rigorous health and safety compliance."
-          imageSrc="/images/editorial/entirefm-external-distribution-dusk-2000w.webp"
-          imageAlt="EntireFM industrial cleaning team at an industrial manufacturing plant"
+          imageSrc="/images/tafm/tafm-electrical-engineer-switchboard.jpg"
+          imageAlt="TAFM industrial cleaning team at an industrial manufacturing plant"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Request an Industrial Survey', href: '#enquiry' }}
           serviceFacts={[
@@ -223,7 +223,7 @@ export function ServiceIndustrialCleaning({ route, content }: TemplateProps) {
           heading="Engineered for Heavy Manufacturing and Continuous Production"
           subheading="Specialist decontamination, degreasing, and high-level cleaning that maintains audit standards without halting active production."
           paragraphs={[
-            'Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards.',
+            'Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards.',
             'Our industrial teams deploy heavy-duty ride-on scrubbing machinery, ATEX-rated explosion-proof extraction systems, and specialist access booms to clean high-level purlins, crane gantries, and deep production pits.',
           ]}
           bullets={[
@@ -232,8 +232,8 @@ export function ServiceIndustrialCleaning({ route, content }: TemplateProps) {
             'ATEX compliant extraction for combustible dust and heavy overspray',
             'Comprehensive COSHH dossiers and environmental waste disposal manifests',
           ]}
-          imageSrc="/images/editorial/entirefm-rooftop-plant-night-2000w.webp"
-          imageAlt="EntireFM industrial team working at height in commercial plant"
+          imageSrc="/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
+          imageAlt="TAFM industrial team working at height in commercial plant"
           imageCaption="High-Level Access Cleaning & Heavy Industrial Decontamination"
           sideBadge={{ figure: 'IPAF & COSHH', label: 'Safety Governance' }}
         />
@@ -282,7 +282,7 @@ export function ServiceIndustrialCleaning({ route, content }: TemplateProps) {
         <TechnologyCafmSection
           eyebrow="EVIDENCE & REPORTING"
           title="Digital RAMS, COSHH Dossiers & Sign-Off Proof"
-          subtitle="Instant access to method statements, before/after photography, and waste disposal certificates in EntireCAFM."
+          subtitle="Instant access to method statements, before/after photography, and waste disposal certificates in TAFM CAFM."
         />
 
         {/* 11. TRUST BAR */}

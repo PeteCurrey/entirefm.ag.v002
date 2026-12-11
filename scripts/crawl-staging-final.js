@@ -8,7 +8,7 @@
  * Verifies:
  * - HTTP 200 on all registered routes (including 8 encoded historic routes)
  * - Strict 'noindex' in meta robots on staging
- * - Canonical URL points to 'https://www.entirefm.com...'
+ * - Canonical URL points to 'https://www.tafm.co.uk...'
  * - Zero public '[PENDING' or '[VERIF' strings in rendered HTML
  * - Zero 'Lorem ipsum' or 'placeholder' strings in rendered HTML
  * - Generates /docs/qa/FINAL-RENDERED-METADATA-AUDIT.csv
@@ -34,7 +34,7 @@ function fetchPage(urlStr) {
           hostname: url.hostname,
           path: url.pathname + url.search,
           headers: {
-            'User-Agent': 'EntireFM-Phase09R3-Final-Audit/1.0',
+            'User-Agent': 'TAFM-Phase09R3-Final-Audit/1.0',
           },
           timeout: 15000,
         },
@@ -140,8 +140,8 @@ async function runCrawl() {
         if (isNoindex) countNoindex++;
         else countIndexable++;
 
-        // Canonical check (must point to https://www.entirefm.com...)
-        const isCanonicalCorrect = canonical.startsWith('https://www.entirefm.com');
+        // Canonical check (must point to https://www.tafm.co.uk...)
+        const isCanonicalCorrect = canonical.startsWith('https://www.tafm.co.uk');
         if (isCanonicalCorrect) countCorrectCanonical++;
         else countWrongCanonical++;
 
@@ -189,7 +189,7 @@ async function runCrawl() {
   }
 
   // Write CSV reports
-  const auditHeader = 'Path,HTTP Status,Title,H1,Canonical URL,Canonical Correct (www.entirefm.com),Meta Robots,Noindex Active,Placeholders Found,Provenance,Protected';
+  const auditHeader = 'Path,HTTP Status,Title,H1,Canonical URL,Canonical Correct (www.tafm.co.uk),Meta Robots,Noindex Active,Placeholders Found,Provenance,Protected';
   const auditContent = auditRows
     .map((r) => `${r.path},${r.statusCode},"${r.title}","${r.h1}",${r.canonical},${r.canonicalCorrect},${r.robotsMeta},${r.isNoindex},${r.hasPlaceholders},${r.provenance},${r.protected}`)
     .join('\n');

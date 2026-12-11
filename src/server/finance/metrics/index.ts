@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CANONICAL FINANCIAL METRICS REGISTRY (Phase 0H-R Semantic Patch)
+ * TAFM CANONICAL FINANCIAL METRICS REGISTRY (Phase 0H-R Semantic Patch)
  * =========================================================================
  * SINGLE SOURCE OF TRUTH for all financial metrics.
  *
@@ -961,7 +961,7 @@ export async function aiTool_getInvoiceVarianceSummary(params: {
   status_filter?: string;
 }) {
   const dateF = buildDateFilter('invoice_date', { from: params.from, to: params.to });
-  const statusF = params.status_filter ? `&matching_status=eq.${params.status_filter}` : '';
+  const statusF = params.status_filter ? `&matching_status=eq.${encodeURIComponent(params.status_filter)}` : '';
   const { data } = await dbQuery<Array<{
     id: string;
     matching_status: string;

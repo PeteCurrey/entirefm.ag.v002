@@ -92,7 +92,7 @@ const PILLARS: VettingPillar[] = [
       'Environment Agency Upper Tier Waste Carrier Licence (for trades handling waste)',
       '3-Year RIDDOR incident history & enforcement notice disclosure',
     ],
-    verificationMethod: 'H&S compliance desk review by qualified EntireFM NEBOSH safety officers.',
+    verificationMethod: 'H&S compliance desk review by qualified TAFM NEBOSH safety officers.',
     riskApplicability: 'ALL',
     renewalFrequency: 'Annual policy review + per-job RAMS submission',
   },
@@ -109,7 +109,7 @@ const PILLARS: VettingPillar[] = [
       'Emergency First Aid at Work (EFAW) & Work at Height certified training for relevant trades',
       'Enhanced DBS checks for sensitive healthcare, education, and banking environments',
     ],
-    verificationMethod: 'Digital card verification + random on-site audit checks by EntireFM supervisors.',
+    verificationMethod: 'Digital card verification + random on-site audit checks by TAFM supervisors.',
     riskApplicability: 'ALL',
     renewalFrequency: 'Annual skills matrix submission + individual card expiries',
   },
@@ -120,7 +120,7 @@ const PILLARS: VettingPillar[] = [
     icon: Lock,
     fullRationale: 'Suppliers access sensitive commercial premises, building blueprints, security codes, and client information. We enforce strict data governance and zero-tolerance commitments to ethical labour standards.',
     mandatoryEvidence: [
-      'Signed EntireFM Supplier Code of Conduct & Ethics Charter',
+      'Signed TAFM Supplier Code of Conduct & Ethics Charter',
       'Anti-Bribery & Corruption Policy declaration in accordance with Bribery Act 2010',
       'Modern Slavery Act 2015 statement and fair wage commitment',
       'UK GDPR / Data Protection compliance statement for building access data',
@@ -238,7 +238,7 @@ export function VettingPillarMatrix() {
               <div className="lg:col-span-5 space-y-4">
                 <div className="bg-white p-5 rounded-sm border border-slate-200 space-y-2">
                   <span className="text-[10.5px] font-normal uppercase tracking-wider text-slate-500 block">
-                    ENTIREFM VERIFICATION METHOD
+                    TAFM VERIFICATION METHOD
                   </span>
                   <p className="text-xs text-slate-700 font-light leading-relaxed">
                     {selected.verificationMethod}

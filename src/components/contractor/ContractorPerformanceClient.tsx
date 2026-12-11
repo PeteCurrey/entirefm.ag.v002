@@ -4,7 +4,7 @@
  * CLIENT COMPONENT: ContractorPerformanceClient
  * =============================================
  * Performance analytics view with strict separation between:
- *   1. EntireFM Network Performance
+ *   1. TAFM Network Performance
  *   2. My Business Performance (Independent operations)
  */
 
@@ -42,20 +42,20 @@ export function ContractorPerformanceClient({ metrics }: Props) {
               CONTRACTOR OPERATING ANALYTICS
             </span>
           </div>
-          <h1 className="text-2xl font-light text-[#111111] tracking-tight">Business &amp; Network Performance</h1>
-          <p className="text-xs text-[#6D6D68]">
+          <h1 className="text-2xl font-light text-[#0b132b] tracking-tight">Business &amp; Network Performance</h1>
+          <p className="text-xs text-[#566378]">
             Real-time operating benchmarks for {metrics.contractorName}.
           </p>
         </div>
 
         {/* Tab Toggle */}
-        <div className="flex rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-1 text-xs">
+        <div className="flex rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-1 text-xs">
           <button
             onClick={() => setActiveTab('my_business')}
             className={`flex items-center gap-1.5 px-4 py-2 rounded-lg font-medium transition-all ${
               activeTab === 'my_business'
                 ? 'bg-brand-electric text-white shadow-md shadow-brand-electric/20'
-                : 'text-[#6D6D68] hover:text-white'
+                : 'text-[#566378] hover:text-white'
             }`}
           >
             <Briefcase className="w-3.5 h-3.5" /> My Business Performance
@@ -65,10 +65,10 @@ export function ContractorPerformanceClient({ metrics }: Props) {
             className={`flex items-center gap-1.5 px-4 py-2 rounded-lg font-medium transition-all ${
               activeTab === 'network'
                 ? 'bg-brand-electric text-white shadow-md shadow-brand-electric/20'
-                : 'text-[#6D6D68] hover:text-white'
+                : 'text-[#566378] hover:text-white'
             }`}
           >
-            <Award className="w-3.5 h-3.5" /> EntireFM Network KPIs
+            <Award className="w-3.5 h-3.5" /> TAFM Network KPIs
           </button>
         </div>
       </div>
@@ -78,27 +78,27 @@ export function ContractorPerformanceClient({ metrics }: Props) {
         <div className="space-y-6">
           {/* Scorecard */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-            <div className="rounded-2xl border border-[#E8E8E5] bg-white shadow-sm p-4 space-y-1">
+            <div className="rounded-2xl border border-[#E4E7ED] bg-white shadow-sm p-4 space-y-1">
               <span className="text-[10px] uppercase font-bold text-[#9A9A95]">Independent Jobs</span>
-              <p className="text-2xl font-light text-[#111111]">{metrics.myBusiness.totalIndependentJobs}</p>
+              <p className="text-2xl font-light text-[#0b132b]">{metrics.myBusiness.totalIndependentJobs}</p>
               <span className="text-[10.5px] text-[#9A9A95] block">
                 {metrics.myBusiness.completedIndependentJobs} Completed &bull; {metrics.myBusiness.activeIndependentJobs} Active
               </span>
             </div>
 
-            <div className="rounded-2xl border border-[#E8E8E5] bg-white shadow-sm p-4 space-y-1">
+            <div className="rounded-2xl border border-[#E4E7ED] bg-white shadow-sm p-4 space-y-1">
               <span className="text-[10px] uppercase font-bold text-[#9A9A95]">Private Revenue</span>
               <p className="text-2xl font-light text-emerald-400">£{Math.round(metrics.myBusiness.totalRevenueGbp)}</p>
               <span className="text-[10.5px] text-emerald-400/60 block">Direct customer billing</span>
             </div>
 
-            <div className="rounded-2xl border border-[#E8E8E5] bg-white shadow-sm p-4 space-y-1">
+            <div className="rounded-2xl border border-[#E4E7ED] bg-white shadow-sm p-4 space-y-1">
               <span className="text-[10px] uppercase font-bold text-[#9A9A95]">Sign-Off Rate</span>
               <p className="text-2xl font-light text-brand-electric-bright">{metrics.myBusiness.customerSignOffRatePct}%</p>
               <span className="text-[10.5px] text-[#9A9A95] block">Customer satisfaction</span>
             </div>
 
-            <div className="rounded-2xl border border-[#E8E8E5] bg-white shadow-sm p-4 space-y-1">
+            <div className="rounded-2xl border border-[#E4E7ED] bg-white shadow-sm p-4 space-y-1">
               <span className="text-[10px] uppercase font-bold text-[#9A9A95]">Operative Utilisation</span>
               <p className="text-2xl font-light text-cyan-400">{metrics.myBusiness.engineerUtilisationPct}%</p>
               <span className="text-[10.5px] text-[#9A9A95] block">Quote Conv: {metrics.myBusiness.quoteConversionRatePct}%</span>
@@ -106,8 +106,8 @@ export function ContractorPerformanceClient({ metrics }: Props) {
           </div>
 
           {/* Trade Revenue Distribution */}
-          <div className="rounded-2xl border border-[#E8E8E5] bg-white shadow-sm p-6 space-y-4">
-            <h3 className="text-xs font-semibold text-[#111111] uppercase tracking-wider flex items-center gap-2">
+          <div className="rounded-2xl border border-[#E4E7ED] bg-white shadow-sm p-6 space-y-4">
+            <h3 className="text-xs font-semibold text-[#0b132b] uppercase tracking-wider flex items-center gap-2">
               <BarChart3 className="w-4 h-4 text-brand-electric" /> Revenue Breakdown by Trade Service
             </h3>
 
@@ -117,11 +117,11 @@ export function ContractorPerformanceClient({ metrics }: Props) {
               <div className="space-y-3">
                 {metrics.myBusiness.tradeDistribution.map((t) => (
                   <div key={t.trade} className="space-y-1 text-xs">
-                    <div className="flex items-center justify-between text-[#6D6D68]">
-                      <span className="font-medium text-[#111111]">{t.trade}</span>
+                    <div className="flex items-center justify-between text-[#566378]">
+                      <span className="font-medium text-[#0b132b]">{t.trade}</span>
                       <span className="font-mono text-emerald-400">£{t.revenueGbp.toFixed(2)} ({t.count} jobs)</span>
                     </div>
-                    <div className="h-2 w-full bg-[#FAFAF8] rounded-full overflow-hidden">
+                    <div className="h-2 w-full bg-[#FBFBFA] rounded-full overflow-hidden">
                       <div
                         style={{
                           width: `${metrics.myBusiness.totalRevenueGbp > 0 ? (t.revenueGbp / metrics.myBusiness.totalRevenueGbp) * 100 : 0}%`,
@@ -137,29 +137,29 @@ export function ContractorPerformanceClient({ metrics }: Props) {
         </div>
       )}
 
-      {/* ─── TAB 2: ENTIREFM NETWORK PERFORMANCE ─────────────────────────── */}
+      {/* ─── TAB 2: TAFM NETWORK PERFORMANCE ─────────────────────────── */}
       {activeTab === 'network' && (
         <div className="space-y-6">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-            <div className="rounded-2xl border border-[#E8E8E5] bg-white shadow-sm p-4 space-y-1">
+            <div className="rounded-2xl border border-[#E4E7ED] bg-white shadow-sm p-4 space-y-1">
               <span className="text-[10px] uppercase font-bold text-[#9A9A95]">Partner Tier</span>
               <p className="text-2xl font-light text-brand-electric-bright">Tier 1 Premium</p>
               <span className="text-[10.5px] text-[#9A9A95] block">Network rank</span>
             </div>
 
-            <div className="rounded-2xl border border-[#E8E8E5] bg-white shadow-sm p-4 space-y-1">
+            <div className="rounded-2xl border border-[#E4E7ED] bg-white shadow-sm p-4 space-y-1">
               <span className="text-[10px] uppercase font-bold text-[#9A9A95]">SLA Adherence</span>
               <p className="text-2xl font-light text-emerald-400">{metrics.network.slaAdherenceRatePct}%</p>
               <span className="text-[10.5px] text-[#9A9A95] block">First-Time Fix: {metrics.network.firstTimeFixRatePct}%</span>
             </div>
 
-            <div className="rounded-2xl border border-[#E8E8E5] bg-white shadow-sm p-4 space-y-1">
+            <div className="rounded-2xl border border-[#E4E7ED] bg-white shadow-sm p-4 space-y-1">
               <span className="text-[10px] uppercase font-bold text-[#9A9A95]">Acceptance Rate</span>
-              <p className="text-2xl font-light text-[#111111]">{metrics.network.acceptanceRatePct}%</p>
+              <p className="text-2xl font-light text-[#0b132b]">{metrics.network.acceptanceRatePct}%</p>
               <span className="text-[10.5px] text-[#9A9A95] block">{metrics.network.totalAssignmentsAccepted} Accepted</span>
             </div>
 
-            <div className="rounded-2xl border border-[#E8E8E5] bg-white shadow-sm p-4 space-y-1">
+            <div className="rounded-2xl border border-[#E4E7ED] bg-white shadow-sm p-4 space-y-1">
               <span className="text-[10px] uppercase font-bold text-[#9A9A95]">Network Rating</span>
               <p className="text-2xl font-light text-amber-400 flex items-center gap-1">
                 <Star className="w-5 h-5 fill-amber-400 text-amber-400" /> {metrics.network.performanceRating}

@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { memoryStore } from '@/server/blog/store';
 
-export const metadata: Metadata = { title: 'All Posts | Blog | EntireFM Admin' };
+export const metadata: Metadata = { title: 'All Posts | Blog | TAFM Admin' };
 
 const STATUS_OPTS = ['ALL', 'PUBLISHED', 'SCHEDULED', 'READY', 'NEEDS_REVIEW', 'DRAFT', 'AI_DRAFT', 'ARCHIVED'];
 
@@ -11,7 +11,7 @@ const statusBadge = (s: string) => {
     PUBLISHED: 'bg-emerald-900/40 text-emerald-300',
     SCHEDULED: 'bg-blue-900/40 text-blue-300',
     DRAFT: 'bg-zinc-800 text-zinc-300',
-    AI_DRAFT: 'bg-purple-900/40 text-purple-300',
+    AI_DRAFT: 'bg-brand-carbon/40 text-brand-electric-bright',
     NEEDS_REVIEW: 'bg-orange-900/40 text-orange-300',
     READY: 'bg-cyan-900/40 text-cyan-300',
     ARCHIVED: 'bg-zinc-900 text-zinc-500',

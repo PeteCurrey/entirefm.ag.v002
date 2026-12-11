@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * ENTIREFM — /LOG-A-JOB
+ * TAFM — /LOG-A-JOB
  * TENANT & MANAGING AGENT SAFE WORK-ORDER INTAKE
  * =========================================================================
  * Institutional FM Work-Order Intake & Service Desk Interface.
@@ -421,7 +421,7 @@ export default function AiLogAJobClient({
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } catch (err: any) {
       console.error('[SUBMISSION_ERROR]:', err);
-      setServerError(err.message || 'An unexpected error occurred while communicating with EntireCAFM.');
+      setServerError(err.message || 'An unexpected error occurred while communicating with TAFM CAFM.');
     } finally {
       setIsSubmitting(false);
     }
@@ -469,7 +469,7 @@ export default function AiLogAJobClient({
                 {refNumber}
               </span>
               <span className="text-xs text-slate-500 mt-1 block">
-                Safe reference to quote for follow-ups with EntireFM or your managing agent.
+                Safe reference to quote for follow-ups with TAFM or your managing agent.
               </span>
             </div>
             <div className="shrink-0">
@@ -596,7 +596,7 @@ export default function AiLogAJobClient({
           </h1>
           <p className="mt-1.5 text-xs sm:text-sm text-slate-600 font-light max-w-3xl leading-relaxed">
             Report a reactive maintenance issue, equipment breakdown, or building services fault. All requests are logged
-            directly into the EntireFM Operations Desk and queued for review and attendance.
+            directly into the TAFM Operations Desk and queued for review and attendance.
           </p>
         </div>
       </div>
@@ -608,7 +608,7 @@ export default function AiLogAJobClient({
           <div>
             <span className="font-semibold block">Client Account Channel — Asset Scanner Intake</span>
             <span className="text-emerald-700 font-light mt-0.5 block">
-              Equipment technical details have been pre-filled directly from your verified scan. This submission will be routed directly to your designated EntireFM account maintenance team rather than general sales.
+              Equipment technical details have been pre-filled directly from your verified scan. This submission will be routed directly to your designated TAFM account maintenance team rather than general sales.
             </span>
           </div>
         </div>
@@ -709,7 +709,7 @@ export default function AiLogAJobClient({
             </div>
             <div className="space-y-2 text-xs text-slate-700 leading-relaxed font-normal">
               <p>
-                If there is an immediate danger to life or property, or someone may be at risk of serious harm, call <strong className="font-semibold text-slate-950 underline decoration-slate-400 decoration-1 underline-offset-2">999</strong> first. Do not wait for a response from EntireFM.
+                If there is an immediate danger to life or property, or someone may be at risk of serious harm, call <strong className="font-semibold text-slate-950 underline decoration-slate-400 decoration-1 underline-offset-2">999</strong> first. Do not wait for a response from TAFM.
               </p>
               <p className="text-slate-600 text-[11.5px] font-light">
                 Once the emergency has been dealt with, you can log the issue here for our records and follow-up.
@@ -753,7 +753,7 @@ export default function AiLogAJobClient({
                 Immediate Assistance
               </h3>
               <p className="text-slate-800 font-normal">
-                If there is an immediate danger to life or property, or someone may be at risk of serious harm, call <strong className="font-semibold text-slate-950 underline decoration-slate-400 decoration-1 underline-offset-2">999</strong> first. Do not wait for a response from EntireFM.
+                If there is an immediate danger to life or property, or someone may be at risk of serious harm, call <strong className="font-semibold text-slate-950 underline decoration-slate-400 decoration-1 underline-offset-2">999</strong> first. Do not wait for a response from TAFM.
               </p>
               <p className="text-slate-600 text-[11.5px] font-light">
                 Once the emergency has been dealt with, you can log the issue here for our records and follow-up.
@@ -1424,13 +1424,13 @@ export default function AiLogAJobClient({
             {/* ── SUBMISSION ACTION ── */}
             <div className="border-t border-slate-200 pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <span className="text-xs text-slate-500 font-light">
-                By submitting, this work order is queued for review by the EntireFM Technical Helpdesk.
+                By submitting, this work order is queued for review by the TAFM Technical Helpdesk.
               </span>
 
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-sm btn-hero-pink bg-[#ED3899] text-white hover:bg-[#D82583] px-7 py-3 text-sm font-medium shadow-elevated disabled:opacity-50 disabled:cursor-not-allowed transition-all"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-sm btn-hero-pink bg-[#FF7A00] text-white hover:bg-[#D82583] px-7 py-3 text-sm font-medium shadow-elevated disabled:opacity-50 disabled:cursor-not-allowed transition-all"
               >
                 {isSubmitting ? (
                   <span>Submitting request...</span>

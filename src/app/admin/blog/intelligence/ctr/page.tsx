@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { getGscStatus } from '@/server/blog/intelligence-store';
 
-export const metadata: Metadata = { title: 'CTR & Snippet Optimization | EntireFM Admin' };
+export const metadata: Metadata = { title: 'CTR & Snippet Optimization | TAFM Admin' };
 
 export default function CtrOptimizationPage() {
   const gsc = getGscStatus();

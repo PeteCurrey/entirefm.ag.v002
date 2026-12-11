@@ -7,6 +7,7 @@
 import { NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { dbQuery } from '@/server/db/client';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -19,7 +20,10 @@ export async function GET(
     return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
   }
 
-  const { id: authUserId } = await params;
+  const permissionDenied = denyWithoutPermission(session, 'users:view');
+  if (permissionDenied) return permissionDenied;
+
+    const { id: authUserId } = await params;
 
   // 1. Fetch directory record
   const { data: dirRows } = await dbQuery<any[]>(
@@ -64,7 +68,10 @@ export async function PATCH(
     return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
   }
 
-  const { id: authUserId } = await params;
+  const permissionDenied = denyWithoutPermission(session, 'users:manage');
+  if (permissionDenied) return permissionDenied;
+
+    const { id: authUserId } = await params;
   const body = await request.json().catch(() => ({}));
   const { action, operationalType, organisationName, organisationId, lobbyStatus } = body;
 

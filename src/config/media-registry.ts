@@ -2,7 +2,7 @@
  * CENTRAL MEDIA REGISTRY
  * ======================
  * Single authoritative source of truth for all service, sector,
- * location, and template imagery across the EntireFM website.
+ * location, and template imagery across the TAFM website.
  *
  * Enforces the strict non-negotiable rule:
  * NO operational photograph may be reused across multiple service or sector pages.
@@ -31,183 +31,183 @@ export interface PageMediaConfig {
 export const SERVICE_MEDIA_REGISTRY: Record<string, PageMediaConfig> = {
   // Hard FM & Engineering
   '/mechanical-electrical': {
-    hero: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
-    heroAlt: 'EntireFM engineer conducting precision testing on commercial LV switchgear and distribution boards',
-    card: '/images/editorial/entirefm-switchgear-inspection-1200w.webp',
+    hero: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
+    heroAlt: 'TAFM engineer conducting precision testing on commercial LV switchgear and distribution boards',
+    card: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
     cardAlt: 'Commercial electrical switchgear maintenance and testing',
     capabilities: [
       {
         title: 'LV Switchgear & Power Distribution',
-        imageSrc: '/images/editorial/entirefm-distribution-board-testing-2000w.webp',
-        imageAlt: 'EntireFM engineer performing electrical distribution board thermographic inspection',
+        imageSrc: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
+        imageAlt: 'TAFM engineer performing electrical distribution board thermographic inspection',
       },
       {
         title: 'Commercial HVAC & Climate Systems',
-        imageSrc: '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
-        imageAlt: 'EntireFM rooftop HVAC plant deck installation and maintenance',
+        imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
+        imageAlt: 'TAFM rooftop HVAC plant deck installation and maintenance',
       },
       {
         title: 'Building Automation & Access Control',
-        imageSrc: '/images/editorial/entirefm-access-control-install-2000w.webp',
-        imageAlt: 'EntireFM technician commissioning commercial access control security system',
+        imageSrc: '/images/tafm/tafm-security-access-control.jpg',
+        imageAlt: 'TAFM technician commissioning commercial access control security system',
       },
       {
         title: 'EV Charging & Decarbonisation Infrastructure',
-        imageSrc: '/images/editorial/entirefm-ev-charging-2000w.webp',
-        imageAlt: 'EntireFM commercial EV charging station commissioning and maintenance',
+        imageSrc: '/images/tafm/tafm-hero-building.jpg',
+        imageAlt: 'TAFM commercial EV charging station commissioning and maintenance',
       },
     ],
   },
 
   '/hvac-contractor': {
-    hero: '/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp',
-    heroAlt: 'EntireFM engineers inspecting commercial rooftop HVAC condensers at dusk',
-    card: '/images/editorial/entirefm-hvac-rooftop-condensers-1280w.webp',
+    hero: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
+    heroAlt: 'TAFM engineers inspecting commercial rooftop HVAC condensers at dusk',
+    card: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     cardAlt: 'Commercial HVAC rooftop condensers servicing and inspection',
     capabilities: [
       {
         title: 'VRV / VRF Air Conditioning Servicing',
-        imageSrc: '/images/editorial/entirefm-hvac-cassette-service-2000w.webp',
-        imageAlt: 'EntireFM technician servicing ceiling cassette air conditioning unit',
+        imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+        imageAlt: 'TAFM technician servicing ceiling cassette air conditioning unit',
       },
       {
         title: 'AHU Ventilation & Ductwork Balancing',
-        imageSrc: '/images/editorial/entirefm-hvac-thermal-survey-2000w.webp',
-        imageAlt: 'EntireFM engineer conducting thermal survey on AHU ductwork',
+        imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+        imageAlt: 'TAFM engineer conducting thermal survey on AHU ductwork',
       },
       {
         title: 'Primary Chiller Plant Maintenance',
-        imageSrc: '/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp',
-        imageAlt: 'EntireFM engineers servicing commercial chilled water circulating pumps',
+        imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+        imageAlt: 'TAFM engineers servicing commercial chilled water circulating pumps',
       },
       {
         title: 'F-Gas Refrigerant Leak Detection',
-        imageSrc: '/images/editorial/entirefm-hvac-refrigerant-check-2000w.webp',
-        imageAlt: 'EntireFM F-Gas certified engineer performing electronic refrigerant leak check',
+        imageSrc: '/images/tafm/tafm-refrigerant-gauges.jpg',
+        imageAlt: 'TAFM F-Gas certified engineer performing electronic refrigerant leak check',
       },
     ],
   },
 
   '/ppm': {
-    hero: '/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp',
-    heroAlt: 'EntireFM technical surveyor conducting comprehensive rooftop plant condition survey',
-    card: '/images/editorial/entirefm-sheffield-rooftop-survey-1280w.webp',
+    hero: '/images/tafm/tafm-building-safety-facade.jpg',
+    heroAlt: 'TAFM technical surveyor conducting comprehensive rooftop plant condition survey',
+    card: '/images/tafm/tafm-building-safety-facade.jpg',
     cardAlt: 'Planned preventative maintenance asset condition survey',
     capabilities: [
       {
         title: 'SFG20 Maintenance Schedules',
-        imageSrc: '/images/editorial/entirefm-switchroom-survey-2000w.webp',
-        imageAlt: 'EntireFM engineer verifying SFG20 maintenance schedule against main switchroom plant',
+        imageSrc: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
+        imageAlt: 'TAFM engineer verifying SFG20 maintenance schedule against main switchroom plant',
       },
       {
         title: 'Statutory Asset Verification',
         imageSrc: '/images/locations/nottingham/facilities-management-nottingham-plant-room-maintenance-1600w.webp',
-        imageAlt: 'EntireFM engineer auditing plant room mechanical assets and logbooks',
+        imageAlt: 'TAFM engineer auditing plant room mechanical assets and logbooks',
       },
       {
         title: 'Digital CAFM Log Archival',
-        imageSrc: '/images/editorial/entirefm-client-review-2000w.webp',
-        imageAlt: 'EntireFM contract manager reviewing digital CAFM maintenance log with client',
+        imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+        imageAlt: 'TAFM contract manager reviewing digital CAFM maintenance log with client',
       },
       {
         title: 'Forward Capital Lifecycle Forecasting',
         imageSrc: '/images/locations/manchester/facilities-management-manchester-rooftop-plant-engineers-1600w.webp',
-        imageAlt: 'Two EntireFM technical engineers evaluating forward replacement lifecycle of rooftop chillers',
+        imageAlt: 'Two TAFM technical engineers evaluating forward replacement lifecycle of rooftop chillers',
       },
     ],
   },
 
   '/hard-services': {
-    hero: '/images/editorial/entirefm-rooftop-plant-night-2000w.webp',
-    heroAlt: 'EntireFM hard facilities management rooftop plant room illuminated during evening maintenance',
-    card: '/images/editorial/entirefm-rooftop-plant-night-1200w.webp',
+    hero: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
+    heroAlt: 'TAFM hard facilities management rooftop plant room illuminated during evening maintenance',
+    card: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     cardAlt: 'Commercial Hard FM plant room and building engineering services',
     capabilities: [
       {
         title: 'Critical Mechanical Infrastructure',
         imageSrc: '/images/locations/liverpool/facilities-management-liverpool-waterfront-plant-room-1600w.webp',
-        imageAlt: 'EntireFM commercial mechanical pumps and pipework maintenance',
+        imageAlt: 'TAFM commercial mechanical pumps and pipework maintenance',
       },
       {
         title: 'Electrical Distribution Compliance',
-        imageSrc: '/images/editorial/entirefm-distribution-board-testing-2000w.webp',
-        imageAlt: 'EntireFM electrical testing on commercial distribution infrastructure',
+        imageSrc: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
+        imageAlt: 'TAFM electrical testing on commercial distribution infrastructure',
       },
     ],
   },
 
   '/fm-technical-services': {
-    hero: '/images/editorial/entirefm-engineers-office-testing-2000w.webp',
-    heroAlt: 'EntireFM engineers conducting diagnostic calibration testing on commercial building controls',
-    card: '/images/editorial/entirefm-engineers-office-testing-1200w.webp',
+    hero: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    heroAlt: 'TAFM engineers conducting diagnostic calibration testing on commercial building controls',
+    card: '/images/tafm/tafm-ppm-asset-survey.jpg',
     cardAlt: 'Technical facilities management and building diagnostics',
   },
 
   '/plumbing-gas': {
-    hero: '/images/editorial/entirefm-plumbing-booster-set-2000w.webp',
-    heroAlt: 'EntireFM commercial plumbing engineer servicing multi-stage booster pump set',
-    card: '/images/editorial/entirefm-plumbing-booster-set-1200w.webp',
+    hero: '/images/tafm/tafm-potable-water-booster-pump.jpg',
+    heroAlt: 'TAFM commercial plumbing engineer servicing multi-stage booster pump set',
+    card: '/images/tafm/tafm-potable-water-booster-pump.jpg',
     cardAlt: 'Commercial plumbing and booster pump set maintenance',
     capabilities: [
       {
         title: 'Water Booster & Pressure Testing',
-        imageSrc: '/images/editorial/entirefm-plumbing-pressure-test-2000w.webp',
-        imageAlt: 'EntireFM technician conducting hydrostatic pressure test on commercial pipework',
+        imageSrc: '/images/tafm/tafm-potable-water-booster-pump.jpg',
+        imageAlt: 'TAFM technician conducting hydrostatic pressure test on commercial pipework',
       },
       {
         title: 'Emergency Plumbing Rapid Response',
-        imageSrc: '/images/editorial/entirefm-plumbing-callout-arrival-2000w.webp',
-        imageAlt: 'EntireFM emergency plumbing rapid response van arriving at commercial facility',
+        imageSrc: '/images/tafm/tafm-fleet-van.jpg',
+        imageAlt: 'TAFM emergency plumbing rapid response van arriving at commercial facility',
       },
     ],
   },
 
   '/emergency-light-testing': {
-    hero: '/images/editorial/entirefm-corporate-corridor-2000w.webp',
-    heroAlt: 'EntireFM engineer testing commercial emergency lighting in corporate office corridor',
-    card: '/images/editorial/entirefm-corporate-corridor-1200w.webp',
+    hero: '/images/tafm/tafm-atrium-corridor.jpg',
+    heroAlt: 'TAFM engineer testing commercial emergency lighting in corporate office corridor',
+    card: '/images/tafm/tafm-atrium-corridor.jpg',
     cardAlt: 'Statutory emergency lighting compliance testing',
   },
 
   '/fire-emergency-systems': {
-    hero: '/images/editorial/entirefm-access-control-install-2000w.webp',
-    heroAlt: 'EntireFM engineer commissioning fire alarm interface and emergency egress controls',
-    card: '/images/editorial/entirefm-access-control-install-1200w.webp',
+    hero: '/images/tafm/tafm-security-access-control.jpg',
+    heroAlt: 'TAFM engineer commissioning fire alarm interface and emergency egress controls',
+    card: '/images/tafm/tafm-security-access-control.jpg',
     cardAlt: 'Commercial fire and life safety systems maintenance',
   },
 
   '/safety-critical-emergency-systems': {
     hero: '/images/locations/london/facilities-management-london-rooftop-plant-inspection-1600w.webp',
-    heroAlt: 'EntireFM safety engineer inspecting safety critical rooftop plant and fall arrest systems',
+    heroAlt: 'TAFM safety engineer inspecting safety critical rooftop plant and fall arrest systems',
     card: '/images/locations/london/facilities-management-london-rooftop-plant-inspection-800w.webp',
     cardAlt: 'Safety critical emergency systems testing and inspection',
   },
 
   '/building-maintenance': {
-    hero: '/images/editorial/entirefm-headquarters-exterior-2000w.webp',
-    heroAlt: 'EntireFM building maintenance team managing commercial headquarters building envelope',
-    card: '/images/editorial/entirefm-headquarters-exterior-1200w.webp',
+    hero: '/images/tafm/tafm-hero-building.jpg',
+    heroAlt: 'TAFM building maintenance team managing commercial headquarters building envelope',
+    card: '/images/tafm/tafm-hero-building.jpg',
     cardAlt: 'Planned and reactive commercial building maintenance',
   },
 
   '/building-inspecting-testing': {
     hero: '/images/locations/derby/facilities-management-derby-rooftop-survey-1600w.webp',
-    heroAlt: 'EntireFM senior technical inspector surveying commercial building structure and plant',
+    heroAlt: 'TAFM senior technical inspector surveying commercial building structure and plant',
     card: '/images/locations/derby/facilities-management-derby-rooftop-survey-800w.webp',
     cardAlt: 'Comprehensive commercial building inspections and condition testing',
   },
 
   '/access-control': {
-    hero: '/images/editorial/entirefm-reception-2000w.webp',
+    hero: '/images/tafm/tafm-commercial-reception-cleaning.jpg',
     heroAlt: 'Commercial Grade-A corporate reception with automated speed gates and access control',
-    card: '/images/editorial/entirefm-reception-1200w.webp',
+    card: '/images/tafm/tafm-commercial-reception-cleaning.jpg',
     cardAlt: 'Corporate access control and automated entry systems',
   },
 
   '/gates-barriers': {
-    hero: '/images/editorial/entirefm-site-arrival-2000w.webp',
-    heroAlt: 'EntireFM mobile engineering van arriving at automated commercial security gates',
-    card: '/images/editorial/entirefm-site-arrival-1200w.webp',
+    hero: '/images/tafm/tafm-fleet-van.jpg',
+    heroAlt: 'TAFM mobile engineering van arriving at automated commercial security gates',
+    card: '/images/tafm/tafm-fleet-van.jpg',
     cardAlt: 'Automated perimeter security gates and vehicle barrier maintenance',
   },
 
@@ -234,7 +234,7 @@ export const SERVICE_MEDIA_REGISTRY: Record<string, PageMediaConfig> = {
 
   '/carpark-management': {
     hero: '/images/locations/sheffield/facilities-management-sheffield-city-centre-response-1600w.webp',
-    heroAlt: 'EntireFM commercial fleet vehicle stationed at managed corporate car park',
+    heroAlt: 'TAFM commercial fleet vehicle stationed at managed corporate car park',
     card: '/images/locations/sheffield/facilities-management-sheffield-city-centre-response-800w.webp',
     cardAlt: 'Commercial car park management and barrier maintenance',
   },
@@ -242,31 +242,31 @@ export const SERVICE_MEDIA_REGISTRY: Record<string, PageMediaConfig> = {
   // Specialist & Working at Height
   '/working-at-height-rope-access-bmu': {
     hero: '/images/services/working-at-height/hero-rope-access.png',
-    heroAlt: 'EntireFM IRATA certified rope access technicians operating on high-rise glass façade at dusk',
+    heroAlt: 'TAFM IRATA certified rope access technicians operating on high-rise glass façade at dusk',
     card: '/images/services/working-at-height/commercial-envelope-access.png',
     cardAlt: 'Specialist rope access and working at height services',
     capabilities: [
       {
         title: 'Façade Inspection & Glazing Maintenance',
         imageSrc: '/images/services/working-at-height/facade-inspection-maintenance.png',
-        imageAlt: 'EntireFM rope access technician conducting structural façade inspection',
+        imageAlt: 'TAFM rope access technician conducting structural façade inspection',
       },
       {
         title: 'BMU Cradle & Building Maintenance Units',
         imageSrc: '/images/services/working-at-height/bmu-cradle-access.png',
-        imageAlt: 'EntireFM building maintenance unit BMU cradle access on commercial tower',
+        imageAlt: 'TAFM building maintenance unit BMU cradle access on commercial tower',
       },
       {
         title: 'Rooftop Rigging & Safety Anchors',
         imageSrc: '/images/services/working-at-height/rooftop-rigging-access.png',
-        imageAlt: 'EntireFM technician inspecting engineered rooftop rigging and anchor points',
+        imageAlt: 'TAFM technician inspecting engineered rooftop rigging and anchor points',
       },
     ],
   },
 
   '/working-at-heights': {
     hero: '/images/services/working-at-height/commercial-envelope-access.png',
-    heroAlt: 'EntireFM commercial envelope access team conducting high-level building maintenance',
+    heroAlt: 'TAFM commercial envelope access team conducting high-level building maintenance',
     card: '/images/services/working-at-height/hero-rope-access.png',
     cardAlt: 'Commercial working at height access solutions',
   },
@@ -301,9 +301,9 @@ export const SERVICE_MEDIA_REGISTRY: Record<string, PageMediaConfig> = {
 
   // Soft Services & Cleaning
   '/industrial-cleaning': {
-    hero: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
-    heroAlt: 'EntireFM industrial cleaning and facility maintenance team operating at logistics hub at dusk',
-    card: '/images/editorial/entirefm-external-distribution-dusk-1200w.webp',
+    hero: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
+    heroAlt: 'TAFM industrial cleaning and facility maintenance team operating at logistics hub at dusk',
+    card: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     cardAlt: 'Industrial cleaning and factory decontamination services',
   },
 
@@ -364,9 +364,9 @@ export const SERVICE_MEDIA_REGISTRY: Record<string, PageMediaConfig> = {
   },
 
   '/grounds-maintenance': {
-    hero: '/images/editorial/entirefm-totem-headquarters-2000w.webp',
+    hero: '/images/tafm/tafm-facade-detail.jpg',
     heroAlt: 'Commercial business park grounds maintenance, landscaped borders and estate roads',
-    card: '/images/editorial/entirefm-totem-headquarters-1200w.webp',
+    card: '/images/tafm/tafm-facade-detail.jpg',
     cardAlt: 'Commercial grounds maintenance and estate landscaping',
   },
 
@@ -386,22 +386,22 @@ export const SERVICE_MEDIA_REGISTRY: Record<string, PageMediaConfig> = {
 
   '/soft-services': {
     hero: '/images/locations/nottingham/facilities-management-nottingham-operations-centre-1600w.webp',
-    heroAlt: 'EntireFM soft services operations desk coordinating cleaning and site services',
+    heroAlt: 'TAFM soft services operations desk coordinating cleaning and site services',
     card: '/images/locations/nottingham/facilities-management-nottingham-operations-centre-800w.webp',
     cardAlt: 'Integrated soft facilities management services',
   },
 
   '/24-7-fm-support': {
-    hero: '/images/editorial/entirefm-entirefm-premises-vans-2000w.webp',
-    heroAlt: 'EntireFM rapid response mobile engineering fleet stationed 24/7',
-    card: '/images/editorial/entirefm-entirefm-premises-vans-1200w.webp',
+    hero: '/images/tafm/tafm-fleet-van.jpg',
+    heroAlt: 'TAFM rapid response mobile engineering fleet stationed 24/7',
+    card: '/images/tafm/tafm-fleet-van.jpg',
     cardAlt: '24/7 helpdesk and emergency mobile engineer response',
   },
 
   '/facilities-management-services': {
-    hero: '/images/editorial/entirefm-hero-headquarters-2560w.webp',
-    heroAlt: 'EntireFM national operations headquarters and central facilities coordination hub',
-    card: '/images/editorial/entirefm-hero-headquarters-1280w.webp',
+    hero: '/images/tafm/tafm-hero-building.jpg',
+    heroAlt: 'TAFM national operations headquarters and central facilities coordination hub',
+    card: '/images/tafm/tafm-hero-building.jpg',
     cardAlt: 'Total commercial facilities management and building engineering services',
   },
 };
@@ -412,23 +412,23 @@ export const SERVICE_MEDIA_REGISTRY: Record<string, PageMediaConfig> = {
 
 export const SECTOR_MEDIA_REGISTRY: Record<string, PageMediaConfig> = {
   commercial: {
-    hero: '/images/editorial/entirefm-reception-2000w.webp',
+    hero: '/images/tafm/tafm-commercial-reception-cleaning.jpg',
     heroAlt: 'Corporate Grade-A office reception with seamless tenant access control',
-    card: '/images/editorial/entirefm-reception-1200w.webp',
+    card: '/images/tafm/tafm-commercial-reception-cleaning.jpg',
     cardAlt: 'Commercial office facilities management',
   },
 
   industrial: {
-    hero: '/images/editorial/entirefm-switchroom-survey-2000w.webp',
-    heroAlt: 'EntireFM engineer surveying heavy industrial switchroom plant in manufacturing facility',
-    card: '/images/editorial/entirefm-switchroom-survey-1200w.webp',
+    hero: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
+    heroAlt: 'TAFM engineer surveying heavy industrial switchroom plant in manufacturing facility',
+    card: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     cardAlt: 'Industrial manufacturing plant facilities engineering',
   },
 
   logistics: {
-    hero: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
-    heroAlt: 'High-throughput distribution centre logistics park maintained by EntireFM at dusk',
-    card: '/images/editorial/entirefm-external-distribution-dusk-1200w.webp',
+    hero: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
+    heroAlt: 'High-throughput distribution centre logistics park maintained by TAFM at dusk',
+    card: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     cardAlt: 'Logistics and warehouse facilities management',
   },
 
@@ -447,9 +447,9 @@ export const SECTOR_MEDIA_REGISTRY: Record<string, PageMediaConfig> = {
   },
 
   healthcare: {
-    hero: '/images/editorial/entirefm-engineers-office-testing-2000w.webp',
-    heroAlt: 'EntireFM engineers conducting critical system calibration in healthcare facility',
-    card: '/images/editorial/entirefm-engineers-office-testing-1200w.webp',
+    hero: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    heroAlt: 'TAFM engineers conducting critical system calibration in healthcare facility',
+    card: '/images/tafm/tafm-ppm-asset-survey.jpg',
     cardAlt: 'Healthcare and clinical estate facilities compliance',
   },
 
@@ -475,30 +475,30 @@ export const SECTOR_MEDIA_REGISTRY: Record<string, PageMediaConfig> = {
   },
 
   technology: {
-    hero: '/images/editorial/entirefm-distribution-board-testing-2000w.webp',
+    hero: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
     heroAlt: 'Mission-critical data centre electrical distribution and power testing',
-    card: '/images/editorial/entirefm-distribution-board-testing-1200w.webp',
+    card: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
     cardAlt: 'Data centre and technical facilities infrastructure',
   },
 
   transport: {
     hero: '/images/locations/london/facilities-management-london-tower-bridge-response-1600w.webp',
-    heroAlt: 'EntireFM mobile engineering support operating across central transport corridors',
+    heroAlt: 'TAFM mobile engineering support operating across central transport corridors',
     card: '/images/locations/london/facilities-management-london-tower-bridge-response-800w.webp',
     cardAlt: 'Transport hub and transit estate facilities engineering',
   },
 
   leisure: {
     hero: '/images/locations/sheffield/facilities-management-sheffield-winter-garden-1600w.webp',
-    heroAlt: 'Public leisure and sports facility envelope maintained by EntireFM',
+    heroAlt: 'Public leisure and sports facility envelope maintained by TAFM',
     card: '/images/locations/sheffield/facilities-management-sheffield-winter-garden-800w.webp',
     cardAlt: 'Sports venues and leisure centre facilities management',
   },
 
   managingAgents: {
-    hero: '/images/editorial/entirefm-client-review-2000w.webp',
-    heroAlt: 'EntireFM director presenting transparent CAFM audit reporting to commercial managing agent',
-    card: '/images/editorial/entirefm-client-review-1200w.webp',
+    hero: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    heroAlt: 'TAFM director presenting transparent CAFM audit reporting to commercial managing agent',
+    card: '/images/tafm/tafm-ppm-asset-survey.jpg',
     cardAlt: 'Managing agent and property asset management FM partner',
   },
 };

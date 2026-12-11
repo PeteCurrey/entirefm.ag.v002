@@ -571,7 +571,7 @@ export function TemplateOpportunities() {
                         {featuredAward.awardDetails?.verifiedPerformance?.isVerified && (
                           <span className="inline-flex items-center gap-1 text-[10px] font-semibold text-emerald-700 bg-emerald-50 border border-emerald-300 px-2 py-0.5 rounded">
                             <ShieldCheck className="w-3 h-3 text-emerald-600" />
-                            Verified EntireFM Performance
+                            Verified TAFM Performance
                           </span>
                         )}
                       </div>
@@ -676,7 +676,7 @@ export function TemplateOpportunities() {
         )}
 
         {/* ─── 6. ASK THE LOBBY INTEGRATION (Natural Language Procurement) ─── */}
-        <section className="bg-[#0B1220] text-white py-14 px-4 sm:px-6 lg:px-8 border-t border-neutral-800">
+        <section className="bg-[#0B132B] text-white py-14 px-4 sm:px-6 lg:px-8 border-t border-neutral-800">
           <div className="max-w-4xl mx-auto text-center space-y-5">
             <div className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-brand-electric/10 border border-brand-electric/20 text-brand-electric mx-auto">
               <Sparkles className="w-5 h-5" />
@@ -687,7 +687,7 @@ export function TemplateOpportunities() {
                 Natural-Language Procurement Search
               </h3>
               <p className="text-xs sm:text-sm font-extralight text-neutral-300 max-w-lg mx-auto leading-relaxed">
-                Query EntireFM&apos;s verified public procurement database using conversational criteria.
+                Query TAFM&apos;s verified public procurement database using conversational criteria.
               </p>
             </div>
 

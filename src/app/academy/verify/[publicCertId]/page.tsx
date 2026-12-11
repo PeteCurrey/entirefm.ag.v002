@@ -11,14 +11,14 @@ export async function generateMetadata(
 
   if (!cert || !cert.isValid) {
     return {
-      title: 'Credential Verification | EntireFM Academy',
-      description: 'Official credential verification lookup for EntireFM Academy qualifications.',
+      title: 'Credential Verification | TAFM Academy',
+      description: 'Official credential verification lookup for TAFM Academy qualifications.',
       robots: { index: false, follow: false },
     };
   }
 
-  const title = `${cert.recipientName} — ${cert.targetRole} Certified | EntireFM Academy`;
-  const description = `Verified EntireFM Academy Credential: ${cert.targetRole} awarded to ${cert.recipientName}. Issued on ${new Date(cert.badgeIssuedAt).toLocaleDateString('en-GB')}.`;
+  const title = `${cert.recipientName} — ${cert.targetRole} Certified | TAFM Academy`;
+  const description = `Verified TAFM Academy Credential: ${cert.targetRole} awarded to ${cert.recipientName}. Issued on ${new Date(cert.badgeIssuedAt).toLocaleDateString('en-GB')}.`;
 
   return {
     title,
@@ -31,14 +31,14 @@ export async function generateMetadata(
       title,
       description,
       url: `${PRODUCTION_CANONICAL_HOST}/academy/verify/${cert.publicCertId}`,
-      siteName: 'EntireFM Academy Credential Registry',
+      siteName: 'TAFM Academy Credential Registry',
       type: 'profile',
       images: [
         {
-          url: `${PRODUCTION_CANONICAL_HOST}/images/editorial/entirefm-client-review-2000w.webp`,
+          url: `${PRODUCTION_CANONICAL_HOST}/images/tafm/tafm-ppm-asset-survey.jpg`,
           width: 1200,
           height: 630,
-          alt: `${cert.targetRole} Certification — EntireFM Academy`,
+          alt: `${cert.targetRole} Certification — TAFM Academy`,
         },
       ],
     },

@@ -39,10 +39,10 @@ export default function CookiesPage() {
       keyTakeaways={policy.keyTakeaways}
     >
       {/* Interactive Cookie Preference Manager Box */}
-      <div className="my-6 rounded-2xl border border-indigo-200 bg-indigo-50/70 p-6 sm:p-8">
+      <div className="my-6 rounded-2xl border border-brand-tint-200 bg-brand-tint-50/70 p-6 sm:p-8">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-600 text-white">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-electric text-white">
               <Cookie className="h-5 w-5" />
             </span>
             <div>
@@ -118,7 +118,7 @@ export default function CookiesPage() {
               <div className="pt-2">
                 <button
                   onClick={openCookiePreferences}
-                  className="inline-flex items-center gap-2 rounded-lg border border-indigo-600 bg-white px-4 py-2 text-xs font-normal text-indigo-700 hover:bg-indigo-50"
+                  className="inline-flex items-center gap-2 rounded-lg border border-brand-electric bg-white px-4 py-2 text-xs font-normal text-brand-electric-ink hover:bg-brand-tint-50"
                 >
                   <Settings className="h-3.5 w-3.5" />
                   Launch Cookie Consent Manager

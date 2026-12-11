@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PARTNER NETWORK COMMERCIAL REPOSITORY
+ * TAFM PARTNER NETWORK COMMERCIAL REPOSITORY
  * =============================================
  * Commercial domain store for products, memberships, billing, invoices,
  * payments, events, sponsorships, and commercial reporting.
@@ -60,9 +60,9 @@ class MemoryPartnerCommercialStore {
       {
         id: 'prod-mem-v3',
         internal_id: 'MEM-SUPPLIER-ANNUAL-V3',
-        public_name: 'EntireFM Supplier Membership',
-        internal_name: 'EntireFM Supplier Membership (£95/yr)',
-        description: 'Complete access to the EntireFM supplier platform, compliance infrastructure, operational tools, business tools, and Partner Network.',
+        public_name: 'TAFM Supplier Membership',
+        internal_name: 'TAFM Supplier Membership (£95/yr)',
+        description: 'Complete access to the TAFM supplier platform, compliance infrastructure, operational tools, business tools, and Partner Network.',
         category: 'SUPPLIER_MEMBERSHIP',
         price_gbp: 95,
         vat_rate: 0.20,
@@ -80,7 +80,7 @@ class MemoryPartnerCommercialStore {
           'Business tools & calculators',
           'Contractor Intelligence alerts',
           'Events & Technical engagement',
-          'EntireFM Partner Network participation',
+          'TAFM Partner Network participation',
         ],
         effective_date: '2026-09-01',
       },
@@ -166,8 +166,8 @@ class MemoryPartnerCommercialStore {
         slug: 'meet-the-supplier-sheffield-2026',
         title: 'Meet the Supplier Forum: Commercial Engineering & HVAC',
         event_type: 'MEET_THE_SUPPLIER',
-        description: 'Annual EntireFM convening of approved regional M&E contractors, HVAC engineers, and estates directors.',
-        venue_name: 'EntireFM Headquarters Auditorium',
+        description: 'Annual TAFM convening of approved regional M&E contractors, HVAC engineers, and estates directors.',
+        venue_name: 'TAFM Headquarters Auditorium',
         venue_address: 'Sheffield Commercial Centre, S9 2TT',
         event_date: '2026-10-15',
         start_time: '09:00',
@@ -177,7 +177,7 @@ class MemoryPartnerCommercialStore {
         status: 'REGISTRATION_OPEN',
         is_public: true,
         is_ticketed: true,
-        host_name: 'EntireFM Leadership & Procurement Team',
+        host_name: 'TAFM Leadership & Procurement Team',
         event_owner: 'Commercial Director',
         registration_open_date: '2026-08-01',
         registration_close_date: '2026-10-10',
@@ -187,7 +187,7 @@ class MemoryPartnerCommercialStore {
           { product_id: 'spn-headline', product_name: 'Headline Forum Sponsor', ticket_type: 'SPONSOR', price_gbp: 1500, capacity_limit: 2, sold_count: 1 },
         ],
         agenda: [
-          { time: '09:00', topic: 'Registration, Coffee & Networking', speaker: 'EntireFM Welcome Desk' },
+          { time: '09:00', topic: 'Registration, Coffee & Networking', speaker: 'TAFM Welcome Desk' },
           { time: '10:00', topic: 'Future of Commercial PPM & Decarbonisation', speaker: 'Technical Director' },
           { time: '11:30', topic: 'CAFM Telemetry & Predictive Work Orders', speaker: 'Head of Technology' },
           { time: '13:00', topic: 'Networking Lunch & Exhibitor Showcase' },
@@ -211,7 +211,7 @@ class MemoryPartnerCommercialStore {
         status: 'REGISTRATION_OPEN',
         is_public: true,
         is_ticketed: true,
-        host_name: 'EntireFM & Schneider Electric',
+        host_name: 'TAFM & Schneider Electric',
         event_owner: 'Procurement & Engineering Desk',
         registration_open_date: '2026-08-15',
         registration_close_date: '2026-11-08',

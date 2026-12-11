@@ -23,7 +23,7 @@ export function LocalCoverageMap({
             Commercial Coverage Across {locationName} &amp; Surrounding Corridors
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 font-light leading-relaxed">
-            EntireFM operates across core commercial corridors, business parks, and logistics zones in {locationName} and the wider {region} area.
+            TAFM operates across core commercial corridors, business parks, and logistics zones in {locationName} and the wider {region} area.
           </p>
         </div>
 
@@ -32,7 +32,7 @@ export function LocalCoverageMap({
           <div className="lg:col-span-7 bg-slate-900 rounded-sm p-6 sm:p-8 text-white space-y-6 shadow-card border border-slate-800">
             <div className="flex items-center justify-between border-b border-slate-800 pb-4">
               <div className="flex items-center gap-2 text-xs font-mono text-slate-300">
-                <Compass className="w-4 h-4 text-[#EA580C]" />
+                <Compass className="w-4 h-4 text-[#FF7A00]" />
                 <span>REGIONAL NETWORK FOOTPRINT // {locationName.toUpperCase()}</span>
               </div>
               <span className="text-[11px] text-emerald-400 font-mono flex items-center gap-1">
@@ -47,7 +47,7 @@ export function LocalCoverageMap({
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {keyCorridors.map((c, idx) => (
                   <div key={idx} className="bg-slate-800/80 border border-slate-700/60 p-3 rounded-sm text-xs font-light text-slate-200 flex items-center gap-2">
-                    <MapPin className="w-3.5 h-3.5 text-[#EA580C] shrink-0" />
+                    <MapPin className="w-3.5 h-3.5 text-[#FF7A00] shrink-0" />
                     <span>{c}</span>
                   </div>
                 ))}
@@ -62,7 +62,7 @@ export function LocalCoverageMap({
           {/* Surrounding Towns & Districts */}
           <div className="lg:col-span-5 bg-white border border-slate-200 rounded-sm p-6 sm:p-8 space-y-5 shadow-xs">
             <div className="space-y-1 border-b border-slate-100 pb-3">
-              <span className="text-[10px] font-bold uppercase tracking-wider text-[#EA580C]">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-[#FF7A00]">
                 SUB-REGIONAL POSTCODE COVERAGE
               </span>
               <h3 className="text-base font-semibold text-slate-900">
@@ -78,7 +78,7 @@ export function LocalCoverageMap({
               {surroundingAreas.map((area, idx) => (
                 <span
                   key={idx}
-                  className="bg-[#FAFAF8] border border-slate-200 px-3 py-1.5 rounded-sm text-xs text-slate-700 font-medium"
+                  className="bg-[#FBFBFA] border border-slate-200 px-3 py-1.5 rounded-sm text-xs text-slate-700 font-medium"
                 >
                   {area}
                 </span>

@@ -6,14 +6,14 @@ export function CommercialTransparencyBanner() {
     <div className="bg-white border border-slate-200 rounded-sm shadow-xs overflow-hidden">
       <div className="bg-slate-900 text-white p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1">
-          <span className="text-[10px] uppercase tracking-wider text-[#EA580C] font-bold">
+          <span className="text-[10px] uppercase tracking-wider text-[#FF7A00] font-bold">
             GOVERNANCE PRINCIPLE // INDEPENDENT PROCUREMENT
           </span>
           <h2 className="text-xl sm:text-2xl font-light">
             Supply Chain Integrity &amp; Independent Procurement
           </h2>
           <p className="text-xs text-slate-300 font-light max-w-2xl leading-relaxed">
-            EntireFM maintains complete separation between partner network collaboration and operational supplier assurance. Supplier approval and work allocation are awarded purely on technical merit, verified compliance, and operational performance.
+            TAFM maintains complete separation between partner network collaboration and operational supplier assurance. Supplier approval and work allocation are awarded purely on technical merit, verified compliance, and operational performance.
           </p>
         </div>
       </div>

@@ -68,11 +68,11 @@ export const CONTRACTOR_LOCATIONS: Record<string, ContractorLocation> = {
     region: "Yorkshire & the Humber",
     tier: 1,
     status: "ACTIVE_NETWORK",
-    heroImage: "/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp",
+    heroImage: "/images/tafm/tafm-building-safety-facade.jpg",
     heroImageAlt: "Commercial facilities management survey over Sheffield city centre",
     headline: "Commercial Contractor Network in Sheffield",
     subheadline: "Operating platform, compliance management &amp; regional FM delivery.",
-    intro: "EntireFM operates its operational core in South Yorkshire. We collaborate with specialist trade contractors across Sheffield, Rotherham, and the M1 corridor delivering scheduled maintenance and reactive commercial facilities management.",
+    intro: "TAFM operates its operational core in South Yorkshire. We collaborate with specialist trade contractors across Sheffield, Rotherham, and the M1 corridor delivering scheduled maintenance and reactive commercial facilities management.",
     commercialLandscape: {
       overview: "Sheffield combines advanced manufacturing centres (Advanced Manufacturing Park / Catcliffe), multi-tenant city centre office buildings, Meadowhall retail quarter, and extensive logistics distribution hubs along the Don Valley and Sheffield Parkway corridors.",
       keyCorridors: ["Don Valley & Sheaf Valley", "Advanced Manufacturing Innovation District", "Sheffield Parkway Commercial Corridor", "City Centre Commercial & University Campus Zone"],
@@ -100,15 +100,15 @@ export const CONTRACTOR_LOCATIONS: Record<string, ContractorLocation> = {
     },
     faqs: [
       {
-        question: "Does EntireFM operate an active contractor network in Sheffield?",
-        answer: "Yes. Sheffield and South Yorkshire form one of EntireFM's primary operating heartlands, supporting multiple corporate clients, industrial complexes, and commercial properties throughout the city and surrounding M1 corridor.",
+        question: "Does TAFM operate an active contractor network in Sheffield?",
+        answer: "Yes. Sheffield and South Yorkshire form one of TAFM's primary operating heartlands, supporting multiple corporate clients, industrial complexes, and commercial properties throughout the city and surrounding M1 corridor.",
       },
       {
         question: "What trades are currently being recruited in Sheffield?",
         answer: "We are actively onboarding commercial Electrical, HVAC, Mechanical, Plumbing, Commercial Cleaning, Roofing, and Drainage contractors across Sheffield, Rotherham, and Chesterfield.",
       },
       {
-        question: "How does EntireFM allocate work to Sheffield contractors?",
+        question: "How does TAFM allocate work to Sheffield contractors?",
         answer: "Work orders are dispatched based on trade competency, compliance verification in our Document Vault, geographical proximity, operative availability, and track record. Payment of membership (£95/yr) provides the operating platform; work dispatch remains merit-based without guarantees.",
       },
     ],
@@ -120,11 +120,11 @@ export const CONTRACTOR_LOCATIONS: Record<string, ContractorLocation> = {
     region: "North West",
     tier: 1,
     status: "ACTIVE_NETWORK",
-    heroImage: "/images/editorial/entirefm-hvac-plant-deck-2000w.webp",
+    heroImage: "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
     heroImageAlt: "Commercial HVAC plant deck in Greater Manchester commercial zone",
     headline: "Commercial Contractor Network in Manchester",
     subheadline: "Connecting qualified trade contractors across Greater Manchester.",
-    intro: "EntireFM manages commercial facilities across Greater Manchester, from central commercial towers in Spinningfields and MediaCityUK to industrial estates across Trafford Park and Stockport.",
+    intro: "TAFM manages commercial facilities across Greater Manchester, from central commercial towers in Spinningfields and MediaCityUK to industrial estates across Trafford Park and Stockport.",
     commercialLandscape: {
       overview: "Greater Manchester is the largest commercial and industrial property market in the North of England, characterized by premier Grade A office developments, high-density residential towers, and massive logistics hubs.",
       keyCorridors: ["Trafford Park & Logistics Gateway", "Spinningfields & Central Business District", "Salford Quays & MediaCityUK", "Stockport & South Manchester Commercial Belt"],
@@ -151,12 +151,12 @@ export const CONTRACTOR_LOCATIONS: Record<string, ContractorLocation> = {
     },
     faqs: [
       {
-        question: "What types of commercial clients does EntireFM serve in Greater Manchester?",
+        question: "What types of commercial clients does TAFM serve in Greater Manchester?",
         answer: "We support corporate office portfolios, manufacturing plants in Trafford Park, retail developments, and multi-tenant commercial properties across Manchester, Salford, and Stockport.",
       },
       {
         question: "What compliance standards are expected for Manchester contractors?",
-        answer: "Contractors must maintain £5m–£10m Public Liability insurance, valid SSIP membership (CHAS/SafeContractor), trade cards (ECS/CSCS/JIB), and task-specific RAMS logged in the EntireFM Document Vault.",
+        answer: "Contractors must maintain £5m–£10m Public Liability insurance, valid SSIP membership (CHAS/SafeContractor), trade cards (ECS/CSCS/JIB), and task-specific RAMS logged in the TAFM Document Vault.",
       },
     ],
   },
@@ -167,11 +167,11 @@ export const CONTRACTOR_LOCATIONS: Record<string, ContractorLocation> = {
     region: "Yorkshire & the Humber",
     tier: 1,
     status: "ACTIVE_NETWORK",
-    heroImage: "/images/editorial/entirefm-plumbing-booster-set-2000w.webp",
+    heroImage: "/images/tafm/tafm-potable-water-booster-pump.jpg",
     heroImageAlt: "Commercial plumbing booster system in Leeds commercial district",
     headline: "Commercial Contractor Network in Leeds",
     subheadline: "Facilities management supply chain &amp; operating platform across West Yorkshire.",
-    intro: "EntireFM collaborates with established trade contractors throughout Leeds, Bradford, and the West Yorkshire commercial belt, delivering planned preventive maintenance and reactive building repairs.",
+    intro: "TAFM collaborates with established trade contractors throughout Leeds, Bradford, and the West Yorkshire commercial belt, delivering planned preventive maintenance and reactive building repairs.",
     commercialLandscape: {
       overview: "Leeds is one of the UK's major financial and legal centres, supported by extensive industrial clusters across the Aire Valley, Morley, and Kirkstall corridors.",
       keyCorridors: ["Aire Valley Enterprise Zone", "Leeds City Centre Financial Quarter", "M621 / M1 Junction 45 Industrial Corridor", "North West Leeds Technology Parks"],
@@ -196,7 +196,7 @@ export const CONTRACTOR_LOCATIONS: Record<string, ContractorLocation> = {
     },
     faqs: [
       {
-        question: "Does EntireFM cover all of West Yorkshire?",
+        question: "Does TAFM cover all of West Yorkshire?",
         answer: "Yes. Our contractor network spans Leeds, Bradford, Wakefield, Huddersfield, and the wider M62 / M1 corridor.",
       },
       {
@@ -212,11 +212,11 @@ export const CONTRACTOR_LOCATIONS: Record<string, ContractorLocation> = {
     region: "East Midlands",
     tier: 1,
     status: "ACTIVE_NETWORK",
-    heroImage: "/images/editorial/entirefm-reception-2000w.webp",
+    heroImage: "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     heroImageAlt: "Commercial reception and corporate facilities standard in Nottingham",
     headline: "Commercial Contractor Network in Nottingham",
     subheadline: "Commercial facilities management network across the East Midlands.",
-    intro: "EntireFM delivers commercial facilities management services across Nottingham, Derby, and the East Midlands corridor, partnering with vetted trade businesses for planned and reactive works.",
+    intro: "TAFM delivers commercial facilities management services across Nottingham, Derby, and the East Midlands corridor, partnering with vetted trade businesses for planned and reactive works.",
     commercialLandscape: {
       overview: "Nottingham combines historic commercial districts, life-science innovation parks (BioCity), major retail hubs, and busy industrial corridors along the A52 and M1 Junction 24–26.",
       keyCorridors: ["A52 Nottingham–Derby Commercial Arc", "M1 Logistics & Distribution Hubs", "Nottingham City Centre Office Quarter", "Science & Innovation Campuses"],
@@ -241,7 +241,7 @@ export const CONTRACTOR_LOCATIONS: Record<string, ContractorLocation> = {
     },
     faqs: [
       {
-        question: "Does EntireFM cover both Nottingham and Derby?",
+        question: "Does TAFM cover both Nottingham and Derby?",
         answer: "Yes. Our East Midlands regional network covers Nottingham, Derby, Mansfield, and surrounding commercial corridors.",
       },
       {
@@ -258,13 +258,13 @@ export const TRADE_LOCATION_PAIRINGS: Record<string, TradeLocationPairing> = {
     tradeSlug: "electrical",
     locationName: "Sheffield",
     tradeName: "Electrical",
-    heroImage: "/images/editorial/entirefm-distribution-board-testing-2000w.webp",
+    heroImage: "/images/tafm/tafm-three-phase-eicr-testing.jpg",
     heroImageAlt: "Commercial electrician testing distribution board in Sheffield",
-    metaTitle: "Electrical Contractors in Sheffield | EntireFM Contractor Network",
-    metaDescription: "Join the EntireFM Electrical Contractor Network in Sheffield. Manage 18th Edition credentials, EICR compliance, electrical RAMS, and commercial FM work orders.",
+    metaTitle: "Electrical Contractors in Sheffield | TAFM Contractor Network",
+    metaDescription: "Join the TAFM Electrical Contractor Network in Sheffield. Manage 18th Edition credentials, EICR compliance, electrical RAMS, and commercial FM work orders.",
     headline: "Electrical Contractors in Sheffield",
     subheadline: "Commercial FM operating platform &amp; electrical network in South Yorkshire.",
-    intro: "EntireFM is expanding its network of qualified commercial electrical contractors across Sheffield, Rotherham, and the Don Valley corridor. Manage your compliance, access calibrated tester logs, and receive applicable commercial work orders.",
+    intro: "TAFM is expanding its network of qualified commercial electrical contractors across Sheffield, Rotherham, and the Don Valley corridor. Manage your compliance, access calibrated tester logs, and receive applicable commercial work orders.",
     localCommercialContext: "Sheffield's commercial landscape spans high-load industrial plants in the Lower Don Valley and Advanced Manufacturing Park, Grade A offices across Sheffield city centre, and logistics hubs along the Parkway. Electrical contractors require verified 18th Edition competence, EICR testing capability, and strict Safe Isolation (LOTO) protocols.",
     keyCompliance: [
       {
@@ -306,13 +306,13 @@ export const TRADE_LOCATION_PAIRINGS: Record<string, TradeLocationPairing> = {
     tradeSlug: "hvac",
     locationName: "Sheffield",
     tradeName: "HVAC",
-    heroImage: "/images/editorial/entirefm-hvac-plant-deck-2000w.webp",
+    heroImage: "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
     heroImageAlt: "Commercial HVAC plant deck overlooking Sheffield industrial zone",
-    metaTitle: "HVAC Contractors in Sheffield | Air Conditioning & Ventilation Network | EntireFM",
-    metaDescription: "Join the EntireFM HVAC Contractor Network in Sheffield. Manage Refcom/F-Gas compliance, rooftop chiller RAMS, AHU maintenance, and commercial FM work orders.",
+    metaTitle: "HVAC Contractors in Sheffield | Air Conditioning & Ventilation Network | TAFM",
+    metaDescription: "Join the TAFM HVAC Contractor Network in Sheffield. Manage Refcom/F-Gas compliance, rooftop chiller RAMS, AHU maintenance, and commercial FM work orders.",
     headline: "HVAC Contractors in Sheffield",
     subheadline: "Commercial air conditioning, chiller &amp; AHU operating platform in South Yorkshire.",
-    intro: "Partner with EntireFM for commercial HVAC, air conditioning, and ventilation maintenance across Sheffield, Chesterfield, and the M1 corridor. Centralise F-Gas tracking and receive commercial work orders.",
+    intro: "Partner with TAFM for commercial HVAC, air conditioning, and ventilation maintenance across Sheffield, Chesterfield, and the M1 corridor. Centralise F-Gas tracking and receive commercial work orders.",
     localCommercialContext: "From clean-air laboratory ventilation in Sheffield's university medical hubs to heavy rooftop chiller packages across Meadowhall and Don Valley corporate campuses, HVAC contractors require Refcom Elite standards, Working at Height safety, and rigorous refrigerant log management.",
     keyCompliance: [
       {
@@ -341,7 +341,7 @@ export const TRADE_LOCATION_PAIRINGS: Record<string, TradeLocationPairing> = {
     faqs: [
       {
         question: "What F-Gas reporting is required for Sheffield HVAC jobs?",
-        answer: "Contractors must upload digital F-Gas leak testing certificates and cylinder movement records directly through the EntireFM Contractor Portal upon job completion.",
+        answer: "Contractors must upload digital F-Gas leak testing certificates and cylinder movement records directly through the TAFM Contractor Portal upon job completion.",
       },
       {
         question: "What areas around Sheffield are included for HVAC coverage?",
@@ -354,13 +354,13 @@ export const TRADE_LOCATION_PAIRINGS: Record<string, TradeLocationPairing> = {
     tradeSlug: "mechanical",
     locationName: "Manchester",
     tradeName: "Mechanical",
-    heroImage: "/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp",
+    heroImage: "/images/tafm/tafm-plant-engineering.jpg",
     heroImageAlt: "Commercial mechanical plantroom pump set in Greater Manchester",
-    metaTitle: "Mechanical Contractors in Manchester | Commercial M&E Network | EntireFM",
-    metaDescription: "Join the EntireFM Mechanical Contractor Network in Manchester. Manage plantroom compliance, booster pumps, mechanical RAMS, and commercial FM work orders.",
+    metaTitle: "Mechanical Contractors in Manchester | Commercial M&E Network | TAFM",
+    metaDescription: "Join the TAFM Mechanical Contractor Network in Manchester. Manage plantroom compliance, booster pumps, mechanical RAMS, and commercial FM work orders.",
     headline: "Mechanical Contractors in Manchester",
     subheadline: "Commercial plantroom engineering, pump sets &amp; mechanical FM network.",
-    intro: "Join EntireFM's commercial mechanical network in Greater Manchester. Manage lifting plans, store operative trade cards, and receive commercial plantroom work orders across Trafford Park and central Manchester.",
+    intro: "Join TAFM's commercial mechanical network in Greater Manchester. Manage lifting plans, store operative trade cards, and receive commercial plantroom work orders across Trafford Park and central Manchester.",
     localCommercialContext: "Greater Manchester's high-density commercial towers and massive industrial facilities in Trafford Park demand heavy mechanical competence — including commercial booster pump sets, chilled water loops, plate heat exchangers, and pressurisation units.",
     keyCompliance: [
       {
@@ -402,13 +402,13 @@ export const TRADE_LOCATION_PAIRINGS: Record<string, TradeLocationPairing> = {
     tradeSlug: "plumbing",
     locationName: "Leeds",
     tradeName: "Plumbing",
-    heroImage: "/images/editorial/entirefm-plumbing-booster-set-2000w.webp",
+    heroImage: "/images/tafm/tafm-potable-water-booster-pump.jpg",
     heroImageAlt: "Commercial plumbing booster system in Leeds",
-    metaTitle: "Plumbing Contractors in Leeds | Commercial Water Services Network | EntireFM",
-    metaDescription: "Join the EntireFM Plumbing Contractor Network in Leeds. Manage WRAS compliance, water hygiene, commercial booster RAMS, and reactive FM work orders.",
+    metaTitle: "Plumbing Contractors in Leeds | Commercial Water Services Network | TAFM",
+    metaDescription: "Join the TAFM Plumbing Contractor Network in Leeds. Manage WRAS compliance, water hygiene, commercial booster RAMS, and reactive FM work orders.",
     headline: "Plumbing Contractors in Leeds",
     subheadline: "Commercial water systems, booster pumps &amp; reactive FM network in West Yorkshire.",
-    intro: "EntireFM is onboarding commercial plumbing contractors across Leeds, Bradford, and West Yorkshire. Manage WRAS credentials, unvented G3 certificates, and receive commercial FM work orders.",
+    intro: "TAFM is onboarding commercial plumbing contractors across Leeds, Bradford, and West Yorkshire. Manage WRAS credentials, unvented G3 certificates, and receive commercial FM work orders.",
     localCommercialContext: "Commercial offices and retail centres across Leeds City Centre and the Aire Valley require rapid, dependable commercial plumbing response — covering multi-pump potable booster sets, commercial unvented calorifiers, TMV testing, and major escape-of-water investigations.",
     keyCompliance: [
       {
@@ -450,13 +450,13 @@ export const TRADE_LOCATION_PAIRINGS: Record<string, TradeLocationPairing> = {
     tradeSlug: "cleaning",
     locationName: "Nottingham",
     tradeName: "Cleaning",
-    heroImage: "/images/editorial/entirefm-reception-2000w.webp",
+    heroImage: "/images/tafm/tafm-commercial-reception-cleaning.jpg",
     heroImageAlt: "Commercial office cleaning standard in Nottingham",
-    metaTitle: "Commercial Cleaning Contractors in Nottingham | EntireFM Contractor Network",
-    metaDescription: "Join the EntireFM Commercial Cleaning Network in Nottingham. Manage BICSc standards, COSHH assessments, operative DBS vetting, and commercial FM cleaning work.",
+    metaTitle: "Commercial Cleaning Contractors in Nottingham | TAFM Contractor Network",
+    metaDescription: "Join the TAFM Commercial Cleaning Network in Nottingham. Manage BICSc standards, COSHH assessments, operative DBS vetting, and commercial FM cleaning work.",
     headline: "Commercial Cleaning Contractors in Nottingham",
     subheadline: "Commercial cleaning, corporate offices &amp; FM network in the East Midlands.",
-    intro: "EntireFM delivers commercial cleaning across Nottingham, Derby, and the East Midlands. We partner with established commercial cleaning contractors managing daily office rounds, deep cleans, and specialist hygiene services.",
+    intro: "TAFM delivers commercial cleaning across Nottingham, Derby, and the East Midlands. We partner with established commercial cleaning contractors managing daily office rounds, deep cleans, and specialist hygiene services.",
     localCommercialContext: "Commercial facilities in Nottingham — from NG2 Business Park corporate offices to high-spec life science campuses and logistics parks along the M1 — require disciplined commercial cleaning adhering to strict BICSc colour-coding and COSHH chemical controls.",
     keyCompliance: [
       {
@@ -489,7 +489,7 @@ export const TRADE_LOCATION_PAIRINGS: Record<string, TradeLocationPairing> = {
       },
       {
         question: "How are cleaning operatives vetted?",
-        answer: "Cleaning contractors register their attending operatives in the EntireFM workforce matrix, attaching verified DBS certificates and training credentials.",
+        answer: "Cleaning contractors register their attending operatives in the TAFM workforce matrix, attaching verified DBS certificates and training credentials.",
       },
     ],
   },

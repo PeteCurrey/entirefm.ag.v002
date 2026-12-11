@@ -1,4 +1,4 @@
-# EntireFM Meter & Ingestion Data Model
+# TAFM Meter & Ingestion Data Model
 
 ## 1. Multi-Utility Meter Schema
 - **Utilities**: Electricity, Natural Gas, Mains Water, District Heat, Chilled Water, Solar Generation / Export.

@@ -36,11 +36,11 @@ export function AdminAccessDeniedClient({ session }: AdminAccessDeniedClientProp
   }
 
   return (
-    <div className="min-h-screen bg-[#050811] text-[#E2E8F0] flex flex-col justify-between selection:bg-[#EA580C]/30 selection:text-white font-sans antialiased">
+    <div className="min-h-screen bg-[#050811] text-[#E2E8F0] flex flex-col justify-between selection:bg-[#FF7A00]/30 selection:text-white font-sans antialiased">
       {/* Top Header */}
       <header className="h-16 border-b border-white/[0.08] bg-[#050811]/90 backdrop-blur-md px-6 sm:px-10 flex items-center justify-between">
         <Link href="/" className="text-[17px] font-extralight tracking-[0.08em] text-white">
-          Entire<span className="font-bold text-[#EA580C]">FM</span>
+          T<span className="font-bold text-[#FF7A00]">A</span>FM
         </Link>
 
         <Link
@@ -69,7 +69,7 @@ export function AdminAccessDeniedClient({ session }: AdminAccessDeniedClientProp
                 Access Denied
               </h1>
               <p className="mt-2 text-[13px] font-light leading-relaxed text-slate-300">
-                You do not have permission to access EntireFM Administration.
+                You do not have permission to access TAFM Administration.
               </p>
             </div>
 
@@ -87,14 +87,14 @@ export function AdminAccessDeniedClient({ session }: AdminAccessDeniedClientProp
             </div>
 
             <p className="mb-6 text-[12.5px] font-light leading-relaxed text-slate-400">
-              The EntireFM Operations Control Centre is strictly limited to internal EntireFM corporate management and dispatch personnel. Your session is active and valid for your assigned operational portal.
+              The TAFM Operations Control Centre is strictly limited to internal TAFM corporate management and dispatch personnel. Your session is active and valid for your assigned operational portal.
             </p>
 
             {/* Action Buttons */}
             <div className="space-y-3">
               <Link
                 href={returnPortalUrl}
-                className="w-full flex items-center justify-center gap-2 rounded-sm bg-[#EA580C] hover:bg-[#EA580C]/90 py-2.5 text-[13.5px] font-medium text-white shadow-lg transition-all duration-200"
+                className="w-full flex items-center justify-center gap-2 rounded-sm bg-[#FF7A00] hover:bg-[#FF7A00]/90 py-2.5 text-[13.5px] font-medium text-white shadow-lg transition-all duration-200"
               >
                 Return to {returnPortalName}
                 <ArrowRight className="w-4 h-4" />
@@ -117,7 +117,7 @@ export function AdminAccessDeniedClient({ session }: AdminAccessDeniedClientProp
       {/* Footer */}
       <footer className="h-12 border-t border-white/[0.06] bg-[#050811]/80 px-6 flex items-center justify-between text-[11px] font-normal text-slate-500">
         <span>Security Audit Reference: SEC-403-ADM</span>
-        <span>EntireFM Unified Operations Platform</span>
+        <span>TAFM Unified Operations Platform</span>
       </footer>
     </div>
   );

@@ -1,4 +1,4 @@
-# EntireFM Operational AI Governance & Guardrails
+# TAFM Operational AI Governance & Guardrails
 
 ## 1. Allowed AI Capabilities
 - Detect anomalous reactive demand spikes on specific assets.

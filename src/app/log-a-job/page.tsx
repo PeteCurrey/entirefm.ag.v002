@@ -15,9 +15,9 @@ import { Footer } from '@/components/layout/Footer';
 import AiLogAJobClient from '@/app/clients/log-a-job/AiLogAJobClient';
 
 export const metadata: Metadata = {
-  title: 'Log a Job | Facilities Operations Desk — EntireFM',
+  title: { absolute: 'Log a Job | Facilities Operations Desk — TAFM' },
   description:
-    'Log reactive maintenance work orders, equipment repairs, and facility requests directly into EntireFM Operations Desk.',
+    'Log reactive maintenance work orders, equipment repairs, and facility requests directly into TAFM Operations Desk.',
 };
 
 export const dynamic = 'force-dynamic';

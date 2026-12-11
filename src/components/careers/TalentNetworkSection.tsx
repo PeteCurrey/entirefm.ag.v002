@@ -106,7 +106,7 @@ export function TalentNetworkSection() {
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-white/10 border border-white/15">
               <Sparkles className="w-3.5 h-3.5 text-brand-pink-light" />
               <span className="text-[11px] font-normal uppercase tracking-wider text-brand-pink-light">
-                ENTIREFM FUTURE TALENT NETWORK // SPECULATIVE APPLICATIONS
+                TAFM FUTURE TALENT NETWORK // SPECULATIVE APPLICATIONS
               </span>
             </div>
 
@@ -403,7 +403,7 @@ export function TalentNetworkSection() {
                       className="mt-0.5 rounded border-brand-edge-dark bg-brand-void text-brand-pink focus:ring-brand-pink"
                     />
                     <span>
-                      I consent to EntireFM retaining my profile and CV securely in the EntireFM Talent Pool for up to 24 months to be considered for future vacancies and operational opportunities in accordance with the{' '}
+                      I consent to TAFM retaining my profile and CV securely in the TAFM Talent Pool for up to 24 months to be considered for future vacancies and operational opportunities in accordance with the{' '}
                       <a href="/legal/privacy" target="_blank" className="text-brand-electric-bright underline">
                         Privacy Notice
                       </a>
@@ -420,7 +420,7 @@ export function TalentNetworkSection() {
                       <span>Registering Profile...</span>
                     ) : (
                       <>
-                        <span>Join EntireFM Talent Network</span>
+                        <span>Join TAFM Talent Network</span>
                         <ArrowRight className="w-4 h-4" />
                       </>
                     )}

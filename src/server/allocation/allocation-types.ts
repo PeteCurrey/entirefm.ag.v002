@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPPLIER OPPORTUNITY, DISPATCH & INTELLIGENT ALLOCATION (PHASE 5)
+ * TAFM SUPPLIER OPPORTUNITY, DISPATCH & INTELLIGENT ALLOCATION (PHASE 5)
  * =========================================================================
  * Full controlled workflow: Work Requirement -> Hard Eligibility Gates ->
  * Explainable Candidate Suitability -> Opportunities -> Responses ->

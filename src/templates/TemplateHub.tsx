@@ -298,7 +298,7 @@ export function TemplateHub({ route, content, hubType, items }: TemplateHubProps
           : (record?.h1 || r.path.replace(/^\//, '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()));
         const description = r.path === '/working-at-height-rope-access-bmu'
           ? 'Rope access, BMU and specialist high-level access for inspection, maintenance, façade works, reactive repairs and cleaning across complex commercial buildings.'
-          : (record?.heroIntro || record?.metaDescription || `Explore EntireFM's capabilities and service specifications for ${r.path.replace(/^\//, '').replace(/-/g, ' ')}.`);
+          : (record?.heroIntro || record?.metaDescription || `Explore TAFM's capabilities and service specifications for ${r.path.replace(/^\//, '').replace(/-/g, ' ')}.`);
 
         return {
           title,
@@ -318,9 +318,9 @@ export function TemplateHub({ route, content, hubType, items }: TemplateHubProps
             <ServiceHero
               eyebrow="NATIONAL REACH · REGIONAL OPERATIONS"
               title="Facilities Management Across the United Kingdom"
-              intro="EntireFM provides integrated Hard & Soft Facilities Management across major UK commercial centres. Direct mobile engineering, statutory compliance management, and single-source accountability delivered through regional operating corridors."
-              imageSrc="/images/editorial/entirefm-entirefm-premises-vans-2000w.webp"
-              imageAlt="EntireFM liveried mobile engineering fleet deployed across UK conurbations"
+              intro="TAFM provides integrated Hard & Soft Facilities Management across major UK commercial centres. Direct mobile engineering, statutory compliance management, and single-source accountability delivered through regional operating corridors."
+              imageSrc="/images/tafm/tafm-fleet-van.jpg"
+              imageAlt="TAFM liveried mobile engineering fleet deployed across UK conurbations"
               breadcrumbs={breadcrumbs}
               primaryCta={{ label: 'Discuss Your Estate', href: '#enquiry' }}
               secondaryCta={{ label: 'Verify Site Postcode', href: '#coverage-checker' }}
@@ -429,7 +429,7 @@ export function TemplateHub({ route, content, hubType, items }: TemplateHubProps
             <ServiceConversionSection
               serviceName="National Facilities Management"
               headline="Consolidate Your National or Regional Estate Under One Contract"
-              subheadline="Consult directly with EntireFM operations directors. We provide multi-site planned preventative maintenance, Hard & Soft FM, and single-dashboard CAFM compliance reporting."
+              subheadline="Consult directly with TAFM operations directors. We provide multi-site planned preventative maintenance, Hard & Soft FM, and single-dashboard CAFM compliance reporting."
               badgeText="NATIONAL ESTATE CONSULTATION"
               ctaButtonText="Request National Proposal"
               directDeskNote="Connecting directly with our UK regional operations team."

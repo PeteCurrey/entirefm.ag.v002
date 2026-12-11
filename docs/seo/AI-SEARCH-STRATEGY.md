@@ -1,4 +1,4 @@
-# EntireFM AI Search & Answer Engine Strategy
+# TAFM AI Search & Answer Engine Strategy
 
 ## 1. Core Principles
 1. **Answer-First Content**: Informational articles and guides answer the core question within the first 60–90 words before expanding into technical nuance.

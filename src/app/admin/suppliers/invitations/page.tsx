@@ -174,7 +174,7 @@ export default function AdminInvitationsPage() {
             <span>COMMERCIAL GOVERNANCE &bull; SUPPLIER NETWORK</span>
           </div>
           <h1 className="text-2xl font-light tracking-tight text-slate-900 mt-1">
-            EntireFM Invitation Codes
+            TAFM Invitation Codes
           </h1>
           <p className="text-xs text-slate-500 font-light mt-1">
             Issue and govern non-transferable invitation codes that waive contractor membership fees to £0.00 for invited supply chain partners.
@@ -381,7 +381,7 @@ export default function AdminInvitationsPage() {
                 <span className="text-[10px] uppercase tracking-widest text-brand-pink font-bold">
                   COMMERCIAL AUTHORISATION
                 </span>
-                <h2 className="text-lg font-bold mt-0.5">Issue EntireFM Invitation Code</h2>
+                <h2 className="text-lg font-bold mt-0.5">Issue TAFM Invitation Code</h2>
               </div>
               <button
                 onClick={() => setShowCreateModal(false)}
@@ -435,7 +435,7 @@ export default function AdminInvitationsPage() {
                     onChange={(e) => setNewTierEligibility(e.target.value as any)}
                     className="w-full p-2.5 border border-slate-200 rounded text-xs bg-white"
                   >
-                    <option value="ANY">EntireFM Supplier Membership (£95/yr)</option>
+                    <option value="ANY">TAFM Supplier Membership (£95/yr)</option>
                     <option value="TIER_1">Supplier Member (£95/yr)</option>
                   </select>
                 </div>

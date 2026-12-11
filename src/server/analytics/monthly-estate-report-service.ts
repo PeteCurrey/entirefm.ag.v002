@@ -1,5 +1,5 @@
 /**
- * ENTIREFM MONTHLY ESTATE REPORT SERVICE
+ * TAFM MONTHLY ESTATE REPORT SERVICE
  * ========================================
  * Automates the proactive distribution of monthly estate performance reports
  * to authorized client administrators and finance leads across all active client organisations.
@@ -64,8 +64,8 @@ export async function processMonthlyEstateReports(options: {
       // Synthesize an elevated client session for analytics computation
       const syntheticSession: UserSession = {
         personId: '00000000-0000-0000-0000-000000000000',
-        email: 'system-cron@entirefm.com',
-        name: 'EntireFM Performance Autopilot',
+        email: 'system-cron@tafm.co.uk',
+        name: 'TAFM Performance Autopilot',
         role: 'CLIENT_ADMIN',
         orgId: org.id,
         orgName: org.name,
@@ -162,7 +162,7 @@ export async function processMonthlyEstateReports(options: {
       category: 'OPERATIONS',
       severity: 'WARNING',
       reason: `Monthly Estate Report Autopilot encountered errors for ${errors.length} organisation(s): ${errors.map((e) => e.orgName).join(', ')}`,
-      actionUrl: '/admin/platform/clients',
+      actionUrl: '/admin/estate/clients',
       details: {
         totalClientOrgs: clientOrgs.length,
         skippedDormant,

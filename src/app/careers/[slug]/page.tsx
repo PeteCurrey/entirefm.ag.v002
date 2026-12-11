@@ -20,20 +20,20 @@ export async function generateMetadata({ params }: JobPageProps): Promise<Metada
   const vacancy = await getVacancyBySlug(slug);
 
   if (!vacancy) {
-    return { title: 'Role Not Found | EntireFM Careers' };
+    return { title: 'Role Not Found | TAFM Careers' };
   }
 
   return {
-    title: `${vacancy.title} — ${vacancy.location} | EntireFM Careers`,
+    title: `${vacancy.title} — ${vacancy.location} | TAFM Careers`,
     description: vacancy.summary,
     openGraph: {
-      title: `${vacancy.title} — ${vacancy.location} | EntireFM`,
+      title: `${vacancy.title} — ${vacancy.location} | TAFM`,
       description: vacancy.summary,
-      url: `https://entirefm.com/careers/${vacancy.slug}`,
+      url: `https://tafm.co.uk/careers/${vacancy.slug}`,
       type: 'article',
     },
     alternates: {
-      canonical: `https://entirefm.com/careers/${vacancy.slug}`,
+      canonical: `https://tafm.co.uk/careers/${vacancy.slug}`,
     },
   };
 }
@@ -54,7 +54,7 @@ export default async function JobDetailPage({ params }: JobPageProps) {
     description: vacancy.overview || vacancy.summary,
     identifier: {
       '@type': 'PropertyValue',
-      name: 'EntireFM',
+      name: 'TAFM',
       value: vacancy.reference,
     },
     datePosted: vacancy.postedDate,
@@ -67,9 +67,9 @@ export default async function JobDetailPage({ params }: JobPageProps) {
         : 'CONTRACTOR',
     hiringOrganization: {
       '@type': 'Organization',
-      name: 'EntireFM',
-      sameAs: 'https://entirefm.com',
-      logo: 'https://entirefm.com/branding/EntireFM%20Branding%20001.png',
+      name: 'TAFM',
+      sameAs: 'https://tafm.co.uk',
+      logo: 'https://tafm.co.uk/branding/TAFM%20Branding%20001.png',
     },
     jobLocation: {
       '@type': 'Place',

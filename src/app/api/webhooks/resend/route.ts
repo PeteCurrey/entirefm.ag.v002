@@ -138,17 +138,17 @@ export async function POST(req: Request) {
   if (editionId && isDbConfigured() && email) {
     try {
       if (eventType === 'email.delivered') {
-        await dbQuery(`lobby_daily_delivery_logs?edition_id=eq.${editionId}&email=eq.${encodeURIComponent(email)}`, {
+        await dbQuery(`lobby_daily_delivery_logs?edition_id=eq.${encodeURIComponent(editionId)}&email=eq.${encodeURIComponent(email)}`, {
           method: 'PATCH',
           body: { status: 'DELIVERED', delivered_at: new Date().toISOString() },
         });
       } else if (eventType === 'email.opened') {
-        await dbQuery(`lobby_daily_delivery_logs?edition_id=eq.${editionId}&email=eq.${encodeURIComponent(email)}`, {
+        await dbQuery(`lobby_daily_delivery_logs?edition_id=eq.${encodeURIComponent(editionId)}&email=eq.${encodeURIComponent(email)}`, {
           method: 'PATCH',
           body: { opened_at: new Date().toISOString() },
         });
       } else if (eventType === 'email.clicked') {
-        await dbQuery(`lobby_daily_delivery_logs?edition_id=eq.${editionId}&email=eq.${encodeURIComponent(email)}`, {
+        await dbQuery(`lobby_daily_delivery_logs?edition_id=eq.${encodeURIComponent(editionId)}&email=eq.${encodeURIComponent(email)}`, {
           method: 'PATCH',
           body: { clicked_at: new Date().toISOString() },
         });

@@ -39,7 +39,7 @@ function assert(condition: boolean, message: string): void {
 
 async function runAllTests() {
   console.log('═══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM CROSS-SYSTEM DISPATCH GUARDS TEST SUITE');
+  console.log('  TAFM CROSS-SYSTEM DISPATCH GUARDS TEST SUITE');
   console.log('═══════════════════════════════════════════════════════════════\n');
 
   if (!isDbConfigured()) {
@@ -125,7 +125,7 @@ async function runAllTests() {
           site_city: 'Manchester',
           priority: 'P2_URGENT',
           commercial_basis: 'NOT_TO_EXCEED',
-          issued_by: 'test@entirefm.com',
+          issued_by: 'test@tafm.co.uk',
         });
       } catch (err: any) {
         rejected = true;
@@ -191,7 +191,7 @@ async function runAllTests() {
       site_city: 'Manchester',
       priority: 'P2_URGENT',
       commercial_basis: 'QUOTED',
-      issued_by: 'ops@entirefm.com',
+      issued_by: 'ops@tafm.co.uk',
     });
     marketplaceOppId = createdOpp.id;
 
@@ -249,7 +249,7 @@ async function runAllTests() {
     const withdrawResult = await withdrawSupplierOpportunity({
       opportunity_id: marketplaceOppId,
       reason: 'Guard test: escalating to System B autonomous dispatch',
-      withdrawn_by: 'ops.test@entirefm.com',
+      withdrawn_by: 'ops.test@tafm.co.uk',
     });
 
     assert(withdrawResult.success === true, 'withdrawSupplierOpportunity returned success');
@@ -275,7 +275,7 @@ async function runAllTests() {
     );
     assert(Boolean(messages && messages.length > 0), 'Contractor withdrawal notification recorded in communication_messages');
     assert(
-      Boolean(messages?.[0]?.body?.includes('withdrawn from the EntireFM contractor marketplace')),
+      Boolean(messages?.[0]?.body?.includes('withdrawn from the TAFM contractor marketplace')),
       'Notification body explains marketplace withdrawal clearly'
     );
 
@@ -283,7 +283,7 @@ async function runAllTests() {
     const idempotentWithdraw = await withdrawSupplierOpportunity({
       opportunity_id: marketplaceOppId,
       reason: 'Duplicate withdrawal attempt',
-      withdrawn_by: 'ops.test@entirefm.com',
+      withdrawn_by: 'ops.test@tafm.co.uk',
     });
     assert(idempotentWithdraw.success === true, 'Duplicate withdrawal is idempotent (no error)');
     assert(idempotentWithdraw.notified_contractors === 0, 'Idempotent withdrawal sends 0 notifications');
@@ -316,7 +316,7 @@ async function runAllTests() {
       site_city: 'Manchester',
       priority: 'P3_STANDARD',
       commercial_basis: 'CONTRACT_RATE',
-      issued_by: 'test@entirefm.com',
+      issued_by: 'test@tafm.co.uk',
     });
     // Manually patch to AWARDED status
     await dbQuery(`supplier_opportunities?id=eq.${encodeURIComponent(awardedOpp.id)}`, {
@@ -329,7 +329,7 @@ async function runAllTests() {
       await withdrawSupplierOpportunity({
         opportunity_id: awardedOpp.id,
         reason: 'Test — should fail',
-        withdrawn_by: 'ops@entirefm.com',
+        withdrawn_by: 'ops@tafm.co.uk',
       });
     } catch {
       awardWithdrawRejected = true;
@@ -432,7 +432,7 @@ async function runAllTests() {
         site_city: 'Leeds',
         priority: 'P3_STANDARD',
         commercial_basis: 'CONTRACT_RATE',
-        issued_by: 'ops@entirefm.com',
+        issued_by: 'ops@tafm.co.uk',
       }),
       createSupplierOpportunity({
         requirement_id: reqC2.id,
@@ -445,7 +445,7 @@ async function runAllTests() {
         site_city: 'Leeds',
         priority: 'P3_STANDARD',
         commercial_basis: 'CONTRACT_RATE',
-        issued_by: 'ops@entirefm.com',
+        issued_by: 'ops@tafm.co.uk',
       }),
     ]);
 

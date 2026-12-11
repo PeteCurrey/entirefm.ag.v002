@@ -219,7 +219,7 @@ export function AdminApplicationReviewClient({ draft, rfis: initialRfis, decisio
                 : status === 'DECLINED'
                 ? 'bg-rose-100 text-rose-800'
                 : status === 'INFORMATION_REQUIRED'
-                ? 'bg-purple-100 text-purple-800'
+                ? 'bg-brand-tint-100 text-brand-electric-ink'
                 : status === 'REGISTRATION_CLASSIFICATION_REQUIRED'
                 ? 'bg-orange-100 text-orange-800'
                 : 'bg-slate-900 text-white'

@@ -1,5 +1,5 @@
 /**
- * EntireFM Unified Operations Platform
+ * TAFM Unified Operations Platform
  * Phase 0H — Finance Automation + Invoice Intelligence Test Suite
  *
  * Scenarios Tested:
@@ -63,11 +63,11 @@ function assert(condition: boolean, message: string) {
 
 const mockFinanceSession: UserSession = {
   personId: 'p-fin-001',
-  email: 'finance@entirefm.com',
+  email: 'finance@tafm.co.uk',
   name: 'Finance Controller',
   role: 'FINANCE',
   orgId: 'org-efm-001',
-  orgName: 'EntireFM Internal',
+  orgName: 'TAFM Internal',
   orgType: 'ENTIREFM',
   permissions: ['finance:read', 'finance:write', 'finance:approve', 'finance:billing', 'finance:admin'],
   scopes: [],
@@ -76,11 +76,11 @@ const mockFinanceSession: UserSession = {
 
 const mockOpsSession: UserSession = {
   personId: 'p-ops-001',
-  email: 'ops@entirefm.com',
+  email: 'ops@tafm.co.uk',
   name: 'Operations Manager',
   role: 'OPERATIONS_MANAGER',
   orgId: 'org-efm-001',
-  orgName: 'EntireFM Internal',
+  orgName: 'TAFM Internal',
   orgType: 'ENTIREFM',
   permissions: ['operations:read', 'operations:write'],
   scopes: [],
@@ -89,7 +89,7 @@ const mockOpsSession: UserSession = {
 
 async function runTests() {
   console.log('\n======================================================');
-  console.log('ENTIREFM PHASE 0H — FINANCE AUTOMATION TEST SUITE');
+  console.log('TAFM PHASE 0H — FINANCE AUTOMATION TEST SUITE');
   console.log('======================================================\n');
 
   // ----------------------------------------------------------

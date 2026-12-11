@@ -8,7 +8,7 @@ import {
 
 async function testAccreditationRemediationSuite() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER ONBOARDING — ACCREDITATION REMEDIATION    ');
+  console.log('  TAFM SUPPLIER ONBOARDING — ACCREDITATION REMEDIATION    ');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   // 1. Verify Canonical Accreditation Metadata Registry

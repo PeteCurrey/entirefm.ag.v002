@@ -2,14 +2,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { intelligenceStore } from '@/server/blog/intelligence-store';
 
-export const metadata: Metadata = { title: 'Query & Content Opportunities | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Query & Content Opportunities | TAFM Admin' };
 
 export default function OpportunitiesPage() {
   const opportunities = intelligenceStore.opportunities;
 
   const decisionBadge = (d: string) => {
     if (d.startsWith('UPDATE') || d.startsWith('EXPAND')) return 'bg-blue-900/40 text-blue-300';
-    if (d.startsWith('CREATE')) return 'bg-purple-900/40 text-purple-300';
+    if (d.startsWith('CREATE')) return 'bg-brand-carbon/40 text-brand-electric-bright';
     if (d.startsWith('IMPROVE')) return 'bg-emerald-900/40 text-emerald-300';
     return 'bg-zinc-800 text-zinc-400';
   };
@@ -20,7 +20,7 @@ export default function OpportunitiesPage() {
         <div>
           <h1 className="text-2xl font-extralight text-white">Search-Query Opportunity Engine</h1>
           <p className="text-sm text-zinc-400 mt-1">
-            Real search demand mapped against existing EntireFM page authority (Existing URL First policy)
+            Real search demand mapped against existing TAFM page authority (Existing URL First policy)
           </p>
         </div>
         <Link

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ESTATE & ASSET DOMAIN MODULE (Phase 0B CAFM Operations Core)
+ * TAFM ESTATE & ASSET DOMAIN MODULE (Phase 0B CAFM Operations Core)
  * ====================================================================
  * Canonical Estate Hierarchy:
  * ClientAccount -> Contract -> Portfolio -> Site -> Building -> FloorZone -> Space -> System -> Asset -> Component
@@ -7,6 +7,14 @@
 
 import { dbQuery } from '../db/client';
 import { geocodePostcode } from '../geo/geocoding';
+import {
+  scopeReachesSite,
+  scopeToFilter,
+  scopeToSiteFilter,
+  SYSTEM_SCOPE,
+  type QueryScope,
+  type TenantColumns,
+} from '@/server/identity/scope';
 
 export interface ClientAccount {
   id: string;
@@ -384,19 +392,48 @@ export async function listPortfolios(clientAccountId?: string): Promise<Portfoli
   return [];
 }
 
-export async function listSites(filters?: { clientAccountId?: string; status?: string }): Promise<Site[]> {
+// --------------------------------------------------------------------------
+// TENANCY
+// --------------------------------------------------------------------------
+
+const SITE_TENANCY: TenantColumns = { organisation: 'organisation_id', site: 'id' };
+
+
+export async function listSites(filters: {
+  /** Required: the session this query is made for, or SYSTEM_SCOPE. */
+  scope: QueryScope;
+  clientAccountId?: string;
+  status?: string;
+}): Promise<Site[]> {
+  // `sites` carries organisation_id, so a client is pinned by predicate. A
+  // contractor has no ownership column here, so it is scoped to the sites it
+  // actually holds work on, resolved from its work orders.
+  const tenancy =
+    filters.scope && filters.scope !== SYSTEM_SCOPE && filters.scope.orgType !== 'CLIENT'
+      ? await scopeToSiteFilter(filters.scope, 'id')
+      : scopeToFilter(filters.scope, SITE_TENANCY);
+  if (tenancy.denyAll) return [];
+
   let endpoint = 'sites?select=*,organisation:organisations(name),client_account:client_accounts(name)&order=name.asc';
-  if (filters?.clientAccountId) endpoint += `&client_account_id=eq.${encodeURIComponent(filters.clientAccountId)}`;
-  if (filters?.status) endpoint += `&status=eq.${encodeURIComponent(filters.status)}`;
+  endpoint += tenancy.filter;
+  if (filters.clientAccountId) endpoint += `&client_account_id=eq.${encodeURIComponent(filters.clientAccountId)}`;
+  if (filters.status) endpoint += `&status=eq.${encodeURIComponent(filters.status)}`;
   const { data } = await dbQuery<Site[]>(endpoint);
   return data || [];
 }
 
-export async function getSite(id: string): Promise<Site | null> {
+export async function getSite(id: string, scope: QueryScope): Promise<Site | null> {
   const { data } = await dbQuery<Site[]>(
     `sites?id=eq.${encodeURIComponent(id)}&select=*,organisation:organisations(name),client_account:client_accounts(name)&limit=1`
   );
-  return data?.[0] || null;
+  const site = data?.[0] || null;
+  if (!site) return null;
+  // Checked after the read, not before: the row's own organisation_id is what
+  // decides, so a caller cannot reach another tenant's site by guessing an id.
+  if (!(await scopeReachesSite(scope, site.id, (site as { organisation_id?: string }).organisation_id))) {
+    return null;
+  }
+  return site;
 }
 
 export async function createSite(params: {
@@ -475,20 +512,37 @@ export async function createSite(params: {
   return data[0];
 }
 
-export async function listAssets(filters?: { siteId?: string; category?: string; criticality?: string }): Promise<Asset[]> {
+export async function listAssets(filters: {
+  /** Required: the session this query is made for, or SYSTEM_SCOPE. */
+  scope: QueryScope;
+  siteId?: string;
+  category?: string;
+  criticality?: string;
+}): Promise<Asset[]> {
+  // `assets` has no organisation column — tenancy runs through site_id — so the
+  // caller's reach is resolved to a concrete site list before querying.
+  const tenancy = await scopeToSiteFilter(filters.scope, 'site_id');
+  if (tenancy.denyAll) return [];
+
   let endpoint = 'assets?select=*,site:sites(name,site_code,address_line1,postcode)&order=asset_reference.asc';
-  if (filters?.siteId) endpoint += `&site_id=eq.${encodeURIComponent(filters.siteId)}`;
-  if (filters?.category) endpoint += `&category=eq.${encodeURIComponent(filters.category)}`;
-  if (filters?.criticality) endpoint += `&criticality=eq.${encodeURIComponent(filters.criticality)}`;
+  endpoint += tenancy.filter;
+  if (filters.siteId) endpoint += `&site_id=eq.${encodeURIComponent(filters.siteId)}`;
+  if (filters.category) endpoint += `&category=eq.${encodeURIComponent(filters.category)}`;
+  if (filters.criticality) endpoint += `&criticality=eq.${encodeURIComponent(filters.criticality)}`;
   const { data } = await dbQuery<Asset[]>(endpoint);
   return data || [];
 }
 
-export async function getAsset(id: string): Promise<Asset | null> {
+export async function getAsset(id: string, scope: QueryScope): Promise<Asset | null> {
   const { data } = await dbQuery<Asset[]>(
     `assets?id=eq.${encodeURIComponent(id)}&select=*,site:sites(name,site_code,address_line1,postcode)&limit=1`
   );
-  return data?.[0] || null;
+  const asset = data?.[0] || null;
+  if (!asset) return null;
+  if (!(await scopeReachesSite(scope, (asset as { site_id?: string }).site_id || ''))) {
+    return null;
+  }
+  return asset;
 }
 
 export async function createAsset(params: {
@@ -640,7 +694,9 @@ export async function updateSite(
     throw new Error(`Failed to update site: ${error}`);
   }
 
-  const updated = await getSite(id);
+  // The caller's authorisation was checked before the write; this is the
+  // read-back of the row we just wrote, so it is a platform read.
+  const updated = await getSite(id, SYSTEM_SCOPE);
   if (!updated) {
     throw new Error(`Site not found after update: ${id}`);
   }

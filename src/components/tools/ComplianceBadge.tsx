@@ -48,9 +48,9 @@ const CLASSIFICATION_CONFIG: Record<
   },
   RISK_BASED_SITE_SPECIFIC: {
     label: 'RISK ASSESSMENT',
-    bgClass: 'bg-purple-50',
-    borderClass: 'border-purple-200',
-    textClass: 'text-purple-700',
+    bgClass: 'bg-brand-tint-50',
+    borderClass: 'border-brand-tint-200',
+    textClass: 'text-brand-electric-ink',
     explanation: 'Task frequency or scope determined by on-site risk assessment and equipment duty cycle rather than a rigid calendar interval.',
   },
   INDUSTRY_BEST_PRACTICE: {

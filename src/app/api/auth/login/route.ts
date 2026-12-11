@@ -33,11 +33,11 @@ export async function POST(request: Request) {
     if (legacyAdminPass && (emailOrUsername === legacyAdminPass || password === legacyAdminPass)) {
       const session = {
         personId: '00000000-0000-0000-0000-000000000001',
-        email: 'ops@entirefm.com',
-        name: 'EntireFM Operations',
+        email: 'ops@tafm.co.uk',
+        name: 'TAFM Operations',
         role: 'CEO' as RoleCode,
         orgId: '00000000-0000-0000-0000-000000000000',
-        orgName: 'EntireFM Internal Operations',
+        orgName: 'TAFM Internal Operations',
         orgType: 'ENTIREFM' as OrgType,
         activeApplication: 'ADMIN' as ApplicationPortal,
         permissions: getRolePermissions('CEO'),
@@ -68,16 +68,16 @@ export async function POST(request: Request) {
 
     // Default bootstrap account
     if (
-      emailOrUsername.toLowerCase() === 'admin@entirefm.com' &&
+      emailOrUsername.toLowerCase() === 'admin@tafm.co.uk' &&
       (password === 'EntireAdmin2014!!' || (legacyAdminPass && password === legacyAdminPass))
     ) {
       const session = {
         personId: '00000000-0000-0000-0000-000000000001',
-        email: 'admin@entirefm.com',
-        name: 'EntireFM Administrator',
+        email: 'admin@tafm.co.uk',
+        name: 'TAFM Administrator',
         role: 'SUPER_ADMIN' as RoleCode,
         orgId: '00000000-0000-0000-0000-000000000000',
-        orgName: 'EntireFM Headquarters',
+        orgName: 'TAFM Headquarters',
         orgType: 'ENTIREFM' as OrgType,
         activeApplication: 'ADMIN' as ApplicationPortal,
         permissions: getRolePermissions('SUPER_ADMIN'),
@@ -136,7 +136,7 @@ export async function POST(request: Request) {
       const primary = allMemberships[0];
       const roleCode = (primary.role?.code || 'HELPDESK_USER') as RoleCode;
       const orgType = (primary.organisation?.org_type || 'ENTIREFM') as OrgType;
-      const orgName = primary.organisation?.name || 'EntireFM';
+      const orgName = primary.organisation?.name || 'TAFM';
       const orgId = primary.organisation_id || '00000000-0000-0000-0000-000000000000';
       const scopes = (primary.scopes || []).map((s: any) => ({
         type: s.scope_type,

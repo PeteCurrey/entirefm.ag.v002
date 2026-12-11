@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CONTRACTOR BUSINESS CALCULATION ENGINE (CP-08)
+ * TAFM CONTRACTOR BUSINESS CALCULATION ENGINE (CP-08)
  * ========================================================
  * Pure deterministic financial calculation core.
  * Lobby-ready, sister-platform ready, and independently testable.

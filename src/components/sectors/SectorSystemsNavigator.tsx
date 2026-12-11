@@ -28,7 +28,7 @@ export function SectorSystemsNavigator({
   headline,
   subheadline,
   groups,
-  fallbackImage = '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
+  fallbackImage = '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
 }: SectorSystemsNavigatorProps) {
   const [activeIndex, setActiveIndex] = useState(0);
   const [mobileOpenIndex, setMobileOpenIndex] = useState<number | null>(0);

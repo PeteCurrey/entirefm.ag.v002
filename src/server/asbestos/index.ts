@@ -1,5 +1,5 @@
 /**
- * ENTIREFM STATUTORY ASBESTOS GOVERNANCE & JOB-SCOPE CONTROL
+ * TAFM STATUTORY ASBESTOS GOVERNANCE & JOB-SCOPE CONTROL
  * ==========================================================
  * Control of Asbestos Regulations 2012 (CAR 2012 / Regulation 4 Duty to Manage).
  *
@@ -17,7 +17,7 @@ export type AsbestosScopeStatus =
   | 'PRESUMED_ACM' // Presumed ACM present in or adjacent to work area; precautions required
   | 'SURVEY_REQUIRED' // Refurbishment / demolition survey required before intrusive work
   | 'INFORMATION_REQUIRED' // Dutyholder information not yet furnished by client
-  | 'SPECIALIST_REVIEW_REQUIRED' // Complex risk / suspected ACM requiring EntireFM QHSE clearance
+  | 'SPECIALIST_REVIEW_REQUIRED' // Complex risk / suspected ACM requiring TAFM QHSE clearance
   | 'WORK_BLOCKED'; // Intrusive work strictly prohibited until competent survey is completed
 
 export interface AsbestosDocumentAudit {

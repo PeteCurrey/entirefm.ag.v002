@@ -161,7 +161,7 @@ export function TeamPageClient({ initialMembers }: Props) {
         }
 
         setMembers((prev) => [data.member, ...prev]);
-        setSuccessMessage(`Successfully added ${formFirstName} ${formLastName} to EntireFM team.`);
+        setSuccessMessage(`Successfully added ${formFirstName} ${formLastName} to TAFM team.`);
         setIsAddModalOpen(false);
         resetForm();
       }
@@ -253,8 +253,8 @@ export function TeamPageClient({ initialMembers }: Props) {
       {/* Header */}
       <AdminPageHeader
         category="Internal Operations"
-        title="EntireFM Team"
-        description="Authorised EntireFM personnel, operational capabilities, account managers, and system roles."
+        title="TAFM Team"
+        description="Authorised TAFM personnel, operational capabilities, account managers, and system roles."
         action={
           <Button
             variant="primary"
@@ -282,7 +282,7 @@ export function TeamPageClient({ initialMembers }: Props) {
 
       {/* KPI Metric Summary Strip */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-        <div className="rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] p-4 shadow-xs">
+        <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 shadow-xs">
           <div className="flex items-center justify-between">
             <span className="text-[11.5px] font-medium uppercase tracking-wider text-[#686866]">
               Total Personnel
@@ -295,7 +295,7 @@ export function TeamPageClient({ initialMembers }: Props) {
           </div>
         </div>
 
-        <div className="rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] p-4 shadow-xs">
+        <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 shadow-xs">
           <div className="flex items-center justify-between">
             <span className="text-[11.5px] font-medium uppercase tracking-wider text-[#686866]">
               Active Personnel
@@ -308,12 +308,12 @@ export function TeamPageClient({ initialMembers }: Props) {
           </div>
         </div>
 
-        <div className="rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] p-4 shadow-xs">
+        <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 shadow-xs">
           <div className="flex items-center justify-between">
             <span className="text-[11.5px] font-medium uppercase tracking-wider text-[#686866]">
               Account Managers
             </span>
-            <Briefcase className="h-4 w-4 text-[#EA580C]" />
+            <Briefcase className="h-4 w-4 text-[#FF7A00]" />
           </div>
           <div className="mt-2 flex items-baseline gap-2">
             <span className="text-2xl font-light text-[#101010]">{metrics.accountManagers}</span>
@@ -321,7 +321,7 @@ export function TeamPageClient({ initialMembers }: Props) {
           </div>
         </div>
 
-        <div className="rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] p-4 shadow-xs">
+        <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 shadow-xs">
           <div className="flex items-center justify-between">
             <span className="text-[11.5px] font-medium uppercase tracking-wider text-[#686866]">
               Operations &amp; Dispatch
@@ -336,22 +336,22 @@ export function TeamPageClient({ initialMembers }: Props) {
       </div>
 
       {/* Filter and Search Bar */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#FFFFFF] p-3 rounded-[10px] border border-[#E4E4E1]">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#FFFFFF] p-3 rounded-[10px] border border-[#E4E7ED]">
         <div className="relative w-full sm:max-w-md">
-          <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-[#9B9B97]" />
+          <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-[#8B96A7]" />
           <input
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search by name, email, role, or title..."
-            className="w-full rounded-[6px] border border-[#E4E4E1] bg-[#FAFAF8] pl-9 pr-3 py-1.5 text-[12.5px] text-[#101010] placeholder-[#9B9B97] focus:border-[#EA580C] focus:bg-[#FFFFFF] focus:outline-none"
+            className="w-full rounded-[6px] border border-[#E4E7ED] bg-[#FBFBFA] pl-9 pr-3 py-1.5 text-[12.5px] text-[#101010] placeholder-[#8B96A7] focus:border-[#FF7A00] focus:bg-[#FFFFFF] focus:outline-none"
           />
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
           {/* Role Filter */}
-          <div className="flex items-center gap-1 bg-[#FAFAF8] p-1 rounded-[6px] border border-[#E4E4E1] text-[11.5px]">
-            <span className="text-[#9B9B97] px-1 text-[11px] uppercase font-medium">Role:</span>
+          <div className="flex items-center gap-1 bg-[#FBFBFA] p-1 rounded-[6px] border border-[#E4E7ED] text-[11.5px]">
+            <span className="text-[#8B96A7] px-1 text-[11px] uppercase font-medium">Role:</span>
             <select
               value={roleFilter}
               onChange={(e) => setRoleFilter(e.target.value)}
@@ -367,15 +367,15 @@ export function TeamPageClient({ initialMembers }: Props) {
           </div>
 
           {/* Status Filter */}
-          <div className="flex items-center gap-1 bg-[#FAFAF8] p-1 rounded-[6px] border border-[#E4E4E1] text-[11.5px]">
-            <span className="text-[#9B9B97] px-1 text-[11px] uppercase font-medium">Status:</span>
+          <div className="flex items-center gap-1 bg-[#FBFBFA] p-1 rounded-[6px] border border-[#E4E7ED] text-[11.5px]">
+            <span className="text-[#8B96A7] px-1 text-[11px] uppercase font-medium">Status:</span>
             {['ALL', 'ACTIVE', 'INACTIVE'].map((status) => (
               <button
                 key={status}
                 onClick={() => setStatusFilter(status)}
                 className={`px-2 py-0.5 rounded-[4px] font-medium transition-all ${
                   statusFilter === status
-                    ? 'bg-[#FFFFFF] text-[#101010] shadow-xs border border-[#E4E4E1]'
+                    ? 'bg-[#FFFFFF] text-[#101010] shadow-xs border border-[#E4E7ED]'
                     : 'text-[#686866] hover:text-[#101010]'
                 }`}
               >
@@ -388,8 +388,8 @@ export function TeamPageClient({ initialMembers }: Props) {
 
       {/* Main Table */}
       {filteredMembers.length === 0 ? (
-        <div className="rounded-[10px] border border-dashed border-[#E4E4E1] bg-[#FFFFFF] p-12 text-center space-y-3">
-          <Users className="h-10 w-10 text-[#9B9B97] mx-auto" />
+        <div className="rounded-[10px] border border-dashed border-[#E4E7ED] bg-[#FFFFFF] p-12 text-center space-y-3">
+          <Users className="h-10 w-10 text-[#8B96A7] mx-auto" />
           <h3 className="text-base font-light text-[#101010]">No team members found</h3>
           <p className="text-xs text-[#686866] max-w-sm mx-auto">
             No personnel match your search filters. Clear filters or add a new team member.
@@ -407,10 +407,10 @@ export function TeamPageClient({ initialMembers }: Props) {
           </Button>
         </div>
       ) : (
-        <div className="overflow-x-auto rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] shadow-xs">
+        <div className="overflow-x-auto rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-xs">
           <table className="w-full min-w-[55rem] border-collapse text-left text-[12.5px]">
             <thead>
-              <tr className="border-b border-[#E4E4E1] bg-[#FAFAF8] text-[11px] font-normal uppercase tracking-wider text-[#686866]">
+              <tr className="border-b border-[#E4E7ED] bg-[#FBFBFA] text-[11px] font-normal uppercase tracking-wider text-[#686866]">
                 <th className="px-4 py-3">Team Member</th>
                 <th className="px-4 py-3">Operational Role</th>
                 <th className="px-4 py-3">Job Title</th>
@@ -419,17 +419,17 @@ export function TeamPageClient({ initialMembers }: Props) {
                 <th className="px-4 py-3 text-right">Actions</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E4E4E1]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {filteredMembers.map((m) => {
                 const isActive = m.person_status === 'ACTIVE';
                 const isToggling = togglingMemberId === m.person_id;
 
                 return (
-                  <tr key={m.person_id} className="hover:bg-[#FAFAF8] transition-colors">
+                  <tr key={m.person_id} className="hover:bg-[#FBFBFA] transition-colors">
                     {/* Name & Initials */}
                     <td className="px-4 py-3.5">
                       <div className="flex items-center gap-3">
-                        <div className="h-8 w-8 rounded-full bg-[#FAFAF8] border border-[#E4E4E1] flex items-center justify-center font-medium text-[11.5px] text-[#101010]">
+                        <div className="h-8 w-8 rounded-full bg-[#FBFBFA] border border-[#E4E7ED] flex items-center justify-center font-medium text-[11.5px] text-[#101010]">
                           {m.first_name?.[0]}
                           {m.last_name?.[0]}
                         </div>
@@ -438,7 +438,7 @@ export function TeamPageClient({ initialMembers }: Props) {
                             {m.first_name} {m.last_name}
                           </div>
                           <div className="font-normal text-[11px] text-[#686866] flex items-center gap-1">
-                            <Mail className="h-3 w-3 text-[#9B9B97]" />
+                            <Mail className="h-3 w-3 text-[#8B96A7]" />
                             {m.email}
                           </div>
                         </div>
@@ -452,7 +452,7 @@ export function TeamPageClient({ initialMembers }: Props) {
                           m.role_code === 'ACCOUNT_MANAGER'
                             ? 'bg-orange-50 text-orange-800 border border-orange-200'
                             : m.role_code === 'ADMINISTRATOR' || m.role_code === 'CEO' || m.role_code === 'SUPER_ADMIN'
-                            ? 'bg-purple-50 text-purple-800 border border-purple-200'
+                            ? 'bg-brand-tint-50 text-brand-electric-ink border border-brand-tint-200'
                             : m.role_code === 'OPERATIONS_MANAGER' || m.role_code === 'OPERATIONS_USER'
                             ? 'bg-blue-50 text-blue-800 border border-blue-200'
                             : m.role_code === 'FINANCE'
@@ -475,11 +475,11 @@ export function TeamPageClient({ initialMembers }: Props) {
                     <td className="px-4 py-3.5">
                       {m.phone ? (
                         <div className="flex items-center gap-1 text-[11.5px] text-[#101010]">
-                          <Phone className="h-3 w-3 text-[#9B9B97]" />
+                          <Phone className="h-3 w-3 text-[#8B96A7]" />
                           {m.phone}
                         </div>
                       ) : (
-                        <span className="text-[11.5px] text-[#9B9B97]">—</span>
+                        <span className="text-[11.5px] text-[#8B96A7]">—</span>
                       )}
                     </td>
 
@@ -540,8 +540,8 @@ export function TeamPageClient({ initialMembers }: Props) {
       {/* ── Add / Edit Team Member Modal ── */}
       {isAddModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/40 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-[#FFFFFF] rounded-[12px] border border-[#E4E4E1] max-w-lg w-full p-6 space-y-4 shadow-2xl animate-in zoom-in-95 duration-150">
-            <div className="flex items-center justify-between pb-3 border-b border-[#E4E4E1]">
+          <div className="bg-[#FFFFFF] rounded-[12px] border border-[#E4E7ED] max-w-lg w-full p-6 space-y-4 shadow-2xl animate-in zoom-in-95 duration-150">
+            <div className="flex items-center justify-between pb-3 border-b border-[#E4E7ED]">
               <div>
                 <h3 className="text-base font-light text-[#101010]">
                   {editingMember ? 'Edit Team Member' : 'Add Internal Team Member'}
@@ -549,12 +549,12 @@ export function TeamPageClient({ initialMembers }: Props) {
                 <p className="text-xs text-[#686866]">
                   {editingMember
                     ? 'Update profile details and operational role.'
-                    : 'Add a new EntireFM team member and assign their system capabilities.'}
+                    : 'Add a new TAFM team member and assign their system capabilities.'}
                 </p>
               </div>
               <button
                 onClick={() => setIsAddModalOpen(false)}
-                className="text-[#9B9B97] hover:text-[#101010]"
+                className="text-[#8B96A7] hover:text-[#101010]"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -579,7 +579,7 @@ export function TeamPageClient({ initialMembers }: Props) {
                     value={formFirstName}
                     onChange={(e) => setFormFirstName(e.target.value)}
                     placeholder="e.g. Alex"
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
 
@@ -593,7 +593,7 @@ export function TeamPageClient({ initialMembers }: Props) {
                     value={formLastName}
                     onChange={(e) => setFormLastName(e.target.value)}
                     placeholder="e.g. Sterling"
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
               </div>
@@ -608,13 +608,13 @@ export function TeamPageClient({ initialMembers }: Props) {
                   disabled={!!editingMember}
                   value={formEmail}
                   onChange={(e) => setFormEmail(e.target.value)}
-                  placeholder="name@entirefm.com"
-                  className={`w-full p-2 rounded-[6px] border border-[#E4E4E1] text-[12.5px] focus:border-[#EA580C] focus:outline-none ${
-                    editingMember ? 'bg-[#FAFAF8] text-[#686866] cursor-not-allowed' : 'bg-[#FFFFFF]'
+                  placeholder="name@tafm.co.uk"
+                  className={`w-full p-2 rounded-[6px] border border-[#E4E7ED] text-[12.5px] focus:border-[#FF7A00] focus:outline-none ${
+                    editingMember ? 'bg-[#FBFBFA] text-[#686866] cursor-not-allowed' : 'bg-[#FFFFFF]'
                   }`}
                 />
                 {editingMember && (
-                  <p className="text-[10.5px] text-[#9B9B97] mt-0.5">
+                  <p className="text-[10.5px] text-[#8B96A7] mt-0.5">
                     Email cannot be changed after creation to preserve audit history.
                   </p>
                 )}
@@ -630,7 +630,7 @@ export function TeamPageClient({ initialMembers }: Props) {
                     value={formJobTitle}
                     onChange={(e) => setFormJobTitle(e.target.value)}
                     placeholder="e.g. Senior Account Director"
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
 
@@ -643,7 +643,7 @@ export function TeamPageClient({ initialMembers }: Props) {
                     value={formPhone}
                     onChange={(e) => setFormPhone(e.target.value)}
                     placeholder="+44 1onal..."
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
               </div>
@@ -655,7 +655,7 @@ export function TeamPageClient({ initialMembers }: Props) {
                 <select
                   value={formRoleCode}
                   onChange={(e) => setFormRoleCode(e.target.value)}
-                  className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                 >
                   {AVAILABLE_ROLES.map((r) => (
                     <option key={r.code} value={r.code}>
@@ -668,7 +668,7 @@ export function TeamPageClient({ initialMembers }: Props) {
                 </p>
               </div>
 
-              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4E4E1]">
+              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4E7ED]">
                 <Button
                   variant="secondary"
                   size="sm"

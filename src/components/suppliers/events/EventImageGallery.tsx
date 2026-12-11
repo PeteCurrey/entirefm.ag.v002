@@ -14,7 +14,7 @@ interface GalleryItem {
 
 const GALLERY_IMAGES: GalleryItem[] = [
   {
-    src: '/images/editorial/entirefm-client-review-1200w.webp',
+    src: '/images/tafm/tafm-ppm-asset-survey.jpg',
     alt: 'Contractors and FM professionals networking during a technical industry session',
     title: 'Technical Review & Commercial Strategy',
     category: 'Industry Roundtable',
@@ -22,7 +22,7 @@ const GALLERY_IMAGES: GalleryItem[] = [
     gridSpan: 'lg:col-span-8 lg:row-span-2',
   },
   {
-    src: '/images/editorial/entirefm-engineers-office-testing-1200w.webp',
+    src: '/images/tafm/tafm-ppm-asset-survey.jpg',
     alt: 'Front-line engineers and specialists reviewing electrical schematics and technical data',
     title: 'Hands-on Engineering & Diagnostics',
     category: 'Supplier Academy',
@@ -30,7 +30,7 @@ const GALLERY_IMAGES: GalleryItem[] = [
     gridSpan: 'lg:col-span-4',
   },
   {
-    src: '/images/editorial/entirefm-distribution-board-testing-1200w.webp',
+    src: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
     alt: 'Technical demonstration of commercial switchgear compliance and testing',
     title: 'Plantroom Equipment & Safety Standards',
     category: 'Technical Breakfast',
@@ -38,7 +38,7 @@ const GALLERY_IMAGES: GalleryItem[] = [
     gridSpan: 'lg:col-span-4',
   },
   {
-    src: '/images/editorial/entirefm-reception-1200w.webp',
+    src: '/images/tafm/tafm-commercial-reception-cleaning.jpg',
     alt: 'Delegates and contractors gathering in regional event venue reception',
     title: 'Regional Contractor Welcome & Registration',
     category: 'Supplier Breakfast',
@@ -46,7 +46,7 @@ const GALLERY_IMAGES: GalleryItem[] = [
     gridSpan: 'lg:col-span-4',
   },
   {
-    src: '/images/editorial/entirefm-switchroom-survey-1200w.webp',
+    src: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     alt: 'Engineers speaking directly with manufacturer representatives in live plant room environment',
     title: 'OEM Systems & Technology Briefing',
     category: 'Meet the Manufacturer',
@@ -54,7 +54,7 @@ const GALLERY_IMAGES: GalleryItem[] = [
     gridSpan: 'lg:col-span-4',
   },
   {
-    src: '/images/editorial/entirefm-hvac-cassette-service-1200w.webp',
+    src: '/images/tafm/tafm-plant-engineering.jpg',
     alt: 'Specialist HVAC contractor demonstrating maintenance protocols',
     title: 'Practical Trade Competency & Methodologies',
     category: 'Technical Workshop',
@@ -65,22 +65,22 @@ const GALLERY_IMAGES: GalleryItem[] = [
 
 export function EventImageGallery() {
   return (
-    <section className="py-20 lg:py-28 bg-[#FAFAF8] border-b border-[#E8E8E5]">
+    <section className="py-20 lg:py-28 bg-[#FBFBFA] border-b border-[#E4E7ED]">
       <div className="container-custom">
         {/* Section Header */}
         <div className="max-w-3xl mb-12 space-y-3">
           <div className="inline-flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C]" />
-            <span className="text-[11px] font-bold uppercase tracking-wider text-[#EA580C]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00]" />
+            <span className="text-[11px] font-bold uppercase tracking-wider text-[#FF7A00]">
               PHOTO GALLERY &bull; THE PARTNER NETWORK
             </span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[#111111]">
-            Inside the EntireFM Network
+          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[#0b132b]">
+            Inside the TAFM Network
           </h2>
 
-          <p className="text-sm sm:text-base text-[#6D6D68] font-light leading-relaxed">
+          <p className="text-sm sm:text-base text-[#566378] font-light leading-relaxed">
             The kind of conversations our network is built around: technical knowledge exchange, direct equipment inspection, commercial clarity, and face-to-face contractor relationships.
           </p>
         </div>
@@ -90,7 +90,7 @@ export function EventImageGallery() {
           {GALLERY_IMAGES.map((item, idx) => (
             <div
               key={idx}
-              className={`group relative overflow-hidden rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] shadow-xs ${item.gridSpan}`}
+              className={`group relative overflow-hidden rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-xs ${item.gridSpan}`}
             >
               <div className={`relative w-full ${item.aspectClass} overflow-hidden`}>
                 <Image
@@ -103,11 +103,11 @@ export function EventImageGallery() {
                 />
 
                 {/* Subtle vignette scrim */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/80 via-transparent to-transparent opacity-80 group-hover:opacity-90 transition-opacity" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0b132b]/80 via-transparent to-transparent opacity-80 group-hover:opacity-90 transition-opacity" />
 
                 {/* Content Overlay */}
                 <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 text-white flex flex-col justify-end">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#FFEDD5] mb-1">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#FFF4E8] mb-1">
                     {item.category}
                   </span>
                   <h3 className="text-sm sm:text-base font-semibold leading-tight text-white drop-shadow-sm">
@@ -120,9 +120,9 @@ export function EventImageGallery() {
         </div>
 
         {/* Subtext Disclaimer / Authenticity note */}
-        <div className="mt-6 pt-4 border-t border-[#E8E8E5] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-[#9A9A95]">
+        <div className="mt-6 pt-4 border-t border-[#E4E7ED] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-[#9A9A95]">
           <span>Documenting ongoing supplier, engineering, and partner network activity across the UK.</span>
-          <span className="font-medium text-[#6D6D68]">EntireFM UK Partner Network Programme</span>
+          <span className="font-medium text-[#566378]">TAFM UK Partner Network Programme</span>
         </div>
       </div>
     </section>

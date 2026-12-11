@@ -1,5 +1,5 @@
 # ARCHITECTURE CONFLICT AUDIT
-## EntireFM SEO Rebuild — Phase 02
+## TAFM SEO Rebuild — Phase 02
 **Generated:** 2026-08-22
 **Authority:** This document records ALL contradictions found across planning documents.
 **Action Required:** Every conflict listed here has been corrected in `/config/route-registry.json` (the single authoritative source).

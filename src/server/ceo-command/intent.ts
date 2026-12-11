@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CEO COMMAND — INTENT RESOLVER (Phase 0I)
+ * TAFM CEO COMMAND — INTENT RESOLVER (Phase 0I)
  * ==================================================
  * Deterministic natural language intent classification and
  * date range resolution. No LLM improvisation of period boundaries.

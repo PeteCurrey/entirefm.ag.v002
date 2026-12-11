@@ -1,5 +1,5 @@
 # NEW GROWTH SEO OPPORTUNITIES BACKLOG
-## EntireFM SEO Recovery Rebuild — Phase 05 Deliverable
+## TAFM SEO Recovery Rebuild — Phase 05 Deliverable
 **Generated:** 2026-08-22  
 **Status:** Catalogued for Phase 06 Expansion (Held — Do NOT Build Yet)
 

@@ -18,7 +18,7 @@ import { LiveWorkloadPipeline } from './LiveWorkloadPipeline';
 import { FieldPresencePanel, EngineerPresenceItem } from './FieldPresencePanel';
 import { ComplianceRadar } from './ComplianceRadar';
 import { CommercialPosition } from './CommercialPosition';
-import { EntireIntelligenceBrief } from './EntireIntelligenceBrief';
+import { TafmIntelligenceBrief } from './TafmIntelligenceBrief';
 import { SiteInspectorDrawer } from './SiteInspectorDrawer';
 
 interface ControlCentreClientProps {
@@ -164,13 +164,13 @@ export function ControlCentreClient({
           <OperationsTimeline events={[]} />
         </div>
 
-        {/* Right Focus: Action Required + Entire Intelligence + Field Presence (5 Cols) */}
+        {/* Right Focus: Action Required + TAFM Intelligence + Field Presence (5 Cols) */}
         <div className="lg:col-span-5 space-y-6">
           <ActionRequiredQueue
             items={actionItems}
             onItemInspect={handleActionRequiredInspect}
           />
-          <EntireIntelligenceBrief />
+          <TafmIntelligenceBrief />
           <FieldPresencePanel
             summary={null}
             exceptions={[]}

@@ -44,25 +44,25 @@ export default function WhatIsPpmPage() {
               '@type': 'TechArticle',
               headline: config.h1,
               description: config.metaDescription,
-              image: `https://www.entirefm.com${config.heroImage.src}`,
+              image: `https://www.tafm.co.uk${config.heroImage.src}`,
               author: {
                 '@type': 'Organization',
-                name: 'EntireFM Maintenance Engineering Desk',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM Maintenance Engineering Desk',
+                url: 'https://www.tafm.co.uk',
               },
               publisher: {
                 '@type': 'Organization',
-                name: 'EntireFM',
+                name: 'TAFM',
                 logo: {
                   '@type': 'ImageObject',
-                  url: 'https://www.entirefm.com/logos/06-crystalline-colour-mark.webp',
+                  url: 'https://www.tafm.co.uk/logos/tafm-lockup-navy.svg',
                 },
               },
               datePublished: '2026-02-15T08:00:00+00:00',
               dateModified: '2026-08-20T10:00:00+00:00',
               mainEntityOfPage: {
                 '@type': 'WebPage',
-                '@id': 'https://www.entirefm.com/contractor-resources/facilities-management/what-is-ppm',
+                '@id': 'https://www.tafm.co.uk/contractor-resources/facilities-management/what-is-ppm',
               },
             }),
           }}
@@ -154,9 +154,9 @@ export default function WhatIsPpmPage() {
                     </span>
                   </div>
 
-                  <div className="p-4 bg-pink-50 border border-pink-200 rounded-sm space-y-1">
-                    <span className="font-bold text-pink-800 block text-sm">Pink: Business Critical</span>
-                    <span className="text-pink-700 text-[11px] font-light">
+                  <div className="p-4 bg-brand-tint-50 border border-brand-tint-200 rounded-sm space-y-1">
+                    <span className="font-bold text-brand-magenta block text-sm">Pink: Business Critical</span>
+                    <span className="text-brand-magenta text-[11px] font-light">
                       Equipment where failure halts core operations (e.g. data centre cooling, main server room UPS, kitchen extraction).
                     </span>
                   </div>
@@ -189,8 +189,8 @@ export default function WhatIsPpmPage() {
         <div className="container-custom">
           <ContractorConversionBanner
             eyebrow="GROW YOUR PPM PORTFOLIO"
-            title="Join the EntireFM Contractor Network"
-            description="EntireFM schedules annual maintenance plans across commercial estates UK-wide. Put your business forward for scheduled PPM packages. £95+VAT annual membership payable on submission."
+            title="Join the TAFM Contractor Network"
+            description="TAFM schedules annual maintenance plans across commercial estates UK-wide. Put your business forward for scheduled PPM packages. £95+VAT annual membership payable on submission."
             primaryCtaLabel="Apply to Join Network"
             primaryCtaHref="/contractors/join"
             secondaryCtaLabel="Commercial Maintenance Network"

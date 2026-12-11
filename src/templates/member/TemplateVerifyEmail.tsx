@@ -134,7 +134,7 @@ function VerifyEmailContent() {
             type="button"
             onClick={handleResend}
             disabled={resending || cooldown > 0}
-            className="w-full bg-[#0B1220] hover:bg-[#1E293B] text-white py-3 px-4 rounded-[6px] text-xs font-light tracking-wide flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-sm group"
+            className="w-full bg-[#0B132B] hover:bg-[#1C2541] text-white py-3 px-4 rounded-[6px] text-xs font-light tracking-wide flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-sm group"
           >
             <RotateCw className={`w-3.5 h-3.5 ${resending ? 'animate-spin' : 'group-hover:rotate-45 transition-transform'}`} />
             <span>
@@ -173,7 +173,7 @@ export function TemplateVerifyEmail() {
   return (
     <AuthSplitLayout
       activeRoute="verify-email"
-      imageSrc="/images/editorial/entirefm-hvac-refrigerant-check-1200w.webp"
+      imageSrc="/images/tafm/tafm-refrigerant-gauges.jpg"
       imageAlt="Commercial HVAC diagnostics and precision refrigerant manifold inspection"
       badgeText="THE LOBBY · EMAIL VERIFICATION"
       headline="Mandatory cryptographic verification for all Lobby Member accounts."

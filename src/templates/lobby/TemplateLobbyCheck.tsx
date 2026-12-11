@@ -643,7 +643,7 @@ export function TemplateLobbyCheck() {
               { status: 'KNOWN', color: 'bg-emerald-500', desc: 'Documented, valid & evidenced' },
               { status: 'DUE', color: 'bg-amber-500', desc: 'Approaching statutory re-inspection' },
               { status: 'MISSING', color: 'bg-rose-500', desc: 'No record on file' },
-              { status: 'EXPIRED', color: 'bg-purple-500', desc: 'Superseded or lapsed interval' },
+              { status: 'EXPIRED', color: 'bg-brand-electric', desc: 'Superseded or lapsed interval' },
               { status: 'UNKNOWN', color: 'bg-neutral-400', desc: 'Duty boundary unestablished' },
             ].map((st) => (
               <div
@@ -852,10 +852,10 @@ export function TemplateLobbyCheck() {
                     </div>
                   </div>
 
-                  {/* EntireFM Practical Interpretation Box */}
+                  {/* TAFM Practical Interpretation Box */}
                   <div className="p-3.5 bg-neutral-50 rounded-[4px] border border-neutral-200 text-xs text-neutral-600 space-y-1">
                     <span className="text-[9.5px] uppercase font-mono tracking-wider text-neutral-500 font-semibold block">
-                      EntireFM Practical Guidance
+                      TAFM Practical Guidance
                     </span>
                     <p className="font-light leading-relaxed">
                       {topic.entireFmGuidance}
@@ -897,7 +897,7 @@ export function TemplateLobbyCheck() {
             <span>Professional Statutory Disclaimer &amp; Competent Person Notice</span>
           </div>
           <p className="font-light leading-relaxed">
-            EntireFM provides practical compliance information, inspection schedules, and documentary tools intended to assist facilities managers and property professionals in organizing statutory duties. Requirements vary depending on building classification, occupancy, equipment specification, contractual lease obligations, and site-specific risk assessments. The content on this platform does not constitute formal legal counsel or statutory sign-off. Statutory examinations (e.g. LOLER, PSSR, EICR, Gas Safety) must always be executed by formally qualified competent persons and certified accredited bodies.
+            TAFM provides practical compliance information, inspection schedules, and documentary tools intended to assist facilities managers and property professionals in organizing statutory duties. Requirements vary depending on building classification, occupancy, equipment specification, contractual lease obligations, and site-specific risk assessments. The content on this platform does not constitute formal legal counsel or statutory sign-off. Statutory examinations (e.g. LOLER, PSSR, EICR, Gas Safety) must always be executed by formally qualified competent persons and certified accredited bodies.
           </p>
         </section>
 

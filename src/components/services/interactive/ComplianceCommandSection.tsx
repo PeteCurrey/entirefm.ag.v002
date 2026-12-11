@@ -110,10 +110,10 @@ const STATUS_COLOR_MAP: Record<string, string> = {
   VERIFIED: 'bg-emerald-100 text-emerald-800 border-emerald-300',
   'IN PROGRAMME': 'bg-blue-100 text-blue-800 border-blue-300',
   CONTROLLED: 'bg-teal-100 text-teal-800 border-teal-300',
-  SCHEDULED: 'bg-purple-100 text-purple-800 border-purple-300',
+  SCHEDULED: 'bg-brand-tint-100 text-brand-electric-ink border-brand-purple',
   RECORDED: 'bg-sky-100 text-sky-800 border-sky-300',
   CERTIFIED: 'bg-emerald-100 text-emerald-800 border-emerald-300',
-  EXAMINED: 'bg-indigo-100 text-indigo-800 border-indigo-300',
+  EXAMINED: 'bg-brand-tint-100 text-brand-electric-ink border-brand-purple',
 };
 
 export function ComplianceCommandSection() {
@@ -242,7 +242,7 @@ export function ComplianceCommandSection() {
 
               <div className="p-3.5 bg-[#FAF9FB] border border-slate-200 rounded-xs space-y-1">
                 <span className="text-[10.5px] font-normal uppercase text-brand-pink block">
-                  EntireCAFM Evidence Deliverable:
+                  TAFM CAFM Evidence Deliverable:
                 </span>
                 <p className="text-xs text-slate-700 leading-relaxed">
                   {active.evidenceDeliverable}

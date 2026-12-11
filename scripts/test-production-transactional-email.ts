@@ -1,8 +1,8 @@
 /**
- * ENTIREFM PRODUCTION TRANSACTIONAL EMAIL COMMISSIONING SUITE
+ * TAFM PRODUCTION TRANSACTIONAL EMAIL COMMISSIONING SUITE
  * =============================================================
  * Verifies the production transactional email architecture:
- *   1. Production Sending Domain (updates.entirefm.com) & Monitored Reply-To (helpdesk@entirefm.com)
+ *   1. Production Sending Domain (updates.tafm.co.uk) & Monitored Reply-To (helpdesk@tafm.co.uk)
  *   2. Strict Send State Semantics (POST -> SENT; Webhook -> DELIVERED)
  *   3. Resend Webhook Processing & Cryptographic Signature Authentication
  *   4. Webhook Idempotency (Deduplication of repeated events)
@@ -50,21 +50,21 @@ import {
 
 async function runProductionEmailSuite() {
   console.log('\n═══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM PRODUCTION TRANSACTIONAL EMAIL COMMISSIONING');
+  console.log('  TAFM PRODUCTION TRANSACTIONAL EMAIL COMMISSIONING');
   console.log('═══════════════════════════════════════════════════════════════\n');
 
   // ──────────────────────────────────────────────────────────────
   console.log('Section 1: Production Domain & Sender Configuration');
   // ──────────────────────────────────────────────────────────────
 
-  await test('1.1 — Production transactional domain is configured as updates.entirefm.com', () => {
+  await test('1.1 — Production transactional domain is configured as updates.tafm.co.uk', () => {
     const config = getTransactionalEmailConfig();
-    return config.domain === 'updates.entirefm.com' && config.fromAddress.includes('updates.entirefm.com');
+    return config.domain === 'updates.tafm.co.uk' && config.fromAddress.includes('updates.tafm.co.uk');
   });
 
-  await test('1.2 — Monitored EntireFM Reply-To mailbox is configured (helpdesk@entirefm.com)', () => {
+  await test('1.2 — Monitored TAFM Reply-To mailbox is configured (helpdesk@tafm.co.uk)', () => {
     const config = getTransactionalEmailConfig();
-    return config.replyToAddress === 'helpdesk@entirefm.com';
+    return config.replyToAddress === 'helpdesk@tafm.co.uk';
   });
 
   await test('1.3 — Provider status reports LIVE Resend Transactional Email API', () => {
@@ -109,7 +109,7 @@ async function runProductionEmailSuite() {
       created_at: new Date().toISOString(),
       data: {
         id: testResendId,
-        from: 'EntireFM Helpdesk <helpdesk@updates.entirefm.com>',
+        from: 'TAFM Helpdesk <helpdesk@updates.tafm.co.uk>',
         to: ['delivered@resend.dev'],
         subject: '[WO-PROD-001] Issue Received — Under Review',
         created_at: new Date().toISOString(),
@@ -133,7 +133,7 @@ async function runProductionEmailSuite() {
       created_at: new Date().toISOString(),
       data: {
         id: testResendId,
-        from: 'EntireFM Helpdesk <helpdesk@updates.entirefm.com>',
+        from: 'TAFM Helpdesk <helpdesk@updates.tafm.co.uk>',
         to: ['delivered@resend.dev'],
         subject: '[WO-PROD-001] Issue Received — Under Review',
         created_at: new Date().toISOString(),
@@ -231,7 +231,7 @@ async function runProductionEmailSuite() {
       created_at: new Date().toISOString(),
       data: {
         id: bounceResendId,
-        from: 'EntireFM Helpdesk <helpdesk@updates.entirefm.com>',
+        from: 'TAFM Helpdesk <helpdesk@updates.tafm.co.uk>',
         to: ['invalid@mailbox.example'],
         subject: 'Notification',
         created_at: new Date().toISOString(),
@@ -250,7 +250,7 @@ async function runProductionEmailSuite() {
       created_at: new Date().toISOString(),
       data: {
         id: 'resend_fail_test_id',
-        from: 'EntireFM Helpdesk <helpdesk@updates.entirefm.com>',
+        from: 'TAFM Helpdesk <helpdesk@updates.tafm.co.uk>',
         to: ['unreachable@mailbox.example'],
         subject: 'Notification',
         created_at: new Date().toISOString(),

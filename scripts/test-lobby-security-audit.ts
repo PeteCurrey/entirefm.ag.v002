@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LOBBY SECURITY & ANTI-ABUSE VERIFICATION TEST SUITE
+ * TAFM LOBBY SECURITY & ANTI-ABUSE VERIFICATION TEST SUITE
  * ============================================================
  * Direct API bypass & security assertions matching all 26 acceptance criteria:
  *
@@ -36,7 +36,7 @@ import type { Member } from '../src/server/member/types';
 
 async function runSecurityAuditSuite() {
   console.log('════════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM LOBBY SECURITY, ANTI-ABUSE & REGISTRATION AUDIT SUITE    ');
+  console.log('  TAFM LOBBY SECURITY, ANTI-ABUSE & REGISTRATION AUDIT SUITE    ');
   console.log('════════════════════════════════════════════════════════════════════\n');
 
   let passed = 0;
@@ -190,7 +190,7 @@ async function runSecurityAuditSuite() {
   console.log('\n[6] HMAC SHA-256 Token Tamper Resistance:');
 
   const memberId = 'mem-test-uuid-42';
-  const email = 'fm.director@entirefm.com';
+  const email = 'fm.director@tafm.co.uk';
   const validToken = createMemberVerificationToken(memberId, email);
 
   const verified = verifyMemberVerificationToken(validToken);
@@ -224,7 +224,7 @@ async function runSecurityAuditSuite() {
     display_name: 'Jane Doe',
     first_name: 'Jane',
     last_name: 'Doe',
-    email: 'jane.doe@entirefm.com',
+    email: 'jane.doe@tafm.co.uk',
     username: 'jane-doe',
     member_status: 'pending_verification',
     profile_visibility: 'public',

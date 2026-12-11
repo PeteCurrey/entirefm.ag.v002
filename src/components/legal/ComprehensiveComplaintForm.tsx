@@ -105,7 +105,7 @@ const CATEGORIES: CategoryOption[] = [
       'Security / Data Breach Notification',
       'Other UK GDPR / DPA 2018 Matter',
     ],
-    badgeColor: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+    badgeColor: 'bg-brand-tint-50 text-brand-electric-ink border-brand-tint-200',
   },
   {
     id: 'AI_GOVERNANCE',
@@ -119,12 +119,12 @@ const CATEGORIES: CategoryOption[] = [
       'Explainability / Algorithmic Transparency Request',
       'Other AI Governance Concern',
     ],
-    badgeColor: 'bg-purple-50 text-purple-700 border-purple-200',
+    badgeColor: 'bg-brand-tint-50 text-brand-electric-ink border-brand-tint-200',
   },
   {
     id: 'ACCESSIBILITY',
     label: 'Digital or Physical Accessibility',
-    sublabel: 'Barriers on EntireFM web portals, electronic documents, or site access feedback',
+    sublabel: 'Barriers on TAFM web portals, electronic documents, or site access feedback',
     icon: Eye,
     subCategories: [
       'Website or Portal Navigation Barrier (WCAG)',
@@ -227,7 +227,7 @@ export function ComprehensiveComplaintForm() {
 
       setSuccessData(data);
     } catch (err: any) {
-      setErrorMsg(err.message || 'An unexpected error occurred. Please email compliance@entirefm.com.');
+      setErrorMsg(err.message || 'An unexpected error occurred. Please email compliance@tafm.co.uk.');
     } finally {
       setIsSubmitting(false);
     }
@@ -343,20 +343,20 @@ export function ComprehensiveComplaintForm() {
                 onClick={() => handleCategorySelect(cat.id)}
                 className={`flex flex-col text-left rounded-xl p-4 border transition-all duration-150 ${
                   isSelected
-                    ? 'border-indigo-600 bg-indigo-50/70 shadow-xs ring-2 ring-indigo-600/20'
+                    ? 'border-brand-electric bg-brand-tint-50/70 shadow-xs ring-2 ring-brand-electric/20'
                     : 'border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50/50'
                 }`}
               >
                 <div className="flex items-center justify-between w-full mb-2">
                   <span
                     className={`flex h-8 w-8 items-center justify-center rounded-lg ${
-                      isSelected ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-600'
+                      isSelected ? 'bg-brand-electric text-white' : 'bg-slate-100 text-slate-600'
                     }`}
                   >
                     <Icon className="h-4 w-4" />
                   </span>
                   {isSelected && (
-                    <span className="text-[10px] font-normal text-indigo-700 bg-indigo-100 px-1.5 py-0.5 rounded">
+                    <span className="text-[10px] font-normal text-brand-electric-ink bg-brand-tint-100 px-1.5 py-0.5 rounded">
                       Selected
                     </span>
                   )}
@@ -377,7 +377,7 @@ export function ComprehensiveComplaintForm() {
         <select
           value={formData.subCategory || currentCategoryConfig.subCategories[0]}
           onChange={(e) => setFormData({ ...formData, subCategory: e.target.value })}
-          className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white p-3 text-sm text-slate-900 shadow-xs focus:border-indigo-600 focus:outline-hidden"
+          className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white p-3 text-sm text-slate-900 shadow-xs focus:border-brand-electric focus:outline-hidden"
         >
           {currentCategoryConfig.subCategories.map((sub, idx) => (
             <option key={idx} value={sub}>
@@ -402,7 +402,7 @@ export function ComprehensiveComplaintForm() {
               value={formData.fullName}
               onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
               placeholder="e.g. David Morrison"
-              className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-hidden"
+              className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-brand-electric focus:outline-hidden"
             />
           </div>
 
@@ -414,7 +414,7 @@ export function ComprehensiveComplaintForm() {
               value={formData.email}
               onChange={(e) => setFormData({ ...formData, email: e.target.value })}
               placeholder="e.g. d.morrison@estates.co.uk"
-              className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-hidden"
+              className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-brand-electric focus:outline-hidden"
             />
           </div>
         </div>
@@ -427,7 +427,7 @@ export function ComprehensiveComplaintForm() {
               value={formData.phone}
               onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
               placeholder="e.g. 07700 900456"
-              className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-hidden"
+              className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-brand-electric focus:outline-hidden"
             />
           </div>
 
@@ -438,7 +438,7 @@ export function ComprehensiveComplaintForm() {
               value={formData.organisationName}
               onChange={(e) => setFormData({ ...formData, organisationName: e.target.value })}
               placeholder="e.g. Vanguard Logistics Ltd"
-              className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-hidden"
+              className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-brand-electric focus:outline-hidden"
             />
           </div>
 
@@ -447,12 +447,12 @@ export function ComprehensiveComplaintForm() {
             <select
               value={formData.relationship}
               onChange={(e) => setFormData({ ...formData, relationship: e.target.value })}
-              className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-hidden"
+              className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-brand-electric focus:outline-hidden"
             >
               <option value="Commercial Client Contact">Commercial Client / Property Manager</option>
               <option value="Building Occupant / Tenant">Building Occupant / Tenant</option>
               <option value="Contractor / Supply Chain">Contractor / Supply Chain Partner</option>
-              <option value="Employee / Field Engineer">EntireFM Employee / Field Engineer</option>
+              <option value="Employee / Field Engineer">TAFM Employee / Field Engineer</option>
               <option value="Member of Public / Visitor">Visitor / Member of Public</option>
               <option value="Other">Other Interested Party</option>
             </select>
@@ -476,7 +476,7 @@ export function ComprehensiveComplaintForm() {
               value={formData.siteAddress}
               onChange={(e) => setFormData({ ...formData, siteAddress: e.target.value })}
               placeholder="e.g. Apex Industrial Park, Unit 4, Leeds LS11"
-              className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-hidden"
+              className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-brand-electric focus:outline-hidden"
             />
           </div>
 
@@ -489,7 +489,7 @@ export function ComprehensiveComplaintForm() {
               value={formData.externalReference}
               onChange={(e) => setFormData({ ...formData, externalReference: e.target.value })}
               placeholder="e.g. WO-83921 or INV-4029"
-              className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-hidden"
+              className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-brand-electric focus:outline-hidden"
             />
           </div>
         </div>
@@ -507,7 +507,7 @@ export function ComprehensiveComplaintForm() {
                 key={sev.id}
                 className={`flex flex-col p-3 rounded-xl border cursor-pointer transition-all ${
                   formData.severity === sev.id
-                    ? 'border-indigo-600 bg-indigo-50/70 font-light'
+                    ? 'border-brand-electric bg-brand-tint-50/70 font-light'
                     : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
                 }`}
               >
@@ -543,7 +543,7 @@ export function ComprehensiveComplaintForm() {
             value={formData.description}
             onChange={(e) => setFormData({ ...formData, description: e.target.value })}
             placeholder="Please detail the sequence of events, specific dates/times, personnel involved, and operational impact."
-            className="mt-1 w-full rounded-xl border border-slate-300 bg-white p-3.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-hidden"
+            className="mt-1 w-full rounded-xl border border-slate-300 bg-white p-3.5 text-sm text-slate-900 focus:border-brand-electric focus:outline-hidden"
           />
         </div>
 
@@ -557,7 +557,7 @@ export function ComprehensiveComplaintForm() {
             value={formData.desiredResolution}
             onChange={(e) => setFormData({ ...formData, desiredResolution: e.target.value })}
             placeholder="e.g. Remedial engineering visit, invoice adjustment, callout fee waiver, replacement operative, root cause explanation."
-            className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:outline-hidden"
+            className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-brand-electric focus:outline-hidden"
           />
         </div>
       </div>
@@ -566,7 +566,7 @@ export function ComprehensiveComplaintForm() {
       <div className="space-y-4 border-t border-slate-200 pt-6">
         <div className="rounded-xl bg-slate-50 p-4 text-xs text-slate-600 space-y-1">
           <p className="flex items-center gap-1.5 font-light text-slate-800">
-            <Lock className="h-3.5 w-3.5 text-indigo-600" />
+            <Lock className="h-3.5 w-3.5 text-brand-electric-ink" />
             Confidential Governance & Protected Processing
           </p>
           <p className="leading-relaxed">
@@ -580,10 +580,10 @@ export function ComprehensiveComplaintForm() {
             required
             checked={formData.consent}
             onChange={(e) => setFormData({ ...formData, consent: e.target.checked })}
-            className="mt-0.5 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500"
+            className="mt-0.5 rounded border-slate-300 text-brand-electric-ink focus:ring-brand-electric"
           />
           <span>
-            I confirm that the details provided are accurate to the best of my knowledge and authorise EntireFM to process this information to investigate and resolve this matter.
+            I confirm that the details provided are accurate to the best of my knowledge and authorise TAFM to process this information to investigate and resolve this matter.
           </span>
         </label>
       </div>

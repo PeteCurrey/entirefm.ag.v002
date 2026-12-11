@@ -1,4 +1,4 @@
-# EntireFM Case Study & Commercial Proof Architecture
+# TAFM Case Study & Commercial Proof Architecture
 
 > **Document:** `/docs/seo-rebuild/CASE-STUDY-ARCHITECTURE.md`  
 > **Phase:** 02F — Authority Proof & Triplet Relationship Graph (Service + Sector + Geography)
@@ -32,7 +32,7 @@ $$\text{Service Capability} \times \text{Sector Expertise} \times \text{Geograph
 * **Services Delivered:** Hard FM, SFG20 PPM, HVAC Chiller Overhauls, 24/7 Reactive Helpdesk.
 * **Sector:** Commercial Offices (`/commercial-facilities-management`)
 * **Operational Challenge:** Fragmented subcontractor base causing delayed SLA responses and inconsistent statutory compliance tracking across 12 Grade-A office blocks.
-* **EntireFM Solution:** Consolidated Total Hard FM under single contract, deployed `EntireCAFM` for real-time asset QR tagging, instituted mobile engineering vans with 2-hour Central London SLA.
+* **TAFM Solution:** Consolidated Total Hard FM under single contract, deployed `TAFM CAFM` for real-time asset QR tagging, instituted mobile engineering vans with 2-hour Central London SLA.
 * **Measurable Outcome:** 100% statutory compliance pass rate across all sites; 28% reduction in reactive maintenance call-out spend within 12 months.
 * **Internal Linking Graph:**
   * Inbound from: `/facilities-management-london`, `/london-facilities-management`, `/mechanical-electrical`, `/ppm`, `/commercial-facilities-management`.
@@ -44,7 +44,7 @@ $$\text{Service Capability} \times \text{Sector Expertise} \times \text{Geograph
 * **Services Delivered:** Heavy Industrial Cleaning, Dock Leveller Maintenance, High-Bay LED Lighting, Reactive Fabric Care.
 * **Sector:** Logistics & Warehousing (`/logistics-facilities-management`)
 * **Operational Challenge:** 24/7 fulfillment operations requiring zero disruption during industrial floor scrubbing and emergency roller shutter repairs.
-* **EntireFM Solution:** Out-of-hours scheduled PPM windows, industrial scrubber-drier fleet deployment, dedicated account manager.
+* **TAFM Solution:** Out-of-hours scheduled PPM windows, industrial scrubber-drier fleet deployment, dedicated account manager.
 * **Measurable Outcome:** Zero operational downtime during major plant overhauls; 99.4% first-time fix rate on reactive mechanical tickets.
 * **Internal Linking Graph:**
   * Links to: `/industrial-cleaning`, `/logistics-facilities-management`, `/fm-manchester`, `/facilities-management-birmingham`, `/industrial-cleaning/nottingham`.
@@ -55,7 +55,7 @@ $$\text{Service Capability} \times \text{Sector Expertise} \times \text{Geograph
 * **Services Delivered:** High-Voltage Electrical Distribution, Compressed Air Servicing, Heavy Degreasing, Drone Roof Inspection.
 * **Sector:** Industrial & Manufacturing (`/industrial-facilities-management`)
 * **Operational Challenge:** Aging plant room infrastructure causing intermittent power trips and roof leaks impacting sensitive CNC machinery.
-* **EntireFM Solution:** Thermal imaging drone survey identified hidden roof degradation; scheduled full electrical distribution overhaul and quarterly industrial cleaning.
+* **TAFM Solution:** Thermal imaging drone survey identified hidden roof degradation; scheduled full electrical distribution overhaul and quarterly industrial cleaning.
 * **Measurable Outcome:** Eliminated unplanned power trips; extended roof lifespan by 7 years without structural replacement.
 * **Internal Linking Graph:**
   * Links to: `/industrial-facilities-management`, `/mechanical-electrical`, `/aerial-drone-building-inspection`, `/fm-sheffield`, `/facilities-management-chesterfield`.
@@ -68,7 +68,7 @@ Every case study page (and embedded summary block) must follow this 7-part anato
 1. **Headline & Meta Metadata:** Client Sector, Location, Service Scope, Contract Duration.
 2. **The Estate / Facility Profile:** Square footage, asset count, operating hours.
 3. **The Core Operational Challenge:** Compliance risk, cost leakage, poor responsiveness from previous contractor.
-4. **The EntireFM Technical Solution:** Engineering standards applied (SFG20, Gas Safe, NICEIC), technology utilized (`EntireCAFM`).
+4. **The TAFM Technical Solution:** Engineering standards applied (SFG20, Gas Safe, NICEIC), technology utilized (`TAFM CAFM`).
 5. **Verified Results & KPIs:** Concrete metrics (SLA attainment, cost savings, compliance %).
 6. **Client Quote / Testimonial:** Verified feedback from Operations Director / Property Manager.
 7. **Direct Conversion CTA:** "Request a Similar Site Survey for Your Facility".

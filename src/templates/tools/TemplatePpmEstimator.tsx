@@ -285,7 +285,7 @@ export function TemplatePpmEstimator({ route, content }: TemplateProps) {
       marketContextSource: marketContextSource || undefined,
     };
 
-    downloadPpmEstimatorPack(reportData, `EntireFM-PPM-Cost-Estimate-${sectorKey}-${regionKey}.pdf`);
+    downloadPpmEstimatorPack(reportData, `TAFM-PPM-Cost-Estimate-${sectorKey}-${regionKey}.pdf`);
   }, [
     sector,
     region,
@@ -380,7 +380,7 @@ export function TemplatePpmEstimator({ route, content }: TemplateProps) {
   // CSV Export (100% ungated)
   const handleDownloadCsv = () => {
     const rows = [
-      ['EntireFM PPM Cost Estimator Specification'],
+      ['TAFM PPM Cost Estimator Specification'],
       ['Generated Date', new Date().toLocaleDateString('en-GB')],
       ['Property Sector', sector.name],
       ['Region', region.name],
@@ -411,7 +411,7 @@ export function TemplatePpmEstimator({ route, content }: TemplateProps) {
     const encodedUri = encodeURI(csvContent);
     const link = document.createElement('a');
     link.setAttribute('href', encodedUri);
-    link.setAttribute('download', `EntireFM-PPM-Cost-Estimate-${sectorKey}-${regionKey}.csv`);
+    link.setAttribute('download', `TAFM-PPM-Cost-Estimate-${sectorKey}-${regionKey}.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -420,7 +420,7 @@ export function TemplatePpmEstimator({ route, content }: TemplateProps) {
   // Donut chart trade calculation
   const trades = useMemo(() => {
     const items = [
-      { label: 'HVAC & Mechanical', pct: 38, cost: estimate.breakdown.hvac, color: '#2563EB', bg: 'bg-blue-600' },
+      { label: 'HVAC & Mechanical', pct: 38, cost: estimate.breakdown.hvac, color: '#FF7A00', bg: 'bg-blue-600' },
       { label: 'Electrical & Lighting', pct: 22, cost: estimate.breakdown.electrical, color: '#3B82F6', bg: 'bg-blue-500' },
       { label: 'Fire Safety & Alarms', pct: 18, cost: estimate.breakdown.fireSafety, color: '#E11D48', bg: 'bg-rose-600' },
       { label: 'Water Hygiene (LRA)', pct: 12, cost: estimate.breakdown.waterHygiene, color: '#059669', bg: 'bg-emerald-600' },
@@ -693,7 +693,7 @@ export function TemplatePpmEstimator({ route, content }: TemplateProps) {
                 </div>
 
                 {/* Primary Metric Banner */}
-                <div className="rounded-sm bg-[#0B1220] p-6 text-white space-y-2 relative overflow-hidden shadow-sm">
+                <div className="rounded-sm bg-[#0B132B] p-6 text-white space-y-2 relative overflow-hidden shadow-sm">
                   <div
                     aria-hidden="true"
                     className="pointer-events-none absolute inset-0 opacity-20"
@@ -872,7 +872,7 @@ export function TemplatePpmEstimator({ route, content }: TemplateProps) {
           <ToolConversionCTA
             toolName="PPM Cost Estimator"
             heading="Require a formal competitive PPM tender proposal?"
-            subheading="EntireFM delivers transparent fixed-price Planned Preventative Maintenance proposals tailored to your property asset register and SFG20 maintenance regimes."
+            subheading="TAFM delivers transparent fixed-price Planned Preventative Maintenance proposals tailored to your property asset register and SFG20 maintenance regimes."
             primaryActionLabel="Request Formal Tender Proposal"
             primaryActionHref="/contact-us#enquiry"
           />
@@ -1018,7 +1018,7 @@ export function TemplatePpmEstimator({ route, content }: TemplateProps) {
                     </button>
 
                     <p className="text-[11px] text-slate-400 text-center leading-relaxed pt-1">
-                      We protect your data. Your estate context is shared with EntireFM technical surveyors only.
+                      We protect your data. Your estate context is shared with TAFM technical surveyors only.
                     </p>
                   </form>
                 </>

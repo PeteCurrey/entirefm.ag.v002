@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SECURE STORAGE CLIENT (Phase 0B)
+ * TAFM SECURE STORAGE CLIENT (Phase 0B)
  * =========================================
  * Private file storage management for operational evidence, certificates,
  * quotes, invoices, and site documents.

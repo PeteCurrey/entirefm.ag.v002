@@ -43,25 +43,25 @@ export default function WhatIsMethodStatementPage() {
               '@type': 'TechArticle',
               headline: config.h1,
               description: config.metaDescription,
-              image: `https://www.entirefm.com${config.heroImage.src}`,
+              image: `https://www.tafm.co.uk${config.heroImage.src}`,
               author: {
                 '@type': 'Organization',
-                name: 'EntireFM Compliance Operations',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM Compliance Operations',
+                url: 'https://www.tafm.co.uk',
               },
               publisher: {
                 '@type': 'Organization',
-                name: 'EntireFM',
+                name: 'TAFM',
                 logo: {
                   '@type': 'ImageObject',
-                  url: 'https://www.entirefm.com/logos/06-crystalline-colour-mark.webp',
+                  url: 'https://www.tafm.co.uk/logos/tafm-lockup-navy.svg',
                 },
               },
               datePublished: '2026-01-25T08:00:00+00:00',
               dateModified: '2026-08-20T10:00:00+00:00',
               mainEntityOfPage: {
                 '@type': 'WebPage',
-                '@id': 'https://www.entirefm.com/contractor-resources/rams/what-is-a-method-statement',
+                '@id': 'https://www.tafm.co.uk/contractor-resources/rams/what-is-a-method-statement',
               },
             }),
           }}
@@ -129,9 +129,9 @@ export default function WhatIsMethodStatementPage() {
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-xs">
-                <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
+                <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
                   <div className="flex items-center gap-2 font-semibold text-slate-900 text-sm">
-                    <ListOrdered className="w-4 h-4 text-[#EA580C]" />
+                    <ListOrdered className="w-4 h-4 text-[#FF7A00]" />
                     <span>1. Title, Scope &amp; Site Details</span>
                   </div>
                   <p className="text-slate-600 font-light leading-relaxed">
@@ -139,7 +139,7 @@ export default function WhatIsMethodStatementPage() {
                   </p>
                 </div>
 
-                <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
+                <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
                   <div className="flex items-center gap-2 font-semibold text-slate-900 text-sm">
                     <ShieldCheck className="w-4 h-4 text-blue-600" />
                     <span>2. Competent Personnel &amp; Supervision</span>
@@ -149,7 +149,7 @@ export default function WhatIsMethodStatementPage() {
                   </p>
                 </div>
 
-                <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
+                <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
                   <div className="flex items-center gap-2 font-semibold text-slate-900 text-sm">
                     <Wrench className="w-4 h-4 text-emerald-600" />
                     <span>3. Plant, Tooling &amp; Equipment</span>
@@ -159,9 +159,9 @@ export default function WhatIsMethodStatementPage() {
                   </p>
                 </div>
 
-                <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
+                <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
                   <div className="flex items-center gap-2 font-semibold text-slate-900 text-sm">
-                    <FileText className="w-4 h-4 text-purple-600" />
+                    <FileText className="w-4 h-4 text-brand-electric-ink" />
                     <span>4. Step-by-Step Chronological Sequence</span>
                   </div>
                   <p className="text-slate-600 font-light leading-relaxed">
@@ -169,7 +169,7 @@ export default function WhatIsMethodStatementPage() {
                   </p>
                 </div>
 
-                <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
+                <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
                   <div className="flex items-center gap-2 font-semibold text-slate-900 text-sm">
                     <AlertTriangle className="w-4 h-4 text-amber-600" />
                     <span>5. Isolation &amp; Lockout Protocols (LOTO)</span>
@@ -179,7 +179,7 @@ export default function WhatIsMethodStatementPage() {
                   </p>
                 </div>
 
-                <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
+                <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
                   <div className="flex items-center gap-2 font-semibold text-slate-900 text-sm">
                     <Layers className="w-4 h-4 text-slate-800" />
                     <span>6. Waste Disposal &amp; Environmental Controls</span>
@@ -240,8 +240,8 @@ export default function WhatIsMethodStatementPage() {
         <div className="container-custom">
           <ContractorConversionBanner
             eyebrow="PROFESSIONAL CONTRACTOR NETWORK"
-            title="Join the EntireFM Contractor Network"
-            description="EntireFM values trade contractors who take pride in safe systems of work. Apply to become an approved supplier for commercial FM contracts (£95+VAT annual membership)."
+            title="Join the TAFM Contractor Network"
+            description="TAFM values trade contractors who take pride in safe systems of work. Apply to become an approved supplier for commercial FM contracts (£95+VAT annual membership)."
             primaryCtaLabel="Apply to Join Network"
             primaryCtaHref="/contractors/join"
             secondaryCtaLabel="How to Write RAMS Guide"

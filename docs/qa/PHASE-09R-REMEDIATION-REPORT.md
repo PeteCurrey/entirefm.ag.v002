@@ -73,14 +73,14 @@ All 18 templates now accept `{ route: RouteRecord; content: ContentRecord }` pro
 - Protected routes without content records throw `MISSING_PROTECTED_PAGE_CONTENT` build error
 
 ### 6. Canonical Host Standardised
-- `https://www.entirefm.com` set as canonical throughout
-- `src/lib/metadata/generate-metadata.ts` uses `SITE_URL` defaulting to `https://www.entirefm.com`
+- `https://www.tafm.co.uk` set as canonical throughout
+- `src/lib/metadata/generate-metadata.ts` uses `SITE_URL` defaulting to `https://www.tafm.co.uk`
 
 ### 7. XML Sitemap Index
 - `src/app/sitemap.xml/route.ts` — Returns authentic `<sitemapindex>` pointing to 11 child sitemaps
 
 ### 8. Live URL Inventory
-- `scripts/crawl-live-production.js` — Crawled `https://www.entirefm.com/sitemap.xml` (156 live URLs)
+- `scripts/crawl-live-production.js` — Crawled `https://www.tafm.co.uk/sitemap.xml` (156 live URLs)
 - `docs/migration/CURRENT-LIVE-URL-INVENTORY-VERIFIED.csv` — Generated
 - `docs/migration/CURRENT-ESTATE-GAP-REPORT.md` — Generated
 
@@ -110,7 +110,7 @@ Paths `/careers`, `/job-board`, `/employment-portal` share the same H1 intention
 
 ## Pre-Launch Checklist (for Repeat Phase 08 Audit)
 
-- [ ] Verify `https://www.entirefm.com` canonical redirects working (www → non-www disabled)
+- [ ] Verify `https://www.tafm.co.uk` canonical redirects working (www → non-www disabled)
 - [ ] Verify enquiry API endpoint live in production environment
 - [ ] Verify all 229 static pages render with correct H1 (spot-check 10 routes)
 - [ ] Verify Google Search Console submission of new sitemap

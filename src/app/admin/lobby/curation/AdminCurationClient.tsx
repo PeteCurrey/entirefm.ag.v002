@@ -188,10 +188,10 @@ export function AdminCurationClient({ initialCuration, initialStaleness }: Props
             <p className="text-[11px] text-neutral-400">Photographic defect observation</p>
           </div>
 
-          {/* Ask EntireFM */}
+          {/* Ask TAFM */}
           <div className="space-y-1.5">
             <label className="block text-xs font-semibold uppercase tracking-wider text-neutral-700">
-              6. Ask EntireFM Slug
+              6. Ask TAFM Slug
             </label>
             <input
               type="text"

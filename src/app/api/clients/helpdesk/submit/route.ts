@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CLIENT HELPDESK SUBMISSION API (Phase 0M + AI Triage)
+ * TAFM CLIENT HELPDESK SUBMISSION API (Phase 0M + AI Triage)
  * ===============================================================
  * Creates canonical ServiceRequest and WorkOrder from Client Helpdesk intake.
  * Wires parseHelpdeskIntake for AI-assisted triage with priority escalation

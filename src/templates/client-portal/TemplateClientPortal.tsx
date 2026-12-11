@@ -66,14 +66,14 @@ export function TemplateClientPortal() {
                 Your estate. One live operating picture.
               </h2>
               <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-                EntireCAFM provides continuous operational visibility across national property portfolios. Authorised clients inspect live asset telemetry, reactive SLA triage queues, engineer attendance, and statutory compliance status in real time.
+                TAFM CAFM provides continuous operational visibility across national property portfolios. Authorised clients inspect live asset telemetry, reactive SLA triage queues, engineer attendance, and statutory compliance status in real time.
               </p>
             </div>
 
             {/* Large Crisp Platform Screenshot Inset */}
             <ProductFrame
               src="/images/client-portal/entirecafm-dashboard-live.png"
-              alt="EntireCAFM Live Client Operating Platform Dashboard showing 42 managed facilities, 3846 assets, and real-time SLA metrics"
+              alt="TAFM CAFM Live Client Operating Platform Dashboard showing 42 managed facilities, 3846 assets, and real-time SLA metrics"
               caption="Live Estate Overview: 42 managed UK commercial facilities, 3,846 in-service assets, 96.2% SLA performance, 98.4% statutory compliance, and active Today's Operations timeline."
               badge="LIVE DASHBOARD"
               badgeType="live"
@@ -90,8 +90,8 @@ export function TemplateClientPortal() {
         <section className="relative py-28 bg-slate-950 text-white overflow-hidden">
           <div className="absolute inset-0 -z-10 opacity-35">
             <Image
-              src="/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp"
-              alt="Commercial plantroom heating pumps and distribution infrastructure under EntireFM planned maintenance"
+              src="/images/tafm/tafm-plant-engineering.jpg"
+              alt="Commercial plantroom heating pumps and distribution infrastructure under TAFM planned maintenance"
               fill
               sizes="100vw"
               className="object-cover object-center"
@@ -105,10 +105,10 @@ export function TemplateClientPortal() {
                 BUILT FROM THE PLANTROOM UP
               </span>
               <blockquote className="text-2xl sm:text-3xl lg:text-4xl font-extralight text-white leading-tight">
-                &ldquo;EntireCAFM was engineered on the plantroom floor, not in a software startup. Every data point reflects a physical asset, a attending engineer, and a verified statutory standard.&rdquo;
+                &ldquo;TAFM CAFM was engineered on the plantroom floor, not in a software startup. Every data point reflects a physical asset, a attending engineer, and a verified statutory standard.&rdquo;
               </blockquote>
               <div className="pt-2 text-xs text-slate-400 font-light border-l border-brand-pink pl-3">
-                EntireFM Engineering &bull; 100% British Commercial Infrastructure Delivery
+                TAFM Engineering &bull; 100% British Commercial Infrastructure Delivery
               </div>
             </div>
           </div>
@@ -168,7 +168,7 @@ export function TemplateClientPortal() {
               <div className="lg:col-span-7">
                 <ProductFrame
                   src="/images/client-portal/entirecafm-site-360-workspace.png"
-                  alt="EntireCAFM Site 360 Physical Asset Canvas"
+                  alt="TAFM CAFM Site 360 Physical Asset Canvas"
                   caption="Site 360: Victoria House Commercial Complex with live sensor nodes and active P1 critical pump overlay."
                   badge="SITE 360 ACTIVE"
                   badgeType="telemetry"
@@ -279,7 +279,7 @@ export function TemplateClientPortal() {
                     We don&apos;t believe FM data should belong to your FM provider.
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-600 font-light leading-relaxed">
-                    Our role is to operate and preserve your estate — not obscure it behind vendor lock-in. EntireCAFM gives authorised client teams complete visibility and continuous export access to every asset record, certificate, and commercial transaction.
+                    Our role is to operate and preserve your estate — not obscure it behind vendor lock-in. TAFM CAFM gives authorised client teams complete visibility and continuous export access to every asset record, certificate, and commercial transaction.
                   </p>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                     {[
@@ -345,8 +345,8 @@ export function TemplateClientPortal() {
         <section className="relative py-28 bg-brand-carbon text-white border-t border-brand-edge-dark overflow-hidden text-center">
           <div className="absolute inset-0 -z-10 opacity-30">
             <Image
-              src="/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp"
-              alt="EntireFM directors conducting commercial roof survey overlooking city skyline"
+              src="/images/tafm/tafm-building-safety-facade.jpg"
+              alt="TAFM directors conducting commercial roof survey overlooking city skyline"
               fill
               sizes="100vw"
               className="object-cover object-center"
@@ -362,7 +362,7 @@ export function TemplateClientPortal() {
               See what your estate looks like when nothing is hidden.
             </h2>
             <p className="text-sm sm:text-base text-slate-300 font-light max-w-2xl mx-auto leading-relaxed">
-              We can demonstrate EntireCAFM using a representative multi-site commercial estate and show exactly how EntireFM clients manage maintenance, compliance, engineers, assets, and commercial performance.
+              We can demonstrate TAFM CAFM using a representative multi-site commercial estate and show exactly how TAFM clients manage maintenance, compliance, engineers, assets, and commercial performance.
             </p>
 
             <div className="pt-4 flex flex-wrap items-center justify-center gap-4">
@@ -385,8 +385,8 @@ export function TemplateClientPortal() {
         {/* Direct Enquiry Proposal Form */}
         <ProposalSection
           defaultService="Client Portal & CAFM Operations"
-          headline="Request an EntireCAFM Platform Demonstration"
-          subheadline="Connect with our technical operations team to explore how EntireCAFM transforms visibility across your commercial property portfolio."
+          headline="Request a TAFM CAFM Platform Demonstration"
+          subheadline="Connect with our technical operations team to explore how TAFM CAFM transforms visibility across your commercial property portfolio."
         />
 
         {/* Newsletter Section */}

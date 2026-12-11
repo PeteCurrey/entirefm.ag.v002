@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ASK THE LOBBY — TYPE DEFINITIONS
+ * TAFM ASK THE LOBBY — TYPE DEFINITIONS
  * ==========================================
  * Data structures for grounded query understanding, intent classification,
  * multi-tier authority retrieval, structured answer synthesis, citations,

@@ -92,7 +92,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   if (!route || DEDICATED_APP_PREFIXES.some((p) => path === p || path.startsWith(`${p}/`))) {
     return {
-      title: 'Page Not Found | Entire FM',
+      title: 'Page Not Found | TAFM',
       robots: { index: false, follow: false },
     };
   }

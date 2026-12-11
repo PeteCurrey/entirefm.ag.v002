@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { getGscStatus, getGa4Status, intelligenceStore } from '@/server/blog/intelligence-store';
 
-export const metadata: Metadata = { title: 'Content Intelligence & SEO Feedback | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Content Intelligence & SEO Feedback | TAFM Admin' };
 
 export default function ContentIntelligenceDashboard() {
   const gsc = getGscStatus();

@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = generateRouteMetadata("/contractor-resources/inspection-checklists", {
-  title: "Commercial Contractor Inspection Checklists UK | EntireFM Resources",
+  title: "Commercial Contractor Inspection Checklists UK | TAFM Resources",
   description:
     "Free downloadable inspection checklists and audit frameworks for commercial trade contractors. EICR visual inspection, F-Gas leak testing, plantroom safety, and fire door compliance.",
 });
@@ -101,19 +101,19 @@ export default function ChecklistsHubPage() {
                   <Link
                     key={item.slug}
                     href={`/contractor-resources/${item.slug}`}
-                    className="bg-[#FAFAF8] border border-slate-200 rounded-sm p-6 sm:p-8 space-y-4 shadow-xs hover:-translate-y-1 hover:border-[#EA580C]/50 hover:bg-white hover:shadow-card transition-all group flex flex-col justify-between"
+                    className="bg-[#FBFBFA] border border-slate-200 rounded-sm p-6 sm:p-8 space-y-4 shadow-xs hover:-translate-y-1 hover:border-[#FF7A00]/50 hover:bg-white hover:shadow-card transition-all group flex flex-col justify-between"
                   >
                     <div className="space-y-3">
                       <div className="flex items-center justify-between">
-                        <span className="p-2.5 bg-slate-900 text-white rounded-sm group-hover:bg-[#EA580C] transition-colors">
+                        <span className="p-2.5 bg-slate-900 text-white rounded-sm group-hover:bg-[#FF7A00] transition-colors">
                           <Icon className="w-5 h-5" />
                         </span>
-                        <span className="text-[10px] font-mono text-[#EA580C] uppercase font-semibold">
+                        <span className="text-[10px] font-mono text-[#FF7A00] uppercase font-semibold">
                           {item.trade}
                         </span>
                       </div>
 
-                      <h3 className="text-lg font-semibold text-slate-900 group-hover:text-[#EA580C] transition-colors leading-snug">
+                      <h3 className="text-lg font-semibold text-slate-900 group-hover:text-[#FF7A00] transition-colors leading-snug">
                         {item.title}
                       </h3>
 
@@ -124,7 +124,7 @@ export default function ChecklistsHubPage() {
 
                     <div className="pt-4 border-t border-slate-200/60 flex items-center justify-between text-xs">
                       <span className="text-[11px] font-mono text-slate-400">{item.format}</span>
-                      <div className="flex items-center gap-1 font-medium text-[#EA580C]">
+                      <div className="flex items-center gap-1 font-medium text-[#FF7A00]">
                         <span>Open Checklist</span>
                         <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                       </div>
@@ -137,7 +137,7 @@ export default function ChecklistsHubPage() {
         </section>
 
         <ContractorPortalCtaCard
-          headline="Digitise your site inspections with EntireFM"
+          headline="Digitise your site inspections with TAFM"
           description="Contractor Platform members attach digital checklists, calibrated meter logs, and timestamped photo evidence directly to commercial work orders."
           primaryBtnText="Explore Contractor Platform (£95/yr)"
           primaryBtnHref="/suppliers/membership"

@@ -19,7 +19,7 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
  *
  * HOW THE GEOGRAPHIC CLAIM IS HANDLED
  * -----------------------------------
- * Both Wix estates state that EntireFM "has various regional offices". The
+ * Both Wix estates state that TAFM "has various regional offices". The
  * business confirmed on 2026-08-23 that this is accurate but uneven — some
  * locations are offices, some are storage depots — so the honest claim is the
  * operating model, not a building in a named town.
@@ -36,19 +36,19 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   path: '/about-entire-facilities-management',
-  title: 'About EntireFM | Independent Facilities Management Since 2009',
+  title: 'About TAFM | Independent Facilities Management Since 2009',
   metaDescription:
-    'EntireFM is an independently owned facilities management provider. Started in 2009 as a small building maintenance company; now maintaining commercial property nationwide.',
+    'TAFM is an independently owned facilities management provider. Started in 2009 as a small building maintenance company; now maintaining commercial property nationwide.',
   h1: 'Independently owned. Building maintenance since 2009.',
   eyebrow: 'Our story',
   heroIntro:
-    'EntireFM began in 2009 as a small building maintenance company working for local businesses and letting agents. The clients who took a chance on us then are, for the most part, still clients now, which is the only measure of this business we have ever really trusted.',
+    'TAFM began in 2009 as a small building maintenance company working for local businesses and letting agents. The clients who took a chance on us then are, for the most part, still clients now, which is the only measure of this business we have ever really trusted.',
   heroDescription:
     'Independently owned, nationwide, and still run on the principle that facilities management is a relationship rather than a transaction.',
   historicIntent: 'Historic company and about-us intent from both Wix estates',
-  primaryIntent: 'about entirefm facilities management',
+  primaryIntent: 'about tafm facilities management',
   secondaryIntents: [
-    'entirefm company history',
+    'tafm company history',
     'independent facilities management company uk',
     'facilities management company about us',
   ],
@@ -62,7 +62,7 @@ const record: ContentRecord = {
   sections: [
     {
       heading: 'How it started',
-      body: 'In 2009 EntireFM was a small building maintenance company working locally for businesses and letting agents. There was no growth plan and no sales function; the work came from doing the last job properly. Delivering honestly and reliably got the company noticed by larger clients, and most of those early relationships are still in place today. That is not a marketing line; it is the reason the business exists in the shape it does.',
+      body: 'In 2009 TAFM was a small building maintenance company working locally for businesses and letting agents. There was no growth plan and no sales function; the work came from doing the last job properly. Delivering honestly and reliably got the company noticed by larger clients, and most of those early relationships are still in place today. That is not a marketing line; it is the reason the business exists in the shape it does.',
     },
     {
       heading: 'How it grew',
@@ -94,7 +94,7 @@ const record: ContentRecord = {
     },
     {
       heading: 'Independently owned, and staying that way',
-      body: 'EntireFM is independently owned. There is no private equity timetable, no parent company setting margin targets from another country, and no incentive to win contracts the operation cannot actually service. Independence is the reason the business can turn work down, and turning the wrong work down is what keeps the right work good.',
+      body: 'TAFM is independently owned. There is no private equity timetable, no parent company setting margin targets from another country, and no incentive to win contracts the operation cannot actually service. Independence is the reason the business can turn work down, and turning the wrong work down is what keeps the right work good.',
     },
     {
       heading: 'A responsible employer',
@@ -102,7 +102,7 @@ const record: ContentRecord = {
     },
     {
       heading: 'Where we work',
-      body: 'EntireFM maintains commercial property across the UK. The business runs nationally through regional operations (a mix of offices, storage and mobile engineering teams working to each area), with concentrations in London, the North West, Yorkshire, the Midlands and Lincolnshire. What matters commercially is not where a building sits on a map but whether the response time can actually be met, so those are set from genuine travel capability rather than from a marketing radius.',
+      body: 'TAFM maintains commercial property across the UK. The business runs nationally through regional operations (a mix of offices, storage and mobile engineering teams working to each area), with concentrations in London, the North West, Yorkshire, the Midlands and Lincolnshire. What matters commercially is not where a building sits on a map but whether the response time can actually be met, so those are set from genuine travel capability rather than from a marketing radius.',
     },
   ],
 
@@ -131,22 +131,22 @@ const record: ContentRecord = {
 
   faqs: [
     {
-      question: 'How long has EntireFM been operating?',
+      question: 'How long has TAFM been operating?',
       answer:
         'Since 2009. The company started as a small building maintenance business working for local companies and letting agents, and grew into a nationwide facilities management provider. Several clients from those first few years are still with us.',
     },
     {
-      question: 'Is EntireFM independently owned?',
+      question: 'Is TAFM independently owned?',
       answer:
         'Yes. The business is independently owned, with no parent group or external investor setting its targets. That is what allows it to size contracts to what the operation can genuinely deliver.',
     },
     {
-      question: 'What kind of clients does EntireFM work with?',
+      question: 'What kind of clients does TAFM work with?',
       answer:
         'Multinational property management and consultancy firms, motorway service stations, logistics and manufacturing operations, supermarket and multi-site retail estates, commercial offices and managing agents. Single complex sites and multi-site portfolios are both common.',
     },
     {
-      question: 'What makes EntireFM different from a larger FM provider?',
+      question: 'What makes TAFM different from a larger FM provider?',
       answer:
         'Scale is easy to buy and accountability is not. The practical difference is that you get a named contact who knows your estate, a maintenance plan built from your assets rather than a template, and a provider small enough that a problem on your site is a problem for someone whose name you know.',
     },
@@ -159,7 +159,7 @@ const record: ContentRecord = {
 
   breadcrumbs: [
     { name: 'Home', url: '/' },
-    { name: 'About EntireFM', url: '/about-entire-facilities-management' },
+    { name: 'About TAFM', url: '/about-entire-facilities-management' },
   ],
 
   relatedRoutes: [

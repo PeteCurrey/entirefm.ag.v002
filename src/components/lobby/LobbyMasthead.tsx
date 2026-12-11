@@ -75,8 +75,8 @@ export function LobbyMasthead() {
           style={{ transform: 'translate3d(0, 0, 0)' }}
         >
           <Image
-            src="/images/lobby/c4f8d6c5-0c3d-4094-90b8-4e2d2247ff16.png"
-            alt="EntireFM corporate headquarters boardroom and executive meeting suite with illuminated 3D faceted brand mark"
+            src="/images/tafm/tafm-atrium-corridor.jpg"
+            alt="TAFM corporate headquarters boardroom and executive meeting suite with illuminated 3D faceted brand mark"
             fill
             priority
             sizes="100vw"
@@ -169,11 +169,11 @@ export function LobbyMasthead() {
                   onClick={() => setMode('deep_research')}
                   className={`pb-0.5 flex items-center gap-1.5 transition-colors ${
                     mode === 'deep_research'
-                      ? 'text-purple-700 font-light border-b-2 border-purple-700'
+                      ? 'text-brand-electric-ink font-light border-b-2 border-brand-indigo'
                       : 'text-neutral-500 hover:text-neutral-900'
                   }`}
                 >
-                  <Sparkles className="w-3 h-3 text-purple-600" />
+                  <Sparkles className="w-3 h-3 text-brand-electric-ink" />
                   <span>Deep Research</span>
                 </button>
               </div>

@@ -44,7 +44,7 @@ export function SiteHeroWorkspace({
 }: SiteHeroWorkspaceProps) {
   const [activeMarker, setActiveMarker] = useState<string | null>(null);
 
-  const heroImage = '/images/EntireFM 01.png';
+  const heroImage = '/images/tafm/tafm-electrical-engineer-switchboard.jpg';
 
   // Compute real metrics from live records
   const totalGia = buildings.reduce((acc, b) => acc + (b.gross_internal_area_sqm || 0), 0);
@@ -74,9 +74,9 @@ export function SiteHeroWorkspace({
   });
 
   return (
-    <div className="rounded-[18px] border border-[#E4E4E1] bg-[#FFFFFF] shadow-[0_1px_3px_rgba(0,0,0,0.02)] overflow-hidden">
+    <div className="rounded-[18px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-[0_1px_3px_rgba(0,0,0,0.02)] overflow-hidden">
       {/* Workspace Header Toolbar */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-[#E4E4E1] bg-[#F0F0EE] px-6 py-3 gap-3">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-[#E4E7ED] bg-[#EFF0F3] px-6 py-3 gap-3">
         <div className="flex items-center gap-3">
           <div className="flex items-center gap-2">
             <span
@@ -90,7 +90,7 @@ export function SiteHeroWorkspace({
               SITE 360 · PHYSICAL ASSET CANVAS
             </span>
           </div>
-          <span className="font-normal text-[10px] text-[#686866] bg-[#FFFFFF] border border-[#E4E4E1] px-2 py-0.5 rounded-[4px]">
+          <span className="font-normal text-[10px] text-[#686866] bg-[#FFFFFF] border border-[#E4E7ED] px-2 py-0.5 rounded-[4px]">
             {site.site_code}
           </span>
         </div>
@@ -137,7 +137,7 @@ export function SiteHeroWorkspace({
                   )}
                   <span
                     className={`relative inline-flex h-3.5 w-3.5 rounded-full border-2 border-white shadow-lg ${
-                      marker.isCritical ? 'bg-[#DC2626]' : 'bg-[#FF6B24]'
+                      marker.isCritical ? 'bg-[#DC2626]' : 'bg-[#FF9440]'
                     }`}
                   />
                 </span>
@@ -159,7 +159,7 @@ export function SiteHeroWorkspace({
             <div className="rounded-[8px] bg-black/75 backdrop-blur-md border border-white/15 px-3 py-1.5 font-normal text-[11px] text-white flex items-center gap-2">
               <Radio
                 className={`h-3.5 w-3.5 ${
-                  site.status === 'ACTIVE' ? 'text-[#16A34A] animate-pulse' : 'text-[#9B9B97]'
+                  site.status === 'ACTIVE' ? 'text-[#16A34A] animate-pulse' : 'text-[#8B96A7]'
                 }`}
               />
               <span>ESTATE STATUS: {site.status}</span>
@@ -201,7 +201,7 @@ export function SiteHeroWorkspace({
                 <div className="text-[9px] uppercase text-white/60">Open Jobs</div>
                 <div
                   className={`font-light ${
-                    activeWorkOrders.length > 0 ? 'text-[#FF6B24]' : 'text-[#16A34A]'
+                    activeWorkOrders.length > 0 ? 'text-[#FF9440]' : 'text-[#16A34A]'
                   }`}
                 >
                   {activeWorkOrders.length}
@@ -219,8 +219,8 @@ export function SiteHeroWorkspace({
         </div>
       ) : mode === 'PLAN' ? (
         /* Floor Plan CAD Mode */
-        <div className="relative min-h-[480px] w-full bg-[#F5F5F3] p-6 flex flex-col justify-between overflow-hidden">
-          <div className="flex items-center justify-between border-b border-[#E4E4E1] pb-3">
+        <div className="relative min-h-[480px] w-full bg-[#F7F7F6] p-6 flex flex-col justify-between overflow-hidden">
+          <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
             <div className="text-[11px] text-[#101010] font-light">
               SCHEMATIC SPACES & ZONES ({spaces.length} REGISTERED)
             </div>
@@ -228,7 +228,7 @@ export function SiteHeroWorkspace({
 
           {spaces.length === 0 ? (
             <div className="py-16 text-center text-[#686866] font-normal text-[12px]">
-              <Building2 className="h-8 w-8 text-[#9B9B97] mx-auto mb-2" />
+              <Building2 className="h-8 w-8 text-[#8B96A7] mx-auto mb-2" />
               No internal spaces or floor zones configured for this site.
             </div>
           ) : (
@@ -236,10 +236,10 @@ export function SiteHeroWorkspace({
               {spaces.map((sp) => (
                 <div
                   key={sp.id}
-                  className="border border-[#E4E4E1] bg-[#FFFFFF] rounded-[8px] p-4 flex flex-col justify-between"
+                  className="border border-[#E4E7ED] bg-[#FFFFFF] rounded-[8px] p-4 flex flex-col justify-between"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="text-[10px] text-[#FF6B24] font-light">
+                    <span className="text-[10px] text-[#FF9440] font-light">
                       {sp.space_code}
                     </span>
                     <span className="font-normal text-[9px] text-[#686866]">{sp.space_type}</span>
@@ -251,7 +251,7 @@ export function SiteHeroWorkspace({
             </div>
           )}
 
-          <div className="flex items-center justify-between font-normal text-[11px] text-[#686866] pt-2 border-t border-[#E4E4E1]">
+          <div className="flex items-center justify-between font-normal text-[11px] text-[#686866] pt-2 border-t border-[#E4E7ED]">
             <span>Space topology mapped to building hierarchy</span>
             <span>SCALE 1:200 · CAD ALIGNED</span>
           </div>
@@ -265,7 +265,7 @@ export function SiteHeroWorkspace({
 
           {assets.length === 0 ? (
             <div className="py-16 text-center text-[#686866] font-normal text-[12px]">
-              <Layers className="h-8 w-8 text-[#9B9B97] mx-auto mb-2" />
+              <Layers className="h-8 w-8 text-[#8B96A7] mx-auto mb-2" />
               No mechanical or electrical assets registered for this site yet.
             </div>
           ) : (
@@ -274,10 +274,10 @@ export function SiteHeroWorkspace({
                 <div
                   key={a.id}
                   onClick={() => onSelectAsset && onSelectAsset(a)}
-                  className="rounded-[10px] border border-[#E4E4E1] p-3.5 hover:border-[#FF6B24] transition-all cursor-pointer bg-[#F9F9F8] hover:bg-[#FFFFFF]"
+                  className="rounded-[10px] border border-[#E4E7ED] p-3.5 hover:border-[#FF9440] transition-all cursor-pointer bg-[#F9F9F8] hover:bg-[#FFFFFF]"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="text-[10px] text-[#FF6B24] font-light">
+                    <span className="text-[10px] text-[#FF9440] font-light">
                       {a.asset_reference}
                     </span>
                     <Badge variant={a.criticality === 'CRITICAL' ? 'red' : 'blue'} size="xs">
@@ -296,15 +296,15 @@ export function SiteHeroWorkspace({
         </div>
       ) : (
         /* Map / Spatial Context */
-        <div className="min-h-[480px] w-full bg-[#E4E4E1] p-8 flex items-center justify-center">
+        <div className="min-h-[480px] w-full bg-[#E4E7ED] p-8 flex items-center justify-center">
           <div className="rounded-[14px] border border-[#D1D1CD] bg-[#FFFFFF] p-6 max-w-lg w-full text-center space-y-3">
-            <MapPin className="h-8 w-8 text-[#FF6B24] mx-auto" />
+            <MapPin className="h-8 w-8 text-[#FF9440] mx-auto" />
             <h3 className="text-[16px] font-light text-[#101010]">{site.name}</h3>
             <p className="text-[13px] text-[#686866]">
               {site.address_line1}, {site.city} {site.postcode}
             </p>
             {site.access_instructions ? (
-              <div className="pt-2 text-[12px] font-normal text-[#101010] bg-[#F5F5F3] p-3 rounded-[8px] text-left">
+              <div className="pt-2 text-[12px] font-normal text-[#101010] bg-[#F7F7F6] p-3 rounded-[8px] text-left">
                 <strong>Access Instructions:</strong> {site.access_instructions}
               </div>
             ) : (

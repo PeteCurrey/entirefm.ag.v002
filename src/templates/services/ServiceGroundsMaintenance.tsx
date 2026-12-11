@@ -57,8 +57,8 @@ export function ServiceGroundsMaintenance({ route, content }: TemplateProps) {
       name: 'Commercial Grounds Maintenance & Horticultural Care',
       description: 'Scheduled commercial ride-on mowing, lawn edge detailing, shrub pruning, herbaceous border cultivation, weed abatement, and seasonal flowerbed planting schemes.',
       tag: 'Commercial Grounds',
-      imageSrc: '/images/editorial/entirefm-totem-headquarters-2000w.webp',
-      imageAlt: 'EntireFM commercial business park grounds maintenance and landscaped estate',
+      imageSrc: '/images/tafm/tafm-facade-detail.jpg',
+      imageAlt: 'TAFM commercial business park grounds maintenance and landscaped estate',
       keyPoints: [
         'Commercial ride-on flail and rotary mowing for multi-acre corporate grounds',
         'Seasonal shrub pruning, deadheading, and bark mulch replenishment',
@@ -73,7 +73,7 @@ export function ServiceGroundsMaintenance({ route, content }: TemplateProps) {
       description: 'NPTC-certified tree surgeons conducting visual tree assessments (VTA), crown reduction, lifting, deadwood removal, and 24/7 storm damage emergency clearance.',
       tag: 'Tree Surgery',
       imageSrc: '/images/locations/sheffield/facilities-management-sheffield-rooftop-plant-checks-1600w.webp',
-      imageAlt: 'EntireFM tree surgeon and grounds maintenance operative',
+      imageAlt: 'TAFM tree surgeon and grounds maintenance operative',
       keyPoints: [
         'BS 5837 arboricultural risk assessments and digital tree health registers',
         'Crown thinning, lifting, and deadwood extraction over pedestrian paths',
@@ -86,8 +86,8 @@ export function ServiceGroundsMaintenance({ route, content }: TemplateProps) {
       name: 'Automated Winter Gritting & Snow Clearance',
       description: 'Proactive winter risk mitigation utilizing automated Road Surface Temperature (RST) weather station feeds to salt estate roads, car parks, and footpaths before ice forms.',
       tag: 'Winter Maintenance',
-      imageSrc: '/images/editorial/entirefm-entirefm-premises-vans-2000w.webp',
-      imageAlt: 'EntireFM winter gritting fleet equipped with salt spreaders and snow ploughs',
+      imageSrc: '/images/tafm/tafm-fleet-van.jpg',
+      imageAlt: 'TAFM winter gritting fleet equipped with salt spreaders and snow ploughs',
       keyPoints: [
         'Automated Met Office RST telemetry triggering proactive evening gritting',
         'Marine-grade pure white salt preventing dirty internal floor residue',
@@ -101,7 +101,7 @@ export function ServiceGroundsMaintenance({ route, content }: TemplateProps) {
       description: 'Petrol rotary pressure washing of block paving, commercial car park bay lining, bi-annual oil-water separator interceptor pumping, and stormwater gully vacuuming.',
       tag: 'Paving & Drainage',
       imageSrc: '/images/locations/derby/facilities-management-derby-cathedral-quarter-1600w.webp',
-      imageAlt: 'EntireFM exterior commercial paving cleaning and high pressure surface washing',
+      imageAlt: 'TAFM exterior commercial paving cleaning and high pressure surface washing',
       keyPoints: [
         'High-pressure rotary jet-washing for pedestrian walkways and courtyards',
         'Oil/water interceptor tank cleaning and Environment Agency duty of care notes',
@@ -160,7 +160,7 @@ export function ServiceGroundsMaintenance({ route, content }: TemplateProps) {
     {
       number: '02',
       title: 'Seasonal Schedule & Met Feed Setup',
-      description: 'Establishing grass mowing frequencies, hedge trimming windows, and automated Road Surface Temperature (RST) winter gritting triggers in EntireCAFM.',
+      description: 'Establishing grass mowing frequencies, hedge trimming windows, and automated Road Surface Temperature (RST) winter gritting triggers in TAFM CAFM.',
     },
     {
       number: '03',
@@ -181,10 +181,10 @@ export function ServiceGroundsMaintenance({ route, content }: TemplateProps) {
     },
     {
       question: 'Are your tree surgeons qualified to carry out surveys and surgery?',
-      answer: 'Yes. All EntireFM arborists are NPTC certified and perform tree hazard surveys to BS 5837 and surgery to BS 3998 standards, carrying full public liability and professional indemnity insurance.',
+      answer: 'Yes. All TAFM arborists are NPTC certified and perform tree hazard surveys to BS 5837 and surgery to BS 3998 standards, carrying full public liability and professional indemnity insurance.',
     },
     {
-      question: 'Can EntireFM help improve our estate’s BREEAM / ESG biodiversity rating?',
+      question: 'Can TAFM help improve our estate’s BREEAM / ESG biodiversity rating?',
       answer: 'Yes. We design and manage biodiversity enhancement plans including native wildflower meadow seeding, living roof maintenance, bird and bat box installations, and sustainable urban drainage maintenance to directly support your ESG targets.',
     },
   ];
@@ -222,10 +222,10 @@ export function ServiceGroundsMaintenance({ route, content }: TemplateProps) {
         <ServiceEditorialIntro
           eyebrow="FOUR-SEASON ESTATE STEWARDSHIP"
           heading="Flawless First Impressions, Guaranteed Pedestrian Safety & ESG Environmental Excellence"
-          subheading="The external realm of your commercial facility is the first asset your tenants, clients, and investors experience. EntireFM provides year-round grounds management that elevates estate presentation, mitigates slip-and-fall liabilities, and enhances local biodiversity."
+          subheading="The external realm of your commercial facility is the first asset your tenants, clients, and investors experience. TAFM provides year-round grounds management that elevates estate presentation, mitigates slip-and-fall liabilities, and enhances local biodiversity."
           paragraphs={[
             'Our fleet delivers a complete four-season service: from precision summer turf cultivation and shrub bed curation to autumn leaf clearance, certified arboricultural risk management, and proactive winter gritting.',
-            'Every gritting run and maintenance visit is timestamped with GPS evidence in EntireCAFM, giving property managers complete legal protection under the Occupiers\' Liability Act.',
+            'Every gritting run and maintenance visit is timestamped with GPS evidence in TAFM CAFM, giving property managers complete legal protection under the Occupiers\' Liability Act.',
           ]}
           bullets={[
             '100% GPS-tracked winter gritting fleet with automated Met Office RST feeds',
@@ -233,8 +233,8 @@ export function ServiceGroundsMaintenance({ route, content }: TemplateProps) {
             'Proactive automated 0°C RST salting runs before morning tenant arrival',
             'Full biodiversity and ESG enhancement plans supporting BREEAM ratings',
           ]}
-          imageSrc="/images/editorial/entirefm-totem-headquarters-2000w.webp"
-          imageAlt="EntireFM commercial grounds maintenance and landscaped business park"
+          imageSrc="/images/tafm/tafm-facade-detail.jpg"
+          imageAlt="TAFM commercial grounds maintenance and landscaped business park"
           imageCaption="Four-Season Commercial Grounds & Winter Gritting Fleet"
           sideBadge={{ figure: 'BALI & ISO 14001', label: 'Grounds Standards' }}
         />
@@ -292,10 +292,10 @@ export function ServiceGroundsMaintenance({ route, content }: TemplateProps) {
           subtitle="Delivering professional grounds care and winter gritting across business parks, logistics hubs, retail parks, and educational campuses."
         />
 
-        {/* 11. ENTIRECAFM DIGITAL PORTAL SHOWCASE */}
+        {/* 11. TAFM CAFM DIGITAL PORTAL SHOWCASE */}
         <TechnologyCafmSection
           eyebrow="DIGITAL REALM GOVERNANCE"
-          title="Real-Time Grounds & Winter Gritting Proof in EntireCAFM"
+          title="Real-Time Grounds & Winter Gritting Proof in TAFM CAFM"
           subtitle="Access timestamped GPS gritting logs, photographic grounds audits, and certified tree hazard registers directly from your client portal."
         />
 

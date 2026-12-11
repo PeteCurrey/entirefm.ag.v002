@@ -1,5 +1,5 @@
 /**
- * ENTIREFM COMPLIANCE INTELLIGENCE & AUDIT READINESS TEST SUITE (Phase 0J)
+ * TAFM COMPLIANCE INTELLIGENCE & AUDIT READINESS TEST SUITE (Phase 0J)
  * ========================================================================
  * Comprehensive test coverage across all 24 compliance intelligence categories:
  *   1. Source Registry (type, status, NOT_CONFIGURED behaviour)
@@ -107,11 +107,11 @@ function makeSession(overrides: Partial<UserSession>): UserSession {
   const role = overrides.role || 'COMPLIANCE_MANAGER';
   return {
     personId: 'person-compliance-001',
-    email: 'compliance@entirefm.com',
+    email: 'compliance@tafm.co.uk',
     name: 'Compliance Manager',
     role,
     orgId: 'org-entirefm-hq',
-    orgName: 'EntireFM Headquarters',
+    orgName: 'TAFM Headquarters',
     orgType: 'ENTIREFM',
     activeApplication: 'ADMIN',
     permissions: getRolePermissions(role),
@@ -123,7 +123,7 @@ function makeSession(overrides: Partial<UserSession>): UserSession {
 
 async function runSuite() {
   console.log('\n══════════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM COMPLIANCE INTELLIGENCE & AUDIT READINESS TEST SUITE');
+  console.log('  TAFM COMPLIANCE INTELLIGENCE & AUDIT READINESS TEST SUITE');
   console.log('══════════════════════════════════════════════════════════════════════\n');
 
   // ─── 1. SOURCE REGISTRY & STATUS ────────────────────────────────────
@@ -273,8 +273,8 @@ async function runSuite() {
       updated_at: new Date().toISOString(),
     };
 
-    assertEqual(obligation.responsible_party, 'ENTIREFM', 'EntireFM is responsible party');
-    assert(obligation.entirefm_contracted, 'EntireFM contracted duty is true');
+    assertEqual(obligation.responsible_party, 'ENTIREFM', 'TAFM is responsible party');
+    assert(obligation.entirefm_contracted, 'TAFM contracted duty is true');
     assertEqual(obligation.criticality, 'CRITICAL', 'Criticality is CRITICAL');
   });
 

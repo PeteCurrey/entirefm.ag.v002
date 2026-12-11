@@ -1,4 +1,4 @@
-# EntireFM Structured Data & Schema Governance
+# TAFM Structured Data & Schema Governance
 
 ## 1. Allowed Schema Types & Usage Rules
 - **`Organization`**: Restricted to canonical sitewide graph. Reflects verified company facts only.

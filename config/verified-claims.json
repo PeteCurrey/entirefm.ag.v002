@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "version": "1.0.0",
-  "title": "EntireFM Verified Claims Authority",
+  "title": "TAFM Verified Claims Authority",
   "authority": "BUSINESS-CLAIMS-VERIFICATION.md",
   "updatedAt": "2026-08-23",
   "rules": {
@@ -156,7 +156,7 @@
       "claim": "National coverage delivered through regional operations",
       "category": "Geographic",
       "status": "VERIFIED",
-      "evidence": "Stated on both legacy Wix estates (\"EntireFM now has various regional offices\", \"operates with a network of regional offices\") and confirmed by the business owner on 2026-08-23: some locations are offices, some are storage depots, and the accurate framing is national coverage with regional operations rather than a facility in any named city.",
+      "evidence": "Stated on both legacy Wix estates (\"TAFM now has various regional offices\", \"operates with a network of regional offices\") and confirmed by the business owner on 2026-08-23: some locations are offices, some are storage depots, and the accurate framing is national coverage with regional operations rather than a facility in any named city.",
       "approvedWording": "National coverage, delivered through regional operations",
       "approvedContexts": [
         "Locations",

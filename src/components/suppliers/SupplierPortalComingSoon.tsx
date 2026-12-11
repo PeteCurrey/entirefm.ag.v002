@@ -24,7 +24,7 @@ export function SupplierPortalComingSoon() {
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 rounded-sm border border-brand-electric/30 bg-brand-electric/10 px-3 py-1 text-[11px] text-brand-electric-bright">
                 <span className="h-2 w-2 rounded-full bg-brand-electric-bright animate-pulse" />
-                ENTIRECAFM // SUPPLIER &amp; CONTRACTOR PORTAL
+                TAFM CAFM // SUPPLIER &amp; CONTRACTOR PORTAL
               </div>
 
               <h1 className="text-3xl sm:text-4xl font-extralight tracking-tight text-white leading-tight">
@@ -35,7 +35,7 @@ export function SupplierPortalComingSoon() {
               </h1>
 
               <p className="text-sm sm:text-base text-brand-mist/70 font-light leading-relaxed">
-                The EntireCAFM Supplier Operations Portal is currently in active staging integration. Approved subcontractors will receive credentials to manage digital work orders, upload RAMS and evidence sheets, and track invoice matching.
+                The TAFM CAFM Supplier Operations Portal is currently in active staging integration. Approved subcontractors will receive credentials to manage digital work orders, upload RAMS and evidence sheets, and track invoice matching.
               </p>
 
               <div className="space-y-3 pt-4 border-t border-white/10">
@@ -137,7 +137,7 @@ export function SupplierPortalComingSoon() {
                   </div>
 
                   <p className="text-[11px] text-brand-mist/40 text-center pt-2">
-                    Protected by EntireFM Enterprise Security Policy
+                    Protected by TAFM Enterprise Security Policy
                   </p>
                 </form>
               )}

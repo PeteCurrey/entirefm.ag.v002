@@ -362,7 +362,7 @@ export function TemplateMemberJoin() {
             <button
               type="submit"
               disabled={loading || !formData.firstName || !formData.lastName || !formData.email || !formData.password}
-              className="w-full bg-[#0B1220] hover:bg-[#1E293B] text-white py-3.5 px-6 rounded-[6px] text-sm font-light tracking-wide flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-sm group"
+              className="w-full bg-[#0B132B] hover:bg-[#1C2541] text-white py-3.5 px-6 rounded-[6px] text-sm font-light tracking-wide flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-sm group"
             >
               {loading ? (
                 <>
@@ -388,7 +388,7 @@ export function TemplateMemberJoin() {
             </Link>
           </p>
           <p className="text-[11px] font-extralight text-neutral-500 max-w-sm mx-auto">
-            EntireFM operates a single-identity model. If you hold an operational Client, Engineer, or Contractor account, you do not need a second account.
+            TAFM operates a single-identity model. If you hold an operational Client, Engineer, or Contractor account, you do not need a second account.
           </p>
         </div>
       </div>

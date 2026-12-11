@@ -1,7 +1,7 @@
-# EntireFM Energy & Building Performance Architecture
+# TAFM Energy & Building Performance Architecture
 
 ## 1. Overview
-The Energy, Utilities & Building Performance Intelligence engine connects live utility feeds, BMS points, and asset registries directly into EntireCAFM operations:
+The Energy, Utilities & Building Performance Intelligence engine connects live utility feeds, BMS points, and asset registries directly into TAFM CAFM operations:
 
 ```
   Meters / BMS Sensors / Utility Tariffs

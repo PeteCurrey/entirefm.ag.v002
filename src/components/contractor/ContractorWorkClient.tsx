@@ -86,15 +86,15 @@ export default function ContractorWorkClient({
   return (
     <div className="space-y-4">
       {/* Tabs */}
-      <div className="flex gap-1.5 border-b border-[#E8E8E5] pb-2">
+      <div className="flex gap-1.5 border-b border-[#E4E7ED] pb-2">
         {(['OFFERED', 'ACCEPTED', 'ALL'] as const).map(tab => (
           <button
             key={tab}
             onClick={() => setActiveTab(tab)}
             className={`px-3 py-1.5 rounded-[6px] text-xs font-medium transition-all ${
               activeTab === tab
-                ? 'bg-[#FFFFFF] text-[#EA580C] border border-[#E8E8E5] shadow-xs'
-                : 'text-[#6D6D68] hover:text-[#111111] hover:bg-[#FFFFFF]'
+                ? 'bg-[#FFFFFF] text-[#FF7A00] border border-[#E4E7ED] shadow-xs'
+                : 'text-[#566378] hover:text-[#0b132b] hover:bg-[#FFFFFF]'
             }`}
           >
             {tab === 'OFFERED' ? 'New Offers' : tab === 'ACCEPTED' ? 'Active & Accepted' : 'All Work'}
@@ -114,11 +114,11 @@ export default function ContractorWorkClient({
           {filtered.map(assignment => (
             <div
               key={assignment.id}
-              className="bg-[#FFFFFF] border border-[#E8E8E5] rounded-[8px] p-5 space-y-4 shadow-xs"
+              className="bg-[#FFFFFF] border border-[#E4E7ED] rounded-[8px] p-5 space-y-4 shadow-xs"
             >
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
-                  <span className="text-xs font-semibold text-[#111111] font-mono">
+                  <span className="text-xs font-semibold text-[#0b132b] font-mono">
                     {assignment.work_order_id ? `WO-${assignment.work_order_id.slice(0, 8)}` : assignment.id.slice(0, 8)}
                   </span>
                   <span
@@ -129,20 +129,20 @@ export default function ContractorWorkClient({
                         ? 'bg-[#F0FDF4] text-[#15803D] border border-[#BBF7D0]'
                         : assignment.status === 'REJECTED'
                         ? 'bg-[#FFF1F2] text-[#E11D48] border border-[#FECDD3]'
-                        : 'bg-[#FAFAF8] text-[#6D6D68] border border-[#E8E8E5]'
+                        : 'bg-[#FBFBFA] text-[#566378] border border-[#E4E7ED]'
                     }`}
                   >
                     {assignment.status}
                   </span>
                 </div>
-                <div className="text-[11.5px] text-[#6D6D68] flex items-center gap-1 font-normal">
+                <div className="text-[11.5px] text-[#566378] flex items-center gap-1 font-normal">
                   <Clock className="w-3.5 h-3.5 text-[#9A9A95]" />
                   <span>{new Date(assignment.created_at).toLocaleDateString('en-GB')}</span>
                 </div>
               </div>
 
               {assignment.status === 'OFFERED' && (
-                <div className="flex gap-2.5 pt-3 border-t border-[#E8E8E5]">
+                <div className="flex gap-2.5 pt-3 border-t border-[#E4E7ED]">
                   <button
                     onClick={() => handleAccept(assignment.id)}
                     disabled={loadingId === assignment.id}
@@ -167,21 +167,21 @@ export default function ContractorWorkClient({
       {/* Decline Modal */}
       {declineModalId && (
         <div className="fixed inset-0 z-50 bg-black/40 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-[#FFFFFF] border border-[#E8E8E5] rounded-[8px] max-w-md w-full p-6 space-y-4 shadow-xl">
-            <h3 className="text-sm font-semibold text-[#111111] flex items-center gap-2">
+          <div className="bg-[#FFFFFF] border border-[#E4E7ED] rounded-[8px] max-w-md w-full p-6 space-y-4 shadow-xl">
+            <h3 className="text-sm font-semibold text-[#0b132b] flex items-center gap-2">
               <AlertTriangle className="w-4 h-4 text-[#E11D48]" />
               Decline Work Assignment
             </h3>
-            <p className="text-xs text-[#6D6D68] leading-relaxed">
-              Please provide the operational reason for declining. EntireFM dispatch will re-route this requirement.
+            <p className="text-xs text-[#566378] leading-relaxed">
+              Please provide the operational reason for declining. TAFM dispatch will re-route this requirement.
             </p>
 
             <div>
-              <label className="text-xs font-medium text-[#111111] block mb-1">Reason *</label>
+              <label className="text-xs font-medium text-[#0b132b] block mb-1">Reason *</label>
               <select
                 value={declineReason}
                 onChange={e => setDeclineReason(e.target.value)}
-                className="w-full bg-[#FFFFFF] border border-[#E8E8E5] rounded-[6px] p-2 text-xs text-[#111111] focus:border-[#EA580C] focus:outline-none"
+                className="w-full bg-[#FFFFFF] border border-[#E4E7ED] rounded-[6px] p-2 text-xs text-[#0b132b] focus:border-[#FF7A00] focus:outline-none"
               >
                 <option value="">Select reason...</option>
                 {declineReasons.map(r => (
@@ -191,19 +191,19 @@ export default function ContractorWorkClient({
             </div>
 
             <div>
-              <label className="text-xs font-medium text-[#111111] block mb-1">Notes</label>
+              <label className="text-xs font-medium text-[#0b132b] block mb-1">Notes</label>
               <textarea
                 value={declineNotes}
                 onChange={e => setDeclineNotes(e.target.value)}
                 placeholder="Optional explanation..."
-                className="w-full bg-[#FFFFFF] border border-[#E8E8E5] rounded-[6px] p-2 text-xs text-[#111111] h-20 resize-none focus:border-[#EA580C] focus:outline-none"
+                className="w-full bg-[#FFFFFF] border border-[#E4E7ED] rounded-[6px] p-2 text-xs text-[#0b132b] h-20 resize-none focus:border-[#FF7A00] focus:outline-none"
               />
             </div>
 
             <div className="flex gap-2.5 pt-2">
               <button
                 onClick={() => setDeclineModalId(null)}
-                className="flex-1 border border-[#E8E8E5] bg-[#FAFAF8] py-1.5 rounded-[6px] text-xs text-[#6D6D68] hover:bg-[#FFFFFF] hover:text-[#111111] font-medium"
+                className="flex-1 border border-[#E4E7ED] bg-[#FBFBFA] py-1.5 rounded-[6px] text-xs text-[#566378] hover:bg-[#FFFFFF] hover:text-[#0b132b] font-medium"
               >
                 Cancel
               </button>

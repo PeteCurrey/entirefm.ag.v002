@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PHASE 0L — COMPREHENSIVE VERIFICATION & FINAL SEAL SUITE
+ * TAFM PHASE 0L — COMPREHENSIVE VERIFICATION & FINAL SEAL SUITE
  * =================================================================
  * Exhaustive 50-point verification pass for Telemetry, Reliability Intelligence,
  * and Predictive Maintenance Pilot.
@@ -40,7 +40,7 @@ async function main() {
   await pgClient.connect();
 
   console.log('======================================================================');
-  console.log('  EntireFM — Phase 0L: Final Telemetry & Predictive Pilot Seal Suite  ');
+  console.log('  TAFM — Phase 0L: Final Telemetry & Predictive Pilot Seal Suite  ');
   console.log('======================================================================\n');
 
   const testRunId = `test_0l_${Date.now()}`;
@@ -386,7 +386,7 @@ async function main() {
       user_id: '00000000-0000-0000-0000-000000000001',
       role: 'CEO',
       organisation_id: testOrgId,
-      email: 'ceo@entirefm.test',
+      email: 'ceo@tafm.test',
       permissions: ['telemetry:view', 'reliability:view', 'predictive:view'],
     };
 
@@ -394,7 +394,7 @@ async function main() {
       question: 'Which asset will fail next?',
       session: ceoSession as any,
     });
-    assert('CEO Command refuses future failure prediction', ceoRefusal.direct_answer.includes('EntireCAFM does not currently run a validated asset failure-prediction model.'));
+    assert('CEO Command refuses future failure prediction', ceoRefusal.direct_answer.includes('TAFM CAFM does not currently run a validated asset failure-prediction model.'));
 
     // ─── 15. PERFORMANCE BENCHMARKS ─────────────────────────────────────
     section('15. Representative Ingestion & Query Benchmarks');

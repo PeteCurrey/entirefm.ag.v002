@@ -231,8 +231,8 @@ for (const r of registry.routes) {
 
   // Specific content tailoring per route
   if (p === '/') {
-    title = 'Entire FM | Total Facilities Management Services UK';
-    metaDescription = 'Entire FM delivers integrated Hard FM, Soft FM, mechanical & electrical engineering, scheduled PPM, and specialist facilities services across the UK.';
+    title = 'TAFM | Total Facilities Management Services UK';
+    metaDescription = 'TAFM delivers integrated Hard FM, Soft FM, mechanical & electrical engineering, scheduled PPM, and specialist facilities services across the UK.';
     h1 = 'Total Facilities Management & Engineering Precision';
     historicIntent = 'Homepage gateway for commercial property owners and facilities managers seeking an accountable national FM provider.';
     primaryIntent = 'Facilities management company UK';
@@ -242,8 +242,8 @@ for (const r of registry.routes) {
     relatedRoutes = ['/services', '/sectors', '/locations', '/mechanical-electrical', '/ppm', '/industrial-cleaning', '/fm-london'];
     conversionGoal = 'Drive commercial estate enquiries, proposal requests, and direct telephone calls.';
   } else if (p === '/fm-london') {
-    title = 'FM London | 24/7 Facilities Management & Rapid Response | Entire FM';
-    metaDescription = 'Entire FM provides 24/7 facilities management across London — rapid emergency M&E dispatch, HVAC repair, and plant maintenance for commercial property.';
+    title = 'FM London | 24/7 Facilities Management & Rapid Response | TAFM';
+    metaDescription = 'TAFM provides 24/7 facilities management across London — rapid emergency M&E dispatch, HVAC repair, and plant maintenance for commercial property.';
     h1 = 'FM London — 24/7 Facilities Management & Emergency Engineering';
     historicIntent = 'High-urgency search intent from London businesses requiring rapid engineering dispatch and 24/7 helpdesk coverage.';
     primaryIntent = '24/7 FM London facilities management';
@@ -253,7 +253,7 @@ for (const r of registry.routes) {
     relatedRoutes = ['/facilities-management-london', '/london-facilities-management', '/commercial-cleaning-london', '/industrial-cleaning-london', '/mechanical-electrical'];
     conversionGoal = 'Drive urgent helpdesk calls and immediate commercial maintenance enquiries across London.';
   } else if (p === '/facilities-management-london') {
-    title = 'Facilities Management London | Planned Maintenance & Compliance | Entire FM';
+    title = 'Facilities Management London | Planned Maintenance & Compliance | TAFM';
     metaDescription = 'Structured planned preventative maintenance (PPM), statutory compliance, and integrated hard & soft FM for London commercial property portfolios.';
     h1 = 'Facilities Management London — Total Estate Maintenance & Compliance';
     historicIntent = 'Procurement search intent from London facilities managers seeking comprehensive planned maintenance contracts and statutory governance.';
@@ -264,7 +264,7 @@ for (const r of registry.routes) {
     relatedRoutes = ['/fm-london', '/london-facilities-management', '/mechanical-electrical', '/ppm', '/commercial-cleaning-london'];
     conversionGoal = 'Generate planned FM contract reviews, tender invitations, and estate asset audits in London.';
   } else if (p === '/london-facilities-management') {
-    title = 'London Facilities Management | Managing Agents & Corporate Estates | Entire FM';
+    title = 'London Facilities Management | Managing Agents & Corporate Estates | TAFM';
     metaDescription = 'Strategic facilities management and building services for managing agents, corporate headquarters, and institutional landlords across London.';
     h1 = 'London Facilities Management — Strategic Estate Governance & Managing Agent Solutions';
     historicIntent = 'Institutional search intent from commercial managing agents and corporate property directors seeking portfolio-level governance.';
@@ -275,8 +275,8 @@ for (const r of registry.routes) {
     relatedRoutes = ['/fm-london', '/facilities-management-london', '/commercial-facilities-management', '/property-manager-fm-services'];
     conversionGoal = 'Secure multi-building portfolio reviews and corporate real estate partner consultations.';
   } else if (p === '/mechanical-electrical') {
-    title = 'Mechanical & Electrical Services | M&E Contractor | Entire FM';
-    metaDescription = 'Entire FM delivers integrated mechanical and electrical engineering across the UK — switchgear, HVAC, emergency lighting, gas safety, and SFG20 PPM.';
+    title = 'Mechanical & Electrical Services | M&E Contractor | TAFM';
+    metaDescription = 'TAFM delivers integrated mechanical and electrical engineering across the UK — switchgear, HVAC, emergency lighting, gas safety, and SFG20 PPM.';
     h1 = 'Mechanical & Electrical (M&E) Services';
     historicIntent = 'High-value search intent from businesses seeking a single accredited contractor for commercial mechanical & electrical engineering.';
     primaryIntent = 'Mechanical and electrical contractor UK';
@@ -286,7 +286,7 @@ for (const r of registry.routes) {
     relatedRoutes = ['/hvac-contractor', '/ppm', '/hard-services', '/plumbing-gas', '/mechanical-electrical/emergency-light-testing', '/mechanical-electrical/access-control'];
     conversionGoal = 'Drive M&E maintenance contract enquiries, plant room condition audits, and tender opportunities.';
   } else if (p === '/hvac-contractor') {
-    title = 'Commercial HVAC Contractor | Heating, Ventilation & Air Conditioning | Entire FM';
+    title = 'Commercial HVAC Contractor | Heating, Ventilation & Air Conditioning | TAFM';
     metaDescription = 'Specialist commercial HVAC contractor providing heating, ventilation, VRV/VRF air conditioning maintenance, F-Gas compliance, and TM44 audits nationwide.';
     h1 = 'Commercial HVAC Contractor — Heating, Ventilation & Air Conditioning';
     historicIntent = 'Distinct specialist search intent from building owners seeking commercial HVAC servicing rather than general maintenance.';
@@ -297,8 +297,8 @@ for (const r of registry.routes) {
     relatedRoutes = ['/mechanical-electrical', '/ppm', '/hard-services', '/plumbing-gas', '/fire-emergency-systems'];
     conversionGoal = 'Generate commercial HVAC servicing contracts, chiller overhauls, and replacement surveys.';
   } else if (p === '/ppm') {
-    title = 'Planned Preventative Maintenance (PPM) | SFG20 Scheduling | Entire FM';
-    metaDescription = 'Protect building assets and ensure statutory compliance with structured SFG20 planned preventative maintenance (PPM) schedules from Entire FM.';
+    title = 'Planned Preventative Maintenance (PPM) | SFG20 Scheduling | TAFM';
+    metaDescription = 'Protect building assets and ensure statutory compliance with structured SFG20 planned preventative maintenance (PPM) schedules from TAFM.';
     h1 = 'Planned Preventative Maintenance (PPM) Services';
     historicIntent = 'Search intent from facilities managers seeking structured, preventative asset scheduling to replace reactive breakdown spend.';
     primaryIntent = 'Planned preventative maintenance FM UK';
@@ -308,7 +308,7 @@ for (const r of registry.routes) {
     relatedRoutes = ['/mechanical-electrical', '/hvac-contractor', '/hard-services', '/building-maintenance'];
     conversionGoal = 'Drive planned maintenance contract reviews and full site asset surveys.';
   } else if (p === '/industrial-cleaning') {
-    title = 'Industrial Cleaning Services | Factory Deep Cleans & High Access | Entire FM';
+    title = 'Industrial Cleaning Services | Factory Deep Cleans & High Access | TAFM';
     metaDescription = 'Specialist industrial cleaning across the UK — factory shutdowns, high-level structural cleaning, machinery degreasing, and warehouse floor care.';
     h1 = 'Specialist Industrial Cleaning Services';
     historicIntent = 'Specialist search intent from manufacturing plant managers, warehouse directors, and industrial operations for heavy decontamination.';
@@ -320,8 +320,8 @@ for (const r of registry.routes) {
     conversionGoal = 'Generate industrial site surveys, factory shutdown cleaning quotes, and high-level cleaning contracts.';
   } else if (type === 'location') {
     const cityName = loc || 'Regional';
-    title = `${cityName} Facilities Management | Commercial Property Maintenance | Entire FM`;
-    metaDescription = `Entire FM provides dedicated facilities management across ${cityName} — hard FM, M&E engineering, PPM, cleaning, and 24/7 reactive callout support.`;
+    title = `${cityName} Facilities Management | Commercial Property Maintenance | TAFM`;
+    metaDescription = `TAFM provides dedicated facilities management across ${cityName} — hard FM, M&E engineering, PPM, cleaning, and 24/7 reactive callout support.`;
     h1 = `${cityName} Facilities Management & Building Maintenance`;
     historicIntent = `Regional commercial search intent for facilities management services in ${cityName} and surrounding commercial corridors.`;
     primaryIntent = `Facilities management ${cityName}`;
@@ -345,7 +345,7 @@ for (const r of registry.routes) {
                         p.includes('pressure-washing') ? 'Pressure Washing' :
                         p.includes('external-cleaning') ? 'External Cleaning' : 'Commercial Cleaning';
     
-    title = `${serviceName} ${cityName} | Specialist Commercial Services | Entire FM`;
+    title = `${serviceName} ${cityName} | Specialist Commercial Services | TAFM`;
     metaDescription = `Professional ${serviceName.toLowerCase()} across ${cityName} — specialist equipment, certified operatives, and tailored commercial service schedules.`;
     h1 = `${serviceName} ${cityName}`;
     historicIntent = `Hyper-targeted local service search intent combining ${serviceName} with ${cityName} commercial properties.`;
@@ -362,7 +362,7 @@ for (const r of registry.routes) {
     conversionGoal = `Generate ${serviceName.toLowerCase()} quotations and site survey bookings in ${cityName}.`;
   } else if (type === 'sector') {
     const sectorName = p.replace(/^\//, '').replace(/-facilities-management$/, '').replace(/-fm$/, '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
-    title = `${sectorName} Facilities Management Solutions | Entire FM`;
+    title = `${sectorName} Facilities Management Solutions | TAFM`;
     metaDescription = `Specialized facilities management for the ${sectorName.toLowerCase()} sector — statutory compliance, asset uptime, M&E engineering, and cleaning.`;
     h1 = `${sectorName} Facilities Management`;
     historicIntent = `Sector-specific procurement intent from ${sectorName.toLowerCase()} operations directors seeking experienced FM contractors.`;
@@ -379,8 +379,8 @@ for (const r of registry.routes) {
     conversionGoal = `Drive sector-specific commercial proposals and estate maintenance consultations.`;
   } else if (type === 'post') {
     const articleTitle = p.replace(/^\/post\//, '').replace(/^\//, '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
-    title = `${articleTitle} | Facilities Management Insights | Entire FM`;
-    metaDescription = `Read Entire FM’s comprehensive industry guide on ${articleTitle.toLowerCase()} for UK commercial property and estate managers.`;
+    title = `${articleTitle} | Facilities Management Insights | TAFM`;
+    metaDescription = `Read TAFM’s comprehensive industry guide on ${articleTitle.toLowerCase()} for UK commercial property and estate managers.`;
     h1 = articleTitle;
     historicIntent = 'Informational search intent from property professionals researching FM industry best practices and compliance.';
     primaryIntent = articleTitle.toLowerCase();
@@ -392,13 +392,13 @@ for (const r of registry.routes) {
   } else {
     // Company, Legal, Specialist services
     const pageName = p.replace(/^\//, '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
-    title = `${pageName} | Entire FM`;
-    metaDescription = `Entire FM — ${pageName}. Dedicated facilities management, mechanical & electrical engineering, and property maintenance services.`;
+    title = `${pageName} | TAFM`;
+    metaDescription = `TAFM — ${pageName}. Dedicated facilities management, mechanical & electrical engineering, and property maintenance services.`;
     h1 = pageName;
-    historicIntent = `Commercial navigation or reference intent for Entire FM's ${pageName.toLowerCase()}.`;
-    primaryIntent = `${pageName.toLowerCase()} entire fm`;
+    historicIntent = `Commercial navigation or reference intent for TAFM's ${pageName.toLowerCase()}.`;
+    primaryIntent = `${pageName.toLowerCase()} TAFM`;
     secondaryIntents = ['entire facilities management', 'commercial building services UK'];
-    historicTopics = ['EntireFM capabilities', 'Operating standards', 'Client support & contact'];
+    historicTopics = ['TAFM capabilities', 'Operating standards', 'Client support & contact'];
     requiredSections = ['Hero', 'Overview', 'Operational Standards', 'Contact & CTA'];
     relatedRoutes = ['/services', '/contact-us', '/about-entire-facilities-management'];
     conversionGoal = 'Provide clear company information, portal access, or commercial contact pathways.';

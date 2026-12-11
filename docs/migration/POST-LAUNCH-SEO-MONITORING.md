@@ -1,5 +1,5 @@
 # POST-LAUNCH SEO & CONVERSION MONITORING BLUEPRINT
-## EntireFM SEO Rebuild — Phase 08
+## TAFM SEO Rebuild — Phase 08
 **Authority:** Defines scheduled telemetry, search engine tracking, and lead monitoring post-cutover.
 
 ---

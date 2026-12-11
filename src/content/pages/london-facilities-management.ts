@@ -11,13 +11,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/london-facilities-management",
-  "title": "London Facilities Management | Multi-Site Estates | Entire FM",
+  "title": "London Facilities Management | Multi-Site Estates | TAFM",
   "metaDescription": "Multi-site facilities management across London and Greater London. Consistent standards, one reporting line and coordinated maintenance across every site.",
   "h1": "London Facilities Management for Multi-Site Estates",
   "eyebrow": "Estate Portfolio Management",
   "heroIntro": "Managing multiple commercial properties across London creates distinct operational challenges, requiring consistent standards, unified compliance, and transparent service-charge accounting across disparate sites.",
-  "heroDescription": "EntireFM partners with commercial landlords, managing agents, and multi-location operators across Greater London and the M25 corridor, delivering coordinated Hard & Soft FM under a unified service model.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroDescription": "TAFM partners with commercial landlords, managing agents, and multi-location operators across Greater London and the M25 corridor, delivering coordinated Hard & Soft FM under a unified service model.",
+  "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
   "historicIntent": "Historic commercial search intent for london facilities management",
   "primaryIntent": "multi-site facilities management london",
   "secondaryIntents": [
@@ -48,11 +48,11 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Unified Facilities Management for London Commercial Portfolios",
-      "body": "Operating multiple London buildings with separate local contractors introduces quality variance and compliance risk. EntireFM standardises asset registers, planned maintenance cycles, and tenant helpdesk response across your entire London portfolio."
+      "body": "Operating multiple London buildings with separate local contractors introduces quality variance and compliance risk. TAFM standardises asset registers, planned maintenance cycles, and tenant helpdesk response across your entire London portfolio."
     },
     {
       "heading": "Service Charge Transparency & Managing Agent Support",
-      "body": "We understand managing agent requirements: all works, statutory certificates, and subcontractor attendances are logged against individual property codes in EntireCAFM, giving asset managers audit-ready service charge reporting."
+      "body": "We understand managing agent requirements: all works, statutory certificates, and subcontractor attendances are logged against individual property codes in TAFM CAFM, giving asset managers audit-ready service charge reporting."
     }
   ],
   "capabilities": [
@@ -80,12 +80,12 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "How does EntireFM support managing agents and commercial landlords in London?",
+      "question": "How does TAFM support managing agents and commercial landlords in London?",
       "answer": "We provide single-source Hard & Soft FM across multi-tenanted and multi-building portfolios, delivering clear service charge breakdowns, proactive compliance tracking, and direct tenant communication."
     },
     {
       "question": "Can sites be dynamically added or removed from our London portfolio contract?",
-      "answer": "Yes. When new properties are acquired or leases expire, our mobilisation team conducts condition audits and integrates or offboards assets in EntireCAFM seamlessly."
+      "answer": "Yes. When new properties are acquired or leases expire, our mobilisation team conducts condition audits and integrates or offboards assets in TAFM CAFM seamlessly."
     },
     {
       "question": "How is compliance reported across multiple London properties?",

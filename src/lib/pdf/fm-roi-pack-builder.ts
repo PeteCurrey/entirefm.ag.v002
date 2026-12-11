@@ -7,7 +7,7 @@
  * 3. 5-Year Cumulative Value: Vector SVG line/area chart + year-by-year milestone table.
  * 4. "Why This Works": Qualitative operational commentary with formal commercial disclaimer.
  * 5. Assumptions & Methodology: Plain-English breakdown of consolidation levers & survey prerequisites.
- * 6. About EntireFM: Reuses canonical `PPM_PACK_ABOUT_CONTENT`.
+ * 6. About TAFM: Reuses canonical `PPM_PACK_ABOUT_CONTENT`.
  * 7. Final Commercial CTA: "Request Contract Benchmark" with direct technical desk contact details.
  *
  * Reuses the canonical print/HTML-to-PDF architecture matching `ppm-estimator-pack-builder.ts`.
@@ -48,10 +48,10 @@ function buildCoverPage(data: FmRoiReportData, docRef: string, dateStr: string):
     <div class="page cover-page" style="page-break-after: always; padding: 24mm 16mm 20mm 16mm; display: flex; flex-direction: column; min-height: 250mm; justify-content: space-between;">
       <div>
         <!-- Top Bar -->
-        <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #0B1220; padding-bottom: 20px; margin-bottom: 40px;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #0B132B; padding-bottom: 20px; margin-bottom: 40px;">
           <div>
-            <div style="font-size: 28px; font-weight: 900; letter-spacing: 0.04em; color: #0B1220; line-height: 1;">
-              Entire<span style="color: #2563EB;">FM</span>
+            <div style="font-size: 28px; font-weight: 900; letter-spacing: 0.04em; color: #0B132B; line-height: 1;">
+              T<span style="color: #FF7A00;">A</span>FM
             </div>
             <div style="font-size: 10px; text-transform: uppercase; letter-spacing: 0.16em; color: #64748B; font-weight: 600; margin-top: 6px;">
               Facilities Management · Commercial Intelligence
@@ -69,65 +69,65 @@ function buildCoverPage(data: FmRoiReportData, docRef: string, dateStr: string):
           Commercial Cost Appraisal &amp; Financial Model
         </div>
 
-        <h1 style="font-size: 32px; font-weight: 300; color: #0B1220; line-height: 1.15; margin: 0 0 14px 0; letter-spacing: -0.02em;">
+        <h1 style="font-size: 32px; font-weight: 300; color: #0B132B; line-height: 1.15; margin: 0 0 14px 0; letter-spacing: -0.02em;">
           Estate Facilities Management TCO &amp; Consolidation Appraisal
         </h1>
-        <p style="font-size: 13.5px; color: #475569; line-height: 1.6; max-width: 92%; margin: 0 0 32px 0;">
+        <p style="font-size: 13.5px; color: #566378; line-height: 1.6; max-width: 92%; margin: 0 0 32px 0;">
           Comparative total cost of ownership appraisal for an estate of <strong>${data.portfolioSites} building${data.portfolioSites > 1 ? 's' : ''}</strong>:
           contrasting a fragmented, multi-contractor baseline with an integrated, single-provider planned delivery model.
         </p>
 
         <!-- Estate Parameter Inputs Grid -->
         <div style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 4px; padding: 18px 20px; margin-bottom: 28px;">
-          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #0B1220; margin-bottom: 12px; border-bottom: 1px solid #CBD5E1; padding-bottom: 6px;">
+          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #0B132B; margin-bottom: 12px; border-bottom: 1px solid #C4CCD8; padding-bottom: 6px;">
             Modelled Estate Operating Parameters
           </div>
           <table style="width: 100%; border-collapse: collapse; font-size: 11.5px;">
             <tr>
               <td style="padding: 5px 0; color: #64748B; width: 40%;">Portfolio Scope:</td>
-              <td style="padding: 5px 0; color: #0B1220; font-weight: 600;">${data.portfolioSites} Property Building${data.portfolioSites > 1 ? 's' : ''}</td>
+              <td style="padding: 5px 0; color: #0B132B; font-weight: 600;">${data.portfolioSites} Property Building${data.portfolioSites > 1 ? 's' : ''}</td>
             </tr>
             <tr>
               <td style="padding: 5px 0; color: #64748B;">Active Specialist Contractors:</td>
-              <td style="padding: 5px 0; color: #0B1220; font-weight: 600;">${data.supplierCount} Independent Trade Suppliers</td>
+              <td style="padding: 5px 0; color: #0B132B; font-weight: 600;">${data.supplierCount} Independent Trade Suppliers</td>
             </tr>
             <tr>
               <td style="padding: 5px 0; color: #64748B;">Current Annual Reactive Spend:</td>
-              <td style="padding: 5px 0; color: #0B1220; font-weight: 600;">£${data.reactiveSpend.toLocaleString()} / year</td>
+              <td style="padding: 5px 0; color: #0B132B; font-weight: 600;">£${data.reactiveSpend.toLocaleString()} / year</td>
             </tr>
             <tr>
               <td style="padding: 5px 0; color: #64748B;">Current Annual Planned PPM:</td>
-              <td style="padding: 5px 0; color: #0B1220; font-weight: 600;">£${data.currentPpmSpend.toLocaleString()} / year</td>
+              <td style="padding: 5px 0; color: #0B132B; font-weight: 600;">£${data.currentPpmSpend.toLocaleString()} / year</td>
             </tr>
             <tr>
               <td style="padding: 5px 0; color: #64748B;">Contract Administration Overhead:</td>
-              <td style="padding: 5px 0; color: #0B1220; font-weight: 600;">${data.adminHoursPerMonth} hrs/mo @ £${data.hourlyAdminRate}/hr (~£${data.annualAdminCost.toLocaleString()}/yr)</td>
+              <td style="padding: 5px 0; color: #0B132B; font-weight: 600;">${data.adminHoursPerMonth} hrs/mo @ £${data.hourlyAdminRate}/hr (~£${data.annualAdminCost.toLocaleString()}/yr)</td>
             </tr>
             <tr>
               <td style="padding: 5px 0; color: #64748B;">Unplanned Plant Outage Baseline:</td>
-              <td style="padding: 5px 0; color: #0B1220; font-weight: 600;">${data.unplannedOutages} Events/yr (~£${data.annualOutageCost.toLocaleString()}/yr disruption cost)</td>
+              <td style="padding: 5px 0; color: #0B132B; font-weight: 600;">${data.unplannedOutages} Events/yr (~£${data.annualOutageCost.toLocaleString()}/yr disruption cost)</td>
             </tr>
           </table>
         </div>
 
         <!-- KPI Benefit Boxes -->
         <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 24px;">
-          <div style="background-color: #0B1220; color: #ffffff; padding: 14px; border-radius: 4px;">
+          <div style="background-color: #0B132B; color: #ffffff; padding: 14px; border-radius: 4px;">
             <div style="font-size: 9px; text-transform: uppercase; letter-spacing: 0.08em; color: #94A3B8; margin-bottom: 4px;">Baseline TCO</div>
             <div style="font-size: 16px; font-weight: 600;">£${data.currentTotalTco.toLocaleString()}</div>
             <div style="font-size: 8.5px; color: #64748B;">per annum</div>
           </div>
-          <div style="background-color: #0B1220; color: #ffffff; padding: 14px; border-radius: 4px;">
+          <div style="background-color: #0B132B; color: #ffffff; padding: 14px; border-radius: 4px;">
             <div style="font-size: 9px; text-transform: uppercase; letter-spacing: 0.08em; color: #94A3B8; margin-bottom: 4px;">Target TCO</div>
             <div style="font-size: 16px; font-weight: 600; color: #60A5FA;">£${data.projectedTotalTco.toLocaleString()}</div>
             <div style="font-size: 8.5px; color: #64748B;">per annum</div>
           </div>
-          <div style="background-color: #0B1220; color: #ffffff; padding: 14px; border-radius: 4px; border: 1px solid #059669;">
+          <div style="background-color: #0B132B; color: #ffffff; padding: 14px; border-radius: 4px; border: 1px solid #059669;">
             <div style="font-size: 9px; text-transform: uppercase; letter-spacing: 0.08em; color: #34D399; margin-bottom: 4px;">Annual Saving</div>
             <div style="font-size: 16px; font-weight: 700; color: #34D399;">£${data.totalPotentialSavings.toLocaleString()}</div>
             <div style="font-size: 8.5px; color: #A7F3D0;">${data.percentageSavings}% Indicative Reduction</div>
           </div>
-          <div style="background-color: #0B1220; color: #ffffff; padding: 14px; border-radius: 4px;">
+          <div style="background-color: #0B132B; color: #ffffff; padding: 14px; border-radius: 4px;">
             <div style="font-size: 9px; text-transform: uppercase; letter-spacing: 0.08em; color: #94A3B8; margin-bottom: 4px;">5-Year Value</div>
             <div style="font-size: 16px; font-weight: 600; color: #F8FAFC;">£${data.fiveYearSavings.toLocaleString()}</div>
             <div style="font-size: 8.5px; color: #64748B;">cumulative benefit</div>
@@ -137,7 +137,7 @@ function buildCoverPage(data: FmRoiReportData, docRef: string, dateStr: string):
 
       <!-- Footer -->
       <div style="border-top: 1px solid #E2E8F0; padding-top: 14px; display: flex; justify-content: space-between; font-size: 9px; color: #94A3B8;">
-        <span>Entire Facilities Management Ltd · Commercial Cost Appraisal</span>
+        <span>Total Assured Facilities Management Ltd · Commercial Cost Appraisal</span>
         <span>Page 1 of 5</span>
       </div>
     </div>
@@ -150,9 +150,9 @@ function buildCoverPage(data: FmRoiReportData, docRef: string, dateStr: string):
 function buildCurrentVsProjectedPage(data: FmRoiReportData): string {
   const cats = [
     { name: 'Reactive Callouts', current: data.reactiveSpend, projected: data.projectedReactiveSpend, color: '#E11D48' },
-    { name: 'Planned PPM', current: data.currentPpmSpend, projected: data.projectedPpmSpend, color: '#2563EB' },
+    { name: 'Planned PPM', current: data.currentPpmSpend, projected: data.projectedPpmSpend, color: '#FF7A00' },
     { name: 'Contract Admin', current: data.annualAdminCost, projected: data.projectedAdminCost, color: '#D97706' },
-    { name: 'Outage Disruption', current: data.annualOutageCost, projected: data.projectedOutageCost, color: '#7C3AED' },
+    { name: 'Outage Disruption', current: data.annualOutageCost, projected: data.projectedOutageCost, color: '#FF8F1F' },
   ];
 
   const maxVal = Math.max(...cats.map((c) => Math.max(c.current, c.projected)), 1000);
@@ -184,11 +184,11 @@ function buildCurrentVsProjectedPage(data: FmRoiReportData): string {
     <div class="page" style="page-break-after: always; padding: 22mm 16mm 20mm 16mm; display: flex; flex-direction: column; min-height: 250mm; justify-content: space-between;">
       <div>
         <!-- Section Header -->
-        <div style="border-bottom: 1px solid #0B1220; padding-bottom: 12px; margin-bottom: 24px;">
-          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #2563EB;">
+        <div style="border-bottom: 1px solid #0B132B; padding-bottom: 12px; margin-bottom: 24px;">
+          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #FF7A00;">
             Section 01 / Financial Allocation
           </div>
-          <h2 style="font-size: 22px; font-weight: 400; color: #0B1220; margin: 4px 0 0 0;">
+          <h2 style="font-size: 22px; font-weight: 400; color: #0B132B; margin: 4px 0 0 0;">
             Current Baseline vs. Indicative Consolidated Target
           </h2>
           <p style="font-size: 11.5px; color: #64748B; margin: 4px 0 0 0;">
@@ -199,7 +199,7 @@ function buildCurrentVsProjectedPage(data: FmRoiReportData): string {
         <!-- Vector SVG Chart Container -->
         <div style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 4px; padding: 18px; margin-bottom: 24px;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-            <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0B1220;">
+            <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0B132B;">
               Comparative Annual Expenditure Chart
             </div>
             <div style="display: flex; gap: 14px; font-size: 9.5px; color: #64748B;">
@@ -208,7 +208,7 @@ function buildCurrentVsProjectedPage(data: FmRoiReportData): string {
                 Baseline Spend
               </span>
               <span style="display: flex; align-items: center; gap: 4px;">
-                <span style="display: inline-block; width: 10px; height: 10px; background: #2563EB; border-radius: 1px;"></span>
+                <span style="display: inline-block; width: 10px; height: 10px; background: #FF7A00; border-radius: 1px;"></span>
                 Consolidated Target
               </span>
             </div>
@@ -221,12 +221,12 @@ function buildCurrentVsProjectedPage(data: FmRoiReportData): string {
 
         <!-- Comparative Table -->
         <div style="margin-bottom: 20px;">
-          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0B1220; margin-bottom: 10px;">
+          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0B132B; margin-bottom: 10px;">
             Detailed Cost Allocation Variance
           </div>
           <table style="width: 100%; border-collapse: collapse; font-size: 11px;">
             <thead>
-              <tr style="background-color: #0B1220; color: #ffffff;">
+              <tr style="background-color: #0B132B; color: #ffffff;">
                 <th style="padding: 9px 12px; text-align: left; font-weight: 600;">Cost Category</th>
                 <th style="padding: 9px 12px; text-align: right; font-weight: 600;">Current Baseline</th>
                 <th style="padding: 9px 12px; text-align: right; font-weight: 600;">Indicative Target</th>
@@ -235,47 +235,47 @@ function buildCurrentVsProjectedPage(data: FmRoiReportData): string {
             </thead>
             <tbody>
               <tr style="border-bottom: 1px solid #E2E8F0;">
-                <td style="padding: 8px 12px; color: #1E293B;">Reactive Repairs &amp; Emergency Callouts</td>
+                <td style="padding: 8px 12px; color: #1C2541;">Reactive Repairs &amp; Emergency Callouts</td>
                 <td style="padding: 8px 12px; text-align: right; color: #64748B;">£${data.reactiveSpend.toLocaleString()}</td>
-                <td style="padding: 8px 12px; text-align: right; font-weight: 600; color: #0B1220;">£${data.projectedReactiveSpend.toLocaleString()}</td>
+                <td style="padding: 8px 12px; text-align: right; font-weight: 600; color: #0B132B;">£${data.projectedReactiveSpend.toLocaleString()}</td>
                 <td style="padding: 8px 12px; text-align: right; font-weight: 600; color: #059669;">-£${(data.reactiveSpend - data.projectedReactiveSpend).toLocaleString()}</td>
               </tr>
               <tr style="border-bottom: 1px solid #E2E8F0; background-color: #F8FAFC;">
-                <td style="padding: 8px 12px; color: #1E293B;">Planned Preventative Maintenance (PPM)</td>
+                <td style="padding: 8px 12px; color: #1C2541;">Planned Preventative Maintenance (PPM)</td>
                 <td style="padding: 8px 12px; text-align: right; color: #64748B;">£${data.currentPpmSpend.toLocaleString()}</td>
-                <td style="padding: 8px 12px; text-align: right; font-weight: 600; color: #0B1220;">£${data.projectedPpmSpend.toLocaleString()}</td>
+                <td style="padding: 8px 12px; text-align: right; font-weight: 600; color: #0B132B;">£${data.projectedPpmSpend.toLocaleString()}</td>
                 <td style="padding: 8px 12px; text-align: right; font-weight: 600; color: #059669;">-£${(data.currentPpmSpend - data.projectedPpmSpend).toLocaleString()}</td>
               </tr>
               <tr style="border-bottom: 1px solid #E2E8F0;">
-                <td style="padding: 8px 12px; color: #1E293B;">Internal Contract Admin &amp; Invoicing Overhead</td>
+                <td style="padding: 8px 12px; color: #1C2541;">Internal Contract Admin &amp; Invoicing Overhead</td>
                 <td style="padding: 8px 12px; text-align: right; color: #64748B;">£${data.annualAdminCost.toLocaleString()}</td>
-                <td style="padding: 8px 12px; text-align: right; font-weight: 600; color: #0B1220;">£${data.projectedAdminCost.toLocaleString()}</td>
+                <td style="padding: 8px 12px; text-align: right; font-weight: 600; color: #0B132B;">£${data.projectedAdminCost.toLocaleString()}</td>
                 <td style="padding: 8px 12px; text-align: right; font-weight: 600; color: #059669;">-£${(data.annualAdminCost - data.projectedAdminCost).toLocaleString()}</td>
               </tr>
-              <tr style="border-bottom: 1px solid #CBD5E1; background-color: #F8FAFC;">
-                <td style="padding: 8px 12px; color: #1E293B;">Unplanned Outages &amp; Disruption Cost</td>
+              <tr style="border-bottom: 1px solid #C4CCD8; background-color: #F8FAFC;">
+                <td style="padding: 8px 12px; color: #1C2541;">Unplanned Outages &amp; Disruption Cost</td>
                 <td style="padding: 8px 12px; text-align: right; color: #64748B;">£${data.annualOutageCost.toLocaleString()}</td>
-                <td style="padding: 8px 12px; text-align: right; font-weight: 600; color: #0B1220;">£${data.projectedOutageCost.toLocaleString()}</td>
+                <td style="padding: 8px 12px; text-align: right; font-weight: 600; color: #0B132B;">£${data.projectedOutageCost.toLocaleString()}</td>
                 <td style="padding: 8px 12px; text-align: right; font-weight: 600; color: #059669;">-£${(data.annualOutageCost - data.projectedOutageCost).toLocaleString()}</td>
               </tr>
-              <tr style="background-color: #EFF6FF; border-top: 2px solid #2563EB;">
-                <td style="padding: 10px 12px; font-weight: 700; color: #0B1220;">TOTAL ANNUAL ESTATE TCO</td>
+              <tr style="background-color: #EFF6FF; border-top: 2px solid #FF7A00;">
+                <td style="padding: 10px 12px; font-weight: 700; color: #0B132B;">TOTAL ANNUAL ESTATE TCO</td>
                 <td style="padding: 10px 12px; text-align: right; color: #64748B; font-weight: 600;">£${data.currentTotalTco.toLocaleString()}</td>
-                <td style="padding: 10px 12px; text-align: right; font-weight: 700; color: #2563EB; font-size: 12px;">£${data.projectedTotalTco.toLocaleString()}</td>
+                <td style="padding: 10px 12px; text-align: right; font-weight: 700; color: #FF7A00; font-size: 12px;">£${data.projectedTotalTco.toLocaleString()}</td>
                 <td style="padding: 10px 12px; text-align: right; font-weight: 700; color: #059669; font-size: 12px;">-£${data.totalPotentialSavings.toLocaleString()}</td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        <div style="background: #F1F5F9; border-left: 3px solid #64748B; padding: 10px 12px; font-size: 10px; color: #475569; line-height: 1.5;">
+        <div style="background: #F1F5F9; border-left: 3px solid #64748B; padding: 10px 12px; font-size: 10px; color: #566378; line-height: 1.5;">
           <strong>Model Interpretation:</strong> The largest single operational cost avoidance occurs through scheduled preventative intervention, which arrests premature mechanical degradation and eliminates duplicate supplier call-out surcharges.
         </div>
       </div>
 
       <!-- Footer -->
       <div style="border-top: 1px solid #E2E8F0; padding-top: 14px; display: flex; justify-content: space-between; font-size: 9px; color: #94A3B8;">
-        <span>Entire Facilities Management Ltd · Cost Allocation Breakdown</span>
+        <span>Total Assured Facilities Management Ltd · Cost Allocation Breakdown</span>
         <span>Page 2 of 5</span>
       </div>
     </div>
@@ -306,11 +306,11 @@ function buildFiveYearTrajectoryPage(data: FmRoiReportData): string {
     <div class="page" style="page-break-after: always; padding: 22mm 16mm 20mm 16mm; display: flex; flex-direction: column; min-height: 250mm; justify-content: space-between;">
       <div>
         <!-- Section Header -->
-        <div style="border-bottom: 1px solid #0B1220; padding-bottom: 12px; margin-bottom: 24px;">
-          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #2563EB;">
+        <div style="border-bottom: 1px solid #0B132B; padding-bottom: 12px; margin-bottom: 24px;">
+          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #FF7A00;">
             Section 02 / Multi-Year Value Realisation
           </div>
-          <h2 style="font-size: 22px; font-weight: 400; color: #0B1220; margin: 4px 0 0 0;">
+          <h2 style="font-size: 22px; font-weight: 400; color: #0B132B; margin: 4px 0 0 0;">
             5-Year Cumulative Value Trajectory
           </h2>
           <p style="font-size: 11.5px; color: #64748B; margin: 4px 0 0 0;">
@@ -321,7 +321,7 @@ function buildFiveYearTrajectoryPage(data: FmRoiReportData): string {
         <!-- Vector SVG Area Chart Container -->
         <div style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 4px; padding: 18px; margin-bottom: 24px;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
-            <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0B1220;">
+            <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0B132B;">
               Cumulative Savings Growth (£ Sterling)
             </div>
             <div style="font-size: 10.5px; font-weight: 600; color: #059669;">
@@ -332,29 +332,29 @@ function buildFiveYearTrajectoryPage(data: FmRoiReportData): string {
           <svg width="100%" height="135" viewBox="0 0 460 125" style="overflow: visible;">
             <defs>
               <linearGradient id="pdfGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#2563EB" stop-opacity="0.25" />
-                <stop offset="100%" stop-color="#2563EB" stop-opacity="0.02" />
+                <stop offset="0%" stop-color="#FF7A00" stop-opacity="0.25" />
+                <stop offset="100%" stop-color="#FF7A00" stop-opacity="0.02" />
               </linearGradient>
             </defs>
 
             <!-- Grid Lines -->
             <line x1="30" y1="20" x2="430" y2="20" stroke="#E2E8F0" stroke-dasharray="3 3" />
             <line x1="30" y1="62" x2="430" y2="62" stroke="#E2E8F0" stroke-dasharray="3 3" />
-            <line x1="30" y1="105" x2="430" y2="105" stroke="#CBD5E1" stroke-width="1" />
+            <line x1="30" y1="105" x2="430" y2="105" stroke="#C4CCD8" stroke-width="1" />
 
             <!-- Shaded Area -->
             <polygon points="${polyPoints}" fill="url(#pdfGrad)" />
 
             <!-- Trend Polyline -->
-            <polyline points="${linePoints}" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" />
+            <polyline points="${linePoints}" fill="none" stroke="#FF7A00" stroke-width="2.5" stroke-linecap="round" />
 
             <!-- Data Dots & Milestone Labels -->
             ${coords
               .map(
                 (c) => `
                 <g>
-                  <circle cx="${c.cx}" cy="${c.cy}" r="4" fill="#ffffff" stroke="#2563EB" stroke-width="2" />
-                  <text x="${c.cx}" y="${c.cy - 8}" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0B1220" font-family="sans-serif">
+                  <circle cx="${c.cx}" cy="${c.cy}" r="4" fill="#ffffff" stroke="#FF7A00" stroke-width="2" />
+                  <text x="${c.cx}" y="${c.cy - 8}" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0B132B" font-family="sans-serif">
                     £${Math.round(c.cumulative / 1000)}k
                   </text>
                   <text x="${c.cx}" y="118" text-anchor="middle" font-size="9" fill="#64748B" font-family="sans-serif">
@@ -369,12 +369,12 @@ function buildFiveYearTrajectoryPage(data: FmRoiReportData): string {
 
         <!-- Milestone Table -->
         <div style="margin-bottom: 20px;">
-          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0B1220; margin-bottom: 10px;">
+          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0B132B; margin-bottom: 10px;">
             Annual vs. Cumulative Financial Progression
           </div>
           <table style="width: 100%; border-collapse: collapse; font-size: 11px;">
             <thead>
-              <tr style="background-color: #0B1220; color: #ffffff;">
+              <tr style="background-color: #0B132B; color: #ffffff;">
                 <th style="padding: 8px 12px; text-align: left; font-weight: 600;">Operating Period</th>
                 <th style="padding: 8px 12px; text-align: right; font-weight: 600;">Annualized Saving</th>
                 <th style="padding: 8px 12px; text-align: right; font-weight: 600;">Cumulative Benefit</th>
@@ -386,9 +386,9 @@ function buildFiveYearTrajectoryPage(data: FmRoiReportData): string {
                 .map(
                   (y, idx) => `
                 <tr style="border-bottom: 1px solid #E2E8F0; ${idx % 2 === 1 ? 'background-color: #F8FAFC;' : ''}">
-                  <td style="padding: 8px 12px; font-weight: 600; color: #1E293B;">Year ${idx + 1}</td>
+                  <td style="padding: 8px 12px; font-weight: 600; color: #1C2541;">Year ${idx + 1}</td>
                   <td style="padding: 8px 12px; text-align: right; color: #059669; font-weight: 600;">£${y.annual.toLocaleString()}</td>
-                  <td style="padding: 8px 12px; text-align: right; font-weight: 700; color: #0B1220;">£${y.cumulative.toLocaleString()}</td>
+                  <td style="padding: 8px 12px; text-align: right; font-weight: 700; color: #0B132B;">£${y.cumulative.toLocaleString()}</td>
                   <td style="padding: 8px 12px; text-align: right; color: #64748B; font-size: 10px;">
                     ${idx === 0 ? 'Contract consolidation & asset tagging' : idx === 2 ? 'Full PPM cycle & plant optimization' : 'Mature lifecycle efficiency'}
                   </td>
@@ -407,7 +407,7 @@ function buildFiveYearTrajectoryPage(data: FmRoiReportData): string {
 
       <!-- Footer -->
       <div style="border-top: 1px solid #E2E8F0; padding-top: 14px; display: flex; justify-content: space-between; font-size: 9px; color: #94A3B8;">
-        <span>Entire Facilities Management Ltd · 5-Year Financial Appraisal</span>
+        <span>Total Assured Facilities Management Ltd · 5-Year Financial Appraisal</span>
         <span>Page 3 of 5</span>
       </div>
     </div>
@@ -426,11 +426,11 @@ function buildWhyItWorksAndMethodologyPage(data: FmRoiReportData): string {
     <div class="page" style="page-break-after: always; padding: 22mm 16mm 20mm 16mm; display: flex; flex-direction: column; min-height: 250mm; justify-content: space-between;">
       <div>
         <!-- Section Header -->
-        <div style="border-bottom: 1px solid #0B1220; padding-bottom: 12px; margin-bottom: 24px;">
-          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #2563EB;">
+        <div style="border-bottom: 1px solid #0B132B; padding-bottom: 12px; margin-bottom: 24px;">
+          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #FF7A00;">
             Section 03 / Operational Rationale &amp; Governance
           </div>
-          <h2 style="font-size: 22px; font-weight: 400; color: #0B1220; margin: 4px 0 0 0;">
+          <h2 style="font-size: 22px; font-weight: 400; color: #0B132B; margin: 4px 0 0 0;">
             Operational Rationale &amp; Model Methodology
           </h2>
           <p style="font-size: 11.5px; color: #64748B; margin: 4px 0 0 0;">
@@ -440,11 +440,11 @@ function buildWhyItWorksAndMethodologyPage(data: FmRoiReportData): string {
 
         <!-- "Why This Works" Commentary Box -->
         <div style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 4px; padding: 18px 20px; margin-bottom: 24px;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; border-bottom: 1px solid #CBD5E1; padding-bottom: 8px;">
-            <div style="font-size: 11.5px; font-weight: 700; color: #0B1220; text-transform: uppercase; letter-spacing: 0.06em;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; border-bottom: 1px solid #C4CCD8; padding-bottom: 8px;">
+            <div style="font-size: 11.5px; font-weight: 700; color: #0B132B; text-transform: uppercase; letter-spacing: 0.06em;">
               Why Consolidation Works
             </div>
-            <div style="font-size: 9.5px; color: #2563EB; font-weight: 600; background: #EFF6FF; padding: 2px 8px; border-radius: 2px; border: 1px solid #BFDBFE;">
+            <div style="font-size: 9.5px; color: #FF7A00; font-weight: 600; background: #EFF6FF; padding: 2px 8px; border-radius: 2px; border: 1px solid #BFDBFE;">
               ${data.whyThisWorksSource === 'GROUNDED_GEMINI_CLAUDE' ? 'Grounded UK FM Industry Evidence' : 'Commercial FM Benchmark'}
             </div>
           </div>
@@ -458,24 +458,24 @@ function buildWhyItWorksAndMethodologyPage(data: FmRoiReportData): string {
 
         <!-- Assumptions & Methodology Breakdown -->
         <div style="border: 1px solid #E2E8F0; border-radius: 4px; padding: 18px 20px; background-color: #ffffff; margin-bottom: 20px;">
-          <div style="font-size: 11.5px; font-weight: 700; color: #0B1220; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 12px; border-bottom: 1px solid #E2E8F0; padding-bottom: 6px;">
+          <div style="font-size: 11.5px; font-weight: 700; color: #0B132B; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 12px; border-bottom: 1px solid #E2E8F0; padding-bottom: 6px;">
             Core Calculation Methodology &amp; Levers
           </div>
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; font-size: 11px; color: #475569; line-height: 1.5;">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; font-size: 11px; color: #566378; line-height: 1.5;">
             <div>
-              <strong style="color: #0B1220; display: block; margin-bottom: 2px;">1. Reactive Callout Suppression:</strong>
+              <strong style="color: #0B132B; display: block; margin-bottom: 2px;">1. Reactive Callout Suppression:</strong>
               Routine planned maintenance inspects and services primary mechanical components before failure occurs, systematically reducing avoidable emergency attendances.
             </div>
             <div>
-              <strong style="color: #0B1220; display: block; margin-bottom: 2px;">2. Multi-Site PPM Volume Scale:</strong>
+              <strong style="color: #0B132B; display: block; margin-bottom: 2px;">2. Multi-Site PPM Volume Scale:</strong>
               Clustered regional attendance and unified scheduling unlock tiered delivery discounts across multi-property portfolios.
             </div>
             <div>
-              <strong style="color: #0B1220; display: block; margin-bottom: 2px;">3. Vendor Administration Removal:</strong>
+              <strong style="color: #0B132B; display: block; margin-bottom: 2px;">3. Vendor Administration Removal:</strong>
               Consolidating multiple specialist trade accounts into a single monthly commercial account removes redundant invoice validation, permit coordination, and supplier chasing.
             </div>
             <div>
-              <strong style="color: #0B1220; display: block; margin-bottom: 2px;">4. Outage Risk Mitigation:</strong>
+              <strong style="color: #0B132B; display: block; margin-bottom: 2px;">4. Outage Risk Mitigation:</strong>
               Disciplined statutory compliance checks and continuous plant condition logs significantly reduce catastrophic building downtime events.
             </div>
           </div>
@@ -490,7 +490,7 @@ function buildWhyItWorksAndMethodologyPage(data: FmRoiReportData): string {
 
       <!-- Footer -->
       <div style="border-top: 1px solid #E2E8F0; padding-top: 14px; display: flex; justify-content: space-between; font-size: 9px; color: #94A3B8;">
-        <span>Entire Facilities Management Ltd · Operational Governance</span>
+        <span>Total Assured Facilities Management Ltd · Operational Governance</span>
         <span>Page 4 of 5</span>
       </div>
     </div>
@@ -498,7 +498,7 @@ function buildWhyItWorksAndMethodologyPage(data: FmRoiReportData): string {
 }
 
 // ---------------------------------------------------------------------------
-// 5. ABOUT ENTIREFM & FINAL COMMERCIAL CTA
+// 5. ABOUT TAFM & FINAL COMMERCIAL CTA
 // ---------------------------------------------------------------------------
 function buildAboutAndCtaPage(): string {
   const about = PPM_PACK_ABOUT_CONTENT;
@@ -507,12 +507,12 @@ function buildAboutAndCtaPage(): string {
     <div class="page" style="page-break-after: avoid; padding: 22mm 16mm 20mm 16mm; display: flex; flex-direction: column; min-height: 250mm; justify-content: space-between;">
       <div>
         <!-- Section Header -->
-        <div style="border-bottom: 1px solid #0B1220; padding-bottom: 12px; margin-bottom: 24px;">
-          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #2563EB;">
+        <div style="border-bottom: 1px solid #0B132B; padding-bottom: 12px; margin-bottom: 24px;">
+          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #FF7A00;">
             Section 04 / Commercial Partnership
           </div>
-          <h2 style="font-size: 22px; font-weight: 400; color: #0B1220; margin: 4px 0 0 0;">
-            About Entire Facilities Management
+          <h2 style="font-size: 22px; font-weight: 400; color: #0B132B; margin: 4px 0 0 0;">
+            About Total Assured Facilities Management
           </h2>
           <p style="font-size: 11.5px; color: #64748B; margin: 4px 0 0 0;">
             Contract delivery model, engineering methodology, and commercial governance.
@@ -522,44 +522,44 @@ function buildAboutAndCtaPage(): string {
         <!-- About Sections 1 & 2 -->
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 24px;">
           <div>
-            <div style="font-size: 12.5px; font-weight: 700; color: #0B1220; margin-bottom: 6px;">
+            <div style="font-size: 12.5px; font-weight: 700; color: #0B132B; margin-bottom: 6px;">
               ${about.sections[0].title}
             </div>
-            <p style="font-size: 11px; color: #475569; line-height: 1.55; margin: 0 0 10px 0;">
+            <p style="font-size: 11px; color: #566378; line-height: 1.55; margin: 0 0 10px 0;">
               ${about.sections[0].paragraphs[0]}
             </p>
-            <p style="font-size: 11px; color: #475569; line-height: 1.55; margin: 0;">
+            <p style="font-size: 11px; color: #566378; line-height: 1.55; margin: 0;">
               ${about.sections[0].paragraphs[1]}
             </p>
           </div>
 
           <div>
-            <div style="font-size: 12.5px; font-weight: 700; color: #0B1220; margin-bottom: 6px;">
+            <div style="font-size: 12.5px; font-weight: 700; color: #0B132B; margin-bottom: 6px;">
               ${about.sections[1].title}
             </div>
-            <p style="font-size: 11px; color: #475569; line-height: 1.55; margin: 0 0 10px 0;">
+            <p style="font-size: 11px; color: #566378; line-height: 1.55; margin: 0 0 10px 0;">
               ${about.sections[1].paragraphs[0]}
             </p>
-            <p style="font-size: 11px; color: #475569; line-height: 1.55; margin: 0;">
+            <p style="font-size: 11px; color: #566378; line-height: 1.55; margin: 0;">
               ${about.sections[1].paragraphs[1]}
             </p>
           </div>
         </div>
 
         <!-- Commercial CTA Card (Matches On-Page CTA) -->
-        <div style="background-color: #0B1220; color: #ffffff; border-radius: 4px; padding: 24px; margin-bottom: 20px; position: relative;">
-          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #38BDF8; margin-bottom: 8px;">
+        <div style="background-color: #0B132B; color: #ffffff; border-radius: 4px; padding: 24px; margin-bottom: 20px; position: relative;">
+          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #FF7A00; margin-bottom: 8px;">
             Next Commercial Steps
           </div>
           <h3 style="font-size: 18px; font-weight: 500; margin: 0 0 8px 0; color: #ffffff;">
             Request a Contract Benchmark
           </h3>
           <p style="font-size: 11.5px; color: #94A3B8; line-height: 1.6; margin: 0 0 20px 0; max-width: 90%;">
-            EntireFM delivers consolidated Hard FM, statutory compliance tracking, and 24/7 technical Helpdesk operations with guaranteed SLA performance across commercial estates.
+            TAFM delivers consolidated Hard FM, statutory compliance tracking, and 24/7 technical Helpdesk operations with guaranteed SLA performance across commercial estates.
             Arrange a confidential portfolio review and on-site asset verification survey.
           </p>
 
-          <table style="width: 100%; font-size: 11.5px; color: #F8FAFC; border-top: 1px solid #1E293B; padding-top: 14px;">
+          <table style="width: 100%; font-size: 11.5px; color: #F8FAFC; border-top: 1px solid #1C2541; padding-top: 14px;">
             <tr>
               <td style="padding: 4px 0; color: #94A3B8; width: 35%;">Technical Operations Desk:</td>
               <td style="padding: 4px 0; color: #60A5FA; font-weight: 700; font-size: 13px;">${about.cta.phoneDisplay}</td>
@@ -570,7 +570,7 @@ function buildAboutAndCtaPage(): string {
             </tr>
             <tr>
               <td style="padding: 4px 0; color: #94A3B8;">Online Proposal Portal:</td>
-              <td style="padding: 4px 0; color: #94A3B8;">www.entirefm.com/contact-us#enquiry</td>
+              <td style="padding: 4px 0; color: #94A3B8;">www.tafm.co.uk/contact-us#enquiry</td>
             </tr>
           </table>
         </div>
@@ -579,11 +579,11 @@ function buildAboutAndCtaPage(): string {
       <!-- Footer & Disclaimer -->
       <div style="border-top: 1px solid #E2E8F0; padding-top: 14px;">
         <div style="font-size: 8.5px; color: #94A3B8; line-height: 1.5; margin-bottom: 6px;">
-          <strong>Statutory Governance:</strong> Entire Facilities Management Ltd is registered in England &amp; Wales.
+          <strong>Statutory Governance:</strong> Total Assured Facilities Management Ltd is registered in England &amp; Wales.
           This document is generated for indicative operational appraisal purposes. Commercial terms, response times, and final contract pricing are formalized exclusively following a comprehensive physical site survey and agreed service level agreement.
         </div>
         <div style="display: flex; justify-content: space-between; font-size: 9px; color: #94A3B8;">
-          <span>Entire Facilities Management · www.entirefm.com</span>
+          <span>Total Assured Facilities Management · www.tafm.co.uk</span>
           <span>Page 5 of 5</span>
         </div>
       </div>
@@ -624,7 +624,7 @@ export function buildFmRoiPackHtml(data: FmRoiReportData): string {
       margin: 0;
       padding: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      color: #0B1220;
+      color: #0B132B;
       background-color: #ffffff;
       font-size: 11px;
       line-height: 1.5;

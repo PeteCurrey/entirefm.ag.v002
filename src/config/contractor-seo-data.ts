@@ -57,17 +57,17 @@ export interface ContractorPageConfig {
 export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> = {
   '/contractors': {
     path: '/contractors',
-    metaTitle: 'Facilities Management Contractor Network UK | EntireFM',
+    metaTitle: 'Facilities Management Contractor Network UK | TAFM',
     metaDescription:
-      'Join the EntireFM Facilities Management Contractor Network. UK-wide commercial property maintenance, approved contractor panels, and £95 annual membership.',
+      'Join the TAFM Facilities Management Contractor Network. UK-wide commercial property maintenance, approved contractor panels, and £95 annual membership.',
     h1: 'Facilities Management Contractor Network UK',
     subtitle: 'Commercial maintenance opportunities for approved UK trade specialists.',
-    eyebrow: 'ENTIREFM CONTRACTOR NETWORK // COMMERCIAL HUB',
+    eyebrow: 'TAFM CONTRACTOR NETWORK // COMMERCIAL HUB',
     intro:
-      'EntireFM connects qualified trade contractors and engineering specialists with commercial facilities management contracts across the UK. Put your business forward for planned preventative maintenance and reactive building services across corporate, industrial, and retail estates.',
+      'TAFM connects qualified trade contractors and engineering specialists with commercial facilities management contracts across the UK. Put your business forward for planned preventative maintenance and reactive building services across corporate, industrial, and retail estates.',
     heroImage: {
-      src: '/images/editorial/entirefm-hero-headquarters-2560w.webp',
-      alt: 'EntireFM corporate headquarters and UK facilities management contractor network hub',
+      src: '/images/tafm/tafm-hero-building.jpg',
+      alt: 'TAFM corporate headquarters and UK facilities management contractor network hub',
     },
     breadcrumbs: [
       { name: 'Home', url: '/' },
@@ -75,9 +75,9 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
     ],
     faqs: [
       {
-        question: 'What is the EntireFM Contractor Network?',
+        question: 'What is the TAFM Contractor Network?',
         answer:
-          'The EntireFM Contractor Network is an approved panel of vetted trade contractors and specialist engineering firms who are considered for commercial facilities management, planned maintenance (PPM), and reactive service work across our nationwide client property portfolios.',
+          'The TAFM Contractor Network is an approved panel of vetted trade contractors and specialist engineering firms who are considered for commercial facilities management, planned maintenance (PPM), and reactive service work across our nationwide client property portfolios.',
       },
       {
         question: 'How much does membership cost?',
@@ -90,7 +90,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
           'No. Membership does not guarantee work, contract awards, or lead volume. All work allocations are made strictly on merit, taking into account client specifications, contractor trade competency, insurance limits, geographical proximity, and demonstrated reliability.',
       },
       {
-        question: 'What trades does EntireFM require?',
+        question: 'What trades does TAFM require?',
         answer:
           'We engage contractors across 10 primary building services disciplines: Electrical (EICR/18th Edition), Mechanical & Plantroom, HVAC & Refrigeration (F-Gas/Refcom), Commercial Plumbing & Gas, Commercial Roofing, Commercial Cleaning & Hygiene, Fire & Security (BAFE/BS5839), Grounds Maintenance, Building Fabric Maintenance, and Commercial Drainage.',
       },
@@ -102,7 +102,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
     ],
     relatedLinks: [
       {
-        title: 'Join the EntireFM Contractor Network',
+        title: 'Join the TAFM Contractor Network',
         description: 'Complete the contractor qualification intake to put your business forward for commercial FM opportunities.',
         href: '/contractors/join',
         badge: 'Apply Now',
@@ -127,17 +127,17 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/join': {
     path: '/contractors/join',
-    metaTitle: 'Join the EntireFM Contractor Network | £95 Annual Membership',
+    metaTitle: 'Join the TAFM Contractor Network | £95 Annual Membership',
     metaDescription:
-      'Apply to join the EntireFM Contractor Network. Put your business forward for UK facilities management opportunities. £95 annual membership payable on submission.',
-    h1: 'Join the EntireFM Contractor Network',
+      'Apply to join the TAFM Contractor Network. Put your business forward for UK facilities management opportunities. £95 annual membership payable on submission.',
+    h1: 'Join the TAFM Contractor Network',
     subtitle: 'Vetted contractor qualification for commercial facilities management opportunities.',
     eyebrow: 'CONTRACTOR ONBOARDING // APPLICATION HUB',
     intro:
-      'Put your business forward to become an approved EntireFM contractor. Access our commercial operating platform, digital Document Vault, and merit-based consideration for facilities management requirements across the UK.',
+      'Put your business forward to become an approved TAFM contractor. Access our commercial operating platform, digital Document Vault, and merit-based consideration for facilities management requirements across the UK.',
     heroImage: {
-      src: '/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp',
-      alt: 'EntireFM commercial facilities survey team and contractor vetting process',
+      src: '/images/tafm/tafm-building-safety-facade.jpg',
+      alt: 'TAFM commercial facilities survey team and contractor vetting process',
     },
     breadcrumbs: [
       { name: 'Home', url: '/' },
@@ -163,7 +163,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'What does membership include?',
         answer:
-          'Membership includes access to the EntireFM contractor operating platform, your dedicated Document Vault with automated expiry tracking for insurances and certs, job pack tools, and active consideration for relevant commercial FM assignments.',
+          'Membership includes access to the TAFM contractor operating platform, your dedicated Document Vault with automated expiry tracking for insurances and certs, job pack tools, and active consideration for relevant commercial FM assignments.',
       },
       {
         question: 'Does joining the network guarantee a specific volume of contracts?',
@@ -198,16 +198,16 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/find-work': {
     path: '/contractors/find-work',
-    metaTitle: 'Find Facilities Management Work as a Contractor UK | EntireFM',
+    metaTitle: 'Find Facilities Management Work as a Contractor UK | TAFM',
     metaDescription:
-      'Learn how to find facilities management work as a UK contractor. Explore tendering, managing agent panels, approved contractor networks, and EntireFM.',
+      'Learn how to find facilities management work as a UK contractor. Explore tendering, managing agent panels, approved contractor networks, and TAFM.',
     h1: 'Find Facilities Management Work as a Contractor',
     subtitle: 'Strategic routes into commercial property maintenance and building engineering contracts.',
     eyebrow: 'CONTRACTOR MARKET INTELLIGENCE // SECURING FM WORK',
     intro:
       'Securing commercial facilities management work requires understanding how building owners, managing agents, and FM companies procure trade services. Discover the main commercial routes into the FM supply chain and how approved contractor networks streamline work access.',
     heroImage: {
-      src: '/images/editorial/entirefm-distribution-board-testing-2000w.webp',
+      src: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
       alt: 'Commercial electrical contractor testing industrial switchgear on facilities management site',
     },
     breadcrumbs: [
@@ -241,7 +241,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
         category: 'Commercial',
       },
       {
-        title: 'Join EntireFM Contractor Network',
+        title: 'Join TAFM Contractor Network',
         description: 'Submit your contractor profile and put your business forward for commercial FM opportunities.',
         href: '/contractors/join',
         badge: 'Apply',
@@ -259,17 +259,17 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/approved-contractor-network': {
     path: '/contractors/approved-contractor-network',
-    metaTitle: 'Approved Contractor Network UK | Commercial FM Panels | EntireFM',
+    metaTitle: 'Approved Contractor Network UK | Commercial FM Panels | TAFM',
     metaDescription:
-      'What is an approved contractor network? How UK facilities management panels operate, vetting standards, compliance expectations, and EntireFM membership.',
+      'What is an approved contractor network? How UK facilities management panels operate, vetting standards, compliance expectations, and TAFM membership.',
     h1: 'Approved Contractor Network UK',
     subtitle: 'Vetted supplier panels, compliance assurance, and commercial partnership frameworks.',
     eyebrow: 'SUPPLY CHAIN ASSURANCE // ACCREDITED PANELS',
     intro:
-      'Approved contractor networks form the operational backbone of UK commercial property management. Discover what compliance standards tier-1 FM organisations demand, why vetted status builds lasting commercial relationships, and how EntireFM manages its approved contractor panel.',
+      'Approved contractor networks form the operational backbone of UK commercial property management. Discover what compliance standards tier-1 FM organisations demand, why vetted status builds lasting commercial relationships, and how TAFM manages its approved contractor panel.',
     heroImage: {
-      src: '/images/editorial/entirefm-site-arrival-2000w.webp',
-      alt: 'EntireFM approved engineering contractor arriving at modern commercial facility',
+      src: '/images/tafm/tafm-fleet-van.jpg',
+      alt: 'TAFM approved engineering contractor arriving at modern commercial facility',
     },
     breadcrumbs: [
       { name: 'Home', url: '/' },
@@ -288,7 +288,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
           'Safety Schemes in Procurement (SSIP) mutual recognition (such as CHAS, SafeContractor, or Constructionline) proves that a contractor meets core Stage 1 health & safety standards under CDM 2015 regulations, dramatically reducing duplication and verifying baseline safety compliance.',
       },
       {
-        question: 'How does EntireFM maintain approved contractor records?',
+        question: 'How does TAFM maintain approved contractor records?',
         answer:
           'We operate a digital Document Vault with 90, 60, and 30-day automated alerts for expiring liability insurances, calibration certificates, and trade registrations. This ensures our contractor network remains continuously audit-ready for client reviews.',
       },
@@ -320,17 +320,17 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/property-management': {
     path: '/contractors/property-management',
-    metaTitle: 'Property Management Contractor Network UK | EntireFM',
+    metaTitle: 'Property Management Contractor Network UK | TAFM',
     metaDescription:
       'Commercial property management contractor opportunities. Connecting trade specialists with commercial landlords, managing agents, and multi-tenant estates.',
     h1: 'Property Management Contractor Network',
     subtitle: 'Connecting trade contractors with commercial landlords, managing agents, and multi-tenant estates.',
     eyebrow: 'SECTOR SOLUTIONS // PROPERTY MANAGEMENT INTEGRATION',
     intro:
-      'Commercial property managers and managing agents require dependable, compliance-first contractors to protect landlord asset value and keep tenant businesses operational. Learn how EntireFM bridges specialist trade contractors into managed commercial property portfolios.',
+      'Commercial property managers and managing agents require dependable, compliance-first contractors to protect landlord asset value and keep tenant businesses operational. Learn how TAFM bridges specialist trade contractors into managed commercial property portfolios.',
     heroImage: {
-      src: '/images/editorial/entirefm-headquarters-exterior-2000w.webp',
-      alt: 'Commercial property management estate and business park maintained by EntireFM contractor network',
+      src: '/images/tafm/tafm-hero-building.jpg',
+      alt: 'Commercial property management estate and business park maintained by TAFM contractor network',
     },
     breadcrumbs: [
       { name: 'Home', url: '/' },
@@ -381,7 +381,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/commercial-maintenance': {
     path: '/contractors/commercial-maintenance',
-    metaTitle: 'Commercial Maintenance Contractor Network UK | EntireFM',
+    metaTitle: 'Commercial Maintenance Contractor Network UK | TAFM',
     metaDescription:
       'Join our commercial maintenance contractor network. Opportunities across HVAC, electrical, mechanical, plumbing, roofing, and building fabric maintenance.',
     h1: 'Commercial Maintenance Contractor Network',
@@ -390,7 +390,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
     intro:
       'From complex plantrooms and rooftop chillers to distribution boards and high-traffic building fabric, commercial maintenance requires specialist engineering competence. Join our approved panel of commercial maintenance contractors.',
     heroImage: {
-      src: '/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp',
+      src: '/images/tafm/tafm-plant-engineering.jpg',
       alt: 'Commercial maintenance contractor servicing mechanical booster pumps in building plant room',
     },
     breadcrumbs: [
@@ -402,7 +402,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'What is the split between planned (PPM) and reactive maintenance work?',
         answer:
-          'EntireFM operates both scheduled planned maintenance contracts (SFG20-aligned annual maintenance regimes) and 24/7 reactive call-out services. Approved contractors are matched according to their declared capabilities, response availability, and travel radius.',
+          'TAFM operates both scheduled planned maintenance contracts (SFG20-aligned annual maintenance regimes) and 24/7 reactive call-out services. Approved contractors are matched according to their declared capabilities, response availability, and travel radius.',
       },
       {
         question: 'Do contractors need 24/7 emergency response capability?',
@@ -418,7 +418,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
     relatedLinks: [
       {
         title: 'Subcontractor Opportunities',
-        description: 'Find out how specialist engineering subcontractors work with EntireFM on commercial contracts.',
+        description: 'Find out how specialist engineering subcontractors work with TAFM on commercial contracts.',
         href: '/contractors/subcontractor-opportunities',
         badge: 'Subcontracting',
         category: 'Commercial',
@@ -442,16 +442,16 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/subcontractor-opportunities': {
     path: '/contractors/subcontractor-opportunities',
-    metaTitle: 'Facilities Management Subcontractor Opportunities UK | EntireFM',
+    metaTitle: 'Facilities Management Subcontractor Opportunities UK | TAFM',
     metaDescription:
-      'Explore UK FM subcontractor opportunities. How commercial subcontracting works, compliance expectations, payment standards, and joining EntireFM.',
+      'Explore UK FM subcontractor opportunities. How commercial subcontracting works, compliance expectations, payment standards, and joining TAFM.',
     h1: 'Facilities Management Subcontractor Opportunities',
     subtitle: 'Professional subcontracting frameworks for UK building engineering specialists.',
     eyebrow: 'SUB-CONTRACTING FRAMEWORK // TRADE CONTRACTORS',
     intro:
-      'Subcontracting provides trade specialists with consistent commercial work without the heavy overheads of direct client acquisition, complex public tendering, or multi-year marketing campaigns. Discover how EntireFM engages subcontractors and how to become an approved supply chain partner.',
+      'Subcontracting provides trade specialists with consistent commercial work without the heavy overheads of direct client acquisition, complex public tendering, or multi-year marketing campaigns. Discover how TAFM engages subcontractors and how to become an approved supply chain partner.',
     heroImage: {
-      src: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
+      src: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
       alt: 'Specialist engineering subcontractor conducting high-voltage switchgear inspection in commercial substation',
     },
     breadcrumbs: [
@@ -461,7 +461,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
     ],
     faqs: [
       {
-        question: 'How do subcontractor agreements work with EntireFM?',
+        question: 'How do subcontractor agreements work with TAFM?',
         answer:
           'Approved subcontractors operate under our standard Master Services Agreement (MSA) and Purchase Order (PO) framework. Individual assignments are issued with clear work scopes, agreed commercial rates, SLA response windows, and site-specific permit instructions.',
       },
@@ -473,7 +473,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'Can subcontractors represent their own brand on site?',
         answer:
-          'Subcontractors attending EntireFM client sites operate under professional supply chain guidelines. While driving their own liveried trade vehicles, operatives carry EntireFM digital or physical ID cards to confirm authorised access to client building managers.',
+          'Subcontractors attending TAFM client sites operate under professional supply chain guidelines. While driving their own liveried trade vehicles, operatives carry TAFM digital or physical ID cards to confirm authorised access to client building managers.',
       },
     ],
     relatedLinks: [
@@ -503,16 +503,16 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/electrical': {
     path: '/contractors/electrical',
-    metaTitle: 'Commercial Electrical Contractors | FM Contractor Network | EntireFM',
+    metaTitle: 'Commercial Electrical Contractors | FM Contractor Network | TAFM',
     metaDescription:
-      'Join the EntireFM Electrical Contractor Network. Access commercial facilities management opportunities across planned EICRs, switchgear, emergency lighting, and reactive maintenance.',
+      'Join the TAFM Electrical Contractor Network. Access commercial facilities management opportunities across planned EICRs, switchgear, emergency lighting, and reactive maintenance.',
     h1: 'Commercial Electrical Contractors for Facilities Management',
     subtitle: 'Connecting qualified commercial electricians and electrical engineering contractors with UK facilities management requirements.',
     eyebrow: 'CONTRACTOR NETWORK // ELECTRICAL DISCIPLINE',
     intro:
-      'EntireFM works with qualified electrical contracting businesses across the UK to deliver planned statutory compliance, periodic testing, switchgear maintenance, and reactive repairs across commercial property portfolios. Put your business forward for consideration on active commercial FM work orders.',
+      'TAFM works with qualified electrical contracting businesses across the UK to deliver planned statutory compliance, periodic testing, switchgear maintenance, and reactive repairs across commercial property portfolios. Put your business forward for consideration on active commercial FM work orders.',
     heroImage: {
-      src: '/images/editorial/entirefm-distribution-board-testing-2000w.webp',
+      src: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
       alt: 'Commercial electrical engineer carrying out three-phase distribution board testing and inspection',
     },
     breadcrumbs: [
@@ -521,7 +521,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       { name: 'Electrical Contractors', url: '/contractors/electrical' },
     ],
     quickSummary: {
-      question: 'How do commercial electrical contractors access FM work through EntireFM?',
+      question: 'How do commercial electrical contractors access FM work through TAFM?',
       summary:
         'Qualified electrical contractors can submit their company details, 18th Edition/NICEIC/NAPIT credentials, insurance certificates, and operating territories via our online intake. Following technical desk review, approved contractors are integrated into our network for consideration on commercial planned maintenance (PPM), EICRs, emergency lighting testing, and reactive work orders.',
       keyPoints: [
@@ -597,12 +597,12 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'Does membership guarantee a specific volume of electrical contracts?',
         answer:
-          'No. EntireFM does not sell leads or guarantee contract volumes. Membership provides access to our approved supplier framework, compliance management tools, and consideration for relevant commercial work orders within your declared trade scope and operating territory.',
+          'No. TAFM does not sell leads or guarantee contract volumes. Membership provides access to our approved supplier framework, compliance management tools, and consideration for relevant commercial work orders within your declared trade scope and operating territory.',
       },
     ],
     relatedLinks: [
       {
-        title: 'Join the EntireFM Contractor Network',
+        title: 'Join the TAFM Contractor Network',
         description: 'Complete the contractor qualification intake (£95 annual membership).',
         href: '/contractors/join',
         badge: 'Apply Now',
@@ -634,16 +634,16 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/hvac': {
     path: '/contractors/hvac',
-    metaTitle: 'Commercial HVAC Contractors | Facilities Management Network | EntireFM',
+    metaTitle: 'Commercial HVAC Contractors | Facilities Management Network | TAFM',
     metaDescription:
-      'Join the EntireFM HVAC Contractor Network. Connect with commercial facilities management requirements for AHUs, chillers, VRF systems, F-Gas compliance, and seasonal PPM.',
+      'Join the TAFM HVAC Contractor Network. Connect with commercial facilities management requirements for AHUs, chillers, VRF systems, F-Gas compliance, and seasonal PPM.',
     h1: 'Commercial HVAC Contractors for Facilities Management',
     subtitle: 'Connecting commercial air conditioning, refrigeration, and ventilation engineering contractors with UK facilities management requirements.',
     eyebrow: 'CONTRACTOR NETWORK // HVAC DISCIPLINE',
     intro:
-      'EntireFM partners with certified commercial HVAC and refrigeration contractors across the UK to maintain critical environmental systems, rooftop chillers, air handling units, and VRV/VRF air conditioning across commercial estates. Put your business forward for planned maintenance packages and reactive call-outs.',
+      'TAFM partners with certified commercial HVAC and refrigeration contractors across the UK to maintain critical environmental systems, rooftop chillers, air handling units, and VRV/VRF air conditioning across commercial estates. Put your business forward for planned maintenance packages and reactive call-outs.',
     heroImage: {
-      src: '/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp',
+      src: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
       alt: 'Commercial rooftop HVAC condensers and chiller plant on commercial facility',
     },
     breadcrumbs: [
@@ -652,7 +652,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       { name: 'HVAC Contractors', url: '/contractors/hvac' },
     ],
     quickSummary: {
-      question: 'How can commercial HVAC contractors access FM work orders through EntireFM?',
+      question: 'How can commercial HVAC contractors access FM work orders through TAFM?',
       summary:
         'Certified HVAC and refrigeration contractors can register their company qualifications, Refcom/F-Gas certifications, engineer competencies, and travel radius via our contractor application. After technical verification, approved contractors become eligible for consideration on commercial planned maintenance (PPM), F-Gas leak checks, seasonal overhauls, and reactive cooling/heating repairs.',
       keyPoints: [
@@ -711,7 +711,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
           'Yes. Commercial facilities management clients operate under strict environmental audit regimes. When refrigerant is added, recovered, or transferred, contractors must record exact cylinder numbers, bottle tare weights, and calibrated scale serial numbers on digital completion reports.',
       },
       {
-        question: 'What types of HVAC work orders does EntireFM dispatch?',
+        question: 'What types of HVAC work orders does TAFM dispatch?',
         answer:
           'Requirements range from quarterly planned maintenance (filter replacements, coil chemical washing, belt tensioning, condensate tray biocidal treatment, drain clearing) to statutory F-Gas leak testing, inverter compressor replacements, 4-way valve overhauls, fan motor rewinds, and emergency 24/7 reactive cooling restoration.',
       },
@@ -728,12 +728,12 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'Does joining guarantee commercial HVAC service contracts?',
         answer:
-          'No. Membership does not guarantee work or contract allocations. EntireFM allocates assignments based on technical match, proximity, engineer availability, past SLA performance, and client requirements.',
+          'No. Membership does not guarantee work or contract allocations. TAFM allocates assignments based on technical match, proximity, engineer availability, past SLA performance, and client requirements.',
       },
     ],
     relatedLinks: [
       {
-        title: 'Join the EntireFM Contractor Network',
+        title: 'Join the TAFM Contractor Network',
         description: 'Complete the contractor qualification intake (£95 annual membership).',
         href: '/contractors/join',
         badge: 'Apply Now',
@@ -765,16 +765,16 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/mechanical': {
     path: '/contractors/mechanical',
-    metaTitle: 'Commercial Mechanical Contractors | FM Plantroom Network | EntireFM',
+    metaTitle: 'Commercial Mechanical Contractors | FM Plantroom Network | TAFM',
     metaDescription:
-      'Join the EntireFM Mechanical Contractor Network. Access commercial plantroom, pump set, pressurisation unit, calorifier, and commercial heating FM opportunities.',
+      'Join the TAFM Mechanical Contractor Network. Access commercial plantroom, pump set, pressurisation unit, calorifier, and commercial heating FM opportunities.',
     h1: 'Commercial Mechanical Contractors for Facilities Management',
     subtitle: 'Connecting mechanical building services engineers and plantroom maintenance contractors with UK facilities management requirements.',
     eyebrow: 'CONTRACTOR NETWORK // MECHANICAL DISCIPLINE',
     intro:
-      'EntireFM engages specialist mechanical engineering contractors across the UK to service, maintain, and overhaul commercial plantrooms, heating systems, booster pumps, pressurisation vessels, and hydronic infrastructure. Put your business forward for commercial PPM contracts and reactive mechanical repairs.',
+      'TAFM engages specialist mechanical engineering contractors across the UK to service, maintain, and overhaul commercial plantrooms, heating systems, booster pumps, pressurisation vessels, and hydronic infrastructure. Put your business forward for commercial PPM contracts and reactive mechanical repairs.',
     heroImage: {
-      src: '/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp',
+      src: '/images/tafm/tafm-plant-engineering.jpg',
       alt: 'Mechanical building services engineer inspecting commercial plantroom valves and pump sets',
     },
     breadcrumbs: [
@@ -783,7 +783,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       { name: 'Mechanical Contractors', url: '/contractors/mechanical' },
     ],
     quickSummary: {
-      question: 'How do mechanical engineering contractors access commercial FM work through EntireFM?',
+      question: 'How do mechanical engineering contractors access commercial FM work through TAFM?',
       summary:
         'Mechanical contractors can submit their company details, gas/mechanical qualifications, insurance certificates, and regional coverage via our online intake. Following technical verification, approved contractors are placed onto our supplier panel for consideration across planned plantroom maintenance, pressurisation unit servicing, pump overhauls, and commercial heating repairs.',
       keyPoints: [
@@ -854,17 +854,17 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'What is the commercial model and membership fee?',
         answer:
-          'The EntireFM Contractor Network membership is £95 + VAT per year, payable when submitting your application. Membership provides access to our approved supplier framework, compliance management tools, and consideration for relevant commercial FM requirements matching your trade and territory.',
+          'The TAFM Contractor Network membership is £95 + VAT per year, payable when submitting your application. Membership provides access to our approved supplier framework, compliance management tools, and consideration for relevant commercial FM requirements matching your trade and territory.',
       },
       {
-        question: 'Does membership guarantee that EntireFM will award contracts to my business?',
+        question: 'Does membership guarantee that TAFM will award contracts to my business?',
         answer:
           'No. Membership does not guarantee work or contract volume. Assignments are awarded strictly on merit, taking into account client requirements, contractor technical competency, proximity to site, insurance verification, and demonstrated SLA reliability.',
       },
     ],
     relatedLinks: [
       {
-        title: 'Join the EntireFM Contractor Network',
+        title: 'Join the TAFM Contractor Network',
         description: 'Complete the contractor qualification intake (£95 annual membership).',
         href: '/contractors/join',
         badge: 'Apply Now',
@@ -896,16 +896,16 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/plumbing': {
     path: '/contractors/plumbing',
-    metaTitle: 'Commercial Plumbing Contractors | FM Contractor Network | EntireFM',
+    metaTitle: 'Commercial Plumbing Contractors | FM Contractor Network | TAFM',
     metaDescription:
-      'Join the EntireFM Plumbing Contractor Network. Access commercial facilities management opportunities across L8 water hygiene, booster sets, unvented systems, and reactive repairs.',
+      'Join the TAFM Plumbing Contractor Network. Access commercial facilities management opportunities across L8 water hygiene, booster sets, unvented systems, and reactive repairs.',
     h1: 'Commercial Plumbing Contractors for Facilities Management',
     subtitle: 'Connecting qualified commercial plumbers and water services specialists with UK facilities management requirements.',
     eyebrow: 'CONTRACTOR NETWORK // PLUMBING DISCIPLINE',
     intro:
-      'EntireFM works with vetted commercial plumbing and water services contractors across the UK. Put your business forward for planned preventative water hygiene maintenance, booster pump servicing, unvented hot water inspections, and 24/7 reactive commercial plumbing repairs.',
+      'TAFM works with vetted commercial plumbing and water services contractors across the UK. Put your business forward for planned preventative water hygiene maintenance, booster pump servicing, unvented hot water inspections, and 24/7 reactive commercial plumbing repairs.',
     heroImage: {
-      src: '/images/editorial/entirefm-plumbing-booster-set-2000w.webp',
+      src: '/images/tafm/tafm-potable-water-booster-pump.jpg',
       alt: 'Commercial plumber inspecting cold water booster pump set and accumulator vessels in plantroom',
     },
     breadcrumbs: [
@@ -914,7 +914,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       { name: 'Plumbing Contractors', url: '/contractors/plumbing' },
     ],
     quickSummary: {
-      question: 'How do commercial plumbing contractors access FM work orders through EntireFM?',
+      question: 'How do commercial plumbing contractors access FM work orders through TAFM?',
       summary:
         'Qualified commercial plumbers and water hygiene specialists submit their business credentials, Water Regs/WIAPS accreditations, unvented G3 certifications, and coverage areas via our online intake. Approved contractors are considered for scheduled PPM packages (L8 monitoring, TMV testing) and emergency reactive call-outs across commercial property estates.',
       keyPoints: [
@@ -974,7 +974,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
           'Commercial clients and framework specifications typically expect plumbing contractors to hold NVQ Level 2/3 in Plumbing & Heating (or City & Guilds equivalent), Water Regulations (WRAS / WIAPS) registration, and BPEC Unvented Hot Water Storage Systems (G3) credentials. For water hygiene tasks, certified Legionella awareness is expected. Commercial property managers generally require appropriate insurance (with £5m or £10m Public Liability commonly specified depending on estate scale) alongside SSIP accreditation (such as CHAS or SafeContractor).',
       },
       {
-        question: 'What types of commercial plumbing work orders does EntireFM dispatch?',
+        question: 'What types of commercial plumbing work orders does TAFM dispatch?',
         answer:
           'Requirements include monthly L8 statutory temperature monitoring, annual TMV (Thermostatic Mixing Valve) failsafe overhauls, cold water storage tank clean and disinfections, RPZ valve commissioning, commercial washroom refits, booster pump maintenance, and emergency response for burst pipes or sewer backups.',
       },
@@ -1001,17 +1001,17 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'What is the commercial fee and application process?',
         answer:
-          'Membership is £95 + VAT per year, payable when submitting your application. Membership provides access to EntireFM approved supplier panels, compliance document tracking, and consideration for relevant commercial plumbing work orders in your operating territory.',
+          'Membership is £95 + VAT per year, payable when submitting your application. Membership provides access to TAFM approved supplier panels, compliance document tracking, and consideration for relevant commercial plumbing work orders in your operating territory.',
       },
       {
         question: 'Does joining guarantee that my business will be awarded plumbing contracts?',
         answer:
-          'No. EntireFM operates transparently: membership does not guarantee contract awards or minimum work volumes. Work orders are dispatched based on technical competency, response time capabilities, proximity to site, and verified compliance status.',
+          'No. TAFM operates transparently: membership does not guarantee contract awards or minimum work volumes. Work orders are dispatched based on technical competency, response time capabilities, proximity to site, and verified compliance status.',
       },
     ],
     relatedLinks: [
       {
-        title: 'Join the EntireFM Contractor Network',
+        title: 'Join the TAFM Contractor Network',
         description: 'Complete the contractor qualification intake (£95 annual membership).',
         href: '/contractors/join',
         badge: 'Apply Now',
@@ -1043,16 +1043,16 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/drainage': {
     path: '/contractors/drainage',
-    metaTitle: 'Commercial Drainage Contractors | EntireFM',
+    metaTitle: 'Commercial Drainage Contractors | TAFM',
     metaDescription:
-      'Join the EntireFM Drainage Contractor Network. Access commercial FM work orders across CCTV surveys, high-pressure water jetting, grease traps, and pump stations.',
+      'Join the TAFM Drainage Contractor Network. Access commercial FM work orders across CCTV surveys, high-pressure water jetting, grease traps, and pump stations.',
     h1: 'Commercial Drainage Contractors for Facilities Management',
     subtitle: 'Connecting commercial drainage engineering specialists and tanker operators with UK facilities management requirements.',
     eyebrow: 'CONTRACTOR NETWORK // DRAINAGE DISCIPLINE',
     intro:
-      'EntireFM partners with specialist commercial drainage contractors across the UK. Put your business forward for planned preventative drainage maintenance, CCTV condition surveys, high-pressure water jetting, grease trap servicing, and emergency sewer unblocking across commercial estates.',
+      'TAFM partners with specialist commercial drainage contractors across the UK. Put your business forward for planned preventative drainage maintenance, CCTV condition surveys, high-pressure water jetting, grease trap servicing, and emergency sewer unblocking across commercial estates.',
     heroImage: {
-      src: '/images/editorial/entirefm-plumbing-callout-arrival-2000w.webp',
+      src: '/images/tafm/tafm-fleet-van.jpg',
       alt: 'Commercial drainage engineer arriving on commercial facility with high-pressure jetting and survey van',
     },
     breadcrumbs: [
@@ -1061,7 +1061,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       { name: 'Drainage Contractors', url: '/contractors/drainage' },
     ],
     quickSummary: {
-      question: 'How do commercial drainage contractors access FM work orders through EntireFM?',
+      question: 'How do commercial drainage contractors access FM work orders through TAFM?',
       summary:
         'Certified drainage contractors register their specialist plant (jetting vans, CCTV survey rigs, vacuum tankers), Confined Space certifications, and operating territories via our online intake. Approved contractors are matched to scheduled interceptor/grease trap maintenance packages, CCTV drain mapping, and 24/7 emergency blockage call-outs.',
       keyPoints: [
@@ -1115,7 +1115,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
           'Commercial drainage contractors commonly require Water Jetting Association (WJA) certificates for operatives, Confined Space Entry qualifications (City & Guilds 6150 or equivalent) where chamber entry is undertaken, and an active Environment Agency Waste Carrier Licence. Commercial managing agents typically look for SSIP accreditation (CHAS, SafeContractor, or Constructionline) and industry scheme recognition such as NADC.',
       },
       {
-        question: 'What drainage work orders does EntireFM dispatch?',
+        question: 'What drainage work orders does TAFM dispatch?',
         answer:
           'Work orders include planned annual stormwater gullies clearing, interceptor emptying and coalescence filter maintenance, automated grease trap waste removal, WinCan CCTV structural surveys, resin patch lining / localized no-dig repairs, and reactive sewer unblocking across commercial estates.',
       },
@@ -1132,7 +1132,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'What insurance cover is required for commercial drainage contractors?',
         answer:
-          'EntireFM network admission requirements include £5,000,000 Public Liability and £10,000,000 Employers Liability cover, alongside appropriate environmental damage indemnity. Individual client frameworks or high-hazard industrial estates may specify £10,000,000 Public Liability depending on asset scale and risk profile.',
+          'TAFM network admission requirements include £5,000,000 Public Liability and £10,000,000 Employers Liability cover, alongside appropriate environmental damage indemnity. Individual client frameworks or high-hazard industrial estates may specify £10,000,000 Public Liability depending on asset scale and risk profile.',
       },
       {
         question: 'How does reactive emergency drainage attendance operate?',
@@ -1147,7 +1147,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'Does membership guarantee commercial drainage contracts?',
         answer:
-          'No. Membership provides access to EntireFM’s supplier panel but does not guarantee contract awards or work volumes. Work is awarded on merit based on contractor capability, tanker/jetting plant availability, response speed, and geographic proximity.',
+          'No. Membership provides access to TAFM’s supplier panel but does not guarantee contract awards or work volumes. Work is awarded on merit based on contractor capability, tanker/jetting plant availability, response speed, and geographic proximity.',
       },
     ],
     relatedLinks: [
@@ -1159,7 +1159,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
         category: 'Commercial',
       },
       {
-        title: 'Join the EntireFM Contractor Network',
+        title: 'Join the TAFM Contractor Network',
         description: 'Complete the contractor qualification intake (£95 annual membership).',
         href: '/contractors/join',
         badge: 'Apply Now',
@@ -1184,16 +1184,16 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/roofing': {
     path: '/contractors/roofing',
-    metaTitle: 'Commercial Roofing Contractors | FM Contractor Network | EntireFM',
+    metaTitle: 'Commercial Roofing Contractors | FM Contractor Network | TAFM',
     metaDescription:
-      'Join the EntireFM Roofing Contractor Network. Connect with commercial facilities management contracts across flat roofs, industrial gutters, and reactive roof leaks.',
+      'Join the TAFM Roofing Contractor Network. Connect with commercial facilities management contracts across flat roofs, industrial gutters, and reactive roof leaks.',
     h1: 'Commercial Roofing Contractors for Facilities Management',
     subtitle: 'Connecting commercial roofing, cladding, and waterproofing engineering contractors with UK facilities management requirements.',
     eyebrow: 'CONTRACTOR NETWORK // ROOFING DISCIPLINE',
     intro:
-      'EntireFM works with vetted commercial roofing contractors across the UK. Put your business forward for planned preventative roof inspections, gutter clearance packages, single-ply and liquid membrane repairs, industrial cladding overhauls, and emergency reactive leak containment.',
+      'TAFM works with vetted commercial roofing contractors across the UK. Put your business forward for planned preventative roof inspections, gutter clearance packages, single-ply and liquid membrane repairs, industrial cladding overhauls, and emergency reactive leak containment.',
     heroImage: {
-      src: '/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp',
+      src: '/images/tafm/tafm-building-safety-facade.jpg',
       alt: 'Commercial roofing survey team conducting electronic leak detection on flat commercial roof deck',
     },
     breadcrumbs: [
@@ -1202,7 +1202,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       { name: 'Roofing Contractors', url: '/contractors/roofing' },
     ],
     quickSummary: {
-      question: 'How do commercial roofing contractors access FM work orders through EntireFM?',
+      question: 'How do commercial roofing contractors access FM work orders through TAFM?',
       summary:
         'Commercial roofing contractors, flat roof specialists, and industrial cladding firms submit their company credentials, NFRC memberships, Working at Height certifications, and regional service coverage via our online intake. Approved contractors are matched to planned bi-annual roof audits, gutter clearing packages, and urgent reactive leak call-outs.',
       keyPoints: [
@@ -1262,7 +1262,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
           'Commercial clients and framework tenders typically look for recognised trade affiliations such as NFRC (National Federation of Roofing Contractors) or CompetentRoofer registration, Safe2Torch certification (where torch-applied membranes are utilized), and valid SSIP health & safety accreditation (e.g., CHAS or SafeContractor). For site operations, operatives are generally expected to hold relevant CSCS cards, Working at Height training, and IPAF/PASMA credentials where access plant is mobilized.',
       },
       {
-        question: 'What types of roofing work orders does EntireFM dispatch?',
+        question: 'What types of roofing work orders does TAFM dispatch?',
         answer:
           'Work orders include bi-annual planned gutter cleaning and roof condition inspections (spring and autumn), flat roof membrane patch repairs, industrial rooflight replacements, cladding sheet repairs, flashing/coping stone resealing, and emergency water ingress tracing.',
       },
@@ -1289,17 +1289,17 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'What is the commercial pricing model and membership fee?',
         answer:
-          'The EntireFM Contractor Network membership is £95 + VAT per year, payable when submitting your application. It gives your business access to our approved supplier framework, compliance expiry tracking, and consideration for commercial roofing works across your operating area.',
+          'The TAFM Contractor Network membership is £95 + VAT per year, payable when submitting your application. It gives your business access to our approved supplier framework, compliance expiry tracking, and consideration for commercial roofing works across your operating area.',
       },
       {
         question: 'Does membership guarantee commercial roofing contract allocations?',
         answer:
-          'No. EntireFM operates on a merit-based allocation framework: membership does not guarantee work or contract volume. Assignments are awarded based on technical capability, roof system expertise, safety compliance record, and proximity to site.',
+          'No. TAFM operates on a merit-based allocation framework: membership does not guarantee work or contract volume. Assignments are awarded based on technical capability, roof system expertise, safety compliance record, and proximity to site.',
       },
     ],
     relatedLinks: [
       {
-        title: 'Join the EntireFM Contractor Network',
+        title: 'Join the TAFM Contractor Network',
         description: 'Complete the contractor qualification intake (£95 annual membership).',
         href: '/contractors/join',
         badge: 'Apply Now',
@@ -1331,16 +1331,16 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/fire-security': {
     path: '/contractors/fire-security',
-    metaTitle: 'Commercial Fire & Security Contractors | FM Network | EntireFM',
+    metaTitle: 'Commercial Fire & Security Contractors | FM Network | TAFM',
     metaDescription:
-      'Join the EntireFM Fire & Security Contractor Network. Access commercial FM work orders across BS 5839 fire alarms, BAFE certification, access control, and CCTV.',
+      'Join the TAFM Fire & Security Contractor Network. Access commercial FM work orders across BS 5839 fire alarms, BAFE certification, access control, and CCTV.',
     h1: 'Commercial Fire & Security Contractors for Facilities Management',
     subtitle: 'Connecting certified fire safety, alarm systems, and electronic security engineering contractors with UK facilities management requirements.',
     eyebrow: 'CONTRACTOR NETWORK // FIRE & SECURITY DISCIPLINE',
     intro:
-      'EntireFM works with certified commercial fire safety and electronic security engineering contractors across the UK. Put your business forward for planned quarterly BS 5839 fire alarm testing, emergency lighting compliance, BAFE fire extinguisher servicing, IP CCTV maintenance, and access control integrations.',
+      'TAFM works with certified commercial fire safety and electronic security engineering contractors across the UK. Put your business forward for planned quarterly BS 5839 fire alarm testing, emergency lighting compliance, BAFE fire extinguisher servicing, IP CCTV maintenance, and access control integrations.',
     heroImage: {
-      src: '/images/editorial/entirefm-access-control-install-2000w.webp',
+      src: '/images/tafm/tafm-security-access-control.jpg',
       alt: 'Commercial fire and security engineer installing networked access control reader and maglock interface',
     },
     breadcrumbs: [
@@ -1349,7 +1349,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       { name: 'Fire & Security Contractors', url: '/contractors/fire-security' },
     ],
     quickSummary: {
-      question: 'How do commercial fire and security contractors access FM work orders through EntireFM?',
+      question: 'How do commercial fire and security contractors access FM work orders through TAFM?',
       summary:
         'Accredited fire and security companies submit their BAFE, NSI/SSAIB, or FIA certifications, engineer competencies, and service radius via our online contractor intake. Approved contractors are considered for scheduled statutory compliance packages (BS 5839 fire alarms, BS 5266 emergency lighting) and reactive security system fault-finding.',
       keyPoints: [
@@ -1409,7 +1409,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
           'Commercial clients and framework tenders commonly require or prioritize contractors with third-party accredited scheme memberships, such as BAFE SP203-1 (for fire detection and alarms), NSI Gold/Silver or SSAIB (for electronic security and CCTV), and FIA certified engineering training. In addition, commercial managing agents generally expect valid SSIP health & safety accreditation (e.g. CHAS, SafeContractor) and appropriate Public and Efficacy (failure-to-perform) Liability cover suited to the commercial estate.',
       },
       {
-        question: 'What types of fire and security work orders does EntireFM dispatch?',
+        question: 'What types of fire and security work orders does TAFM dispatch?',
         answer:
           'Work orders include quarterly/bi-annual BS 5839 addressable fire alarm maintenance, annual 100% detector head testing, BS 5266 emergency lighting battery testing, BAFE SP101 portable fire extinguisher servicing, access control break-glass repair, IP CCTV camera repositioning/NVR maintenance, and BS 9999 fire damper drop tests.',
       },
@@ -1436,17 +1436,17 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'What is the membership cost and commercial model?',
         answer:
-          'Annual membership is £95 + VAT, payable upon application submission. Membership provides access to EntireFM’s approved supplier framework, automated compliance credential tracking, and consideration for commercial fire and security assignments across your coverage area.',
+          'Annual membership is £95 + VAT, payable upon application submission. Membership provides access to TAFM’s approved supplier framework, automated compliance credential tracking, and consideration for commercial fire and security assignments across your coverage area.',
       },
       {
         question: 'Does membership guarantee fire alarm maintenance contract awards?',
         answer:
-          'No. EntireFM operates a merit-based supplier network: membership does not buy or guarantee contracts. Work orders are awarded based on technical competence, verified BAFE/NSI credentials, response SLA capabilities, and geographical proximity.',
+          'No. TAFM operates a merit-based supplier network: membership does not buy or guarantee contracts. Work orders are awarded based on technical competence, verified BAFE/NSI credentials, response SLA capabilities, and geographical proximity.',
       },
     ],
     relatedLinks: [
       {
-        title: 'Join the EntireFM Contractor Network',
+        title: 'Join the TAFM Contractor Network',
         description: 'Complete the contractor qualification intake (£95 annual membership).',
         href: '/contractors/join',
         badge: 'Apply Now',
@@ -1478,16 +1478,16 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/cleaning': {
     path: '/contractors/cleaning',
-    metaTitle: 'Commercial Cleaning Contractors | EntireFM',
+    metaTitle: 'Commercial Cleaning Contractors | TAFM',
     metaDescription:
-      'Join the EntireFM Cleaning Contractor Network. Access commercial facilities management opportunities across corporate office cleaning, floor care, and high-level hygiene.',
+      'Join the TAFM Cleaning Contractor Network. Access commercial facilities management opportunities across corporate office cleaning, floor care, and high-level hygiene.',
     h1: 'Commercial Cleaning Contractors for Facilities Management',
     subtitle: 'Connecting commercial contract cleaning companies, hygiene specialists, and floor care contractors with UK facilities management requirements.',
     eyebrow: 'CONTRACTOR NETWORK // CLEANING DISCIPLINE',
     intro:
-      'EntireFM works with vetted commercial cleaning contractors across the UK. Put your business forward for scheduled daily office cleaning contracts, periodic hard floor restoration, high-level reach-and-wash window cleaning, and specialist industrial sanitisation packages.',
+      'TAFM works with vetted commercial cleaning contractors across the UK. Put your business forward for scheduled daily office cleaning contracts, periodic hard floor restoration, high-level reach-and-wash window cleaning, and specialist industrial sanitisation packages.',
     heroImage: {
-      src: '/images/editorial/entirefm-corporate-corridor-2000w.webp',
+      src: '/images/tafm/tafm-atrium-corridor.jpg',
       alt: 'Commercial cleaning contractor operating industrial scrubber-dryer in high-traffic corporate office corridor',
     },
     breadcrumbs: [
@@ -1496,7 +1496,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       { name: 'Cleaning Contractors', url: '/contractors/cleaning' },
     ],
     quickSummary: {
-      question: 'How do commercial cleaning contractors access FM work orders through EntireFM?',
+      question: 'How do commercial cleaning contractors access FM work orders through TAFM?',
       summary:
         'Professional commercial cleaning companies submit their business credentials, BICSc standards, COSHH safety compliance packs, and regional team capabilities via our online intake. Approved contractors are matched to scheduled daily/weekly contract cleaning schedules, periodic deep cleaning, and reactive emergency sanitisation call-outs.',
       keyPoints: [
@@ -1550,7 +1550,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
           'Commercial cleaning contractors are typically expected to demonstrate robust COSHH management (with complete Safety Data Sheets), valid SSIP accreditation (such as CHAS, SafeContractor, or Constructionline), and operational alignment with BICSc (British Institute of Cleaning Science) colour-coding. All attending operatives must hold verified Right to Work status, with DBS checks where working in schools, healthcare, or secure financial environments.',
       },
       {
-        question: 'What types of cleaning contracts does EntireFM dispatch?',
+        question: 'What types of cleaning contracts does TAFM dispatch?',
         answer:
           'Requirements include scheduled daily evening/morning corporate office cleaning, periodic hard floor stripping and diamond-pad polishing, quarterly high-level external window cleaning (water-fed pole & MEWP), industrial warehouse floor degreasing, and reactive biohazard/infection control sanitisation.',
       },
@@ -1562,12 +1562,12 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'How are cleaning standards audited and monitored?',
         answer:
-          'EntireFM utilizes structured digital audit checklists and periodic KPI reviews based on British standard cleanliness levels. Contractors receive digital audit reports and must maintain consistent attendance logging through electronic check-in systems.',
+          'TAFM utilizes structured digital audit checklists and periodic KPI reviews based on British standard cleanliness levels. Contractors receive digital audit reports and must maintain consistent attendance logging through electronic check-in systems.',
       },
       {
         question: 'What insurance cover is required for commercial cleaning contractors?',
         answer:
-          'EntireFM network admission requirements include £5,000,000 Public Liability and £10,000,000 Employers Liability cover. Individual commercial client frameworks—particularly for high-footfall retail destinations or multi-tenanted Grade-A offices—may specify £10,000,000 Public Liability alongside specific treatment risk or loss-of-keys endorsements.',
+          'TAFM network admission requirements include £5,000,000 Public Liability and £10,000,000 Employers Liability cover. Individual commercial client frameworks—particularly for high-footfall retail destinations or multi-tenanted Grade-A offices—may specify £10,000,000 Public Liability alongside specific treatment risk or loss-of-keys endorsements.',
       },
       {
         question: 'How are scheduled contract cleaning shifts and mobile supervision structured?',
@@ -1577,12 +1577,12 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'What is the commercial fee and application process?',
         answer:
-          'The EntireFM Contractor Network membership is £95 + VAT per year, payable upon application submission. It provides access to our approved supplier framework, compliance management vault, and consideration for commercial cleaning contracts in your operating area.',
+          'The TAFM Contractor Network membership is £95 + VAT per year, payable upon application submission. It provides access to our approved supplier framework, compliance management vault, and consideration for commercial cleaning contracts in your operating area.',
       },
       {
         question: 'Does membership guarantee commercial cleaning contract awards?',
         answer:
-          'No. EntireFM operates a transparent, merit-based supplier network: membership does not buy or guarantee contracts. Work is awarded on merit based on contractor operational capability, staff supervision ratios, quality audits, and geographical coverage.',
+          'No. TAFM operates a transparent, merit-based supplier network: membership does not buy or guarantee contracts. Work is awarded on merit based on contractor operational capability, staff supervision ratios, quality audits, and geographical coverage.',
       },
     ],
     relatedLinks: [
@@ -1594,7 +1594,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
         category: 'Commercial',
       },
       {
-        title: 'Join the EntireFM Contractor Network',
+        title: 'Join the TAFM Contractor Network',
         description: 'Complete the contractor qualification intake (£95 annual membership).',
         href: '/contractors/join',
         badge: 'Apply Now',
@@ -1619,16 +1619,16 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/grounds-maintenance': {
     path: '/contractors/grounds-maintenance',
-    metaTitle: 'Commercial Grounds Maintenance Contractors | EntireFM',
+    metaTitle: 'Commercial Grounds Maintenance Contractors | TAFM',
     metaDescription:
-      'Join the EntireFM Grounds Maintenance Contractor Network. Access commercial contracts across estate landscaping, weed control, tree surveys, and winter gritting.',
+      'Join the TAFM Grounds Maintenance Contractor Network. Access commercial contracts across estate landscaping, weed control, tree surveys, and winter gritting.',
     h1: 'Commercial Grounds Maintenance Contractors for Facilities Management',
     subtitle: 'Connecting commercial landscaping companies, arborists, and winter gritting contractors with UK facilities management requirements.',
     eyebrow: 'CONTRACTOR NETWORK // GROUNDS CARE DISCIPLINE',
     intro:
-      'EntireFM works with vetted commercial grounds maintenance contractors across the UK. Put your business forward for planned estate landscape maintenance, NPTC weed control, BS 5837 tree hazard management, SUDS pond maintenance, and automated winter gritting packages.',
+      'TAFM works with vetted commercial grounds maintenance contractors across the UK. Put your business forward for planned estate landscape maintenance, NPTC weed control, BS 5837 tree hazard management, SUDS pond maintenance, and automated winter gritting packages.',
     heroImage: {
-      src: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
+      src: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
       alt: 'Commercial grounds maintenance team maintaining exterior business park landscape and distribution facility perimeter',
     },
     breadcrumbs: [
@@ -1637,7 +1637,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       { name: 'Grounds Maintenance Contractors', url: '/contractors/grounds-maintenance' },
     ],
     quickSummary: {
-      question: 'How do commercial grounds maintenance contractors access FM work orders through EntireFM?',
+      question: 'How do commercial grounds maintenance contractors access FM work orders through TAFM?',
       summary:
         'Landscape contractors, arborists, and winter maintenance operators submit their machinery inventory (commercial ride-on mowers, tractor flails, gritters), NPTC pesticide qualifications, and operating radius via our online intake. Approved contractors are matched to seasonal landscaping contracts, tree hazard surveys, and automated winter weather gritting.',
       keyPoints: [
@@ -1691,12 +1691,12 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
           'Commercial grounds maintenance contractors commonly hold NPTC City & Guilds PA1 & PA6 pesticide certificates for chemical weed control, NPTC chainsaw qualifications (CS30/31) for arboricultural operations, and LANTRA awards for commercial brushcutters and winter gritting. Commercial managing agents typically require SSIP health & safety accreditation and an Environment Agency Upper Tier Waste Carrier Licence.',
       },
       {
-        question: 'What types of grounds maintenance contracts does EntireFM dispatch?',
+        question: 'What types of grounds maintenance contracts does TAFM dispatch?',
         answer:
           'Scopes include summer maintenance packages (14-day grass cutting cycles, bed weeding, hedge trimming, litter collection), autumn leaf clearance, bi-annual tree hazard inspections, SUDS attenuation pond maintenance, and winter gritting/snow clearance triggered by Met Office road surface temperatures.',
       },
       {
-        question: 'How do winter gritting contracts operate under EntireFM?',
+        question: 'How do winter gritting contracts operate under TAFM?',
         answer:
           'Gritting contractors operate under automated Met Office OpenRoad forecast triggers (typically dispatched when Road Surface Temperature falls below 0°C with predicted frost/ice). Contractors record time of spread, application rates (g/m²), and upload automated GPS tracker logs upon completion.',
       },
@@ -1708,7 +1708,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'What insurance cover is required for commercial grounds maintenance contractors?',
         answer:
-          'EntireFM network admission requirements include £5,000,000 Public Liability and £10,000,000 Employers Liability cover. Because commercial grounds care involves ride-on machinery, roadside work, and chemical handling, policies must include appropriate public indemnity and tree work / arborist cover where applicable.',
+          'TAFM network admission requirements include £5,000,000 Public Liability and £10,000,000 Employers Liability cover. Because commercial grounds care involves ride-on machinery, roadside work, and chemical handling, policies must include appropriate public indemnity and tree work / arborist cover where applicable.',
       },
       {
         question: 'How does reactive attendance operate for fallen trees and storm damage?',
@@ -1718,12 +1718,12 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'What is the membership cost and commercial model?',
         answer:
-          'Annual membership is £95 + VAT, payable upon application submission. Membership provides access to EntireFM’s approved supplier framework, compliance management tools, and consideration for commercial grounds care contracts across your coverage area.',
+          'Annual membership is £95 + VAT, payable upon application submission. Membership provides access to TAFM’s approved supplier framework, compliance management tools, and consideration for commercial grounds care contracts across your coverage area.',
       },
       {
         question: 'Does membership guarantee commercial grounds contracts?',
         answer:
-          'No. EntireFM operates a merit-based allocation system: membership does not guarantee contract awards. Opportunities are awarded on merit based on verified plant capacity (mowers, gritters), pesticide certifications, safety record, and proximity to client estates.',
+          'No. TAFM operates a merit-based allocation system: membership does not guarantee contract awards. Opportunities are awarded on merit based on verified plant capacity (mowers, gritters), pesticide certifications, safety record, and proximity to client estates.',
       },
     ],
     relatedLinks: [
@@ -1735,7 +1735,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
         category: 'Commercial',
       },
       {
-        title: 'Join the EntireFM Contractor Network',
+        title: 'Join the TAFM Contractor Network',
         description: 'Complete the contractor qualification intake (£95 annual membership).',
         href: '/contractors/join',
         badge: 'Apply Now',
@@ -1760,16 +1760,16 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 
   '/contractors/fabric-maintenance': {
     path: '/contractors/fabric-maintenance',
-    metaTitle: 'Commercial Fabric Maintenance Contractors | EntireFM',
+    metaTitle: 'Commercial Fabric Maintenance Contractors | TAFM',
     metaDescription:
-      'Join the EntireFM Fabric Maintenance Contractor Network. Connect with commercial facilities management contracts for joinery, suspended ceilings, glazing, and repairs.',
+      'Join the TAFM Fabric Maintenance Contractor Network. Connect with commercial facilities management contracts for joinery, suspended ceilings, glazing, and repairs.',
     h1: 'Commercial Fabric Maintenance Contractors for Facilities Management',
     subtitle: 'Connecting commercial carpentry, suspended ceiling, partitioning, industrial door, and fabric repair contractors with UK facilities management requirements.',
     eyebrow: 'CONTRACTOR NETWORK // BUILDING FABRIC DISCIPLINE',
     intro:
-      'EntireFM works with vetted commercial building fabric contractors across the UK. Put your business forward for planned preventative building fabric inspections, fire door maintenance, suspended ceiling overhauls, commercial glazing, industrial roller shutter servicing, and reactive structural repairs.',
+      'TAFM works with vetted commercial building fabric contractors across the UK. Put your business forward for planned preventative building fabric inspections, fire door maintenance, suspended ceiling overhauls, commercial glazing, industrial roller shutter servicing, and reactive structural repairs.',
     heroImage: {
-      src: '/images/editorial/entirefm-reception-2000w.webp',
+      src: '/images/tafm/tafm-commercial-reception-cleaning.jpg',
       alt: 'Commercial building fabric engineer inspecting acoustic wall panels and commercial architectural finishes in corporate reception',
     },
     breadcrumbs: [
@@ -1778,7 +1778,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       { name: 'Fabric Maintenance Contractors', url: '/contractors/fabric-maintenance' },
     ],
     quickSummary: {
-      question: 'How do commercial building fabric contractors access FM work orders through EntireFM?',
+      question: 'How do commercial building fabric contractors access FM work orders through TAFM?',
       summary:
         'Commercial joiners, ceiling fitters, door technicians, and multi-skilled fabric maintenance contractors submit their trade qualifications (CSCS, DHF), insurance, and operating territories via our online intake. Approved contractors are matched to planned bi-annual fabric condition audits, fire door remedial programmes, and reactive interior repairs.',
       keyPoints: [
@@ -1832,7 +1832,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
           'Commercial fabric contractors commonly hold NVQ Level 2/3 in Carpentry & Joinery, Plastering, or Interior Systems, valid CSCS Skilled Worker cards, and SSIP accreditation. For industrial doors and shutters, DHF (Door & Hardware Federation) certification is commonly expected. Where undertaking fire door inspections or remediation, recognized scheme certification (such as FDIS or BM TRADA Q-Mark) is typically required by commercial duty holders.',
       },
       {
-        question: 'What types of building fabric work orders does EntireFM dispatch?',
+        question: 'What types of building fabric work orders does TAFM dispatch?',
         answer:
           'Work orders include planned annual building fabric condition surveys, statutory fire door gap rectifications and intumescent strip replacements, suspended ceiling grid repairs, drywall patch repairs and painting, commercial lock/panic bar repairs, industrial loading dock leveller maintenance, and reactive boarding-up/glazing repairs.',
       },
@@ -1849,7 +1849,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'What insurance cover is required for commercial fabric maintenance contractors?',
         answer:
-          'EntireFM network admission requirements include £5,000,000 Public Liability and £10,000,000 Employers Liability cover. Commercial property management frameworks may specify £10,000,000 Public Liability for major multi-tenanted buildings, along with appropriate working-at-height endorsements where applicable.',
+          'TAFM network admission requirements include £5,000,000 Public Liability and £10,000,000 Employers Liability cover. Commercial property management frameworks may specify £10,000,000 Public Liability for major multi-tenanted buildings, along with appropriate working-at-height endorsements where applicable.',
       },
       {
         question: 'How does reactive fabric maintenance work order allocation operate?',
@@ -1859,12 +1859,12 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
       {
         question: 'What is the commercial pricing model and membership fee?',
         answer:
-          'Annual membership is £95 + VAT, payable upon application submission. Membership provides access to EntireFM’s approved supplier framework, compliance management vault, and consideration for commercial building fabric work orders in your operating territory.',
+          'Annual membership is £95 + VAT, payable upon application submission. Membership provides access to TAFM’s approved supplier framework, compliance management vault, and consideration for commercial building fabric work orders in your operating territory.',
       },
       {
         question: 'Does joining the network guarantee commercial fabric maintenance contracts?',
         answer:
-          'No. EntireFM operates transparently: membership provides panel eligibility but does not guarantee contract awards or minimum work volumes. Work is awarded on merit based on trade competency, response speed, quality craftsmanship, and geographical location.',
+          'No. TAFM operates transparently: membership provides panel eligibility but does not guarantee contract awards or minimum work volumes. Work is awarded on merit based on trade competency, response speed, quality craftsmanship, and geographical location.',
       },
     ],
     relatedLinks: [
@@ -1903,7 +1903,7 @@ export const CONTRACTOR_COMMERCIAL_PAGES: Record<string, ContractorPageConfig> =
 export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
   '/contractor-resources/rams/what-are-rams': {
     path: '/contractor-resources/rams/what-are-rams',
-    metaTitle: 'What Are RAMS? Meaning, Purpose & Requirements for Contractors | EntireFM',
+    metaTitle: 'What Are RAMS? Meaning, Purpose & Requirements for Contractors | TAFM',
     metaDescription:
       'What are RAMS? What does RAMS stand for? UK contractor guide to Risk Assessments & Method Statements, legal duties under MHSWR 1999, and site-specific RAMS.',
     h1: 'What Are RAMS?',
@@ -1912,7 +1912,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
     intro:
       'RAMS is the cornerstone of health and safety documentation in UK facilities management and construction. Learn what RAMS stands for, why commercial clients demand it before granting site access, and what makes a compliant, site-specific safety package.',
     heroImage: {
-      src: '/images/editorial/entirefm-engineers-office-testing-2000w.webp',
+      src: '/images/tafm/tafm-ppm-asset-survey.jpg',
       alt: 'Facilities management engineers reviewing RAMS compliance documentation for commercial building',
     },
     breadcrumbs: [
@@ -2006,7 +2006,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
         category: 'RAMS',
       },
       {
-        title: 'EntireFM Contractor Network',
+        title: 'TAFM Contractor Network',
         description: 'Join our approved network of qualified trade specialists (£95/yr annual membership).',
         href: '/contractors/join',
         badge: 'Join',
@@ -2017,7 +2017,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
 
   '/contractor-resources/rams/how-to-write-rams': {
     path: '/contractor-resources/rams/how-to-write-rams',
-    metaTitle: 'How to Write RAMS: 11-Step Contractor Guide | EntireFM',
+    metaTitle: 'How to Write RAMS: 11-Step Contractor Guide | TAFM',
     metaDescription:
       'Learn how to write professional RAMS for UK commercial facilities management. 11-step practical guide covering hazard identification, control measures, and method statements.',
     h1: 'How to Write RAMS',
@@ -2026,7 +2026,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
     intro:
       'Writing effective, client-ready Risk Assessments and Method Statements does not require dense textbook jargon. It requires a clear, logical understanding of the work scope, real hazards, and sequential safe execution. Follow this practical 11-step guide to author compliant RAMS.',
     heroImage: {
-      src: '/images/editorial/entirefm-access-control-install-2000w.webp',
+      src: '/images/tafm/tafm-security-access-control.jpg',
       alt: 'Commercial electrical contractor installing building access control according to site-specific RAMS',
     },
     breadcrumbs: [
@@ -2176,7 +2176,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
 
   '/contractor-resources/rams/what-is-a-method-statement': {
     path: '/contractor-resources/rams/what-is-a-method-statement',
-    metaTitle: 'What Is a Method Statement? Definition & Contractor Guide | EntireFM',
+    metaTitle: 'What Is a Method Statement? Definition & Contractor Guide | TAFM',
     metaDescription:
       'What is a method statement? Learn what a Safe System of Work (SSoW) is, mandatory contents, sequential steps, and how it differs from a risk assessment in UK FM.',
     h1: 'What Is a Method Statement?',
@@ -2185,7 +2185,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
     intro:
       'While a Risk Assessment identifies what could go wrong, a Method Statement details precisely how the work will be carried out safely. Discover the definition, legal status, essential contents, and common drafting errors of commercial Method Statements.',
     heroImage: {
-      src: '/images/editorial/entirefm-plumbing-pressure-test-2000w.webp',
+      src: '/images/tafm/tafm-potable-water-booster-pump.jpg',
       alt: 'Commercial mechanical engineering contractor carrying out hydrostatic pressure test following method statement procedure',
     },
     breadcrumbs: [
@@ -2250,7 +2250,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
 
   '/contractor-resources/risk-assessments/what-is-a-risk-assessment': {
     path: '/contractor-resources/risk-assessments/what-is-a-risk-assessment',
-    metaTitle: 'What Is a Risk Assessment? UK Contractor Guide | EntireFM',
+    metaTitle: 'What Is a Risk Assessment? UK Contractor Guide | TAFM',
     metaDescription:
       'What is a risk assessment? UK contractor guide to hazard identification, risk evaluation, 5 steps to risk assessment, and legal duties under MHSWR 1999.',
     h1: 'What Is a Risk Assessment?',
@@ -2259,7 +2259,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
     intro:
       'Every commercial contractor in the UK has a legal duty to evaluate risks before undertaking work. Learn what a risk assessment is, the difference between a hazard and a risk, the HSE 5-step model, and how risk scoring matrices work in facilities management.',
     heroImage: {
-      src: '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
+      src: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
       alt: 'Facilities management risk assessment survey on commercial rooftop plant deck',
     },
     breadcrumbs: [
@@ -2314,7 +2314,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
       },
       {
         title: 'Commercial Maintenance Network',
-        description: 'Join the EntireFM approved contractor network (£95/yr annual membership).',
+        description: 'Join the TAFM approved contractor network (£95/yr annual membership).',
         href: '/contractors/commercial-maintenance',
         badge: 'Network',
         category: 'Commercial',
@@ -2324,7 +2324,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
 
   '/contractor-resources/risk-assessments/how-to-write-a-risk-assessment': {
     path: '/contractor-resources/risk-assessments/how-to-write-a-risk-assessment',
-    metaTitle: 'How to Write a Risk Assessment: Step-by-Step UK Guide | EntireFM',
+    metaTitle: 'How to Write a Risk Assessment: Step-by-Step UK Guide | TAFM',
     metaDescription:
       'Step-by-step contractor guide to writing a risk assessment. Learn how to identify hazards, calculate risk matrix scores, apply control measures, and record findings.',
     h1: 'How to Write a Risk Assessment',
@@ -2333,7 +2333,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
     intro:
       'Creating an audit-ready risk assessment is a practical skill that protects your workforce and satisfies commercial client compliance. Follow this structured 5-stage guide to identify hazards, calculate initial and residual risk scores, and apply proportionate control measures.',
     heroImage: {
-      src: '/images/editorial/entirefm-hvac-thermal-survey-2000w.webp',
+      src: '/images/tafm/tafm-plant-engineering.jpg',
       alt: 'Building engineer conducting risk assessment survey and thermal hazard inspection',
     },
     breadcrumbs: [
@@ -2425,7 +2425,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
         category: 'RAMS',
       },
       {
-        title: 'EntireFM Contractor Network',
+        title: 'TAFM Contractor Network',
         description: 'Apply to join our approved contractor panel (£95/yr annual membership).',
         href: '/contractors/join',
         badge: 'Apply',
@@ -2436,7 +2436,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
 
   '/contractor-resources/facilities-management/what-is-facilities-management': {
     path: '/contractor-resources/facilities-management/what-is-facilities-management',
-    metaTitle: 'What Is Facilities Management? Guide for Contractors | EntireFM',
+    metaTitle: 'What Is Facilities Management? Guide for Contractors | TAFM',
     metaDescription:
       'What is facilities management (FM)? UK contractor guide to hard FM, soft FM, planned maintenance, compliance, CAFM systems, and contractor opportunities.',
     h1: 'What Is Facilities Management?',
@@ -2445,7 +2445,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
     intro:
       'Facilities Management (FM) is the multidisciplinary practice of ensuring commercial buildings, estates, and engineering assets operate safely, efficiently, and compliantly. Learn how the FM sector functions, the difference between Hard and Soft FM, and where specialist contractors fit into the commercial supply chain.',
     heroImage: {
-      src: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
+      src: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
       alt: 'Modern UK commercial facilities management estate and corporate business park',
     },
     breadcrumbs: [
@@ -2505,7 +2505,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
       {
         question: 'What is a CAFM system?',
         answer:
-          'CAFM stands for Computer-Aided Facility Management. It is a software platform (such as EntireCAFM) used by facilities managers to log jobs, dispatch work orders, monitor contractor attendance, store compliance certificates, and approve invoices.',
+          'CAFM stands for Computer-Aided Facility Management. It is a software platform (such as TAFM CAFM) used by facilities managers to log jobs, dispatch work orders, monitor contractor attendance, store compliance certificates, and approve invoices.',
       },
       {
         question: 'What is SFG20 in facilities management?',
@@ -2529,7 +2529,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
         category: 'Commercial',
       },
       {
-        title: 'Join EntireFM Contractor Network',
+        title: 'Join TAFM Contractor Network',
         description: 'Connect your business with commercial FM opportunities across the UK (£95/yr).',
         href: '/contractors/join',
         badge: 'Apply',
@@ -2540,7 +2540,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
 
   '/contractor-resources/facilities-management/what-is-ppm': {
     path: '/contractor-resources/facilities-management/what-is-ppm',
-    metaTitle: 'What Is PPM in Facilities Management? Contractor Guide | EntireFM',
+    metaTitle: 'What Is PPM in Facilities Management? Contractor Guide | TAFM',
     metaDescription:
       'What is PPM? Planned Preventative Maintenance explained for UK contractors. SFG20 standards, statutory compliance tasks, asset care, and commercial contracts.',
     h1: 'What Is PPM in Facilities Management?',
@@ -2549,7 +2549,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
     intro:
       'Planned Preventative Maintenance (PPM) forms the majority of commercial facilities management expenditure. Learn what PPM is, how it differs from reactive maintenance, what SFG20 schedules demand, and how approved contractors deliver planned maintenance packages.',
     heroImage: {
-      src: '/images/editorial/entirefm-hvac-cassette-service-2000w.webp',
+      src: '/images/tafm/tafm-plant-engineering.jpg',
       alt: 'Commercial HVAC engineer carrying out scheduled planned preventative maintenance (PPM) on air conditioning cassette',
     },
     breadcrumbs: [
@@ -2612,9 +2612,9 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
           'PPM contracts provide stable, predictable recurring cash flow, planned engineer scheduling, and strong client relationships. Furthermore, planned inspections often uncover legitimate remedial repair opportunities that lead to approved quotation work.',
       },
       {
-        question: 'How does EntireFM package PPM for network contractors?',
+        question: 'How does TAFM package PPM for network contractors?',
         answer:
-          'EntireFM schedules annual maintenance plans across our client portfolios. We bundle relevant mechanical, electrical, and building services tasks into scheduled service visits, matching work orders to approved contractors based on their certified trade skills and location.',
+          'TAFM schedules annual maintenance plans across our client portfolios. We bundle relevant mechanical, electrical, and building services tasks into scheduled service visits, matching work orders to approved contractors based on their certified trade skills and location.',
       },
     ],
     relatedLinks: [
@@ -2633,7 +2633,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
         category: 'Guide',
       },
       {
-        title: 'Apply to Join EntireFM',
+        title: 'Apply to Join TAFM',
         description: 'Submit your contractor profile for commercial FM opportunities (£95 annual membership).',
         href: '/contractors/join',
         badge: '£95/yr',
@@ -2644,16 +2644,16 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
 
   '/contractor-resources/winning-work/how-to-get-facilities-management-work': {
     path: '/contractor-resources/winning-work/how-to-get-facilities-management-work',
-    metaTitle: 'How to Get Facilities Management Work: Contractor Guide | EntireFM',
+    metaTitle: 'How to Get Facilities Management Work: Contractor Guide | TAFM',
     metaDescription:
-      'How to get facilities management work as a UK contractor. Explore approved panels, managing agents, tendering, SSIP compliance, and joining EntireFM.',
+      'How to get facilities management work as a UK contractor. Explore approved panels, managing agents, tendering, SSIP compliance, and joining TAFM.',
     h1: 'How to Get Facilities Management Work',
     subtitle: 'A strategic guide for trade and engineering contractors wanting to win commercial FM contracts.',
     eyebrow: 'BUSINESS GROWTH // COMMERCIAL WORK ACQUISITION',
     intro:
       'Winning work in the UK facilities management sector requires more than good trade skills. It demands the right compliance accreditations, insurance limits, professional response systems, and understanding of how FM companies procure subcontractors. Learn how to position your business for commercial FM success.',
     heroImage: {
-      src: '/images/editorial/entirefm-client-review-2000w.webp',
+      src: '/images/tafm/tafm-ppm-asset-survey.jpg',
       alt: 'Facilities management commercial review meeting discussing contractor panel procurement',
     },
     breadcrumbs: [
@@ -2665,7 +2665,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
     quickSummary: {
       question: 'What are the main steps to secure facilities management contracts?',
       summary:
-        'To get facilities management work: (1) Secure core compliance prerequisites (minimum £5m Public Liability, SSIP scheme such as CHAS or SafeContractor), (2) Obtain statutory trade accreditations (NICEIC, Gas Safe, Refcom), (3) Define your geographical operating corridor and response times, (4) Apply to established approved contractor panels like EntireFM, and (5) Deliver flawless digital reporting and RAMS on early assignments to earn preferred supplier status.',
+        'To get facilities management work: (1) Secure core compliance prerequisites (minimum £5m Public Liability, SSIP scheme such as CHAS or SafeContractor), (2) Obtain statutory trade accreditations (NICEIC, Gas Safe, Refcom), (3) Define your geographical operating corridor and response times, (4) Apply to established approved contractor panels like TAFM, and (5) Deliver flawless digital reporting and RAMS on early assignments to earn preferred supplier status.',
       keyPoints: [
         'Prerequisites: £5m+ Public Liability insurance + SSIP accreditation (CHAS/SafeContractor/Constructionline)',
         'Three routes: Direct client tenders, commercial managing agents, and approved FM contractor panels',
@@ -2705,7 +2705,7 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
           step: 4,
           title: 'Join Established Approved Contractor Panels',
           description:
-            'Apply to join managed contractor networks such as EntireFM. This bypasses long public tender cycles and puts your business directly in front of active job dispatchers.',
+            'Apply to join managed contractor networks such as TAFM. This bypasses long public tender cycles and puts your business directly in front of active job dispatchers.',
           badge: 'Intake',
         },
         {
@@ -2736,14 +2736,14 @@ export const CONTRACTOR_RESOURCE_PAGES: Record<string, ContractorPageConfig> = {
           'The standard commercial threshold is £5,000,000 Public Liability. For high-value commercial offices, critical data centres, and industrial manufacturing plants, £10,000,000 Public Liability and £10,000,000 Employers Liability are commonly required.',
       },
       {
-        question: 'How do I join the EntireFM Contractor Network?',
+        question: 'How do I join the TAFM Contractor Network?',
         answer:
           'You can apply online via our qualification intake at /contractors/join. The annual membership is £95 + VAT, payable upon application submission. Your profile, declared territories, and compliance certificates are desk-reviewed for approval onto our active contractor panel.',
       },
     ],
     relatedLinks: [
       {
-        title: 'Join the EntireFM Contractor Network',
+        title: 'Join the TAFM Contractor Network',
         description: 'Complete the contractor qualification intake (£95 annual membership).',
         href: '/contractors/join',
         badge: 'Apply Now',

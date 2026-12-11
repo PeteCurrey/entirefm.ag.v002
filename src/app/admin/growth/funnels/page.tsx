@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { getStandardFunnels } from '@/server/growth/store';
 import { Layers, ArrowDown, Target } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Conversion Funnels & Drop-Off | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Conversion Funnels & Drop-Off | TAFM Admin' };
 
 export default async function FunnelsPage() {
   const funnels = await getStandardFunnels();
@@ -12,7 +12,7 @@ export default async function FunnelsPage() {
     <main className="p-6 max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
             STEP-BY-STEP CONVERSION &amp; DROP-OFF ANALYSIS
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Commercial Conversion Funnels</h1>
@@ -48,11 +48,11 @@ export default async function FunnelsPage() {
                     <span className="font-light text-zinc-200">
                       {stage.stageNumber}. {stage.name}
                     </span>
-                    <span className="text-pink-400 font-light">{stage.visitors} users</span>
+                    <span className="text-brand-electric-bright font-light">{stage.visitors} users</span>
                   </div>
                   <div className="w-full bg-zinc-950 rounded-full h-2 overflow-hidden border border-zinc-800">
                     <div
-                      className="bg-pink-600 h-full rounded-full transition-all"
+                      className="bg-brand-indigo h-full rounded-full transition-all"
                       style={{ width: `${(stage.visitors / funnel.stages[0].visitors) * 100}%` }}
                     />
                   </div>

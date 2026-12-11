@@ -1,4 +1,4 @@
-# EntireFM Sector Visual Design & Differentiation Review
+# TAFM Sector Visual Design & Differentiation Review
 
 ## 1. Executive Summary
 This review verifies that the redesigned sector estate provides distinct, purpose-built editorial layouts and technical modules rather than generic cloned templates with swapped headings.

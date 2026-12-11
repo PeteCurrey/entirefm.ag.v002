@@ -1,4 +1,4 @@
-# EntireFM Analytics PII Safety Specification
+# TAFM Analytics PII Safety Specification
 
 ## Prohibited Data
 The following fields MUST NEVER be included in client-side analytics event dispatches:

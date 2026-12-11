@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/commercial-cleaning-sheffield",
-  "title": "Commercial Cleaning Sheffield | Commercial Specialist Services | Entire FM",
+  "title": "Commercial Cleaning Sheffield | Commercial Specialist Services | TAFM",
   "metaDescription": "Professional commercial cleaning across Sheffield and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
   "h1": "Commercial Cleaning in Sheffield & Surrounding Districts",
   "eyebrow": "Sheffield Regional Service Area",
   "heroIntro": "Professional, reliable commercial cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Sheffield and surrounding business corridors.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-facade-detail.jpg",
   "historicIntent": "Historic commercial search intent for commercial cleaning sheffield",
   "primaryIntent": "commercial cleaning sheffield services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Reliable Commercial Cleaning Solutions Across Sheffield",
-      "body": "Maintaining high workplace presentation and hygiene standards in Sheffield requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+      "body": "Maintaining high workplace presentation and hygiene standards in Sheffield requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
     }
   ],
   "capabilities": [

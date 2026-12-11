@@ -33,7 +33,7 @@ export function LocalBusinessContext({
           {propertySectors.map((sector, idx) => (
             <div key={idx} className="bg-white border border-slate-200 rounded-sm p-5 space-y-2.5 shadow-xs">
               <div className="flex items-center gap-2 text-slate-900 font-semibold text-xs">
-                <Building2 className="w-4 h-4 text-[#EA580C]" />
+                <Building2 className="w-4 h-4 text-[#FF7A00]" />
                 <span>{sector.title}</span>
               </div>
               <p className="text-[11.5px] text-slate-600 font-light leading-relaxed">

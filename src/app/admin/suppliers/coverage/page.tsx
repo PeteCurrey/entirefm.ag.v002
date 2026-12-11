@@ -17,7 +17,7 @@ export default async function CoverageMatrixPage() {
           Supply Chain Coverage &amp; Depth Radar
         </h1>
         <p className="text-xs text-slate-600 font-light mt-1">
-          Compare verified approved supplier depth against minimum commercial targets across EntireFM core operating cities.
+          Compare verified approved supplier depth against minimum commercial targets across TAFM core operating cities.
         </p>
       </div>
 

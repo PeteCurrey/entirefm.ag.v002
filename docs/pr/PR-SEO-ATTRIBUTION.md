@@ -1,4 +1,4 @@
-# EntireFM Digital PR Attribution & SEO Correlation
+# TAFM Digital PR Attribution & SEO Correlation
 
 ## 1. Multi-Dimensional Authority Metrics
 We reject arbitrary single metrics such as "PR Value" or "Advertising Value Equivalent (AVE)". We measure:

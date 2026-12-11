@@ -5,7 +5,7 @@ import { redirect } from 'next/navigation';
 import { PlatformSettingsClient } from '@/components/admin/platform/PlatformSettingsClient';
 
 export const metadata: Metadata = {
-  title: 'System Settings & Profile — EntireFM CAFM',
+  title: { absolute: 'System Settings & Profile — TAFM CAFM' },
 };
 
 export const dynamic = 'force-dynamic';

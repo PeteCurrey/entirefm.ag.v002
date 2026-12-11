@@ -11,7 +11,7 @@ import { generateRouteMetadata } from "@/lib/metadata/generate-metadata";
 import { FileText, Download, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = generateRouteMetadata("/contractor-resources/method-statement-template", {
-  title: "Free Method Statement Template UK | Safe System of Work | EntireFM",
+  title: "Free Method Statement Template UK | Safe System of Work | TAFM",
   description:
     "Free downloadable Method Statement (Safe System of Work) template for UK trade contractors, building services engineers, and FM subcontractors.",
 });
@@ -22,7 +22,7 @@ const MS_TEMPLATE_SECTIONS: TemplateSection[] = [
     title: "Project Scope & Site Administration",
     purpose: "Establishes the location, client, principal contractor, and exact scope of works.",
     fields: [
-      { label: "Client & FM Managing Agent", description: "Name of managing FM company (e.g. EntireFM Facilities Management)." },
+      { label: "Client & FM Managing Agent", description: "Name of managing FM company (e.g. TAFM Facilities Management)." },
       { label: "Site Address & Work Location", description: "Exact physical area (e.g. 50 King Street, Manchester, Basement Plantroom B)." },
       { label: "Contractor Details", description: "Company trading name, address, telephone, and lead contact person." },
       { label: "Permitted Working Hours", description: "Standard site hours or out-of-hours permissions (e.g. 08:00 - 17:00 Monday to Friday)." },
@@ -95,7 +95,7 @@ const MS_TEMPLATE_FAQS = [
   {
     question: "Can I use this template for commercial facilities management jobs?",
     answer:
-      "Yes. This structure meets the operational standards required by UK Principal Contractors, corporate property managers, and EntireFM compliance desks.",
+      "Yes. This structure meets the operational standards required by UK Principal Contractors, corporate property managers, and TAFM compliance desks.",
   },
   {
     question: "How detailed should the step-by-step sequence be?",
@@ -144,7 +144,7 @@ export default function MethodStatementTemplatePage() {
             </div>
 
             <ContractorTemplateViewer
-              templateName="EntireFM Safe System of Work (Method Statement) Template"
+              templateName="TAFM Safe System of Work (Method Statement) Template"
               description="Standard Method Statement template for commercial building engineering, trade contractors, and facilities maintenance."
               version="2026.1 UK Commercial Standard"
               sections={MS_TEMPLATE_SECTIONS}
@@ -156,7 +156,7 @@ export default function MethodStatementTemplatePage() {
         <div className="container-wide">
           <ContractorPortalCtaCard
             headline="Connect your safe systems of work to your digital job queue."
-            description="The EntireFM Contractor Platform gives UK trade contractors an integrated operating platform to build digital method statements, store insurance certificates, and manage commercial work orders."
+            description="The TAFM Contractor Platform gives UK trade contractors an integrated operating platform to build digital method statements, store insurance certificates, and manage commercial work orders."
             bulletPoints={[
               "Integrated method statement builder with trade-specific task libraries",
               "Centralised document vault with automated 90/60/30-day credential alerts",
@@ -165,7 +165,7 @@ export default function MethodStatementTemplatePage() {
             ]}
             primaryBtnText="Explore Contractor Portal"
             primaryBtnHref="/suppliers/membership#platform-overview"
-            secondaryBtnText="Join EntireFM Network"
+            secondaryBtnText="Join TAFM Network"
             secondaryBtnHref="/suppliers/membership"
           />
         </div>

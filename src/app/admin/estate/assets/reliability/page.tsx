@@ -46,7 +46,7 @@ export default async function ReliabilityPage() {
           <div className="flex items-center gap-3">
             <a
               href="/admin/estate/assets/telemetry"
-              className="rounded border border-[#E8E8E5] bg-white px-3.5 py-1.5 text-[12.5px] font-normal text-[#6D6D68] hover:bg-white hover:text-white"
+              className="rounded border border-[#E4E7ED] bg-white px-3.5 py-1.5 text-[12.5px] font-normal text-[#566378] hover:bg-[#FBFBFA] hover:text-[#0b132b]"
             >
               Telemetry Sources
             </a>
@@ -69,9 +69,9 @@ export default async function ReliabilityPage() {
       {/* Summary counts */}
       {signals.length > 0 && (
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-          <div className="rounded-lg border border-[#E8E8E5] bg-brand-surface p-4">
+          <div className="rounded-lg border border-[#E4E7ED] bg-brand-surface p-4">
             <p className="text-[11px] uppercase tracking-wider text-[#9A9A95]">Active Signals</p>
-            <p className="mt-1 text-2xl font-semibold text-[#111111]">{signals.length}</p>
+            <p className="mt-1 text-2xl font-semibold text-[#0b132b]">{signals.length}</p>
           </div>
           <div className="rounded-lg border border-red-500/20 bg-red-500/5 p-4">
             <p className="text-[11px] uppercase tracking-wider text-[#9A9A95]">Critical</p>
@@ -98,11 +98,11 @@ export default async function ReliabilityPage() {
       {/* Signal list */}
       {signals.length > 0 && (
         <div className="space-y-3">
-          <h3 className="text-sm font-medium text-[#6D6D68]">Active Signals — most recent first</h3>
+          <h3 className="text-sm font-medium text-[#566378]">Active Signals — most recent first</h3>
           {signals.map((signal) => (
             <div
               key={signal.id}
-              className={`rounded-lg border px-4 py-4 ${SEVERITY_STYLES[signal.severity] ?? 'border-[#E8E8E5] bg-brand-surface text-[#111111]'}`}
+              className={`rounded-lg border px-4 py-4 ${SEVERITY_STYLES[signal.severity] ?? 'border-[#E4E7ED] bg-brand-surface text-[#0b132b]'}`}
             >
               <div className="flex items-start justify-between gap-3">
                 <div className="flex-1 space-y-1">
@@ -114,15 +114,15 @@ export default async function ReliabilityPage() {
                       {signal.signal_type.replace(/_/g, ' ')}
                     </span>
                   </div>
-                  <p className="text-sm font-medium text-[#111111]">{signal.title}</p>
-                  <p className="text-xs text-[#6D6D68] leading-relaxed">{signal.description}</p>
+                  <p className="text-sm font-medium text-[#0b132b]">{signal.title}</p>
+                  <p className="text-xs text-[#566378] leading-relaxed">{signal.description}</p>
                   <div className="flex flex-wrap gap-3 pt-1 text-[10px] text-[#9A9A95]">
-                    <span>Asset: <span className="text-[#6D6D68]">{signal.asset_id.slice(0, 8)}…</span></span>
-                    <span>Criticality: <span className="text-[#6D6D68]">{signal.asset_context_snapshot?.criticality ?? '—'}</span></span>
-                    <span>Condition: <span className="text-[#6D6D68]">{signal.asset_context_snapshot?.condition ?? '—'}</span></span>
-                    <span>Failures (90d): <span className="text-[#6D6D68]">{signal.asset_context_snapshot?.failure_count_90d ?? '—'}</span></span>
-                    <span>Policy: <span className="text-[#6D6D68]">v{signal.policy_version}</span></span>
-                    <span>Generated: <span className="text-[#6D6D68]">{new Date(signal.generated_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}</span></span>
+                    <span>Asset: <span className="text-[#566378]">{signal.asset_id.slice(0, 8)}…</span></span>
+                    <span>Criticality: <span className="text-[#566378]">{signal.asset_context_snapshot?.criticality ?? '—'}</span></span>
+                    <span>Condition: <span className="text-[#566378]">{signal.asset_context_snapshot?.condition ?? '—'}</span></span>
+                    <span>Failures (90d): <span className="text-[#566378]">{signal.asset_context_snapshot?.failure_count_90d ?? '—'}</span></span>
+                    <span>Policy: <span className="text-[#566378]">v{signal.policy_version}</span></span>
+                    <span>Generated: <span className="text-[#566378]">{new Date(signal.generated_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}</span></span>
                   </div>
                 </div>
               </div>
@@ -132,9 +132,9 @@ export default async function ReliabilityPage() {
       )}
 
       {/* Governance note */}
-      <div className="rounded-lg border border-[#E8E8E5] bg-brand-surface px-4 py-4">
-        <h3 className="text-sm font-medium text-[#111111] mb-2">Determinism Guarantee</h3>
-        <p className="text-xs text-[#6D6D68] leading-relaxed">
+      <div className="rounded-lg border border-[#E4E7ED] bg-brand-surface px-4 py-4">
+        <h3 className="text-sm font-medium text-[#0b132b] mb-2">Determinism Guarantee</h3>
+        <p className="text-xs text-[#566378] leading-relaxed">
           All reliability signals are generated deterministically from structured evidence.
           No opaque health scores or AI-invented anomalies.
           Sensor anomalies are explicitly scoped as SENSOR — not promoted to asset-level anomalies without additional evidence.

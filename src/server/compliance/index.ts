@@ -1,5 +1,5 @@
 /**
- * ENTIREFM COMPLIANCE DOMAIN MODULE (Phase 0J Hardened)
+ * TAFM COMPLIANCE DOMAIN MODULE (Phase 0J Hardened)
  * ======================================================
  * Complete Operational Compliance Intelligence & Audit Readiness System:
  * Source -> Rule -> RuleVersion -> ApplicabilityAssessment -> ComplianceObligation ->
@@ -948,7 +948,7 @@ export async function exportAuditPack(
   session?: UserSession
 ): Promise<{ pack: ComplianceAuditPack; items: ComplianceAuditPackItem[]; contentSanitised: boolean }> {
   // Query audit pack items if in DB or generate from snapshot
-  const res = await dbQuery<ComplianceAuditPackItem[]>(`compliance_audit_pack_items?audit_pack_id=eq.${id}&select=*`);
+  const res = await dbQuery<ComplianceAuditPackItem[]>(`compliance_audit_pack_items?audit_pack_id=eq.${encodeURIComponent(id)}&select=*`);
   let items = res.data || [];
 
   if (items.length === 0) {

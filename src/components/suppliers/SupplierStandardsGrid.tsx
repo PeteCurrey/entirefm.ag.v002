@@ -16,7 +16,7 @@ export const PRINCIPLES = [
     number: '02',
     title: 'Competent',
     icon: Award,
-    rule: 'Every person deployed to an EntireFM managed property possesses verified trade licences, training, and scheme registrations.',
+    rule: 'Every person deployed to a TAFM managed property possesses verified trade licences, training, and scheme registrations.',
     points: ['Direct Gas Safe, NICEIC, F-Gas, or IRATA certification', 'Up-to-date ECS / CSCS / Skillcard verification', 'Manufacturer OEM training on critical equipment'],
   },
   {
@@ -44,7 +44,7 @@ export const PRINCIPLES = [
     number: '06',
     title: 'Professional',
     icon: CheckCircle2,
-    rule: 'Suppliers represent both EntireFM and our client when attending corporate facilities.',
+    rule: 'Suppliers represent both TAFM and our client when attending corporate facilities.',
     points: ['Branded uniforms, clean liveried vehicles, and ID badges', 'Courteous front-of-house communication', 'Clean handover with zero debris or tools left behind'],
   },
 ];
@@ -56,10 +56,10 @@ export function SupplierStandardsGrid() {
         <div className="max-w-3xl mb-16">
           <span className="eyebrow eyebrow-light">OPERATING CHARTER</span>
           <h2 className="mt-3 text-3xl sm:text-4xl font-light tracking-tight text-slate-900 leading-tight">
-            The Six Core Principles of the EntireFM Supplier Standard
+            The Six Core Principles of the TAFM Supplier Standard
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-            These six principles define how EntireFM and our supply chain partners operate across corporate estates, clinical facilities, logistics hubs, and retail assets.
+            These six principles define how TAFM and our supply chain partners operate across corporate estates, clinical facilities, logistics hubs, and retail assets.
           </p>
         </div>
 
@@ -105,7 +105,7 @@ export function SupplierStandardsGrid() {
               ETHICAL &amp; CORPORATE GOVERNANCE
             </span>
             <h3 className="text-lg sm:text-xl font-light text-white mt-1">
-              EntireFM Supplier Code of Conduct
+              TAFM Supplier Code of Conduct
             </h3>
             <p className="text-xs text-brand-mist/80 mt-1 max-w-2xl font-light">
               Covering anti-bribery, modern slavery, ethical worker welfare, environmental responsibility, data protection, and whistleblowing protections.

@@ -42,9 +42,9 @@ const NODES: Record<string, DiagramNode> = {
   },
   helpdesk: {
     id: 'helpdesk',
-    title: 'EntireFM Central Operations Desk',
+    title: 'TAFM Central Operations Desk',
     subtitle: '24/7 Direct Triage & Contract Management',
-    description: 'Dedicated named account manager and round-the-clock technical dispatchers triaging calls, logging works into EntireCAFM, and deploying engineers.',
+    description: 'Dedicated named account manager and round-the-clock technical dispatchers triaging calls, logging works into TAFM CAFM, and deploying engineers.',
     icon: Headphones,
     keyPoints: [
       'Named account manager & defined escalation',
@@ -78,7 +78,7 @@ const NODES: Record<string, DiagramNode> = {
   },
   cafm: {
     id: 'cafm',
-    title: 'EntireCAFM Portal & Vault',
+    title: 'TAFM CAFM Portal & Vault',
     subtitle: 'Live Asset & Compliance Visibility',
     description: 'Client-facing digital portal holding every equipment history, pending job ticket, statutory certificate, and spend breakdown.',
     icon: Database,
@@ -96,7 +96,7 @@ export function TotalFmSystemDiagram() {
   const active = NODES[selectedNode] || NODES.helpdesk;
 
   return (
-    <section id="total-fm" className="relative bg-[#060A14] text-white py-20 sm:py-28 border-y border-white/10 overflow-hidden">
+    <section id="total-fm" className="relative bg-[#050A16] text-white py-20 sm:py-28 border-y border-white/10 overflow-hidden">
       {/* Background ambient facet pattern */}
       <div aria-hidden="true" className="facet-rule pointer-events-none absolute inset-0 opacity-15" />
 
@@ -113,7 +113,7 @@ export function TotalFmSystemDiagram() {
             One estate. One operating picture.
           </h2>
           <p className="mt-4 text-base sm:text-lg text-brand-mist/80 font-light leading-relaxed">
-            Fragmented supply chains cause compliance gaps and escalating reactive costs. EntireFM unifies technical engineering, statutory compliance, and workplace hygiene under single-source accountability.
+            Fragmented supply chains cause compliance gaps and escalating reactive costs. TAFM unifies technical engineering, statutory compliance, and workplace hygiene under single-source accountability.
           </p>
         </div>
 
@@ -143,7 +143,7 @@ export function TotalFmSystemDiagram() {
               <ArrowDown className="w-5 h-5 text-brand-pink-light animate-bounce" />
             </div>
 
-            {/* Central Node: EntireFM Operations */}
+            {/* Central Node: TAFM Operations */}
             <button
               onClick={() => setSelectedNode('helpdesk')}
               className={`w-full text-center p-4 sm:p-5 rounded-sm border transition-all duration-300 ${
@@ -157,7 +157,7 @@ export function TotalFmSystemDiagram() {
               </span>
               <div className="text-base sm:text-lg font-light text-white flex items-center justify-center gap-2">
                 <Headphones className="w-5 h-5 text-brand-pink-light" />
-                <span>EntireFM Central Operations Desk (24/7)</span>
+                <span>TAFM Central Operations Desk (24/7)</span>
               </div>
             </button>
 
@@ -214,7 +214,7 @@ export function TotalFmSystemDiagram() {
               <ArrowDown className="w-5 h-5 text-brand-pink-light" />
             </div>
 
-            {/* Bottom Node: EntireCAFM */}
+            {/* Bottom Node: TAFM CAFM */}
             <button
               onClick={() => setSelectedNode('cafm')}
               className={`w-full text-center p-4 rounded-sm border transition-all duration-300 ${
@@ -228,7 +228,7 @@ export function TotalFmSystemDiagram() {
               </span>
               <div className="text-base sm:text-lg font-light text-white flex items-center justify-center gap-2">
                 <Database className="w-4 h-4 text-brand-pink-light" />
-                <span>EntireCAFM Client Portal &amp; Compliance Vault</span>
+                <span>TAFM CAFM Client Portal &amp; Compliance Vault</span>
               </div>
             </button>
           </div>

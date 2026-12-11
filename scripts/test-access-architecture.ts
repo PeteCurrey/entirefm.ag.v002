@@ -1,10 +1,10 @@
 /**
- * ENTIREFM COMPREHENSIVE ACCESS ARCHITECTURE & CONTEXT VERIFICATION SUITE
+ * TAFM COMPREHENSIVE ACCESS ARCHITECTURE & CONTEXT VERIFICATION SUITE
  * =======================================================================
  * Tests all required access architecture and context hardening scenarios:
  *   1. Authentication & Session Security (Token HMAC, Expiry, Tamper resistance)
  *   2. Shared Login Routing & Multi-Context Selector
- *   3. EntireFM Engineer-Only vs Admin Separation (orgType ENTIREFM does NOT grant /admin)
+ *   3. TAFM Engineer-Only vs Admin Separation (orgType TAFM does NOT grant /admin)
  *   4. Multi-Context User (John Smith ADMIN vs ENGINEER context permission isolation)
  *   5. Context Escalation Defenses & Manipulated Token Rejection
  *   6. Stale Session Revocation & Disabled User Denials
@@ -86,11 +86,11 @@ function makeSession(overrides: Partial<UserSession>): UserSession {
   const role = overrides.role || 'HELPDESK_USER';
   return {
     personId: 'person-test-001',
-    email: 'test@entirefm.com',
+    email: 'test@tafm.co.uk',
     name: 'Test User',
     role,
     orgId: 'org-test-001',
-    orgName: 'EntireFM Test Org',
+    orgName: 'TAFM Test Org',
     orgType: 'ENTIREFM',
     activeApplication: 'ADMIN',
     permissions: getRolePermissions(role),
@@ -102,7 +102,7 @@ function makeSession(overrides: Partial<UserSession>): UserSession {
 
 async function runSuite() {
   console.log('\n══════════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM ACCESS ARCHITECTURE & CONTEXT VERIFICATION SUITE');
+  console.log('  TAFM ACCESS ARCHITECTURE & CONTEXT VERIFICATION SUITE');
   console.log('══════════════════════════════════════════════════════════════════════\n');
 
   // ─── 1. AUTHENTICATION & SESSION SECURITY ──────────────────────────
@@ -117,12 +117,12 @@ async function runSuite() {
   });
 
   await test(CAT_AUTH, 'Valid token verifies cleanly to UserSession', () => {
-    const session = makeSession({ role: 'FINANCE_MANAGER', email: 'fin@entirefm.com' });
+    const session = makeSession({ role: 'FINANCE_MANAGER', email: 'fin@tafm.co.uk' });
     const token = createSessionToken(session);
     const recovered = verifySessionToken(token);
     assert(recovered !== null, 'Session recovered');
     assertEqual(recovered?.role, 'FINANCE_MANAGER', 'Role matches');
-    assertEqual(recovered?.email, 'fin@entirefm.com', 'Email matches');
+    assertEqual(recovered?.email, 'fin@tafm.co.uk', 'Email matches');
   });
 
   await test(CAT_AUTH, 'Tampered token signature is immediately rejected', () => {
@@ -140,17 +140,17 @@ async function runSuite() {
     assertEqual(recovered, null, 'Expired session returns null');
   });
 
-  // ─── 2. ENTIREFM ENGINEER-ONLY ACCESS SEPARATION (CRITICAL) ─────────
-  const CAT_ENG_ADMIN = '2. EntireFM Engineer-Only vs Admin Access Separation';
+  // ─── 2. TAFM ENGINEER-ONLY ACCESS SEPARATION (CRITICAL) ─────────
+  const CAT_ENG_ADMIN = '2. TAFM Engineer-Only vs Admin Access Separation';
   console.log(`\n📂 ${CAT_ENG_ADMIN}`);
 
   const aliceEngineer: UserSession = {
     personId: 'person-alice-eng',
-    email: 'alice.engineer@entirefm.com',
+    email: 'alice.engineer@tafm.co.uk',
     name: 'Alice Engineer',
     role: 'ENGINEER',
     orgId: 'org-entirefm-hq',
-    orgName: 'EntireFM Headquarters',
+    orgName: 'TAFM Headquarters',
     orgType: 'ENTIREFM',
     activeApplication: 'ENGINEER',
     permissions: getRolePermissions('ENGINEER'),
@@ -158,12 +158,12 @@ async function runSuite() {
     expiresAt: Date.now() + 1000 * 60 * 60,
   };
 
-  await test(CAT_ENG_ADMIN, 'EntireFM Engineer-Only: /engineer ALLOWED', () => {
+  await test(CAT_ENG_ADMIN, 'TAFM Engineer-Only: /engineer ALLOWED', () => {
     const validated = requireEngineerSession(aliceEngineer);
     assertEqual(validated.personId, 'person-alice-eng', 'Alice valid for /engineer');
   });
 
-  await test(CAT_ENG_ADMIN, 'EntireFM Engineer-Only: /admin DENIED (orgType ENTIREFM does NOT grant admin)', () => {
+  await test(CAT_ENG_ADMIN, 'TAFM Engineer-Only: /admin DENIED (orgType TAFM does NOT grant admin)', () => {
     let threw = false;
     try {
       requireAdminSession(aliceEngineer);
@@ -171,16 +171,16 @@ async function runSuite() {
       threw = true;
       assert(e.message.includes('FORBIDDEN'), 'Error message states FORBIDDEN');
     }
-    assert(threw, 'requireAdminSession threw FORBIDDEN for engineer-only EntireFM user');
+    assert(threw, 'requireAdminSession threw FORBIDDEN for engineer-only TAFM user');
   });
 
-  await test(CAT_ENG_ADMIN, 'EntireFM Engineer-Only: evaluateEffectiveAccess reports canAccessAdmin = false', () => {
+  await test(CAT_ENG_ADMIN, 'TAFM Engineer-Only: evaluateEffectiveAccess reports canAccessAdmin = false', () => {
     const access = evaluateEffectiveAccess(aliceEngineer);
     assertEqual(access.canAccessAdmin, false, 'canAccessAdmin is false for engineer');
     assertEqual(access.canAccessEngineer, true, 'canAccessEngineer is true');
   });
 
-  await test(CAT_ENG_ADMIN, 'EntireFM Engineer-Only: Login routes to /engineer, NOT /admin', () => {
+  await test(CAT_ENG_ADMIN, 'TAFM Engineer-Only: Login routes to /engineer, NOT /admin', () => {
     const redirectUrl = getPostLoginRedirect('ENGINEER', 'ENTIREFM');
     assertEqual(redirectUrl, '/engineer', 'Login destination is /engineer');
   });
@@ -191,11 +191,11 @@ async function runSuite() {
 
   const johnInAdminContext: UserSession = {
     personId: 'person-john-smith',
-    email: 'john.smith@entirefm.com',
+    email: 'john.smith@tafm.co.uk',
     name: 'John Smith',
     role: 'OPERATIONS_MANAGER',
     orgId: 'org-entirefm-hq',
-    orgName: 'EntireFM Headquarters',
+    orgName: 'TAFM Headquarters',
     orgType: 'ENTIREFM',
     activeApplication: 'ADMIN',
     permissions: getRolePermissions('OPERATIONS_MANAGER'),
@@ -205,11 +205,11 @@ async function runSuite() {
 
   const johnInEngineerContext: UserSession = {
     personId: 'person-john-smith',
-    email: 'john.smith@entirefm.com',
+    email: 'john.smith@tafm.co.uk',
     name: 'John Smith',
     role: 'ENGINEER',
     orgId: 'org-entirefm-hq',
-    orgName: 'EntireFM Headquarters',
+    orgName: 'TAFM Headquarters',
     orgType: 'ENTIREFM',
     activeApplication: 'ENGINEER',
     permissions: getRolePermissions('ENGINEER'),
@@ -260,7 +260,7 @@ async function runSuite() {
   const CAT_COLLISION = '5. External Role Collision Defenses';
   console.log(`\n📂 ${CAT_COLLISION}`);
 
-  await test(CAT_COLLISION, 'CONTRACTOR_ADMIN role does NOT grant EntireFM /admin access', () => {
+  await test(CAT_COLLISION, 'CONTRACTOR_ADMIN role does NOT grant TAFM /admin access', () => {
     const contractorAdmin = makeSession({
       role: 'CONTRACTOR_ADMIN',
       orgId: 'org-contractor-001',
@@ -277,7 +277,7 @@ async function runSuite() {
     assert(threw, 'requireAdminSession threw error for CONTRACTOR_ADMIN');
   });
 
-  await test(CAT_COLLISION, 'CLIENT_ADMIN role does NOT grant EntireFM /admin access', () => {
+  await test(CAT_COLLISION, 'CLIENT_ADMIN role does NOT grant TAFM /admin access', () => {
     const clientAdmin = makeSession({
       role: 'CLIENT_ADMIN',
       orgId: 'org-client-001',
@@ -355,7 +355,7 @@ async function runSuite() {
   const CONTRACTOR_ABC = 'org-contractor-abc-001';
   const CONTRACTOR_XYZ = 'org-contractor-xyz-002';
 
-  await test(CAT_PERF, 'EntireFM Admin can view performance for any provider', async () => {
+  await test(CAT_PERF, 'TAFM Admin can view performance for any provider', async () => {
     const adminSession = makeSession({ role: 'OPERATIONS_MANAGER', orgType: 'ENTIREFM', activeApplication: 'ADMIN' });
     const res = await getProviderPerformance(CONTRACTOR_ABC, adminSession);
     assert(res.success, 'Admin retrieved ABC performance');
@@ -400,7 +400,7 @@ async function runSuite() {
   await test(CAT_VIEWAS, 'Audited View-As: Operator identity preserved and target scope reproduced', async () => {
     const adminSession = makeSession({
       personId: 'admin-op-001',
-      email: 'admin@entirefm.com',
+      email: 'admin@tafm.co.uk',
       name: 'Super Admin',
       role: 'SUPER_ADMIN',
       orgType: 'ENTIREFM',
@@ -429,7 +429,7 @@ async function runSuite() {
     };
 
     assert(viewAsSession.viewAsContext?.isViewAs === true, 'View-As flag is set');
-    assertEqual(viewAsSession.viewAsContext?.operatorEmail, 'admin@entirefm.com', 'Real operator email preserved');
+    assertEqual(viewAsSession.viewAsContext?.operatorEmail, 'admin@tafm.co.uk', 'Real operator email preserved');
     assert(canAccessSite(viewAsSession, SITE_MANCHESTER, CLIENT_ABC_ORG), 'Reproduces Sarah Manchester access');
     assert(!canAccessSite(viewAsSession, SITE_NOTTINGHAM, CLIENT_ABC_ORG), 'Reproduces Sarah Nottingham restriction');
   });

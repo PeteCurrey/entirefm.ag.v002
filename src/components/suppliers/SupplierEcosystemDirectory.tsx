@@ -5,11 +5,11 @@ import { ArrowRight, ShieldCheck, Wrench, Users, Calendar, Award, HelpCircle, Le
 export function SupplierEcosystemDirectory() {
   const sections = [
     {
-      heading: 'Work With EntireFM',
+      heading: 'Work With TAFM',
       description: 'Understand how we partner with UK contractors, trade specialists, and engineering businesses.',
       links: [
         {
-          title: 'Partner With EntireFM',
+          title: 'Partner With TAFM',
           href: '/suppliers/partner-with-entirefm',
           description: 'Commercial benefits, recurring maintenance volumes, and regional partnership.',
         },
@@ -119,7 +119,7 @@ export function SupplierEcosystemDirectory() {
             Complete supplier and partner ecosystem
           </h2>
           <p className="mt-4 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-            Explore all aspects of the EntireFM supply chain, from pre-qualification and assurance standards to regional breakfast events, OEM collaborations, and our secure supplier portal.
+            Explore all aspects of the TAFM supply chain, from pre-qualification and assurance standards to regional breakfast events, OEM collaborations, and our secure supplier portal.
           </p>
         </div>
 

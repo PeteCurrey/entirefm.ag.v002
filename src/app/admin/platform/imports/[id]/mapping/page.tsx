@@ -85,7 +85,7 @@ export default function MappingPage() {
         <button
           onClick={handleApplyMapping}
           disabled={applying}
-          className="inline-flex items-center gap-2 rounded-[10px] bg-[#FF6B24] px-6 py-2.5 text-[13px] font-normal text-white hover:bg-[#E9540F] transition-colors shadow-sm disabled:opacity-50"
+          className="inline-flex items-center gap-2 rounded-[10px] bg-[#FF9440] px-6 py-2.5 text-[13px] font-normal text-white hover:bg-[#E9540F] transition-colors shadow-sm disabled:opacity-50"
         >
           {applying ? 'Validating…' : 'Apply Mapping & Validate →'}
         </button>

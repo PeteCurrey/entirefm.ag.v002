@@ -57,7 +57,7 @@ export async function POST(request: Request) {
           {
             success: false,
             notAMember: true,
-            error: 'You have an EntireFM account, but have not joined The Lobby yet.',
+            error: 'You have a TAFM account, but have not joined The Lobby yet.',
             redirectUrl: `/join?email=${encodeURIComponent(emailClean)}`,
           },
           { status: 403 }

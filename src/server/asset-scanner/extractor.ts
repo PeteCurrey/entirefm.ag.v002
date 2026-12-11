@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ASSET SCANNER — SERVER-SIDE EXTRACTION PIPELINE
+ * TAFM ASSET SCANNER — SERVER-SIDE EXTRACTION PIPELINE
  * ========================================================
  * High-accuracy multimodal extraction & SFG20 matching engine.
  *
@@ -52,7 +52,7 @@ export interface AssetExtractionResult {
   engineUsed: 'FIREBASE_AI_LOGIC' | 'DETERMINISTIC_PARSER' | 'PDF_TEXT_ENGINE';
 }
 
-const EXTRACTION_SYSTEM_PROMPT = `You are EntireFM's Senior Plant & Asset Extraction Specialist.
+const EXTRACTION_SYSTEM_PROMPT = `You are TAFM's Senior Plant & Asset Extraction Specialist.
 Your mission is to examine uploaded plant nameplate photos, equipment labels, and compliance certificates (EICR, Gas Safety, Fire Alarm, LOLER, Legionella) to extract technical asset metadata without ever fabricating details.
 
 NON-NEGOTIABLE RULES:

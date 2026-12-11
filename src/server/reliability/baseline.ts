@@ -1,5 +1,5 @@
 /**
- * ENTIREFM RELIABILITY — BASELINE ENGINE (Phase 0L)
+ * TAFM RELIABILITY — BASELINE ENGINE (Phase 0L)
  * ==================================================
  * Computes statistical baselines from real historical observations.
  */
@@ -20,7 +20,7 @@ export async function computeBaseline(
   ).toISOString();
 
   const { data: observations } = await dbQuery<any[]>(
-    `telemetry_observations?asset_id=eq.${assetId}&metric_code=eq.${metricCode}&observed_at=gte.${from}&quality=in.(VALID,SUSPECT)&select=normalised_value,quality&order=observed_at.asc&limit=50000`
+    `telemetry_observations?asset_id=eq.${encodeURIComponent(assetId)}&metric_code=eq.${encodeURIComponent(metricCode)}&observed_at=gte.${encodeURIComponent(from)}&quality=in.(VALID,SUSPECT)&select=normalised_value,quality&order=observed_at.asc&limit=50000`
   );
 
   const allObs = observations ?? [];
@@ -114,7 +114,7 @@ export async function getBaseline(
   metricCode: string
 ): Promise<BaselineResult> {
   const { data } = await dbQuery<any[]>(
-    `asset_telemetry_baselines?asset_id=eq.${assetId}&metric_code=eq.${metricCode}&baseline_type=eq.ROLLING_MEAN&order=version.desc&limit=1`
+    `asset_telemetry_baselines?asset_id=eq.${encodeURIComponent(assetId)}&metric_code=eq.${encodeURIComponent(metricCode)}&baseline_type=eq.ROLLING_MEAN&order=version.desc&limit=1`
   );
   const b = data?.[0];
   if (!b) {

@@ -145,7 +145,7 @@ export function InteractivePortalTour() {
           <div className="lg:col-span-8 relative rounded-sm border border-slate-200 bg-slate-900 overflow-hidden shadow-md aspect-[16/10]">
             <Image
               src="/images/client-portal/entirecafm-dashboard-live.png"
-              alt="EntireCAFM Live Production Platform Dashboard"
+              alt="TAFM CAFM Live Production Platform Dashboard"
               fill
               sizes="(max-width: 1024px) 100vw, 65vw"
               className="object-cover object-top"

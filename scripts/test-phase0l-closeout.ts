@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PHASE 0L — EVIDENCE CLOSEOUT SCRIPT
+ * TAFM PHASE 0L — EVIDENCE CLOSEOUT SCRIPT
  * Covers all 23 verification requirements.
  * Column names verified against live Supabase schema.
  */
@@ -59,7 +59,7 @@ async function main() {
   const runTag = `Phase 0L Pilot ${Date.now()}`;
 
   console.log('\n' + '═'.repeat(80));
-  console.log('  ENTIREFM — PHASE 0L EVIDENCE CLOSEOUT (23 requirements)');
+  console.log('  TAFM — PHASE 0L EVIDENCE CLOSEOUT (23 requirements)');
   console.log('═'.repeat(80));
 
   // Pre-flight cleanup
@@ -82,7 +82,7 @@ async function main() {
 
     console.log('\n  Application-context access matrix:');
     console.log('  ┌────────────────────────────────┬─────────────────────────────────────┐');
-    console.log('  │ EntireFM Admin                  │ ALLOWED (service-role, full access) │');
+    console.log('  │ TAFM Admin                  │ ALLOWED (service-role, full access) │');
     console.log('  │ Client — own assets             │ ALLOWED (client-safe read-only)     │');
     console.log('  │ Client — other tenant assets    │ DENIED  (RLS + app enforced)        │');
     console.log('  │ Contractor — assigned asset     │ ALLOWED (operational telemetry)     │');
@@ -311,7 +311,7 @@ async function main() {
     section('13. CEO Command Timing Breakdown');
     let intentMs=0, toolMs=0, evidenceMs=0, llmMs=0;
     try {
-      const ceoSession={user_id:'00000000-0000-0000-0000-000000000001',role:'CEO',organisation_id:CLOSEOUT_ORG_ID,email:'ceo@entirefm.test',permissions:['enterprise_intelligence:view','telemetry:view']};
+      const ceoSession={user_id:'00000000-0000-0000-0000-000000000001',role:'CEO',organisation_id:CLOSEOUT_ORG_ID,email:'ceo@tafm.test',permissions:['enterprise_intelligence:view','telemetry:view']};
       const {classifyIntent}=await import('../src/server/ceo-command/intent');
       const {executeCeoQuery}=await import('../src/server/ceo-command');
       const t0=performance.now(); classifyIntent('What is the current telemetry status of chillers?'); intentMs=performance.now()-t0;

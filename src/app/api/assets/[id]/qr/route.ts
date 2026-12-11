@@ -32,7 +32,7 @@ export async function GET(
     const download = req.nextUrl.searchParams.get('download') === 'true';
 
     const asset = accessCheck.asset;
-    const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://entirefm.com';
+    const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://tafm.co.uk';
     const targetUrl = `${baseUrl}/asset/${asset.id}`;
 
     let svg: string;

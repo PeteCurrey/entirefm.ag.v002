@@ -1,5 +1,5 @@
 /**
- * ENTIREFM AI PROVIDER & MODEL ROUTING ARCHITECTURE (Phase 0M)
+ * TAFM AI PROVIDER & MODEL ROUTING ARCHITECTURE (Phase 0M)
  * =============================================================
  * Canonical types for provider-neutral model execution, fallback chains,
  * structured output enforcement, and tool sandboxing.

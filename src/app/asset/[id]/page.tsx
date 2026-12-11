@@ -1,7 +1,7 @@
 /**
  * CANONICAL SECURE ASSET SCAN LANDING ROUTE — /asset/[id]
  * =======================================================
- * The universal QR destination for physical asset tags across the EntireFM estate.
+ * The universal QR destination for physical asset tags across the TAFM estate.
  * Strict authentication, multi-tenant scoping, and physical attendance verification.
  */
 
@@ -13,7 +13,7 @@ import { getAssetOperationalContext } from '@/server/assets/asset-service';
 import { AssetDetailClient } from '@/components/assets/AssetDetailClient';
 
 export const metadata: Metadata = {
-  title: 'Digital Asset Tag — EntireFM CAFM',
+  title: { absolute: 'Digital Asset Tag — TAFM CAFM' },
   robots: { index: false, follow: false, nocache: true },
 };
 
@@ -69,7 +69,7 @@ export default async function AssetScanLandingPage({
         <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4 sm:px-6">
           <div className="flex items-center gap-3">
             <span className="text-[15px] font-light tracking-tight text-white">
-              Entire<span className="font-light text-brand-electric">FM</span>
+              T<span className="font-light text-brand-electric">A</span>FM
             </span>
             <span className="rounded border border-brand-edge-dark bg-brand-void/80 px-2 py-0.5 font-medium text-[9.5px] uppercase tracking-widest text-brand-electric-bright">
               QR Asset Tag

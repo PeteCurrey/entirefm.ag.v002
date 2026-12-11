@@ -1,7 +1,7 @@
 /**
- * ENTIREFM OPERATIONAL MOBILISATION DOMAIN MODULE (Phase 6)
+ * TAFM OPERATIONAL MOBILISATION DOMAIN MODULE (Phase 6)
  * =========================================================
- * Connects Won Commercial Contracts to Canonical EntireCAFM Operational Models.
+ * Connects Won Commercial Contracts to Canonical TAFM CAFM Operational Models.
  */
 
 import { dbQuery } from '../db/client';
@@ -130,7 +130,7 @@ export async function listMobilisations(status?: MobilisationStatus): Promise<Mo
 
   if (isDbConfigured()) {
     let q = 'mobilisations?select=*&order=target_go_live_date.asc';
-    if (status) q += `&status=eq.${status}`;
+    if (status) q += `&status=eq.${encodeURIComponent(status)}`;
     const { data } = await dbQuery<any[]>(q);
     if (data) {
       list = data.map((r) => ({
@@ -185,7 +185,7 @@ export async function getMobilisationById(id: string): Promise<MobilisationRecor
   if (mem) return mem;
 
   if (isDbConfigured()) {
-    const { data } = await dbQuery<any[]>(`mobilisations?id=eq.${id}&select=*`);
+    const { data } = await dbQuery<any[]>(`mobilisations?id=eq.${encodeURIComponent(id)}&select=*`);
     if (data && data.length > 0) {
       const r = data[0];
       return {
@@ -309,7 +309,7 @@ export async function populateStandardMobilisationTasks(mobilisationId: string):
     { phase: 5, name: '05. Compliance Baseline', title: 'Perform Statutory Compliance Gap Audit (Fire, Water, Gas, F-Gas)', blocking: true },
     { phase: 6, name: '06. PPM Development', title: 'Build SFG20 Annual Planned Maintenance Matrix', blocking: true },
     { phase: 7, name: '07. Supply Chain Setup', title: 'Confirm Subcontractor & Specialist Coverage Matrix', blocking: true },
-    { phase: 8, name: '08. Helpdesk & SLA Setup', title: 'Configure 24/7 Priority Routing & SLA Clocks in EntireCAFM', blocking: true },
+    { phase: 8, name: '08. Helpdesk & SLA Setup', title: 'Configure 24/7 Priority Routing & SLA Clocks in TAFM CAFM', blocking: true },
     { phase: 9, name: '09. Client Portal Setup', title: 'Configure Client User Roles & Prepare Portal Access', blocking: false },
     { phase: 10, name: '10. Reporting & Governance', title: 'Set Up Monthly Contract Review & KPI Reports', blocking: false },
     { phase: 11, name: '11. Go-Live Readiness Review', title: 'Execute Formal Go-Live Readiness Review Gate', blocking: true },
@@ -352,7 +352,7 @@ export async function listMobilisationTasks(mobilisationId: string): Promise<Mob
 
   if (isDbConfigured()) {
     const { data } = await dbQuery<any[]>(
-      `mobilisation_tasks?mobilisation_id=eq.${mobilisationId}&select=*&order=phase_number.asc`
+      `mobilisation_tasks?mobilisation_id=eq.${encodeURIComponent(mobilisationId)}&select=*&order=phase_number.asc`
     );
     if (data) {
       list = data.map((r) => ({

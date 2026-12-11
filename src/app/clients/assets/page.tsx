@@ -5,7 +5,7 @@ import { dbQuery } from '@/server/db/client';
 import { ClientAssetRegisterClient } from '@/components/assets/ClientAssetRegisterClient';
 
 export const metadata: Metadata = {
-  title: 'Asset Register & QR Tags — EntireFM Client Portal',
+  title: { absolute: 'Asset Register & QR Tags — TAFM Client Portal' },
   description: 'Digital asset register with QR tags, physical attendance tracking, and compliance records.',
   robots: { index: false, follow: false, nocache: true },
 };

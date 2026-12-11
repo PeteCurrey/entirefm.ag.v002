@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CAFM — JOB CREATED NOTIFICATION PIPELINE VERIFICATION SUITE
+ * TAFM CAFM — JOB CREATED NOTIFICATION PIPELINE VERIFICATION SUITE
  * ======================================================================
  * Tests:
  *  1. Normal Job (P3_MEDIUM) Notification Dispatch:
@@ -42,7 +42,7 @@ function assert(condition: boolean, testName: string, details?: any) {
 
 async function runVerification() {
   console.log('================================================================');
-  console.log('ENTIREFM JOB NOTIFICATION PIPELINE FORENSIC TEST SUITE');
+  console.log('TAFM JOB NOTIFICATION PIPELINE FORENSIC TEST SUITE');
   console.log('================================================================\n');
 
   // Test 1: Phone Normalisation

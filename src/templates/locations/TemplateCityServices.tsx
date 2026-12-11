@@ -43,7 +43,7 @@ export function TemplateCityServices({ route, content }: TemplateCityServicesPro
     name: content.location || slug.charAt(0).toUpperCase() + slug.slice(1),
     region: 'United Kingdom',
     tier: 2,
-    email: `${slug}@entirefm.com`,
+    email: `${slug}@tafm.co.uk`,
     tagline: `Facilities Management Services in ${content.location || slug}`,
     metaDescription: content.metaDescription,
     districts: ['Central Commercial District', 'Business Parks', 'Industrial Corridors'],
@@ -58,11 +58,11 @@ export function TemplateCityServices({ route, content }: TemplateCityServicesPro
       { serviceName: 'Commercial Cleaning', href: '/cleaning-services', isExistingLegacy: true },
       { serviceName: 'Industrial Cleaning', href: '/industrial-cleaning', isExistingLegacy: true },
     ],
-    operatingContext: `EntireFM delivers comprehensive commercial facilities management services across ${content.location || slug}.`,
+    operatingContext: `TAFM delivers comprehensive commercial facilities management services across ${content.location || slug}.`,
     technicalChallenges: ['Managing statutory compliance across multi-tenant buildings'],
     faqs: [
       {
-        question: `What FM services do EntireFM offer in ${content.location || slug}?`,
+        question: `What FM services do TAFM offer in ${content.location || slug}?`,
         answer: `We deliver Hard FM engineering, statutory PPM compliance, commercial cleaning, industrial plant care, working at height, and 24/7 reactive callout services.`,
       },
     ],
@@ -76,7 +76,7 @@ export function TemplateCityServices({ route, content }: TemplateCityServicesPro
   ];
 
   return (
-    <div className="min-h-screen bg-[#FBFBFA] text-[#101010] antialiased selection:bg-[#EA580C] selection:text-white">
+    <div className="min-h-screen bg-[#FBFBFA] text-[#101010] antialiased selection:bg-[#FF7A00] selection:text-white">
       <Header solid />
 
       <main className="pt-24 pb-20">
@@ -89,8 +89,8 @@ export function TemplateCityServices({ route, content }: TemplateCityServicesPro
           {/* ── 1. HERO SECTION ────────────────────────────────────────── */}
           <section className="mb-14 max-w-4xl">
             <div className="flex flex-wrap items-center gap-2 mb-3">
-              <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FED7AA] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#C2410C]">
-                <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C] animate-pulse" />
+              <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FFD6AD] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#E86A00]">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00] animate-pulse" />
                 {geo.name.toUpperCase()} SERVICE CATALOGUE
               </span>
               <span className="font-normal text-[11px] text-[#686866]">
@@ -106,20 +106,20 @@ export function TemplateCityServices({ route, content }: TemplateCityServicesPro
             </h1>
 
             <p className="text-[15.5px] sm:text-[16.5px] text-[#4B5563] mt-5 leading-relaxed">
-              Explore EntireFM&apos;s complete operational service catalogue for {geo.name} commercial properties, industrial manufacturing facilities, and multi-tenant estates.
+              Explore TAFM&apos;s complete operational service catalogue for {geo.name} commercial properties, industrial manufacturing facilities, and multi-tenant estates.
             </p>
 
             <div className="flex flex-wrap items-center gap-3.5 mt-7">
               <a
                 href={`mailto:${geo.email}`}
-                className="inline-flex items-center gap-2 rounded-[8px] bg-[#EA580C] px-5 py-3 text-[13px] font-normal text-white shadow hover:bg-[#D44708] transition-all"
+                className="inline-flex items-center gap-2 rounded-[8px] bg-[#FF7A00] px-5 py-3 text-[13px] font-normal text-white shadow hover:bg-[#D44708] transition-all"
               >
                 <Mail className="h-4 w-4" />
                 <span>Contact {geo.name} Desk ({geo.email})</span>
               </a>
               <Link
                 href={`/locations/${slug}`}
-                className="inline-flex items-center gap-1.5 rounded-[8px] border border-[#E4E4E1] bg-white px-4 py-3 text-[13px] font-normal text-[#101010] hover:bg-[#F5F5F3] transition-colors shadow-sm"
+                className="inline-flex items-center gap-1.5 rounded-[8px] border border-[#E4E7ED] bg-white px-4 py-3 text-[13px] font-normal text-[#101010] hover:bg-[#F7F7F6] transition-colors shadow-sm"
               >
                 <span>← Back to {geo.name} City Hub</span>
               </Link>
@@ -143,12 +143,12 @@ export function TemplateCityServices({ route, content }: TemplateCityServicesPro
                 <a
                   key={cat.title}
                   href={cat.href}
-                  className="rounded-[10px] border border-[#E4E4E1] bg-white p-5 hover:border-[#EA580C] hover:shadow-md transition-all group"
+                  className="rounded-[10px] border border-[#E4E7ED] bg-white p-5 hover:border-[#FF7A00] hover:shadow-md transition-all group"
                 >
-                  <span className="text-[10px] font-normal text-[#EA580C] block mb-1">
+                  <span className="text-[10px] font-normal text-[#FF7A00] block mb-1">
                     {cat.count}
                   </span>
-                  <h3 className="text-[15px] font-normal text-[#101010] group-hover:text-[#EA580C] transition-colors">
+                  <h3 className="text-[15px] font-normal text-[#101010] group-hover:text-[#FF7A00] transition-colors">
                     {cat.title}
                   </h3>
                   <p className="text-[12px] text-[#686866] mt-1">
@@ -161,9 +161,9 @@ export function TemplateCityServices({ route, content }: TemplateCityServicesPro
 
           {/* ── 3. HARD FM & ENGINEERING ──────────────────────────────── */}
           <section id="hard-fm" className="mb-16 scroll-mt-24">
-            <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
+            <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
               <div className="max-w-2xl mb-8">
-                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FED7AA] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#C2410C] mb-2">
+                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FFD6AD] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#E86A00] mb-2">
                   HARD SERVICES
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-extralight text-[#101010] tracking-tight">
@@ -210,19 +210,19 @@ export function TemplateCityServices({ route, content }: TemplateCityServicesPro
                   <Link
                     key={item.title}
                     href={item.href}
-                    className="rounded-[8px] border border-[#E4E4E1] bg-[#FBFBFA] p-5 flex flex-col justify-between hover:border-[#EA580C] transition-all group"
+                    className="rounded-[8px] border border-[#E4E7ED] bg-[#FBFBFA] p-5 flex flex-col justify-between hover:border-[#FF7A00] transition-all group"
                   >
                     <div>
-                      <h4 className="text-[14px] font-normal text-[#101010] group-hover:text-[#EA580C] transition-colors">
+                      <h4 className="text-[14px] font-normal text-[#101010] group-hover:text-[#FF7A00] transition-colors">
                         {item.title}
                       </h4>
                       <p className="text-[12.5px] text-[#4B5563] mt-2 leading-relaxed">
                         {item.desc}
                       </p>
                     </div>
-                    <div className="pt-4 border-t border-[#E4E4E1] mt-4 flex items-center justify-between text-[11px] font-normal text-[#686866]">
+                    <div className="pt-4 border-t border-[#E4E7ED] mt-4 flex items-center justify-between text-[11px] font-normal text-[#686866]">
                       <span>Explore Engineering</span>
-                      <ArrowRight className="h-3.5 w-3.5 text-[#9B9B97] group-hover:text-[#EA580C]" />
+                      <ArrowRight className="h-3.5 w-3.5 text-[#8B96A7] group-hover:text-[#FF7A00]" />
                     </div>
                   </Link>
                 ))}
@@ -232,7 +232,7 @@ export function TemplateCityServices({ route, content }: TemplateCityServicesPro
 
           {/* ── 4. STATUTORY PPM & COMPLIANCE ──────────────────────────── */}
           <section id="compliance" className="mb-16 scroll-mt-24">
-            <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
+            <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
               <div className="max-w-2xl mb-8">
                 <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#A7F3D0] bg-[#ECFDF5] px-2.5 py-0.5 text-[10.5px] font-normal text-[#059669] mb-2">
                   STATUTORY TESTING
@@ -252,7 +252,7 @@ export function TemplateCityServices({ route, content }: TemplateCityServicesPro
                   <Link
                     key={comp.name}
                     href={comp.href}
-                    className="rounded-[8px] border border-[#E4E4E1] bg-[#FBFBFA] p-4 hover:border-[#059669] transition-all group"
+                    className="rounded-[8px] border border-[#E4E7ED] bg-[#FBFBFA] p-4 hover:border-[#059669] transition-all group"
                   >
                     <span className="text-[10px] text-[#059669] font-light block mb-1">
                       {comp.standard}
@@ -268,9 +268,9 @@ export function TemplateCityServices({ route, content }: TemplateCityServicesPro
 
           {/* ── 5. SOFT FM & CLEANING ─────────────────────────────────── */}
           <section id="soft-fm" className="mb-16 scroll-mt-24">
-            <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
+            <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
               <div className="max-w-2xl mb-8">
-                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FED7AA] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#C2410C] mb-2">
+                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FFD6AD] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#E86A00] mb-2">
                   SOFT SERVICES
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-extralight text-[#101010] tracking-tight">
@@ -302,19 +302,19 @@ export function TemplateCityServices({ route, content }: TemplateCityServicesPro
                   <Link
                     key={s.title}
                     href={geo.legacyUrls.includes(s.href) ? s.href : s.fallbackHref}
-                    className="rounded-[8px] border border-[#E4E4E1] bg-[#FBFBFA] p-5 flex flex-col justify-between hover:border-[#EA580C] transition-all group"
+                    className="rounded-[8px] border border-[#E4E7ED] bg-[#FBFBFA] p-5 flex flex-col justify-between hover:border-[#FF7A00] transition-all group"
                   >
                     <div>
-                      <h4 className="text-[14px] font-normal text-[#101010] group-hover:text-[#EA580C] transition-colors">
+                      <h4 className="text-[14px] font-normal text-[#101010] group-hover:text-[#FF7A00] transition-colors">
                         {s.title}
                       </h4>
                       <p className="text-[12.5px] text-[#4B5563] mt-2 leading-relaxed">
                         {s.desc}
                       </p>
                     </div>
-                    <div className="pt-4 border-t border-[#E4E4E1] mt-4 flex items-center justify-between text-[11px] font-normal text-[#686866]">
+                    <div className="pt-4 border-t border-[#E4E7ED] mt-4 flex items-center justify-between text-[11px] font-normal text-[#686866]">
                       <span>View Service</span>
-                      <ArrowRight className="h-3.5 w-3.5 text-[#9B9B97] group-hover:text-[#EA580C]" />
+                      <ArrowRight className="h-3.5 w-3.5 text-[#8B96A7] group-hover:text-[#FF7A00]" />
                     </div>
                   </Link>
                 ))}
@@ -324,9 +324,9 @@ export function TemplateCityServices({ route, content }: TemplateCityServicesPro
 
           {/* ── 6. SPECIALIST SERVICES ────────────────────────────────── */}
           <section id="specialist" className="mb-16 scroll-mt-24">
-            <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
+            <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
               <div className="max-w-2xl mb-8">
-                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FED7AA] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#C2410C] mb-2">
+                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FFD6AD] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#E86A00] mb-2">
                   SPECIALIST CAPABILITIES
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-extralight text-[#101010] tracking-tight">
@@ -355,19 +355,19 @@ export function TemplateCityServices({ route, content }: TemplateCityServicesPro
                   <Link
                     key={spec.title}
                     href={spec.href}
-                    className="rounded-[8px] border border-[#E4E4E1] bg-[#FBFBFA] p-5 flex flex-col justify-between hover:border-[#EA580C] transition-all group"
+                    className="rounded-[8px] border border-[#E4E7ED] bg-[#FBFBFA] p-5 flex flex-col justify-between hover:border-[#FF7A00] transition-all group"
                   >
                     <div>
-                      <h4 className="text-[14px] font-normal text-[#101010] group-hover:text-[#EA580C] transition-colors">
+                      <h4 className="text-[14px] font-normal text-[#101010] group-hover:text-[#FF7A00] transition-colors">
                         {spec.title}
                       </h4>
                       <p className="text-[12.5px] text-[#4B5563] mt-2 leading-relaxed">
                         {spec.desc}
                       </p>
                     </div>
-                    <div className="pt-4 border-t border-[#E4E4E1] mt-4 flex items-center justify-between text-[11px] font-normal text-[#686866]">
+                    <div className="pt-4 border-t border-[#E4E7ED] mt-4 flex items-center justify-between text-[11px] font-normal text-[#686866]">
                       <span>Inspect Capability</span>
-                      <ArrowRight className="h-3.5 w-3.5 text-[#9B9B97] group-hover:text-[#EA580C]" />
+                      <ArrowRight className="h-3.5 w-3.5 text-[#8B96A7] group-hover:text-[#FF7A00]" />
                     </div>
                   </Link>
                 ))}

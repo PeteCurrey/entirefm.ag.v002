@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CAFM: PRODUCTION OPERATIONS END-TO-END VERIFICATION SUITE
+ * TAFM CAFM: PRODUCTION OPERATIONS END-TO-END VERIFICATION SUITE
  * ===================================================================
  * Rigorous real-database verification of the entire operational platform:
  *
@@ -94,7 +94,7 @@ function assert(step: number, section: string, name: string, condition: boolean,
 
 async function runE2ESuite() {
   console.log('\n═══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM CAFM PRODUCTION OPERATIONS E2E VERIFICATION SUITE  ');
+  console.log('  TAFM CAFM PRODUCTION OPERATIONS E2E VERIFICATION SUITE  ');
   console.log('═══════════════════════════════════════════════════════════════\n');
 
   // ──────────────────────────────────────────────────────────────────────────

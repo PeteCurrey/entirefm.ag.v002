@@ -1,5 +1,5 @@
 /**
- * E2E TEST SCRIPT: ENTIREFM INTERACTIVE TOOLS SUITE
+ * E2E TEST SCRIPT: TAFM INTERACTIVE TOOLS SUITE
  * =================================================
  * Validates:
  * 1. Asset taxonomy coverage (40+ assets across 8 categories).
@@ -105,7 +105,7 @@ async function runTests() {
   };
   const htmlReport = buildHtmlReport(testPdfDoc);
   assert(htmlReport.length > 500, 'HTML/PDF Report rendered valid markup (>500 chars)');
-  assert(htmlReport.includes('EntireFM'), 'Report contains EntireFM branding');
+  assert(htmlReport.includes('TAFM'), 'Report contains TAFM branding');
   assert(htmlReport.includes('EFM-TEST-001'), 'Report contains document reference');
 
   console.log('\n--- 5. TESTING ROUTE REGISTRY FOR ALL 7 TOOLS ---');

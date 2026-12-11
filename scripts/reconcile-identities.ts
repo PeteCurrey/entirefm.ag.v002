@@ -109,15 +109,15 @@ async function reconcile() {
     );
   }
 
-  // 2. Reconcile Pete Currey (pete@entirefm.com)
-  console.log('Reconciling Pete Currey (pete@entirefm.com)...');
+  // 2. Reconcile Pete Currey (pete@tafm.co.uk)
+  console.log('Reconciling Pete Currey (pete@tafm.co.uk)...');
 
   let peteAuthId: string | null = null;
-  const existingPete = (authJson?.users || []).find((u: any) => u.email?.toLowerCase() === 'pete@entirefm.com');
+  const existingPete = (authJson?.users || []).find((u: any) => u.email?.toLowerCase() === 'pete@tafm.co.uk');
 
   if (existingPete) {
     peteAuthId = existingPete.id;
-    console.log('Found existing Supabase Auth user for pete@entirefm.com:', peteAuthId);
+    console.log('Found existing Supabase Auth user for pete@tafm.co.uk:', peteAuthId);
   } else {
     // Create canonical Supabase Auth user via Admin API
     const createRes = await fetch(`${cfg?.url}/auth/v1/admin/users`, {
@@ -128,31 +128,31 @@ async function reconcile() {
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        email: 'pete@entirefm.com',
+        email: 'pete@tafm.co.uk',
         email_confirm: true,
         user_metadata: {
           first_name: 'Pete',
           last_name: 'Currey',
           display_name: 'Pete Currey',
           job_title: 'CEO',
-          company: 'EntireFM',
+          company: 'TAFM',
         },
       }),
     });
 
     const createJson = await createRes.json();
     if (!createRes.ok) {
-      console.error('Failed to create Supabase Auth user for pete@entirefm.com:', createJson);
+      console.error('Failed to create Supabase Auth user for pete@tafm.co.uk:', createJson);
       throw new Error(createJson.message || 'Supabase Auth creation failed');
     }
     peteAuthId = createJson.id || createJson.user?.id;
-    console.log('Created canonical Supabase Auth user for pete@entirefm.com:', peteAuthId);
+    console.log('Created canonical Supabase Auth user for pete@tafm.co.uk:', peteAuthId);
   }
 
   // Upsert Pete in persons
   const petePersonRes = await client.query(
     `INSERT INTO public.persons (first_name, last_name, email, job_title, status, created_at, updated_at)
-     VALUES ('Pete', 'Currey', 'pete@entirefm.com', 'CEO', 'ACTIVE', now(), now())
+     VALUES ('Pete', 'Currey', 'pete@tafm.co.uk', 'CEO', 'ACTIVE', now(), now())
      ON CONFLICT (email) DO UPDATE SET
        first_name = 'Pete',
        last_name = 'Currey',
@@ -166,11 +166,11 @@ async function reconcile() {
   // Upsert Pete in user_identities
   await client.query(
     `INSERT INTO public.user_identities (auth_user_id, person_id, email, primary_email_snapshot, display_name, first_name, last_name, status, created_at, updated_at)
-     VALUES ($1, $2, 'pete@entirefm.com', 'pete@entirefm.com', 'Pete Currey', 'Pete', 'Currey', 'ACTIVE', now(), now())
+     VALUES ($1, $2, 'pete@tafm.co.uk', 'pete@tafm.co.uk', 'Pete Currey', 'Pete', 'Currey', 'ACTIVE', now(), now())
      ON CONFLICT (auth_user_id) DO UPDATE SET
        person_id = EXCLUDED.person_id,
-       email = 'pete@entirefm.com',
-       primary_email_snapshot = 'pete@entirefm.com',
+       email = 'pete@tafm.co.uk',
+       primary_email_snapshot = 'pete@tafm.co.uk',
        display_name = 'Pete Currey',
        first_name = 'Pete',
        last_name = 'Currey',
@@ -188,10 +188,10 @@ async function reconcile() {
       badges, reputation_score, saved_content_ids, email_preferences, notification_preferences,
       email_verified_at, joined_at, created_at, updated_at
     ) VALUES (
-      $1, 'pete@entirefm.com', 'Pete Currey', 'Pete', 'Currey', 'pete-currey',
-      'CEO | EntireFM',
-      'Chief Executive Officer at EntireFM. Leading UK facilities management operations, statutory compliance governance, and mechanical engineering delivery across commercial estates.',
-      'EntireFM', 'CEO', 'London & Nationwide', 'https://linkedin.com/company/entirefm',
+      $1, 'pete@tafm.co.uk', 'Pete Currey', 'Pete', 'Currey', 'pete-currey',
+      'CEO | TAFM',
+      'Chief Executive Officer at TAFM. Leading UK facilities management operations, statutory compliance governance, and mechanical engineering delivery across commercial estates.',
+      'TAFM', 'CEO', 'London & Nationwide', 'https://linkedin.com/company/entirefm',
       'active', 'public',
       ARRAY['Building Safety', 'HVAC', 'PPM', 'Mobilisation']::text[],
       ARRAY['Commercial Offices', 'Logistics', 'Retail']::text[],
@@ -222,7 +222,7 @@ async function reconcile() {
   await client.query(
     `INSERT INTO public.user_identity_audit_log (auth_user_id, action, actor_id, details, created_at)
      VALUES ($1, 'LOBBY_MEMBER_RECONCILED', 'system_identity_repair', $2, now())`,
-    [peteAuthId, JSON.stringify({ email: 'pete@entirefm.com', role: 'LOBBY_MEMBER', badges: ['Founding Member', 'CEO'] })]
+    [peteAuthId, JSON.stringify({ email: 'pete@tafm.co.uk', role: 'LOBBY_MEMBER', badges: ['Founding Member', 'CEO'] })]
   );
 
   // Check the view again

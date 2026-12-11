@@ -33,23 +33,23 @@ import { EventInterestForm } from '@/components/suppliers/events/EventInterestFo
 import { SupplierPortalConnectionBanner } from '@/components/suppliers/events/SupplierPortalConnectionBanner';
 
 export const metadata: Metadata = {
-  title: 'Events & Industry Forums | EntireFM Partner Network',
+  title: { absolute: 'Events & Industry Forums | TAFM Partner Network' },
   description:
-    'EntireFM membership gives contractors access to a professional FM community — technical briefings, manufacturer sessions, supplier breakfasts, regional forums, and executive roundtables. Meet the people shaping modern FM.',
+    'TAFM membership gives contractors access to a professional FM community — technical briefings, manufacturer sessions, supplier breakfasts, regional forums, and executive roundtables. Meet the people shaping modern FM.',
   openGraph: {
-    title: 'Events & Industry Forums | EntireFM Partner Network',
+    title: 'Events & Industry Forums | TAFM Partner Network',
     description:
-      'Technical briefings, supplier breakfasts, OEM manufacturer days and regional contractor forums across the UK — part of the EntireFM Partner Network membership programme.',
-    url: 'https://www.entirefm.com/suppliers/events',
+      'Technical briefings, supplier breakfasts, OEM manufacturer days and regional contractor forums across the UK — part of the TAFM Partner Network membership programme.',
+    url: 'https://www.tafm.co.uk/suppliers/events',
   },
   alternates: {
-    canonical: 'https://www.entirefm.com/suppliers/events',
+    canonical: 'https://www.tafm.co.uk/suppliers/events',
   },
 };
 
 export default function SupplierEventsPublicPage() {
   return (
-    <div className="min-h-screen bg-[#FAFAF8] text-[#111111] flex flex-col">
+    <div className="min-h-screen bg-[#FBFBFA] text-[#0b132b] flex flex-col">
       <Header />
 
       <main id="main" className="flex-grow">
@@ -105,7 +105,7 @@ export default function SupplierEventsPublicPage() {
         <SupplierPortalConnectionBanner />
 
         {/* ── 18: ACCREDITATION TRUST RAIL ── */}
-        <section className="py-12 bg-[#FFFFFF] border-t border-[#E8E8E5]">
+        <section className="py-12 bg-[#FFFFFF] border-t border-[#E4E7ED]">
           <div className="container-custom">
             <AccreditationRail />
           </div>

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { listSites, createSite } from '@/server/estate';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export async function GET(request: NextRequest) {
   try {
@@ -8,10 +9,14 @@ export async function GET(request: NextRequest) {
     if (!session) {
       return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'estate:read');
+    if (permissionDenied) return permissionDenied;
+
     const { searchParams } = new URL(request.url);
     const clientAccountId = searchParams.get('clientAccountId') || undefined;
     const status = searchParams.get('status') || undefined;
-    const sites = await listSites({ clientAccountId, status });
+    const sites = await listSites({ scope: session, clientAccountId, status });
     return NextResponse.json({ success: true, sites });
   } catch (error: any) {
     return NextResponse.json({ success: false, error: error.message }, { status: 500 });
@@ -24,6 +29,9 @@ export async function POST(request: NextRequest) {
     if (!session) {
       return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'estate:write');
+    if (permissionDenied) return permissionDenied;
 
     const body = await request.json();
     const {

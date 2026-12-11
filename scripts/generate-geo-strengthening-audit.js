@@ -1,7 +1,7 @@
 /**
  * SEO ESTATE STRENGTHENING & GEO LANDING PAGE QUALITY AUDIT
  * ========================================================
- * Crawls https://www.entirefm.com and evaluates all geographic and site-wide routes.
+ * Crawls https://www.tafm.co.uk and evaluates all geographic and site-wide routes.
  *
  * Generates:
  * 1. /docs/seo/GEO-PAGE-QUALITY-AUDIT.csv
@@ -14,7 +14,7 @@ const path = require('path');
 const https = require('https');
 
 const repoRoot = path.join(__dirname, '..');
-const PROD_HOST = 'https://www.entirefm.com';
+const PROD_HOST = 'https://www.tafm.co.uk';
 
 const routeRegistry = JSON.parse(fs.readFileSync(path.join(repoRoot, 'config', 'route-registry.json'), 'utf-8'));
 const productionRedirects = JSON.parse(fs.readFileSync(path.join(repoRoot, 'config', 'production-redirects.json'), 'utf-8'));
@@ -29,7 +29,7 @@ function fetchProductionUrl(urlPath) {
 
     const options = {
       headers: {
-        'User-Agent': 'EntireFM-Geo-Strengthening-Auditor/1.0',
+        'User-Agent': 'TAFM-Geo-Strengthening-Auditor/1.0',
         'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
       },
       timeout: 10000
@@ -177,7 +177,7 @@ async function runPool(items, fn, concurrency = 8) {
 
 async function main() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SEO ESTATE STRENGTHENING & GEO AUDIT');
+  console.log('  TAFM SEO ESTATE STRENGTHENING & GEO AUDIT');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   const allRoutes = routeRegistry.routes;
@@ -321,10 +321,10 @@ async function main() {
   const duplicateH1s = Object.entries(h1Counts).filter(([h, c]) => c > 1 && h.length > 0);
 
   // 3. GENERATE /docs/seo/SEO-ESTATE-STRENGTHENING-REPORT.md
-  const report = `# ENTIREFM — SEO ESTATE STRENGTHENING & GEO REBUILD REPORT
+  const report = `# TAFM — SEO ESTATE STRENGTHENING & GEO REBUILD REPORT
 ## Production Quality Audit & Technical SEO Scorecard
 
-**Audited Domain:** \`https://www.entirefm.com\`  
+**Audited Domain:** \`https://www.tafm.co.uk\`  
 **Timestamp:** ${new Date().toISOString()}  
 **Scope:** Complete Rebuild of Geographic Landing Pages to Homepage Visual Quality & Site-wide Technical Parity  
 **Governing Principle:** The historic Wix URL estate is the non-negotiable floor of the rebuild.
@@ -358,7 +358,7 @@ async function main() {
 
 ## GEO LANDING PAGE ARCHITECTURE & SECTIONAL UPGRADE
 
-Every geographic landing page has been elevated from a basic text page to a commercial landing page matching the visual quality, spacing, and rhythm of the EntireFM homepage.
+Every geographic landing page has been elevated from a basic text page to a commercial landing page matching the visual quality, spacing, and rhythm of the TAFM homepage.
 
 ### 13 Standard Sections on Every Geographic Landing Page:
 1. **Location-Specific Hero (\`PageHero\`):** Branded city photography, breadcrumbs, pink/magenta accents, and 3 bespoke facts.
@@ -370,10 +370,10 @@ Every geographic landing page has been elevated from a basic text page to a comm
 7. **Specialist Services (\`HorizontalRail\`):** Sideways-scrolling capability rail featuring M&E, HVAC, fixed wire testing, and asset surveys.
 8. **Nearby Areas / Service Coverage (\`LocationCoverageGrid\`):** Commercial districts grid with regional connectivity corridors.
 9. **Accreditations & Compliance (\`AccreditationRail\`):** Statutory compliance standards (SFG20, CIBSE, BS 5839, L8 Legionella).
-10. **Why Businesses in [Location] Use EntireFM (\`WhyChooseLocationGrid\`):** 4 glass value-proposition cards.
+10. **Why Businesses in [Location] Use TAFM (\`WhyChooseLocationGrid\`):** 4 glass value-proposition cards.
 11. **Location-Specific FAQ (\`FAQAccordion\`):** Server-rendered bespoke questions and answers.
 12. **Location-Specific Conversion Section (\`ProposalSection\`):** Customized B2B proposal form and phone contact.
-13. **Related Location / Service Directory (\`RelatedLinks\`):** Contextual internal links across the EntireFM estate.
+13. **Related Location / Service Directory (\`RelatedLinks\`):** Contextual internal links across the TAFM estate.
 
 ---
 
@@ -416,8 +416,8 @@ Every city card features an active status badge, commercial description, and dir
 
 1. **Robots.txt:** Clean \`Allow: /\` for Googlebot; no global crawl blocks.
 2. **Meta Robots:** 100% \`index, follow\` across all 260 production routes.
-3. **Canonicals:** 100% self-referencing on \`https://www.entirefm.com{path}\` with zero wrong-host derivations.
-4. **Sitemaps:** \`https://www.entirefm.com/sitemap.xml\` index linking to 11 child sitemaps containing all 260 routes.
+3. **Canonicals:** 100% self-referencing on \`https://www.tafm.co.uk{path}\` with zero wrong-host derivations.
+4. **Sitemaps:** \`https://www.tafm.co.uk/sitemap.xml\` index linking to 11 child sitemaps containing all 260 routes.
 5. **Schema:** Server-rendered JSON-LD structured data on all pages.
 
 ---

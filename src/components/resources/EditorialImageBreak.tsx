@@ -23,14 +23,14 @@ export function EditorialImageBreak({
   eyebrow = 'Operational Context',
   title,
   description,
-  technicalCaption = 'Primary commercial plant condition inspection — Real-world EntireFM engineering delivery.',
+  technicalCaption = 'Primary commercial plant condition inspection — Real-world TAFM engineering delivery.',
   assetId,
   telemetryTags = [],
   bulletPoints = [],
 }: EditorialImageBreakProps) {
   if (layout === 'full-bleed') {
     return (
-      <section className="relative my-16 py-24 overflow-hidden bg-[#060A14] border-y border-brand-edge-dark text-white font-sans">
+      <section className="relative my-16 py-24 overflow-hidden bg-[#050A16] border-y border-brand-edge-dark text-white font-sans">
         <div className="absolute inset-0">
           <Image
             src={imageSrc}
@@ -39,7 +39,7 @@ export function EditorialImageBreak({
             sizes="100vw"
             className="object-cover opacity-30 filter brightness-75"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#060A14] via-[#060A14]/85 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#050A16] via-[#050A16]/85 to-transparent" />
         </div>
 
         <div className="container-custom relative z-10">

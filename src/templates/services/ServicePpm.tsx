@@ -54,8 +54,8 @@ export function ServicePpm({ route, content }: TemplateProps) {
       name: 'SFG20-Aligned Maintenance Schedules',
       description: 'Task schedules based strictly on industry-recognised engineering standards for mechanical, electrical, and fabric assets, tailored to building operating hours.',
       tag: 'SFG20 Regimes',
-      imageSrc: '/images/editorial/entirefm-distribution-board-testing-2000w.webp',
-      imageAlt: 'EntireFM engineer conducting scheduled PPM testing',
+      imageSrc: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
+      imageAlt: 'TAFM engineer conducting scheduled PPM testing',
       keyPoints: [
         'Over 1,200 standard maintenance task specifications',
         'Balanced 52-week preventative engineering calendar',
@@ -67,10 +67,10 @@ export function ServicePpm({ route, content }: TemplateProps) {
     },
     {
       name: 'Digital Asset Tagging & CAFM Tracking',
-      description: 'Every equipment asset is physically barcode/QR tagged and tracked in EntireCAFM with full service history, technician notes, and serial numbers.',
+      description: 'Every equipment asset is physically barcode/QR tagged and tracked in TAFM CAFM with full service history, technician notes, and serial numbers.',
       tag: 'Asset Register',
-      imageSrc: '/images/editorial/entirefm-engineers-office-testing-2000w.webp',
-      imageAlt: 'EntireFM engineer recording digital asset tags',
+      imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+      imageAlt: 'TAFM engineer recording digital asset tags',
       keyPoints: [
         'Complete asset condition and age register creation',
         'Physical on-site QR scanning to verify technician attendance',
@@ -82,8 +82,8 @@ export function ServicePpm({ route, content }: TemplateProps) {
       name: 'Statutory Health & Safety Certification',
       description: 'Mandatory periodic execution and cloud archival of electrical EICRs, gas safety certificates, fire alarm tests, and water hygiene records.',
       tag: 'Compliance',
-      imageSrc: '/images/editorial/entirefm-distribution-board-testing-2000w.webp',
-      imageAlt: 'EntireFM engineer issuing statutory electrical certification',
+      imageSrc: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
+      imageAlt: 'TAFM engineer issuing statutory electrical certification',
       keyPoints: [
         'Guaranteed adherence to UK statutory inspection intervals',
         'Immediate defect identification and remediation pathways',
@@ -96,7 +96,7 @@ export function ServicePpm({ route, content }: TemplateProps) {
       description: 'Forward-looking condition reports highlighting upcoming end-of-life plant replacement needs, preventing unbudgeted capital shocks for landlords.',
       tag: 'CapEx Planning',
       imageSrc: '/images/locations/manchester/facilities-management-manchester-rooftop-plant-engineers-1600w.webp',
-      imageAlt: 'EntireFM technical engineers assessing asset condition for capital planning',
+      imageAlt: 'TAFM technical engineers assessing asset condition for capital planning',
       keyPoints: [
         '3-to-5 year forward capital expenditure modeling',
         'Total cost of ownership (TCO) asset health analysis',
@@ -108,7 +108,7 @@ export function ServicePpm({ route, content }: TemplateProps) {
       description: 'Scheduled inspections of roof membranes, gutters, automated doors, external sealants, and fire doors to protect structural integrity.',
       tag: 'Fabric Care',
       imageSrc: '/images/locations/derby/facilities-management-derby-rooftop-survey-1600w.webp',
-      imageAlt: 'EntireFM technicians surveying commercial building fabric and roof assets',
+      imageAlt: 'TAFM technicians surveying commercial building fabric and roof assets',
       keyPoints: [
         'Bi-annual gutter clearance and downpipe flushing',
         'Fire door gap, intumescent seal, and closer audits',
@@ -119,8 +119,8 @@ export function ServicePpm({ route, content }: TemplateProps) {
       name: 'Environmental & Energy Optimization',
       description: 'Quarterly sensor calibration, BMS setback profile audits, and combustion efficiency tuning to minimize tenant utility costs.',
       tag: 'Energy Tuning',
-      imageSrc: '/images/editorial/entirefm-client-review-2000w.webp',
-      imageAlt: 'EntireFM manager reviewing building energy metrics with client',
+      imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+      imageAlt: 'TAFM manager reviewing building energy metrics with client',
       keyPoints: [
         'BMS temperature sensor calibration & timeclock verification',
         'VFD and motor inverter efficiency profiling',
@@ -131,13 +131,13 @@ export function ServicePpm({ route, content }: TemplateProps) {
       name: 'Drone Aerial PPM & Thermal Surveys',
       description: 'Scheduled quarterly drainage sweeps, biannual roof membrane surveys, and annual thermographic scans embedded into SFG20 maintenance regimes.',
       tag: 'Drone PPM',
-      imageSrc: '/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp',
-      imageAlt: 'EntireFM aerial drone inspection for planned preventative maintenance',
+      imageSrc: '/images/tafm/tafm-building-safety-facade.jpg',
+      imageAlt: 'TAFM aerial drone inspection for planned preventative maintenance',
       keyPoints: [
         'Quarterly gutter, valley & drain condition tracking',
         'Biannual high-resolution roof waterproofing reviews',
         'Annual radiometric FLIR heat loss & solar array scans',
-        'Full longitudinal defect history logged in EntireCAFM',
+        'Full longitudinal defect history logged in TAFM CAFM',
       ],
       href: '/services/drone-services',
     },
@@ -186,7 +186,7 @@ export function ServicePpm({ route, content }: TemplateProps) {
     title: r.replace(/^\//, '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
     path: r,
     category: 'Related Maintenance Scope',
-    description: `Explore EntireFM capabilities for ${r.replace(/^\//, '').replace(/-/g, ' ')}.`,
+    description: `Explore TAFM capabilities for ${r.replace(/^\//, '').replace(/-/g, ' ')}.`,
   }));
 
   const faqs = (content.faqs && content.faqs.length > 0)
@@ -201,7 +201,7 @@ export function ServicePpm({ route, content }: TemplateProps) {
           answer: 'We align task frequencies strictly to SFG20 industry engineering guidelines, manufacturer recommendations, statutory UK legislation, and site-specific equipment operational intensity.',
         },
         {
-          question: 'How does EntireFM provide evidence that PPM visits were completed?',
+          question: 'How does TAFM provide evidence that PPM visits were completed?',
           answer: 'Our mobile engineers scan digital QR barcodes placed physically on each plant item upon arrival, recording digital timestamps, check results, photographic evidence, and signed job sheets directly to your CAFM dashboard.',
         },
       ];
@@ -217,8 +217,8 @@ export function ServicePpm({ route, content }: TemplateProps) {
           title="Planned Preventative Maintenance"
           highlightedTitle="(PPM) Contracts"
           intro="Structured Planned Preventative Maintenance (PPM) engineered to preserve building fabric, extend mechanical plant lifespan, and guarantee statutory compliance across your commercial estate."
-          imageSrc="/images/editorial/entirefm-client-review-2000w.webp"
-          imageAlt="EntireFM contract manager reviewing planned preventative maintenance schedule"
+          imageSrc="/images/tafm/tafm-ppm-asset-survey.jpg"
+          imageAlt="TAFM contract manager reviewing planned preventative maintenance schedule"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Review Your PPM Programme', href: '#enquiry' }}
           serviceFacts={[
@@ -237,8 +237,8 @@ export function ServicePpm({ route, content }: TemplateProps) {
           heading="Eliminate Costly Failures with Structured Maintenance"
           subheading="Transitioning estates from unpredictable emergency breakdowns to planned, budgeted maintenance."
           paragraphs={[
-            'Unplanned plant breakdowns disrupt business operations, alienate tenants, and cost significantly more than structured maintenance. EntireFM builds bespoke PPM schedules tailored to your building usage, equipment age, and statutory obligations.',
-            'Every asset on your estate is tagged with a digital QR code, mapped to SFG20 engineering maintenance tasks, and tracked in real-time through the EntireCAFM portal to guarantee full statutory and operational governance.',
+            'Unplanned plant breakdowns disrupt business operations, alienate tenants, and cost significantly more than structured maintenance. TAFM builds bespoke PPM schedules tailored to your building usage, equipment age, and statutory obligations.',
+            'Every asset on your estate is tagged with a digital QR code, mapped to SFG20 engineering maintenance tasks, and tracked in real-time through the TAFM CAFM portal to guarantee full statutory and operational governance.',
           ]}
           bullets={[
             'Bespoke 52-week maintenance calendars preventing equipment breakdowns',
@@ -246,8 +246,8 @@ export function ServicePpm({ route, content }: TemplateProps) {
             'Physical QR barcode asset verification guaranteeing engineer attendance',
             'Lifecycle degradation tracking and forward capital replacement advice',
           ]}
-          imageSrc="/images/editorial/entirefm-switchroom-survey-2000w.webp"
-          imageAlt="EntireFM engineers surveying commercial plant equipment"
+          imageSrc="/images/tafm/tafm-electrical-engineer-switchboard.jpg"
+          imageAlt="TAFM engineers surveying commercial plant equipment"
           imageCaption="Asset Audit & Preventative Schedule Orchestration"
           sideBadge={{ figure: 'SFG20 Aligned', label: 'Maintenance Standard' }}
         />

@@ -16,9 +16,9 @@ import { ArrowRight, ShieldCheck, CheckCircle2, TrendingUp, Award, Layers, Cpu }
 import { generateRouteMetadata } from '@/lib/metadata/generate-metadata';
 
 export const metadata: Metadata = generateRouteMetadata('/suppliers', {
-  title: 'Supplier & Partner Network | Facilities Management Supply Chain | EntireFM',
+  title: 'Supplier & Partner Network | Facilities Management Supply Chain | TAFM',
   description:
-    'EntireFM operates a controlled, auditable, and performance-managed supply chain across the UK. Partner with EntireFM for recurring maintenance, specialist engineering, and commercial growth.',
+    'TAFM operates a controlled, auditable, and performance-managed supply chain across the UK. Partner with TAFM for recurring maintenance, specialist engineering, and commercial growth.',
 });
 
 export default function SupplierHubPage() {
@@ -37,16 +37,16 @@ export default function SupplierHubPage() {
           eyebrow="SUPPLY CHAIN &amp; PARTNER NETWORK // UK ESTATE DELIVERY"
           title="Built on strong partnerships."
           subtitle="Controlled by stronger standards."
-          intro="EntireFM works with carefully selected national contractors, regional specialist SMEs, manufacturers, OEMs, and technology providers to deliver governed facilities services across UK client estates."
-          imageSrc="/images/editorial/entirefm-switchroom-survey-2000w.webp"
-          imageAlt="EntireFM compliance and engineering directors conducting plant room supplier audit"
+          intro="TAFM works with carefully selected national contractors, regional specialist SMEs, manufacturers, OEMs, and technology providers to deliver governed facilities services across UK client estates."
+          imageSrc="/images/tafm/tafm-electrical-engineer-switchboard.jpg"
+          imageAlt="TAFM compliance and engineering directors conducting plant room supplier audit"
           breadcrumbs={breadcrumbs}
-          primaryCta={{ label: 'Become an EntireFM Supplier', href: '/suppliers/apply' }}
+          primaryCta={{ label: 'Become a TAFM Supplier', href: '/suppliers/apply' }}
           secondaryCta={{ label: 'How We Vet Our Supply Chain', href: '/suppliers/vetting' }}
           facts={[
             { figure: '100% Proportional', label: 'Risk-Based Vetting', detail: 'Determined by trade & site sensitivity' },
             { figure: '8 Disciplines', label: 'Capability Landscape', detail: 'Hard FM, Fabric, Access, Fire, Tech' },
-            { figure: 'EntireCAFM', label: 'Digital Job Management', detail: 'Automated dispatch & evidence sign-off' },
+            { figure: 'TAFM CAFM', label: 'Digital Job Management', detail: 'Automated dispatch & evidence sign-off' },
           ]}
         />
 
@@ -83,7 +83,7 @@ export default function SupplierHubPage() {
               JOIN THE NETWORK
             </span>
             <h2 className="text-3xl sm:text-4xl font-extralight tracking-tight text-white">
-              Ready to partner with EntireFM?
+              Ready to partner with TAFM?
             </h2>
             <p className="text-sm sm:text-base text-brand-mist/80 font-light max-w-2xl mx-auto leading-relaxed">
               Whether you are an established regional specialist SME, an OEM manufacturer, or an innovative building technology company, we welcome credible commercial partnerships.

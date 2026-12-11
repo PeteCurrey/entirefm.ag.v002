@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — OPPORTUNITY & CONTRACT STORE
+ * TAFM LIVE INTELLIGENCE PLATFORM — OPPORTUNITY & CONTRACT STORE
  * ==================================================================
  * Dedicated query and storage layer for public sector and commercial FM
  * tenders, framework notices, and "Who Won What" contract awards.
@@ -174,7 +174,7 @@ export class OpportunityStore {
 
     const awards = (rows || []).map(mapDbRowToOpportunity);
 
-    // Cross-reference winning contractors against approved EntireFM organisations with public performance opted in
+    // Cross-reference winning contractors against approved TAFM organisations with public performance opted in
     for (const award of awards) {
       const winnerName = award.awardDetails?.supplierName?.trim();
       if (winnerName) {
@@ -187,7 +187,7 @@ export class OpportunityStore {
             const org = orgs[0];
             // Pull real scorecard data
             const { data: scorecards } = await dbQuery<any[]>(
-              `supplier_scorecards?organisation_id=eq.${org.id}&limit=1`
+              `supplier_scorecards?organisation_id=eq.${encodeURIComponent(org.id)}&limit=1`
             );
             const sc = scorecards?.[0];
 

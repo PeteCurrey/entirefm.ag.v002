@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { intelligenceStore } from '@/server/blog/intelligence-store';
 
-export const metadata: Metadata = { title: 'Competitor Topic Gaps | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Competitor Topic Gaps | TAFM Admin' };
 
 export default function ContentGapsPage() {
   const gaps = intelligenceStore.competitorGaps;
@@ -36,7 +36,7 @@ export default function ContentGapsPage() {
                   </span>
                   <span className="text-xs text-zinc-600">·</span>
                   <span className="text-xs text-zinc-500">
-                    EntireFM Coverage: <strong className="text-blue-400">{gap.entireFmCoverage}</strong>
+                    TAFM Coverage: <strong className="text-blue-400">{gap.entireFmCoverage}</strong>
                   </span>
                 </div>
               </div>

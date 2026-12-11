@@ -27,8 +27,8 @@ const FAQS: FaqItem[] = [
   {
     id: 'f-1',
     category: 'general',
-    question: 'How does EntireFM select and allocate work to suppliers?',
-    answer: 'EntireFM operates a governed, criteria-matched supply chain. Once approved for specific trade disciplines and geographical regions, work orders are automatically matched to your business based on asset sensitivity, geographical proximity, historical SLA performance, and availability. We do not run reverse auctions or race-to-the-bottom bidding.',
+    question: 'How does TAFM select and allocate work to suppliers?',
+    answer: 'TAFM operates a governed, criteria-matched supply chain. Once approved for specific trade disciplines and geographical regions, work orders are automatically matched to your business based on asset sensitivity, geographical proximity, historical SLA performance, and availability. We do not run reverse auctions or race-to-the-bottom bidding.',
   },
   {
     id: 'f-2',
@@ -46,19 +46,19 @@ const FAQS: FaqItem[] = [
     id: 'f-4',
     category: 'cafm',
     question: 'Do our engineers need to install any software or pay CAFM subscription fees?',
-    answer: 'No. EntireFM provides free mobile access to EntireCAFM for all attending engineers. Engineers receive work order instructions, site access codes, asset history, and upload before/after photos and client signatures directly via browser on their smartphones. There are zero software licence fees or per-job deduction charges.',
+    answer: 'No. TAFM provides free mobile access to TAFM CAFM for all attending engineers. Engineers receive work order instructions, site access codes, asset history, and upload before/after photos and client signatures directly via browser on their smartphones. There are zero software licence fees or per-job deduction charges.',
   },
   {
     id: 'f-5',
     category: 'invoicing',
-    question: 'What are EntireFM’s payment terms and how are invoices processed?',
-    answer: 'Invoices are matched electronically against authorized Purchase Order (PO) numbers in EntireCAFM. As soon as the engineer submits photographic proof of completion and the signed worksheet, the milestone is validated for payment. We offer prompt payment terms directly via BACS with no hidden administrative deductions or dispute delays.',
+    question: 'What are TAFM’s payment terms and how are invoices processed?',
+    answer: 'Invoices are matched electronically against authorized Purchase Order (PO) numbers in TAFM CAFM. As soon as the engineer submits photographic proof of completion and the signed worksheet, the milestone is validated for payment. We offer prompt payment terms directly via BACS with no hidden administrative deductions or dispute delays.',
   },
   {
     id: 'f-6',
     category: 'invoicing',
     question: 'What happens if on-site remedial works exceed the pre-authorised spend limit?',
-    answer: 'If your engineer arrives on site and discovers that additional parts or labour are required exceeding the initial spend limit, they submit a variation quote directly through EntireCAFM before proceeding. Our 24/7 technical desk can authorize variations in real time while your engineer is still on site.',
+    answer: 'If your engineer arrives on site and discovers that additional parts or labour are required exceeding the initial spend limit, they submit a variation quote directly through TAFM CAFM before proceeding. Our 24/7 technical desk can authorize variations in real time while your engineer is still on site.',
   },
   {
     id: 'f-7',
@@ -70,19 +70,19 @@ const FAQS: FaqItem[] = [
     id: 'f-8',
     category: 'vetting',
     question: 'What happens when our insurance or Gas Safe registration is due to expire?',
-    answer: 'EntireFM’s Dynamic Compliance Radar automatically sends proactive alerts at 60 and 30 days prior to certificate expiry. You can upload the renewed broker schedule directly through the Supplier Portal vault. If a document expires without renewal, dispatch for that specific trade is temporarily paused until verified, protecting both your business and client compliance.',
+    answer: 'TAFM’s Dynamic Compliance Radar automatically sends proactive alerts at 60 and 30 days prior to certificate expiry. You can upload the renewed broker schedule directly through the Supplier Portal vault. If a document expires without renewal, dispatch for that specific trade is temporarily paused until verified, protecting both your business and client compliance.',
   },
   {
     id: 'f-9',
     category: 'general',
-    question: 'Can regional SME contractors partner with EntireFM without nationwide coverage?',
+    question: 'Can regional SME contractors partner with TAFM without nationwide coverage?',
     answer: 'Yes, absolutely. We actively champion regional craft specialists and independent engineering SMEs. You specify your operating radius (e.g. 25–40 miles from your workshop/depot), and we will only route work orders located within your confirmed territory.',
   },
   {
     id: 'f-10',
     category: 'membership',
     question: 'Are there any hidden fees or commission charges deducted from our invoices?',
-    answer: 'None whatsoever. You receive 100% of your agreed labour rate and quoted materials as authorised on the purchase order. EntireFM maintains complete commercial transparency with zero invoice discounting or hidden rebate deductions.',
+    answer: 'None whatsoever. You receive 100% of your agreed labour rate and quoted materials as authorised on the purchase order. TAFM maintains complete commercial transparency with zero invoice discounting or hidden rebate deductions.',
   },
 ];
 
@@ -117,7 +117,7 @@ export function InteractiveFaqHub() {
             Frequently Asked Supplier Questions
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-            Everything you need to know about partnering with EntireFM: vetting criteria, CAFM dispatch workflows, insurance minimums, and transparent payment terms.
+            Everything you need to know about partnering with TAFM: vetting criteria, CAFM dispatch workflows, insurance minimums, and transparent payment terms.
           </p>
         </div>
 
@@ -139,7 +139,7 @@ export function InteractiveFaqHub() {
               { id: 'all', label: 'All Questions' },
               { id: 'general', label: 'General & Allocation' },
               { id: 'vetting', label: 'Vetting & Insurances' },
-              { id: 'cafm', label: 'EntireCAFM & Work Orders' },
+              { id: 'cafm', label: 'TAFM CAFM & Work Orders' },
               { id: 'invoicing', label: 'Invoicing & Payments' },
               { id: 'membership', label: 'Tiers & Growth' },
             ].map((cat) => (
@@ -213,7 +213,7 @@ export function InteractiveFaqHub() {
 
           <div className="flex items-center gap-3">
             <a
-              href="mailto:supplier-support@entirefm.com"
+              href="mailto:supplier-support@tafm.co.uk"
               className="btn-ghost-dark text-xs py-2.5 px-4"
             >
               Email Supplier Desk

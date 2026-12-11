@@ -22,12 +22,12 @@ const PRIORITY_CLASSES: Record<string, string> = {
   P2_HIGH: 'bg-amber-50 text-amber-700 border-amber-200',
   P3_MEDIUM: 'bg-blue-50 text-blue-700 border-blue-200',
   P4_LOW: 'bg-slate-50 text-slate-600 border-slate-200',
-  P5_ROUTINE: 'bg-[#FAFAF8] text-[#686866] border-[#E4E4E1]',
+  P5_ROUTINE: 'bg-[#FBFBFA] text-[#686866] border-[#E4E7ED]',
 };
 
 const STATUS_CLASSES: Record<string, string> = {
   OPEN: 'bg-blue-50 text-blue-700 border-blue-200',
-  ISSUED: 'bg-purple-50 text-purple-700 border-purple-200',
+  ISSUED: 'bg-brand-tint-50 text-brand-electric-ink border-brand-tint-200',
   IN_PROGRESS: 'bg-amber-50 text-amber-700 border-amber-200',
   COMPLETED: 'bg-emerald-50 text-emerald-700 border-emerald-200',
   CLOSED: 'bg-slate-100 text-slate-600 border-slate-200',
@@ -204,23 +204,23 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
       />
 
       {/* Filters */}
-      <div className="flex flex-col sm:flex-row sm:items-center gap-3 bg-[#FFFFFF] p-3 rounded-[10px] border border-[#E4E4E1]">
+      <div className="flex flex-col sm:flex-row sm:items-center gap-3 bg-[#FFFFFF] p-3 rounded-[10px] border border-[#E4E7ED]">
         <input
           type="text"
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           placeholder="Search by reference, title, site..."
-          className="flex-1 rounded-[6px] border border-[#E4E4E1] bg-[#FAFAF8] px-3 py-1.5 text-[12.5px] text-[#101010] placeholder-[#9B9B97] focus:border-[#EA580C] focus:bg-white focus:outline-none"
+          className="flex-1 rounded-[6px] border border-[#E4E7ED] bg-[#FBFBFA] px-3 py-1.5 text-[12.5px] text-[#101010] placeholder-[#8B96A7] focus:border-[#FF7A00] focus:bg-white focus:outline-none"
         />
-        <div className="flex items-center gap-1 bg-[#FAFAF8] p-1 rounded-[6px] border border-[#E4E4E1] text-[11.5px]">
-          <span className="text-[#9B9B97] px-1 text-[11px] uppercase font-medium">Status:</span>
+        <div className="flex items-center gap-1 bg-[#FBFBFA] p-1 rounded-[6px] border border-[#E4E7ED] text-[11.5px]">
+          <span className="text-[#8B96A7] px-1 text-[11px] uppercase font-medium">Status:</span>
           {['ALL', 'OPEN', 'ISSUED', 'IN_PROGRESS', 'COMPLETED', 'CLOSED', 'CANCELLED'].map((s) => (
             <button
               key={s}
               onClick={() => setStatusFilter(s)}
               className={`px-2 py-0.5 rounded-[4px] font-medium transition-all ${
                 statusFilter === s
-                  ? 'bg-[#FFFFFF] text-[#101010] shadow-xs border border-[#E4E4E1]'
+                  ? 'bg-[#FFFFFF] text-[#101010] shadow-xs border border-[#E4E7ED]'
                   : 'text-[#686866] hover:text-[#101010]'
               }`}
             >
@@ -239,10 +239,10 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
           onActionClick={() => setIsModalOpen(true)}
         />
       ) : (
-        <div className="overflow-x-auto rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] shadow-xs">
+        <div className="overflow-x-auto rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-xs">
           <table className="w-full min-w-[64rem] border-collapse text-left text-[12.5px]">
             <thead>
-              <tr className="border-b border-[#E4E4E1] bg-[#FAFAF8] text-[11px] font-normal uppercase tracking-wider text-[#686866]">
+              <tr className="border-b border-[#E4E7ED] bg-[#FBFBFA] text-[11px] font-normal uppercase tracking-wider text-[#686866]">
                 <th className="px-4 py-3">Reference</th>
                 <th className="px-4 py-3">Title / Site</th>
                 <th className="px-4 py-3">Type / Priority</th>
@@ -251,9 +251,9 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
                 <th className="px-4 py-3 text-right">Actions</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E4E4E1]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {filtered.map((wo) => (
-                <tr key={wo.id} className="group hover:bg-[#FAFAF8] transition-colors">
+                <tr key={wo.id} className="group hover:bg-[#FBFBFA] transition-colors">
                   <td className="px-4 py-3.5 text-[11px] font-medium text-[#101010]">
                     {wo.work_order_number}
                   </td>
@@ -267,7 +267,7 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
                     <div className="font-normal text-[10.5px] text-[#686866] uppercase">{wo.work_type?.replace(/_/g, ' ')}</div>
                     <span
                       className={`mt-0.5 inline-block rounded border px-1.5 py-0.2 text-[9.5px] font-medium ${
-                        PRIORITY_CLASSES[wo.priority] ?? 'bg-[#FAFAF8] text-[#686866] border-[#E4E4E1]'
+                        PRIORITY_CLASSES[wo.priority] ?? 'bg-[#FBFBFA] text-[#686866] border-[#E4E7ED]'
                       }`}
                     >
                       {wo.priority}
@@ -290,7 +290,7 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
                         disabled={updatingStatusId === wo.id}
                         onChange={(e) => handleStatusChange(wo.id, e.target.value)}
                         className={`appearance-none rounded border px-2 py-0.5 pr-5 text-[10px] font-medium cursor-pointer focus:outline-none transition-colors ${
-                          STATUS_CLASSES[wo.status] ?? 'bg-[#FAFAF8] text-[#686866] border-[#E4E4E1]'
+                          STATUS_CLASSES[wo.status] ?? 'bg-[#FBFBFA] text-[#686866] border-[#E4E7ED]'
                         }`}
                         title="Click to change status"
                       >
@@ -314,7 +314,7 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
                     <div className="flex items-center justify-end gap-2.5">
                       <Link
                         href={`/admin/operations/work-orders/${wo.id}`}
-                        className="text-[11.5px] font-medium text-[#EA580C] hover:underline"
+                        className="text-[11.5px] font-medium text-[#FF7A00] hover:underline"
                       >
                         View Order →
                       </Link>
@@ -324,7 +324,7 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
                           setDeleteError(null);
                           setWoToDelete(wo);
                         }}
-                        className="text-[#9B9B97] hover:text-rose-600 transition-colors p-1 rounded hover:bg-rose-50"
+                        className="text-[#8B96A7] hover:text-rose-600 transition-colors p-1 rounded hover:bg-rose-50"
                         title="Delete work order"
                       >
                         <Trash2 className="h-3.5 w-3.5" />
@@ -341,13 +341,13 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
       {/* Create Modal */}
       {isModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/40 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-[#FFFFFF] rounded-[12px] border border-[#E4E4E1] max-w-lg w-full p-6 space-y-4 shadow-2xl animate-in zoom-in-95 duration-150">
-            <div className="flex items-center justify-between pb-3 border-b border-[#E4E4E1]">
+          <div className="bg-[#FFFFFF] rounded-[12px] border border-[#E4E7ED] max-w-lg w-full p-6 space-y-4 shadow-2xl animate-in zoom-in-95 duration-150">
+            <div className="flex items-center justify-between pb-3 border-b border-[#E4E7ED]">
               <div>
                 <h3 className="text-base font-light text-[#101010]">Raise Work Order</h3>
                 <p className="text-xs text-[#686866]">Log a new reactive or scheduled job against a site.</p>
               </div>
-              <button onClick={() => setIsModalOpen(false)} className="text-[#9B9B97] hover:text-[#101010]">
+              <button onClick={() => setIsModalOpen(false)} className="text-[#8B96A7] hover:text-[#101010]">
                 <X className="h-4 w-4" />
               </button>
             </div>
@@ -365,7 +365,7 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
                   required
                   value={form.site_id}
                   onChange={(e) => set('site_id', e.target.value)}
-                  className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                 >
                   <option value="">— Select site —</option>
                   {sites.map((s) => (
@@ -389,7 +389,7 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
                   value={form.title}
                   onChange={(e) => set('title', e.target.value)}
                   placeholder="e.g. Boiler pressure fault — 3rd floor plant room"
-                  className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                 />
               </div>
 
@@ -401,7 +401,7 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
                   value={form.description}
                   onChange={(e) => set('description', e.target.value)}
                   placeholder="Describe the fault, scope, or required works in detail..."
-                  className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none resize-none"
+                  className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none resize-none"
                 />
               </div>
 
@@ -411,7 +411,7 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
                   <select
                     value={form.work_type}
                     onChange={(e) => set('work_type', e.target.value)}
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   >
                     <option value="REACTIVE_REPAIR">Reactive Repair</option>
                     <option value="PLANNED_PREVENTIVE">Planned Preventive</option>
@@ -427,7 +427,7 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
                   <select
                     value={form.priority}
                     onChange={(e) => set('priority', e.target.value)}
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   >
                     <option value="P1_CRITICAL">P1 Critical (4 hrs)</option>
                     <option value="P2_HIGH">P2 High (8 hrs)</option>
@@ -438,7 +438,7 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
                 </div>
               </div>
 
-              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4E4E1]">
+              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4E7ED]">
                 <Button variant="secondary" size="sm" onClick={() => setIsModalOpen(false)}>
                   Cancel
                 </Button>
@@ -454,7 +454,7 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
       {/* Delete Confirmation Modal */}
       {woToDelete && (
         <div className="fixed inset-0 z-50 bg-black/40 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-[#FFFFFF] rounded-[12px] border border-[#E4E4E1] max-w-md w-full p-6 space-y-4 shadow-2xl animate-in zoom-in-95 duration-150">
+          <div className="bg-[#FFFFFF] rounded-[12px] border border-[#E4E7ED] max-w-md w-full p-6 space-y-4 shadow-2xl animate-in zoom-in-95 duration-150">
             <div className="flex items-center gap-3 text-rose-600">
               <div className="p-2 rounded-full bg-rose-50 border border-rose-200">
                 <AlertTriangle className="h-5 w-5" />
@@ -477,7 +477,7 @@ export function WorkOrdersPageClient({ initialWorkOrders, sites }: Props) {
               </div>
             )}
 
-            <div className="flex justify-end gap-2 pt-2 border-t border-[#E4E4E1]">
+            <div className="flex justify-end gap-2 pt-2 border-t border-[#E4E7ED]">
               <Button
                 variant="secondary"
                 size="sm"

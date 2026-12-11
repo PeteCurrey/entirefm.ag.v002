@@ -30,30 +30,30 @@ export default function PPMAutopilotClient() {
             label: 'Active Autopilot Plans',
             value: '0',
             icon: Zap,
-            color: 'text-[#9B9B97]',
+            color: 'text-[#8B96A7]',
           },
           {
             label: 'Scheduled This Week',
             value: '0',
             icon: Calendar,
-            color: 'text-[#9B9B97]',
+            color: 'text-[#8B96A7]',
           },
           {
             label: 'Statutory Coverage',
             value: '—',
             icon: ShieldCheck,
-            color: 'text-[#9B9B97]',
+            color: 'text-[#8B96A7]',
           },
           {
             label: 'Autonomous Dispatch Rate',
             value: '—',
             icon: CheckCircle2,
-            color: 'text-[#9B9B97]',
+            color: 'text-[#8B96A7]',
           },
         ].map((m) => (
           <div
             key={m.label}
-            className="rounded-[12px] border border-[#E4E4E1] bg-[#FFFFFF] p-4 shadow-[0_1px_3px_rgba(0,0,0,0.02)]"
+            className="rounded-[12px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 shadow-[0_1px_3px_rgba(0,0,0,0.02)]"
           >
             <div className="flex items-center justify-between mb-2">
               <span className="text-[11px] font-normal uppercase tracking-wider text-[#686866]">
@@ -96,13 +96,13 @@ export default function PPMAutopilotClient() {
           <Link
             key={link.href}
             href={link.href}
-            className="group rounded-[10px] border border-[#E4E4E1] bg-white p-5 hover:border-[#D1D1CD] hover:shadow-[0_3px_8px_rgba(0,0,0,0.06)] transition-all"
+            className="group rounded-[10px] border border-[#E4E7ED] bg-white p-5 hover:border-[#D1D1CD] hover:shadow-[0_3px_8px_rgba(0,0,0,0.06)] transition-all"
           >
             <div className="flex items-center justify-between mb-1.5">
-              <span className="text-[13.5px] font-normal text-[#101010] group-hover:text-[#EA580C] transition-colors">
+              <span className="text-[13.5px] font-normal text-[#101010] group-hover:text-[#FF7A00] transition-colors">
                 {link.title}
               </span>
-              <ArrowRight className="h-4 w-4 text-[#9B9B97] group-hover:translate-x-0.5 group-hover:text-[#EA580C] transition-all" />
+              <ArrowRight className="h-4 w-4 text-[#8B96A7] group-hover:translate-x-0.5 group-hover:text-[#FF7A00] transition-all" />
             </div>
             <p className="text-[12px] text-[#686866] leading-relaxed">
               {link.description}

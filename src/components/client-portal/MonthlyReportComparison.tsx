@@ -24,7 +24,7 @@ export function MonthlyReportComparison() {
             The difference between reporting an estate and actually seeing it.
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-            Most FM providers operate behind a curtain of delayed month-end PDF decks and aggregated spreadsheets. EntireFM provides live, continuous operational truth.
+            Most FM providers operate behind a curtain of delayed month-end PDF decks and aggregated spreadsheets. TAFM provides live, continuous operational truth.
           </p>
         </div>
 
@@ -95,7 +95,7 @@ export function MonthlyReportComparison() {
             </div>
           </div>
 
-          {/* RIGHT: EntireFM Live Operating Model */}
+          {/* RIGHT: TAFM Live Operating Model */}
           <div className="rounded-sm border-2 border-slate-900 bg-slate-900 text-white p-6 sm:p-8 lg:p-10 flex flex-col justify-between shadow-xl relative overflow-hidden">
             <div className="space-y-5 sm:space-y-6">
               <div className="flex items-center justify-between pb-4 border-b border-slate-800">
@@ -105,7 +105,7 @@ export function MonthlyReportComparison() {
                   </div>
                   <div>
                     <h3 className="text-base sm:text-lg font-light text-white">
-                      EntireFM Live Operating Model
+                      TAFM Live Operating Model
                     </h3>
                     <span className="text-xs text-emerald-400 font-light flex items-center gap-1">
                       <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
@@ -134,7 +134,7 @@ export function MonthlyReportComparison() {
                   },
                   {
                     title: 'Proactive SLA Risk Triage',
-                    desc: 'EntireCAFM alerts our regional operations desks before an SLA attendance window is compromised.',
+                    desc: 'TAFM CAFM alerts our regional operations desks before an SLA attendance window is compromised.',
                   },
                   {
                     title: 'Canonical Proof & Milestone Invoicing',

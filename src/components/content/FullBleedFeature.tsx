@@ -149,8 +149,8 @@ export function FullBleedFeature({
         style={{
           background:
             align === 'centre'
-              ? 'radial-gradient(ellipse at center, rgba(11,18,32,.72) 0%, rgba(11,18,32,.42) 55%, rgba(11,18,32,.85) 100%)'
-              : 'linear-gradient(95deg, rgba(11,18,32,.94) 0%, rgba(11,18,32,.80) 38%, rgba(11,18,32,.18) 78%)',
+              ? 'radial-gradient(ellipse at center, rgba(11,19,43,.72) 0%, rgba(11,19,43,.42) 55%, rgba(11,19,43,.85) 100%)'
+              : 'linear-gradient(95deg, rgba(11,19,43,.94) 0%, rgba(11,19,43,.80) 38%, rgba(11,19,43,.18) 78%)',
         }}
       />
       <div aria-hidden="true" className="facet-rule pointer-events-none absolute inset-0 -z-10 opacity-40" />

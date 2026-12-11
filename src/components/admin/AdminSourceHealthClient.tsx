@@ -79,7 +79,7 @@ export function AdminSourceHealthClient() {
         );
       case 'CREDENTIAL_REQUIRED':
         return (
-          <span className="inline-flex items-center gap-1 text-[10px] font-normal text-purple-400 bg-purple-500/10 px-2 py-0.5 border border-purple-500/20">
+          <span className="inline-flex items-center gap-1 text-[10px] font-normal text-brand-electric-bright bg-brand-electric/10 px-2 py-0.5 border border-brand-electric/20">
             <Key className="w-3 h-3" />
             KEY REQUIRED
           </span>

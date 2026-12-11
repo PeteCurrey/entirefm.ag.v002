@@ -2,7 +2,7 @@
  * LOBBY OPERATIONAL SITE WEATHER SERVICE
  * =======================================
  * Fetches real-time UK weather conditions and 4-day outlook via Open-Meteo.
- * Default location: EntireFM Operational Hub (Midlands / Birmingham, Lat: 52.4862, Lng: -1.8904).
+ * Default location: TAFM Operational Hub (Midlands / Birmingham, Lat: 52.4862, Lng: -1.8904).
  * Focused on FM site-work planning: rooftop access, wind gusts, exterior inspections.
  * Free, non-commercial/commercial friendly, no API keys required, 100% real-time.
  */
@@ -64,7 +64,7 @@ export async function getLobbyWeatherData(): Promise<LobbyWeatherData | null> {
 
     const res = await fetch(url, {
       next: { revalidate: 1800 }, // 30 minutes cache
-      headers: { 'User-Agent': 'EntireFM-Lobby-Weather/1.0' },
+      headers: { 'User-Agent': 'TAFM-Lobby-Weather/1.0' },
     });
 
     if (!res.ok) {

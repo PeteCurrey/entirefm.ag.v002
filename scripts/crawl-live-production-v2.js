@@ -2,10 +2,10 @@
 /**
  * GENUINE PRODUCTION LIVE CRAWLER (V2)
  * ====================================
- * Discovers and actually HTTP-requests every reachable URL on https://www.entirefm.com:
- * 1. Discovers from https://www.entirefm.com/sitemap.xml (including child sitemaps)
- * 2. Discovers from https://www.entirefm.com/sitemap (HTML sitemap)
- * 3. Discovers from https://www.entirefm.com/robots.txt
+ * Discovers and actually HTTP-requests every reachable URL on https://www.tafm.co.uk:
+ * 1. Discovers from https://www.tafm.co.uk/sitemap.xml (including child sitemaps)
+ * 2. Discovers from https://www.tafm.co.uk/sitemap (HTML sitemap)
+ * 3. Discovers from https://www.tafm.co.uk/robots.txt
  * 4. Discovers from homepage header & footer navigation
  * 5. Discovers from hub pages: /services, /sectors, /locations, /case-studies, /resources
  * 6. Performs recursive internal link discovery (depth=2)
@@ -18,7 +18,7 @@ const path = require('path');
 const https = require('https');
 const http = require('http');
 
-const BASE_HOST = 'www.entirefm.com';
+const BASE_HOST = 'www.tafm.co.uk';
 const BASE_ORIGIN = `https://${BASE_HOST}`;
 const TIMEOUT_MS = 10000;
 const MAX_CONCURRENCY = 5;
@@ -39,7 +39,7 @@ function normalizeUrl(rawUrl, baseUrl = BASE_ORIGIN) {
     const parsed = new URL(trimmed, baseUrl);
     // Only crawl our target domain
     const host = parsed.hostname.toLowerCase();
-    if (host !== BASE_HOST && host !== 'entirefm.com') {
+    if (host !== BASE_HOST && host !== 'tafm.co.uk') {
       return null;
     }
     
@@ -84,7 +84,7 @@ function fetchHttp(targetUrl, maxRedirects = 5) {
           currentUrl,
           {
             headers: {
-              'User-Agent': 'EntireFM-Migration-Auditor/2.0 (+https://www.entirefm.com)',
+              'User-Agent': 'TAFM-Migration-Auditor/2.0 (+https://www.tafm.co.uk)',
               'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
             },
             timeout: TIMEOUT_MS,
@@ -198,7 +198,7 @@ function extractMetadata(html) {
 
 async function discoverAll() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM LIVE PRODUCTION DISCOVERY CRAWLER (V2)');
+  console.log('  TAFM LIVE PRODUCTION DISCOVERY CRAWLER (V2)');
   console.log('══════════════════════════════════════════════════════════════');
   console.log(`Target: ${BASE_ORIGIN}`);
   console.log('');

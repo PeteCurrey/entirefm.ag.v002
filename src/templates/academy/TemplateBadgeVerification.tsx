@@ -63,7 +63,7 @@ export function TemplateBadgeVerification({
             href="/lobby/learn/academy"
             className="hover:text-neutral-900 transition-colors inline-flex items-center gap-1.5"
           >
-            <span>← EntireFM Academy Registry</span>
+            <span>← TAFM Academy Registry</span>
           </Link>
           <span className="font-mono text-[11px] text-neutral-400">
             OFFICIAL VERIFICATION ENGINE
@@ -85,7 +85,7 @@ export function TemplateBadgeVerification({
                 Invalid or Unverified Credential
               </h1>
               <p className="text-xs text-neutral-600 font-light leading-relaxed">
-                The credential identifier <strong className="font-mono text-neutral-900">{publicCertId}</strong> does not match any awarded EntireFM Academy certification record.
+                The credential identifier <strong className="font-mono text-neutral-900">{publicCertId}</strong> does not match any awarded TAFM Academy certification record.
               </p>
             </div>
 
@@ -115,7 +115,7 @@ export function TemplateBadgeVerification({
                 <div>
                   <div className="inline-flex items-center gap-1.5 text-[11px] font-mono uppercase tracking-wider text-emerald-800 font-semibold">
                     <CheckCircle2 className="w-3.5 h-3.5" />
-                    <span>Official EntireFM Verified Credential</span>
+                    <span>Official TAFM Verified Credential</span>
                   </div>
                   <h2 className="text-lg sm:text-xl font-medium text-neutral-900">
                     Status: Valid &amp; Authentic
@@ -195,7 +195,7 @@ export function TemplateBadgeVerification({
                       Issuing Authority
                     </span>
                     <span className="font-medium text-neutral-900 text-xs">
-                      EntireFM Academy · UK Commercial Property Standards
+                      TAFM Academy · UK Commercial Property Standards
                     </span>
                   </div>
                 </div>
@@ -249,7 +249,7 @@ export function TemplateBadgeVerification({
                 Cryptographic Identity &amp; Anti-Tamper Guarantee
               </h4>
               <p className="font-light">
-                This verification page displays authentic credential data retrieved directly from the EntireFM database. To protect member privacy and integrity, scores, attempt frequencies, and internal member IDs are permanently omitted.
+                This verification page displays authentic credential data retrieved directly from the TAFM database. To protect member privacy and integrity, scores, attempt frequencies, and internal member IDs are permanently omitted.
               </p>
             </div>
           </div>

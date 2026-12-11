@@ -13,7 +13,7 @@ export function FeaturedServiceExplorer() {
   const activeService = explorerServices.find(s => s.id === selectedId) || explorerServices[0];
 
   return (
-    <section id="service-explorer" className="relative bg-[#0B1220] text-white py-20 sm:py-28 overflow-hidden">
+    <section id="service-explorer" className="relative bg-[#0B132B] text-white py-20 sm:py-28 overflow-hidden">
       {/* Subtle ambient facet pattern */}
       <div aria-hidden="true" className="facet-rule pointer-events-none absolute inset-0 opacity-20" />
 

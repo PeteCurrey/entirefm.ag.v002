@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PHASE 0M — AI HELPDESK & DISPATCH VERIFICATION SUITE
+ * TAFM PHASE 0M — AI HELPDESK & DISPATCH VERIFICATION SUITE
  * ==============================================================
  * 12 commissioning tests covering:
  *   - Provider-neutral model routing & failover

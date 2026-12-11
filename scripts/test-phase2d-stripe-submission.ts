@@ -19,7 +19,7 @@ import { CANONICAL_PUBLIC_PRICING } from '../src/config/supplier-data';
 
 async function runPhase2dStripeSubmissionTestSuite() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER FRONT-END PHASE 2D — STRIPE & REVIEW SUITE');
+  console.log('  TAFM SUPPLIER FRONT-END PHASE 2D — STRIPE & REVIEW SUITE');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   const testSupId = 'sup-e2e-stripe-2026';

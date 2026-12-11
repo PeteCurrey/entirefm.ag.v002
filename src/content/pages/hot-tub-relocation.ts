@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/hot-tub-relocation",
-  "title": "Commercial Spa & Hot Tub Relocation Services | Entire FM",
+  "title": "Commercial Spa & Hot Tub Relocation Services | TAFM",
   "metaDescription": "Specialist commercial hot tub and spa relocation services. Precision crane lifts, transport, disconnection, and reconnection across the UK.",
   "h1": "Commercial Spa & Hot Tub Relocation Services",
   "eyebrow": "Specialist Plant Relocation",
   "heroIntro": "Specialist crane lifting, transport, and decommissioning services for commercial hot tubs, swim spas, and hydrotherapy plant across hotels, holiday parks, and leisure facilities.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
   "historicIntent": "Historic commercial search intent for hot tub relocation",
   "primaryIntent": "hot tub relocation services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Expert Handling for Heavy Commercial Spa Assets",
-      "body": "Moving large hot tubs and commercial swim spas requires specialist lifting equipment, heavy transport, and qualified electrical disconnection. EntireFM provides complete turnkey relocation services with full insurance coverage."
+      "body": "Moving large hot tubs and commercial swim spas requires specialist lifting equipment, heavy transport, and qualified electrical disconnection. TAFM provides complete turnkey relocation services with full insurance coverage."
     }
   ],
   "capabilities": [

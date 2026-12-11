@@ -51,11 +51,11 @@ export function Modal({
       />
 
       <div
-        className={`relative w-full ${maxWidthStyles[maxWidth]} rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] shadow-2xl overflow-hidden z-10 transition-all duration-200 transform`}
+        className={`relative w-full ${maxWidthStyles[maxWidth]} rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-2xl overflow-hidden z-10 transition-all duration-200 transform`}
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="flex items-center justify-between border-b border-[#E4E4E1] px-6 py-4 bg-[#FFFFFF]">
+        <div className="flex items-center justify-between border-b border-[#E4E7ED] px-6 py-4 bg-[#FFFFFF]">
           <div>
             {title && (
               <h3 className="text-[16px] font-light tracking-tight text-[#101010]">
@@ -68,7 +68,7 @@ export function Modal({
           </div>
           <button
             onClick={onClose}
-            className="rounded-[8px] p-1.5 text-[#9B9B97] hover:bg-[#F0F0EE] hover:text-[#101010] transition-colors"
+            className="rounded-[8px] p-1.5 text-[#8B96A7] hover:bg-[#EFF0F3] hover:text-[#101010] transition-colors"
           >
             <X className="h-4 w-4" />
           </button>
@@ -79,7 +79,7 @@ export function Modal({
 
         {/* Footer */}
         {footer && (
-          <div className="border-t border-[#E4E4E1] bg-[#F5F5F3] px-6 py-3.5 flex items-center justify-end gap-2">
+          <div className="border-t border-[#E4E7ED] bg-[#F7F7F6] px-6 py-3.5 flex items-center justify-end gap-2">
             {footer}
           </div>
         )}

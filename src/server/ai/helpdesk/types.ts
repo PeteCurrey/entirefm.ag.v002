@@ -1,5 +1,5 @@
 /**
- * ENTIREFM AI HELPDESK & TRIAGE ARCHITECTURE (Phase 0M)
+ * TAFM AI HELPDESK & TRIAGE ARCHITECTURE (Phase 0M)
  * ======================================================
  * Canonical types for structured intake, multi-channel parsing,
  * entity resolution, deterministic SLA calculation, and exception routing.

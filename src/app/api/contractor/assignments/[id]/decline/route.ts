@@ -8,6 +8,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { dbQuery } from '@/server/db/client';
 import { handleContractorDecline } from '@/server/ai/dispatch/orchestrator';
+import { assertAssignmentTransition, isWorkflowViolation } from '@/server/work';
 
 export async function POST(
   req: NextRequest,
@@ -30,25 +31,55 @@ export async function POST(
       return NextResponse.json({ error: 'Decline reason is required' }, { status: 400 });
     }
 
-    // 1. Fetch assignment and linked work order
+    // 1. Fetch assignment and linked work order.
+    // Canonical table is work_assignments; this route previously queried the
+    // non-existent work_order_assignments inside a swallowing try/catch, so
+    // declines were never recorded against the assignment.
     const { data: assignments } = await dbQuery<any[]>(
-      `work_order_assignments?id=eq.${encodeURIComponent(assignmentId)}&select=*,work_order:work_orders(*,site:sites(*))`
+      `work_assignments?id=eq.${encodeURIComponent(assignmentId)}&select=*,work_order:work_orders(*,site:sites(*))`
     );
     const assignment = assignments?.[0];
 
-    // Update assignment status to REJECTED
-    try {
-      await dbQuery(`work_order_assignments?id=eq.${encodeURIComponent(assignmentId)}`, {
-        method: 'PATCH',
-        body: {
-          status: 'REJECTED',
-          rejection_reason: reason,
-          notes: notes || null,
-          responded_at: new Date().toISOString(),
-          updated_at: new Date().toISOString(),
-        },
-      });
-    } catch {}
+    // Authorise: a contractor may only decline its own assignment.
+    if (assignment && session.orgType === 'CONTRACTOR' && !isViewAs) {
+      if (assignment.provider_org_id !== session.orgId) {
+        return NextResponse.json(
+          { error: 'Forbidden: this assignment belongs to another organisation' },
+          { status: 403 }
+        );
+      }
+    }
+
+    // Record the decline, enforcing the assignment state machine.
+    if (assignment) {
+      try {
+        assertAssignmentTransition(assignmentId, assignment.status, 'REJECTED');
+      } catch (err) {
+        if (isWorkflowViolation(err)) {
+          return NextResponse.json(
+            { error: err.message, code: err.code, reasons: err.reasons },
+            { status: err.httpStatus }
+          );
+        }
+        throw err;
+      }
+
+      const { error: declineError } = await dbQuery(
+        `work_assignments?id=eq.${encodeURIComponent(assignmentId)}&status=eq.${encodeURIComponent(assignment.status)}`,
+        {
+          method: 'PATCH',
+          body: {
+            status: 'REJECTED',
+            rejection_reason: reason,
+            reason: notes || null,
+            rejected_at: new Date().toISOString(),
+          },
+        }
+      );
+      if (declineError) {
+        return NextResponse.json({ error: `Failed to record decline: ${declineError}` }, { status: 500 });
+      }
+    }
 
     // 2. Trigger Autonomous Re-dispatch Loop if linked work order found
     const wo = assignment?.work_order;
@@ -79,7 +110,7 @@ export async function POST(
       assignment_id: assignmentId,
       status: 'REJECTED',
       redispatch_status: redispatchResult?.status || 'REASSIGNMENT_QUEUED',
-      message: 'Assignment declined. The EntireFM Helpdesk has been notified to reallocate the work order.',
+      message: 'Assignment declined. The TAFM Helpdesk has been notified to reallocate the work order.',
     });
   } catch (err: any) {
     return NextResponse.json({ error: err?.message || 'Server error' }, { status: 500 });

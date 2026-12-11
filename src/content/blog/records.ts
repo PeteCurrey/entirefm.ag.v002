@@ -32,7 +32,7 @@ function postRecord(post: BlogPost, variantOf?: string): ContentRecord {
   // <title> and <h1> strings as the page they duplicate: identical titles are
   // a duplicate signal on their own, independent of the robots directive, and
   // they make the pages indistinguishable in any crawl report.
-  const title = variantOf ? `${post.metaTitle.split(' | ')[0]} (archive) | EntireFM` : post.metaTitle;
+  const title = variantOf ? `${post.metaTitle.split(' | ')[0]} (archive) | TAFM` : post.metaTitle;
   const h1 = variantOf ? `${post.h1} — archived version` : post.h1;
 
   return {
@@ -91,7 +91,7 @@ function indexRecord(path: string, h1: string, title: string, intro: string): Co
     path,
     title,
     metaDescription:
-      'Articles on facilities management, statutory compliance and building engineering from EntireFM: what the law requires, what standards advise, and what actually happens on site.',
+      'Articles on facilities management, statutory compliance and building engineering from TAFM: what the law requires, what standards advise, and what actually happens on site.',
     h1,
     eyebrow: 'Insight',
     heroIntro: intro,
@@ -113,7 +113,7 @@ function indexRecord(path: string, h1: string, title: string, intro: string): Co
     sections: [
       {
         heading: 'Articles',
-        body: 'Every article below was published on the previous EntireFM site and has been rewritten and expanded for this one. Original publication dates are kept because they are true.',
+        body: 'Every article below was published on the previous TAFM site and has been rewritten and expanded for this one. Original publication dates are kept because they are true.',
         bullets: POSTS_BY_DATE.map((p) => `${p.title} — ${p.dek}`),
       },
     ],
@@ -140,13 +140,13 @@ export const BLOG_CONTENT: Record<string, ContentRecord> = {
   '/blog': indexRecord(
     '/blog',
     'Insight',
-    'Blog | Facilities Management & Compliance Insight | EntireFM',
+    'Blog | Facilities Management & Compliance Insight | TAFM',
     'Articles on facilities management, statutory compliance and building engineering, including where the industry states a habit as though it were the law.'
   ),
   '/facilities-management-blog': indexRecord(
     '/facilities-management-blog',
     'The facilities management blog',
-    'Facilities Management Blog | Guides & Industry Insight | EntireFM',
+    'Facilities Management Blog | Guides & Industry Insight | TAFM',
     'Guides and explainers on facilities management: what the function covers, how contracts are structured, and what separates a maintenance regime that works from one that merely exists.'
   ),
 };

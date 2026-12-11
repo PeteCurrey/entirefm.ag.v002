@@ -1,5 +1,5 @@
 /**
- * EntireFM Phase 0C Comprehensive Test Suite:
+ * TAFM Phase 0C Comprehensive Test Suite:
  * Field Engineer & Contractor Operations Testing
  *
  * Scenarios:
@@ -58,9 +58,9 @@ const dbAvailable = isDbConfigured();
 const engineerSession: UserSession = {
   personId: '00000000-0000-0000-0000-000000000099',
   orgId: '00000000-0000-0000-0000-000000000001',
-  orgName: 'EntireFM',
+  orgName: 'TAFM',
   orgType: 'ENTIREFM',
-  email: 'engineer@entirefm.com',
+  email: 'engineer@tafm.co.uk',
   role: 'HELP_DESK_OPERATOR',
   name: 'Test Engineer',
   permissions: getRolePermissions('HELP_DESK_OPERATOR'),
@@ -83,7 +83,7 @@ const contractorSession: UserSession = {
 
 async function runTests() {
   console.log('\n======================================================');
-  console.log('⚡ ENTIREFM PHASE 0C: FIELD & CONTRACTOR OPS TEST SUITE');
+  console.log('⚡ TAFM PHASE 0C: FIELD & CONTRACTOR OPS TEST SUITE');
   console.log(`   DB Connected: ${dbAvailable ? 'YES' : 'NO (offline mode)'}`);
   console.log('======================================================\n');
 

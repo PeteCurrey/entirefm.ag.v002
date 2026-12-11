@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPPLIER STRATEGY & INTELLIGENCE DOMAIN
+ * TAFM SUPPLIER STRATEGY & INTELLIGENCE DOMAIN
  * ================================================
  * Types for strategic supplier landscape, targets, geographic coverage,
  * deterministic gap analysis, OEMs, and recruitment requirements.

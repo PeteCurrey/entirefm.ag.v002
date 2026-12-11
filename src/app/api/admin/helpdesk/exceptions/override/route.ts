@@ -1,13 +1,17 @@
 /**
- * ENTIREFM HELPDESK EXCEPTIONS OVERRIDE API — POST (Phase 0M)
+ * TAFM HELPDESK EXCEPTIONS OVERRIDE API — POST (Phase 0M)
  * ============================================================
  * Records operator override actions (DISPATCH / ESCALATE / CLOSE) to the audit log.
  */
 
 import { NextRequest, NextResponse } from 'next/server';
 import { dbQuery } from '@/server/db/client';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export async function POST(req: NextRequest) {
+  const guard = await requireAdminApi('helpdesk:manage');
+  if (!guard.ok) return guard.response;
+
   try {
     const body = await req.json();
     const { exception_id, action, operator_note } = body;

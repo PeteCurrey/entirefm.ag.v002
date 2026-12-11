@@ -64,15 +64,15 @@ export function CommandHeader({
       {/* Action Controls & Segmented Selector */}
       <div className="flex flex-wrap items-center gap-2.5">
         {/* Persona Preset View Switcher */}
-        <div className="flex items-center rounded-[6px] border border-[#E8E8E5] bg-[#FFFFFF] p-0.5">
+        <div className="flex items-center rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] p-0.5">
           {PERSONA_PRESETS.slice(0, 4).map((p) => (
             <button
               key={p.id}
               onClick={() => onPersonaChange(p.id)}
               className={`rounded-[4px] px-2.5 py-1 text-[11.5px] font-normal transition-all ${
                 activePersona === p.id
-                  ? 'bg-[#111111] text-white'
-                  : 'text-[#6D6D68] hover:text-[#111111] hover:bg-[#FAFAF8]'
+                  ? 'bg-[#0b132b] text-white'
+                  : 'text-[#566378] hover:text-[#0b132b] hover:bg-[#FBFBFA]'
               }`}
             >
               {p.label}
@@ -81,13 +81,13 @@ export function CommandHeader({
         </div>
 
         {/* Date Context Indicator */}
-        <div className="hidden sm:flex items-center gap-1.5 rounded-[6px] border border-[#E8E8E5] bg-[#FFFFFF] px-3 py-1.5 text-[12px] text-[#6D6D68]">
+        <div className="hidden sm:flex items-center gap-1.5 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] px-3 py-1.5 text-[12px] text-[#566378]">
           <Calendar className="h-3.5 w-3.5 text-[#9A9A95]" />
-          <span className="text-[11.5px] text-[#111111] font-medium">{todayFormatted}</span>
+          <span className="text-[11.5px] text-[#0b132b] font-medium">{todayFormatted}</span>
         </div>
 
         {/* Organisation/Portfolio Selector */}
-        <div className="flex items-center gap-1.5 rounded-[6px] border border-[#E8E8E5] bg-[#FFFFFF] px-3 py-1.5 text-[12px] text-[#111111]">
+        <div className="flex items-center gap-1.5 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] px-3 py-1.5 text-[12px] text-[#0b132b]">
           <Building className="h-3.5 w-3.5 text-[#9A9A95]" />
           <span className="font-medium truncate max-w-[140px]">
             {session?.orgName || 'All Portfolios'}

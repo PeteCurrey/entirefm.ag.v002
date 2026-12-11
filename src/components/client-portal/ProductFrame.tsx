@@ -46,7 +46,7 @@ export function ProductFrame({
             <span className="h-2 w-2 rounded-full bg-slate-300 inline-block" />
             <span className="h-2 w-2 rounded-full bg-slate-300 inline-block" />
             <span className="ml-2 text-[11px] font-light text-slate-500 select-none tracking-tight">
-              EntireCAFM Console &bull; app.entirecafm.com
+              TAFM CAFM Console &bull; app.entirecafm.com
             </span>
           </div>
 
@@ -96,7 +96,7 @@ export function ProductFrame({
         {caption && (
           <figcaption className="mt-2.5 px-1 text-[11.5px] text-slate-500 font-light flex items-center justify-between">
             <span>{caption}</span>
-            <span className="text-slate-400 text-[10.5px] hidden sm:inline">EntireCAFM Live Console</span>
+            <span className="text-slate-400 text-[10.5px] hidden sm:inline">TAFM CAFM Live Console</span>
           </figcaption>
         )}
       </figure>

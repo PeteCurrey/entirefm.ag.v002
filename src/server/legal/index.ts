@@ -1,5 +1,5 @@
 /**
- * ENTIREFM POLICY LIFECYCLE, CRYPTOGRAPHIC VERSIONING & HUMAN APPROVAL ENGINE
+ * TAFM POLICY LIFECYCLE, CRYPTOGRAPHIC VERSIONING & HUMAN APPROVAL ENGINE
  * =============================================================================
  * Implements strict 8-state policy lifecycle:
  * DRAFT -> INTERNAL_REVIEW -> LEGAL_REVIEW -> APPROVED -> SCHEDULED -> PUBLISHED -> SUPERSEDED -> WITHDRAWN

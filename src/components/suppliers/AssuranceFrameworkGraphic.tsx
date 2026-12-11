@@ -11,7 +11,7 @@ export function AssuranceFrameworkGraphic() {
         <div className="max-w-3xl mb-16">
           <span className="eyebrow eyebrow-light">GOVERNANCE &amp; RISK MANAGEMENT</span>
           <h2 className="mt-3 text-3xl sm:text-4xl font-light tracking-tight text-slate-900 leading-tight">
-            The EntireFM Supplier Assurance Framework
+            The TAFM Supplier Assurance Framework
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
             Our assurance model is strictly <strong>risk-based and proportionate</strong>. A grounds maintenance business is not asked for F-Gas certification; a refrigeration engineering company receives rigorous refrigerant containment audits.

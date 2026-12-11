@@ -1,5 +1,5 @@
 /**
- * ENTIREFM REGISTRATION SECURITY — SLIDING-WINDOW RATE LIMITER
+ * TAFM REGISTRATION SECURITY — SLIDING-WINDOW RATE LIMITER
  * =============================================================
  * In-process sliding-window rate limiter.
  *
@@ -114,7 +114,7 @@ export function getClientIp(request: Request): string {
 }
 
 /**
- * Standard rate limit configs for EntireFM auth endpoints.
+ * Standard rate limit configs for TAFM auth endpoints.
  */
 export const RATE_LIMITS = {
   /** Registration: 5 attempts per IP per hour */

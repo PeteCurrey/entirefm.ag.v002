@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PPM AUTOPILOT & AI ASSET REGISTER — DOMAIN MODULE (Phase 0D)
+ * TAFM PPM AUTOPILOT & AI ASSET REGISTER — DOMAIN MODULE (Phase 0D)
  * ======================================================================
  * Covers: Asset Import, Asset Candidates, Duplicate Detection, Data Quality,
  *         Maintenance Sources, Maintenance Requirements, Maintenance Plans,
@@ -352,7 +352,7 @@ export async function validateAndStageRows(
   let duplicateRows = 0;
 
   // Get batch info for client scope
-  const { data: batchArr } = await dbQuery<AssetImportBatch[]>(`asset_import_batches?id=eq.${batchId}&select=*`);
+  const { data: batchArr } = await dbQuery<AssetImportBatch[]>(`asset_import_batches?id=eq.${encodeURIComponent(batchId)}&select=*`);
   const batch = batchArr?.[0];
   if (!batch) return { totalRows: 0, readyRows: 0, reviewRows: 0, duplicateRows: 0, error: 'Batch not found' };
 
@@ -380,7 +380,7 @@ export async function validateAndStageRows(
 
     // Duplicate check (by serial or asset_reference within same client)
     if (status !== 'ERROR' && (mapped.serial_number || mapped.asset_reference)) {
-      let dupQuery = `assets?client_account_id=eq.${batch.client_account_id}&select=id`;
+      let dupQuery = `assets?client_account_id=eq.${encodeURIComponent(batch.client_account_id)}&select=id`;
       if (mapped.serial_number) dupQuery += `&serial_number=eq.${encodeURIComponent(mapped.serial_number)}`;
       else dupQuery += `&asset_reference=eq.${encodeURIComponent(mapped.asset_reference)}`;
 
@@ -411,7 +411,7 @@ export async function validateAndStageRows(
 
   const totalRows = rows.length;
   // Update batch totals
-  await dbQuery<any>(`asset_import_batches?id=eq.${batchId}`, {
+  await dbQuery<any>(`asset_import_batches?id=eq.${encodeURIComponent(batchId)}`, {
     method: 'PATCH',
     body: JSON.stringify({
       total_rows: totalRows,
@@ -432,11 +432,11 @@ export async function commitImportBatch(
 ): Promise<{ importedCount: number; skippedCount: number; error?: string }> {
   if (!session) return { importedCount: 0, skippedCount: 0, error: 'Authentication required' };
 
-  const { data: batchArr } = await dbQuery<AssetImportBatch[]>(`asset_import_batches?id=eq.${batchId}&select=*`);
+  const { data: batchArr } = await dbQuery<AssetImportBatch[]>(`asset_import_batches?id=eq.${encodeURIComponent(batchId)}&select=*`);
   const batch = batchArr?.[0];
   if (!batch) return { importedCount: 0, skippedCount: 0, error: 'Batch not found' };
 
-  const { data: rows } = await dbQuery<AssetImportRow[]>(`asset_import_rows?batch_id=eq.${batchId}&status=eq.VALID&select=*`);
+  const { data: rows } = await dbQuery<AssetImportRow[]>(`asset_import_rows?batch_id=eq.${encodeURIComponent(batchId)}&status=eq.VALID&select=*`);
   if (!rows || rows.length === 0) return { importedCount: 0, skippedCount: 0 };
 
   let importedCount = 0;
@@ -487,7 +487,7 @@ export async function commitImportBatch(
     const assetId = assetResult?.[0]?.id ?? `asset-${Date.now()}-${row.row_index}`;
 
     // Update import row
-    await dbQuery<any>(`asset_import_rows?id=eq.${row.id}`, {
+    await dbQuery<any>(`asset_import_rows?id=eq.${encodeURIComponent(row.id)}`, {
       method: 'PATCH',
       body: JSON.stringify({ status: 'IMPORTED', created_asset_id: assetId }),
     });
@@ -496,7 +496,7 @@ export async function commitImportBatch(
   }
 
   // Update batch status
-  await dbQuery<any>(`asset_import_batches?id=eq.${batchId}`, {
+  await dbQuery<any>(`asset_import_batches?id=eq.${encodeURIComponent(batchId)}`, {
     method: 'PATCH',
     body: JSON.stringify({ status: 'COMMITTED', imported_rows: importedCount, committed_at: new Date().toISOString(), updated_at: new Date().toISOString() }),
   });
@@ -520,20 +520,20 @@ export async function rollbackImportBatch(
   if (!session) return { archivedCount: 0, error: 'Authentication required' };
 
   const { data: rows } = await dbQuery<AssetImportRow[]>(
-    `asset_import_rows?batch_id=eq.${batchId}&status=eq.IMPORTED&select=*`
+    `asset_import_rows?batch_id=eq.${encodeURIComponent(batchId)}&status=eq.IMPORTED&select=*`
   );
 
   let archivedCount = 0;
   for (const row of rows || []) {
     if (!row.created_asset_id) continue;
-    await dbQuery<any>(`assets?id=eq.${row.created_asset_id}`, {
+    await dbQuery<any>(`assets?id=eq.${encodeURIComponent(row.created_asset_id)}`, {
       method: 'PATCH',
       body: JSON.stringify({ data_quality_status: 'ARCHIVED', updated_at: new Date().toISOString() }),
     });
     archivedCount++;
   }
 
-  await dbQuery<any>(`asset_import_batches?id=eq.${batchId}`, {
+  await dbQuery<any>(`asset_import_batches?id=eq.${encodeURIComponent(batchId)}`, {
     method: 'PATCH',
     body: JSON.stringify({ status: 'ROLLED_BACK', rolled_back_at: new Date().toISOString(), updated_at: new Date().toISOString() }),
   });
@@ -557,12 +557,12 @@ export async function listImportBatches(clientAccountId?: string, _session?: Use
 }
 
 export async function getImportBatch(batchId: string, _session: UserSession): Promise<AssetImportBatch | null> {
-  const { data } = await dbQuery<AssetImportBatch[]>(`asset_import_batches?id=eq.${batchId}&select=*`);
+  const { data } = await dbQuery<AssetImportBatch[]>(`asset_import_batches?id=eq.${encodeURIComponent(batchId)}&select=*`);
   return data?.[0] ?? null;
 }
 
 export async function listImportRows(batchId: string, statusFilter?: string): Promise<AssetImportRow[]> {
-  let endpoint = `asset_import_rows?batch_id=eq.${batchId}&select=*&order=row_index.asc`;
+  let endpoint = `asset_import_rows?batch_id=eq.${encodeURIComponent(batchId)}&select=*&order=row_index.asc`;
   if (statusFilter) endpoint += `&status=eq.${encodeURIComponent(statusFilter)}`;
   const { data } = await dbQuery<AssetImportRow[]>(endpoint);
   return data || [];
@@ -625,7 +625,7 @@ export async function verifyAssetCandidate(
   session: UserSession
 ): Promise<{ assetId: string | null; error?: string }> {
   if (!session) return { assetId: null, error: 'Authentication required' };
-  const { data: candArr } = await dbQuery<AssetCandidate[]>(`asset_candidates?id=eq.${candidateId}&select=*`);
+  const { data: candArr } = await dbQuery<AssetCandidate[]>(`asset_candidates?id=eq.${encodeURIComponent(candidateId)}&select=*`);
   const cand = candArr?.[0];
   if (!cand) return { assetId: null, error: 'Candidate not found' };
 
@@ -670,7 +670,7 @@ export async function verifyAssetCandidate(
 
   const assetId = assetResult?.[0]?.id ?? null;
   if (assetId) {
-    await dbQuery<any>(`asset_candidates?id=eq.${candidateId}`, {
+    await dbQuery<any>(`asset_candidates?id=eq.${encodeURIComponent(candidateId)}`, {
       method: 'PATCH',
       body: JSON.stringify({ status: 'VERIFIED', reviewed_by_person_id: session.personId, reviewed_at: new Date().toISOString(), created_asset_id: assetId }),
     });
@@ -691,7 +691,7 @@ export async function rejectAssetCandidate(
   session: UserSession
 ): Promise<{ success: boolean }> {
   if (!session) return { success: false };
-  await dbQuery<any>(`asset_candidates?id=eq.${candidateId}`, {
+  await dbQuery<any>(`asset_candidates?id=eq.${encodeURIComponent(candidateId)}`, {
     method: 'PATCH',
     body: JSON.stringify({ status: 'REJECTED', reviewed_by_person_id: session.personId, reviewed_at: new Date().toISOString() }),
   });
@@ -711,12 +711,12 @@ export async function resolveAssetDuplicate(
   session: UserSession
 ): Promise<{ success: boolean; error?: string }> {
   if (!session) return { success: false, error: 'Authentication required' };
-  const { data: dupArr } = await dbQuery<AssetDuplicate[]>(`asset_duplicates?id=eq.${duplicateId}&select=*`);
+  const { data: dupArr } = await dbQuery<AssetDuplicate[]>(`asset_duplicates?id=eq.${encodeURIComponent(duplicateId)}&select=*`);
   const dup = dupArr?.[0];
   if (!dup) return { success: false, error: 'Duplicate record not found' };
 
   if (resolution === 'MERGED' && dup.duplicate_asset_id) {
-    await dbQuery<any>(`assets?id=eq.${dup.duplicate_asset_id}`, {
+    await dbQuery<any>(`assets?id=eq.${encodeURIComponent(dup.duplicate_asset_id)}`, {
       method: 'PATCH',
       body: JSON.stringify({ data_quality_status: 'ARCHIVED', updated_at: new Date().toISOString() }),
     });
@@ -729,7 +729,7 @@ export async function resolveAssetDuplicate(
     });
   }
 
-  await dbQuery<any>(`asset_duplicates?id=eq.${duplicateId}`, {
+  await dbQuery<any>(`asset_duplicates?id=eq.${encodeURIComponent(duplicateId)}`, {
     method: 'PATCH',
     body: JSON.stringify({ status: resolution === 'MERGED' ? 'MERGED' : 'DISMISSED_SEPARATE', reviewed_by_person_id: session.personId, reviewed_at: new Date().toISOString() }),
   });
@@ -767,7 +767,7 @@ export async function listMaintenanceSources(): Promise<MaintenanceSource[]> {
 }
 
 export async function getMaintenanceSource(sourceId: string): Promise<MaintenanceSource | null> {
-  const { data } = await dbQuery<MaintenanceSource[]>(`maintenance_sources?id=eq.${sourceId}&select=*`);
+  const { data } = await dbQuery<MaintenanceSource[]>(`maintenance_sources?id=eq.${encodeURIComponent(sourceId)}&select=*`);
   return data?.[0] ?? null;
 }
 
@@ -827,7 +827,7 @@ export async function proposeMaintenanceRequirements(
       requirement: req,
       source,
       confidence: 0.95,
-      rationale: `Asset classified as "${assetClass}". Matched requirement ${req.requirement_code} from ${source ? `source ${source.code} v${source.version}` : 'EntireFM standard'}. Human approval required before activation.`,
+      rationale: `Asset classified as "${assetClass}". Matched requirement ${req.requirement_code} from ${source ? `source ${source.code} v${source.version}` : 'TAFM standard'}. Human approval required before activation.`,
     });
   }
 
@@ -931,7 +931,7 @@ export async function approvePlan(
   session: UserSession
 ): Promise<{ success: boolean; error?: string }> {
   if (!session) return { success: false, error: 'Authentication required' };
-  const { error } = await dbQuery<any>(`maintenance_plans?id=eq.${planId}`, {
+  const { error } = await dbQuery<any>(`maintenance_plans?id=eq.${encodeURIComponent(planId)}`, {
     method: 'PATCH',
     body: JSON.stringify({
       status: 'APPROVED',
@@ -958,25 +958,25 @@ export async function activatePlan(
   if (!session) return { success: false, error: 'Authentication required' };
 
   // Get plan details
-  const { data: planArr } = await dbQuery<MaintenancePlan[]>(`maintenance_plans?id=eq.${planId}&select=*`);
+  const { data: planArr } = await dbQuery<MaintenancePlan[]>(`maintenance_plans?id=eq.${encodeURIComponent(planId)}&select=*`);
   const plan = planArr?.[0];
   if (!plan) return { success: false, error: 'Plan not found' };
 
   // Find and supersede any existing ACTIVE plan for same client/site
   let supersededPlanId: string | undefined;
-  let supersedQuery = `maintenance_plans?status=eq.ACTIVE&client_account_id=eq.${plan.client_account_id}&id=neq.${planId}&select=id`;
-  if (plan.site_id) supersedQuery += `&site_id=eq.${plan.site_id}`;
+  let supersedQuery = `maintenance_plans?status=eq.ACTIVE&client_account_id=eq.${encodeURIComponent(plan.client_account_id)}&id=neq.${encodeURIComponent(planId)}&select=id`;
+  if (plan.site_id) supersedQuery += `&site_id=eq.${encodeURIComponent(plan.site_id)}`;
   const { data: activePlans } = await dbQuery<MaintenancePlan[]>(supersedQuery);
   if (activePlans && activePlans.length > 0) {
     supersededPlanId = activePlans[0].id;
-    await dbQuery<any>(`maintenance_plans?id=eq.${supersededPlanId}`, {
+    await dbQuery<any>(`maintenance_plans?id=eq.${encodeURIComponent(supersededPlanId)}`, {
       method: 'PATCH',
       body: JSON.stringify({ status: 'SUPERSEDED', updated_at: new Date().toISOString() }),
     });
   }
 
   // Activate the plan
-  const { error } = await dbQuery<any>(`maintenance_plans?id=eq.${planId}`, {
+  const { error } = await dbQuery<any>(`maintenance_plans?id=eq.${encodeURIComponent(planId)}`, {
     method: 'PATCH',
     body: JSON.stringify({ status: 'ACTIVE', updated_at: new Date().toISOString() }),
   });
@@ -1006,13 +1006,13 @@ export async function listMaintenancePlans(filters?: {
 }
 
 export async function getMaintenancePlan(planId: string): Promise<MaintenancePlan | null> {
-  const { data } = await dbQuery<MaintenancePlan[]>(`maintenance_plans?id=eq.${planId}&select=*`);
+  const { data } = await dbQuery<MaintenancePlan[]>(`maintenance_plans?id=eq.${encodeURIComponent(planId)}&select=*`);
   return data?.[0] ?? null;
 }
 
 export async function listPlanItems(planId: string): Promise<MaintenancePlanItem[]> {
   const { data } = await dbQuery<MaintenancePlanItem[]>(
-    `maintenance_plan_items?plan_id=eq.${planId}&is_active=eq.true&select=*&order=created_at.asc`
+    `maintenance_plan_items?plan_id=eq.${encodeURIComponent(planId)}&is_active=eq.true&select=*&order=created_at.asc`
   );
   return data || [];
 }
@@ -1050,7 +1050,7 @@ export async function generateOccurrences(
   for (const item of items) {
     // Fetch requirement for interval
     const { data: reqArr } = await dbQuery<MaintenanceRequirement[]>(
-      `maintenance_requirements?id=eq.${item.requirement_id}&select=frequency_interval_days`
+      `maintenance_requirements?id=eq.${encodeURIComponent(item.requirement_id)}&select=frequency_interval_days`
     );
     const intervalDays = reqArr?.[0]?.frequency_interval_days;
     if (!intervalDays || intervalDays <= 0) { skipped++; continue; }
@@ -1067,7 +1067,7 @@ export async function generateOccurrences(
 
       // Idempotency check
       const { data: existing } = await dbQuery<MaintenanceOccurrence[]>(
-        `maintenance_occurrences?plan_item_id=eq.${item.id}&planned_date=eq.${plannedDate}&select=id`
+        `maintenance_occurrences?plan_item_id=eq.${encodeURIComponent(item.id)}&planned_date=eq.${encodeURIComponent(plannedDate)}&select=id`
       );
       if (existing && existing.length > 0) {
         skipped++;
@@ -1079,7 +1079,7 @@ export async function generateOccurrences(
         windowEnd.setDate(windowEnd.getDate() + item.planning_window_days);
 
         // Fetch asset reference for occurrence code
-        const { data: assetArr } = await dbQuery<any[]>(`assets?id=eq.${item.asset_id}&select=asset_reference`);
+        const { data: assetArr } = await dbQuery<any[]>(`assets?id=eq.${encodeURIComponent(item.asset_id)}&select=asset_reference`);
         const assetRef = assetArr?.[0]?.asset_reference || item.asset_id.substring(0, 8);
 
         const occCode = generateOccurrenceCode(plan.plan_number, assetRef, plannedDate);
@@ -1136,7 +1136,7 @@ export async function generatePPMWorkOrders(
 
   // Find PLANNED occurrences where window_start_date <= today+leadDays and no work_order yet
   const { data: occurrences } = await dbQuery<MaintenanceOccurrence[]>(
-    `maintenance_occurrences?status=eq.PLANNED&window_start_date=lte.${leadDateStr}&select=*`
+    `maintenance_occurrences?status=eq.PLANNED&window_start_date=lte.${encodeURIComponent(leadDateStr)}&select=*`
   );
 
   let generated = 0;
@@ -1147,7 +1147,7 @@ export async function generatePPMWorkOrders(
     if (occ.work_order_id) { skipped++; continue; }
 
     // Validate asset is serviceable
-    const { data: assetArr } = await dbQuery<any[]>(`assets?id=eq.${occ.asset_id}&select=status,name,asset_reference,site_id`);
+    const { data: assetArr } = await dbQuery<any[]>(`assets?id=eq.${encodeURIComponent(occ.asset_id)}&select=status,name,asset_reference,site_id`);
     const asset = assetArr?.[0];
     if (!asset || asset.status === 'DISPOSED' || asset.status === 'DECOMMISSIONED') {
       skipped++;
@@ -1156,7 +1156,7 @@ export async function generatePPMWorkOrders(
 
     // Fetch requirement for description
     const { data: reqArr } = await dbQuery<MaintenanceRequirement[]>(
-      `maintenance_requirements?id=eq.${occ.requirement_id}&select=title,required_trade,expected_duration_hours`
+      `maintenance_requirements?id=eq.${encodeURIComponent(occ.requirement_id)}&select=title,required_trade,expected_duration_hours`
     );
     const req = reqArr?.[0];
 
@@ -1186,7 +1186,7 @@ export async function generatePPMWorkOrders(
 
     const workOrderId = woResult?.[0]?.id;
     if (workOrderId) {
-      await dbQuery<any>(`maintenance_occurrences?id=eq.${occ.id}`, {
+      await dbQuery<any>(`maintenance_occurrences?id=eq.${encodeURIComponent(occ.id)}`, {
         method: 'PATCH',
         body: JSON.stringify({ work_order_id: workOrderId, status: 'GENERATED', updated_at: new Date().toISOString() }),
       });
@@ -1213,7 +1213,7 @@ export async function evaluateOccurrenceSatisfaction(
   if (!session) return { satisfied: false, reason: 'Authentication required' };
 
   if (visitStatus === 'COMPLETED') {
-    await dbQuery<any>(`maintenance_occurrences?id=eq.${occurrenceId}`, {
+    await dbQuery<any>(`maintenance_occurrences?id=eq.${encodeURIComponent(occurrenceId)}`, {
       method: 'PATCH',
       body: JSON.stringify({ status: 'SATISFIED', satisfied_at: new Date().toISOString(), updated_at: new Date().toISOString() }),
     });
@@ -1228,7 +1228,7 @@ export async function evaluateOccurrenceSatisfaction(
   }
 
   if (visitStatus === 'NO_ACCESS') {
-    await dbQuery<any>(`maintenance_occurrences?id=eq.${occurrenceId}`, {
+    await dbQuery<any>(`maintenance_occurrences?id=eq.${encodeURIComponent(occurrenceId)}`, {
       method: 'PATCH',
       body: JSON.stringify({ status: 'NO_ACCESS', updated_at: new Date().toISOString() }),
     });
@@ -1251,12 +1251,12 @@ export async function checkMissedOccurrences(
   const todayStr = new Date().toISOString().split('T')[0];
 
   const { data: overdue } = await dbQuery<MaintenanceOccurrence[]>(
-    `maintenance_occurrences?window_end_date=lt.${todayStr}&status=in.(PLANNED,GENERATED)&select=id`
+    `maintenance_occurrences?window_end_date=lt.${encodeURIComponent(todayStr)}&status=in.(PLANNED,GENERATED)&select=id`
   );
 
   let missedCount = 0;
   for (const occ of overdue || []) {
-    await dbQuery<any>(`maintenance_occurrences?id=eq.${occ.id}`, {
+    await dbQuery<any>(`maintenance_occurrences?id=eq.${encodeURIComponent(occ.id)}`, {
       method: 'PATCH',
       body: JSON.stringify({ status: 'MISSED', missed_reason: 'Window passed without completion', updated_at: new Date().toISOString() }),
     });
@@ -1301,7 +1301,7 @@ export async function assignQRIdentifier(
 ): Promise<{ qrIdentifier: string | null; error?: string }> {
   if (!session) return { qrIdentifier: null, error: 'Authentication required' };
   const qrIdentifier = generateQRIdentifier(assetId);
-  const { error } = await dbQuery<any>(`assets?id=eq.${assetId}`, {
+  const { error } = await dbQuery<any>(`assets?id=eq.${encodeURIComponent(assetId)}`, {
     method: 'PATCH',
     body: JSON.stringify({ qr_identifier: qrIdentifier, updated_at: new Date().toISOString() }),
   });
@@ -1315,7 +1315,7 @@ export async function bulkAssignQRIdentifiers(
 ): Promise<{ assigned: number; alreadyHad: number; error?: string }> {
   if (!session) return { assigned: 0, alreadyHad: 0, error: 'Authentication required' };
 
-  const { data: assets } = await dbQuery<any[]>(`assets?site_id=eq.${siteId}&select=id,qr_identifier`);
+  const { data: assets } = await dbQuery<any[]>(`assets?site_id=eq.${encodeURIComponent(siteId)}&select=id,qr_identifier`);
   let assigned = 0;
   let alreadyHad = 0;
 
@@ -1353,8 +1353,8 @@ export async function getPPMDashboardMetrics(filters?: {
 
     const [itemsRes, weekRes, monthRes, overdueRes, satisfiedRes, candidatesRes] = await Promise.all([
       dbQuery<any[]>('maintenance_plan_items?is_active=eq.true&select=id'),
-      dbQuery<any[]>(`maintenance_occurrences?planned_date=gte.${todayStr}&planned_date=lte.${weekStr}&status=in.(PLANNED,GENERATED)&select=id`),
-      dbQuery<any[]>(`maintenance_occurrences?planned_date=gte.${todayStr}&planned_date=lte.${monthStr}&status=in.(PLANNED,GENERATED)&select=id`),
+      dbQuery<any[]>(`maintenance_occurrences?planned_date=gte.${encodeURIComponent(todayStr)}&planned_date=lte.${encodeURIComponent(weekStr)}&status=in.(PLANNED,GENERATED)&select=id`),
+      dbQuery<any[]>(`maintenance_occurrences?planned_date=gte.${encodeURIComponent(todayStr)}&planned_date=lte.${encodeURIComponent(monthStr)}&status=in.(PLANNED,GENERATED)&select=id`),
       dbQuery<any[]>('maintenance_occurrences?status=eq.MISSED&select=id'),
       dbQuery<any[]>('maintenance_occurrences?status=eq.SATISFIED&select=id'),
       dbQuery<any[]>('asset_candidates?status=eq.PENDING&select=id'),
@@ -1391,9 +1391,9 @@ export async function getMobilisationStatus(planId: string): Promise<{
   }
 
   const [itemsRes, occRes, woRes] = await Promise.all([
-    dbQuery<any[]>(`maintenance_plan_items?plan_id=eq.${planId}&is_active=eq.true&select=id`),
-    dbQuery<any[]>(`maintenance_occurrences?plan_id=eq.${planId}&select=id`),
-    dbQuery<any[]>(`maintenance_occurrences?plan_id=eq.${planId}&status=eq.GENERATED&select=id`),
+    dbQuery<any[]>(`maintenance_plan_items?plan_id=eq.${encodeURIComponent(planId)}&is_active=eq.true&select=id`),
+    dbQuery<any[]>(`maintenance_occurrences?plan_id=eq.${encodeURIComponent(planId)}&select=id`),
+    dbQuery<any[]>(`maintenance_occurrences?plan_id=eq.${encodeURIComponent(planId)}&status=eq.GENERATED&select=id`),
   ]);
 
   return {

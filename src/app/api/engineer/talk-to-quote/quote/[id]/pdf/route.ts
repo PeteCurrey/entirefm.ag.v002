@@ -43,7 +43,7 @@ export async function GET(
       const targetVersion = parseInt(versionParam, 10);
       if (!isNaN(targetVersion) && targetVersion !== quote.version) {
         const { data: versionRecords } = await dbQuery<any[]>(
-          `quote_versions?quote_id=eq.${encodeURIComponent(id)}&version=eq.${targetVersion}&limit=1`
+          `quote_versions?quote_id=eq.${encodeURIComponent(id)}&version=eq.${encodeURIComponent(targetVersion)}&limit=1`
         );
         if (versionRecords && versionRecords.length > 0) {
           const snapshot = versionRecords[0].snapshot_json;
@@ -68,7 +68,7 @@ export async function GET(
         ...quote,
         lines: lines,
       },
-      clientName: quote.client?.name || 'EntireCAFM Client',
+      clientName: quote.client?.name || 'TAFM CAFM Client',
       siteName: quote.site?.name || 'Commercial Site',
       siteAddress: quote.site?.address_line1 ? `${quote.site.address_line1}, ${quote.site.city || ''} ${quote.site.postcode || ''}`.trim() : undefined,
       assetReference: assetRef,

@@ -1,5 +1,5 @@
 /**
- * EntireFM Phase 0H-R: Comprehensive Final Verification Suite
+ * TAFM Phase 0H-R: Comprehensive Final Verification Suite
  * ==============================================================
  * Covers:
  *   1. LOCAL UNIT & NUMERICAL ARITHMETIC
@@ -95,7 +95,7 @@ function makeSession(permissions: string[], personId = 'person-test-1', orgId = 
 
 async function main() {
   console.log('\n══════════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM PHASE 0H-R: COMPREHENSIVE FINAL VERIFICATION SUITE');
+  console.log('  TAFM PHASE 0H-R: COMPREHENSIVE FINAL VERIFICATION SUITE');
   console.log('══════════════════════════════════════════════════════════════════════\n');
 
   // ═════════════════════════════════════════════════════════════════════════════
@@ -167,7 +167,7 @@ async function main() {
       { currency: 'GBP', amount: 100 },
       { currency: 'USD', amount: 100 },
     ];
-    // In EntireFM, multi-currency values must be segregated by currency code, never blindly summed
+    // In TAFM, multi-currency values must be segregated by currency code, never blindly summed
     const byCurrency: Record<string, number> = {};
     for (const item of items) {
       byCurrency[item.currency] = (byCurrency[item.currency] || 0) + item.amount;
@@ -494,7 +494,7 @@ async function main() {
       siteName: '100 Bishopsgate, London',
       completionDate: '2026-08-20',
       engineerNarrative: 'Replaced failed circulation pump bearings. Pressure tested and fully operational.',
-      photoEvidenceUrls: ['https://storage.entirefm.com/ev/after-1.jpg'],
+      photoEvidenceUrls: ['https://storage.tafm.co.uk/ev/after-1.jpg'],
       clientPoReference: 'PO-CLIENT-991',
       clientBillableAmountGbp: 450.00,
 

@@ -38,7 +38,7 @@ function fetchPage(targetUrl) {
         targetUrl,
         {
           headers: {
-            'User-Agent': 'EntireFM-Staging-Auditor/1.0',
+            'User-Agent': 'TAFM-Staging-Auditor/1.0',
             'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
           },
           timeout: TIMEOUT_MS,

@@ -2,7 +2,7 @@
  * POST /api/supplier/auth/signin
  * ==============================
  * Authenticate a supplier user using Supabase Auth (Canonical Authority).
- * EntireFM does NOT compare or store passwords.
+ * TAFM does NOT compare or store passwords.
  * Sets session cookie on successful verification and resolves lifecycle destination.
  */
 

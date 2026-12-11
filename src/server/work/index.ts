@@ -1,5 +1,5 @@
 /**
- * ENTIREFM WORK DOMAIN MODULE (Phase 0B-R Operational Hardening)
+ * TAFM WORK DOMAIN MODULE (Phase 0B-R Operational Hardening)
  * =============================================================
  * Hardened Operational State Machines, Disposition States, Completed vs Closed distinction,
  * Hierarchical SLA Engine with Operating Calendars & Pause/Resume, and Evidence Gate Policy.
@@ -9,6 +9,11 @@ import { dbQuery } from '../db/client';
 import { recordAuditEvent } from '../audit';
 import { UserSession } from '../identity';
 import { validateInternalEngineer } from './engineers';
+import {
+  scopeToFilter,
+  type QueryScope,
+  type TenantColumns,
+} from '@/server/identity/scope';
 
 export type WorkStatus =
   | 'DRAFT'
@@ -312,6 +317,30 @@ export interface SLAMilestoneHistory {
 // 1. STATE MACHINE TRANSITION VALIDATORS
 // --------------------------------------------------------------------------
 
+/**
+ * Raised when a write would break an operational rule: an illegal state
+ * transition, an unmet evidence gate, or an unsatisfied closure prerequisite.
+ *
+ * This is a *client* error, not a server fault. API routes map it to HTTP 409
+ * Conflict with the specific reasons, so the caller learns what is blocking
+ * rather than seeing a generic 500.
+ */
+export class WorkflowViolationError extends Error {
+  readonly code = 'WORKFLOW_VIOLATION';
+  readonly httpStatus = 409;
+  readonly reasons: string[];
+
+  constructor(message: string, reasons: string[] = []) {
+    super(reasons.length ? `${message}: ${reasons.join(' ')}` : message);
+    this.name = 'WorkflowViolationError';
+    this.reasons = reasons;
+  }
+}
+
+export function isWorkflowViolation(err: unknown): err is WorkflowViolationError {
+  return err instanceof WorkflowViolationError;
+}
+
 const VALID_WORK_ORDER_TRANSITIONS: Record<WorkStatus, WorkStatus[]> = {
   DRAFT: ['OPEN', 'ISSUED', 'CANCELLED'],
   OPEN: ['ISSUED', 'ACCEPTED', 'SCHEDULED', 'IN_PROGRESS', 'CANCELLED'],
@@ -438,6 +467,88 @@ export function validateDefectTransition(
     };
   }
   return { valid: true };
+}
+
+// --------------------------------------------------------------------------
+// 1b. TRANSITION ENFORCEMENT (used by the write paths below)
+// --------------------------------------------------------------------------
+
+/**
+ * Enforces a validator result at a write boundary.
+ *
+ * Unknown current status is deliberately permitted with a loud warning rather
+ * than blocked. Live rows may carry statuses this build's union does not know
+ * (legacy imports, a newer deployment writing first); refusing those writes
+ * would strand real work orders with no way forward. A status the machine does
+ * know is enforced strictly.
+ */
+function enforceTransition(
+  entity: string,
+  entityId: string,
+  currentStatus: string,
+  targetStatus: string,
+  knownStatuses: readonly string[],
+  validate: () => { valid: boolean; error?: string }
+): void {
+  if (!knownStatuses.includes(currentStatus)) {
+    console.warn(
+      `[work:transition] ${entity} ${entityId} holds unrecognised status '${currentStatus}'. ` +
+        `Allowing transition to '${targetStatus}' because the state machine cannot reason about it.`
+    );
+    return;
+  }
+
+  const result = validate();
+  if (!result.valid) {
+    throw new WorkflowViolationError(
+      `Illegal ${entity} transition`,
+      [result.error || `'${currentStatus}' -> '${targetStatus}' is not permitted.`]
+    );
+  }
+}
+
+const KNOWN_WORK_ORDER_STATUSES = Object.keys(VALID_WORK_ORDER_TRANSITIONS) as WorkStatus[];
+
+const KNOWN_VISIT_STATUSES: VisitStatus[] = [
+  'PLANNED', 'CONFIRMED', 'EN_ROUTE', 'ON_SITE', 'IN_PROGRESS',
+  'COMPLETED', 'CANCELLED', 'NO_ACCESS', 'ABORTED',
+];
+
+export const KNOWN_ASSIGNMENT_STATUSES: AssignmentStatus[] = [
+  'DRAFT', 'OFFERED', 'ACCEPTED', 'REJECTED', 'EXPIRED', 'CANCELLED', 'SUPERSEDED', 'COMPLETED',
+];
+
+/** Throws WorkflowViolationError if the work order may not move to targetStatus. */
+export function assertWorkOrderTransition(
+  workOrderId: string,
+  currentStatus: WorkStatus,
+  targetStatus: WorkStatus
+): void {
+  enforceTransition('work order', workOrderId, currentStatus, targetStatus, KNOWN_WORK_ORDER_STATUSES, () =>
+    validateWorkOrderStatusTransition(currentStatus, targetStatus)
+  );
+}
+
+/** Throws WorkflowViolationError if the visit may not move to targetStatus. */
+export function assertVisitTransition(
+  visitId: string,
+  currentStatus: VisitStatus,
+  targetStatus: VisitStatus
+): void {
+  enforceTransition('visit', visitId, currentStatus, targetStatus, KNOWN_VISIT_STATUSES, () =>
+    validateVisitTransition(currentStatus, targetStatus)
+  );
+}
+
+/** Throws WorkflowViolationError if the assignment may not move to targetStatus. */
+export function assertAssignmentTransition(
+  assignmentId: string,
+  currentStatus: AssignmentStatus,
+  targetStatus: AssignmentStatus
+): void {
+  enforceTransition('assignment', assignmentId, currentStatus, targetStatus, KNOWN_ASSIGNMENT_STATUSES, () =>
+    validateAssignmentTransition(currentStatus, targetStatus)
+  );
 }
 
 // --------------------------------------------------------------------------
@@ -714,23 +825,49 @@ export function generateReferenceNumber(prefix: string, sequenceNum: number): st
   return `EFM-${prefix}-${year}-${numStr}`;
 }
 
-export async function listServiceRequests(filters?: {
+// --------------------------------------------------------------------------
+// TENANCY COLUMN MAPS
+// Which columns on each table tie a row to a tenant. `assets` is absent on
+// purpose: it carries only site_id, so it is scoped through resolved site ids
+// (see scopeToSiteFilter) rather than a direct predicate.
+// --------------------------------------------------------------------------
+
+const WORK_ORDER_TENANCY: TenantColumns = {
+  organisation: 'organisation_id',
+  provider: 'provider_organisation_id',
+  site: 'site_id',
+};
+
+const SERVICE_REQUEST_TENANCY: TenantColumns = {
+  organisation: 'organisation_id',
+  site: 'site_id',
+};
+
+export async function listServiceRequests(filters: {
+  /** Required: the session this query is made for, or SYSTEM_SCOPE. */
+  scope: QueryScope;
   status?: ServiceRequestStatus;
   priority?: WorkPriority;
   siteId?: string;
   limit?: number;
 }): Promise<ServiceRequest[]> {
+  const tenancy = scopeToFilter(filters.scope, SERVICE_REQUEST_TENANCY);
+  if (tenancy.denyAll) return [];
+
   let endpoint =
     'service_requests?select=*,organisation:organisations(name),site:sites(name,site_code,postcode),asset:assets(name,asset_reference)&order=created_at.desc';
-  if (filters?.status) endpoint += `&status=eq.${encodeURIComponent(filters.status)}`;
-  if (filters?.priority) endpoint += `&priority=eq.${encodeURIComponent(filters.priority)}`;
-  if (filters?.siteId) endpoint += `&site_id=eq.${encodeURIComponent(filters.siteId)}`;
-  if (filters?.limit) endpoint += `&limit=${filters.limit}`;
+  endpoint += tenancy.filter;
+  if (filters.status) endpoint += `&status=eq.${encodeURIComponent(filters.status)}`;
+  if (filters.priority) endpoint += `&priority=eq.${encodeURIComponent(filters.priority)}`;
+  if (filters.siteId) endpoint += `&site_id=eq.${encodeURIComponent(filters.siteId)}`;
+  if (filters.limit) endpoint += `&limit=${filters.limit}`;
   const { data } = await dbQuery<ServiceRequest[]>(endpoint);
   return data || [];
 }
 
-export async function listWorkOrders(filters?: {
+export async function listWorkOrders(filters: {
+  /** Required: the session this query is made for, or SYSTEM_SCOPE. */
+  scope: QueryScope;
   status?: WorkStatus;
   priority?: WorkPriority;
   siteId?: string;
@@ -740,25 +877,29 @@ export async function listWorkOrders(filters?: {
   disposition?: WorkDispositionState;
   limit?: number;
 }): Promise<WorkOrder[]> {
+  const tenancy = scopeToFilter(filters.scope, WORK_ORDER_TENANCY);
+  if (tenancy.denyAll) return [];
+
   let endpoint =
     'work_orders?select=*,organisation:organisations!work_orders_organisation_id_fkey(name),site:sites(name,site_code,postcode,city,latitude,longitude),asset:assets(name,asset_reference),provider_organisation:organisations!work_orders_provider_organisation_id_fkey(name,code)&order=created_at.desc';
-  if (filters?.status) endpoint += `&status=eq.${encodeURIComponent(filters.status)}`;
-  if (filters?.priority) endpoint += `&priority=eq.${encodeURIComponent(filters.priority)}`;
-  if (filters?.siteId) endpoint += `&site_id=eq.${encodeURIComponent(filters.siteId)}`;
-  if (filters?.quoteId) endpoint += `&quote_id=eq.${encodeURIComponent(filters.quoteId)}`;
-  if (filters?.leadEngineerId) endpoint += `&lead_engineer_id=eq.${encodeURIComponent(filters.leadEngineerId)}`;
-  if (filters?.disposition) endpoint += `&disposition_state=eq.${encodeURIComponent(filters.disposition)}`;
+  endpoint += tenancy.filter;
+  if (filters.status) endpoint += `&status=eq.${encodeURIComponent(filters.status)}`;
+  if (filters.priority) endpoint += `&priority=eq.${encodeURIComponent(filters.priority)}`;
+  if (filters.siteId) endpoint += `&site_id=eq.${encodeURIComponent(filters.siteId)}`;
+  if (filters.quoteId) endpoint += `&quote_id=eq.${encodeURIComponent(filters.quoteId)}`;
+  if (filters.leadEngineerId) endpoint += `&lead_engineer_id=eq.${encodeURIComponent(filters.leadEngineerId)}`;
+  if (filters.disposition) endpoint += `&disposition_state=eq.${encodeURIComponent(filters.disposition)}`;
 
-  if (filters?.clientAccountId) {
+  if (filters.clientAccountId) {
     const { data: clientSites } = await dbQuery<any[]>(
       `sites?client_account_id=eq.${encodeURIComponent(filters.clientAccountId)}&select=id`
     );
     const siteIds = (clientSites || []).map((s) => s.id);
     if (siteIds.length === 0) return [];
-    endpoint += `&site_id=in.(${siteIds.join(',')})`;
+    endpoint += `&site_id=in.(${siteIds.map((id) => encodeURIComponent(id)).join(',')})`;
   }
 
-  if (filters?.limit) endpoint += `&limit=${filters.limit}`;
+  if (filters.limit) endpoint += `&limit=${filters.limit}`;
   const { data } = await dbQuery<WorkOrder[]>(endpoint);
   return data || [];
 }
@@ -784,9 +925,11 @@ export async function listTasks(workOrderId: string): Promise<Task[]> {
   return data || [];
 }
 
-export async function listActiveSLARisks(): Promise<WorkOrder[]> {
+export async function listActiveSLARisks(scope: QueryScope): Promise<WorkOrder[]> {
+  const tenancy = scopeToFilter(scope, WORK_ORDER_TENANCY);
+  if (tenancy.denyAll) return [];
   const { data } = await dbQuery<WorkOrder[]>(
-    `work_orders?status=not.in.(COMPLETED,CLOSED,CANCELLED)&sla_resolution_due_at=not.is.null&select=*,organisation:organisations!work_orders_organisation_id_fkey(name),site:sites(name,site_code)&order=sla_resolution_due_at.asc&limit=20`
+    `work_orders?status=not.in.(COMPLETED,CLOSED,CANCELLED)&sla_resolution_due_at=not.is.null${tenancy.filter}&select=*,organisation:organisations!work_orders_organisation_id_fkey(name),site:sites(name,site_code)&order=sla_resolution_due_at.asc&limit=20`
   );
   return data || [];
 }
@@ -1081,13 +1224,31 @@ export async function updateVisitStatus(params: {
   }
   if (params.status === 'COMPLETED') body.completed_at = now;
 
-  const { data, error } = await dbQuery<Visit[]>(`visits?id=eq.${encodeURIComponent(params.visit_id)}`, {
-    method: 'PATCH',
-    body,
-  });
+  const { data: existing } = await dbQuery<Visit[]>(
+    `visits?id=eq.${encodeURIComponent(params.visit_id)}&select=id,status&limit=1`
+  );
+  const current = existing?.[0];
+  if (!current) {
+    throw new Error(`Visit not found: ${params.visit_id}`);
+  }
 
-  if (error || !data?.[0]) {
-    throw new Error(`Failed to update visit status: ${error || 'Unknown error'}`);
+  assertVisitTransition(current.id, current.status, params.status);
+
+  const { data, error } = await dbQuery<Visit[]>(
+    `visits?id=eq.${encodeURIComponent(current.id)}&status=eq.${encodeURIComponent(current.status)}`,
+    {
+      method: 'PATCH',
+      body,
+    }
+  );
+
+  if (error) {
+    throw new Error(`Failed to update visit status: ${error}`);
+  }
+  if (!data?.[0]) {
+    throw new WorkflowViolationError('Visit changed while this update was in flight', [
+      `Expected status '${current.status}'; it no longer holds. Re-read the visit and retry.`,
+    ]);
   }
 
   return data[0];
@@ -1128,9 +1289,36 @@ export async function completeWorkOrder(params: {
   completion_notes?: string;
   actual_cost_gbp?: number;
   actual_revenue_gbp?: number;
+  /** Manager override for the completion evidence gate. Audited when used. */
+  managerOverride?: boolean;
+  overrideReason?: string;
+  overridingPersonId?: string;
 }): Promise<WorkOrder> {
+  const { data: existing } = await dbQuery<WorkOrder[]>(
+    `work_orders?id=eq.${encodeURIComponent(params.work_order_id)}&select=id,work_order_number,status&limit=1`
+  );
+  const current = existing?.[0];
+  if (!current) {
+    throw new Error(`Work order not found: ${params.work_order_id}`);
+  }
+
+  assertWorkOrderTransition(current.work_order_number || current.id, current.status, 'COMPLETED');
+
+  if (current.status !== 'COMPLETED') {
+    const gate = await validateEvidenceGate(
+      current.id,
+      params.managerOverride === true,
+      params.overrideReason,
+      params.overridingPersonId
+    );
+    if (!gate.allowed) {
+      throw new WorkflowViolationError('Completion blocked by the evidence gate', gate.blockingReasons);
+    }
+  }
+
   const now = new Date().toISOString();
-  const { data, error } = await dbQuery<WorkOrder[]>(`work_orders?id=eq.${encodeURIComponent(params.work_order_id)}`, {
+  const { data, error } = await dbQuery<WorkOrder[]>(
+    `work_orders?id=eq.${encodeURIComponent(current.id)}&status=eq.${encodeURIComponent(current.status)}`, {
     method: 'PATCH',
     body: {
       status: 'COMPLETED',
@@ -1143,15 +1331,20 @@ export async function completeWorkOrder(params: {
     },
   });
 
-  if (error || !data?.[0]) {
-    throw new Error(`Failed to complete work order: ${error || 'Unknown error'}`);
+  if (error) {
+    throw new Error(`Failed to complete work order: ${error}`);
+  }
+  if (!data?.[0]) {
+    throw new WorkflowViolationError('Work order changed while completion was in flight', [
+      `Expected status '${current.status}'; it no longer holds. Re-read the work order and retry.`,
+    ]);
   }
 
   return data[0];
 }
 
 /**
- * Assigns an internal EntireFM engineer to a work order.
+ * Assigns an internal TAFM engineer to a work order.
  * Validates engineer identity against canonical persons + organisation_memberships,
  * updates lead_engineer_id, schedules a visit, and records audit trail.
  */
@@ -1162,11 +1355,11 @@ export async function assignWorkOrderInternalEngineer(params: {
   scheduled_end_at?: string;
   session?: UserSession;
 }): Promise<{ workOrder: WorkOrder; visit: Visit }> {
-  // 1. Validate engineer is an active EntireFM team member with eligible role
+  // 1. Validate engineer is an active TAFM team member with eligible role
   const engineer = await validateInternalEngineer(params.engineer_person_id);
   if (!engineer) {
     throw new Error(
-      'Invalid or ineligible internal engineer. Must be an active EntireFM internal team member.'
+      'Invalid or ineligible internal engineer. Must be an active TAFM internal team member.'
     );
   }
 
@@ -1278,8 +1471,54 @@ export async function assignWorkOrderContractor(params: {
 export async function updateWorkOrderStatus(
   id: string,
   status: WorkStatus,
-  metadata?: { session?: UserSession; notes?: string }
+  metadata?: {
+    session?: UserSession;
+    notes?: string;
+    /** Manager override for the completion evidence gate. Audited when used. */
+    managerOverride?: boolean;
+    overrideReason?: string;
+  }
 ): Promise<WorkOrder> {
+  const isUuidRef = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id);
+  const lookupFilter = isUuidRef
+    ? `id=eq.${encodeURIComponent(id)}`
+    : `work_order_number=eq.${encodeURIComponent(id)}`;
+
+  // Resolve current state before writing. The state machine, the evidence gate
+  // and the closure check all need the status we are moving *from*; without
+  // this read the rules below cannot be applied at all.
+  const { data: existing } = await dbQuery<WorkOrder[]>(
+    `work_orders?${lookupFilter}&select=id,work_order_number,status,billing_status&limit=1`
+  );
+  const current = existing?.[0];
+  if (!current) {
+    throw new Error(`Work order not found: ${id}`);
+  }
+
+  assertWorkOrderTransition(current.work_order_number || current.id, current.status, status);
+
+  // Completion must satisfy the evidence gate (mandatory tasks done, no
+  // rejected evidence) unless a manager records an audited override.
+  if (status === 'COMPLETED' && current.status !== 'COMPLETED') {
+    const gate = await validateEvidenceGate(
+      current.id,
+      metadata?.managerOverride === true,
+      metadata?.overrideReason,
+      metadata?.session?.personId
+    );
+    if (!gate.allowed) {
+      throw new WorkflowViolationError('Completion blocked by the evidence gate', gate.blockingReasons);
+    }
+  }
+
+  // Closure has commercial prerequisites beyond the transition itself.
+  if (status === 'CLOSED' && current.status !== 'CLOSED') {
+    const closure = await validateWorkOrderClosure(current.id);
+    if (!closure.canClose) {
+      throw new WorkflowViolationError('Work order cannot be closed', closure.unresolvedReasons);
+    }
+  }
+
   const now = new Date().toISOString();
   const patchBody: Record<string, any> = {
     status,
@@ -1288,7 +1527,12 @@ export async function updateWorkOrderStatus(
 
   if (status === 'COMPLETED') {
     patchBody.actual_completion_at = now;
-    patchBody.billing_status = 'READY_FOR_BILLING';
+    // READY_TO_INVOICE is the persisted vocabulary for work_orders.billing_status
+    // (UNBILLED | WIP | READY_TO_INVOICE | INVOICED). This previously wrote
+    // READY_FOR_BILLING, which is the orchestrator's in-memory BillingState
+    // value and matches no billing query — completed work silently vanished
+    // from the unbilled queues.
+    patchBody.billing_status = 'READY_TO_INVOICE';
   } else if (status === 'CLOSED') {
     patchBody.closed_at = now;
     if (metadata?.session?.personId) {
@@ -1299,16 +1543,24 @@ export async function updateWorkOrderStatus(
     }
   }
 
-  const isUuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id);
-  const filter = isUuid ? `id=eq.${encodeURIComponent(id)}` : `work_order_number=eq.${encodeURIComponent(id)}`;
+  // Write against the exact row AND the status we validated. If a concurrent
+  // request moved the work order in between, zero rows match and we fail
+  // rather than applying a transition that was never checked.
+  const { data, error } = await dbQuery<WorkOrder[]>(
+    `work_orders?id=eq.${encodeURIComponent(current.id)}&status=eq.${encodeURIComponent(current.status)}`,
+    {
+      method: 'PATCH',
+      body: patchBody,
+    }
+  );
 
-  const { data, error } = await dbQuery<WorkOrder[]>(`work_orders?${filter}`, {
-    method: 'PATCH',
-    body: patchBody,
-  });
-
-  if (error || !data?.[0]) {
-    throw new Error(`Failed to update work order status: ${error || 'Unknown error'}`);
+  if (error) {
+    throw new Error(`Failed to update work order status: ${error}`);
+  }
+  if (!data?.[0]) {
+    throw new WorkflowViolationError('Work order changed while this update was in flight', [
+      `Expected status '${current.status}'; it no longer holds. Re-read the work order and retry.`,
+    ]);
   }
 
   return data[0];

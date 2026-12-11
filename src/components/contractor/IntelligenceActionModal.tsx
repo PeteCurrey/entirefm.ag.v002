@@ -19,7 +19,7 @@ const ACTION_LABELS: Record<ActionType, string> = {
   UPLOAD_EVIDENCE: 'Upload supporting document',
   LINK_REQUIREMENT: 'Link to compliance requirement',
   ADD_NOTE: 'Add internal note',
-  REQUEST_CLARIFICATION: 'Request EntireFM clarification',
+  REQUEST_CLARIFICATION: 'Request TAFM clarification',
   ACKNOWLEDGE: 'Acknowledge',
 };
 
@@ -80,7 +80,7 @@ export function IntelligenceActionModal({
   const tierColour = item.authorityTier === 1
     ? 'bg-blue-100 text-blue-800'
     : item.authorityTier === 2
-    ? 'bg-purple-100 text-purple-800'
+    ? 'bg-brand-tint-100 text-brand-electric-ink'
     : 'bg-gray-100 text-gray-600';
 
   return (
@@ -112,12 +112,12 @@ export function IntelligenceActionModal({
         <div className="p-6 space-y-5">
           {/* Legal notice */}
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-3 text-xs text-amber-800">
-            <strong>Important:</strong> EntireFM summaries are for awareness only. They do not constitute legal advice or impose obligations. Consult your legal or compliance adviser before taking regulatory action.
+            <strong>Important:</strong> TAFM summaries are for awareness only. They do not constitute legal advice or impose obligations. Consult your legal or compliance adviser before taking regulatory action.
           </div>
 
           {/* Summary */}
           <div>
-            <h3 className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-1">EntireFM Summary</h3>
+            <h3 className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-1">TAFM Summary</h3>
             <p className="text-sm text-gray-700 leading-relaxed">{item.entirefmSummary}</p>
           </div>
 

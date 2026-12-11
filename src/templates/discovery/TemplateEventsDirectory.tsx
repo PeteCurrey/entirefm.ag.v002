@@ -86,7 +86,7 @@ export function TemplateEventsDirectory() {
                 Facilities & Estates Management LIVE 2026
               </h2>
               <p className="text-xs sm:text-sm text-brand-silver leading-relaxed">
-                Business Design Centre, Islington, London. Connect with verified FM professionals, attend statutory Golden Thread briefings, and meet EntireFM on Stand B14.
+                Business Design Centre, Islington, London. Connect with verified FM professionals, attend statutory Golden Thread briefings, and meet TAFM on Stand B14.
               </p>
             </div>
 

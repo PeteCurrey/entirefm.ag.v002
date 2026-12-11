@@ -1,5 +1,5 @@
 /**
- * ENTIREFM AI OPERATIONAL TOOL SANDBOX & REGISTRY (Phase 0M)
+ * TAFM AI OPERATIONAL TOOL SANDBOX & REGISTRY (Phase 0M)
  * ==========================================================
  * Strict, permission-gated execution sandbox for AI models.
  *

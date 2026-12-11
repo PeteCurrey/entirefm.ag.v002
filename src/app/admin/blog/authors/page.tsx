@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import { memoryStore } from '@/server/blog/store';
 
-export const metadata: Metadata = { title: 'Authors | Blog | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Authors | Blog | TAFM Admin' };
 
 export default function AuthorsPage() {
   const authors = memoryStore.authors;

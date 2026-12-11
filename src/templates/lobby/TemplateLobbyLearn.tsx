@@ -52,7 +52,7 @@ function PathwayIcon({ id }: { id: PathwayId }) {
 
 const CONTENT_TYPE_LABELS: Record<string, string> = {
   Guide: 'bg-blue-50 text-blue-700 border-blue-200',
-  Playbook: 'bg-violet-50 text-violet-700 border-violet-200',
+  Playbook: 'bg-brand-tint-50 text-brand-electric-ink border-brand-tint-200',
   'Technical Briefing': 'bg-amber-50 text-amber-700 border-amber-200',
   Checklist: 'bg-emerald-50 text-emerald-700 border-emerald-200',
   Explainer: 'bg-neutral-100 text-neutral-700 border-neutral-200',
@@ -61,8 +61,8 @@ const CONTENT_TYPE_LABELS: Record<string, string> = {
 const LEVEL_LABELS: Record<ProfessionalLevel, string> = {
   Foundation: 'bg-sky-50 text-sky-700',
   Practitioner: 'bg-teal-50 text-teal-700',
-  Senior: 'bg-indigo-50 text-indigo-700',
-  Leadership: 'bg-purple-50 text-purple-700',
+  Senior: 'bg-brand-tint-50 text-brand-electric-ink',
+  Leadership: 'bg-brand-tint-50 text-brand-electric-ink',
   Specialist: 'bg-orange-50 text-orange-700',
 };
 
@@ -125,7 +125,7 @@ export function TemplateLobbyLearn() {
         <section className="relative bg-neutral-950 text-white overflow-hidden">
           <div
             className="absolute inset-0 bg-cover bg-center opacity-20"
-            style={{ backgroundImage: "url('/images/editorial/entirefm-corporate-corridor-2000w.webp')" }}
+            style={{ backgroundImage: "url('/images/tafm/tafm-atrium-corridor.jpg')" }}
             aria-hidden="true"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-neutral-950/60 via-neutral-950/80 to-neutral-950" aria-hidden="true" />
@@ -387,7 +387,7 @@ export function TemplateLobbyLearn() {
                   >
                     <div className="flex-1 space-y-1">
                       <div className="flex items-center gap-2 mb-2">
-                        <BookMarked className="w-4 h-4 text-violet-500 shrink-0" />
+                        <BookMarked className="w-4 h-4 text-brand-electric-ink shrink-0" />
                         <span className="text-[10px] font-mono text-neutral-400">{r.topic}</span>
                         {r.status === 'COMING_SOON' && (
                           <span className="text-[10px] font-mono bg-neutral-100 text-neutral-500 px-2 py-0.5 rounded-[2px] border border-neutral-200">Coming Soon</span>
@@ -472,10 +472,10 @@ export function TemplateLobbyLearn() {
               <div className="flex items-start gap-4">
                 <GraduationCap className="w-6 h-6 text-neutral-400 shrink-0 mt-0.5" />
                 <div className="space-y-2">
-                  <p className="text-[10px] font-mono uppercase tracking-widest text-neutral-400">EntireFM Academy</p>
+                  <p className="text-[10px] font-mono uppercase tracking-widest text-neutral-400">TAFM Academy</p>
                   <h2 className="text-lg font-light text-neutral-900">Structured learning is coming to The Lobby.</h2>
                   <p className="text-sm font-light text-neutral-500 leading-relaxed max-w-2xl">
-                    The EntireFM Academy will provide structured professional development pathways, lessons, and completion records for FM and property professionals. This architecture is in development. No courses, certificates, or CPD accreditation are currently available through this platform.
+                    The TAFM Academy will provide structured professional development pathways, lessons, and completion records for FM and property professionals. This architecture is in development. No courses, certificates, or CPD accreditation are currently available through this platform.
                   </p>
                   <Link href="/lobby/learn/academy" className="inline-flex items-center gap-1.5 text-xs text-neutral-600 hover:text-neutral-900 font-light transition-colors mt-2">
                     Learn more about the Academy <ArrowRight className="w-3.5 h-3.5" />

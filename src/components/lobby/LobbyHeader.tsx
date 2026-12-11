@@ -137,7 +137,7 @@ export function LobbyHeader({ initialDateStr }: LobbyHeaderProps = {}) {
 
         <div className="max-w-[1600px] w-full mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 sm:h-20 gap-4">
           
-          {/* Left: Return to EntireFM & The Lobby brand mark */}
+          {/* Left: Return to TAFM & The Lobby brand mark */}
           <div className="flex items-center gap-3 sm:gap-4 text-xs sm:text-sm font-light shrink-0 whitespace-nowrap">
             <Link
               href="/"
@@ -146,10 +146,10 @@ export function LobbyHeader({ initialDateStr }: LobbyHeaderProps = {}) {
                   ? 'text-neutral-600 hover:text-neutral-900'
                   : 'text-neutral-300 hover:text-white'
               }`}
-              aria-label="Return to EntireFM main site"
+              aria-label="Return to TAFM main site"
             >
               <ArrowLeft className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" />
-              <span>EntireFM.com</span>
+              <span>tafm.co.uk</span>
             </Link>
 
             <span className={isLight ? 'text-neutral-300' : 'text-white/20'}>|</span>
@@ -269,7 +269,7 @@ export function LobbyHeader({ initialDateStr }: LobbyHeaderProps = {}) {
                       : 'text-neutral-300 hover:bg-white/5 hover:text-white'
                   }`}
                 >
-                  <BookOpen className="w-4 h-4 text-purple-500 shrink-0" />
+                  <BookOpen className="w-4 h-4 text-brand-electric-ink shrink-0" />
                   <span className="whitespace-nowrap">My Research Library</span>
                 </Link>
                 <Link

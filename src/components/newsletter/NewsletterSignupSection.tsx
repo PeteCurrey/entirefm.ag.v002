@@ -63,7 +63,7 @@ export function NewsletterSignupSection({
       <div className="container-custom max-w-4xl">
         <div className="bg-brand-graphite border border-brand-edge-dark rounded-sm p-8 sm:p-10">
           <div className="flex items-center gap-2 mb-3">
-            <span className="text-[11px] uppercase tracking-widest text-pink-400 font-light">
+            <span className="text-[11px] uppercase tracking-widest text-brand-electric-bright font-light">
               THE FM BRIEFING · RECURRING PUBLICATION
             </span>
           </div>
@@ -79,15 +79,15 @@ export function NewsletterSignupSection({
 
               <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-xs text-brand-mist/60">
                 <span className="flex items-center gap-1.5">
-                  <ShieldCheck className="h-3.5 w-3.5 text-pink-400" />
+                  <ShieldCheck className="h-3.5 w-3.5 text-brand-electric-bright" />
                   Weekly cadence
                 </span>
                 <span className="flex items-center gap-1.5">
-                  <ShieldCheck className="h-3.5 w-3.5 text-pink-400" />
+                  <ShieldCheck className="h-3.5 w-3.5 text-brand-electric-bright" />
                   Statutory &amp; engineering focus
                 </span>
                 <span className="flex items-center gap-1.5">
-                  <ShieldCheck className="h-3.5 w-3.5 text-pink-400" />
+                  <ShieldCheck className="h-3.5 w-3.5 text-brand-electric-bright" />
                   One-click unsubscribe
                 </span>
               </div>
@@ -95,8 +95,8 @@ export function NewsletterSignupSection({
 
             <div className="lg:col-span-5">
               {status === 'success' ? (
-                <div className="p-6 rounded bg-brand-void border border-pink-500/40 text-center">
-                  <CheckCircle2 className="h-8 w-8 text-pink-400 mx-auto mb-2" />
+                <div className="p-6 rounded bg-brand-void border border-brand-electric/40 text-center">
+                  <CheckCircle2 className="h-8 w-8 text-brand-electric-bright mx-auto mb-2" />
                   <h4 className="text-base font-light text-white">You're Subscribed</h4>
                   <p className="text-xs text-brand-mist/70 mt-1">
                     Thank you. You will receive the next edition of The FM Briefing in your inbox.
@@ -111,7 +111,7 @@ export function NewsletterSignupSection({
                       placeholder="Work email address *"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      className="w-full bg-brand-void border border-brand-edge-dark rounded px-3.5 py-2.5 text-sm text-white placeholder:text-brand-mist/40 focus:border-pink-500 focus:outline-none"
+                      className="w-full bg-brand-void border border-brand-edge-dark rounded px-3.5 py-2.5 text-sm text-white placeholder:text-brand-mist/40 focus:border-brand-electric focus:outline-none"
                     />
                   </div>
 
@@ -121,14 +121,14 @@ export function NewsletterSignupSection({
                       placeholder="First name (optional)"
                       value={firstName}
                       onChange={(e) => setFirstName(e.target.value)}
-                      className="w-full bg-brand-void border border-brand-edge-dark rounded px-3 py-2 text-xs text-white placeholder:text-brand-mist/40 focus:border-pink-500 focus:outline-none"
+                      className="w-full bg-brand-void border border-brand-edge-dark rounded px-3 py-2 text-xs text-white placeholder:text-brand-mist/40 focus:border-brand-electric focus:outline-none"
                     />
                     <input
                       type="text"
                       placeholder="Company (optional)"
                       value={company}
                       onChange={(e) => setCompany(e.target.value)}
-                      className="w-full bg-brand-void border border-brand-edge-dark rounded px-3 py-2 text-xs text-white placeholder:text-brand-mist/40 focus:border-pink-500 focus:outline-none"
+                      className="w-full bg-brand-void border border-brand-edge-dark rounded px-3 py-2 text-xs text-white placeholder:text-brand-mist/40 focus:border-brand-electric focus:outline-none"
                     />
                   </div>
 
@@ -139,7 +139,7 @@ export function NewsletterSignupSection({
                   <button
                     type="submit"
                     disabled={status === 'loading'}
-                    className="w-full bg-pink-500 hover:bg-pink-600 text-white font-normal text-xs py-2.5 px-4 rounded transition-colors flex items-center justify-center gap-2 disabled:opacity-50"
+                    className="w-full bg-brand-electric hover:bg-brand-indigo text-white font-normal text-xs py-2.5 px-4 rounded transition-colors flex items-center justify-center gap-2 disabled:opacity-50"
                   >
                     {status === 'loading' ? (
                       'Subscribing...'
@@ -164,7 +164,7 @@ export function NewsletterSignupSection({
 }
 
 export function NewsletterInlineCard({
-  title = 'Read EntireFM without checking EntireFM',
+  title = 'Read TAFM without checking TAFM',
   subtitle = 'A concise weekly briefing covering the facilities management developments worth knowing about.',
   signupPage = '/fm-briefing',
 }: {
@@ -205,14 +205,14 @@ export function NewsletterInlineCard({
 
   return (
     <div className="bg-brand-carbon border border-brand-edge-dark rounded-sm p-6 my-8 text-white">
-      <span className="text-[10px] uppercase tracking-widest text-pink-400 font-light block mb-1">
+      <span className="text-[10px] uppercase tracking-widest text-brand-electric-bright font-light block mb-1">
         THE FM BRIEFING
       </span>
       <h3 className="text-lg font-light text-white">{title}</h3>
       <p className="text-xs text-brand-mist/75 mt-1 mb-4">{subtitle}</p>
 
       {status === 'success' ? (
-        <div className="text-xs text-pink-400 font-light flex items-center gap-1.5">
+        <div className="text-xs text-brand-electric-bright font-light flex items-center gap-1.5">
           <CheckCircle2 className="h-4 w-4" /> Thank you for subscribing.
         </div>
       ) : (
@@ -223,12 +223,12 @@ export function NewsletterInlineCard({
             placeholder="Work email address"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="flex-1 bg-brand-void border border-brand-edge-dark rounded px-3 py-2 text-xs text-white placeholder:text-brand-mist/40 focus:border-pink-500 focus:outline-none"
+            className="flex-1 bg-brand-void border border-brand-edge-dark rounded px-3 py-2 text-xs text-white placeholder:text-brand-mist/40 focus:border-brand-electric focus:outline-none"
           />
           <button
             type="submit"
             disabled={status === 'loading'}
-            className="bg-pink-500 hover:bg-pink-600 text-white font-normal text-xs py-2 px-4 rounded transition-colors whitespace-nowrap"
+            className="bg-brand-electric hover:bg-brand-indigo text-white font-normal text-xs py-2 px-4 rounded transition-colors whitespace-nowrap"
           >
             Get the Briefing
           </button>

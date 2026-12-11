@@ -1,5 +1,5 @@
 /**
- * ENTIREFM MULTIMODAL AI DOMAIN (Phase 01)
+ * TAFM MULTIMODAL AI DOMAIN (Phase 01)
  * ========================================
  * Canonical schemas and types for multimodal job analysis, evidence ingestion,
  * structured equipment & fault assessment, and asset matching.
@@ -110,7 +110,7 @@ export const MultimodalJobAssessmentSchema = z.object({
       videos_count: z.number().catch(0),
       documents_count: z.number().catch(0),
       voice_notes_count: z.number().catch(0),
-      notes: z.string().catch('Evidence reviewed by EntireFM Multimodal AI'),
+      notes: z.string().catch('Evidence reviewed by TAFM Multimodal AI'),
     })
     .catch({
       images_count: 0,

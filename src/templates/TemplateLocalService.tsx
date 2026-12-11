@@ -39,17 +39,17 @@ export function TemplateLocalService({ route, content }: TemplateProps) {
   const cityImages = (locationImages.cities as Record<string, any>)[citySlug]?.images || [];
   const heroImage = cityImages.length > 0
     ? cityImages[0].src
-    : '/images/editorial/entirefm-client-review-2000w.webp';
+    : '/images/tafm/tafm-ppm-asset-survey.jpg';
   const heroImageAlt = cityImages.length > 0
     ? cityImages[0].alt
-    : `${content.h1} delivered by EntireFM in ${city}`;
+    : `${content.h1} delivered by TAFM in ${city}`;
 
   const editorialImage = cityImages.length > 1
     ? cityImages[1].src
-    : '/images/editorial/entirefm-distribution-board-testing-2000w.webp';
+    : '/images/tafm/tafm-three-phase-eicr-testing.jpg';
   const editorialImageAlt = cityImages.length > 1
     ? cityImages[1].alt
-    : `EntireFM specialists operating in ${city}`;
+    : `TAFM specialists operating in ${city}`;
 
   const proofPills = [
     { figure: 'Direct Delivery', label: 'Certified In-House Operatives' },
@@ -62,7 +62,7 @@ export function TemplateLocalService({ route, content }: TemplateProps) {
     ? content.faqs
     : [
         {
-          question: `How quickly can EntireFM mobilize ${content.h1} in ${city}?`,
+          question: `How quickly can TAFM mobilize ${content.h1} in ${city}?`,
           answer: `We provide flexible scheduling across ${city}, including scheduled periodic visits, planned weekend/night work, and rapid dispatch for urgent commercial requirements.`,
         },
         {
@@ -71,7 +71,7 @@ export function TemplateLocalService({ route, content }: TemplateProps) {
         },
         {
           question: `Can this service be combined into a total facilities contract?`,
-          answer: `Yes. While we deliver individual specialist services, combining them with M&E, planned maintenance, and cleaning under one EntireFM agreement provides significant cost and management efficiencies.`,
+          answer: `Yes. While we deliver individual specialist services, combining them with M&E, planned maintenance, and cleaning under one TAFM agreement provides significant cost and management efficiencies.`,
         },
       ];
 

@@ -1,7 +1,7 @@
 /**
  * ADMIN VACANCIES API — /api/careers/vacancies
  * ============================================
- * Handles CRUD operations on vacancies for authenticated EntireFM Admins.
+ * Handles CRUD operations on vacancies for authenticated TAFM Admins.
  */
 
 import { NextRequest, NextResponse } from 'next/server';

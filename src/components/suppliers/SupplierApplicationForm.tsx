@@ -157,7 +157,7 @@ export function SupplierApplicationForm() {
             Supplier Application Submitted for Assurance Review
           </h3>
           <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-lg mx-auto font-light">
-            Thank you for applying to join the EntireFM Supplier &amp; Partner Network. Your application has been logged with initial status <strong className="text-slate-900 font-light">APPLICATION</strong>. Our procurement and compliance desk will review your trade scope and contact you to request certificate documentation.
+            Thank you for applying to join the TAFM Supplier &amp; Partner Network. Your application has been logged with initial status <strong className="text-slate-900 font-light">APPLICATION</strong>. Our procurement and compliance desk will review your trade scope and contact you to request certificate documentation.
           </p>
           <div className="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-center gap-4 text-xs font-normal">
             <Link href="/suppliers/how-we-work" className="text-slate-900 hover:text-brand-pink underline">
@@ -594,7 +594,7 @@ export function SupplierApplicationForm() {
                   className="mt-1 h-4 w-4 rounded border-slate-300 text-brand-pink focus:ring-brand-pink"
                 />
                 <span className="text-xs text-slate-600 leading-relaxed font-light">
-                  I consent to EntireFM processing this application for supply chain assurance and commercial qualification in accordance with the{' '}
+                  I consent to TAFM processing this application for supply chain assurance and commercial qualification in accordance with the{' '}
                   <Link href="/legal/privacy" className="text-brand-pink underline">
                     Privacy Policy
                   </Link>. *

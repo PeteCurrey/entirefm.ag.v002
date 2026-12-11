@@ -51,7 +51,7 @@ function generateSvixSignature(secret: string, svixId: string, timestamp: string
 
 async function runAllTests() {
   console.log('═══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM TRANSACTIONAL COMMS DELIVERY TRUTH TEST SUITE');
+  console.log('  TAFM TRANSACTIONAL COMMS DELIVERY TRUTH TEST SUITE');
   console.log('═══════════════════════════════════════════════════════════════\n');
 
   const originalSecret = process.env.RESEND_WEBHOOK_SECRET;
@@ -229,7 +229,7 @@ async function runAllTests() {
         created_at: new Date().toISOString(),
         data: {
           id: `test_${type}_${Date.now()}`,
-          from: 'helpdesk@updates.entirefm.com',
+          from: 'helpdesk@updates.tafm.co.uk',
           to: ['user@example.com'],
           subject: `Test ${type}`,
           created_at: new Date().toISOString(),
@@ -278,7 +278,7 @@ async function runAllTests() {
         created_at: new Date().toISOString(),
         data: {
           id: testProviderMessageId,
-          from: 'helpdesk@updates.entirefm.com',
+          from: 'helpdesk@updates.tafm.co.uk',
           to: ['client@example.com'],
           subject: 'Your job update',
           created_at: new Date().toISOString(),
@@ -305,7 +305,7 @@ async function runAllTests() {
         created_at: new Date().toISOString(),
         data: {
           id: testProviderMessageId,
-          from: 'helpdesk@updates.entirefm.com',
+          from: 'helpdesk@updates.tafm.co.uk',
           to: ['client@example.com'],
           subject: 'Your job update',
           created_at: new Date().toISOString(),
@@ -345,7 +345,7 @@ async function runAllTests() {
         created_at: new Date().toISOString(),
         data: {
           id: bouncedProviderId,
-          from: 'helpdesk@updates.entirefm.com',
+          from: 'helpdesk@updates.tafm.co.uk',
           to: ['unreachable@example.com'],
           subject: 'Critical dispatch instructions',
           created_at: new Date().toISOString(),

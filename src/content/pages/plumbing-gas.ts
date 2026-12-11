@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/plumbing-gas",
-  "title": "Commercial Plumbing & Gas Services | Plant Room Maintenance | Entire FM",
+  "title": "Commercial Plumbing & Gas Services | Plant Room Maintenance | TAFM",
   "metaDescription": "Commercial plumbing and gas engineering services across the UK. Boiler room maintenance, gas safety certification, water heaters, and pipework distribution.",
   "h1": "Commercial Plumbing & Gas Engineering Services",
   "eyebrow": "Building Services Engineering",
   "heroIntro": "Certified commercial plumbing and gas engineers delivering planned maintenance, statutory safety certification, and emergency breakdown repairs for commercial plant rooms and sanitary systems.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
   "historicIntent": "Historic commercial search intent for plumbing gas",
   "primaryIntent": "plumbing gas services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Reliable Gas & Water Infrastructure for Commercial Premises",
-      "body": "Commercial plumbing and gas systems require strict regulatory compliance and preventative maintenance to prevent business disruption, flooding, and health hazards. EntireFM manages all commercial pipework, heating plant, and sanitary infrastructure with qualified engineers."
+      "body": "Commercial plumbing and gas systems require strict regulatory compliance and preventative maintenance to prevent business disruption, flooding, and health hazards. TAFM manages all commercial pipework, heating plant, and sanitary infrastructure with qualified engineers."
     }
   ],
   "capabilities": [

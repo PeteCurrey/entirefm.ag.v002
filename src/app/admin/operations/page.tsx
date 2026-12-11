@@ -15,8 +15,9 @@ import {
   TrendingUp,
   Flame,
 } from 'lucide-react';
+import { ExceptionTriageActions } from './ExceptionTriageActions';
 
-export const metadata: Metadata = { title: 'Live Contract Control Centre | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Live Contract Control Centre | TAFM Admin' };
 
 export default async function LiveOperationsControlCentrePage() {
   const metrics = await getLiveControlMetrics();
@@ -27,8 +28,8 @@ export default async function LiveOperationsControlCentrePage() {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <span className="text-[11px] uppercase tracking-widest text-pink-400 font-light">
-            ENTIRECAFM LIVE OPERATIONS &amp; EXCEPTION CONTROL
+          <span className="text-[11px] uppercase tracking-widest text-brand-electric-bright font-light">
+            TAFM CAFM LIVE OPERATIONS &amp; EXCEPTION CONTROL
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Live Contract Control Centre</h1>
           <p className="text-sm text-zinc-400">
@@ -38,7 +39,7 @@ export default async function LiveOperationsControlCentrePage() {
         <div className="flex items-center gap-2">
           <Link
             href="/admin/operations/today"
-            className="text-xs bg-pink-600 hover:bg-pink-500 text-white font-light px-3.5 py-2 rounded-lg flex items-center gap-1.5 shadow-sm transition-colors"
+            className="text-xs bg-brand-indigo hover:bg-brand-electric text-white font-light px-3.5 py-2 rounded-lg flex items-center gap-1.5 shadow-sm transition-colors"
           >
             <Clock className="h-3.5 w-3.5" /> Today&rsquo;s Exceptions
           </Link>
@@ -65,12 +66,12 @@ export default async function LiveOperationsControlCentrePage() {
 
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
           <div className="text-zinc-500 text-[10px] uppercase font-medium">OVERDUE PPM</div>
-          <div className="mt-1 text-xl font-light text-purple-400">{metrics.overduePpmCount}</div>
+          <div className="mt-1 text-xl font-light text-brand-electric-bright">{metrics.overduePpmCount}</div>
         </div>
 
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
           <div className="text-zinc-500 text-[10px] uppercase font-medium">CRITICAL DEFECTS</div>
-          <div className="mt-1 text-xl font-light text-pink-400">{metrics.openCriticalDefectsCount}</div>
+          <div className="mt-1 text-xl font-light text-brand-electric-bright">{metrics.openCriticalDefectsCount}</div>
         </div>
 
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
@@ -131,9 +132,7 @@ export default async function LiveOperationsControlCentrePage() {
                   <td className="py-3.5 px-4 font-normal text-zinc-400">{exc.owner}</td>
                   <td className="py-3.5 px-4 text-emerald-400 font-light">{exc.status}</td>
                   <td className="py-3.5 px-4 text-right">
-                    <button className="text-xs bg-zinc-800 hover:bg-zinc-700 text-zinc-200 px-3 py-1.5 rounded font-light border border-zinc-700">
-                      Triage
-                    </button>
+                    <ExceptionTriageActions exceptionId={exc.id} status={exc.status} />
                   </td>
                 </tr>
               ))}

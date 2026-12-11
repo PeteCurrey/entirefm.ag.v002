@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPPLIER DOMAIN & ORGANISATION REPOSITORY
+ * TAFM SUPPLIER DOMAIN & ORGANISATION REPOSITORY
  * ====================================================
  * Canonical Source of Truth for:
  * 1. Supplier Domain User records (linked to canonical Supabase Auth user UUIDs)
@@ -1122,7 +1122,7 @@ export async function createSupplierOrganisation(
         return {
           success: false,
           duplicate: true,
-          error: 'This organisation may already have an EntireFM supplier account. Please contact supplier support or request access.',
+          error: 'This organisation may already have a TAFM supplier account. Please contact supplier support or request access.',
         };
       }
     }
@@ -1141,7 +1141,7 @@ export async function createSupplierOrganisation(
         return {
           success: false,
           duplicate: true,
-          error: 'This organisation may already have an EntireFM supplier account. Please contact supplier support or request access.',
+          error: 'This organisation may already have a TAFM supplier account. Please contact supplier support or request access.',
         };
       }
     }
@@ -1172,7 +1172,7 @@ export async function createSupplierOrganisation(
       return {
         success: false,
         duplicate: true,
-        error: 'This organisation may already have an EntireFM supplier account. Please contact supplier support or request access.',
+        error: 'This organisation may already have a TAFM supplier account. Please contact supplier support or request access.',
       };
     }
   }
@@ -1192,7 +1192,7 @@ export async function createSupplierOrganisation(
       return {
         success: false,
         duplicate: true,
-        error: 'This organisation may already have an EntireFM supplier account. Please contact supplier support or request access.',
+        error: 'This organisation may already have a TAFM supplier account. Please contact supplier support or request access.',
       };
     }
   }

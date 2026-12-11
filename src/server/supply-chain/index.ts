@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPPLY CHAIN DOMAIN MODULE (Phase 0B-R Operational Hardening)
+ * TAFM SUPPLY CHAIN DOMAIN MODULE (Phase 0B-R Operational Hardening)
  * ======================================================================
  * Complete Supply Chain Schema with Transparent Dispatch Candidate Matching:
  * Provider -> Location -> Resource -> Trade -> Competency -> Coverage -> Performance -> Restrictions.
@@ -213,7 +213,7 @@ export async function acceptAssignmentOffer(
 ): Promise<{ success: boolean; error?: string }> {
   if (!session) return { success: false, error: 'Authentication required' };
   const now = new Date().toISOString();
-  const { error } = await dbQuery<any>(`work_assignments?id=eq.${assignmentId}`, {
+  const { error } = await dbQuery<any>(`work_assignments?id=eq.${encodeURIComponent(assignmentId)}`, {
     method: 'PATCH',
     body: JSON.stringify({ status: 'ACCEPTED', accepted_at: now }),
   });
@@ -230,7 +230,7 @@ export async function declineAssignmentOffer(
 ): Promise<{ success: boolean; error?: string }> {
   if (!session) return { success: false, error: 'Authentication required' };
   const now = new Date().toISOString();
-  const { error } = await dbQuery<any>(`work_assignments?id=eq.${assignmentId}`, {
+  const { error } = await dbQuery<any>(`work_assignments?id=eq.${encodeURIComponent(assignmentId)}`, {
     method: 'PATCH',
     body: JSON.stringify({ status: 'REJECTED', rejection_reason: notes ? `${reason}: ${notes}` : reason, rejected_at: now }),
   });
@@ -247,13 +247,13 @@ export async function assignProviderResource(
   if (!session) return { success: false, error: 'Authentication required' };
   // Verify the engineer belongs to this contractor org
   const { data: resource } = await dbQuery<any[]>(
-    `provider_resources?person_id=eq.${engineerPersonId}&provider_org_id=eq.${session.orgId}&is_active=eq.true&select=id`
+    `provider_resources?person_id=eq.${encodeURIComponent(engineerPersonId)}&provider_org_id=eq.${encodeURIComponent(session.orgId)}&is_active=eq.true&select=id`
   );
   if (!resource || resource.length === 0) {
     return { success: false, error: 'Engineer does not belong to your organisation or is not active' };
   }
   const now = new Date().toISOString();
-  const { error } = await dbQuery<any>(`work_assignments?id=eq.${assignmentId}`, {
+  const { error } = await dbQuery<any>(`work_assignments?id=eq.${encodeURIComponent(assignmentId)}`, {
     method: 'PATCH',
     body: JSON.stringify({ assigned_person_id: engineerPersonId, updated_at: now }),
   });
@@ -269,9 +269,9 @@ export async function getContractorDashboardMetrics(
   // These queries return real counts from DB. If DB unavailable, return zeros gracefully.
   const today = new Date().toISOString().split('T')[0];
   const [offers, active, visits] = await Promise.all([
-    dbQuery<any[]>(`work_assignments?provider_org_id=eq.${orgId}&status=eq.OFFERED&select=id`),
-    dbQuery<any[]>(`work_assignments?provider_org_id=eq.${orgId}&status=in.(ACCEPTED,IN_PROGRESS)&select=id`),
-    dbQuery<any[]>(`visits?provider_org_id=eq.${orgId}&scheduled_date=eq.${today}&select=id`),
+    dbQuery<any[]>(`work_assignments?provider_org_id=eq.${encodeURIComponent(orgId)}&status=eq.OFFERED&select=id`),
+    dbQuery<any[]>(`work_assignments?provider_org_id=eq.${encodeURIComponent(orgId)}&status=in.(ACCEPTED,IN_PROGRESS)&select=id`),
+    dbQuery<any[]>(`visits?provider_org_id=eq.${encodeURIComponent(orgId)}&scheduled_date=eq.${encodeURIComponent(today)}&select=id`),
   ]);
   return {
     offersAwaitingResponse: offers.data?.length ?? 0,
@@ -284,7 +284,7 @@ export async function getContractorDashboardMetrics(
 }
 
 export async function listContractorAssignments(orgId: string, status?: string, _session?: UserSession): Promise<any[]> {
-  let endpoint = `work_assignments?provider_org_id=eq.${orgId}&order=created_at.desc&select=*`;
+  let endpoint = `work_assignments?provider_org_id=eq.${encodeURIComponent(orgId)}&order=created_at.desc&select=*`;
   if (status) endpoint += `&status=eq.${encodeURIComponent(status)}`;
   const { data } = await dbQuery<any[]>(endpoint);
   return data || [];
@@ -292,7 +292,7 @@ export async function listContractorAssignments(orgId: string, status?: string, 
 
 export async function listContractorComplianceDocuments(orgId: string, _session: UserSession): Promise<any[]> {
   const { data } = await dbQuery<any[]>(
-    `contractor_compliance_documents?provider_organisation_id=eq.${orgId}&order=created_at.desc&select=*`
+    `contractor_compliance_documents?provider_organisation_id=eq.${encodeURIComponent(orgId)}&order=created_at.desc&select=*`
   );
   return data || [];
 }
@@ -344,7 +344,7 @@ export interface ProviderPerformanceSummary {
  * Calculates canonical performance metrics for a specific provider.
  * Security enforcement:
  * - Contractor users can ONLY retrieve metrics for their own providerOrgId.
- * - EntireFM internal staff can view any provider.
+ * - TAFM internal staff can view any provider.
  */
 export async function getProviderPerformance(
   providerOrgId: string,
@@ -415,15 +415,15 @@ export async function getProviderPerformance(
 }
 
 /**
- * EntireFM Internal: List performance across all supply-chain providers.
- * Restricted to EntireFM staff only.
+ * TAFM Internal: List performance across all supply-chain providers.
+ * Restricted to TAFM staff only.
  */
 export async function listAllProviderPerformances(
   session?: UserSession | null
 ): Promise<{ success: boolean; providers?: ProviderPerformanceSummary[]; error?: string }> {
-  // If invoked in the context of a user session, ensure they are EntireFM internal
+  // If invoked in the context of a user session, ensure they are TAFM internal
   if (session && session.orgType !== 'ENTIREFM') {
-    return { success: false, error: 'FORBIDDEN: EntireFM internal access required to view cross-provider benchmark' };
+    return { success: false, error: 'FORBIDDEN: TAFM internal access required to view cross-provider benchmark' };
   }
 
   const { data: providers } = await dbQuery<any[]>(

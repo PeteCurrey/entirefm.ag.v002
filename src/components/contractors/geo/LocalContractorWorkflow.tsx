@@ -16,7 +16,7 @@ export function LocalContractorWorkflow({ locationName }: { locationName: string
         <div className="max-w-3xl space-y-3">
           <span className="eyebrow eyebrow-light">ONBOARDING &amp; DISPATCH</span>
           <h2 className="text-2xl sm:text-3xl font-extralight text-slate-900 tracking-tight">
-            How to Join the EntireFM Network in {locationName}
+            How to Join the TAFM Network in {locationName}
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 font-light leading-relaxed">
             A transparent, professional onboarding process designed to establish verified compliance before site attendance.
@@ -27,7 +27,7 @@ export function LocalContractorWorkflow({ locationName }: { locationName: string
           {steps.map((s) => (
             <div key={s.number} className="bg-white p-5 flex flex-col justify-between space-y-3">
               <div className="space-y-1">
-                <span className="text-xl font-bold font-mono text-[#EA580C]">{s.number}</span>
+                <span className="text-xl font-bold font-mono text-[#FF7A00]">{s.number}</span>
                 <h4 className="text-xs font-bold text-slate-900 uppercase tracking-wide">{s.name}</h4>
               </div>
               <p className="text-[11.5px] text-slate-600 font-light leading-relaxed">{s.desc}</p>

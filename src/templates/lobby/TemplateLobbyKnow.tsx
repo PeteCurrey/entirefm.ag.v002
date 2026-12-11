@@ -181,7 +181,7 @@ export function TemplateLobbyKnow() {
       topic: 'Water Safety',
       development: 'HSG274 Technical Guidance Review on Closed Heating/Chilled Loops',
       status: 'UNDER REVIEW',
-      statusColor: 'bg-purple-100 text-purple-900 border-purple-300',
+      statusColor: 'bg-brand-tint-100 text-brand-electric-ink border-brand-purple',
       date: 'Sep 2026',
       appliesTo: 'Commercial Central Plant & District Energy Systems',
       source: 'HSE Water Treatment Working Group',
@@ -197,7 +197,7 @@ export function TemplateLobbyKnow() {
       trend: 'Commercial Decarbonisation & High-Temp Heat Pump Retrofits',
       dataMetric: '28% YoY Increase in Gas Boiler Phase-Out Inquiries',
       period: 'Q2–Q3 2026',
-      source: 'EntireFM Procurement Directorate & BESA Market Indicators',
+      source: 'TAFM Procurement Directorate & BESA Market Indicators',
       analysis:
         'Commercial estates are phasing out aging gas calorifiers in favour of high-temperature R290/CO2 heat pumps to preserve tenant ESG covenants.',
     },
@@ -266,9 +266,9 @@ export function TemplateLobbyKnow() {
     {
       id: 'rr-01',
       title: 'The State of UK Commercial FM & Building Safety Compliance 2026',
-      category: 'EntireFM Proprietary Research',
+      category: 'TAFM Proprietary Research',
       date: 'August 2026',
-      author: 'EntireFM Technical & Advisory Directorate',
+      author: 'TAFM Technical & Advisory Directorate',
       summary:
         'A comprehensive analysis of statutory audit results across 480 commercial estates, highlighting the most prevalent failure modes in fire stopping, EICRs, and water hygiene.',
       keyFindings:
@@ -281,7 +281,7 @@ export function TemplateLobbyKnow() {
       title: 'Commercial M&E Plant Replacement Cycles & CapEx Optimization',
       category: 'Technical White Paper',
       date: 'July 2026',
-      author: 'CIBSE & EntireFM Engineering Directorate',
+      author: 'CIBSE & TAFM Engineering Directorate',
       summary:
         'Empirical lifespans of commercial chillers, AHUs, and booster pump sets under rigorous SFG20 preventative maintenance compared with reactive break-fix regimes.',
       keyFindings:
@@ -318,7 +318,7 @@ export function TemplateLobbyKnow() {
       number: '04',
       headline: 'Commercial office heating switchover: Autumn PPM checklists released.',
       whyItMatters: 'Avoid cold-weather boiler lockouts through pre-season burner and pump commissioning.',
-      source: 'EntireFM Directorate',
+      source: 'TAFM Directorate',
       topic: 'HVAC',
     },
     {
@@ -481,7 +481,7 @@ export function TemplateLobbyKnow() {
               <article className="bg-white border border-neutral-200/90 rounded-[4px] overflow-hidden shadow-2xs flex flex-col justify-between group">
                 <div className="relative h-64 sm:h-80 w-full bg-neutral-900 overflow-hidden">
                   <Image
-                    src={leadArticle.provenance?.imageUrl || '/images/editorial/entirefm-distribution-board-testing-2000w.webp'}
+                    src={leadArticle.provenance?.imageUrl || '/images/tafm/tafm-three-phase-eicr-testing.jpg'}
                     alt={leadArticle.provenance?.altText || leadArticle.title}
                     fill
                     className="object-cover object-center group-hover:scale-[1.02] transition-transform duration-700"
@@ -638,11 +638,11 @@ export function TemplateLobbyKnow() {
                   </div>
                 </div>
 
-                {/* EntireFM Analysis Block (Clearly Differentiated) */}
+                {/* TAFM Analysis Block (Clearly Differentiated) */}
                 <div className="bg-neutral-50 border-l-2 border-brand-electric p-4 rounded-r-[2px] text-xs font-light text-neutral-700 space-y-1">
                   <div className="flex items-center gap-1.5">
                     <span className="text-[10px] font-semibold uppercase tracking-wider text-brand-electric">
-                      ENTIREFM ANALYSIS &amp; RECOMMENDED NEXT STEP
+                      TAFM ANALYSIS &amp; RECOMMENDED NEXT STEP
                     </span>
                   </div>
                   <p className="leading-relaxed">{item.entireFmAnalysis}</p>
@@ -916,7 +916,7 @@ export function TemplateLobbyKnow() {
 
             <div className="bg-neutral-50 border border-neutral-200/80 rounded-[4px] p-6 space-y-4">
               <span className="text-[10px] uppercase tracking-wider font-mono text-neutral-400 block">
-                EntireFM Editorial Analysis
+                TAFM Editorial Analysis
               </span>
               <p className="text-xs font-light text-neutral-700 leading-relaxed">
                 Compliance &amp; statutory evidence gaps continue to lead industry anxiety, driven primarily by secondary enforcement notices issued under the Building Safety Act Part 4. The trend underscores that duty holders are seeking integrated audit trails rather than standalone software dashboards.
@@ -1029,7 +1029,7 @@ export function TemplateLobbyKnow() {
                   Can you spot the critical defect in this rooftop condenser bank installation?
                 </h3>
                 <p className="text-xs sm:text-sm font-light text-neutral-600 leading-relaxed">
-                  During an initial planned maintenance audit of a commercial rooftop plant deck, EntireFM mechanical engineers noted severe structure-borne low-frequency resonance transmitting into the sixth-floor boardrooms.
+                  During an initial planned maintenance audit of a commercial rooftop plant deck, TAFM mechanical engineers noted severe structure-borne low-frequency resonance transmitting into the sixth-floor boardrooms.
                 </p>
               </div>
 
@@ -1244,7 +1244,7 @@ export function TemplateLobbyKnow() {
               Get the intelligence that matters, without the noise.
             </h2>
             <p className="text-xs sm:text-sm font-light text-neutral-600 leading-relaxed">
-              EntireFM brings together verified statutory intelligence, engineering insights, and practical tools to support the directors and practitioners running the UK&apos;s commercial estates.
+              TAFM brings together verified statutory intelligence, engineering insights, and practical tools to support the directors and practitioners running the UK&apos;s commercial estates.
             </p>
           </div>
 

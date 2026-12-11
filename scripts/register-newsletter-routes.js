@@ -13,7 +13,7 @@ const newRoutes = [
     routeType: 'resource',
     protected: true,
     indexable: true,
-    canonical: 'https://www.entirefm.com/fm-briefing',
+    canonical: 'https://www.tafm.co.uk/fm-briefing',
     sitemapGroup: 'resources',
     historicSources: [],
   },
@@ -22,7 +22,7 @@ const newRoutes = [
     routeType: 'resource',
     protected: true,
     indexable: false, // Preference/unsubscribe pages are noindex
-    canonical: 'https://www.entirefm.com/fm-briefing/unsubscribe',
+    canonical: 'https://www.tafm.co.uk/fm-briefing/unsubscribe',
     sitemapGroup: 'resources',
     historicSources: [],
   },

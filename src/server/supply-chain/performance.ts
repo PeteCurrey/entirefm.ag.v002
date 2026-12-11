@@ -48,10 +48,10 @@ export async function getProviderPerformance(
 ): Promise<ProviderPerformanceMetrics | null> {
   const [woRes, siRes, compRes] = await Promise.all([
     dbQuery<any[]>(
-      `work_orders?assigned_provider_id=eq.${encodeURIComponent(providerId)}&created_at=gte.${fromDate}&created_at=lte.${toDate}&select=id,status,sla_target_hours,sla_met,first_attendance_at,completed_at,created_at`
+      `work_orders?assigned_provider_id=eq.${encodeURIComponent(providerId)}&created_at=gte.${encodeURIComponent(fromDate)}&created_at=lte.${encodeURIComponent(toDate)}&select=id,status,sla_target_hours,sla_met,first_attendance_at,completed_at,created_at`
     ),
     dbQuery<any[]>(
-      `supplier_invoices?supplier_id=eq.${encodeURIComponent(providerId)}&invoice_date=gte.${fromDate}&invoice_date=lte.${toDate}&select=id,total_gbp,match_status,match_variance_pct`
+      `supplier_invoices?supplier_id=eq.${encodeURIComponent(providerId)}&invoice_date=gte.${encodeURIComponent(fromDate)}&invoice_date=lte.${encodeURIComponent(toDate)}&select=id,total_gbp,match_status,match_variance_pct`
     ),
     dbQuery<any[]>(
       `contractor_compliance_documents?provider_organisation_id=eq.${encodeURIComponent(providerId)}&is_current=eq.true&select=id,document_type,expiry_date,review_status`

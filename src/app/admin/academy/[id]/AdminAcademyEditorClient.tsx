@@ -483,7 +483,7 @@ export function AdminAcademyEditorClient({ initialPath, initialAssessment, isNew
             <span className="text-xs font-semibold text-amber-800">🔐 Admin-only:</span>
             <span className="text-xs text-amber-700">
               Correct answers (correctOptionId) are stored server-side and never served to member
-              assessment requests. This view is gated to authenticated EntireFM administrators only.
+              assessment requests. This view is gated to authenticated TAFM administrators only.
             </span>
           </div>
 

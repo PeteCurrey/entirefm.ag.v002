@@ -19,7 +19,7 @@ const STEP_ACCENT: Record<string, { active: string; done: string; line: string }
   blue: { active: 'border-blue-500 bg-blue-500/10 text-blue-300', done: 'bg-blue-600 border-blue-600 text-white', line: 'bg-blue-600' },
   emerald: { active: 'border-emerald-500 bg-emerald-500/10 text-emerald-300', done: 'bg-emerald-600 border-emerald-600 text-white', line: 'bg-emerald-600' },
   amber: { active: 'border-amber-500 bg-amber-500/10 text-amber-300', done: 'bg-amber-600 border-amber-600 text-white', line: 'bg-amber-600' },
-  violet: { active: 'border-violet-500 bg-violet-500/10 text-violet-300', done: 'bg-violet-600 border-violet-600 text-white', line: 'bg-violet-600' },
+  violet: { active: 'border-brand-electric bg-brand-electric/10 text-brand-electric-bright', done: 'bg-brand-electric border-brand-electric text-white', line: 'bg-brand-electric' },
 };
 
 export function StepProgress({ steps, currentStep, accent = 'pink' }: StepProgressProps) {

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM UNIFIED OPERATIONS PLATFORM
+ * TAFM UNIFIED OPERATIONS PLATFORM
  * PHASE 0I-PRE VERIFICATION TEST SUITE
  * ====================================
  * Verifies:
@@ -37,7 +37,7 @@ function assert(condition: boolean, name: string) {
 }
 
 console.log('\n================================================================');
-console.log('ENTIREFM PHASE 0I-PRE VERIFICATION SUITE');
+console.log('TAFM PHASE 0I-PRE VERIFICATION SUITE');
 console.log('Production Data Truth + SimPRO Migration Centre');
 console.log('================================================================\n');
 

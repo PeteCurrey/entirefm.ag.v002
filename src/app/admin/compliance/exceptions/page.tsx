@@ -18,7 +18,7 @@ export default async function ComplianceExceptionsPage() {
         action={
           <Link
             href="/admin/compliance"
-            className="rounded border border-[#E8E8E5] bg-white px-3.5 py-1.5 text-[12.5px] font-normal text-white hover:bg-white"
+            className="rounded border border-[#E4E7ED] bg-white px-3.5 py-1.5 text-[12.5px] font-normal text-[#0b132b] hover:bg-[#FBFBFA]"
           >
             ← Command Centre
           </Link>
@@ -26,10 +26,10 @@ export default async function ComplianceExceptionsPage() {
       />
 
       {exceptions.length > 0 ? (
-        <div className="overflow-x-auto rounded-lg border border-[#E8E8E5] bg-white shadow-sm">
+        <div className="overflow-x-auto rounded-lg border border-[#E4E7ED] bg-white shadow-sm">
           <table className="w-full min-w-[64rem] border-collapse text-left text-[12.5px]">
             <thead>
-              <tr className="border-b border-[#E8E8E5] font-medium text-[10.5px] uppercase tracking-wider text-[#9A9A95]">
+              <tr className="border-b border-[#E4E7ED] font-medium text-[10.5px] uppercase tracking-wider text-[#9A9A95]">
                 <th className="px-5 py-3">Site / Scope</th>
                 <th className="px-5 py-3">Exception Type & Reason</th>
                 <th className="px-5 py-3">Severity</th>
@@ -38,18 +38,18 @@ export default async function ComplianceExceptionsPage() {
                 <th className="px-5 py-3">Opened At</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E8E8E5]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {exceptions.map((exc) => (
-                <tr key={exc.id} className="text-[#6D6D68] hover:bg-[#FAFAF8]">
+                <tr key={exc.id} className="text-[#566378] hover:bg-[#FBFBFA]">
                   <td className="px-5 py-4">
-                    <div className="font-light text-[#111111]">{exc.site?.name || 'Site'}</div>
+                    <div className="font-light text-[#0b132b]">{exc.site?.name || 'Site'}</div>
                     <div className="text-[11.5px] text-[#9A9A95]">
                       {exc.asset?.name || 'System Level Exception'}
                     </div>
                   </td>
                   <td className="px-5 py-4 max-w-xs">
-                    <div className="font-normal text-[#111111]">{exc.exception_type}</div>
-                    <div className="text-[11.5px] text-[#6D6D68] line-clamp-2">{exc.reason}</div>
+                    <div className="font-normal text-[#0b132b]">{exc.exception_type}</div>
+                    <div className="text-[11.5px] text-[#566378] line-clamp-2">{exc.reason}</div>
                   </td>
                   <td className="px-5 py-4">
                     <span

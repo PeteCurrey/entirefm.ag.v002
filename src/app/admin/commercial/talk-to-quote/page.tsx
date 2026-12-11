@@ -29,7 +29,7 @@ export default async function TalkToQuoteDeskPage() {
             </span>
             <Link
               href="/admin/commercial/quotes"
-              className="rounded bg-white px-3 py-1.5 text-[12px] font-normal text-[#6D6D68] border border-[#E8E8E5] hover:text-white"
+              className="rounded bg-white px-3 py-1.5 text-[12px] font-normal text-[#566378] border border-[#E4E7ED] hover:text-[#0b132b]"
             >
               All Quotes →
             </Link>
@@ -38,17 +38,17 @@ export default async function TalkToQuoteDeskPage() {
       />
 
       {/* Overview Banner */}
-      <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-5">
+      <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-5">
         <div className="flex items-start gap-4">
           <div className="rounded-md bg-brand-electric/15 p-2.5 text-brand-electric-bright">
             <Mic className="w-5 h-5 text-brand-electric" />
           </div>
           <div>
-            <h3 className="text-[13px] font-semibold text-[#111111]">
+            <h3 className="text-[13px] font-semibold text-[#0b132b]">
               Mobile Engineer Voice Intelligence &amp; Quotation Engine
             </h3>
-            <p className="mt-1 text-[12.5px] text-[#6D6D68] leading-relaxed">
-              Field engineers walk plant rooms, dictate equipment faults and required scopes on mobile devices. EntireCAFM identifies assets against the asset register, enriches with trade rate cards and supplier catalogues, and generates professional commercial quotations ready for deployment.
+            <p className="mt-1 text-[12.5px] text-[#566378] leading-relaxed">
+              Field engineers walk plant rooms, dictate equipment faults and required scopes on mobile devices. TAFM CAFM identifies assets against the asset register, enriches with trade rate cards and supplier catalogues, and generates professional commercial quotations ready for deployment.
             </p>
           </div>
         </div>
@@ -57,7 +57,7 @@ export default async function TalkToQuoteDeskPage() {
       {/* Sessions Intake Queue */}
       <div className="space-y-4">
         <div className="flex items-center justify-between">
-          <h3 className="font-medium text-[12px] uppercase tracking-wider text-[#6D6D68]">
+          <h3 className="font-medium text-[12px] uppercase tracking-wider text-[#566378]">
             Incoming Field Quotations &amp; Sessions ({ttqSessions.length})
           </h3>
         </div>
@@ -72,7 +72,7 @@ export default async function TalkToQuoteDeskPage() {
               return (
                 <div
                   key={s.id}
-                  className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-5 space-y-4 hover:border-brand-electric/40 transition-colors"
+                  className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-5 space-y-4 hover:border-brand-electric/40 transition-colors"
                 >
                   <div className="flex items-start justify-between">
                     <div>
@@ -80,14 +80,14 @@ export default async function TalkToQuoteDeskPage() {
                         <span className="rounded bg-brand-electric/15 px-2 py-0.5 font-semibold text-[10.5px] text-brand-electric-bright">
                           {s.quote?.quote_number || `Session ${s.id.slice(0, 8)}`}
                         </span>
-                        <span className="text-[10px] text-[#9A9A95] bg-[#FAFAF8] border border-[#E8E8E5] px-1.5 py-0.2 rounded">
+                        <span className="text-[10px] text-[#9A9A95] bg-[#FBFBFA] border border-[#E4E7ED] px-1.5 py-0.2 rounded">
                           {s.status}
                         </span>
                       </div>
-                      <h4 className="mt-2 text-[13px] font-medium text-[#111111]">
+                      <h4 className="mt-2 text-[13px] font-medium text-[#0b132b]">
                         {ext.faultDescription || 'Field remedial recommendation'}
                       </h4>
-                      <div className="text-[11px] text-[#6D6D68] mt-0.5">
+                      <div className="text-[11px] text-[#566378] mt-0.5">
                         Site: <strong>{s.site?.name || ext.siteName || 'Site Asset'}</strong> &bull; Asset: <strong>{ext.assetReference || ext.assetName || 'Equipment'}</strong>
                       </div>
                     </div>
@@ -96,14 +96,14 @@ export default async function TalkToQuoteDeskPage() {
                     </span>
                   </div>
 
-                  <div className="grid grid-cols-3 gap-2 rounded border border-[#E8E8E5] bg-[#FAFAF8] p-3 text-[11.5px] font-normal">
+                  <div className="grid grid-cols-3 gap-2 rounded border border-[#E4E7ED] bg-[#FBFBFA] p-3 text-[11.5px] font-normal">
                     <div>
                       <span className="text-[#9A9A95] block text-[10px]">Engineer</span>
-                      <span className="text-[#111111] font-medium">{engName}</span>
+                      <span className="text-[#0b132b] font-medium">{engName}</span>
                     </div>
                     <div>
                       <span className="text-[#9A9A95] block text-[10px]">Labour / Parts</span>
-                      <span className="text-[#111111] font-medium">
+                      <span className="text-[#0b132b] font-medium">
                         {enrich.labour?.estimatedHours || 2}h &bull; {enrich.parts?.length || 0} part(s)
                       </span>
                     </div>
@@ -115,8 +115,8 @@ export default async function TalkToQuoteDeskPage() {
                     </div>
                   </div>
 
-                  <div className="flex items-center justify-between pt-2 border-t border-[#E8E8E5]">
-                    <span className="font-medium text-[11.5px] text-[#111111]">
+                  <div className="flex items-center justify-between pt-2 border-t border-[#E4E7ED]">
+                    <span className="font-medium text-[11.5px] text-[#0b132b]">
                       {s.quote?.total_amount_gbp ? `Total: £${Number(s.quote.total_amount_gbp).toFixed(2)} (inc VAT)` : 'Draft in progress'}
                     </span>
                     {s.quote_id ? (

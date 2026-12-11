@@ -2,7 +2,7 @@
  * SITE360 CLIENT PROPERTY VIEW ROUTE — /clients/sites/[id]
  * =========================================================
  * Single operational view of a property and the FM services
- * EntireFM delivers across it. Strict tenant isolation.
+ * TAFM delivers across it. Strict tenant isolation.
  */
 
 import React from 'react';
@@ -13,7 +13,7 @@ import { dbQuery } from '@/server/db/client';
 import { Site360ClientView } from './Site360ClientView';
 
 export const metadata: Metadata = {
-  title: 'Site360 Property View | Client Portal — EntireFM',
+  title: { absolute: 'Site360 Property View | Client Portal — TAFM' },
   description: 'Single operational view of your property and associated FM services.',
   robots: { index: false, follow: false, nocache: true },
 };

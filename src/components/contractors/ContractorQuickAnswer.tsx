@@ -15,10 +15,10 @@ export function ContractorQuickAnswer({
   readTime = '4 min read',
 }: ContractorQuickAnswerProps) {
   return (
-    <div className="bg-[#FAF9FB] border-l-4 border-l-[#EA580C] border-y border-r border-slate-200 p-6 sm:p-8 rounded-r-sm shadow-xs space-y-4">
+    <div className="bg-[#FAF9FB] border-l-4 border-l-[#FF7A00] border-y border-r border-slate-200 p-6 sm:p-8 rounded-r-sm shadow-xs space-y-4">
       <div className="flex items-center justify-between gap-4 border-b border-slate-200/80 pb-3">
-        <div className="flex items-center gap-2 text-xs font-mono font-semibold text-[#EA580C] uppercase tracking-wider">
-          <Zap className="w-4 h-4 text-[#EA580C]" />
+        <div className="flex items-center gap-2 text-xs font-mono font-semibold text-[#FF7A00] uppercase tracking-wider">
+          <Zap className="w-4 h-4 text-[#FF7A00]" />
           <span>Quick Summary // {readTime}</span>
         </div>
         <span className="text-[11px] font-mono text-slate-500">UK Compliance Standard</span>
@@ -41,7 +41,7 @@ export function ContractorQuickAnswer({
           <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700 font-light">
             {keyPoints.map((point, idx) => (
               <li key={idx} className="flex items-start gap-2">
-                <CheckCircle2 className="w-3.5 h-3.5 text-[#EA580C] shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#FF7A00] shrink-0 mt-0.5" />
                 <span>{point}</span>
               </li>
             ))}

@@ -10,11 +10,11 @@ export function LobbyAcademyTeaser() {
       <div className="relative z-10 grid lg:grid-cols-[1.4fr_1fr] items-center gap-8 lg:gap-12">
         <div className="space-y-4">
           <div className="flex items-center gap-2">
-            <span className="flex h-6 w-6 items-center justify-center rounded-sm bg-purple-500/20 text-purple-300 border border-purple-500/40 text-xs">
+            <span className="flex h-6 w-6 items-center justify-center rounded-sm bg-brand-electric/20 text-brand-electric-bright border border-brand-electric/40 text-xs">
               <GraduationCap className="w-3.5 h-3.5" />
             </span>
-            <span className="text-xs font-normal uppercase tracking-[0.2em] text-purple-300">
-              COMING NEXT · ENTIREFM ACADEMY
+            <span className="text-xs font-normal uppercase tracking-[0.2em] text-brand-electric-bright">
+              COMING NEXT · TAFM ACADEMY
             </span>
           </div>
 
@@ -23,7 +23,7 @@ export function LobbyAcademyTeaser() {
           </h3>
 
           <p className="text-sm font-light text-brand-mist/80 leading-relaxed text-pretty">
-            While <strong className="font-normal text-white">The Lobby</strong> is where UK facilities professionals come every day to know what’s changed and get practical tools, <strong className="font-normal text-white">EntireFM Academy</strong> is being engineered as the hands-on operational learning environment for estate teams and building custodians.
+            While <strong className="font-normal text-white">The Lobby</strong> is where UK facilities professionals come every day to know what’s changed and get practical tools, <strong className="font-normal text-white">TAFM Academy</strong> is being engineered as the hands-on operational learning environment for estate teams and building custodians.
           </p>
         </div>
 
@@ -40,7 +40,7 @@ export function LobbyAcademyTeaser() {
           <div className="pt-2">
             <Link
               href="/academy"
-              className="inline-flex items-center gap-2 text-xs font-normal text-purple-300 hover:text-white transition-colors"
+              className="inline-flex items-center gap-2 text-xs font-normal text-brand-electric-bright hover:text-white transition-colors"
             >
               <span>Preview current Academy fundamentals</span>
               <ArrowRight className="w-3.5 h-3.5" />

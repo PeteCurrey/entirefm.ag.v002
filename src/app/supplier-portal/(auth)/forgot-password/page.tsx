@@ -16,7 +16,7 @@ export default async function ForgotPasswordPage({ searchParams }: Props) {
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
           <Link href="/" className="flex items-center gap-3">
             <span className="text-[17px] font-light tracking-tight text-white">
-              Entire<span className="font-light text-brand-pink">FM</span>
+              T<span className="font-light text-brand-pink">A</span>FM
             </span>
             <span className="rounded border border-slate-700 bg-slate-900/60 px-2 py-0.5 font-light text-[10.5px] uppercase tracking-wider text-slate-400">
               Supplier Portal
@@ -50,8 +50,8 @@ export default async function ForgotPasswordPage({ searchParams }: Props) {
                   )}
                   <p className="mt-3 text-[12px] text-slate-500">
                     Didn&apos;t receive it? Check your spam folder or contact{' '}
-                    <a href="mailto:supplier-support@entirefm.com" className="text-brand-pink hover:underline">
-                      supplier-support@entirefm.com
+                    <a href="mailto:supplier-support@tafm.co.uk" className="text-brand-pink hover:underline">
+                      supplier-support@tafm.co.uk
                     </a>
                   </p>
                 </div>
@@ -123,7 +123,7 @@ export default async function ForgotPasswordPage({ searchParams }: Props) {
       </main>
 
       <footer className="border-t border-slate-800/60 py-4 text-center text-[11px] text-slate-500">
-        EntireFM Partner Network · Secure Supplier Portal
+        TAFM Partner Network · Secure Supplier Portal
       </footer>
     </div>
   );

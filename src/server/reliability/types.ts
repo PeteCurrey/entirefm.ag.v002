@@ -1,5 +1,5 @@
 /**
- * ENTIREFM RELIABILITY INTELLIGENCE — TYPE DEFINITIONS (Phase 0L)
+ * TAFM RELIABILITY INTELLIGENCE — TYPE DEFINITIONS (Phase 0L)
  * ================================================================
  * Canonical types for deterministic anomaly detection, reliability signals,
  * baseline computation, and the Asset Reliability Profile.

@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 export const droneInspectionPlannerRecord: ContentRecord = {
   path: '/tools/drone-inspection-planner',
-  title: 'Drone Inspection Planner | Build an Aerial Survey Brief | Entire FM',
+  title: 'Drone Inspection Planner | Build an Aerial Survey Brief | TAFM',
   metaDescription: 'Configure your commercial drone survey requirement. Answer a few brief questions about your building, roof, or estate to receive a structured inspection recommendation.',
   h1: 'Commercial Drone Inspection Planner',
   eyebrow: 'INTERACTIVE SURVEY CONFIGURATOR',
-  heroIntro: 'Tell us about the building, asset or site you need inspected. EntireFM will use your answers to recommend an appropriate inspection approach and create a structured survey brief for our team.',
+  heroIntro: 'Tell us about the building, asset or site you need inspected. TAFM will use your answers to recommend an appropriate inspection approach and create a structured survey brief for our team.',
   heroDescription: 'From single-building roof leaks to estate-wide planned maintenance and multi-storey façade audits, get a transparent scope and deliverable recommendations in minutes.',
-  heroImage: '/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp',
+  heroImage: '/images/tafm/tafm-building-safety-facade.jpg',
   historicIntent: 'Interactive planning tool for commercial drone inspections, surveys, and asset thermography',
   primaryIntent: 'commercial drone inspection planner',
   secondaryIntents: [
@@ -55,7 +55,7 @@ export const droneInspectionPlannerRecord: ContentRecord = {
       tag: 'Deliverables',
     },
     {
-      name: 'EntireFM Remediation Integration',
+      name: 'TAFM Remediation Integration',
       description: 'Bridges aerial survey findings with direct physical repairs via our in-house roofing, rope access, and M&E engineering divisions.',
       tag: 'Remediation Bridge',
     },
@@ -72,12 +72,12 @@ export const droneInspectionPlannerRecord: ContentRecord = {
       answer: 'No. Commercial drone inspections require site-specific risk assessment, airspace authorisation, and operational planning. The planner provides a structured technical recommendation and qualitative scope, which our aviation operations team then reviews to provide a formal proposal.',
     },
     {
-      question: 'How does EntireFM use the answers I submit?',
+      question: 'How does TAFM use the answers I submit?',
       answer: 'Your answers generate a structured drone survey brief for our regional aviation and surveying teams. We use the building height, asset area, and urgency to evaluate flight permissions and prepare an actionable inspection plan.',
     },
     {
-      question: 'Can EntireFM carry out physical repairs if the drone finds defects?',
-      answer: 'Yes. Unlike standalone drone photography pilots, EntireFM is a multi-disciplinary facilities management and building engineering firm. We self-deliver rope access, BMU maintenance, commercial roofing repairs, M&E servicing, and drainage clearance.',
+      question: 'Can TAFM carry out physical repairs if the drone finds defects?',
+      answer: 'Yes. Unlike standalone drone photography pilots, TAFM is a multi-disciplinary facilities management and building engineering firm. We self-deliver rope access, BMU maintenance, commercial roofing repairs, M&E servicing, and drainage clearance.',
     },
     {
       question: 'Are drone inspections safe for occupied commercial buildings?',

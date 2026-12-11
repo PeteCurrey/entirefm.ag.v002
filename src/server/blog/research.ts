@@ -23,7 +23,7 @@ const RESEARCH_TOPIC_CANDIDATES: DiscoveredTopicSeed[] = [
     categorySlug: 'compliance-safety',
     whyNow: 'Higher-Risk Buildings (HRB) regulations mandating verified digital operations records for commercial assets.',
     intent: 'golden thread facilities management building safety act digital asset data requirements',
-    commercialValue: 'Connects to EntireFM asset registry verification, CAFM implementation, and compliance audits.',
+    commercialValue: 'Connects to TAFM asset registry verification, CAFM implementation, and compliance audits.',
     sources: [
       { name: 'GOV.UK Building Safety Regulator', url: 'https://www.gov.uk/guidance/the-building-safety-regulator', publisher: 'HSE' },
       { name: 'CIBSE Technical Guide: Digital Management', url: 'https://www.cibse.org', publisher: 'CIBSE' },
@@ -36,7 +36,7 @@ const RESEARCH_TOPIC_CANDIDATES: DiscoveredTopicSeed[] = [
     categorySlug: 'engineering-me',
     whyNow: 'Planning authorities and acoustic environmental health officers enforcing stricter dBA noise limits on rooftop commercial heat pumps.',
     intent: 'commercial heat pump installation acoustic enclosure rooftop weight bearing facilities',
-    commercialValue: 'Showcases EntireFM mechanical engineering, structural site surveys, and chiller replacement.',
+    commercialValue: 'Showcases TAFM mechanical engineering, structural site surveys, and chiller replacement.',
     sources: [
       { name: 'BESA Heat Pump Guidance Bulletin', url: 'https://www.thebesa.com', publisher: 'BESA' },
       { name: 'CIBSE AM16 Biomass and Heat Pump Integration', url: 'https://www.cibse.org', publisher: 'CIBSE' },
@@ -49,7 +49,7 @@ const RESEARCH_TOPIC_CANDIDATES: DiscoveredTopicSeed[] = [
     categorySlug: 'energy-sustainability',
     whyNow: 'Heat Network (Metering and Billing) Regulations updates requiring accurate sub-metering in multi-tenant commercial office buildings.',
     intent: 'commercial sub metering regulations tenant billing heat network compliance',
-    commercialValue: 'Directly positions EntireFM electrical metering, M&E services, and landlord service charge reporting.',
+    commercialValue: 'Directly positions TAFM electrical metering, M&E services, and landlord service charge reporting.',
     sources: [
       { name: 'Office for Product Safety and Standards (OPSS)', url: 'https://www.gov.uk/guidance/heat-networks', publisher: 'Department for Energy Security and Net Zero' },
     ],
@@ -61,7 +61,7 @@ const RESEARCH_TOPIC_CANDIDATES: DiscoveredTopicSeed[] = [
     categorySlug: 'compliance-safety',
     whyNow: 'HSE targeted inspections on commercial premises with intermittent occupancy and dead-legs in domestic water distribution.',
     intent: 'legionella risk assessment TMV servicing frequency ACOP L8 commercial buildings',
-    commercialValue: 'Drives enquiries to EntireFM Legionella water hygiene and monthly temperature logging services.',
+    commercialValue: 'Drives enquiries to TAFM Legionella water hygiene and monthly temperature logging services.',
     sources: [
       { name: 'HSE ACOP L8 Approved Code of Practice', url: 'https://www.hse.gov.uk/legionnaires/books.htm', publisher: 'Health and Safety Executive' },
       { name: 'Legionella Control Association (LCA)', url: 'https://www.legionellacontrol.org.uk', publisher: 'LCA' },
@@ -74,7 +74,7 @@ const RESEARCH_TOPIC_CANDIDATES: DiscoveredTopicSeed[] = [
     categorySlug: 'fm-strategy',
     whyNow: 'Boardrooms scrutinizing estate capital expenditures amidst rising M&E parts lead times and inflation.',
     intent: 'deferred maintenance cost calculation asset depreciation risk commercial property',
-    commercialValue: 'Persuades property managers to switch from reactive break-fix to structured EntireFM PPM contracts.',
+    commercialValue: 'Persuades property managers to switch from reactive break-fix to structured TAFM PPM contracts.',
     sources: [
       { name: 'RICS Property Maintenance Guidance', url: 'https://www.rics.org', publisher: 'RICS' },
       { name: 'IWFM Business Case for Maintenance', url: 'https://www.iwfm.org.uk', publisher: 'IWFM' },
@@ -97,7 +97,7 @@ export async function runTopicDiscovery(): Promise<BlogTopicOpportunity[]> {
     const alreadyExists = existingTopics.some(t => t.title.toLowerCase() === candidate.title.toLowerCase());
     if (alreadyExists) continue;
 
-    // Check collision against EntireFM route estate and existing posts
+    // Check collision against TAFM route estate and existing posts
     const { risk, collisions } = checkSearchIntentCollision(candidate.title, candidate.intent);
     
     let collisionStatus: BlogTopicOpportunity['collisionStatus'] = 'NO_COLLISION';

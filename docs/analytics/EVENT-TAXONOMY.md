@@ -1,7 +1,7 @@
-# EntireFM Analytics Event Taxonomy
+# TAFM Analytics Event Taxonomy
 
 ## Overview
-This document defines the strict, authoritative event taxonomy for the EntireFM analytics and attribution layer.
+This document defines the strict, authoritative event taxonomy for the TAFM analytics and attribution layer.
 
 ---
 
@@ -13,7 +13,7 @@ Under no circumstances may personal data (names, email addresses, phone numbers,
 ## Event Definitions
 
 ### 1. `page_view`
-- **Trigger**: User navigates to any URL in the EntireFM estate.
+- **Trigger**: User navigates to any URL in the TAFM estate.
 - **Allowed Parameters**: `path`, `page_type`, `referrer`.
 - **Prohibited Parameters**: User email, personal search query, query string PII.
 

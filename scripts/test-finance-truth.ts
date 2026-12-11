@@ -1,5 +1,5 @@
 /**
- * EntireFM Phase 0H-R: Finance Truth & Integration Verification
+ * TAFM Phase 0H-R: Finance Truth & Integration Verification
  * ==============================================================
  * Tests:
  *   1.  Tolerance hierarchy resolution (5 tiers)

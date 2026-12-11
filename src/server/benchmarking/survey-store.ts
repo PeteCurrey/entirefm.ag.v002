@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ANNUAL "STATE OF UK FM" BENCHMARKING STORE
+ * TAFM ANNUAL "STATE OF UK FM" BENCHMARKING STORE
  * =====================================================
  * Manages survey intake, computes authentic aggregated benchmarks,
  * and writes/reads pre-computed quarterly snapshots.
@@ -139,7 +139,7 @@ export async function getMemberSurveyResponse(
   memberId: string
 ): Promise<AnnualSurveyResponse | null> {
   const { data, error } = await dbQuery<any[]>(
-    `lobby_annual_survey_responses?year=eq.${year}&member_id=eq.${encodeURIComponent(memberId)}&limit=1`
+    `lobby_annual_survey_responses?year=eq.${encodeURIComponent(year)}&member_id=eq.${encodeURIComponent(memberId)}&limit=1`
   );
   if (error) throw new Error(`Failed to fetch survey response: ${error}`);
   if (!data || data.length === 0) return null;
@@ -174,7 +174,7 @@ async function fetchVerifiedRows(year: number): Promise<any[]> {
   // PostgREST syntax: gte filter on created_at.
   const launchEncoded = encodeURIComponent(APP_LAUNCH_DATE);
   const { data, error } = await dbQuery<any[]>(
-    `lobby_annual_survey_responses?year=eq.${year}&created_at=gte.${launchEncoded}&order=created_at.asc`
+    `lobby_annual_survey_responses?year=eq.${encodeURIComponent(year)}&created_at=gte.${launchEncoded}&order=created_at.asc`
   );
 
   if (error) throw new Error(`DB error fetching survey rows: ${error}`);
@@ -297,7 +297,7 @@ export async function computeAndSnapshotReport(
  */
 export async function getLatestSnapshot(year: number = new Date().getFullYear()): Promise<BenchmarkSnapshot | null> {
   const { data, error } = await dbQuery<any[]>(
-    `pulse_benchmark_snapshots?year=eq.${year}&order=run_at.desc&limit=1`
+    `pulse_benchmark_snapshots?year=eq.${encodeURIComponent(year)}&order=run_at.desc&limit=1`
   );
 
   if (error) throw new Error(`Failed to fetch benchmark snapshot: ${error}`);
@@ -320,7 +320,7 @@ export async function getLatestSnapshot(year: number = new Date().getFullYear())
  */
 export async function getSnapshotHistory(year: number = new Date().getFullYear()): Promise<BenchmarkSnapshot[]> {
   const { data, error } = await dbQuery<any[]>(
-    `pulse_benchmark_snapshots?year=eq.${year}&order=run_at.desc&limit=20`
+    `pulse_benchmark_snapshots?year=eq.${encodeURIComponent(year)}&order=run_at.desc&limit=20`
   );
 
   if (error) throw new Error(`Failed to fetch snapshot history: ${error}`);
@@ -356,7 +356,7 @@ export async function getAdminCutCounts(year: number = new Date().getFullYear())
 }> {
   const launchEncoded = encodeURIComponent(APP_LAUNCH_DATE);
   const { data, error } = await dbQuery<any[]>(
-    `lobby_annual_survey_responses?year=eq.${year}&created_at=gte.${launchEncoded}&order=created_at.asc`
+    `lobby_annual_survey_responses?year=eq.${encodeURIComponent(year)}&created_at=gte.${launchEncoded}&order=created_at.asc`
   );
 
   if (error) throw new Error(`DB error fetching admin cut counts: ${error}`);

@@ -16,7 +16,7 @@ export default async function SupplierLandscapePage() {
             MULTI-DIMENSIONAL STRATEGY MATRIX
           </span>
           <h1 className="text-2xl font-extralight text-slate-900 mt-1">
-            The EntireFM Partnership Landscape
+            The TAFM Partnership Landscape
           </h1>
           <p className="text-xs text-slate-600 font-light mt-1">
             Cross-discipline visibility of all approved contractors, regional SMEs, OEMs, and technology partners.

@@ -1,5 +1,5 @@
 /**
- * EntireFM Supplier Auth R4 — Email Confirmation Callback & Verified Sign-In Test Suite
+ * TAFM Supplier Auth R4 — Email Confirmation Callback & Verified Sign-In Test Suite
  * ==============================================================================
  * Tests and verifies:
  * 1. GET /auth/confirm route handler existence and SSR structure
@@ -42,7 +42,7 @@ function assert(condition: boolean, message: string) {
 
 async function runTests() {
   console.log('\n========================================================================');
-  console.log('🧪 EntireFM Supplier Auth R4 — Email Confirmation & Verification Tests');
+  console.log('🧪 TAFM Supplier Auth R4 — Email Confirmation & Verification Tests');
   console.log('========================================================================\n');
 
   // --- TEST GROUP 1: Route Handler & File Structure ---
@@ -59,7 +59,7 @@ async function runTests() {
 
   // --- TEST GROUP 2: Missing Token Handling ---
   console.log('\nTEST GROUP 2: Missing Token Handling (Fail-Closed)');
-  const missingTokenReq = new NextRequest('https://www.entirefm.com/auth/confirm');
+  const missingTokenReq = new NextRequest('https://www.tafm.co.uk/auth/confirm');
   const missingTokenRes = await confirmHandler(missingTokenReq);
   assert(missingTokenRes.status === 307 || missingTokenRes.status === 302 || missingTokenRes.status === 303, 'Missing token yields HTTP redirect status');
   const missingTokenLocation = missingTokenRes.headers.get('location') || '';
@@ -68,7 +68,7 @@ async function runTests() {
 
   // --- TEST GROUP 3: Invalid Token Handling ---
   console.log('\nTEST GROUP 3: Invalid / Expired Token Handling');
-  const invalidTokenReq = new NextRequest('https://www.entirefm.com/auth/confirm?token_hash=definitely_invalid_token_12345&type=email');
+  const invalidTokenReq = new NextRequest('https://www.tafm.co.uk/auth/confirm?token_hash=definitely_invalid_token_12345&type=email');
   const invalidTokenRes = await confirmHandler(invalidTokenReq);
   assert(invalidTokenRes.status === 307 || invalidTokenRes.status === 302 || invalidTokenRes.status === 303, 'Invalid token yields HTTP redirect status');
   const invalidLocation = invalidTokenRes.headers.get('location') || '';
@@ -116,7 +116,7 @@ async function runTests() {
   const signInPagePath = path.resolve('src/app/supplier-portal/(auth)/sign-in/page.tsx');
   const signInContent = fs.readFileSync(signInPagePath, 'utf8');
   assert(signInContent.includes('Email address verified'), 'Sign-in page contains "Email address verified" banner');
-  assert(signInContent.includes('Your supplier account is now verified. Sign in to continue your EntireFM supplier application.'), 'Sign-in page contains correct verification guidance text');
+  assert(signInContent.includes('Your supplier account is now verified. Sign in to continue your TAFM supplier application.'), 'Sign-in page contains correct verification guidance text');
   assert(signInContent.includes('verified === \'1\' || verified === \'true\''), 'Sign-in page checks for verified parameter');
 
   // --- TEST GROUP 7: Verify-Email Page Error State Audit ---
@@ -126,7 +126,7 @@ async function runTests() {
   assert(verifyEmailContent.includes('We couldn’t verify this email link') || verifyEmailContent.includes("We couldn't verify this email link"), 'Verify-email page contains invalid link error state');
   assert(verifyEmailContent.includes('The verification link may have expired or already been used.'), 'Verify-email page contains expired/used explanation');
   assert(verifyEmailContent.includes('Resend verification email'), 'Verify-email page contains resend action');
-  assert(verifyEmailContent.includes('supplier-support@entirefm.com'), 'Verify-email page contains official supplier support email');
+  assert(verifyEmailContent.includes('supplier-support@tafm.co.uk'), 'Verify-email page contains official supplier support email');
 
   // --- SUMMARY ---
   console.log('\n------------------------------------------------------------------------');

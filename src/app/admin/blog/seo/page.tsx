@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { memoryStore } from '@/server/blog/store';
 import { analyzePostSeo } from '@/server/blog/seo';
 
-export const metadata: Metadata = { title: 'SEO Health | Blog | EntireFM Admin' };
+export const metadata: Metadata = { title: 'SEO Health | Blog | TAFM Admin' };
 
 export default function BlogSeoPage() {
   const posts = Array.from(memoryStore.posts.values())

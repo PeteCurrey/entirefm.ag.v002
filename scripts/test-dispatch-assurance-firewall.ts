@@ -1,5 +1,5 @@
 /**
- * ENTIREFM — RED-03 SUPPLIER ASSURANCE & COMPLIANCE FIREWALL TEST SUITE
+ * TAFM — RED-03 SUPPLIER ASSURANCE & COMPLIANCE FIREWALL TEST SUITE
  * ====================================================================
  * Verifies that System B dispatch enforces the authoritative supplier assurance
  * state fail-closed across all 14 mandatory compliance matrix scenarios:
@@ -42,7 +42,7 @@ function assert(condition: boolean, message: string): void {
 
 async function runAssuranceTests() {
   console.log('═════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM RED-03 SUPPLIER ASSURANCE FIREWALL TEST SUITE');
+  console.log('  TAFM RED-03 SUPPLIER ASSURANCE FIREWALL TEST SUITE');
   console.log('═════════════════════════════════════════════════════════════════\n');
 
   const now = new Date('2026-09-06T12:00:00Z');

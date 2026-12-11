@@ -4,7 +4,7 @@ import { listContracts } from '@/server/estate';
 import { ContractsPageClient } from './ContractsPageClient';
 
 export const metadata: Metadata = {
-  title: 'Contracts & SLA Agreements | EntireFM Estate CAFM',
+  title: { absolute: 'Contracts & SLA Agreements | TAFM Estate CAFM' },
   description: 'Active commercial agreements, maintenance scopes, and SLAs across client accounts.',
 };
 

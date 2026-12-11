@@ -1,8 +1,8 @@
 /**
- * ENTIREFM INTERNAL ENGINEER ELIGIBILITY MODULE
+ * TAFM INTERNAL ENGINEER ELIGIBILITY MODULE
  * ===============================================
  * Queries the canonical persons + organisation_memberships tables to return
- * active EntireFM internal staff who are eligible to be assigned as an
+ * active TAFM internal staff who are eligible to be assigned as an
  * internal engineer / lead engineer on a Work Order or Visit.
  *
  * Eligible internal roles:
@@ -38,8 +38,8 @@ export interface EligibleInternalEngineer {
 }
 
 /**
- * Returns active EntireFM internal team members who are eligible to act as
- * Internal Engineers. Only persons with an ACTIVE membership to an ENTIREFM
+ * Returns active TAFM internal team members who are eligible to act as
+ * Internal Engineers. Only persons with an ACTIVE membership to a TAFM
  * organisation holding one of the eligible roles are returned.
  */
 export async function listEligibleInternalEngineers(): Promise<EligibleInternalEngineer[]> {
@@ -92,7 +92,7 @@ export async function listEligibleInternalEngineers(): Promise<EligibleInternalE
 }
 
 /**
- * Validates that a given person ID is an active EntireFM internal staff member
+ * Validates that a given person ID is an active TAFM internal staff member
  * eligible to be assigned as an engineer.
  */
 export async function validateInternalEngineer(

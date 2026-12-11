@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CONTRACTOR BRANDING SERVICE
+ * TAFM CONTRACTOR BRANDING SERVICE
  * ====================================
  * Manages custom white-label contractor brand profiles for independent documents,
  * quotes, invoices, and job packs.

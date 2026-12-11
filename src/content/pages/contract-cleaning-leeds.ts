@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/contract-cleaning-leeds",
-  "title": "Contract Cleaning Leeds | Commercial Specialist Services | Entire FM",
+  "title": "Contract Cleaning Leeds | Commercial Specialist Services | TAFM",
   "metaDescription": "Professional contract cleaning across Leeds and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
   "h1": "Contract Cleaning in Leeds & Surrounding Districts",
   "eyebrow": "Leeds Regional Service Area",
   "heroIntro": "Professional, reliable contract cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Leeds and surrounding business corridors.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
   "historicIntent": "Historic commercial search intent for contract cleaning leeds",
   "primaryIntent": "contract cleaning leeds services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Reliable Contract Cleaning Solutions Across Leeds",
-      "body": "Maintaining high workplace presentation and hygiene standards in Leeds requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+      "body": "Maintaining high workplace presentation and hygiene standards in Leeds requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
     }
   ],
   "capabilities": [

@@ -107,7 +107,7 @@ interface LayeredArchitectureProps {
 }
 
 export function CafmLayeredArchitecture({
-  title = 'EntireCAFM Operational Layer Architecture',
+  title = 'TAFM CAFM Operational Layer Architecture',
   intro = 'How live sensor telemetry, helpdesk intake, and human engineer workflows unify into a single operational system.',
 }: LayeredArchitectureProps) {
   const layers = [
@@ -118,7 +118,7 @@ export function CafmLayeredArchitecture({
       accent: 'border-blue-500/30 bg-brand-carbon text-blue-300',
     },
     {
-      title: '02. EntireCAFM Core Operational Engine',
+      title: '02. TAFM CAFM Core Operational Engine',
       badge: 'Logic & Asset Register',
       items: ['SFG20 Maintenance Task Library', 'Spatial & Hierarchy Asset Model', 'Accreditation & Skill Matrix Roster', 'SLA Contract Rules & Escalations'],
       accent: 'border-white/15 bg-brand-carbon text-slate-200',

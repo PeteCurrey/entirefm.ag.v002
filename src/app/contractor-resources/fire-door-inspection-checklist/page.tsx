@@ -9,7 +9,7 @@ import { ContractorRelatedGrid } from "@/components/contractor-resources/Contrac
 import { generateRouteMetadata } from "@/lib/metadata/generate-metadata";
 
 export const metadata: Metadata = generateRouteMetadata("/contractor-resources/fire-door-inspection-checklist", {
-  title: "Commercial Fire Door 6-Point Inspection Checklist | BS 8214 Guide | EntireFM",
+  title: "Commercial Fire Door 6-Point Inspection Checklist | BS 8214 Guide | TAFM",
   description:
     "Statutory 6-point commercial fire door inspection checklist under the Fire Safety (England) Regulations 2022 and BS 8214. Covers gap tolerances, intumescent seals, and self-closing devices.",
 });
@@ -166,7 +166,7 @@ export default function FireDoorChecklistPage() {
         </section>
 
         <ContractorPortalCtaCard
-          headline="Manage fire door inspection schedules in EntireFM"
+          headline="Manage fire door inspection schedules in TAFM"
           description="Contractor Platform members record gap measurements, attach door photos, and issue BM TRADA / FIRAS maintenance sign-offs directly inside the Contractor Portal."
           primaryBtnText="Explore Contractor Membership (£95/yr)"
           primaryBtnHref="/suppliers/membership"

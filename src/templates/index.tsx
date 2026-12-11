@@ -153,7 +153,7 @@ function selectTemplate(
     return <TemplateHelpdesk route={route} content={content} />;
   }
 
-  // 5b. EntireCAFM Client Portal Suite
+  // 5b. TAFM CAFM Client Portal Suite
   if (path === '/client-portal') {
     return <TemplateClientPortal />;
   }
@@ -175,7 +175,7 @@ function selectTemplate(
     return <ServiceWorkingAtHeight route={route} content={content} />;
   }
 
-  // 5d. EntireFM Drone Services Division & Subservices
+  // 5d. TAFM Drone Services Division & Subservices
   if (path === '/services/drone-services') {
     return <TemplateDroneHub route={route} content={content} />;
   }

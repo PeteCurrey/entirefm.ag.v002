@@ -8,7 +8,7 @@
  * In accordance with brand governance, client-facing outputs (UI, PDF, exports)
  * MUST NEVER display specific third-party guide editions or table numbers.
  * All client-facing copy references:
- * "EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance."
+ * "TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance."
  *
  * Internal engineering references (retained for developer provenance):
  * - CIBSE Guide M (Indicative Economic Life Expectancy Tables)
@@ -93,7 +93,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 20,
         defaultCost: 25000,
         unitLabel: 'per AHU',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'hvac-chiller-water',
@@ -106,7 +106,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 20,
         defaultCost: 55000,
         unitLabel: 'per chiller',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'hvac-chiller-air',
@@ -119,7 +119,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 15,
         defaultCost: 45000,
         unitLabel: 'per chiller',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'hvac-boiler',
@@ -132,7 +132,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 18,
         defaultCost: 22000,
         unitLabel: 'per boiler',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'hvac-vrf',
@@ -145,7 +145,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 15,
         defaultCost: 18000,
         unitLabel: 'per system',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'hvac-fcu',
@@ -158,7 +158,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 18,
         defaultCost: 15000,
         unitLabel: 'per bank (10 units)',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'hvac-cooling-tower',
@@ -171,7 +171,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 18,
         defaultCost: 35000,
         unitLabel: 'per tower',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'hvac-bms',
@@ -184,7 +184,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 12,
         defaultCost: 25000,
         unitLabel: 'per system',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
     ],
   },
@@ -205,7 +205,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 25,
         defaultCost: 65000,
         unitLabel: 'per lift car',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'lift-goods',
@@ -218,7 +218,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 20,
         defaultCost: 35000,
         unitLabel: 'per unit',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'lift-platform',
@@ -231,7 +231,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 15,
         defaultCost: 22000,
         unitLabel: 'per lift',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
     ],
   },
@@ -252,7 +252,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 18,
         defaultCost: 45000,
         unitLabel: 'per roof section (~300m²)',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'fab-roof-single-ply',
@@ -265,7 +265,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 25,
         defaultCost: 55000,
         unitLabel: 'per roof section (~300m²)',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'fab-roof-pitched',
@@ -278,7 +278,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 50,
         defaultCost: 60000,
         unitLabel: 'per roof pitch',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'fab-cladding',
@@ -291,7 +291,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 25,
         defaultCost: 40000,
         unitLabel: 'per elevation',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
     ],
   },
@@ -312,7 +312,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 30,
         defaultCost: 35000,
         unitLabel: 'per main board',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'elec-generator',
@@ -325,7 +325,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 25,
         defaultCost: 45000,
         unitLabel: 'per generator set',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'elec-ups',
@@ -338,7 +338,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 12,
         defaultCost: 18000,
         unitLabel: 'per UPS system',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'elec-solar',
@@ -351,7 +351,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 20,
         defaultCost: 20000,
         unitLabel: 'per 25kWp array',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
     ],
   },
@@ -372,7 +372,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 15,
         defaultCost: 15000,
         unitLabel: 'per system',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'fire-gas-suppression',
@@ -385,7 +385,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 10,
         defaultCost: 16000,
         unitLabel: 'per protected room',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'fire-sprinklers',
@@ -398,7 +398,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 25,
         defaultCost: 30000,
         unitLabel: 'per pump set',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'fire-extinguisher-suite',
@@ -411,7 +411,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 10,
         defaultCost: 3500,
         unitLabel: 'site suite (batch of 25)',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'fire-doors',
@@ -424,7 +424,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 20,
         defaultCost: 18000,
         unitLabel: 'batch of 10 doorsets',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
     ],
   },
@@ -445,7 +445,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 22,
         defaultCost: 12000,
         unitLabel: 'per tank set',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'water-calorifier',
@@ -458,7 +458,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 18,
         defaultCost: 14000,
         unitLabel: 'per vessel',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'water-booster',
@@ -471,7 +471,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 12,
         defaultCost: 8500,
         unitLabel: 'per pump set',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'water-dosing',
@@ -484,7 +484,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 12,
         defaultCost: 9500,
         unitLabel: 'per dosing unit',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'water-tmv-bank',
@@ -497,7 +497,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 10,
         defaultCost: 4500,
         unitLabel: 'bank of 15 valves',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
     ],
   },
@@ -518,7 +518,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 8,
         defaultCost: 8000,
         unitLabel: 'per system (16 cameras)',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'sec-access',
@@ -531,7 +531,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 10,
         defaultCost: 9000,
         unitLabel: 'per 8-door system',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
       {
         id: 'sec-gates',
@@ -544,7 +544,7 @@ export const CAPEX_ASSET_CATEGORIES: CapexCategoryDefinition[] = [
         nominalYears: 12,
         defaultCost: 10000,
         unitLabel: 'per barrier / gate',
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       },
     ],
   },

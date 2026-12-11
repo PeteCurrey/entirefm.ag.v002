@@ -289,7 +289,7 @@ export function TemplateMemberProfile() {
                 Sign in to view your profile
               </h1>
               <p className="mt-2 text-sm font-extralight text-neutral-600">
-                A verified EntireFM Lobby Member account is required to view and manage this identity.
+                A verified TAFM Lobby Member account is required to view and manage this identity.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 justify-center pt-2">

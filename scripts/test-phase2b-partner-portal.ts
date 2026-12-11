@@ -12,7 +12,7 @@ import {
 
 async function runPhase2bPartnerPortalTestSuite() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM APPROVED PARTNER PORTAL (PHASE 2B) SUITE          ');
+  console.log('  TAFM APPROVED PARTNER PORTAL (PHASE 2B) SUITE          ');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   const testSupId = 'sup-test-01';
@@ -22,12 +22,12 @@ async function runPhase2bPartnerPortalTestSuite() {
   const rel = await getSupplierRelationshipOverview(testSupId);
   console.log(`   ✓ Partner: ${rel.legal_name} (${rel.trading_name})`);
   console.log(`   ✓ Relationship Tier: ${rel.relationship_tier} (Assurance: ${rel.assurance_status})`);
-  console.log(`   ✓ Assigned EntireFM Contacts: ${rel.assigned_entirefm_team.length}`);
+  console.log(`   ✓ Assigned TAFM Contacts: ${rel.assigned_entirefm_team.length}`);
   if (rel.relationship_tier !== 'APPROVED_SUPPLIER' || rel.assurance_status !== 'APPROVED') {
     throw new Error('Invalid relationship tier or assurance status');
   }
   if (rel.assigned_entirefm_team.length < 2) {
-    throw new Error('Assigned EntireFM management team contacts missing');
+    throw new Error('Assigned TAFM management team contacts missing');
   }
 
   // Test 2: Declared vs Approved Service Scope Separation

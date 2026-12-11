@@ -1,4 +1,4 @@
-# EntireFM Operational Exception Lifecycle Model
+# TAFM Operational Exception Lifecycle Model
 
 ## 1. Exception Lifecycle States
 Every operational exception progresses through an auditable state machine:

@@ -15,7 +15,7 @@ import { ChevronLeft, Clock, FileText, Sparkles, Building, Wrench, X } from 'luc
 import { TalkToQuoteClient } from '@/components/engineer/TalkToQuoteClient';
 
 export const metadata: Metadata = {
-  title: 'Talk to Quote • EntireCAFM Field Intelligence',
+  title: { absolute: 'Talk to Quote • TAFM CAFM Field Intelligence' },
   description: 'Voice-driven quotation and remedial job intelligence for field engineers.',
 };
 
@@ -63,7 +63,7 @@ export default async function EngineerTalkPage({
           <ChevronLeft className="w-4 h-4" /> Back to Dashboard
         </Link>
         <span className="text-[11px] text-brand-electric-bright font-semibold flex items-center gap-1">
-          <Sparkles className="w-3.5 h-3.5" /> EntireCAFM Field AI
+          <Sparkles className="w-3.5 h-3.5" /> TAFM CAFM Field AI
         </span>
       </div>
 

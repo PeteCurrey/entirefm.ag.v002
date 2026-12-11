@@ -60,7 +60,7 @@ export interface ComplianceTopic {
   /** Where duty holders most often come unstuck. */
   commonFailings: string[];
   faqs: Array<{ question: string; answer: string }>;
-  /** Related EntireFM service pages. */
+  /** Related TAFM service pages. */
   relatedServices: string[];
   /** Editorial image key for the hero. */
   imageKey?: string;
@@ -72,7 +72,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
     slug: 'fire-risk-assessment',
     name: 'Fire Risk Assessment',
     shortName: 'Fire risk assessment',
-    metaTitle: 'Fire Risk Assessment Requirements | Frequency & Duties | EntireFM',
+    metaTitle: 'Fire Risk Assessment Requirements | Frequency & Duties | TAFM',
     metaDescription:
       'What the law actually requires for fire risk assessment in commercial buildings, who is responsible, how often to review, what records prove compliance.',
     h1: 'Fire risk assessment: what the law requires',
@@ -164,7 +164,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
     slug: 'emergency-lighting-testing',
     name: 'Emergency Lighting Testing',
     shortName: 'Emergency lighting',
-    metaTitle: 'Emergency Lighting Testing Frequency | BS 5266 | EntireFM',
+    metaTitle: 'Emergency Lighting Testing Frequency | BS 5266 | TAFM',
     metaDescription:
       'Emergency lighting testing explained, monthly function tests, annual full-duration tests, what BS 5266 requires and what the law requires.',
     h1: 'Emergency lighting testing: monthly, annual, and why both',
@@ -255,7 +255,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
     slug: 'fixed-wire-testing-eicr',
     name: 'Fixed Wire Testing and EICR',
     shortName: 'Fixed wire testing (EICR)',
-    metaTitle: 'EICR & Fixed Wire Testing Frequency | Commercial | EntireFM',
+    metaTitle: 'EICR & Fixed Wire Testing Frequency | Commercial | TAFM',
     metaDescription:
       'How often commercial fixed wire testing and EICR are needed, what the law actually requires, and what an EICR report has to show.',
     h1: 'Fixed wire testing and EICR: what the interval really depends on',
@@ -346,7 +346,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
     slug: 'legionella-water-hygiene',
     name: 'Legionella and Water Hygiene',
     shortName: 'Legionella (L8)',
-    metaTitle: 'Legionella Risk Assessment & Water Hygiene | ACOP L8 | EntireFM',
+    metaTitle: 'Legionella Risk Assessment & Water Hygiene | ACOP L8 | TAFM',
     metaDescription:
       'Legionella control explained, what ACOP L8 requires, how often to assess and monitor, who holds the duty and what records prove control.',
     h1: 'Legionella control: the duty, the assessment and the records',
@@ -438,7 +438,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
     slug: 'lifting-equipment-loler',
     name: 'Lifting Equipment and LOLER',
     shortName: 'Lifting equipment (LOLER)',
-    metaTitle: 'LOLER Thorough Examination Intervals | Lifts & Lifting | EntireFM',
+    metaTitle: 'LOLER Thorough Examination Intervals | Lifts & Lifting | TAFM',
     metaDescription:
       'LOLER explained, thorough examination intervals for passenger lifts and lifting equipment, who holds the duty, and what a report must contain.',
     h1: 'LOLER: thorough examination, and the two intervals that matter',
@@ -528,7 +528,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
     slug: 'asbestos-management',
     name: 'Asbestos Management',
     shortName: 'Asbestos',
-    metaTitle: 'Duty to Manage Asbestos | Surveys & Registers | EntireFM',
+    metaTitle: 'Duty to Manage Asbestos | Surveys & Registers | TAFM',
     metaDescription:
       'The duty to manage asbestos in non-domestic premises, surveys, the asbestos register, management plans, re-inspection and who holds the duty.',
     h1: 'The duty to manage asbestos, and what it actually involves',
@@ -618,7 +618,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
     slug: 'commercial-gas-safety',
     name: 'Commercial Gas Safety',
     shortName: 'Commercial gas safety',
-    metaTitle: 'Commercial Gas Safety Requirements | Duties & Frequency | EntireFM',
+    metaTitle: 'Commercial Gas Safety Requirements | Duties & Frequency | TAFM',
     metaDescription:
       'What the law requires for gas safety in commercial premises, why the annual certificate is a domestic letting duty, and what non-domestic buildings must actually do.',
     h1: 'Commercial gas safety: the certificate that is not required',
@@ -725,7 +725,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
     slug: 'f-gas-regulations',
     name: 'F-Gas and Refrigerant Compliance',
     shortName: 'F-Gas compliance',
-    metaTitle: 'F-Gas Regulations UK | Leak Check Frequency & Duties | EntireFM',
+    metaTitle: 'F-Gas Regulations UK | Leak Check Frequency & Duties | TAFM',
     metaDescription:
       'F-Gas duties for air conditioning and refrigeration in Great Britain, who counts as the operator, how leak check intervals follow CO2 equivalent, and what records to keep.',
     h1: 'F-Gas: an interval that genuinely is the law',
@@ -850,7 +850,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
     slug: 'work-at-height',
     name: 'Work at Height',
     shortName: 'Work at height',
-    metaTitle: 'Work at Height Regulations | Duties, Myths & Inspection | EntireFM',
+    metaTitle: 'Work at Height Regulations | Duties, Myths & Inspection | TAFM',
     metaDescription:
       'What the Work at Height Regulations 2005 actually require: there is no two-metre rule, ladders are not banned, and the duty reaches whoever controls the work.',
     h1: 'Work at height: there is no two-metre rule',
@@ -978,7 +978,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
     slug: 'pat-testing',
     name: 'PAT Testing and In-Service Inspection',
     shortName: 'PAT testing',
-    metaTitle: 'Is PAT Testing a Legal Requirement? | What the Law Says | EntireFM',
+    metaTitle: 'Is PAT Testing a Legal Requirement? | What the Law Says | TAFM',
     metaDescription:
       'PAT testing is not named in UK legislation and has no legal interval. What the Electricity at Work Regulations actually require, and how intervals should be set by risk.',
     h1: 'PAT testing: the requirement that is not in the law',

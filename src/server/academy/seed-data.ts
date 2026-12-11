@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ACADEMY SEED CURRICULUM & ASSESSMENTS
+ * TAFM ACADEMY SEED CURRICULUM & ASSESSMENTS
  * ===============================================
  * Production-quality FM learning paths with real engineering curricula
  * and rigorous gated assessments for UK facilities management professionals.

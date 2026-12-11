@@ -6,7 +6,7 @@ import { VERIFIED_CLIENTS } from './ClientLogos';
 /**
  * CAPABILITY BLOCK
  * ================
- * Four statements of what EntireFM actually does, presented as a single
+ * Four statements of what TAFM actually does, presented as a single
  * hairline-divided band rather than four floating boxes — closer to a
  * specification sheet than a feature grid.
  *
@@ -86,7 +86,7 @@ export function StatBlock() {
 /**
  * SECTOR RAIL
  * ===========
- * The estate types EntireFM works across. Each reveals its supporting line on
+ * The estate types TAFM works across. Each reveals its supporting line on
  * hover — the detail is always in the DOM, only its presentation is deferred.
  */
 
@@ -110,7 +110,7 @@ export function ClientLogoRail() {
             </h2>
           </div>
           <p className="max-w-md text-xs text-brand-silver">
-            EntireFM coordinates planned maintenance, mechanical engineering, and compliance management for leading commercial occupiers and managing agents.
+            TAFM coordinates planned maintenance, mechanical engineering, and compliance management for leading commercial occupiers and managing agents.
           </p>
         </div>
 

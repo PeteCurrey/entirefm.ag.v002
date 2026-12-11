@@ -3,7 +3,7 @@ import { TemplateLobbyFind } from '@/templates/lobby/TemplateLobbyFind';
 import { PRODUCTION_CANONICAL_HOST } from '@/config/site';
 
 export const metadata: Metadata = {
-  title: 'FIND · FM Roles, Career Progression & Opportunities | The Lobby — EntireFM',
+  title: { absolute: 'FIND · FM Roles, Career Progression & Opportunities | The Lobby — TAFM' },
   description:
     'Dedicated UK facilities management career platform: verified professional vacancies, role specifications, progression pathways, and sourced salary benchmarks.',
   keywords: [
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     canonical: `${PRODUCTION_CANONICAL_HOST}/lobby/find`,
   },
   openGraph: {
-    title: 'FIND · FM Roles, Career Progression & Opportunities | The Lobby — EntireFM',
+    title: 'FIND · FM Roles, Career Progression & Opportunities | The Lobby — TAFM',
     description:
       'Professional career intelligence for UK facilities and estates management professionals.',
     url: `${PRODUCTION_CANONICAL_HOST}/lobby/find`,

@@ -1,6 +1,6 @@
 /**
 -- ============================================================================
--- ENTIREFM LINKEDIN & SOCIAL DRAFT GENERATION ENGINE
+-- TAFM LINKEDIN & SOCIAL DRAFT GENERATION ENGINE
 -- ============================================================================
 -- Generates substantive, professional B2B LinkedIn posts for published FM articles.
 -- Strictly avoids emoji spam and generic marketing slogans.
@@ -24,7 +24,7 @@ export interface LinkedInDraftInput {
  * Generates an authoritative, professional B2B LinkedIn draft for a published article
  */
 export function generateLinkedInDraft(input: LinkedInDraftInput): SocialDistributionDraft {
-  const url = `https://www.entirefm.com/post/${input.slug}`;
+  const url = `https://www.tafm.co.uk/post/${input.slug}`;
   let openingHook = '';
   const points: string[] = [];
 

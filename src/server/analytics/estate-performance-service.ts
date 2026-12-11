@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ESTATE PERFORMANCE & MONTHLY ANALYTICS ENGINE
+ * TAFM ESTATE PERFORMANCE & MONTHLY ANALYTICS ENGINE
  * ======================================================
  * Computes deterministic operational KPIs, SLA adherence,
  * PPM completion rates, compliance %, and spend breakdowns.
@@ -252,7 +252,7 @@ export async function getEstatePerformanceAnalytics(
   // Contractor Breakdown
   const provMap = new Map<string, { count: number; hours: number }>();
   rawWos.forEach((w) => {
-    const name = w.provider?.name || 'EntireFM Direct Operations';
+    const name = w.provider?.name || 'TAFM Direct Operations';
     const entry = provMap.get(name) || { count: 0, hours: 0 };
     entry.count += 1;
     if (w.actual_start_at && w.actual_completion_at) {

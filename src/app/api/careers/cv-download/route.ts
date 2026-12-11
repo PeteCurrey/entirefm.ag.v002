@@ -2,7 +2,7 @@
  * SECURE CV DOWNLOAD API — /api/careers/cv-download
  * =================================================
  * Streams candidate CV files securely. Requires either:
- *  1. An active authenticated EntireFM Admin session, or
+ *  1. An active authenticated TAFM Admin session, or
  *  2. A valid cryptographically signed token.
  */
 

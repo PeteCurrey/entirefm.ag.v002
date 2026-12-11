@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPPLIER AUTH R6 — ORGANISATION SETUP & RESUME RESOLVER TEST SUITE
+ * TAFM SUPPLIER AUTH R6 — ORGANISATION SETUP & RESUME RESOLVER TEST SUITE
  * ===========================================================================
  * Comprehensive verification of:
  * 1. Org Setup submission & atomic server-side provisioning
@@ -48,7 +48,7 @@ function assert(condition: boolean, testName: string, detail?: string) {
 
 async function runR6TestSuite() {
   console.log('\n=================================================================');
-  console.log('  ENTIREFM SUPPLIER AUTH R6: ORG SETUP PERSISTENCE & RESUME SUITE');
+  console.log('  TAFM SUPPLIER AUTH R6: ORG SETUP PERSISTENCE & RESUME SUITE');
   console.log('=================================================================\n');
 
   // ── Scenario 1: Fresh Authenticated User Reaches Org Setup ─────────────────

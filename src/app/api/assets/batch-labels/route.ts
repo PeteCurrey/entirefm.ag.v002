@@ -48,7 +48,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Forbidden: No authorized assets in selection' }, { status: 403 });
     }
 
-    const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://entirefm.com';
+    const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://tafm.co.uk';
     const labelData = assets.map((a) => ({
       id: a.id,
       asset_reference: a.asset_reference,

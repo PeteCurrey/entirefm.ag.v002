@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { intelligenceStore } from '@/server/blog/intelligence-store';
 
-export const metadata: Metadata = { title: 'Internal Link Opportunities | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Internal Link Opportunities | TAFM Admin' };
 
 export default function InternalLinksOpportunityPage() {
   const links = intelligenceStore.getInternalLinkOpportunities();

@@ -10,9 +10,9 @@ import { ArrowRight, Cpu, Radio, Eye, Zap, Layers, Sparkles, CheckCircle2, Serve
 import { generateRouteMetadata } from '@/lib/metadata/generate-metadata';
 
 export const metadata: Metadata = generateRouteMetadata('/suppliers/innovation', {
-  title: 'Innovation & PropTech Partnerships | IoT & Asset Intelligence | EntireFM',
+  title: 'Innovation & PropTech Partnerships | IoT & Asset Intelligence | TAFM',
   description:
-    'Bring better ideas into real buildings. EntireFM partners with equipment manufacturers, OEMs, robotics innovators, IoT sensor providers, and AI diagnostics platforms.',
+    'Bring better ideas into real buildings. TAFM partners with equipment manufacturers, OEMs, robotics innovators, IoT sensor providers, and AI diagnostics platforms.',
 });
 
 export default function InnovationPage() {
@@ -32,16 +32,16 @@ export default function InnovationPage() {
           eyebrow="TECHNOLOGY PARTNERSHIPS // ASSET INTELLIGENCE"
           title="Bring better ideas"
           subtitle="into real buildings."
-          intro="EntireFM is more than a facilities management contractor—we provide a live operating environment for OEMs, sensor manufacturers, robotics innovators, and AI diagnostic platforms."
-          imageSrc="/images/editorial/entirefm-client-review-2000w.webp"
-          imageAlt="EntireFM technology directors reviewing IoT sensor diagnostics and predictive maintenance algorithms"
+          intro="TAFM is more than a facilities management contractor—we provide a live operating environment for OEMs, sensor manufacturers, robotics innovators, and AI diagnostic platforms."
+          imageSrc="/images/tafm/tafm-ppm-asset-survey.jpg"
+          imageAlt="TAFM technology directors reviewing IoT sensor diagnostics and predictive maintenance algorithms"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Discuss an Innovation Partnership', href: '/suppliers/apply' }}
           secondaryCta={{ label: 'Explore Drone Services', href: '/services/drone-services' }}
           facts={[
             { figure: 'IoT Telemetry', label: 'Condition Monitoring', detail: 'Vibration, temperature, energy' },
             { figure: 'Thermal Drones', label: 'Aerial Surveys', detail: 'Façade & solar PV diagnostics' },
-            { figure: 'EntireCAFM', label: 'API Integrations', detail: 'Automated predictive work orders' },
+            { figure: 'TAFM CAFM', label: 'API Integrations', detail: 'Automated predictive work orders' },
           ]}
         />
 
@@ -50,19 +50,19 @@ export default function InnovationPage() {
         {/* 2. FOUR PRIORITY INNOVATION TRACKS */}
         <InnovationTracksExplorer />
 
-        {/* 3. THE ENTIREFM LIVE TESTBED & SANDBOX (DARK BREAK) */}
+        {/* 3. THE TAFM LIVE TESTBED & SANDBOX (DARK BREAK) */}
         <section className="py-24 bg-brand-graphite text-white border-t border-b border-brand-edge-dark relative overflow-hidden">
           <div className="container-wide relative z-10">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-6 space-y-6">
                 <span className="text-[11px] font-normal uppercase tracking-wider text-brand-pink block font-medium">
-                  THE ENTIREFM TESTBED ENVIRONMENT
+                  THE TAFM TESTBED ENVIRONMENT
                 </span>
                 <h2 className="text-3xl sm:text-4xl font-extralight tracking-tight text-white leading-tight">
                   Deploying Hardware on Live UK Commercial Estates
                 </h2>
                 <p className="text-sm sm:text-base text-slate-300 font-light leading-relaxed">
-                  Too many PropTech innovations stall in theoretical laboratory trials. EntireFM offers structured access to live commercial HVAC plant, electrical switchgear, and multi-tenant office buildings for field validation.
+                  Too many PropTech innovations stall in theoretical laboratory trials. TAFM offers structured access to live commercial HVAC plant, electrical switchgear, and multi-tenant office buildings for field validation.
                 </p>
 
                 <div className="space-y-3 pt-2">
@@ -107,7 +107,7 @@ export default function InnovationPage() {
                   </div>
                   <div className="p-3 rounded-sm bg-slate-900 border border-slate-800">
                     <div className="text-emerald-400 font-medium">Phase 4: Commercial Scale &amp; Client Rollout (Week 13+)</div>
-                    <div className="text-slate-400 font-light mt-0.5">Preferred technology partner status across EntireFM managed client estates.</div>
+                    <div className="text-slate-400 font-light mt-0.5">Preferred technology partner status across TAFM managed client estates.</div>
                   </div>
                 </div>
 

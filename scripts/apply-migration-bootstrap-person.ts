@@ -15,9 +15,9 @@ async function run() {
     method: 'POST',
     body: {
       id: '00000000-0000-0000-0000-000000000001',
-      first_name: 'EntireFM',
+      first_name: 'TAFM',
       last_name: 'System',
-      email: 'system@entirefm.internal',
+      email: 'system@tafm.internal',
       phone: null,
       job_title: 'Automated System Actor',
       status: 'ACTIVE',

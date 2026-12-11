@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPPLIER PERFORMANCE & ALLOCATION INTELLIGENCE (PHASE 4)
+ * TAFM SUPPLIER PERFORMANCE & ALLOCATION INTELLIGENCE (PHASE 4)
  * ================================================================
  * Evidence-led multi-dimensional performance framework:
  * SLA, Response, Attendance, First-Time Fix (FTF), Quality Defects,
@@ -94,7 +94,7 @@ export interface GeographicPerformanceBreakdown {
 }
 
 /**
- * EntireFM Supplier Scorecard
+ * TAFM Supplier Scorecard
  */
 export interface SupplierScorecard {
   supplier_id: string;

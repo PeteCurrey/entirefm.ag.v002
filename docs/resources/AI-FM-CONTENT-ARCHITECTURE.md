@@ -1,9 +1,9 @@
-# EntireFM — AI in Facilities Management Content Architecture
+# TAFM — AI in Facilities Management Content Architecture
 
 ## 1. Executive Summary & Purpose
 This document establishes the topical authority, internal linking structure, and governance model for the **AI in Facilities Management** Resource Centre and supporting knowledge cluster.
 
-The objective is to position EntireFM as the premier UK facilities management partner combining real-world multi-skilled engineering delivery with modern CAFM software, intelligent automation, and transparent compliance management.
+The objective is to position TAFM as the premier UK facilities management partner combining real-world multi-skilled engineering delivery with modern CAFM software, intelligent automation, and transparent compliance management.
 
 ---
 
@@ -31,7 +31,7 @@ graph TD
   S2 --> SERV_HD["/helpdesk (24/7 Operations Desk)"]
   S2 --> BLOG_HD["/post/can-ai-run-an-fm-helpdesk"]
 
-  S3 --> PORTAL["/client-login (EntireCAFM Portal)"]
+  S3 --> PORTAL["/client-login (TAFM CAFM Portal)"]
   S3 --> BLOG_CAFM["/post/ai-and-the-future-of-cafm"]
 
   S4 --> SERV_HVAC["/hvac-contractor (HVAC Maintenance)"]
@@ -77,5 +77,5 @@ graph TD
 ## 4. Legal & Technical Compliance Safeguards
 
 1. **Competent Person Retained**: Every compliance-related section explicitly clarifies that UK statutory certification (RRO 2005, EAWR 1989, ACOP L8, LOLER 1998) requires physical inspection and written sign-off by a certified human Competent Person.
-2. **Transparent Commercial Claims**: General industry research trends are strictly separated from live EntireFM / EntireCAFM software capabilities.
+2. **Transparent Commercial Claims**: General industry research trends are strictly separated from live TAFM / TAFM CAFM software capabilities.
 3. **2026 Freshness Baseline**: All dates and technological discussions reflect 2026 operational standards without backdating.

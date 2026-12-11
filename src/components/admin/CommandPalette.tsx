@@ -89,12 +89,12 @@ export function CommandPalette() {
   return (
     <div className="fixed inset-0 z-50 flex items-start justify-center bg-black/40 p-4 pt-[10vh] backdrop-blur-[2px] animate-in fade-in duration-150">
       <div
-        className="w-full max-w-2xl overflow-hidden rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] shadow-2xl text-[#101010]"
+        className="w-full max-w-2xl overflow-hidden rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-2xl text-[#101010]"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Search Header */}
-        <div className="relative flex items-center border-b border-[#E4E4E1] px-4 py-3.5 bg-[#FFFFFF]">
-          <Search className="h-4 w-4 shrink-0 text-[#9B9B97]" />
+        <div className="relative flex items-center border-b border-[#E4E7ED] px-4 py-3.5 bg-[#FFFFFF]">
+          <Search className="h-4 w-4 shrink-0 text-[#8B96A7]" />
           <input
             ref={inputRef}
             type="text"
@@ -102,9 +102,9 @@ export function CommandPalette() {
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={handleKeyDownInInput}
             placeholder="Search sites, assets, jobs, engineers, documents…"
-            className="ml-3 w-full bg-transparent text-[14px] text-[#101010] placeholder-[#9B9B97] focus:outline-none"
+            className="ml-3 w-full bg-transparent text-[14px] text-[#101010] placeholder-[#8B96A7] focus:outline-none"
           />
-          <kbd className="hidden sm:inline-block rounded-[4px] border border-[#E4E4E1] bg-[#F5F5F3] px-1.5 py-0.5 font-normal text-[10px] text-[#9B9B97]">
+          <kbd className="hidden sm:inline-block rounded-[4px] border border-[#E4E7ED] bg-[#F7F7F6] px-1.5 py-0.5 font-normal text-[10px] text-[#8B96A7]">
             ESC
           </kbd>
         </div>
@@ -131,8 +131,8 @@ export function CommandPalette() {
                   onClick={() => handleSelect(item)}
                   className={`flex w-full items-center justify-between rounded-[8px] px-3 py-2.5 text-left text-[13px] transition-all ${
                     idx === selectedIndex
-                      ? 'bg-[#FF6B24] text-white shadow-sm'
-                      : 'text-[#101010] hover:bg-[#F5F5F3]'
+                      ? 'bg-[#FF9440] text-white shadow-sm'
+                      : 'text-[#101010] hover:bg-[#F7F7F6]'
                   }`}
                 >
                   <div className="min-w-0 flex-1 pr-2">
@@ -151,7 +151,7 @@ export function CommandPalette() {
                         className={`rounded-[4px] px-1.5 py-0.5 font-medium text-[9px] uppercase tracking-wider ${
                           idx === selectedIndex
                             ? 'bg-white/20 text-white'
-                            : 'border border-[#E4E4E1] bg-[#F0F0EE] text-[#686866]'
+                            : 'border border-[#E4E7ED] bg-[#EFF0F3] text-[#686866]'
                         }`}
                       >
                         {item.badge}
@@ -168,37 +168,37 @@ export function CommandPalette() {
 
           {!loading && query.length < 2 && (
             <div className="px-4 py-4 text-[12px] text-[#686866]">
-              <div className="font-medium uppercase tracking-wider text-[10px] text-[#9B9B97] mb-2.5">
+              <div className="font-medium uppercase tracking-wider text-[10px] text-[#8B96A7] mb-2.5">
                 Quick Navigation
               </div>
               <div className="grid grid-cols-2 gap-2">
                 <button
                   onClick={() => { setOpen(false); router.push('/admin/operations/work-orders'); }}
-                  className="flex items-center justify-between rounded-[8px] border border-[#E4E4E1] bg-[#F5F5F3] p-2.5 text-left hover:border-[#D1D1CD] hover:bg-[#FFFFFF] transition-colors"
+                  className="flex items-center justify-between rounded-[8px] border border-[#E4E7ED] bg-[#F7F7F6] p-2.5 text-left hover:border-[#D1D1CD] hover:bg-[#FFFFFF] transition-colors"
                 >
                   <span className="font-medium text-[#101010]">Work Orders Queue</span>
-                  <ArrowRight className="h-3 w-3 text-[#9B9B97]" />
+                  <ArrowRight className="h-3 w-3 text-[#8B96A7]" />
                 </button>
                 <button
                   onClick={() => { setOpen(false); router.push('/admin/estate/sites'); }}
-                  className="flex items-center justify-between rounded-[8px] border border-[#E4E4E1] bg-[#F5F5F3] p-2.5 text-left hover:border-[#D1D1CD] hover:bg-[#FFFFFF] transition-colors"
+                  className="flex items-center justify-between rounded-[8px] border border-[#E4E7ED] bg-[#F7F7F6] p-2.5 text-left hover:border-[#D1D1CD] hover:bg-[#FFFFFF] transition-colors"
                 >
                   <span className="font-medium text-[#101010]">Site 360 Estate</span>
-                  <ArrowRight className="h-3 w-3 text-[#9B9B97]" />
+                  <ArrowRight className="h-3 w-3 text-[#8B96A7]" />
                 </button>
                 <button
                   onClick={() => { setOpen(false); router.push('/admin/estate/assets'); }}
-                  className="flex items-center justify-between rounded-[8px] border border-[#E4E4E1] bg-[#F5F5F3] p-2.5 text-left hover:border-[#D1D1CD] hover:bg-[#FFFFFF] transition-colors"
+                  className="flex items-center justify-between rounded-[8px] border border-[#E4E7ED] bg-[#F7F7F6] p-2.5 text-left hover:border-[#D1D1CD] hover:bg-[#FFFFFF] transition-colors"
                 >
                   <span className="font-medium text-[#101010]">Asset Registry</span>
-                  <ArrowRight className="h-3 w-3 text-[#9B9B97]" />
+                  <ArrowRight className="h-3 w-3 text-[#8B96A7]" />
                 </button>
                 <button
                   onClick={() => { setOpen(false); router.push('/admin/compliance/obligations'); }}
-                  className="flex items-center justify-between rounded-[8px] border border-[#E4E4E1] bg-[#F5F5F3] p-2.5 text-left hover:border-[#D1D1CD] hover:bg-[#FFFFFF] transition-colors"
+                  className="flex items-center justify-between rounded-[8px] border border-[#E4E7ED] bg-[#F7F7F6] p-2.5 text-left hover:border-[#D1D1CD] hover:bg-[#FFFFFF] transition-colors"
                 >
                   <span className="font-medium text-[#101010]">Compliance Radar</span>
-                  <ArrowRight className="h-3 w-3 text-[#9B9B97]" />
+                  <ArrowRight className="h-3 w-3 text-[#8B96A7]" />
                 </button>
               </div>
             </div>
@@ -206,9 +206,9 @@ export function CommandPalette() {
         </div>
 
         {/* Footer */}
-        <div className="flex items-center justify-between border-t border-[#E4E4E1] bg-[#F5F5F3] px-4 py-2 text-[11px] text-[#686866]">
+        <div className="flex items-center justify-between border-t border-[#E4E7ED] bg-[#F7F7F6] px-4 py-2 text-[11px] text-[#686866]">
           <span>Tip: Use ↑ ↓ to navigate, Enter to select</span>
-          <span className="font-normal text-[10px] text-[#9B9B97]">EntireFM Core Search</span>
+          <span className="font-normal text-[10px] text-[#8B96A7]">TAFM Core Search</span>
         </div>
       </div>
     </div>

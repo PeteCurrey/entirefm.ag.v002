@@ -49,7 +49,7 @@ export function TemplateTrainingDirectory() {
 
             <div className="mt-8 rounded-xl border border-white/10 bg-brand-charcoal/30 p-4 text-xs text-brand-silver max-w-3xl">
               <span className="text-white font-semibold">Note on Directory Curation: </span>
-              The providers below represent the established, statutory, and regulated awarding bodies recognised by EntireFM across commercial estate maintenance. Outbound links connect directly to official institution portals.
+              The providers below represent the established, statutory, and regulated awarding bodies recognised by TAFM across commercial estate maintenance. Outbound links connect directly to official institution portals.
             </div>
           </div>
         </section>

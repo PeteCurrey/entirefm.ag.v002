@@ -15,7 +15,7 @@ export function UsefulThing({ data }: UsefulThingProps) {
         {/* Physical Handover Context Visual */}
         <div className="relative w-full min-h-[260px] lg:min-h-full overflow-hidden bg-neutral-900">
           <Image
-            src={data.imageUrl || "/images/editorial/entirefm-corporate-corridor-1200w.webp"}
+            src={data.imageUrl || "/images/tafm/tafm-atrium-corridor.jpg"}
             alt={data.imageAlt || data.title}
             fill
             sizes="(max-width: 1024px) 100vw, 55vw"

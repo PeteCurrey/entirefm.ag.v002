@@ -53,7 +53,7 @@ export function ContractorDocCrossNav({ currentSection, className = '' }: Contra
 
   return (
     <div
-      className={`rounded-xl border border-[#E8E8E5] bg-white shadow-sm px-3.5 py-2 flex flex-wrap items-center gap-x-5 gap-y-1.5 text-xs ${className}`}
+      className={`rounded-xl border border-[#E4E7ED] bg-white shadow-sm px-3.5 py-2 flex flex-wrap items-center gap-x-5 gap-y-1.5 text-xs ${className}`}
     >
       <span className="text-[10px] font-semibold text-[#9A9A95] uppercase tracking-wider flex items-center gap-1.5 shrink-0">
         Related:
@@ -65,7 +65,7 @@ export function ContractorDocCrossNav({ currentSection, className = '' }: Contra
             <Link
               key={item.id}
               href={item.href}
-              className="text-[#6D6D68] hover:text-white transition-colors flex items-center gap-1.5 group text-[11px]"
+              className="text-[#566378] hover:text-white transition-colors flex items-center gap-1.5 group text-[11px]"
             >
               <span>{item.contextText}</span>
               <span className="inline-flex items-center gap-0.5 text-brand-electric-bright font-medium group-hover:underline underline-offset-2">

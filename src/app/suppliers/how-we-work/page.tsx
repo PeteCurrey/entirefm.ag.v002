@@ -12,9 +12,9 @@ import { ArrowRight, CheckCircle2, ShieldCheck, Wrench, Clock, FileCheck, ArrowU
 import { generateRouteMetadata } from '@/lib/metadata/generate-metadata';
 
 export const metadata: Metadata = generateRouteMetadata('/suppliers/how-we-work', {
-  title: 'How We Work With Suppliers | Operational Lifecycle & Delivery | EntireFM',
+  title: 'How We Work With Suppliers | Operational Lifecycle & Delivery | TAFM',
   description:
-    'Explore EntireFM’s 12-step supplier lifecycle: from initial registration and risk-based assurance to scoped approval and performance-monitored service delivery.',
+    'Explore TAFM’s 12-step supplier lifecycle: from initial registration and risk-based assurance to scoped approval and performance-monitored service delivery.',
 });
 
 export default function HowWeWorkPage() {
@@ -32,18 +32,18 @@ export default function HowWeWorkPage() {
         {/* 1. HERO */}
         <SupplierHero
           eyebrow="OPERATIONAL LIFECYCLE &amp; PROCUREMENT APPROACH"
-          title="How EntireFM Works"
+          title="How TAFM Works"
           subtitle="with Suppliers."
           intro="A structured, transparent, and auditable operational journey from registration to scoped approval and performance-monitored service delivery across UK client estates."
-          imageSrc="/images/editorial/entirefm-hvac-refrigerant-check-2000w.webp"
-          imageAlt="EntireFM compliance and engineering directors reviewing chiller maintenance"
+          imageSrc="/images/tafm/tafm-refrigerant-gauges.jpg"
+          imageAlt="TAFM compliance and engineering directors reviewing chiller maintenance"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Start Supplier Application', href: '/suppliers/apply' }}
           secondaryCta={{ label: 'Review Vetting Standards', href: '/suppliers/vetting' }}
           facts={[
             { figure: '12 Stages', label: 'Operational Lifecycle', detail: 'From registration to payment' },
             { figure: 'Scoped Scope', label: 'Approval Granularity', detail: 'Trade & geography matched' },
-            { figure: 'EntireCAFM', label: 'Digital Job Management', detail: 'Real-time mobile dispatch' },
+            { figure: 'TAFM CAFM', label: 'Digital Job Management', detail: 'Real-time mobile dispatch' },
           ]}
         />
 

@@ -26,8 +26,8 @@ const SECURITY_LAYERS: SecurityLayer[] = [
     category: 'PERIMETER ACCESS & LOGISTICS',
     tagline: 'High-speed automated barriers and optical licence plate recognition.',
     description: 'Heavy-duty hydraulic rising arm barriers, automated cantilever sliding security gates, and high-accuracy Automatic Number Plate Recognition (ANPR) systems regulating commercial estate traffic flow and logging delivery vehicles.',
-    imageSrc: '/images/editorial/entirefm-site-arrival-2000w.webp',
-    imageAlt: 'EntireFM security barrier and automated vehicle access control at commercial business park',
+    imageSrc: '/images/tafm/tafm-fleet-van.jpg',
+    imageAlt: 'TAFM security barrier and automated vehicle access control at commercial business park',
     technologies: [
       'Heavy-Duty Fast-Acting Rising Arm Barriers',
       'Dual-Lane ANPR Optical Number Plate Cameras',
@@ -44,7 +44,7 @@ const SECURITY_LAYERS: SecurityLayer[] = [
     category: 'INTERNAL PEDESTRIAN ACCESS',
     tagline: 'Architectural optical speedlanes, contactless RFID, and biometric facial access.',
     description: 'Grade-A corporate reception access solutions integrating slimline glass speedlanes, high-throughput QR visitor passes, encrypted DESFire RFID access cards, and touchless biometric readers for authorized personnel.',
-    imageSrc: '/images/editorial/entirefm-reception-2000w.webp',
+    imageSrc: '/images/tafm/tafm-commercial-reception-cleaning.jpg',
     imageAlt: 'Corporate Grade-A office reception with speedlane turnstiles and access control',
     technologies: [
       'Optical Glass Flap Barrier Speedlanes',
@@ -80,8 +80,8 @@ const SECURITY_LAYERS: SecurityLayer[] = [
     category: 'PHYSICAL SECURITY & RAPID DISPATCH',
     tagline: 'Grade 3 alarm systems with SIA-licensed mobile response patrol officers.',
     description: 'Commercial Grade 3 intruder alarm systems with dual-path signaling (4G cellular + IP) connected to our 24/7 Alarm Receiving Centre (ARC). Backed by direct SIA-licensed mobile patrol officers for fast site attendance and alarm verification.',
-    imageSrc: '/images/editorial/entirefm-entirefm-premises-vans-2000w.webp',
-    imageAlt: 'EntireFM security response fleet stationed ready for rapid attendance',
+    imageSrc: '/images/tafm/tafm-fleet-van.jpg',
+    imageAlt: 'TAFM security response fleet stationed ready for rapid attendance',
     technologies: [
       'Grade 3 Dual-Tech PIR & Microwave Motion Detectors',
       'Dual-Path 4G/IP Monitored Signaling Transmitters',
@@ -94,12 +94,12 @@ const SECURITY_LAYERS: SecurityLayer[] = [
   {
     id: 'cafm-visitor-logs',
     layer: 'LAYER 05',
-    name: 'EntireCAFM Visitor & Contractor Access Ledger',
+    name: 'TAFM CAFM Visitor & Contractor Access Ledger',
     category: 'DIGITAL AUDIT & GOVERNANCE',
     tagline: 'Cloud visitor management, contractor induction logging & time tracking.',
-    description: 'Digital front-of-house guest registration, contractor pre-qualification verification, RAMS approval sign-off, and automated building evacuation roll-call generation linked directly to EntireCAFM.',
-    imageSrc: '/images/editorial/entirefm-client-review-2000w.webp',
-    imageAlt: 'EntireFM security manager reviewing digital visitor logs and contractor compliance',
+    description: 'Digital front-of-house guest registration, contractor pre-qualification verification, RAMS approval sign-off, and automated building evacuation roll-call generation linked directly to TAFM CAFM.',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    imageAlt: 'TAFM security manager reviewing digital visitor logs and contractor compliance',
     technologies: [
       'Touchless QR Code Guest Check-in Kiosks',
       'Contractor RAMS & Insurance Pre-Approval Gateway',

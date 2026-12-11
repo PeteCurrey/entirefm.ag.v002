@@ -2,7 +2,7 @@
  * TALENT NETWORK REGISTRATION API — /api/careers/talent-pool
  * ==========================================================
  * Receives speculative expressions of interest, saves candidate profile
- * to the EntireFM Talent Pool, and records GDPR consent with 2-year retention.
+ * to the TAFM Talent Pool, and records GDPR consent with 2-year retention.
  */
 
 import { NextRequest, NextResponse } from 'next/server';
@@ -169,7 +169,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json(
       {
         success: true,
-        message: 'Thank you for registering with the EntireFM Talent Network.',
+        message: 'Thank you for registering with the TAFM Talent Network.',
         candidateId: candidate.id,
       },
       { status: 201 }

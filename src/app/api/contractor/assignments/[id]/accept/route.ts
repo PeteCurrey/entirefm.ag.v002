@@ -7,6 +7,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { dbQuery } from '@/server/db/client';
+import { assertAssignmentTransition, isWorkflowViolation, updateWorkOrderStatus } from '@/server/work';
 
 export async function POST(
   req: NextRequest,
@@ -23,9 +24,12 @@ export async function POST(
 
     const { id: assignmentId } = await params;
 
-    // 1. Fetch assignment
+    // 1. Fetch assignment.
+    // The canonical table is work_assignments. This route previously queried
+    // work_order_assignments, which does not exist in the schema, inside a
+    // try/catch that swallowed the failure — so no acceptance was ever recorded.
     const { data: assignments } = await dbQuery<any[]>(
-      `work_order_assignments?id=eq.${encodeURIComponent(assignmentId)}&select=*,work_order:work_orders(*)`
+      `work_assignments?id=eq.${encodeURIComponent(assignmentId)}&select=*,work_order:work_orders(*)`
     );
     const assignment = assignments?.[0];
 
@@ -40,27 +44,63 @@ export async function POST(
       }
     }
 
-    // 2. Update assignment status
-    try {
-      await dbQuery(`work_order_assignments?id=eq.${encodeURIComponent(assignmentId)}`, {
-        method: 'PATCH',
-        body: {
-          status: 'ACCEPTED',
-          responded_at: new Date().toISOString(),
-          updated_at: new Date().toISOString(),
-        },
-      });
-    } catch {}
+    // 2. Authorise: a contractor may only act on its own assignment.
+    if (assignment && session.orgType === 'CONTRACTOR' && !isViewAs) {
+      if (assignment.provider_org_id !== session.orgId) {
+        return NextResponse.json(
+          { error: 'Forbidden: this assignment belongs to another organisation' },
+          { status: 403 }
+        );
+      }
+    }
 
-    // 3. Update work order status to ACCEPTED (AWAITING_ENGINEER) — NOT IN_PROGRESS until fieldwork begins
+    // 3. Update assignment status, enforcing the assignment state machine.
+    if (assignment) {
+      try {
+        assertAssignmentTransition(assignmentId, assignment.status, 'ACCEPTED');
+      } catch (err) {
+        if (isWorkflowViolation(err)) {
+          return NextResponse.json(
+            { error: err.message, code: err.code, reasons: err.reasons },
+            { status: err.httpStatus }
+          );
+        }
+        throw err;
+      }
+
+      const { error: assignmentError } = await dbQuery(
+        `work_assignments?id=eq.${encodeURIComponent(assignmentId)}&status=eq.${encodeURIComponent(assignment.status)}`,
+        {
+          method: 'PATCH',
+          body: {
+            status: 'ACCEPTED',
+            accepted_at: new Date().toISOString(),
+          },
+        }
+      );
+      if (assignmentError) {
+        return NextResponse.json({ error: `Failed to record acceptance: ${assignmentError}` }, { status: 500 });
+      }
+    }
+
+    // 4. Advance the work order through the enforced state machine
+    // (ACCEPTED, not IN_PROGRESS — fieldwork has not begun).
     if (workOrderId) {
+      try {
+        await updateWorkOrderStatus(workOrderId, 'ACCEPTED', { session });
+      } catch (err) {
+        if (isWorkflowViolation(err)) {
+          return NextResponse.json(
+            { error: err.message, code: err.code, reasons: err.reasons },
+            { status: err.httpStatus }
+          );
+        }
+        throw err;
+      }
+
       await dbQuery(`work_orders?id=eq.${encodeURIComponent(workOrderId)}`, {
         method: 'PATCH',
-        body: {
-          status: 'ACCEPTED',
-          disposition_state: 'AWAITING_ENGINEER',
-          updated_at: new Date().toISOString(),
-        },
+        body: { disposition_state: 'AWAITING_ENGINEER', updated_at: new Date().toISOString() },
       });
     }
 

@@ -91,10 +91,10 @@ const TOPICS: Record<string, TopicConfig> = {
 export async function generateMetadata({ params }: { params: Promise<{ topic: string }> }): Promise<Metadata> {
   const { topic } = await params;
   const config = TOPICS[topic];
-  if (!config) return { title: 'Benchmarking Report | EntireFM' };
+  if (!config) return { title: 'Benchmarking Report | TAFM' };
 
   return {
-    title: `${config.title} | The Lobby Benchmarking — EntireFM`,
+    title: `${config.title} | The Lobby Benchmarking — TAFM`,
     description: config.description,
   };
 }
@@ -124,7 +124,7 @@ export default async function TopicBenchmarkingPage({ params }: { params: Promis
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="space-y-4">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded bg-[#EA580C]/20 border border-[#EA580C]/30 text-[#EA580C]">
+                <span className="text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded bg-[#FF7A00]/20 border border-[#FF7A00]/30 text-[#FF7A00]">
                   {config.eyebrow}
                 </span>
                 <span className="text-[11px] font-mono text-slate-400">
@@ -153,7 +153,7 @@ export default async function TopicBenchmarkingPage({ params }: { params: Promis
                 <span>•</span>
                 <Link
                   href="/lobby/benchmarking"
-                  className="text-[#EA580C] hover:underline flex items-center gap-1 font-medium"
+                  className="text-[#FF7A00] hover:underline flex items-center gap-1 font-medium"
                 >
                   View Full State of FM Report <ArrowRight className="w-3 h-3" />
                 </Link>
@@ -189,14 +189,14 @@ export default async function TopicBenchmarkingPage({ params }: { params: Promis
               ) : (
                 <div className="space-y-6">
                   {visibleItems.map((item, idx) => (
-                    <div key={idx} className="bg-[#FAFAF8] border border-slate-200 rounded-lg p-5 space-y-2">
+                    <div key={idx} className="bg-[#FBFBFA] border border-slate-200 rounded-lg p-5 space-y-2">
                       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-sm font-medium text-slate-900">
                         <span>{item.label}</span>
                         <div className="flex items-center gap-3">
                           <span className="font-mono text-slate-600 text-xs">
                             {item.count} responses
                           </span>
-                          <span className="font-mono font-bold text-[#EA580C] text-base">
+                          <span className="font-mono font-bold text-[#FF7A00] text-base">
                             {item.percentage}%
                           </span>
                         </div>
@@ -204,7 +204,7 @@ export default async function TopicBenchmarkingPage({ params }: { params: Promis
 
                       <div className="w-full h-3 rounded-full bg-slate-200 overflow-hidden">
                         <div
-                          className="h-full bg-[#EA580C] rounded-full transition-all duration-500"
+                          className="h-full bg-[#FF7A00] rounded-full transition-all duration-500"
                           style={{ width: `${Math.max(item.percentage, 4)}%` }}
                         />
                       </div>
@@ -230,7 +230,7 @@ export default async function TopicBenchmarkingPage({ params }: { params: Promis
             {/* METHODOLOGY & CITATION GUIDELINES */}
             <div className="bg-slate-50 border border-slate-200 rounded-lg p-6 sm:p-8 space-y-4">
               <div className="flex items-center gap-2 text-slate-900 text-sm font-semibold">
-                <Info className="w-4 h-4 text-[#EA580C] shrink-0" />
+                <Info className="w-4 h-4 text-[#FF7A00] shrink-0" />
                 <span>Methodology &amp; Citation Guidance</span>
               </div>
 
@@ -238,7 +238,7 @@ export default async function TopicBenchmarkingPage({ params }: { params: Promis
                 <div>
                   <h4 className="font-semibold text-slate-800 mb-1">Data Source</h4>
                   <p>
-                    Aggregated from self-reported survey responses by verified UK facilities management practitioners and estate directors within The Lobby at EntireFM. This is non-scientific industry sentiment, not a national census.
+                    Aggregated from self-reported survey responses by verified UK facilities management practitioners and estate directors within The Lobby at TAFM. This is non-scientific industry sentiment, not a national census.
                   </p>
                 </div>
                 <div>
@@ -251,11 +251,11 @@ export default async function TopicBenchmarkingPage({ params }: { params: Promis
 
               <div className="pt-3 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
                 <span className="font-mono text-slate-500 text-[11px]">
-                  Cite as: EntireFM Pulse Benchmarking ({surveyPeriod})
+                  Cite as: TAFM Pulse Benchmarking ({surveyPeriod})
                 </span>
                 <Link
                   href="/lobby/benchmarking"
-                  className="inline-flex items-center gap-1 text-[#EA580C] hover:underline font-medium"
+                  className="inline-flex items-center gap-1 text-[#FF7A00] hover:underline font-medium"
                 >
                   Submit your benchmark <ArrowRight className="w-3 h-3" />
                 </Link>

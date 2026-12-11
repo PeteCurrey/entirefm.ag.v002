@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LOBBY MEMBER EMAIL VERIFICATION SERVICE
+ * TAFM LOBBY MEMBER EMAIL VERIFICATION SERVICE
  * =================================================
  * Secure token generation, verification, rate limiting, and branded email delivery.
  */
@@ -94,7 +94,7 @@ export function checkVerificationRateLimit(identifier: string): { allowed: boole
 }
 
 /**
- * Sends a branded EntireFM verification email.
+ * Sends a branded TAFM verification email.
  */
 export async function sendMemberVerificationEmail(
   email: string,
@@ -102,9 +102,9 @@ export async function sendMemberVerificationEmail(
   verificationUrl: string
 ): Promise<{ success: boolean; messageId?: string; error?: string }> {
   const resendApiKey = process.env.RESEND_API_KEY;
-  const fromEmail = process.env.RESEND_FROM_EMAIL || 'EntireFM Lobby <updates@entirefm.com>';
+  const fromEmail = process.env.RESEND_FROM_EMAIL || 'TAFM Lobby <updates@tafm.co.uk>';
 
-  const subject = 'Confirm your EntireFM Lobby Membership';
+  const subject = 'Confirm your TAFM Lobby Membership';
 
   const html = `
 <!DOCTYPE html>
@@ -115,10 +115,10 @@ export async function sendMemberVerificationEmail(
   <style>
     body { font-family: 'Work Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background-color: #FAF9F7; color: #121826; margin: 0; padding: 40px 20px; }
     .container { max-width: 560px; margin: 0 auto; background: #ffffff; border: 1px solid #E5E7EB; border-radius: 8px; padding: 40px; }
-    .logo { font-size: 16px; font-weight: 300; letter-spacing: 0.2em; text-transform: uppercase; color: #1E293B; margin-bottom: 24px; }
-    .logo span { font-weight: 600; color: #2563EB; }
+    .logo { font-size: 16px; font-weight: 300; letter-spacing: 0.2em; text-transform: uppercase; color: #1C2541; margin-bottom: 24px; }
+    .logo span { font-weight: 600; color: #FF7A00; }
     h1 { font-size: 24px; font-weight: 300; letter-spacing: -0.02em; color: #0F172A; margin: 0 0 16px 0; }
-    p { font-size: 15px; font-weight: 300; line-height: 1.6; color: #475569; margin: 0 0 20px 0; }
+    p { font-size: 15px; font-weight: 300; line-height: 1.6; color: #566378; margin: 0 0 20px 0; }
     .btn-wrapper { margin: 32px 0; text-align: left; }
     .btn { display: inline-block; background-color: #0F172A; color: #ffffff !important; text-decoration: none; padding: 14px 28px; border-radius: 6px; font-size: 13px; font-weight: 400; letter-spacing: 0.05em; text-transform: uppercase; }
     .alt-link { font-size: 12px; color: #64748B; word-break: break-all; margin-top: 24px; padding-top: 20px; border-top: 1px solid #F1F5F9; }
@@ -127,7 +127,7 @@ export async function sendMemberVerificationEmail(
 </head>
 <body>
   <div class="container">
-    <div class="logo">THE <span>LOBBY</span> · ENTIREFM</div>
+    <div class="logo">THE <span>LOBBY</span> · TAFM</div>
     <h1>Confirm your email address</h1>
     <p>Hello ${firstName || 'there'},</p>
     <p>Thank you for registering to join <strong>The Lobby</strong>, the professional facilities management intelligence community.</p>
@@ -137,11 +137,11 @@ export async function sendMemberVerificationEmail(
     </div>
     <p class="alt-link">
       If the button above does not work, copy and paste this link into your browser:<br>
-      <a href="${verificationUrl}" style="color: #2563EB;">${verificationUrl}</a>
+      <a href="${verificationUrl}" style="color: #FF7A00;">${verificationUrl}</a>
     </p>
     <div class="footer">
       <p>This verification link will expire in 24 hours. If you did not create this account, you can safely ignore this email.</p>
-      <p>&copy; 2026 Entire Facilities Management Ltd.</p>
+      <p>&copy; 2026 Total Assured Facilities Management Ltd.</p>
     </div>
   </div>
 </body>
@@ -149,7 +149,7 @@ export async function sendMemberVerificationEmail(
   `;
 
   const text = `
-Confirm your EntireFM Lobby Membership
+Confirm your TAFM Lobby Membership
 
 Hello ${firstName || 'there'},
 
@@ -160,7 +160,7 @@ ${verificationUrl}
 
 This verification link will expire in 24 hours. If you did not create this account, you can safely ignore this email.
 
-© 2026 Entire Facilities Management Ltd.
+© 2026 Total Assured Facilities Management Ltd.
   `.trim();
 
   if (!resendApiKey) {
@@ -198,7 +198,7 @@ This verification link will expire in 24 hours. If you did not create this accou
 }
 
 /**
- * Sends a branded EntireFM Lobby password reset email.
+ * Sends a branded TAFM Lobby password reset email.
  */
 export async function sendMemberPasswordResetEmail(
   email: string,
@@ -206,9 +206,9 @@ export async function sendMemberPasswordResetEmail(
   resetUrl: string
 ): Promise<{ success: boolean; messageId?: string; error?: string }> {
   const resendApiKey = process.env.RESEND_API_KEY;
-  const fromEmail = process.env.RESEND_FROM_EMAIL || 'EntireFM Security <security@entirefm.com>';
+  const fromEmail = process.env.RESEND_FROM_EMAIL || 'TAFM Security <security@tafm.co.uk>';
 
-  const subject = 'Reset your EntireFM Lobby Password';
+  const subject = 'Reset your TAFM Lobby Password';
 
   const html = `
 <!DOCTYPE html>
@@ -219,10 +219,10 @@ export async function sendMemberPasswordResetEmail(
   <style>
     body { font-family: 'Work Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background-color: #FAF9F7; color: #121826; margin: 0; padding: 40px 20px; }
     .container { max-width: 560px; margin: 0 auto; background: #ffffff; border: 1px solid #E5E7EB; border-radius: 8px; padding: 40px; }
-    .logo { font-size: 16px; font-weight: 300; letter-spacing: 0.2em; text-transform: uppercase; color: #1E293B; margin-bottom: 24px; }
-    .logo span { font-weight: 600; color: #2563EB; }
+    .logo { font-size: 16px; font-weight: 300; letter-spacing: 0.2em; text-transform: uppercase; color: #1C2541; margin-bottom: 24px; }
+    .logo span { font-weight: 600; color: #FF7A00; }
     h1 { font-size: 24px; font-weight: 300; letter-spacing: -0.02em; color: #0F172A; margin: 0 0 16px 0; }
-    p { font-size: 15px; font-weight: 300; line-height: 1.6; color: #475569; margin: 0 0 20px 0; }
+    p { font-size: 15px; font-weight: 300; line-height: 1.6; color: #566378; margin: 0 0 20px 0; }
     .btn-wrapper { margin: 32px 0; text-align: left; }
     .btn { display: inline-block; background-color: #0F172A; color: #ffffff !important; text-decoration: none; padding: 14px 28px; border-radius: 6px; font-size: 13px; font-weight: 400; letter-spacing: 0.05em; text-transform: uppercase; }
     .alt-link { font-size: 12px; color: #64748B; word-break: break-all; margin-top: 24px; padding-top: 20px; border-top: 1px solid #F1F5F9; }
@@ -231,21 +231,21 @@ export async function sendMemberPasswordResetEmail(
 </head>
 <body>
   <div class="container">
-    <div class="logo">THE <span>LOBBY</span> · ENTIREFM</div>
+    <div class="logo">THE <span>LOBBY</span> · TAFM</div>
     <h1>Password Reset Request</h1>
     <p>Hello ${firstName || 'there'},</p>
-    <p>We received a request to reset the password for your EntireFM Lobby account.</p>
+    <p>We received a request to reset the password for your TAFM Lobby account.</p>
     <p>Click the button below to choose a new, secure password:</p>
     <div class="btn-wrapper">
       <a href="${resetUrl}" class="btn">Reset Password →</a>
     </div>
     <p class="alt-link">
       If the button above does not work, copy and paste this link into your browser:<br>
-      <a href="${resetUrl}" style="color: #2563EB;">${resetUrl}</a>
+      <a href="${resetUrl}" style="color: #FF7A00;">${resetUrl}</a>
     </p>
     <div class="footer">
       <p>This password reset link will expire in 24 hours. If you did not request a password reset, you can safely ignore this email — your account remains secure.</p>
-      <p>&copy; 2026 Entire Facilities Management Ltd.</p>
+      <p>&copy; 2026 Total Assured Facilities Management Ltd.</p>
     </div>
   </div>
 </body>
@@ -253,17 +253,17 @@ export async function sendMemberPasswordResetEmail(
   `;
 
   const text = `
-Reset your EntireFM Lobby Password
+Reset your TAFM Lobby Password
 
 Hello ${firstName || 'there'},
 
-We received a request to reset the password for your EntireFM Lobby account.
+We received a request to reset the password for your TAFM Lobby account.
 Please visit the following link to choose a new password:
 ${resetUrl}
 
 This link will expire in 24 hours. If you did not request this, you can safely ignore this email.
 
-© 2026 Entire Facilities Management Ltd.
+© 2026 Total Assured Facilities Management Ltd.
   `.trim();
 
   if (!resendApiKey) {

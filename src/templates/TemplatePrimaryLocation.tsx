@@ -39,17 +39,17 @@ export function TemplatePrimaryLocation({ route, content }: TemplateProps) {
   const cityImages = (locationImages.cities as Record<string, any>)[citySlug]?.images || [];
   const heroImage = content.heroImage || (cityImages.length > 0
     ? cityImages[0].src
-    : '/images/editorial/entirefm-headquarters-exterior-2000w.webp');
+    : '/images/tafm/tafm-hero-building.jpg');
   const heroImageAlt = (content.heroImage ? content.h1 : null) || (cityImages.length > 0
     ? cityImages[0].alt
-    : `EntireFM commercial facilities management and engineering operations in ${city}`);
+    : `TAFM commercial facilities management and engineering operations in ${city}`);
 
   const editorialImage = cityImages.length > 1
     ? cityImages[1].src
-    : '/images/editorial/entirefm-switchroom-survey-2000w.webp';
+    : '/images/tafm/tafm-electrical-engineer-switchboard.jpg';
   const editorialImageAlt = cityImages.length > 1
     ? cityImages[1].alt
-    : `EntireFM engineers conducting site inspections in ${city}`;
+    : `TAFM engineers conducting site inspections in ${city}`;
 
   const proofPills = [
     { figure: 'Regional Hub', label: `${city} Mobile Engineering` },
@@ -62,15 +62,15 @@ export function TemplatePrimaryLocation({ route, content }: TemplateProps) {
     ? content.faqs
     : [
         {
-          question: `What facilities management services does EntireFM provide in ${city}?`,
-          answer: `EntireFM provides integrated Hard and Soft FM across ${city}, including planned preventative maintenance (PPM), mechanical and electrical engineering, commercial HVAC, statutory compliance testing, commercial cleaning, and 24/7 reactive repairs under a single accountable contract.`,
+          question: `What facilities management services does TAFM provide in ${city}?`,
+          answer: `TAFM provides integrated Hard and Soft FM across ${city}, including planned preventative maintenance (PPM), mechanical and electrical engineering, commercial HVAC, statutory compliance testing, commercial cleaning, and 24/7 reactive repairs under a single accountable contract.`,
         },
         {
           question: `How are emergency callout response times managed across ${city}?`,
           answer: `Emergency attendance times are agreed per site during contract mobilisation, defined by priority band and building criticality rather than promised as a blanket marketing number. Critical safety and power failures receive immediate priority dispatch.`,
         },
         {
-          question: `Can EntireFM manage multi-site portfolios in and around ${city}?`,
+          question: `Can TAFM manage multi-site portfolios in and around ${city}?`,
           answer: `Yes. Multi-site commercial estates are our core delivery model. Mobile engineering teams cover ${city} and regional transport corridors, providing consistent service standards, unified reporting, and centralized compliance management.`,
         },
         {

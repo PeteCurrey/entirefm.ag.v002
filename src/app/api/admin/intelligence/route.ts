@@ -7,6 +7,7 @@ import {
   getAdminIntelligenceSummary,
 } from '@/server/intelligence/intelligence-engine';
 import { sourceRegistry } from '@/server/intelligence/source-registry';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -14,6 +15,8 @@ export const dynamic = 'force-dynamic';
 export async function GET(request: NextRequest) {
   const session = await getCurrentSession();
   requireAdminSession(session); // Throws if not admin — 403 handled in catch
+  const permissionDenied = denyWithoutPermission(session, 'enterprise_intelligence:view');
+  if (permissionDenied) return permissionDenied;
 
   const view = request.nextUrl.searchParams.get('view') || 'summary';
 
@@ -48,6 +51,8 @@ export async function GET(request: NextRequest) {
 export async function POST(request: NextRequest) {
   const session = await getCurrentSession();
   const validAdmin = requireAdminSession(session);
+  const permissionDenied = denyWithoutPermission(session, 'enterprise_intelligence:view');
+  if (permissionDenied) return permissionDenied;
 
   try {
     const body = await request.json();

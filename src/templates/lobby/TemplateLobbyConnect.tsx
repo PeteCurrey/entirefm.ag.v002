@@ -242,7 +242,7 @@ export function TemplateLobbyConnect() {
           <div className="relative overflow-hidden bg-neutral-950 text-white rounded-[4px] p-8 sm:p-12 lg:p-16 shadow-xl border border-neutral-800">
             <div className="absolute inset-0 z-0 opacity-20 mix-blend-luminosity pointer-events-none">
               <Image
-                src="/images/editorial/entirefm-sheffield-rooftop-survey-1920w.webp"
+                src="/images/tafm/tafm-building-safety-facade.jpg"
                 alt="UK facilities management professionals round-table"
                 fill
                 className="object-cover object-center"
@@ -485,7 +485,7 @@ export function TemplateLobbyConnect() {
 
               {activePoll.editorialAnalysis && pollVoted && (
                 <div className="bg-neutral-50 border-l-2 border-brand-electric p-3.5 text-xs text-neutral-700 font-light rounded-[2px]">
-                  <strong className="text-neutral-900 font-medium block mb-1">EntireFM Synthesis:</strong>
+                  <strong className="text-neutral-900 font-medium block mb-1">TAFM Synthesis:</strong>
                   {activePoll.editorialAnalysis}
                 </div>
               )}

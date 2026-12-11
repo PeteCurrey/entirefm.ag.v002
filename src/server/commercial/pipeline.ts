@@ -1,5 +1,5 @@
 /**
- * ENTIREFM COMMERCIAL PIPELINE DOMAIN MODULE (Phase 5)
+ * TAFM COMMERCIAL PIPELINE DOMAIN MODULE (Phase 5)
  * ====================================================
  * Full lifecycle management: Lead -> Qualification -> Discovery -> Site Survey -> Opportunity -> Proposal -> Won -> Mobilisation Handoff.
  */
@@ -142,7 +142,7 @@ export async function listOpportunities(stage?: PipelineStage): Promise<FullOppo
 
   if (isDbConfigured()) {
     let q = 'commercial_opportunities?select=*&order=created_at.desc';
-    if (stage) q += `&stage=eq.${stage}`;
+    if (stage) q += `&stage=eq.${encodeURIComponent(stage)}`;
     const { data } = await dbQuery<any[]>(q);
     if (data) {
       list = data.map((r) => ({
@@ -194,7 +194,7 @@ export async function getOpportunityById(id: string): Promise<FullOpportunity | 
   if (mem) return mem;
 
   if (isDbConfigured()) {
-    const { data } = await dbQuery<any[]>(`commercial_opportunities?id=eq.${id}&select=*`);
+    const { data } = await dbQuery<any[]>(`commercial_opportunities?id=eq.${encodeURIComponent(id)}&select=*`);
     if (data && data.length > 0) {
       const r = data[0];
       return {
@@ -336,13 +336,13 @@ export async function updateOpportunityStage(
   if (stage === 'WON') {
     opp.closed_at = opp.updated_at;
     opp.mobilisation_status = 'HANDED_OFF';
-    opp.mobilisation_notes = notes || 'Commercial win approved. Handed off to EntireCAFM Operations.';
+    opp.mobilisation_notes = notes || 'Commercial win approved. Handed off to TAFM CAFM Operations.';
 
     // Create Mobilisation Onboarding Task
     await createCommercialTask({
       opportunity_id: id,
       lead_id: opp.lead_id,
-      title: `Mobilisation Setup: Onboard ${opp.company} into EntireCAFM (Contract & Site Setup)`,
+      title: `Mobilisation Setup: Onboard ${opp.company} into TAFM CAFM (Contract & Site Setup)`,
       task_type: 'MOBILISATION',
       owner: 'Operations Director',
       priority: 'URGENT',
@@ -357,7 +357,7 @@ export async function updateOpportunityStage(
   commMemoryStore.opportunities.set(id, opp);
 
   if (isDbConfigured()) {
-    await dbQuery(`commercial_opportunities?id=eq.${id}`, {
+    await dbQuery(`commercial_opportunities?id=eq.${encodeURIComponent(id)}`, {
       method: 'PATCH',
       body: {
         stage: opp.stage,
@@ -382,7 +382,7 @@ export async function listCommercialTasks(status?: string): Promise<CommercialTa
 
   if (isDbConfigured()) {
     let q = 'commercial_tasks?select=*&order=due_date.asc';
-    if (status) q += `&status=eq.${status}`;
+    if (status) q += `&status=eq.${encodeURIComponent(status)}`;
     const { data } = await dbQuery<any[]>(q);
     if (data) {
       list = data.map((r) => ({

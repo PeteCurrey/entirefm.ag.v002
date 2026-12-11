@@ -1,5 +1,5 @@
 /**
- * EntireFM Supplier Auth R5 — Stale Session & Registration Gate Test Suite
+ * TAFM Supplier Auth R5 — Stale Session & Registration Gate Test Suite
  * ========================================================================
  * Tests and verifies:
  * 1. Fresh unauthenticated visitor lands on /supplier-portal/register (NOT org-setup)
@@ -46,7 +46,7 @@ function assert(condition: boolean, message: string) {
 
 async function runTests() {
   console.log('\n========================================================================');
-  console.log('🧪 EntireFM Supplier Auth R5 — Stale Session & Deleted User Gate Tests');
+  console.log('🧪 TAFM Supplier Auth R5 — Stale Session & Deleted User Gate Tests');
   console.log('========================================================================\n');
 
   // --- TEST GROUP 1: Non-Existent / Deleted User Validation ---
@@ -81,7 +81,7 @@ async function runTests() {
   };
   const staleToken = createSessionToken(staleSession as any);
 
-  const staleReq = new NextRequest('https://www.entirefm.com/supplier-portal/resume', {
+  const staleReq = new NextRequest('https://www.tafm.co.uk/supplier-portal/resume', {
     headers: {
       cookie: `${AUTH_COOKIE_NAME}=${staleToken}`,
     },
@@ -98,7 +98,7 @@ async function runTests() {
 
   // --- TEST GROUP 3: Stale Cookie Attempt on Organisation Create API ---
   console.log('\nTEST GROUP 3: Organisation Creation Blocked on Stale User');
-  const orgCreateReq = new Request('https://www.entirefm.com/api/supplier/org/create', {
+  const orgCreateReq = new Request('https://www.tafm.co.uk/api/supplier/org/create', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',

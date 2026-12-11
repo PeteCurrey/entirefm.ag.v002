@@ -92,7 +92,7 @@ export async function POST(
   const now = new Date().toISOString();
 
   // 4. Update assignment
-  await dbQuery(`work_assignments?id=eq.${assignmentId}`, {
+  await dbQuery(`work_assignments?id=eq.${encodeURIComponent(assignmentId)}`, {
     method: 'PATCH',
     body: JSON.stringify({
       assigned_person_id: operative.personId,
@@ -103,7 +103,7 @@ export async function POST(
 
   // 5. Update corresponding visit if exists
   if (assignment.visit_id) {
-    await dbQuery(`visits?id=eq.${assignment.visit_id}`, {
+    await dbQuery(`visits?id=eq.${encodeURIComponent(assignment.visit_id)}`, {
       method: 'PATCH',
       body: JSON.stringify({
         engineer_person_id: operative.personId,

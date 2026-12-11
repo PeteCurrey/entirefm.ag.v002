@@ -19,7 +19,7 @@ export function GeoEditorialStory({
   positioning,
   operatingConditions,
   propertyStock,
-  imageSrc = '/images/editorial/entirefm-switchroom-survey-2000w.webp',
+  imageSrc = '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
   imageAlt,
 }: GeoEditorialStoryProps) {
   const defaultConditions: OperatingCondition[] = [
@@ -54,7 +54,7 @@ export function GeoEditorialStory({
           </h2>
           <p className="mt-4 text-base text-brand-silver leading-relaxed">
             {positioning ||
-              `Every UK city has distinct building stock, transport constraints, and regulatory pressures. EntireFM engineers navigate the physical and commercial realities of ${city}'s estates:`}
+              `Every UK city has distinct building stock, transport constraints, and regulatory pressures. TAFM engineers navigate the physical and commercial realities of ${city}'s estates:`}
           </p>
         </div>
 
@@ -65,7 +65,7 @@ export function GeoEditorialStory({
             <div className="group relative aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5] overflow-hidden rounded-sm border border-brand-edge bg-brand-surface shadow-sm">
               <Image
                 src={imageSrc}
-                alt={imageAlt || `EntireFM facilities management operations across ${city}`}
+                alt={imageAlt || `TAFM facilities management operations across ${city}`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover object-center transition-transform duration-700 ease-brand group-hover:scale-105"
@@ -129,7 +129,7 @@ export function GeoEditorialStory({
                 <div className="mt-4 pt-3 border-t border-brand-edge/60 flex items-center justify-between text-[11px] text-brand-silver font-normal">
                   <span className="flex items-center gap-1.5 text-emerald-700">
                     <CheckCircle2 className="h-3.5 w-3.5" />
-                    EntireFM Protocol Active
+                    TAFM Protocol Active
                   </span>
                   <span className="text-brand-silver/70">Verified Local Standard</span>
                 </div>

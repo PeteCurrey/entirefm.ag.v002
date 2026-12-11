@@ -38,7 +38,7 @@ export function SectorCinematicHero({
   const defaultFacts = [
     { label: 'PPM Standard', value: 'SFG20 Aligned' },
     { label: 'Response Protocol', value: 'Contracted Priority' },
-    { label: 'Digital Record', value: 'EntireCAFM Certified' },
+    { label: 'Digital Record', value: 'TAFM CAFM Certified' },
   ];
 
   const displayFacts = facts && facts.length >= 3 ? facts : defaultFacts;

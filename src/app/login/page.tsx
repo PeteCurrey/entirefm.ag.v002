@@ -13,7 +13,7 @@ import { redirect } from 'next/navigation';
 import { LoginGatewayClient } from '@/components/auth/LoginGatewayClient';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Sign In — EntireFM Platform' },
+  title: { absolute: 'Sign In — TAFM Platform' },
   robots: { index: false, follow: false, nocache: true },
 };
 

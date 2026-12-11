@@ -63,7 +63,7 @@ export function BusinessToolsHub() {
             className={`rounded-xl border p-4 text-left flex items-start gap-3 transition-all ${
               activeSection === item.id
                 ? 'border-brand-electric bg-brand-electric/5 shadow-lg shadow-brand-electric/10'
-                : 'border-[#E8E8E5] bg-white hover:border-brand-mist/30'
+                : 'border-[#E4E7ED] bg-white hover:border-brand-mist/30'
             }`}
           >
             <div className={`shrink-0 mt-0.5 ${activeSection === item.id ? 'text-brand-electric' : 'text-[#9A9A95]'}`}>
@@ -71,7 +71,7 @@ export function BusinessToolsHub() {
             </div>
             <div className="flex-1 min-w-0">
               <div className="flex items-center gap-2">
-                <span className={`text-sm font-medium ${activeSection === item.id ? 'text-[#111111]' : 'text-[#6D6D68]'}`}>
+                <span className={`text-sm font-medium ${activeSection === item.id ? 'text-[#0b132b]' : 'text-[#566378]'}`}>
                   {item.label}
                 </span>
                 {item.badge && (

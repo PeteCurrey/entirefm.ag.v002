@@ -11,9 +11,9 @@ import { ArrowRight, CheckCircle2, ShieldCheck, FileCheck, Lock, Leaf, Scale, Bu
 import { generateRouteMetadata } from '@/lib/metadata/generate-metadata';
 
 export const metadata: Metadata = generateRouteMetadata('/suppliers/compliance', {
-  title: 'Supply Chain Compliance & Statutory Criteria | EntireFM',
+  title: 'Supply Chain Compliance & Statutory Criteria | TAFM',
   description:
-    'Detailed compliance specifications for EntireFM suppliers across Corporate standing, Insurance thresholds, Health & Safety, People & Competence, Technical schemes, Environmental, and InfoSec.',
+    'Detailed compliance specifications for TAFM suppliers across Corporate standing, Insurance thresholds, Health & Safety, People & Competence, Technical schemes, Environmental, and InfoSec.',
 });
 
 export default function CompliancePage() {
@@ -34,8 +34,8 @@ export default function CompliancePage() {
           title="Supply Chain Compliance"
           subtitle="Proportionate criteria. Transparent governance."
           intro="Review our comprehensive compliance criteria. Requirements are proportionate to the services being supplied, operational risk, and the client estate environment."
-          imageSrc="/images/editorial/entirefm-distribution-board-testing-2000w.webp"
-          imageAlt="EntireFM compliance auditing technician testing distribution board"
+          imageSrc="/images/tafm/tafm-three-phase-eicr-testing.jpg"
+          imageAlt="TAFM compliance auditing technician testing distribution board"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Start Supplier Application', href: '/suppliers/apply' }}
           secondaryCta={{ label: 'Review Supplier Standards', href: '/suppliers/standards' }}

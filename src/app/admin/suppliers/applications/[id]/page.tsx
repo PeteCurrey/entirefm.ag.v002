@@ -6,7 +6,7 @@ import { listSupplierRfis, getSupplierDecision } from '@/server/suppliers/rfi-st
 import { AdminApplicationReviewClient } from '@/components/admin/suppliers/AdminApplicationReviewClient';
 
 export const metadata: Metadata = {
-  title: 'Review Supplier Application | EntireFM Admin',
+  title: { absolute: 'Review Supplier Application | TAFM Admin' },
   description: 'Technical assurance review, RFI creation, and scoped service/geographic approval.',
 };
 

@@ -629,8 +629,8 @@ export function TemplateAssetScanner({ route, content }: TemplateProps) {
               <div className="bg-white border border-slate-200 p-6 rounded-sm space-y-4 shadow-sm text-xs">
                 <div className="relative h-40 w-full rounded-sm overflow-hidden border border-slate-200 shadow-inner">
                   <Image
-                    src="/images/editorial/entirefm-distribution-board-testing-800w.webp"
-                    alt="EntireFM technical plant inspection"
+                    src="/images/tafm/tafm-three-phase-eicr-testing.jpg"
+                    alt="TAFM technical plant inspection"
                     fill
                     className="object-cover object-center"
                   />
@@ -682,10 +682,10 @@ export function TemplateAssetScanner({ route, content }: TemplateProps) {
                 </span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-extralight text-slate-900 tracking-tight">
-                About the EntireFM Plant &amp; Asset Scanner
+                About the TAFM Plant &amp; Asset Scanner
               </h2>
               <p className="text-sm font-light text-slate-600 leading-relaxed">
-                The EntireFM Asset Scanner is an engineering utility designed for UK commercial estates directors, facilities managers, and mechanical &amp; electrical engineers to eliminate manual data entry during plant audits, asset mobilisations, and statutory compliance reviews.
+                The TAFM Asset Scanner is an engineering utility designed for UK commercial estates directors, facilities managers, and mechanical &amp; electrical engineers to eliminate manual data entry during plant audits, asset mobilisations, and statutory compliance reviews.
               </p>
             </div>
 
@@ -716,7 +716,7 @@ export function TemplateAssetScanner({ route, content }: TemplateProps) {
               </div>
 
               <div className="bg-white border border-slate-200/90 rounded-sm p-6 space-y-3 shadow-2xs">
-                <div className="w-9 h-9 rounded-sm bg-purple-50 text-purple-600 flex items-center justify-center">
+                <div className="w-9 h-9 rounded-sm bg-brand-tint-50 text-brand-electric-ink flex items-center justify-center">
                   <Building2 className="w-5 h-5" />
                 </div>
                 <h3 className="text-base font-normal text-slate-900">
@@ -761,7 +761,7 @@ export function TemplateAssetScanner({ route, content }: TemplateProps) {
                   </p>
                 </div>
 
-                <div className="space-y-2 border-l-2 border-purple-500 pl-3.5">
+                <div className="space-y-2 border-l-2 border-brand-electric pl-3.5">
                   <h4 className="font-medium text-slate-900">Access &amp; Building Fabric</h4>
                   <p className="text-slate-600 font-light leading-relaxed">
                     Automatic Sliding &amp; Revolving Doors, Industrial Roller Shutters, Automatic Opening Vents (AOVs), Lifts &amp; Escalators (LOLER).
@@ -808,14 +808,14 @@ export function TemplateAssetScanner({ route, content }: TemplateProps) {
                   </span>
                   <h4 className="text-sm font-medium text-slate-900">Add to PPM or Request Quote</h4>
                   <p className="text-slate-600 font-light leading-relaxed">
-                    Transfer verified plant items directly into EntireFM&apos;s 52-Week PPM Schedule Builder or request a tailored maintenance proposal.
+                    Transfer verified plant items directly into TAFM&apos;s 52-Week PPM Schedule Builder or request a tailored maintenance proposal.
                   </p>
                 </div>
               </div>
             </div>
 
             {/* Privacy & Governance Notice */}
-            <div className="p-6 rounded-sm bg-[#0B1220] text-white space-y-3">
+            <div className="p-6 rounded-sm bg-[#0B132B] text-white space-y-3">
               <div className="flex items-center gap-2">
                 <ShieldCheck className="w-5 h-5 text-emerald-400 shrink-0" />
                 <h4 className="text-sm font-medium text-white">
@@ -823,7 +823,7 @@ export function TemplateAssetScanner({ route, content }: TemplateProps) {
                 </h4>
               </div>
               <p className="text-xs font-light text-slate-300 leading-relaxed max-w-4xl">
-                EntireFM applies a strict zero-fabrication standard across all diagnostic tools. If a serial number or model code is partially obscured or illegible, the scanner flags the low confidence score rather than guessing. Uploaded files from guest visitors are automatically purged within 24 hours under our automated retention policy.
+                TAFM applies a strict zero-fabrication standard across all diagnostic tools. If a serial number or model code is partially obscured or illegible, the scanner flags the low confidence score rather than guessing. Uploaded files from guest visitors are automatically purged within 24 hours under our automated retention policy.
               </p>
             </div>
           </section>

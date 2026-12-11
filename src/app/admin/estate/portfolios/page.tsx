@@ -4,7 +4,7 @@ import { listPortfolios } from '@/server/estate';
 import { PortfoliosPageClient } from './PortfoliosPageClient';
 
 export const metadata: Metadata = {
-  title: 'Portfolios | EntireFM Estate CAFM',
+  title: { absolute: 'Portfolios | TAFM Estate CAFM' },
   description: 'Regional and divisional property groupings across client accounts.',
 };
 

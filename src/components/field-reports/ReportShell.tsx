@@ -97,7 +97,7 @@ export default function ReportShell({
         <div className="max-w-4xl mx-auto mt-3">
           <div className="w-full bg-slate-800 h-1 rounded-full overflow-hidden">
             <div
-              className="bg-indigo-500 h-full transition-all duration-300"
+              className="bg-brand-electric h-full transition-all duration-300"
               style={{ width: `${Math.round((completedSections / Math.max(totalSections, 1)) * 100)}%` }}
             />
           </div>
@@ -133,7 +133,7 @@ export default function ReportShell({
             <button
               onClick={onSubmitReport}
               disabled={isSubmitting}
-              className="px-6 py-3 rounded-lg bg-indigo-600 hover:bg-indigo-500 active:bg-indigo-700 text-white font-bold text-sm tracking-wide shadow-lg shadow-indigo-950 disabled:opacity-50 transition-all"
+              className="px-6 py-3 rounded-lg bg-brand-electric hover:bg-brand-electric active:bg-brand-indigo text-white font-bold text-sm tracking-wide shadow-lg shadow-brand-carbon disabled:opacity-50 transition-all"
             >
               {isSubmitting ? 'Finalising Document…' : 'Complete & Issue Report'}
             </button>

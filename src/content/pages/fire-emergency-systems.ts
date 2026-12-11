@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/fire-emergency-systems",
-  "title": "Fire & Life Safety Emergency Systems | Alarm & Detection FM | Entire FM",
+  "title": "Fire & Life Safety Emergency Systems | Alarm & Detection FM | TAFM",
   "metaDescription": "Statutory maintenance for commercial fire alarm systems, emergency lighting, smoke vents, and safety-critical infrastructure across UK properties.",
   "h1": "Fire Alarm & Emergency Life Safety Systems Maintenance",
   "eyebrow": "Life Safety & Compliance",
   "heroIntro": "Complete statutory maintenance and periodic testing for commercial fire alarms, emergency lighting, automated smoke vents, and life-safety building infrastructure.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-refrigerant-gauges.jpg",
   "historicIntent": "Historic commercial search intent for fire emergency systems",
   "primaryIntent": "fire emergency systems services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Uncompromising Life Safety Compliance",
-      "body": "Building safety legislation places strict legal duties on dutyholders to maintain fire and life safety systems in working order. EntireFM coordinates all required testing regimes, records digital logbooks, and provides immediate rectification for detected faults."
+      "body": "Building safety legislation places strict legal duties on dutyholders to maintain fire and life safety systems in working order. TAFM coordinates all required testing regimes, records digital logbooks, and provides immediate rectification for detected faults."
     }
   ],
   "capabilities": [

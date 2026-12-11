@@ -61,7 +61,7 @@ export function OrgSetupForm() {
 
       if (data.duplicate) {
         setIsDuplicate(true);
-        setError(data.error || 'This organisation may already have an EntireFM supplier account.');
+        setError(data.error || 'This organisation may already have a TAFM supplier account.');
       } else {
         setError(data.error || 'Organisation setup failed. Please check your details and try again.');
       }
@@ -109,7 +109,7 @@ export function OrgSetupForm() {
             {isDuplicate && (
               <div className="pl-6">
                 <a
-                  href="mailto:supplier-support@entirefm.com"
+                  href="mailto:supplier-support@tafm.co.uk"
                   className="text-amber-400 font-medium hover:underline"
                 >
                   Contact Supplier Support →

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PREDICTIVE — HUMAN REVIEW GOVERNANCE (Phase 0L)
+ * TAFM PREDICTIVE — HUMAN REVIEW GOVERNANCE (Phase 0L)
  * =========================================================
  * The human review entity is the mandatory gateway between prediction and action.
  */
@@ -38,7 +38,7 @@ export async function decideReview(config: {
   notes?: string;
 }): Promise<PredictiveReview | null> {
   const { data } = await dbQuery<PredictiveReview[]>(
-    `predictive_reviews?id=eq.${config.review_id}`,
+    `predictive_reviews?id=eq.${encodeURIComponent(config.review_id)}`,
     {
       method: 'PATCH',
       body: {
@@ -70,7 +70,7 @@ export async function linkWorkOrderToReview(
   reviewId: string,
   workOrderId: string
 ): Promise<boolean> {
-  const { error } = await dbQuery(`predictive_reviews?id=eq.${reviewId}`, {
+  const { error } = await dbQuery(`predictive_reviews?id=eq.${encodeURIComponent(reviewId)}`, {
     method: 'PATCH',
     body: {
       resulting_work_order_id: workOrderId,
@@ -93,7 +93,7 @@ export async function getReviewById(
   reviewId: string
 ): Promise<PredictiveReview | null> {
   const { data } = await dbQuery<PredictiveReview[]>(
-    `predictive_reviews?id=eq.${reviewId}`
+    `predictive_reviews?id=eq.${encodeURIComponent(reviewId)}`
   );
   return data?.[0] ?? null;
 }
@@ -103,7 +103,7 @@ export async function getReviewsByAsset(
   limit = 20
 ): Promise<PredictiveReview[]> {
   const { data } = await dbQuery<PredictiveReview[]>(
-    `predictive_reviews?asset_id=eq.${assetId}&order=opened_at.desc&limit=${limit}`
+    `predictive_reviews?asset_id=eq.${encodeURIComponent(assetId)}&order=opened_at.desc&limit=${limit}`
   );
   return data ?? [];
 }

@@ -7,7 +7,7 @@ import { ArrowRight, Phone, ArrowDown } from 'lucide-react';
 import { CONTACT_CONFIG } from '@/config/contact';
 import { mediaUrl } from '@/config/media-cdn';
 
-/** EntireFM Facilities Management brand hero video. */
+/** TAFM Facilities Management brand hero video. */
 const HERO_VIDEO = mediaUrl('/video/entirefm-facilities-management.mp4');
 
 /** Fallback poster — London Millennium Bridge & St Paul's at night. Shown instantly on first paint
@@ -156,13 +156,13 @@ export function HomeHero({ videoSrc = HERO_VIDEO }: HomeHeroProps) {
         className="absolute inset-0 -z-10"
         style={{
           background:
-            'linear-gradient(96deg, rgba(11,18,32,.88) 0%, rgba(11,18,32,.72) 34%, rgba(11,18,32,.36) 64%, rgba(11,18,32,.15) 100%)',
+            'linear-gradient(96deg, rgba(11,19,43,.88) 0%, rgba(11,19,43,.72) 34%, rgba(11,19,43,.36) 64%, rgba(11,19,43,.15) 100%)',
         }}
       />
       <div
         aria-hidden="true"
         className="absolute inset-x-0 bottom-0 -z-10 h-44"
-        style={{ background: 'linear-gradient(to top, rgba(11,18,32,.85), transparent)' }}
+        style={{ background: 'linear-gradient(to top, rgba(11,19,43,.85), transparent)' }}
       />
       {/* Copy */}
       <div className="container-wide relative flex flex-1 flex-col justify-center pb-12 sm:pb-16 pt-[calc(var(--header-h)+1.5rem)] sm:pt-[calc(var(--header-h)+2.5rem)] lg:pt-[calc(var(--header-h)+3rem)]">
@@ -196,7 +196,7 @@ export function HomeHero({ videoSrc = HERO_VIDEO }: HomeHeroProps) {
             data-reveal
             style={{ '--reveal-delay': '160ms' } as React.CSSProperties}
           >
-            EntireFM maintains commercial property across the UK — planned maintenance,
+            TAFM maintains commercial property across the UK — planned maintenance,
             mechanical and electrical engineering, statutory compliance and reactive cover,
             held under one contract so responsibility never moves between suppliers while a
             building sits unusable.

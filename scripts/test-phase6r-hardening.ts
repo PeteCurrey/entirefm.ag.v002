@@ -22,7 +22,7 @@ import {
 
 async function runPhase6RHardeningTestSuite() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM CAFM PHASE 6R — PRODUCTION HARDENING & TRUTH SEAL ');
+  console.log('  TAFM CAFM PHASE 6R — PRODUCTION HARDENING & TRUTH SEAL ');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   const providerOrgId = 'sup-test-01';
@@ -246,7 +246,7 @@ async function runPhase6RHardeningTestSuite() {
   });
   console.log(`   ✓ Prior Revision: Report=${subRev1.report?.report_number}, Rev=${subRev1.report?.revision_number}`);
 
-  // EntireFM Requests Correction
+  // TAFM Requests Correction
   await validateServiceReport(visitId, 'CORRECTION_REQUIRED', 'Technical Lead Reviewer', 'Please attach specific bearing part number in narrative');
   const curVisit = fieldOperationsStore.visits.get(visitId)!;
   console.log(`   ✓ Correction Requested: Status=${curVisit.status}, Reason="${curVisit.service_report?.correction_reason}"`);
@@ -263,7 +263,7 @@ async function runPhase6RHardeningTestSuite() {
     throw new Error('Report versioning failed: Revision history was not maintained');
   }
 
-  // EntireFM Validates Final Report
+  // TAFM Validates Final Report
   const valResult = await validateServiceReport(visitId, 'VALIDATE', 'Head of Operations');
   console.log(`   ✓ Final Report Validated: Status=${valResult.report?.validation_status}, ValidatedBy=${valResult.report?.validated_by}`);
 

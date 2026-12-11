@@ -5,7 +5,7 @@ See /docs/seo-rebuild/ARCHITECTURE-CONFLICT-AUDIT.md for full conflict documenta
 
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "description": "EntireFM SEO Route Registry \u2014 machine-enforceable redirect manifest",
+  "description": "TAFM SEO Route Registry \u2014 machine-enforceable redirect manifest",
   "version": "1.0.0",
   "generated": "2026-08-22",
   "total_routes": 230,

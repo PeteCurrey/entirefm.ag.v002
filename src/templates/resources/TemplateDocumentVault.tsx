@@ -39,7 +39,7 @@ const DOCUMENTS: DocumentItem[] = [
     title: 'FM Asset Register Master Template (CSV)',
     category: 'Registers & Schedules',
     format: 'CSV',
-    filename: 'EntireFM_Asset_Register_Master_Template_2026.csv',
+    filename: 'TAFM_Asset_Register_Master_Template_2026.csv',
     description: 'Standardised UK asset register format with 14 structured columns for equipment tagging, location hierarchy, condition grading, and maintenance cycles.',
     mimeType: 'text/csv;charset=utf-8',
     contentGenerator: () => {
@@ -72,7 +72,7 @@ const DOCUMENTS: DocumentItem[] = [
         '4 - Good',
         'High',
         'Quarterly',
-        'EntireFM M&E',
+        'TAFM M&E',
         'Filters replaced March 2026',
       ];
       const sampleRow2 = [
@@ -88,7 +88,7 @@ const DOCUMENTS: DocumentItem[] = [
         '5 - Excellent',
         'Critical',
         'Annual Thermal / 5-Yr EICR',
-        'EntireFM Electrical',
+        'TAFM Electrical',
         'Satisfactory EICR on file',
       ];
       return [headers.join(','), sampleRow1.join(','), sampleRow2.join(',')].join('\n');
@@ -99,7 +99,7 @@ const DOCUMENTS: DocumentItem[] = [
     title: 'Water Hygiene Sentinel Temperature Log (CSV)',
     category: 'Compliance Logbooks',
     format: 'CSV',
-    filename: 'EntireFM_Water_Hygiene_Sentinel_Log_2026.csv',
+    filename: 'TAFM_Water_Hygiene_Sentinel_Log_2026.csv',
     description: 'ACOP L8 compliant monthly temperature logging spreadsheet for calorifier flow/return and principal hot/cold sentinel outlets.',
     mimeType: 'text/csv;charset=utf-8',
     contentGenerator: () => {
@@ -150,7 +150,7 @@ const DOCUMENTS: DocumentItem[] = [
     title: 'Contractor Site Induction & Safety Checklist',
     category: 'Procurement & Operations',
     format: 'Markdown',
-    filename: 'EntireFM_Contractor_Site_Induction_Checklist.md',
+    filename: 'TAFM_Contractor_Site_Induction_Checklist.md',
     description: 'Pre-work contractor checklist covering Asbestos register sign-off, Hot Works permits, lone working, and plantroom access protocols.',
     mimeType: 'text/markdown;charset=utf-8',
     contentGenerator: () => {
@@ -200,7 +200,7 @@ const DOCUMENTS: DocumentItem[] = [
     title: 'Weekly Fire Safety Inspection Log (CSV)',
     category: 'Compliance Logbooks',
     format: 'CSV',
-    filename: 'EntireFM_Weekly_Fire_Safety_Inspection_Log.csv',
+    filename: 'TAFM_Weekly_Fire_Safety_Inspection_Log.csv',
     description: 'Weekly fire safety log sheet tracking manual call point tests, emergency door operation, and escape route obstruction checks.',
     mimeType: 'text/csv;charset=utf-8',
     contentGenerator: () => {
@@ -256,25 +256,25 @@ export function TemplateDocumentVault({ route, content }: TemplateProps) {
   };
 
   return (
-    <div className="bg-[#060A14] text-white min-h-screen flex flex-col font-sans selection:bg-brand-pink selection:text-white">
+    <div className="bg-[#050A16] text-white min-h-screen flex flex-col font-sans selection:bg-brand-pink selection:text-white">
       <Header />
 
       <main id="main" className="flex-grow">
         {/* ========================================================================= */}
         {/* 1. CINEMATIC HERO (85svh)                                                 */}
         {/* ========================================================================= */}
-        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#060A14] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
+        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#050A16] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
           <div className="absolute inset-0 z-0">
             <Image
-              src="/images/editorial/entirefm-client-review-2000w.webp"
-              alt="EntireFM Document Vault — Operational Templates & Logbooks"
+              src="/images/tafm/tafm-ppm-asset-survey.jpg"
+              alt="TAFM Document Vault — Operational Templates & Logbooks"
               fill
               priority
               className="w-full h-full object-cover object-center filter brightness-[0.32] contrast-[1.1]"
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#060A14] via-[#060A14]/80 to-[#060A14]/40" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#060A14] via-[#060A14]/90 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#050A16] via-[#050A16]/80 to-[#050A16]/40" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#050A16] via-[#050A16]/90 to-transparent" />
           </div>
 
           <div className="container-custom relative z-10 w-full">

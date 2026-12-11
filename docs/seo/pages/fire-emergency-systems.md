@@ -12,8 +12,8 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** Entire FM | Fire & Emergency Systems | Nationwide
-* **Historic Meta Description:** Facilities Management services and complete support from EntireFM. Fire & Emergency Systems. Entire Facilities Management
+* **Historic Title:** TAFM | Fire & Emergency Systems | Nationwide
+* **Historic Meta Description:** Facilities Management services and complete support from TAFM. Fire & Emergency Systems. Total Assured Facilities Management
 * **Historic H1:** Fire & Emergency Systems
 * **Historic Search Intent:** Target primary commercial and local queries around .
 

@@ -4,8 +4,8 @@ import { Wrench, Plus, CheckCircle2, Clock, AlertCircle } from 'lucide-react';
 import { getSupplierServicesScope } from '@/server/suppliers/store';
 
 export const metadata = {
-  title: 'Approved Services & Trade Capabilities | EntireFM Supplier Portal',
-  description: 'View your declared services and authorized EntireFM technical approvals.',
+  title: { absolute: 'Approved Services & Trade Capabilities | TAFM Supplier Portal' },
+  description: 'View your declared services and authorized TAFM technical approvals.',
 };
 
 export default async function SupplierServicesScopePage() {
@@ -39,7 +39,7 @@ export default async function SupplierServicesScopePage() {
             <tr>
               <th className="p-3.5">Service Discipline</th>
               <th className="p-3.5">Declared</th>
-              <th className="p-3.5">EntireFM Approval</th>
+              <th className="p-3.5">TAFM Approval</th>
               <th className="p-3.5">Approved Regions</th>
               <th className="p-3.5">Restrictions &amp; Accreditations</th>
             </tr>

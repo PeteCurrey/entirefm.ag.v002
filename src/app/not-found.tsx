@@ -10,7 +10,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   // absolute — the brand suffix is already present; the root layout
   // template would otherwise append a second one.
-  title: { absolute: '404 — Page Not Found | Entire FM' },
+  title: { absolute: '404 — Page Not Found | TAFM' },
   robots: { index: false, follow: false },
 };
 

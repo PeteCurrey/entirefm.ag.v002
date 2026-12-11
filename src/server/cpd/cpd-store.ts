@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CPD & TRAINING STORE — DATABASE-BACKED
+ * TAFM CPD & TRAINING STORE — DATABASE-BACKED
  * =================================================
  * Tracks authentic professional development hours earned through
  * technical research, live room participation, and verified learning.

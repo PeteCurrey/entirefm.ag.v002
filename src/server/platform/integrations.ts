@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CANONICAL PLATFORM INTEGRATION STATE SERVICE
+ * TAFM CANONICAL PLATFORM INTEGRATION STATE SERVICE
  * ======================================================
  * Single authoritative source for all external integration states.
  * CEO Command, executive briefs, and platform health panels all read

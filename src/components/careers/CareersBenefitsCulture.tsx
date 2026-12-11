@@ -23,13 +23,13 @@ const BENEFITS = [
     icon: GraduationCap,
     title: 'Funded Accreditations & CPD',
     eyebrow: 'DEVELOPMENT & QUALIFICATIONS',
-    description: 'EntireFM funds your ongoing certifications, including City & Guilds 2391, 18th Edition, F-Gas Category 1, IRATA Rope Access, IWFM qualifications, and health & safety diplomas.',
+    description: 'TAFM funds your ongoing certifications, including City & Guilds 2391, 18th Edition, F-Gas Category 1, IRATA Rope Access, IWFM qualifications, and health & safety diplomas.',
   },
   {
     icon: Smartphone,
     title: 'Digital Operations (Zero Paper)',
-    eyebrow: 'ENTIRECAFM TECHNOLOGY',
-    description: 'All work orders, asset histories, dynamic risk assessments, and timesheets live in our proprietary EntireCAFM mobile app on company-provided iPhone and iPad devices.',
+    eyebrow: 'TAFM CAFM TECHNOLOGY',
+    description: 'All work orders, asset histories, dynamic risk assessments, and timesheets live in our proprietary TAFM CAFM mobile app on company-provided iPhone and iPad devices.',
   },
   {
     icon: HeartPulse,
@@ -60,7 +60,7 @@ export function CareersBenefitsCulture() {
           <div className="inline-flex items-center gap-2">
             <span className="h-1.5 w-1.5 rounded-full bg-brand-pink" />
             <span className="text-[11px] font-normal uppercase tracking-wider text-brand-pink-light">
-              THE ENTIREFM STANDARD // REWARD, TOOLING &amp; PROGRESSION
+              THE TAFM STANDARD // REWARD, TOOLING &amp; PROGRESSION
             </span>
           </div>
 

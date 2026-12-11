@@ -1,5 +1,5 @@
 /**
- * ENTIREFM MARK — PROCEDURAL GEOMETRY
+ * TAFM MARK — PROCEDURAL GEOMETRY
  * ===================================
  * The supplied logo files are raster images (the .svg files are just embedded
  * PNGs), so there is no vector geometry to animate. This rebuilds the mark as
@@ -249,19 +249,19 @@ export const CRYSTALLINE_FACET_PALETTE: Array<{ fill: string; altFill: string; h
   { fill: '#0122ba', altFill: '#001366' },                    // 8: left bottom outer (indigo blue)
   { fill: '#0024b8', altFill: '#00104d' },                    // 9: left bottom inner (cobalt)
   { fill: '#0284c7', altFill: '#0369a1' },                    // 10: crossing lower-left to upper-right (bright electric)
-  { fill: '#3b82f6', altFill: '#2563eb' },                    // 11: crossing center-left (bright sapphire)
+  { fill: '#3b82f6', altFill: '#ff7a00' },                    // 11: crossing center-left (bright sapphire)
   { fill: '#1e1145', altFill: '#100826' },                    // 12: right top-left outer (deep obsidian violet)
   { fill: '#6366f1', altFill: '#4338ca' },                    // 13: right top-left inner (electric indigo-violet)
-  { fill: '#ab58f1', altFill: '#7c3aed', highlight: true },   // 14: right top outer (vibrant purple/violet)
+  { fill: '#ab58f1', altFill: '#ff8f1f', highlight: true },   // 14: right top outer (vibrant purple/violet)
   { fill: '#c084fc', altFill: '#9333ea', highlight: true },   // 15: right top inner (bright lilac/purple)
   { fill: '#403a4f', altFill: '#231f2b' },                    // 16: right apex outer (metallic smoked amethyst)
   { fill: '#252030', altFill: '#14111a' },                    // 17: right apex inner (dark crystal)
   { fill: '#1e1929', altFill: '#0f0c14' },                    // 18: right bottom-right outer (dark obsidian)
   { fill: '#281c3b', altFill: '#150d21' },                    // 19: right bottom-right inner (dark violet crystal)
-  { fill: '#e879f9', altFill: '#c026d3', highlight: true },   // 20: right bottom outer (vivid neon magenta)
-  { fill: '#7c3aed', altFill: '#4c1d95' },                    // 21: right bottom inner (deep royal violet)
+  { fill: '#e879f9', altFill: '#e05e00', highlight: true },   // 20: right bottom outer (vivid neon magenta)
+  { fill: '#ff8f1f', altFill: '#4c1d95' },                    // 21: right bottom inner (deep royal violet)
   { fill: '#002191', altFill: '#00114d' },                    // 22: crossing lower-right to upper-left (deep sapphire)
-  { fill: '#4f46e5', altFill: '#3730a3' },                    // 23: crossing center-right (royal blue/violet)
+  { fill: '#e86a00', altFill: '#3730a3' },                    // 23: crossing center-right (royal blue/violet)
 ];
 
 export function buildMarkPlates(): Plate[] {
@@ -286,7 +286,7 @@ export function buildMarkPlates(): Plate[] {
     for (const points of triangles) {
       const cx = (points[0][0] + points[1][0] + points[2][0]) / 3;
       const cy = (points[0][1] + points[1][1] + points[2][1]) / 3;
-      const palette = CRYSTALLINE_FACET_PALETTE[index] || { fill: '#2563eb', altFill: '#1d4ed8' };
+      const palette = CRYSTALLINE_FACET_PALETTE[index] || { fill: '#ff7a00', altFill: '#1d4ed8' };
 
       plates.push({
         points,

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM DATABASE CLIENT
+ * TAFM DATABASE CLIENT
  * ========================
  * High-performance, fail-safe database client using PostgREST HTTP interface.
  * Connects to Supabase via SERVICE ROLE key server-side.
@@ -11,9 +11,37 @@ export interface DbConfig {
   key: string;
 }
 
+let warnedAboutMissingServiceRoleKey = false;
+
+/**
+ * Resolves the server-side database credentials.
+ *
+ * FAILS CLOSED on the service-role key. This function previously fell back to
+ * NEXT_PUBLIC_SUPABASE_ANON_KEY, which meant a missing service-role key
+ * silently downgraded every server query to anonymous privileges. Combined
+ * with tables whose RLS policies are `FOR ALL USING (true)` (and the ~97
+ * tables with RLS not enabled at all), that fallback turned a configuration
+ * mistake into a data-exposure path, and it masked the misconfiguration
+ * because most queries still appeared to work.
+ *
+ * Supabase Auth calls legitimately need the anon key and read it directly
+ * (see src/server/auth/supabase-auth.ts); this config is for PostgREST data
+ * access only, which must always be service-role.
+ */
 export function getDbConfig(): DbConfig | null {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const key = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+
+  if (url && !key && !warnedAboutMissingServiceRoleKey) {
+    warnedAboutMissingServiceRoleKey = true;
+    console.error(
+      '[DB_CONFIG] SUPABASE_SERVICE_ROLE_KEY is not set. Database access is ' +
+        'disabled rather than falling back to the public anon key, which would ' +
+        'run every server query with anonymous privileges. Set the service-role ' +
+        'key in the environment.'
+    );
+  }
+
   if (!url || !key) return null;
   return { url: url.replace(/\/$/, ''), key };
 }

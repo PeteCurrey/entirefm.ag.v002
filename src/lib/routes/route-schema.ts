@@ -116,7 +116,7 @@ export type SitemapGroup = z.infer<typeof SitemapGroupSchema>;
 // ─────────────────────────────────────────────────────────────────────────────
 
 export const RouteRecordSchema = z.object({
-  /** The exact path on the new EntireFM website, e.g. "/mechanical-electrical" */
+  /** The exact path on the new TAFM website, e.g. "/mechanical-electrical" */
   path: z.string().startsWith('/'),
 
   /** How this route was identified and verified */

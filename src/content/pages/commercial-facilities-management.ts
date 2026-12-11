@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/commercial-facilities-management",
-  "title": "Commercial Facilities Management | Facilities Management & Engineering | Entire FM",
+  "title": "Commercial Facilities Management | Facilities Management & Engineering | TAFM",
   "metaDescription": "Specialist commercial commercial facilities management across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
   "h1": "Commercial Facilities Management — Facilities Management & Engineering",
   "eyebrow": "Commercial Estate Operations",
-  "heroIntro": "Entire Facilities Management provides single-source commercial facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
+  "heroIntro": "Total Assured Facilities Management provides single-source commercial facilities management for commercial property owners, managing agents, and industrial estates nationwide.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
   "historicIntent": "Historic commercial search intent for commercial facilities management",
   "primaryIntent": "commercial facilities management services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Delivering Excellence in Commercial Facilities Management",
-      "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+      "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
     }
   ],
   "capabilities": [
@@ -71,7 +71,7 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "How does EntireFM deliver commercial facilities management contracts?",
+      "question": "How does TAFM deliver commercial facilities management contracts?",
       "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
     }
   ],

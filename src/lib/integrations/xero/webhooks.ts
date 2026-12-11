@@ -1,5 +1,5 @@
 /**
- * ENTIREFM XERO WEBHOOK HANDLER (PHASE 1 READINESS)
+ * TAFM XERO WEBHOOK HANDLER (PHASE 1 READINESS)
  * ==================================================
  * This module provides the complete webhook processing infrastructure for Xero webhooks.
  * The endpoint /api/integrations/xero/webhooks is RESERVED and ACTIVE.
@@ -13,7 +13,7 @@
  * ACTIVATING WEBHOOKS (Future Phase 2):
  * In the Xero Developer Portal, under your application configuration:
  * 1. Navigate to Application → Webhooks
- * 2. Set the Webhook endpoint URL: https://www.entirefm.com/api/integrations/xero/webhooks
+ * 2. Set the Webhook endpoint URL: https://www.tafm.co.uk/api/integrations/xero/webhooks
  * 3. Enable event subscriptions for: INVOICE (Create, Update), CONTACT (Create, Update)
  * 4. Copy the generated Webhook Key into your server environment as XERO_WEBHOOK_KEY
  * 5. Xero will send a validation POST with {"events":[],"firstEventSequence":0,"lastEventSequence":0,"entropy":"..."}
@@ -168,7 +168,7 @@ export async function processWebhookPayload(
 }
 
 /**
- * Routes a single Xero webhook event to the correct EntireCAFM handler.
+ * Routes a single Xero webhook event to the correct TAFM CAFM handler.
  */
 async function dispatchWebhookEvent(event: XeroWebhookEvent): Promise<void> {
   // Resolve connection by Xero tenant ID

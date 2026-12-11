@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CAREERS & ATS STORE
+ * TAFM CAREERS & ATS STORE
  * =============================
  * Resilient recruitment store supporting live vacancies, job applications,
  * lightweight ATS workflow stages, talent pool candidate matching, and secure CV handling.
@@ -42,11 +42,11 @@ export const INITIAL_VACANCIES: Vacancy[] = [
     status: 'ACTIVE',
     featured: true,
     summary: 'Delivering scheduled planned preventative maintenance (PPM) and reactive repairs across commercial office towers, industrial estates, and retail environments.',
-    overview: 'As a Commercial M&E Mobile Engineer at EntireFM, you will be the frontline technical authority delivering statutory compliance, mechanical/electrical maintenance, and rapid emergency resolution across our premium managed portfolio. Working with our proprietary EntireCAFM mobile toolset, you will have modern diagnostic equipment, digital job dispatch, and full technical backing from our operations desk.',
+    overview: 'As a Commercial M&E Mobile Engineer at TAFM, you will be the frontline technical authority delivering statutory compliance, mechanical/electrical maintenance, and rapid emergency resolution across our premium managed portfolio. Working with our proprietary TAFM CAFM mobile toolset, you will have modern diagnostic equipment, digital job dispatch, and full technical backing from our operations desk.',
     requirements: [
       'Proven hands-on commercial mechanical & electrical systems maintenance experience',
       'Demonstrated diagnostic capability across distribution boards, 3-phase power, pumps, and AHUs',
-      'Strong digital literacy for mobile work order execution and certificate filing via EntireCAFM',
+      'Strong digital literacy for mobile work order execution and certificate filing via TAFM CAFM',
       'Full clean UK driving licence',
       'Excellent client-facing communication skills on live tenanted estates',
     ],
@@ -54,7 +54,7 @@ export const INITIAL_VACANCIES: Vacancy[] = [
       'Execute statutory testing regimes: emergency lighting periodic discharge, water temp logging, fixed wire remedials',
       'Carry out scheduled SFG20 planned preventative maintenance on plant, distribution, and controls',
       'Respond to contracted out-of-hours reactive engineering callouts on rota with standby premium',
-      'Upload real-time photographic work evidence, asset condition data, and parts orders to EntireCAFM',
+      'Upload real-time photographic work evidence, asset condition data, and parts orders to TAFM CAFM',
       'Maintain van stock, calibrated test meters, and professional presentation on client premises',
     ],
     qualificationsRequired: [
@@ -93,7 +93,7 @@ export const INITIAL_VACANCIES: Vacancy[] = [
     status: 'ACTIVE',
     featured: true,
     summary: 'Specialist maintenance, leak testing, and overhaul of commercial chillers, VRF/VRV air conditioning systems, and air handling units.',
-    overview: 'Join EntireFM’s specialist HVAC engineering division supporting logistics hubs, corporate offices, and data-critical facilities across the North West. You will deliver seasonal maintenance, major component replacements, F-Gas compliance logging, and system commissioning.',
+    overview: 'Join TAFM’s specialist HVAC engineering division supporting logistics hubs, corporate offices, and data-critical facilities across the North West. You will deliver seasonal maintenance, major component replacements, F-Gas compliance logging, and system commissioning.',
     requirements: [
       'Minimum 3 years proven commercial HVAC, VRV/VRF, and packaged chiller experience',
       'Solid electrical fault-finding capability on 3-phase inverter systems and BMS interfaces',
@@ -140,7 +140,7 @@ export const INITIAL_VACANCIES: Vacancy[] = [
     status: 'ACTIVE',
     featured: false,
     summary: 'Central coordination of incoming client maintenance requests, engineer triage, SLA tracking, and emergency contractor dispatch.',
-    overview: 'The heartbeat of EntireFM’s 24/7 service delivery. You will coordinate emergency engineer dispatch, manage reactive client requests, monitor SLA performance, and keep commercial property managers informed throughout major incidents.',
+    overview: 'The heartbeat of TAFM’s 24/7 service delivery. You will coordinate emergency engineer dispatch, manage reactive client requests, monitor SLA performance, and keep commercial property managers informed throughout major incidents.',
     requirements: [
       'Previous experience in facilities management, commercial property, or emergency dispatch helpdesk',
       'Calm, articulate telephone manner under urgent incident conditions',
@@ -149,7 +149,7 @@ export const INITIAL_VACANCIES: Vacancy[] = [
     ],
     responsibilities: [
       'Triage incoming maintenance requests by urgency, asset criticality, and contracted SLA',
-      'Dispatch qualified mobile engineers via EntireCAFM smart allocation and live GPS map',
+      'Dispatch qualified mobile engineers via TAFM CAFM smart allocation and live GPS map',
       'Keep building managers, tenants, and duty staff updated with clear ETA and job notes',
       'Monitor open jobs against contractual SLA thresholds and escalate potential breaches early',
     ],
@@ -194,7 +194,7 @@ export const INITIAL_VACANCIES: Vacancy[] = [
     ],
     responsibilities: [
       'Formulate and execute detailed mobilization plans, risk registers, and milestone gateways',
-      'Oversee baseline asset barcode surveys, condition tagging, and PPM schedule generation in EntireCAFM',
+      'Oversee baseline asset barcode surveys, condition tagging, and PPM schedule generation in TAFM CAFM',
       'Manage incoming supply chain agreements, SLA schedules, and emergency response protocols',
       'Conduct formal handover gateways to designated Account Managers and Operations Leads',
     ],
@@ -230,8 +230,8 @@ export const INITIAL_VACANCIES: Vacancy[] = [
     closingDate: '2026-11-30',
     status: 'ACTIVE',
     featured: false,
-    summary: 'Developing automation workflows, IoT telemetry pipelines, and intelligent job dispatch algorithms within the EntireCAFM software platform.',
-    overview: 'EntireFM is not a traditional facilities management company — we build our own technology stack. In this role, you will develop integrations between IoT vibration/temperature sensors, our dispatch engine, client telemetry dashboards, and autonomous PPM scheduling workflows.',
+    summary: 'Developing automation workflows, IoT telemetry pipelines, and intelligent job dispatch algorithms within the TAFM CAFM software platform.',
+    overview: 'TAFM is not a traditional facilities management company — we build our own technology stack. In this role, you will develop integrations between IoT vibration/temperature sensors, our dispatch engine, client telemetry dashboards, and autonomous PPM scheduling workflows.',
     requirements: [
       'Experience in software engineering, CAFM administration, or digital facilities systems',
       'Familiarity with modern web stacks (TypeScript, Next.js, Node.js, SQL, REST APIs)',
@@ -272,7 +272,7 @@ export const INITIAL_APPLICATIONS: JobApplication[] = [
     linkedInUrl: 'https://linkedin.com/in/marcus-vance-electrical',
     currentEmployer: 'Apex Property Services',
     currentRole: 'Senior Electrical Maintenance Technician',
-    supportingStatement: '10 years commercial M&E experience across central London commercial estates. Hold 18th edition and 2391 testing. Looking to join EntireFM for high-spec contracts and modern digital toolset.',
+    supportingStatement: '10 years commercial M&E experience across central London commercial estates. Hold 18th edition and 2391 testing. Looking to join TAFM for high-spec contracts and modern digital toolset.',
     cvFileName: 'Marcus_Vance_CV_2026.pdf',
     cvStoragePath: 'recruitment/cv-marcus-vance-2026.pdf',
     cvFileSize: 420000,
@@ -283,7 +283,7 @@ export const INITIAL_APPLICATIONS: JobApplication[] = [
       {
         id: 'note-01',
         authorName: 'Dave Miller',
-        authorEmail: 'dave.miller@entirefm.com',
+        authorEmail: 'dave.miller@tafm.co.uk',
         createdAt: '2026-08-18T14:00:00Z',
         content: 'Strong CV with valid 2391 testing. First stage technical interview booked for Thursday 28th August.',
         stageAtCreation: 'INTERVIEW',
@@ -365,7 +365,7 @@ export const INITIAL_TALENT_POOL: TalentPoolCandidate[] = [
     preferredJobTypes: ['Full-time / Permanent'],
     salaryExpectation: '£48,000 – £54,000',
     availability: '1 Month Notice',
-    introduction: 'IWFM certified senior facilities professional overseeing a 400,000 sq ft office portfolio. Interested in regional management roles at EntireFM.',
+    introduction: 'IWFM certified senior facilities professional overseeing a 400,000 sq ft office portfolio. Interested in regional management roles at TAFM.',
     cvFileName: 'Adam_Wright_CV.pdf',
     cvStoragePath: 'recruitment/talent-adam-wright.pdf',
     cvFileSize: 512000,
@@ -592,7 +592,7 @@ export async function updateApplicationStage(
     updatedNotes.push({
       id: `note-${Date.now().toString(36)}`,
       authorName,
-      authorEmail: 'admin@entirefm.com',
+      authorEmail: 'admin@tafm.co.uk',
       createdAt: now,
       content: noteContent.trim(),
       stageAtCreation: stage,

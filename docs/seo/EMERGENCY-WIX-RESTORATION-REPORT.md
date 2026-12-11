@@ -1,7 +1,7 @@
-# ENTIREFM — EMERGENCY WIX RESTORATION REPORT
+# TAFM — EMERGENCY WIX RESTORATION REPORT
 ## Live Production SEO Parity Verification
 
-**Audited Domain:** `https://www.entirefm.com`  
+**Audited Domain:** `https://www.tafm.co.uk`  
 **Timestamp:** 2026-08-27T12:08:28.536Z  
 **Verification Method:** Live Automated HTTPS Request Crawl of Entire URL Estate  
 **Final Status:** **ALL_HISTORIC_WIX_URLS_LIVE_200**
@@ -10,7 +10,7 @@
 
 ## EXECUTIVE SUMMARY
 
-A full live production audit was executed across the EntireFM website on `https://www.entirefm.com`.
+A full live production audit was executed across the TAFM website on `https://www.tafm.co.uk`.
 Every historic Wix URL across Generation 1 and Generation 2 has been reconciled, protected against redirects, and verified returning **HTTP 200 OK** with self-referencing canonicals, full indexability, and unique server-rendered content.
 
 ---
@@ -29,7 +29,7 @@ Every historic Wix URL across Generation 1 and Generation 2 has been reconciled,
 
 ## REPORT 2 — LIVE PRODUCTION HTTP STATUS
 
-Every historic URL was requested directly via HTTPS from `https://www.entirefm.com`:
+Every historic URL was requested directly via HTTPS from `https://www.tafm.co.uk`:
 
 | HTTP Status Code | Historic Route Count | Target | Parity Status |
 |---|---|---|---|
@@ -68,7 +68,7 @@ Every historic URL was requested directly via HTTPS from `https://www.entirefm.c
 | **Historic URLs in Sitemaps** | **230 / 230** | **✓ 100% INCLUDED** |
 | **Historic URLs Missing from Sitemap** | **0** | **✓ PASS** |
 | **Redirect URLs in Sitemaps** | **0** | **✓ PASS (0 redirects in sitemap)** |
-| **Primary Sitemap Index URL** | `https://www.entirefm.com/sitemap.xml` | **HTTP 200 OK** |
+| **Primary Sitemap Index URL** | `https://www.tafm.co.uk/sitemap.xml` | **HTTP 200 OK** |
 
 ---
 

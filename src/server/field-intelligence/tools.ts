@@ -1,5 +1,5 @@
 /**
- * ENTIRECAFM CONTROLLED AI FIELD INTELLIGENCE TOOLS
+ * TAFM CAFM CONTROLLED AI FIELD INTELLIGENCE TOOLS
  * =================================================
  * Controlled application tools/functions for Talk to Quote and Field Intelligence.
  * Every tool performs strict input validation, tenant isolation, and connects to
@@ -366,7 +366,7 @@ export async function getLabourRate(
 
   if (rateCard) {
     const { data: items } = await dbQuery<RateCardItem[]>(
-      `rate_card_items?rate_card_id=eq.${rateCard.id}&select=*`
+      `rate_card_items?rate_card_id=eq.${encodeURIComponent(rateCard.id)}&select=*`
     );
     const matched = (items || []).find((i) => i.trade_code === tradeCode) || items?.[0];
     if (matched) {
@@ -400,7 +400,7 @@ export async function getLabourRate(
     data: {
       hourlyRateGbp: isOoh ? roundMoney(baseRate * 1.5) : baseRate,
       calloutRateGbp: isOoh ? 140.0 : 95.0,
-      rateCardName: 'EntireFM Standard Framework Rate',
+      rateCardName: 'TAFM Standard Framework Rate',
       isDefault: true,
       periodApplied: period,
     },

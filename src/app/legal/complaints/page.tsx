@@ -19,10 +19,10 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Commercial Complaints & Dispute Resolution Centre | EntireFM',
-  description: 'Formal complaints intake, service issue resolution, contractor conduct, billing reviews, and statutory escalation procedures for EntireFM clients and partners.',
+  title: { absolute: 'Commercial Complaints & Dispute Resolution Centre | TAFM' },
+  description: 'Formal complaints intake, service issue resolution, contractor conduct, billing reviews, and statutory escalation procedures for TAFM clients and partners.',
   alternates: {
-    canonical: 'https://www.entirefm.com/legal/complaints',
+    canonical: 'https://www.tafm.co.uk/legal/complaints',
   },
 };
 
@@ -131,7 +131,7 @@ export default function ComplaintsResolutionPage() {
 
           <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-1">
             <div className="flex items-center gap-2 font-light text-slate-900">
-              <ShieldAlert className="h-4 w-4 text-indigo-600" />
+              <ShieldAlert className="h-4 w-4 text-brand-electric-ink" />
               Data Protection & UK GDPR
             </div>
             <p className="text-slate-600">
@@ -160,7 +160,7 @@ export default function ComplaintsResolutionPage() {
         <div className="space-y-4 text-sm text-slate-700 leading-relaxed">
           <div className="rounded-xl border border-slate-200 p-5 bg-white space-y-2">
             <h3 className="text-base font-light text-slate-900 flex items-center gap-2">
-              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-indigo-100 text-indigo-800 text-xs font-light">1</span>
+              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-brand-tint-100 text-brand-electric-ink text-xs font-light">1</span>
               Stage 1: Operational Review & Root Cause Analysis
             </h3>
             <p className="text-xs text-slate-600 leading-relaxed">
@@ -170,7 +170,7 @@ export default function ComplaintsResolutionPage() {
 
           <div className="rounded-xl border border-slate-200 p-5 bg-white space-y-2">
             <h3 className="text-base font-light text-slate-900 flex items-center gap-2">
-              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-indigo-100 text-indigo-800 text-xs font-light">2</span>
+              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-brand-tint-100 text-brand-electric-ink text-xs font-light">2</span>
               Stage 2: Director-Level Executive Escalation
             </h3>
             <p className="text-xs text-slate-600 leading-relaxed">
@@ -180,7 +180,7 @@ export default function ComplaintsResolutionPage() {
 
           <div className="rounded-xl border border-slate-200 p-5 bg-white space-y-2">
             <h3 className="text-base font-light text-slate-900 flex items-center gap-2">
-              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-indigo-100 text-indigo-800 text-xs font-light">3</span>
+              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-brand-tint-100 text-brand-electric-ink text-xs font-light">3</span>
               Stage 3: Independent Mediation & Alternative Dispute Resolution
             </h3>
             <p className="text-xs text-slate-600 leading-relaxed">

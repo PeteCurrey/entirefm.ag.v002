@@ -28,13 +28,13 @@ export function StickyMembershipCta() {
     <aside aria-label="Quick Application Actions" className="fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-xl py-3 px-4 transition-all duration-300 animate-in slide-in-from-bottom-3">
       <div className="container-wide flex flex-col sm:flex-row items-center justify-between gap-3">
         <div className="flex items-center gap-3">
-          <div className="hidden md:flex h-8 w-8 rounded-sm bg-orange-50 border border-orange-200 items-center justify-center text-[#EA580C]">
+          <div className="hidden md:flex h-8 w-8 rounded-sm bg-orange-50 border border-orange-200 items-center justify-center text-[#FF7A00]">
             <ShieldCheck className="w-4 h-4" />
           </div>
           <div>
             <div className="flex items-center gap-2">
-              <span className="text-xs font-semibold text-slate-900">EntireFM Supplier Membership</span>
-              <span className="text-[11px] font-bold text-[#EA580C] bg-orange-50 border border-orange-200 px-1.5 py-0.5 rounded-sm">
+              <span className="text-xs font-semibold text-slate-900">TAFM Supplier Membership</span>
+              <span className="text-[11px] font-bold text-[#FF7A00] bg-orange-50 border border-orange-200 px-1.5 py-0.5 rounded-sm">
                 {SUPPLIER_MEMBERSHIP.displayPrice}
               </span>
             </div>

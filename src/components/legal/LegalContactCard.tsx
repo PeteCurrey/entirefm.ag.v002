@@ -20,7 +20,7 @@ export function LegalContactCard({
     <div className="my-10 overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm sm:p-8">
       <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
         <div className="max-w-xl">
-          <div className="inline-flex items-center gap-2 rounded-md bg-indigo-50 px-2.5 py-1 text-xs font-normal text-indigo-700">
+          <div className="inline-flex items-center gap-2 rounded-md bg-brand-tint-50 px-2.5 py-1 text-xs font-normal text-brand-electric-ink">
             <ShieldCheck className="h-3.5 w-3.5" />
             Official Legal & Privacy Channel
           </div>
@@ -43,12 +43,12 @@ export function LegalContactCard({
 
       <div className="mt-6 grid gap-4 border-t border-slate-100 pt-6 sm:grid-cols-2 lg:grid-cols-3">
         <div className="flex items-start gap-3 rounded-xl bg-slate-50 p-4">
-          <Mail className="mt-0.5 h-4 w-4 shrink-0 text-indigo-600" />
+          <Mail className="mt-0.5 h-4 w-4 shrink-0 text-brand-electric-ink" />
           <div className="min-w-0">
             <p className="text-xs font-normal text-slate-500">Email Contact</p>
             <a
               href={`mailto:${dpo.email}`}
-              className="mt-0.5 block truncate text-sm font-normal text-slate-900 hover:text-indigo-600 hover:underline"
+              className="mt-0.5 block truncate text-sm font-normal text-slate-900 hover:text-brand-electric-ink hover:underline"
             >
               {dpo.email}
             </a>
@@ -57,12 +57,12 @@ export function LegalContactCard({
         </div>
 
         <div className="flex items-start gap-3 rounded-xl bg-slate-50 p-4">
-          <Phone className="mt-0.5 h-4 w-4 shrink-0 text-indigo-600" />
+          <Phone className="mt-0.5 h-4 w-4 shrink-0 text-brand-electric-ink" />
           <div className="min-w-0">
             <p className="text-xs font-normal text-slate-500">Compliance Helpline</p>
             <a
               href={`tel:${dpo.phone.replace(/\s+/g, '')}`}
-              className="mt-0.5 block text-sm font-normal text-slate-900 hover:text-indigo-600 hover:underline"
+              className="mt-0.5 block text-sm font-normal text-slate-900 hover:text-brand-electric-ink hover:underline"
             >
               {dpo.phone}
             </a>
@@ -71,14 +71,14 @@ export function LegalContactCard({
         </div>
 
         <div className="flex items-start gap-3 rounded-xl bg-slate-50 p-4 sm:col-span-2 lg:col-span-1">
-          <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-indigo-600" />
+          <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-electric-ink" />
           <div className="min-w-0">
             <p className="text-xs font-normal text-slate-500">Supervisory Escalation</p>
             <a
               href={LEGAL_CONFIG.leadSupervisoryAuthority.website}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-0.5 inline-flex items-center gap-1 text-sm font-normal text-slate-900 hover:text-indigo-600 hover:underline"
+              className="mt-0.5 inline-flex items-center gap-1 text-sm font-normal text-slate-900 hover:text-brand-electric-ink hover:underline"
             >
               ICO (Information Commissioner)
               <ExternalLink className="h-3 w-3 opacity-60" />

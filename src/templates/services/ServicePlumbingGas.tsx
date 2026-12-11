@@ -57,8 +57,8 @@ export function ServicePlumbingGas({ route, content }: TemplateProps) {
       name: 'Commercial Gas Boiler Servicing & CP12 Certification',
       description: 'Gas Safe registered engineers conducting combustion efficiency analysis, burner tuning, gas train solenoid testing, and statutory CP12 gas safety certification.',
       tag: 'Gas Safety CP12',
-      imageSrc: '/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp',
-      imageAlt: 'EntireFM Gas Safe engineers servicing commercial heating plant and boiler cascades',
+      imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+      imageAlt: 'TAFM Gas Safe engineers servicing commercial heating plant and boiler cascades',
       keyPoints: [
         'Annual statutory Gas Safety CP12 certification and digital archival',
         'Flue gas analysis, CO/CO2 ratio verification & burner tuning',
@@ -72,8 +72,8 @@ export function ServicePlumbingGas({ route, content }: TemplateProps) {
       name: 'Multi-Stage Potable Water Booster Sets',
       description: 'Periodic maintenance of inverter-driven booster pumps, pressure vessel nitrogen pre-charge verification, non-return valves, and mechanical seal overhauls.',
       tag: 'Hydraulic Pressure',
-      imageSrc: '/images/editorial/entirefm-plumbing-booster-set-2000w.webp',
-      imageAlt: 'EntireFM commercial plumbing engineer servicing multi-stage booster pump set',
+      imageSrc: '/images/tafm/tafm-potable-water-booster-pump.jpg',
+      imageAlt: 'TAFM commercial plumbing engineer servicing multi-stage booster pump set',
       keyPoints: [
         'Variable speed drive (VSD) inverter transducer calibration',
         'Membrane expansion vessel pressure testing and recharging',
@@ -85,8 +85,8 @@ export function ServicePlumbingGas({ route, content }: TemplateProps) {
       name: 'L8 Legionella Control & Statutory Water Sampling',
       description: 'Comprehensive ACoP L8 water risk management: monthly sentinel temperature profiling, quarterly showerhead descaling, tank inspections, and UKAS laboratory sampling.',
       tag: 'L8 Compliance',
-      imageSrc: '/images/editorial/entirefm-engineers-office-testing-2000w.webp',
-      imageAlt: 'EntireFM engineer recording digital water hygiene temperature telemetry',
+      imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+      imageAlt: 'TAFM engineer recording digital water hygiene temperature telemetry',
       keyPoints: [
         'Monthly hot and cold sentinel tap temperature logging',
         'Cold Water Storage Tank (CWST) visual and sediment inspections',
@@ -98,8 +98,8 @@ export function ServicePlumbingGas({ route, content }: TemplateProps) {
       name: 'RPZ Backflow Prevention & TMV Blending',
       description: 'Commissioning and annual testing of Type BA RPZ backflow preventers to protect municipal water mains, paired with Point-of-Use TMV fail-safe temperature testing.',
       tag: 'Water Safety',
-      imageSrc: '/images/editorial/entirefm-plumbing-pressure-test-2000w.webp',
-      imageAlt: 'EntireFM technician conducting hydrostatic pressure test on commercial pipework',
+      imageSrc: '/images/tafm/tafm-potable-water-booster-pump.jpg',
+      imageAlt: 'TAFM technician conducting hydrostatic pressure test on commercial pipework',
       keyPoints: [
         'Accredited RPZ valve annual calibration and WRAS sign-off',
         'TMV2 / TMV3 thermostatic mixing valve failsafe isolation tests',
@@ -166,7 +166,7 @@ export function ServicePlumbingGas({ route, content }: TemplateProps) {
     },
     {
       number: '04',
-      title: 'Digital EntireCAFM Certification',
+      title: 'Digital TAFM CAFM Certification',
       description: 'Immediate electronic generation of CP12 certificates, RPZ test sheets, and temperature logs accessible 24/7 in your client portal.',
     },
   ];
@@ -174,7 +174,7 @@ export function ServicePlumbingGas({ route, content }: TemplateProps) {
   const faqs = content.faqs && content.faqs.length > 0 ? content.faqs : [
     {
       question: 'What statutory qualifications do your commercial plumbing and gas engineers hold?',
-      answer: 'All EntireFM gas engineers are directly employed and registered on the Gas Safe Register with commercial accreditations (including COCN1, CDGA1, CIGA1, and ICPN1). Our water hygiene technicians hold City & Guilds L8 and WRAS RPZ tester certifications.',
+      answer: 'All TAFM gas engineers are directly employed and registered on the Gas Safe Register with commercial accreditations (including COCN1, CDGA1, CIGA1, and ICPN1). Our water hygiene technicians hold City & Guilds L8 and WRAS RPZ tester certifications.',
     },
     {
       question: 'How quickly can your engineers attend an emergency burst pipe or gas leak?',
@@ -182,7 +182,7 @@ export function ServicePlumbingGas({ route, content }: TemplateProps) {
     },
     {
       question: 'How are water hygiene temperature logs and Gas Safety CP12 certificates stored?',
-      answer: 'All certificates, combustion logs, and temperature readings are uploaded in real time to the EntireCAFM portal, providing building duty holders with timestamped, audit-ready compliance records.',
+      answer: 'All certificates, combustion logs, and temperature readings are uploaded in real time to the TAFM CAFM portal, providing building duty holders with timestamped, audit-ready compliance records.',
     },
   ];
 
@@ -219,10 +219,10 @@ export function ServicePlumbingGas({ route, content }: TemplateProps) {
         <ServiceEditorialIntro
           eyebrow="CRITICAL WATER & HEATING INFRASTRUCTURE"
           heading="Uninterrupted Hydraulic Pressure, Safe Heating & Absolute Water Hygiene Compliance"
-          subheading="Commercial plumbing and gas infrastructure represents both a critical operational dependency and a stringent statutory obligation. EntireFM delivers single-source mechanical care that preserves asset longevity and eliminates waterborne risk."
+          subheading="Commercial plumbing and gas infrastructure represents both a critical operational dependency and a stringent statutory obligation. TAFM delivers single-source mechanical care that preserves asset longevity and eliminates waterborne risk."
           paragraphs={[
             'Our directly employed engineering fleet manages the entire hydraulic lifecycle—from incoming mains and high-pressure booster sets to commercial boiler cascades, calorifiers, and point-of-use thermostatic mixing valves.',
-            'Every inspection is logged contemporaneously in EntireCAFM, providing property managers and duty holders with clear, auditable compliance proof under HSE ACoP L8 and Gas Safety regulations.',
+            'Every inspection is logged contemporaneously in TAFM CAFM, providing property managers and duty holders with clear, auditable compliance proof under HSE ACoP L8 and Gas Safety regulations.',
           ]}
           bullets={[
             '100% Gas Safe registered, directly employed commercial heating engineers',
@@ -230,8 +230,8 @@ export function ServicePlumbingGas({ route, content }: TemplateProps) {
             '24/7 central UK operations triage coordinating emergency mobile plumbing fleet',
             'Digital compliance certificates and temperature logs accessible 24/7 in CAFM',
           ]}
-          imageSrc="/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp"
-          imageAlt="EntireFM commercial plumbing and gas engineers in plant room"
+          imageSrc="/images/tafm/tafm-plant-engineering.jpg"
+          imageAlt="TAFM commercial plumbing and gas engineers in plant room"
           imageCaption="Commercial Boiler Cascades & Water Booster Set Servicing"
           sideBadge={{ figure: 'Gas Safe & L8', label: 'Technical Standards' }}
         />
@@ -289,10 +289,10 @@ export function ServicePlumbingGas({ route, content }: TemplateProps) {
           subtitle="Delivering tailored commercial plumbing and heating maintenance aligned to specific site access, hygiene, and trading requirements."
         />
 
-        {/* 11. ENTIRECAFM DIGITAL PORTAL SHOWCASE */}
+        {/* 11. TAFM CAFM DIGITAL PORTAL SHOWCASE */}
         <TechnologyCafmSection
           eyebrow="DIGITAL ASSET GOVERNANCE"
-          title="Real-Time Water Hygiene & Gas Compliance in EntireCAFM"
+          title="Real-Time Water Hygiene & Gas Compliance in TAFM CAFM"
           subtitle="Eliminate paper logbooks. Every temperature reading, CP12 certificate, and remedial action is timestamped and archived digitally."
         />
 

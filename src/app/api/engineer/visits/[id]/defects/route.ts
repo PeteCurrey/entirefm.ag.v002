@@ -1,10 +1,15 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { raiseOperationalDefect } from '@/server/field/operations-store';
+import { requireEngineerApi, resolveFieldOperativeId } from '@/server/identity/api-guard';
 
 export async function POST(
   req: NextRequest,
   { params }: { params: Promise<{ id: string }> }
 ) {
+
+  const guard = await requireEngineerApi();
+  if (!guard.ok) return guard.response;
+  const session = guard.session;
   try {
     const { id } = await params;
     const body = await req.json();
@@ -16,9 +21,12 @@ export async function POST(
       stop_work_triggered = false,
       recommended_action,
       evidence_photo_ids,
-      operativeId = 'op-jack-turner',
+      operativeId: requestedOperativeId,
       idempotencyKey = req.headers.get('x-idempotency-key') || undefined,
     } = body;
+
+    // Identity comes from the verified session, never the request body.
+    const operativeId = resolveFieldOperativeId(session, requestedOperativeId);
 
     if (!title || !description || !recommended_action) {
       return NextResponse.json(

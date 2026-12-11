@@ -33,7 +33,7 @@ import { fetchCompaniesHouseProfile } from '../src/server/intelligence/connector
 
 async function runCP09R2Commissioning() {
   console.log('\n===============================================================');
-  console.log('ENTIREFM CP-09R2 COMMISSIONING TEST SUITE');
+  console.log('TAFM CP-09R2 COMMISSIONING TEST SUITE');
   console.log('Production Cron Scheduling, Ingestion Hardening & Governance');
   console.log('===============================================================\n');
 
@@ -54,7 +54,7 @@ async function runCP09R2Commissioning() {
   // TEST A: SHA-256 64-CHARACTER INTEGRITY
   // ─────────────────────────────────────────────────────────────
   console.log('\n--- TEST A: Full 64-Hexadecimal SHA-256 Digest ---');
-  const sampleHash = hashSha256('EntireFM Statutory Intelligence Sample Content');
+  const sampleHash = hashSha256('TAFM Statutory Intelligence Sample Content');
   assert(
     sampleHash.length === 64 && /^[a-f0-9]{64}$/i.test(sampleHash),
     'SHA-256 returns full 64-character hexadecimal digest',
@@ -177,7 +177,7 @@ async function runCP09R2Commissioning() {
   const chApiKey = process.env.COMPANIES_HOUSE_API_KEY;
   assert(!!chApiKey && chApiKey.length > 10, 'COMPANIES_HOUSE_API_KEY is configured in runtime');
 
-  // Test live lookup of an active UK entity (Entire Facilities Management / registered entity 08149811)
+  // Test live lookup of an active UK entity (Total Assured Facilities Management / registered entity 08149811)
   const chRecord = await fetchCompaniesHouseProfile('08149811');
   assert(
     chRecord !== null && chRecord.companyNumber === '08149811' && !!chRecord.companyName && !!chRecord.companyStatus,

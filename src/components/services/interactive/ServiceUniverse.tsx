@@ -58,7 +58,7 @@ export function ServiceUniverse() {
             <span className="block text-slate-500 font-light mt-1">One accountable FM partner.</span>
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-600 font-light leading-relaxed">
-            EntireFM holds the entire building services scope under one operational contract. Explore our five core capability divisions below.
+            TAFM holds the entire building services scope under one operational contract. Explore our five core capability divisions below.
           </p>
         </div>
 

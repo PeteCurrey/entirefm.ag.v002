@@ -7,9 +7,9 @@
  * 3. PPM Maintenance Matrix (complete task regime, frequencies, statutory references)
  * 4. Blank Service Visit Record Log Sheets (one per unique discipline with ~15 blank rows)
  * 5. Statutory & Standards Reference Guide (matched to active regimes in the schedule)
- * 6. About EntireFM & Commercial Proposal CTA (two-page technical appendix)
+ * 6. About TAFM & Commercial Proposal CTA (two-page technical appendix)
  *
- * Uses client-side vector-accurate HTML-to-print execution consistent with EntireFM's
+ * Uses client-side vector-accurate HTML-to-print execution consistent with TAFM's
  * existing PDF architecture.
  */
 
@@ -48,13 +48,13 @@ export function buildCoverPage(data: PpmSchedulePackData, docRef: string, dateSt
     <div class="cover-page" style="page-break-after: always; padding: 20mm 10mm 15mm 10mm; display: flex; flex-direction: column; min-height: 250mm; justify-content: space-between;">
       <div>
         <!-- Top Bar -->
-        <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #0B1220; padding-bottom: 18px; margin-bottom: 40px;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #0B132B; padding-bottom: 18px; margin-bottom: 40px;">
           <div>
-            <div style="font-size: 26px; font-weight: 900; letter-spacing: 0.05em; color: #0B1220; line-height: 1;">
-              Entire<span style="color: #FF3E9D;">FM</span>
+            <div style="font-size: 26px; font-weight: 900; letter-spacing: 0.05em; color: #0B132B; line-height: 1;">
+              T<span style="color: #FF9440;">A</span>FM
             </div>
             <div style="font-size: 10px; text-transform: uppercase; letter-spacing: 0.16em; color: #64748B; font-weight: 600; margin-top: 5px;">
-              Facilities Management. Evolved.
+              Better Managed. Better Delivered.
             </div>
           </div>
           <div style="text-align: right; font-size: 10px; color: #64748B; line-height: 1.5;">
@@ -66,49 +66,49 @@ export function buildCoverPage(data: PpmSchedulePackData, docRef: string, dateSt
 
         <!-- Main Title Block -->
         <div style="margin-bottom: 36px;">
-          <div style="display: inline-block; background: #0B1220; color: #FFFFFF; font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; padding: 3px 9px; border-radius: 3px; margin-bottom: 12px;">
+          <div style="display: inline-block; background: #0B132B; color: #FFFFFF; font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; padding: 3px 9px; border-radius: 3px; margin-bottom: 12px;">
             Technical Estate Specification &amp; Operational Log Pack
           </div>
-          <h1 style="font-size: 32px; font-weight: 800; color: #0B1220; margin: 0 0 10px 0; letter-spacing: -0.02em; line-height: 1.15;">
+          <h1 style="font-size: 32px; font-weight: 800; color: #0B132B; margin: 0 0 10px 0; letter-spacing: -0.02em; line-height: 1.15;">
             Complete Planned Preventative Maintenance Pack
           </h1>
-          <p style="font-size: 14px; color: #475569; margin: 0; line-height: 1.5; max-width: 680px;">
+          <p style="font-size: 14px; color: #566378; margin: 0; line-height: 1.5; max-width: 680px;">
             Bespoke statutory and planned maintenance regimes, 12-month engineering schedules, and physical service visit log sheets tailored to property infrastructure.
           </p>
         </div>
 
         <!-- Property Profile Card Grid -->
         <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 36px;">
-          <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-left: 3px solid #0B1220; border-radius: 4px; padding: 12px 16px;">
+          <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-left: 3px solid #0B132B; border-radius: 4px; padding: 12px 16px;">
             <div style="font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: #64748B; font-weight: 600;">Site / Property</div>
-            <div style="font-size: 16px; font-weight: 700; color: #0B1220; margin-top: 3px;">${siteName}</div>
+            <div style="font-size: 16px; font-weight: 700; color: #0B132B; margin-top: 3px;">${siteName}</div>
             <div style="font-size: 11px; color: #64748B; margin-top: 2px;">${data.buildingType}</div>
           </div>
-          <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-left: 3px solid #FF3E9D; border-radius: 4px; padding: 12px 16px;">
+          <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-left: 3px solid #FF9440; border-radius: 4px; padding: 12px 16px;">
             <div style="font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: #64748B; font-weight: 600;">Estate Scale</div>
-            <div style="font-size: 16px; font-weight: 700; color: #0B1220; margin-top: 3px;">${data.floorArea || 'Unspecified area'}</div>
+            <div style="font-size: 16px; font-weight: 700; color: #0B132B; margin-top: 3px;">${data.floorArea || 'Unspecified area'}</div>
             <div style="font-size: 11px; color: #64748B; margin-top: 2px;">${data.numberOfFloors || 'Standard storeys'} · ${totalAssets} Physical Assets</div>
           </div>
-          <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-left: 3px solid #2563EB; border-radius: 4px; padding: 12px 16px;">
+          <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-left: 3px solid #FF7A00; border-radius: 4px; padding: 12px 16px;">
             <div style="font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: #64748B; font-weight: 600;">Operating Profile</div>
-            <div style="font-size: 13px; font-weight: 700; color: #0B1220; margin-top: 3px;">${data.occupancyProfile}</div>
+            <div style="font-size: 13px; font-weight: 700; color: #0B132B; margin-top: 3px;">${data.occupancyProfile}</div>
           </div>
           <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-left: 3px solid #059669; border-radius: 4px; padding: 12px 16px;">
             <div style="font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: #64748B; font-weight: 600;">Site Criticality</div>
-            <div style="font-size: 13px; font-weight: 700; color: #0B1220; margin-top: 3px;">${data.siteCriticality}</div>
+            <div style="font-size: 13px; font-weight: 700; color: #0B132B; margin-top: 3px;">${data.siteCriticality}</div>
           </div>
         </div>
 
         <!-- Document Table of Contents / Index -->
         <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 6px; padding: 16px 20px;">
-          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #0B1220; margin-bottom: 12px; border-bottom: 1px solid #E2E8F0; padding-bottom: 6px;">
+          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #0B132B; margin-bottom: 12px; border-bottom: 1px solid #E2E8F0; padding-bottom: 6px;">
             Pack Contents &amp; Engineering Sections
           </div>
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; font-size: 11.5px; color: #334155;">
             <div><strong>Section 01:</strong> Executive Estate Summary</div>
             <div><strong>Section 04:</strong> Statutory Governance &amp; Standards Guide</div>
             <div><strong>Section 02:</strong> PPM Maintenance Matrix</div>
-            <div><strong>Section 05:</strong> About EntireFM (Operating Model)</div>
+            <div><strong>Section 05:</strong> About TAFM (Operating Model)</div>
             <div><strong>Section 03:</strong> Service Visit Record Log Sheets</div>
             <div><strong>Appendix:</strong> Commercial Proposal &amp; Survey Request</div>
           </div>
@@ -116,9 +116,9 @@ export function buildCoverPage(data: PpmSchedulePackData, docRef: string, dateSt
       </div>
 
       <!-- Cover Page Footer -->
-      <div style="border-top: 1px solid #CBD5E1; padding-top: 14px; font-size: 10px; color: #64748B; display: flex; justify-content: space-between; align-items: center;">
-        <div>Prepared via EntireFM Interactive Planning Suite · Operations &amp; Engineering Division</div>
-        <div>020 4617 0228 · www.entirefm.com</div>
+      <div style="border-top: 1px solid #C4CCD8; padding-top: 14px; font-size: 10px; color: #64748B; display: flex; justify-content: space-between; align-items: center;">
+        <div>Prepared via TAFM Interactive Planning Suite · Operations &amp; Engineering Division</div>
+        <div>020 4617 0228 · www.tafm.co.uk</div>
       </div>
     </div>
   `;
@@ -163,20 +163,20 @@ export function buildExecutiveSummaryPage(data: PpmSchedulePackData, dateStr: st
   return `
     <div class="page-break" style="page-break-before: always; padding: 10mm 10mm 15mm 10mm;">
       <!-- Section Header -->
-      <div style="border-bottom: 2px solid #0B1220; padding-bottom: 12px; margin-bottom: 24px; display: flex; justify-content: space-between; align-items: flex-end;">
+      <div style="border-bottom: 2px solid #0B132B; padding-bottom: 12px; margin-bottom: 24px; display: flex; justify-content: space-between; align-items: flex-end;">
         <div>
-          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #FF3E9D;">
+          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #FF9440;">
             Section 01 / Operational Overview
           </div>
-          <h2 style="font-size: 22px; font-weight: 800; color: #0B1220; margin: 4px 0 0 0; letter-spacing: -0.01em;">
+          <h2 style="font-size: 22px; font-weight: 800; color: #0B132B; margin: 4px 0 0 0; letter-spacing: -0.01em;">
             PLANNED PREVENTATIVE MAINTENANCE PROGRAMME
           </h2>
-          <div style="font-size: 14px; font-weight: 600; color: #475569; margin-top: 2px;">
+          <div style="font-size: 14px; font-weight: 600; color: #566378; margin-top: 2px;">
             Executive Summary
           </div>
         </div>
         <div style="text-align: right; font-size: 10px; color: #64748B;">
-          EntireFM Technical Toolkit
+          TAFM Technical Toolkit
         </div>
       </div>
 
@@ -185,39 +185,39 @@ export function buildExecutiveSummaryPage(data: PpmSchedulePackData, dateStr: st
         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">
           <tbody>
             <tr style="border-bottom: 1px solid #EEF2F6;">
-              <td style="padding: 6px 0; font-weight: 700; color: #475569; width: 200px;">Site:</td>
-              <td style="padding: 6px 0; color: #0B1220; font-weight: 600;">${siteName}</td>
+              <td style="padding: 6px 0; font-weight: 700; color: #566378; width: 200px;">Site:</td>
+              <td style="padding: 6px 0; color: #0B132B; font-weight: 600;">${siteName}</td>
             </tr>
             <tr style="border-bottom: 1px solid #EEF2F6;">
-              <td style="padding: 6px 0; font-weight: 700; color: #475569;">Building type:</td>
-              <td style="padding: 6px 0; color: #0B1220;">${data.buildingType}</td>
+              <td style="padding: 6px 0; font-weight: 700; color: #566378;">Building type:</td>
+              <td style="padding: 6px 0; color: #0B132B;">${data.buildingType}</td>
             </tr>
             <tr style="border-bottom: 1px solid #EEF2F6;">
-              <td style="padding: 6px 0; font-weight: 700; color: #475569;">Approximate floor area:</td>
-              <td style="padding: 6px 0; color: #0B1220;">${floorArea}</td>
+              <td style="padding: 6px 0; font-weight: 700; color: #566378;">Approximate floor area:</td>
+              <td style="padding: 6px 0; color: #0B132B;">${floorArea}</td>
             </tr>
             <tr style="border-bottom: 1px solid #EEF2F6;">
-              <td style="padding: 6px 0; font-weight: 700; color: #475569;">Number of storeys:</td>
-              <td style="padding: 6px 0; color: #0B1220;">${storeys}</td>
+              <td style="padding: 6px 0; font-weight: 700; color: #566378;">Number of storeys:</td>
+              <td style="padding: 6px 0; color: #0B132B;">${storeys}</td>
             </tr>
             <tr style="border-bottom: 1px solid #EEF2F6;">
-              <td style="padding: 6px 0; font-weight: 700; color: #475569;">Operating profile:</td>
-              <td style="padding: 6px 0; color: #0B1220;">${data.occupancyProfile}</td>
+              <td style="padding: 6px 0; font-weight: 700; color: #566378;">Operating profile:</td>
+              <td style="padding: 6px 0; color: #0B132B;">${data.occupancyProfile}</td>
             </tr>
             <tr style="border-bottom: 1px solid #EEF2F6;">
-              <td style="padding: 6px 0; font-weight: 700; color: #475569;">Site criticality:</td>
-              <td style="padding: 6px 0; color: #0B1220;">${data.siteCriticality}</td>
+              <td style="padding: 6px 0; font-weight: 700; color: #566378;">Site criticality:</td>
+              <td style="padding: 6px 0; color: #0B132B;">${data.siteCriticality}</td>
             </tr>
             <tr>
-              <td style="padding: 6px 0; font-weight: 700; color: #475569;">Programme generated:</td>
-              <td style="padding: 6px 0; color: #0B1220;">${dateStr}</td>
+              <td style="padding: 6px 0; font-weight: 700; color: #566378;">Programme generated:</td>
+              <td style="padding: 6px 0; color: #0B132B;">${dateStr}</td>
             </tr>
           </tbody>
         </table>
       </div>
 
       <!-- Narrative Text Block (User's Exact Template) -->
-      <div style="font-size: 13px; line-height: 1.7; color: #1E293B; margin-bottom: 28px;">
+      <div style="font-size: 13px; line-height: 1.7; color: #1C2541; margin-bottom: 28px;">
         <p style="margin: 0 0 16px 0;">
           This programme sets out an indicative planned maintenance schedule across <strong>${disciplineCount} disciplines</strong> (${disciplineList}), covering <strong>${totalAssetsCount} assets</strong> identified during the estate profiling stage. Task frequencies have been set with reference to ${standardsList}, adjusted for the operating profile and criticality declared above.
         </p>
@@ -231,7 +231,7 @@ export function buildExecutiveSummaryPage(data: PpmSchedulePackData, dateStr: st
       <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 28px;">
         <div style="background: #F8FAFC; border: 1px solid #E2E8F0; padding: 12px 14px; border-radius: 4px;">
           <div style="font-size: 10px; text-transform: uppercase; font-weight: 700; color: #64748B;">Planned Regimes</div>
-          <div style="font-size: 24px; font-weight: 800; color: #0B1220; margin-top: 4px;">${data.stats.totalActivities}</div>
+          <div style="font-size: 24px; font-weight: 800; color: #0B132B; margin-top: 4px;">${data.stats.totalActivities}</div>
           <div style="font-size: 10px; color: #94A3B8;">12-Month Schedule</div>
         </div>
         <div style="background: #FFF1F2; border: 1px solid #FECDD3; padding: 12px 14px; border-radius: 4px;">
@@ -241,7 +241,7 @@ export function buildExecutiveSummaryPage(data: PpmSchedulePackData, dateStr: st
         </div>
         <div style="background: #EFF6FF; border: 1px solid #BFDBFE; padding: 12px 14px; border-radius: 4px;">
           <div style="font-size: 10px; text-transform: uppercase; font-weight: 700; color: #1D4ED8;">British Standards</div>
-          <div style="font-size: 24px; font-weight: 800; color: #2563EB; margin-top: 4px;">${data.stats.standardCount}</div>
+          <div style="font-size: 24px; font-weight: 800; color: #FF7A00; margin-top: 4px;">${data.stats.standardCount}</div>
           <div style="font-size: 10px; color: #60A5FA;">Codes of Practice</div>
         </div>
         <div style="background: #ECFDF5; border: 1px solid #A7F3D0; padding: 12px 14px; border-radius: 4px;">
@@ -253,15 +253,15 @@ export function buildExecutiveSummaryPage(data: PpmSchedulePackData, dateStr: st
 
       <!-- Scope of Systems Table -->
       <div style="margin-top: 24px;">
-        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #0B1220; margin-bottom: 8px;">
+        <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #0B132B; margin-bottom: 8px;">
           Asset Systems Registered in Scope
         </div>
         <table style="width: 100%; border-collapse: collapse; font-size: 11px;">
           <thead>
-            <tr style="background: #F1F5F9; border-bottom: 2px solid #CBD5E1;">
-              <th style="padding: 6px 10px; text-align: left; font-weight: 700; color: #0B1220; width: 28%;">Discipline</th>
-              <th style="padding: 6px 10px; text-align: left; font-weight: 700; color: #0B1220; width: 52%;">Asset System Description</th>
-              <th style="padding: 6px 10px; text-align: center; font-weight: 700; color: #0B1220; width: 20%;">Installed Quantity</th>
+            <tr style="background: #F1F5F9; border-bottom: 2px solid #C4CCD8;">
+              <th style="padding: 6px 10px; text-align: left; font-weight: 700; color: #0B132B; width: 28%;">Discipline</th>
+              <th style="padding: 6px 10px; text-align: left; font-weight: 700; color: #0B132B; width: 52%;">Asset System Description</th>
+              <th style="padding: 6px 10px; text-align: center; font-weight: 700; color: #0B132B; width: 20%;">Installed Quantity</th>
             </tr>
           </thead>
           <tbody>
@@ -269,9 +269,9 @@ export function buildExecutiveSummaryPage(data: PpmSchedulePackData, dateStr: st
               .map(
                 ({ definition, quantity }, idx) => `
               <tr style="border-bottom: 1px solid #EEF2F6; background: ${idx % 2 === 0 ? '#FFFFFF' : '#FAFBFD'};">
-                <td style="padding: 6px 10px; font-weight: 600; color: #475569;">${definition.categoryName}</td>
-                <td style="padding: 6px 10px; color: #0B1220;">${definition.name}</td>
-                <td style="padding: 6px 10px; text-align: center; color: #0B1220;">${definition.supportsQuantity === false ? 'Whole Site' : `${quantity} Units`}</td>
+                <td style="padding: 6px 10px; font-weight: 600; color: #566378;">${definition.categoryName}</td>
+                <td style="padding: 6px 10px; color: #0B132B;">${definition.name}</td>
+                <td style="padding: 6px 10px; text-align: center; color: #0B132B;">${definition.supportsQuantity === false ? 'Whole Site' : `${quantity} Units`}</td>
               </tr>
             `
               )
@@ -288,12 +288,12 @@ export function buildScheduleMatrixSection(data: PpmSchedulePackData): string {
   return `
     <div class="page-break" style="page-break-before: always; padding: 10mm 10mm 15mm 10mm;">
       <!-- Section Header -->
-      <div style="border-bottom: 2px solid #0B1220; padding-bottom: 12px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: flex-end;">
+      <div style="border-bottom: 2px solid #0B132B; padding-bottom: 12px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: flex-end;">
         <div>
-          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #FF3E9D;">
+          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #FF9440;">
             Section 02 / Technical Maintenance Specification
           </div>
-          <h2 style="font-size: 20px; font-weight: 800; color: #0B1220; margin: 4px 0 0 0; letter-spacing: -0.01em;">
+          <h2 style="font-size: 20px; font-weight: 800; color: #0B132B; margin: 4px 0 0 0; letter-spacing: -0.01em;">
             PPM Maintenance Schedule Matrix
           </h2>
         </div>
@@ -305,7 +305,7 @@ export function buildScheduleMatrixSection(data: PpmSchedulePackData): string {
       <!-- Schedule Table -->
       <table style="width: 100%; border-collapse: collapse; font-size: 10px; text-align: left; page-break-inside: auto;">
         <thead>
-          <tr style="background: #0B1220; color: #FFFFFF; border-bottom: 2px solid #0B1220;">
+          <tr style="background: #0B132B; color: #FFFFFF; border-bottom: 2px solid #0B132B;">
             <th style="padding: 8px 8px; font-weight: 700; text-transform: uppercase; font-size: 9px; letter-spacing: 0.05em; width: 22%;">
               Asset / Discipline
             </th>
@@ -326,16 +326,16 @@ export function buildScheduleMatrixSection(data: PpmSchedulePackData): string {
               ({ asset, task, quantity }, idx) => `
             <tr style="border-bottom: 1px solid #E2E8F0; background: ${idx % 2 === 0 ? '#FFFFFF' : '#F8FAFC'}; page-break-inside: avoid;">
               <td style="padding: 7px 8px; vertical-align: top;">
-                <div style="font-weight: 700; color: #0B1220; font-size: 10.5px;">${asset.name}</div>
+                <div style="font-weight: 700; color: #0B132B; font-size: 10.5px;">${asset.name}</div>
                 <div style="font-size: 9px; color: #64748B; margin-top: 1px;">${quantity > 1 ? `${quantity}x ` : ''}${asset.categoryName}</div>
               </td>
-              <td style="padding: 7px 8px; vertical-align: top; color: #1E293B;">
+              <td style="padding: 7px 8px; vertical-align: top; color: #1C2541;">
                 <div style="line-height: 1.4;">${task.activity}</div>
                 <div style="font-size: 8.5px; color: #64748B; margin-top: 3px;">
                   <strong>Evidence:</strong> ${task.evidenceExpected}
                 </div>
               </td>
-              <td style="padding: 7px 8px; vertical-align: top; text-align: center; font-weight: 700; color: #0B1220; font-size: 10px;">
+              <td style="padding: 7px 8px; vertical-align: top; text-align: center; font-weight: 700; color: #0B132B; font-size: 10px;">
                 ${task.frequency}
               </td>
               <td style="padding: 7px 8px; vertical-align: top;">
@@ -348,7 +348,7 @@ export function buildScheduleMatrixSection(data: PpmSchedulePackData): string {
                 };">
                   ${task.classification.replace(/_/g, ' ')}
                 </div>
-                <div style="font-size: 8.5px; color: #2563EB; font-family: monospace; margin-top: 2px;">
+                <div style="font-size: 8.5px; color: #FF7A00; font-family: monospace; margin-top: 2px;">
                   ${task.governingBasis}
                 </div>
                 <div style="font-size: 8px; color: #64748B; margin-top: 1px;">
@@ -396,13 +396,13 @@ export function buildLogSheetsSection(data: PpmSchedulePackData, scheduleId: str
     .map((cat) => {
       // 15 blank rows for hand-written log entries
       const blankRows = Array.from({ length: 15 }, (_, rIdx) => `
-        <tr style="height: 29px; border-bottom: 1px solid #CBD5E1; background: ${rIdx % 2 === 0 ? '#FFFFFF' : '#FAFAFA'};">
-          <td style="border-right: 1px solid #CBD5E1; padding: 4px;">&nbsp;</td>
-          <td style="border-right: 1px solid #CBD5E1; padding: 4px;">&nbsp;</td>
-          <td style="border-right: 1px solid #CBD5E1; padding: 4px;">&nbsp;</td>
-          <td style="border-right: 1px solid #CBD5E1; padding: 4px;">&nbsp;</td>
-          <td style="border-right: 1px solid #CBD5E1; padding: 4px;">&nbsp;</td>
-          <td style="border-right: 1px solid #CBD5E1; padding: 4px;">&nbsp;</td>
+        <tr style="height: 29px; border-bottom: 1px solid #C4CCD8; background: ${rIdx % 2 === 0 ? '#FFFFFF' : '#FAFAFA'};">
+          <td style="border-right: 1px solid #C4CCD8; padding: 4px;">&nbsp;</td>
+          <td style="border-right: 1px solid #C4CCD8; padding: 4px;">&nbsp;</td>
+          <td style="border-right: 1px solid #C4CCD8; padding: 4px;">&nbsp;</td>
+          <td style="border-right: 1px solid #C4CCD8; padding: 4px;">&nbsp;</td>
+          <td style="border-right: 1px solid #C4CCD8; padding: 4px;">&nbsp;</td>
+          <td style="border-right: 1px solid #C4CCD8; padding: 4px;">&nbsp;</td>
           <td style="padding: 4px;">&nbsp;</td>
         </tr>
       `).join('');
@@ -410,8 +410,8 @@ export function buildLogSheetsSection(data: PpmSchedulePackData, scheduleId: str
       return `
         <div class="page-break" style="page-break-before: always; padding: 12mm 10mm 15mm 10mm;">
           <!-- Exact Header -->
-          <div style="border-bottom: 2px solid #0B1220; padding-bottom: 10px; margin-bottom: 16px;">
-            <h2 style="font-size: 19px; font-weight: 800; color: #0B1220; margin: 0 0 8px 0; letter-spacing: -0.01em;">
+          <div style="border-bottom: 2px solid #0B132B; padding-bottom: 10px; margin-bottom: 16px;">
+            <h2 style="font-size: 19px; font-weight: 800; color: #0B132B; margin: 0 0 8px 0; letter-spacing: -0.01em;">
               SERVICE VISIT RECORD — ${cat.categoryName.toUpperCase()}
             </h2>
             <div style="display: flex; justify-content: space-between; font-size: 11.5px; color: #334155;">
@@ -421,9 +421,9 @@ export function buildLogSheetsSection(data: PpmSchedulePackData, scheduleId: str
           </div>
 
           <!-- Printable Blank Table matching exact columns -->
-          <table style="width: 100%; border-collapse: collapse; font-size: 10px; border: 1.5px solid #0B1220;">
+          <table style="width: 100%; border-collapse: collapse; font-size: 10px; border: 1.5px solid #0B132B;">
             <thead>
-              <tr style="background: #0B1220; color: #FFFFFF; font-size: 9px; text-transform: uppercase; letter-spacing: 0.05em;">
+              <tr style="background: #0B132B; color: #FFFFFF; font-size: 9px; text-transform: uppercase; letter-spacing: 0.05em;">
                 <th style="padding: 7px 6px; width: 11%; text-align: left; border-right: 1px solid #334155;">Date</th>
                 <th style="padding: 7px 6px; width: 16%; text-align: left; border-right: 1px solid #334155;">Engineer</th>
                 <th style="padding: 7px 6px; width: 22%; text-align: left; border-right: 1px solid #334155;">Task Completed</th>
@@ -439,9 +439,9 @@ export function buildLogSheetsSection(data: PpmSchedulePackData, scheduleId: str
           </table>
 
           <!-- Sub-footer instructions -->
-          <div style="margin-top: 12px; font-size: 8.5px; color: #64748B; display: flex; justify-content: space-between; border-top: 1px dashed #CBD5E1; padding-top: 6px;">
+          <div style="margin-top: 12px; font-size: 8.5px; color: #64748B; display: flex; justify-content: space-between; border-top: 1px dashed #C4CCD8; padding-top: 6px;">
             <span>Record all attendances, statutory inspections, defect observations, and component replacements.</span>
-            <span>EntireFM Technical Compliance Pack · File in on-site logbook</span>
+            <span>TAFM Technical Compliance Pack · File in on-site logbook</span>
           </div>
         </div>
       `;
@@ -565,11 +565,11 @@ export function buildStandardsReferenceSection(data: PpmSchedulePackData): strin
   return `
     <div class="page-break" style="page-break-before: always; padding: 12mm 10mm 15mm 10mm;">
       <!-- Exact Header -->
-      <div style="border-bottom: 2px solid #0B1220; padding-bottom: 12px; margin-bottom: 20px;">
-        <h2 style="font-size: 20px; font-weight: 800; color: #0B1220; margin: 0 0 6px 0; letter-spacing: -0.01em;">
+      <div style="border-bottom: 2px solid #0B132B; padding-bottom: 12px; margin-bottom: 20px;">
+        <h2 style="font-size: 20px; font-weight: 800; color: #0B132B; margin: 0 0 6px 0; letter-spacing: -0.01em;">
           STANDARDS REFERENCED IN THIS PROGRAMME
         </h2>
-        <div style="font-size: 12px; color: #475569; font-style: normal;">
+        <div style="font-size: 12px; color: #566378; font-style: normal;">
           Only the standards relevant to your selected disciplines are shown below.
         </div>
       </div>
@@ -579,7 +579,7 @@ export function buildStandardsReferenceSection(data: PpmSchedulePackData): strin
         ${activeStandards
           .map(
             (std) => `
-          <div style="margin-bottom: 14px; line-height: 1.6; font-size: 12px; color: #1E293B; padding-left: 12px; border-left: 3px solid #2563EB;">
+          <div style="margin-bottom: 14px; line-height: 1.6; font-size: 12px; color: #1C2541; padding-left: 12px; border-left: 3px solid #FF7A00;">
             <strong>${std.title}</strong> — ${std.description}
           </div>
         `
@@ -595,25 +595,25 @@ export function buildStandardsReferenceSection(data: PpmSchedulePackData): strin
   `;
 }
 
-// ── COMPOSABLE SECTION 6: ABOUT ENTIREFM & COMMERCIAL CTA ─────────────────────
+// ── COMPOSABLE SECTION 6: ABOUT TAFM & COMMERCIAL CTA ─────────────────────
 export function buildAboutSection(): string {
   const content = PPM_PACK_ABOUT_CONTENT;
   const page1Sections = content.sections.slice(0, 2);
   const page2Section = content.sections[2];
 
   return `
-    <!-- ABOUT ENTIREFM — PART 1 (PAGE 1) -->
+    <!-- ABOUT TAFM — PART 1 (PAGE 1) -->
     <div class="page-break" style="page-break-before: always; padding: 10mm 10mm 15mm 10mm;">
       <!-- Section Header -->
-      <div style="border-bottom: 2px solid #0B1220; padding-bottom: 12px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: flex-end;">
+      <div style="border-bottom: 2px solid #0B132B; padding-bottom: 12px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: flex-end;">
         <div>
-          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #FF3E9D;">
+          <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #FF9440;">
             Section 05 / Service Delivery Model
           </div>
-          <h2 style="font-size: 20px; font-weight: 800; color: #0B1220; margin: 4px 0 0 0; letter-spacing: -0.01em;">
+          <h2 style="font-size: 20px; font-weight: 800; color: #0B132B; margin: 4px 0 0 0; letter-spacing: -0.01em;">
             ${content.documentHeading}
           </h2>
-          <div style="font-size: 12px; color: #475569; margin-top: 2px;">
+          <div style="font-size: 12px; color: #566378; margin-top: 2px;">
             ${content.documentSubheading}
           </div>
         </div>
@@ -627,7 +627,7 @@ export function buildAboutSection(): string {
         .map(
           (sec) => `
         <div style="margin-bottom: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 4px; padding: 16px 20px;">
-          <h3 style="font-size: 15px; font-weight: 800; color: #0B1220; margin: 0 0 2px 0;">
+          <h3 style="font-size: 15px; font-weight: 800; color: #0B132B; margin: 0 0 2px 0;">
             ${sec.title}
           </h3>
           ${sec.subtitle ? `<div style="font-size: 11px; color: #64748B; margin-bottom: 10px; font-weight: 600;">${sec.subtitle}</div>` : ''}
@@ -640,8 +640,8 @@ export function buildAboutSection(): string {
             sec.bullets?.length
               ? `
             <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #F1F5F9;">
-              ${sec.bulletHeading ? `<div style="font-size: 10.5px; font-weight: 700; color: #0B1220; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px;">${sec.bulletHeading}</div>` : ''}
-              <ul style="margin: 0; padding-left: 18px; font-size: 11px; color: #475569; line-height: 1.6;">
+              ${sec.bulletHeading ? `<div style="font-size: 10.5px; font-weight: 700; color: #0B132B; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px;">${sec.bulletHeading}</div>` : ''}
+              <ul style="margin: 0; padding-left: 18px; font-size: 11px; color: #566378; line-height: 1.6;">
                 ${sec.bullets.map((b) => `<li>${b}</li>`).join('')}
               </ul>
             </div>
@@ -654,16 +654,16 @@ export function buildAboutSection(): string {
         .join('')}
     </div>
 
-    <!-- ABOUT ENTIREFM — PART 2 (PAGE 2) + COMMERCIAL CTA -->
+    <!-- ABOUT TAFM — PART 2 (PAGE 2) + COMMERCIAL CTA -->
     <div class="page-break" style="page-break-before: always; padding: 10mm 10mm 15mm 10mm; display: flex; flex-direction: column; justify-content: space-between; min-height: 250mm;">
       <div>
         <!-- Section Header -->
-        <div style="border-bottom: 2px solid #0B1220; padding-bottom: 12px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: flex-end;">
+        <div style="border-bottom: 2px solid #0B132B; padding-bottom: 12px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: flex-end;">
           <div>
-            <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #FF3E9D;">
+            <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #FF9440;">
               Section 05 / Service Delivery Model (Continued)
             </div>
-            <h2 style="font-size: 20px; font-weight: 800; color: #0B1220; margin: 4px 0 0 0; letter-spacing: -0.01em;">
+            <h2 style="font-size: 20px; font-weight: 800; color: #0B132B; margin: 4px 0 0 0; letter-spacing: -0.01em;">
               National Infrastructure &amp; Technical Helpdesk
             </h2>
           </div>
@@ -674,7 +674,7 @@ export function buildAboutSection(): string {
 
         <!-- Section 3 -->
         <div style="margin-bottom: 28px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 4px; padding: 16px 20px;">
-          <h3 style="font-size: 15px; font-weight: 800; color: #0B1220; margin: 0 0 2px 0;">
+          <h3 style="font-size: 15px; font-weight: 800; color: #0B132B; margin: 0 0 2px 0;">
             ${page2Section.title}
           </h3>
           ${page2Section.subtitle ? `<div style="font-size: 11px; color: #64748B; margin-bottom: 10px; font-weight: 600;">${page2Section.subtitle}</div>` : ''}
@@ -687,8 +687,8 @@ export function buildAboutSection(): string {
             page2Section.bullets?.length
               ? `
             <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #F1F5F9;">
-              ${page2Section.bulletHeading ? `<div style="font-size: 10.5px; font-weight: 700; color: #0B1220; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px;">${page2Section.bulletHeading}</div>` : ''}
-              <ul style="margin: 0; padding-left: 18px; font-size: 11px; color: #475569; line-height: 1.6;">
+              ${page2Section.bulletHeading ? `<div style="font-size: 10.5px; font-weight: 700; color: #0B132B; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px;">${page2Section.bulletHeading}</div>` : ''}
+              <ul style="margin: 0; padding-left: 18px; font-size: 11px; color: #566378; line-height: 1.6;">
                 ${page2Section.bullets.map((b) => `<li>${b}</li>`).join('')}
               </ul>
             </div>
@@ -698,10 +698,10 @@ export function buildAboutSection(): string {
         </div>
 
         <!-- Single Clean Commercial CTA Frame -->
-        <div style="background: #0B1220; color: #FFFFFF; border-radius: 6px; padding: 24px; margin-top: 20px;">
+        <div style="background: #0B132B; color: #FFFFFF; border-radius: 6px; padding: 24px; margin-top: 20px;">
           <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px;">
             <div>
-              <div style="font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.14em; color: #FF3E9D; font-weight: 700;">
+              <div style="font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.14em; color: #FF9440; font-weight: 700;">
                 Next Steps · Planned Maintenance Procurement
               </div>
               <h3 style="font-size: 20px; font-weight: 800; margin: 4px 0 0 0; color: #FFFFFF;">
@@ -714,7 +714,7 @@ export function buildAboutSection(): string {
             </div>
           </div>
 
-          <p style="font-size: 12px; line-height: 1.6; color: #CBD5E1; margin: 0 0 16px 0; max-width: 620px;">
+          <p style="font-size: 12px; line-height: 1.6; color: #C4CCD8; margin: 0 0 16px 0; max-width: 620px;">
             ${content.cta.description}
           </p>
 
@@ -727,8 +727,8 @@ export function buildAboutSection(): string {
       </div>
 
       <!-- Bottom Document Footer -->
-      <div style="border-top: 1px solid #CBD5E1; padding-top: 14px; font-size: 10px; color: #64748B; display: flex; justify-content: space-between; align-items: center; margin-top: 30px;">
-        <span>Entire Facilities Management · Commercial Building Services · Nationwide Engineering</span>
+      <div style="border-top: 1px solid #C4CCD8; padding-top: 14px; font-size: 10px; color: #64748B; display: flex; justify-content: space-between; align-items: center; margin-top: 30px;">
+        <span>Total Assured Facilities Management · Commercial Building Services · Nationwide Engineering</span>
         <span>End of PPM Pack</span>
       </div>
     </div>
@@ -756,7 +756,7 @@ export function buildHtmlPpmPack(data: PpmSchedulePackData): string {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>${data.buildingName || 'Estate'} — Complete PPM Pack — EntireFM</title>
+  <title>${data.buildingName || 'Estate'} — Complete PPM Pack — TAFM</title>
   <style>
     @page {
       size: A4 portrait;
@@ -788,7 +788,7 @@ export function buildHtmlPpmPack(data: PpmSchedulePackData): string {
     }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      color: #0B1220;
+      color: #0B132B;
       background: #FFFFFF;
       margin: 0;
       padding: 0;
@@ -813,7 +813,7 @@ export function generatePPMPack(data: PpmSchedulePackData, filename?: string): v
   const html = buildHtmlPpmPack(data);
   const printWindow = window.open('', '_blank');
   if (printWindow) {
-    const defaultFilename = `EntireFM_Complete_PPM_Pack_${(data.buildingName || 'Estate').replace(/[^a-zA-Z0-9]/g, '_')}`;
+    const defaultFilename = `TAFM_Complete_PPM_Pack_${(data.buildingName || 'Estate').replace(/[^a-zA-Z0-9]/g, '_')}`;
     printWindow.document.title = (filename || defaultFilename).replace(/\.pdf$/i, '');
     printWindow.document.open();
     printWindow.document.write(html);

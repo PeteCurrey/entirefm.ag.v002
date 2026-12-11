@@ -1,5 +1,5 @@
 /**
- * ENTIREFM DOCUMENTS & EVIDENCE DOMAIN MODULE (Phase 0A-R Hardened)
+ * TAFM DOCUMENTS & EVIDENCE DOMAIN MODULE (Phase 0A-R Hardened)
  * =================================================================
  * Secure document repository with SHA256 checksums, privacy classifications,
  * tenant authorization checks, and time-limited signed URL generation.
@@ -32,7 +32,7 @@ export async function listDocuments(
 ): Promise<DocumentRecord[]> {
   let endpoint = 'documents?select=*&order=created_at.desc';
 
-  // Tenant isolation: if not EntireFM internal staff, force user's orgId
+  // Tenant isolation: if not TAFM internal staff, force user's orgId
   const targetOrgId = session.orgType === 'ENTIREFM' ? (filters?.orgId || session.orgId) : session.orgId;
   endpoint += `&organisation_id=eq.${encodeURIComponent(targetOrgId)}`;
 

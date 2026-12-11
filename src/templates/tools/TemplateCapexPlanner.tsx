@@ -232,14 +232,14 @@ export function TemplateCapexPlanner({ route, content }: TemplateProps) {
   // CSV Export (100% free & ungated)
   const handleDownloadCsv = () => {
     const rows = [
-      ['EntireFM Commercial Asset Lifecycle & 10-Year CAPEX Forecast'],
+      ['TAFM Commercial Asset Lifecycle & 10-Year CAPEX Forecast'],
       ['Generated Date', new Date().toLocaleDateString('en-GB')],
       ['Facility / Estate Name', siteName],
       ['Cost Index Region', summary.regionName],
       ['Total 10-Year Forecast Spend', `£${summary.totalTenYearCapex}`],
       ['Immediate At-Risk Capital', `£${summary.immediateAtRiskCapital}`],
       ['Average Asset Age', `${summary.averageAssetAge} years`],
-      ['Methodology Note', 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.'],
+      ['Methodology Note', 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.'],
       [''],
       ['ASSET INVENTORY & LIFECYCLE ASSESSMENT'],
       [
@@ -300,7 +300,7 @@ export function TemplateCapexPlanner({ route, content }: TemplateProps) {
     const encodedUri = encodeURI(csvContent);
     const link = document.createElement('a');
     link.setAttribute('href', encodedUri);
-    link.setAttribute('download', `EntireFM-CAPEX-Forecast-${siteName.replace(/\s+/g, '-')}.csv`);
+    link.setAttribute('download', `TAFM-CAPEX-Forecast-${siteName.replace(/\s+/g, '-')}.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -337,7 +337,7 @@ export function TemplateCapexPlanner({ route, content }: TemplateProps) {
         unitCost,
         totalCost: unitCost * item.quantity,
         urgencyStatus: isAtRisk ? ('AT_RISK_NOW' as const) : ('MEDIUM_4_7_YRS' as const),
-        governanceNote: 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+        governanceNote: 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
       };
     });
 
@@ -350,7 +350,7 @@ export function TemplateCapexPlanner({ route, content }: TemplateProps) {
       whyThisWorksSource: whyItWorksSource || undefined,
     };
 
-    downloadCapexPack(reportData, `EntireFM-CAPEX-Appraisal-${siteName.replace(/\s+/g, '-')}.pdf`);
+    downloadCapexPack(reportData, `TAFM-CAPEX-Appraisal-${siteName.replace(/\s+/g, '-')}.pdf`);
   };
 
   // Max spend across 10 years for chart scaling
@@ -480,7 +480,7 @@ export function TemplateCapexPlanner({ route, content }: TemplateProps) {
 
           {/* 4 Key Metric Tiles */}
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-8">
-            <div className="bg-[#0B1220] text-white p-4 sm:p-5 rounded-sm relative overflow-hidden shadow-xs">
+            <div className="bg-[#0B132B] text-white p-4 sm:p-5 rounded-sm relative overflow-hidden shadow-xs">
               <span className="text-[10.5px] uppercase tracking-wider text-slate-300 font-medium block">
                 Total 10-Yr CAPEX
               </span>
@@ -800,7 +800,7 @@ export function TemplateCapexPlanner({ route, content }: TemplateProps) {
                       {whyItWorksText}
                     </p>
                     <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[10.5px] text-slate-400">
-                      <span>EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.</span>
+                      <span>TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.</span>
                       <span>100% Non-Numeric Guidance</span>
                     </div>
                   </div>
@@ -1038,7 +1038,7 @@ export function TemplateCapexPlanner({ route, content }: TemplateProps) {
           <ToolConversionCTA
             toolName="Asset Lifecycle & CAPEX Planner"
             heading="Planning plant replacements or major capital tenders?"
-            subheading="EntireFM provides comprehensive on-site M&E plant condition surveys, thermal imaging, asset tagging, and turnkey capital project management nationwide."
+            subheading="TAFM provides comprehensive on-site M&E plant condition surveys, thermal imaging, asset tagging, and turnkey capital project management nationwide."
             primaryActionLabel="Request Capital Plant Survey"
             primaryActionHref="/contact-us#enquiry"
           />

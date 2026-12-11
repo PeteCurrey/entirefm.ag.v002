@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — DEDUPLICATION & EVENT CLUSTERING ENGINE
+ * TAFM LIVE INTELLIGENCE PLATFORM — DEDUPLICATION & EVENT CLUSTERING ENGINE
  * =============================================================================
  * Groups multi-source articles reporting on the same underlying real-world event.
  * Tier 1 (Statutory/Regulator) sources always outrank Tier 3/4 sources to become

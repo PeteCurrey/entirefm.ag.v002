@@ -1,5 +1,5 @@
 # PRODUCTION CUTOVER & LAUNCH EXECUTION PLAN
-## EntireFM SEO Rebuild — Phase 08
+## TAFM SEO Rebuild — Phase 08
 **Authority:** Ordered step-by-step procedure for Phase 09 production cutover.  
 **Rule:** DO NOT EXECUTE until human launch approval is explicitly granted.
 
@@ -27,7 +27,7 @@
 6. **Run Full Historic Route Parity Test:** Execute `node scripts/test-historic-routes-production.js` (tests all 205 historic URLs live).
 7. **Verify Conversion Journeys:**
    * Submit live test enquiry via `/contact-us` and `/fm-london`.
-   * Verify email notification arrival at `enquiries@entirefm.com`.
+   * Verify email notification arrival at `enquiries@tafm.co.uk`.
    * Verify attribution parameters (`landing_page`, `conversion_page`, UTM tags).
 8. **Search Console Activation:**
    * Submit `https://entirefm.com/sitemap.xml` in GSC.

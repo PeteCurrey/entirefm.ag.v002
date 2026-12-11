@@ -13,7 +13,7 @@ import {
   Layers,
 } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'SEO Priorities & Health Governance | EntireFM Admin' };
+export const metadata: Metadata = { title: 'SEO Priorities & Health Governance | TAFM Admin' };
 
 export default function SEOPriorityDashboard() {
   const priorities = [
@@ -24,7 +24,7 @@ export default function SEOPriorityDashboard() {
       title: 'Unified Edge Middleware & Hostname Normalisation',
       status: 'RESOLVED',
       impact: 'Critical',
-      action: 'Consolidated in src/proxy.ts — 301 redirect non-www to www.entirefm.com with zero chains.',
+      action: 'Consolidated in src/proxy.ts — 301 redirect non-www to www.tafm.co.uk with zero chains.',
     },
     {
       id: 'PRI-002',
@@ -70,7 +70,7 @@ export default function SEOPriorityDashboard() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <span className="text-[11px] uppercase tracking-widest text-emerald-400 font-light">
-            ENTIREFM SEARCH PERFORMANCE &amp; TECHNICAL SEO GOVERNANCE
+            TAFM SEARCH PERFORMANCE &amp; TECHNICAL SEO GOVERNANCE
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">SEO Priority Queue &amp; Health Architecture</h1>
           <p className="text-sm text-zinc-400">
@@ -109,12 +109,12 @@ export default function SEOPriorityDashboard() {
 
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
           <div className="text-zinc-500 text-[10px] uppercase font-medium">CANONICAL CONSISTENCY</div>
-          <div className="mt-1 text-xl font-light text-blue-400">100% www.entirefm.com</div>
+          <div className="mt-1 text-xl font-light text-blue-400">100% www.tafm.co.uk</div>
         </div>
 
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
           <div className="text-zinc-500 text-[10px] uppercase font-medium">BROKEN INTERNAL LINKS</div>
-          <div className="mt-1 text-xl font-light text-purple-400">0 Clean</div>
+          <div className="mt-1 text-xl font-light text-brand-electric-bright">0 Clean</div>
         </div>
       </div>
 

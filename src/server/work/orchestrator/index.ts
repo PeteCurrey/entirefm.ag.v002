@@ -1,5 +1,5 @@
 /**
- * ENTIREFM JOB LIFECYCLE ORCHESTRATION MODULE (Phase 0M Addendum)
+ * TAFM JOB LIFECYCLE ORCHESTRATION MODULE (Phase 0M Addendum)
  * ===============================================================
  * Production export barrel for lifecycle orchestration, automated chasing,
  * completion validation, and finance billing readiness handoff.

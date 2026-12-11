@@ -1,10 +1,10 @@
-# EntireFM Geo SEO Expansion Plan (Phase 2A Discovery)
+# TAFM Geo SEO Expansion Plan (Phase 2A Discovery)
 
 ## 1. 100-Point Priority Scoring Methodology
 Every proposed service × location expansion candidate is evaluated against 7 objective criteria:
 1. **Commercial Buyer Intent** (`/25`): Likelihood that searchers are high-value B2B facilities/property buyers with an active tender or operational emergency.
 2. **Search Opportunity & Demand Profile** (`/20`): Relative market size and commercial search volume in that conurbation.
-3. **Strategic Regional Importance** (`/15`): EntireFM operational coverage, engineer presence, and mobile capacity.
+3. **Strategic Regional Importance** (`/15`): TAFM operational coverage, engineer presence, and mobile capacity.
 4. **Service Scope Strategic Fit** (`/15`): Core engineering / Hard FM / Compliance revenue vs commodity low-margin tasks.
 5. **Local Content Differentiation Feasibility** (`/10`): Availability of genuine local building stock, regulations (e.g. ULEZ, listed buildings, heavy power), and district narratives.
 6. **Internal Link Graph Strength** (`/10`): Ability to seamlessly weave into the city knowledge graph without orphaned status.

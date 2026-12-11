@@ -3,7 +3,7 @@ import path from 'path';
 
 function runAudit() {
   console.log('═══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER EVENTS PAGE AUDIT & VERIFICATION');
+  console.log('  TAFM SUPPLIER EVENTS PAGE AUDIT & VERIFICATION');
   console.log('═══════════════════════════════════════════════════════════════\n');
 
   let errors = 0;
@@ -29,7 +29,7 @@ function runAudit() {
   }
 
   // Check 2: Replacement copy verified
-  const expectedReplacement = 'The EntireFM Partner Network formalises and builds on years of supplier breakfasts';
+  const expectedReplacement = 'The TAFM Partner Network formalises and builds on years of supplier breakfasts';
   if (content.includes(expectedReplacement)) {
     console.log(`✅ Verified: Confident replacement copy is present`);
   } else {

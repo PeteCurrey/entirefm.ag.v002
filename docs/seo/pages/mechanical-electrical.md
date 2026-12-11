@@ -12,13 +12,13 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** Mechanical & Electrical (M&E) Services | Entire Facilities Management
+* **Historic Title:** Mechanical & Electrical (M&E) Services | Total Assured Facilities Management
 * **Historic Meta Description:** Comprehensive mechanical electrical delivered nationwide across the UK.
 * **Historic H1:** Mechanical & Electrical (M&E) Services
 * **Historic Search Intent:** Target primary commercial and local queries around mechanical electrical.
 
 ### Generation 2 (Wix Studio)
-* **Historic Title:** Mechanical & Electrical (M&E) Services | EntireFM
+* **Historic Title:** Mechanical & Electrical (M&E) Services | TAFM
 * **Historic Meta Description:** Professional mechanical electrical solutions. Hard FM, PPM, industrial cleaning and 24/7 support.
 * **Historic H1:** Mechanical & Electrical (M&E) Services
 
@@ -43,5 +43,5 @@
 
 ## 3. Future SEO Optimisation (Stage G)
 * Advanced SERP entity enhancement.
-* Live EntireCAFM integration showcase.
+* Live TAFM CAFM integration showcase.
 * High-density localized case study triplets.

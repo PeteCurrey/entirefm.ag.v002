@@ -25,24 +25,24 @@ const statusConfig: Record<string, { label: string; icon: React.ElementType; col
 export function ImportHistoryTable({ batches }: ImportHistoryTableProps) {
   if (batches.length === 0) {
     return (
-      <div className="rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] p-10 text-center">
+      <div className="rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] p-10 text-center">
         <Clock className="h-7 w-7 text-[#D0D0CD] mx-auto mb-3" />
         <p className="font-normal text-[#686866]">No imports yet</p>
-        <p className="text-[12px] text-[#9B9B97] mt-1">Your import history will appear here.</p>
+        <p className="text-[12px] text-[#8B96A7] mt-1">Your import history will appear here.</p>
       </div>
     );
   }
 
   return (
-    <div className="rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] shadow-[0_1px_3px_rgba(0,0,0,0.02)] overflow-hidden">
-      <div className="border-b border-[#E4E4E1] bg-[#F0F0EE] px-5 py-3">
+    <div className="rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-[0_1px_3px_rgba(0,0,0,0.02)] overflow-hidden">
+      <div className="border-b border-[#E4E7ED] bg-[#EFF0F3] px-5 py-3">
         <h3 className="text-[11px] font-normal uppercase tracking-wider text-[#101010]">
           IMPORT HISTORY — {batches.length} BATCH{batches.length !== 1 ? 'ES' : ''}
         </h3>
       </div>
       <div className="overflow-x-auto">
         <table className="w-full text-left text-[12.5px]">
-          <thead className="border-b border-[#E4E4E1] bg-[#F9F9F8] font-normal text-[10.5px] uppercase text-[#686866]">
+          <thead className="border-b border-[#E4E7ED] bg-[#F9F9F8] font-normal text-[10.5px] uppercase text-[#686866]">
             <tr>
               <th className="px-5 py-3">Reference</th>
               <th className="px-4 py-3">Entity</th>
@@ -54,7 +54,7 @@ export function ImportHistoryTable({ batches }: ImportHistoryTableProps) {
               <th className="px-4 py-3 w-10"></th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-[#E4E4E1]">
+          <tbody className="divide-y divide-[#E4E7ED]">
             {batches.map((batch) => {
               const sc = statusConfig[batch.status] || statusConfig['UPLOADED'];
               const Icon = sc.icon;
@@ -64,7 +64,7 @@ export function ImportHistoryTable({ batches }: ImportHistoryTableProps) {
                     {batch.batch_reference}
                   </td>
                   <td className="px-4 py-3.5">
-                    <span className="rounded-[5px] bg-[#F0F0EE] px-2 py-0.5 font-normal text-[10.5px] text-[#686866]">
+                    <span className="rounded-[5px] bg-[#EFF0F3] px-2 py-0.5 font-normal text-[10.5px] text-[#686866]">
                       {batch.entity_type}
                     </span>
                   </td>
@@ -83,7 +83,7 @@ export function ImportHistoryTable({ batches }: ImportHistoryTableProps) {
                   <td className="px-4 py-3.5 font-normal tabular-nums text-[#15803D]">
                     {batch.imported_rows}
                   </td>
-                  <td className="px-4 py-3.5 font-normal text-[11px] text-[#9B9B97]">
+                  <td className="px-4 py-3.5 font-normal text-[11px] text-[#8B96A7]">
                     {new Date(batch.created_at).toLocaleDateString('en-GB', {
                       day: '2-digit', month: 'short', year: 'numeric',
                     })}
@@ -91,7 +91,7 @@ export function ImportHistoryTable({ batches }: ImportHistoryTableProps) {
                   <td className="px-4 py-3.5 text-right">
                     <Link
                       href={`/admin/platform/imports/${batch.id}/result`}
-                      className="inline-flex items-center gap-0.5 text-[12px] font-normal text-[#FF6B24] hover:text-[#E9540F] transition-colors"
+                      className="inline-flex items-center gap-0.5 text-[12px] font-normal text-[#FF9440] hover:text-[#E9540F] transition-colors"
                     >
                       View <ArrowRight className="h-3.5 w-3.5" />
                     </Link>

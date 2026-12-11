@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { intelligenceStore } from '@/server/blog/intelligence-store';
 
-export const metadata: Metadata = { title: 'Weekly Editorial Intelligence Brief | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Weekly Editorial Intelligence Brief | TAFM Admin' };
 
 export default function WeeklyBriefingPage() {
   const brief = intelligenceStore.getWeeklyBriefing();
@@ -10,7 +10,7 @@ export default function WeeklyBriefingPage() {
   const categoryBadge = (cat: string) => {
     const map: Record<string, string> = {
       SEARCH_DEMAND: 'bg-blue-900/40 text-blue-300',
-      FM_DEVELOPMENT: 'bg-purple-900/40 text-purple-300',
+      FM_DEVELOPMENT: 'bg-brand-carbon/40 text-brand-electric-bright',
       EVERGREEN_GUIDE: 'bg-emerald-900/40 text-emerald-300',
       TECH_AI_COMMERCIAL: 'bg-cyan-900/40 text-cyan-300',
       SPECIALIST_SECTOR: 'bg-orange-900/40 text-orange-300',

@@ -259,7 +259,7 @@ export function QrScannerClient({ sessionUser }: QrScannerClientProps) {
               <div className="space-y-1">
                 <p className="text-xs text-white font-normal">Ready to Scan Asset Tag</p>
                 <p className="text-[11px] text-brand-mist/60 max-w-xs mx-auto">
-                  Point camera at the EntireFM asset QR tag or upload a clear photo of the equipment label.
+                  Point camera at the TAFM asset QR tag or upload a clear photo of the equipment label.
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-2 pt-2">

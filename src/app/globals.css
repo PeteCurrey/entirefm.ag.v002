@@ -5,17 +5,18 @@
 @tailwind utilities;
 
 /**
- * ENTIREFM — GLOBAL STYLESHEET
- * ============================
- * Built on the official brand guidelines in /Branding.
+ * TAFM — GLOBAL STYLESHEET
+ * ========================
+ * Total Assured Facilities Management.
+ * Built on the TAFM brand board in /Branding Reference.
  *
- * The visual language is taken from the brand mark itself: an isometric
- * faceted infinity form, lit along its edges, sitting on near-black. Three
- * motifs carry that through the interface —
+ * The visual language is taken from the mark and the architecture it sits
+ * against: a single orange facet running across a deep navy building, lit
+ * along its edge. Three motifs carry that through the interface —
  *
- *   .facet-rule   thin 60° hairlines echoing the mark's isometric geometry
- *   .edge-lit     a gradient hairline border that illuminates on hover
- *   .spectrum-*   the blue → indigo → violet → purple gradient, used sparingly
+ *   .facet-rule   thin 60° hairlines, the angle of the mark's chevron
+ *   .edge-lit     an orange hairline border that illuminates on hover
+ *   .spectrum-*   the orange ramp, used sparingly and never as decoration
  *
  * Motion is restrained: short rises on reveal, a 2px lift on hover, one slow
  * ambient drift behind the hero. Nothing bounces, nothing spins, and every
@@ -24,15 +25,29 @@
 
 @layer base {
   :root {
-    /* Official palette */
-    --electric: #2563eb;
-    --indigo: #4f46e5;
-    --violet: #7c3aed;
-    --purple: #a855f7;
-    --graphite: #0b1220;
-    --slate: #1e293b;
-    --silver: #475569;
-    --mist: #cbd5e1;
+    /* Official TAFM palette */
+    --navy: #0b132b;          /* Deep Navy */
+    --orange: #ff7a00;        /* TAFM Orange */
+    --warm-white: #ffffff;
+    --slate-grey: #8b96a7;
+    --charcoal: #1c2541;
+    --corporate: #0052ff;     /* Corporate Blue — informational only */
+
+    /* Historic token names, TAFM values. See tailwind.config.ts. */
+    --electric: #ff7a00;
+    --indigo: #e86a00;
+    --violet: #ff8f1f;
+    --purple: #ffa347;
+    --graphite: #0b132b;
+    --slate: #1c2541;
+    --silver: #566378;
+    --mist: #c4ccd8;
+
+    /* Orange is 2.6:1 on white — never set text in it there. This is the
+       light-surface equivalent, at 5.2:1, and the colour of focus rings. */
+    --electric-ink: #b35000;
+    /* The dark-surface equivalent, for small copy on navy. */
+    --electric-bright: #ff9440;
 
     /* Header height, published so the full-bleed heroes can offset their copy
        by it. The header is fixed and transparent over the hero, so without
@@ -41,25 +56,29 @@
     --header-h: 72px;
 
     /* Derived */
-    --void: #060a14;
-    --carbon: #111a2e;
-    --edge-dark: #1f2a44;
-    --edge: #e3e8f0;
-    --surface: #f6f8fc;
+    --void: #050a16;
+    --carbon: #131c38;
+    --edge-dark: #273153;
+    --edge: #e4e7ed;
+    --surface: #f7f7f6;
 
-    --spectrum: linear-gradient(100deg, #2563eb 0%, #4f46e5 38%, #7c3aed 70%, #a855f7 100%);
+    --spectrum: linear-gradient(100deg, #e86a00 0%, #ff7a00 38%, #ff8f1f 70%, #ffa347 100%);
 
-    /* Brand Pink / Magenta Accent Tokens (Historic Accent Restoration) */
-    --brand-pink-light: #ff3e9d;
-    --brand-pink: #ed3899;
-    --brand-magenta: #c026d3;
-    --hero-pink-gradient: linear-gradient(100deg, #ff3e9d 0%, #ed3899 50%, #c026d3 100%);
+    /* Historic pink/magenta token names, repointed onto the orange ramp.
+       There is no pink in TAFM; these exist so the hero accent classes
+       keep resolving until their call sites are renamed. */
+    --brand-pink-light: #ff9440;
+    --brand-pink: #ff7a00;
+    --brand-magenta: #e05e00;
+    --hero-pink-gradient: linear-gradient(100deg, #ff9440 0%, #ff7a00 50%, #e05e00 100%);
 
-    /* ── EntireFM Canonical Typography Tokens ──────────────────────────── */
+    /* ── TAFM Canonical Typography Tokens ──────────────────────────────── */
     /* These are the single source of truth for font-weight decisions.
        Use these tokens rather than Tailwind utility classes wherever possible.
        Tailwind classes are used for one-off overrides ONLY.                  */
-    --font-entirefm: 'Work Sans', system-ui, -apple-system, sans-serif;
+    --font-tafm: 'Work Sans', system-ui, -apple-system, sans-serif;
+    /* Historic alias, kept so existing call sites keep resolving. */
+    --font-tafm: var(--font-tafm);
 
     --font-weight-display:    200; /* ExtraLight — hero headings, KPI numbers */
     --font-weight-heading:    200; /* ExtraLight — h1/h2/h3, section titles    */
@@ -91,7 +110,7 @@
     font-weight: var(--font-weight-body);
   }
 
-  /* Headings default to ExtraLight — the defining EntireFM typographic character.
+  /* Headings default to ExtraLight — the defining TAFM typographic character.
      Individual components may raise weight explicitly (e.g. font-normal for a
      very small heading where ExtraLight would be too delicate), but the system
      default enforces the brand. */
@@ -121,7 +140,7 @@
   }
 
   ::selection {
-    background: rgb(37 99 235 / 0.22);
+    background: rgb(255 122 0 / 0.26);
     color: theme('colors.brand.graphite');
   }
 
@@ -133,7 +152,7 @@
   select:focus-visible,
   textarea:focus-visible,
   [tabindex]:focus-visible {
-    @apply outline-none ring-2 ring-brand-electric ring-offset-2 ring-offset-white rounded-sm;
+    @apply outline-none ring-2 ring-brand-electric-ink ring-offset-2 ring-offset-white rounded-sm;
   }
 
   .on-dark a:focus-visible,
@@ -259,8 +278,8 @@
   .facet-rule-accent {
     background-image: repeating-linear-gradient(
       60deg,
-      rgb(124 58 237 / 0.10) 0px,
-      rgb(124 58 237 / 0.10) 1px,
+      rgb(255 122 0 / 0.14) 0px,
+      rgb(255 122 0 / 0.14) 1px,
       transparent 1px,
       transparent 34px
     );
@@ -333,7 +352,10 @@
   /* Underline grows from the left rather than fading in. */
   .link-underline {
     @apply relative inline-flex items-center gap-1.5 font-light
-           text-brand-electric transition-colors duration-300;
+           text-brand-electric-ink transition-colors duration-300;
+  }
+  .on-dark .link-underline {
+    @apply text-brand-electric-bright;
   }
   .link-underline::after {
     content: '';
@@ -372,7 +394,8 @@
     color: transparent;
   }
 
-  /* ── Hero Pink Accent Classes (Homepage Hero Specific) ──────────────── */
+  /* ── Hero accent classes (homepage hero specific) ───────────────────── */
+  /* Historic `-pink` names, now carrying the TAFM orange ramp. */
   .text-hero-pink {
     background: var(--hero-pink-gradient);
     -webkit-background-clip: text;
@@ -399,9 +422,9 @@
     background: linear-gradient(
       90deg,
       transparent 0%,
-      rgb(255 62 157 / 0.5) 20%,
-      rgb(237 56 153 / 0.5) 50%,
-      rgb(192 38 211 / 0.5) 80%,
+      rgb(255 148 64 / 0.5) 20%,
+      rgb(255 122 0 / 0.55) 50%,
+      rgb(224 94 0 / 0.5) 80%,
       transparent 100%
     );
   }
@@ -469,8 +492,8 @@
     background: linear-gradient(
       90deg,
       transparent 0%,
-      rgb(37 99 235 / 0.5) 20%,
-      rgb(124 58 237 / 0.5) 55%,
+      rgb(255 122 0 / 0.55) 20%,
+      rgb(232 106 0 / 0.5) 55%,
       transparent 100%
     );
   }

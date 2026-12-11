@@ -36,8 +36,8 @@ const ROLE_META: Record<LoginRole, {
   ENGINEER: {
     label: 'Engineer',
     eyebrow: 'ENGINEER ACCESS',
-    placeholder: 'engineer@entirefm.com',
-    accentColor: 'text-violet-300',
+    placeholder: 'engineer@tafm.co.uk',
+    accentColor: 'text-brand-electric-bright',
     redirectHint: 'You will be directed to the Field Engineer Portal after sign in.',
   },
 };
@@ -49,7 +49,7 @@ const ERROR_MESSAGES: Record<string, string> = {
   forbidden_client: 'Access denied. This account does not have Client access.',
   forbidden_contractor: 'Access denied. This account does not have Supplier access.',
   forbidden_engineer: 'Access denied. This account does not have Engineer access.',
-  no_active_membership: 'No active membership found. Contact EntireFM Support.',
+  no_active_membership: 'No active membership found. Contact TAFM Support.',
 };
 
 export function LoginAuthModal({ role, onClose, errorCode, redirectParam }: LoginAuthModalProps) {

@@ -18,7 +18,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'templateCode and siteId are required' }, { status: 400 });
     }
 
-    const effectiveOrgId = organisationId || session.orgId || 'org-entirefm';
+    const effectiveOrgId = organisationId || session.orgId || 'org-tafm';
 
     const instance = await createReportInstance({
       templateCode,

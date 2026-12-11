@@ -1,11 +1,15 @@
 import { NextResponse } from 'next/server';
 import { setLeadStatus } from '@/lib/leads/store';
 import { markNotificationRead } from '@/server/notifications';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export async function POST(
   request: Request,
   { params }: { params: Promise<{ id: string }> }
 ) {
+  const guard = await requireAdminApi('growth:access');
+  if (!guard.ok) return guard.response;
+
   try {
     const resolvedParams = await params;
     const leadId = resolvedParams.id;

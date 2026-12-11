@@ -1,4 +1,4 @@
-# EntireFM HVAC Performance & Control Conflict Intelligence
+# TAFM HVAC Performance & Control Conflict Intelligence
 
 ## 1. Simultaneous Heating and Cooling Detection
 - Triggered only when supporting BMS point telemetry exists:

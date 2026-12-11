@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { requireContractorApi, resolveFieldOperativeId } from '@/server/identity/api-guard';
 import {
   listVisitsForProvider,
   listFieldOperatives,
@@ -9,9 +10,21 @@ import {
 export const dynamic = 'force-dynamic';
 
 export async function GET(req: NextRequest) {
+  const guard = await requireContractorApi();
+  if (!guard.ok) return guard.response;
+  const session = guard.session;
+
   try {
+    // The provider org was previously read from the query string with a demo
+    // default, so any caller could list another contractor's visits and
+    // operatives. It is now pinned to the caller's own organisation; internal
+    // staff may still target a provider explicitly for dispatch support.
     const { searchParams } = new URL(req.url);
-    const providerOrgId = searchParams.get('providerOrgId') || 'sup-test-01';
+    const requestedProviderOrgId = searchParams.get('providerOrgId');
+    const providerOrgId =
+      session.orgType === 'ENTIREFM' && requestedProviderOrgId
+        ? requestedProviderOrgId
+        : session.orgId;
 
     const [visits, operatives] = await Promise.all([
       listVisitsForProvider(providerOrgId),
@@ -36,9 +49,17 @@ export async function GET(req: NextRequest) {
 }
 
 export async function POST(req: NextRequest) {
+  const guard = await requireContractorApi();
+  if (!guard.ok) return guard.response;
+  const session = guard.session;
+
   try {
     const body = await req.json();
-    const { visitId, operativeId, providerOrgId = 'sup-test-01', dispatcherName = 'Operations Dispatch' } = body;
+    const { visitId, operativeId, providerOrgId: requestedProviderOrgId, dispatcherName } = body;
+    const providerOrgId =
+      session.orgType === 'ENTIREFM' && requestedProviderOrgId
+        ? requestedProviderOrgId
+        : session.orgId;
 
     if (!visitId || !operativeId) {
       return NextResponse.json({ error: 'visitId and operativeId are required' }, { status: 400 });

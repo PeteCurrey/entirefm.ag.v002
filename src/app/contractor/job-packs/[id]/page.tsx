@@ -6,7 +6,7 @@ import { getJobPackById, assembleJobPack } from '@/server/contractor/job-pack-en
 import { JobPackDetailClient } from '@/components/contractor/JobPackDetailClient';
 
 export const metadata: Metadata = {
-  title: 'Job Pack Details | EntireFM Contractor Platform',
+  title: { absolute: 'Job Pack Details | TAFM Contractor Platform' },
   description: 'Work-Ready Pre-Attendance Safety Pack and Evidence Checklist.',
 };
 

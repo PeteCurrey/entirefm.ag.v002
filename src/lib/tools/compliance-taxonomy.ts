@@ -305,10 +305,10 @@ export function getClassificationColor(classification: ComplianceClassification)
       };
     case 'RISK_BASED_SITE_SPECIFIC':
       return {
-        bg: 'bg-purple-950/30',
-        text: 'text-purple-400',
-        border: 'border-purple-800/40',
-        badge: 'bg-purple-500/10 text-purple-400 border-purple-500/30',
+        bg: 'bg-brand-carbon/30',
+        text: 'text-brand-electric-bright',
+        border: 'border-brand-indigo/40',
+        badge: 'bg-brand-electric/10 text-brand-electric-bright border-brand-electric/30',
       };
     case 'INDUSTRY_BEST_PRACTICE':
       return {

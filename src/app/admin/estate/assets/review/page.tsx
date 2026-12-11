@@ -1,24 +1,9 @@
 import React from 'react';
 import { listAssetCandidates, listAssetDuplicates } from '@/server/ppm';
 import { AdminPageHeader } from '@/components/admin/AdminPageHeader';
-import { EmptyState } from '@/components/admin/EmptyState';
+import { AssetReviewClient } from './AssetReviewClient';
 
 export const dynamic = 'force-dynamic';
-
-const SOURCE_COLOURS: Record<string, string> = {
-  FIELD_DISCOVERY: 'bg-blue-900/40 text-blue-300',
-  SPREADSHEET_IMPORT: 'bg-purple-900/40 text-purple-300',
-  DOCUMENT_EXTRACTION: 'bg-amber-900/40 text-amber-300',
-  COBIE_IMPORT: 'bg-indigo-900/40 text-indigo-300',
-  MANUAL: 'bg-[#F5F5F3] text-[#6D6D68]',
-};
-
-const STATUS_COLOURS: Record<string, string> = {
-  PENDING: 'bg-amber-900/40 text-amber-300',
-  VERIFIED: 'bg-emerald-900/40 text-emerald-300',
-  REJECTED: 'bg-red-900/40 text-red-300',
-  MERGED: 'bg-[#F5F5F3] text-[#9A9A95]',
-};
 
 export default async function AssetReviewPage() {
   const [candidates, duplicates] = await Promise.all([
@@ -34,121 +19,7 @@ export default async function AssetReviewPage() {
         description="Review AI-extracted, field-discovered, and imported asset candidates before they become authoritative records."
       />
 
-      {/* Summary bar */}
-      <div className="flex gap-4">
-        <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm px-5 py-4 text-center">
-          <div className="text-2xl font-extralight text-[#111111]">{candidates.length}</div>
-          <div className="mt-1 text-[11px] text-[#9A9A95] uppercase tracking-wider">Candidates Pending</div>
-        </div>
-        <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm px-5 py-4 text-center">
-          <div className="text-2xl font-extralight text-[#111111]">{duplicates.length}</div>
-          <div className="mt-1 text-[11px] text-[#9A9A95] uppercase tracking-wider">Duplicates Pending</div>
-        </div>
-      </div>
-
-      {/* Asset Candidates */}
-      <div>
-        <h2 className="mb-4 font-medium text-[11px] uppercase tracking-widest text-[#9A9A95]">
-          Asset Candidates
-        </h2>
-        {candidates.length > 0 ? (
-          <div className="overflow-x-auto rounded-lg border border-[#E8E8E5] bg-white shadow-sm">
-            <table className="w-full min-w-[56rem] border-collapse text-left text-[12.5px]">
-              <thead>
-                <tr className="border-b border-[#E8E8E5] font-medium text-[10.5px] uppercase tracking-wider text-[#9A9A95]">
-                  <th className="px-5 py-3">Proposed Name</th>
-                  <th className="px-5 py-3">Category</th>
-                  <th className="px-5 py-3">Manufacturer</th>
-                  <th className="px-5 py-3">Source</th>
-                  <th className="px-5 py-3">Confidence</th>
-                  <th className="px-5 py-3">Status</th>
-                  <th className="px-5 py-3">Actions</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-[#E8E8E5]">
-                {candidates.map((c) => (
-                  <tr key={c.id} className="text-[#6D6D68] hover:bg-[#FAFAF8]">
-                    <td className="px-5 py-4 font-light text-white">{c.proposed_name}</td>
-                    <td className="px-5 py-4 text-[#6D6D68]">{c.proposed_category || '—'}</td>
-                    <td className="px-5 py-4 text-[#6D6D68]">{c.proposed_manufacturer || '—'}</td>
-                    <td className="px-5 py-4">
-                      <span className={`rounded px-2 py-0.5 font-normal text-[10px]${SOURCE_COLOURS[c.source_type] ?? 'bg-[#F5F5F3] text-[#6D6D68]'}`}>
-                        {c.source_type.replace(/_/g, ' ')}
-                      </span>
-                    </td>
-                    <td className="px-5 py-4 font-normal text-[11px] text-[#6D6D68]">
-                      {Math.round(c.confidence_score * 100)}%
-                    </td>
-                    <td className="px-5 py-4">
-                      <span className={`rounded px-2 py-0.5 font-normal text-[10px]${STATUS_COLOURS[c.status] ?? ''}`}>
-                        {c.status}
-                      </span>
-                    </td>
-                    <td className="px-5 py-4">
-                      <div className="flex gap-3">
-                        <button className="text-[11px] text-emerald-400 hover:text-emerald-300">Verify</button>
-                        <button className="text-[11px] text-red-400 hover:text-red-300">Reject</button>
-                      </div>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        ) : (
-          <EmptyState title="No Pending Asset Candidates" description="All asset candidates have been reviewed." />
-        )}
-      </div>
-
-      {/* Duplicate Candidates */}
-      <div>
-        <h2 className="mb-4 font-medium text-[11px] uppercase tracking-widest text-[#9A9A95]">
-          Duplicate Candidates
-        </h2>
-        {duplicates.length > 0 ? (
-          <div className="overflow-x-auto rounded-lg border border-[#E8E8E5] bg-white shadow-sm">
-            <table className="w-full border-collapse text-left text-[12.5px]">
-              <thead>
-                <tr className="border-b border-[#E8E8E5] font-medium text-[10.5px] uppercase tracking-wider text-[#9A9A95]">
-                  <th className="px-5 py-3">Confidence</th>
-                  <th className="px-5 py-3">Match Reasons</th>
-                  <th className="px-5 py-3">Status</th>
-                  <th className="px-5 py-3">Created</th>
-                  <th className="px-5 py-3">Actions</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-[#E8E8E5]">
-                {duplicates.map((d) => (
-                  <tr key={d.id} className="text-[#6D6D68] hover:bg-[#FAFAF8]">
-                    <td className="px-5 py-4 font-normal text-[11px] text-[#6D6D68]">
-                      {Math.round(d.confidence_score * 100)}%
-                    </td>
-                    <td className="px-5 py-4 text-[11.5px] text-[#6D6D68]">
-                      {Array.isArray(d.match_reasons_json) ? d.match_reasons_json.join(', ') : String(d.match_reasons_json || '—')}
-                    </td>
-                    <td className="px-5 py-4">
-                      <span className="rounded bg-amber-900/40 px-2 py-0.5 font-normal text-[10px] text-amber-300">
-                        {d.status}
-                      </span>
-                    </td>
-                    <td className="px-5 py-4 font-normal text-[11px] text-[#9A9A95]">
-                      {new Date(d.created_at).toLocaleDateString('en-GB')}
-                    </td>
-                    <td className="px-5 py-4">
-                      <div className="flex gap-3">
-                        <button className="text-[11px] text-amber-400 hover:text-amber-300">Merge</button>
-                        <button className="text-[11px] text-[#9A9A95] hover:text-[#111111]">Keep Separate</button>
-                      </div>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        ) : (
-          <EmptyState title="No Duplicate Candidates Pending" description="No duplicate asset pairs require resolution." />
-        )}
-      </div>
+      <AssetReviewClient candidates={candidates} duplicates={duplicates} />
     </div>
   );
 }

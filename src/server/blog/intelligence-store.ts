@@ -24,7 +24,7 @@ export function getGscStatus(): { status: IntegrationStatus; property: string; m
 
   return {
     status: hasGscCreds ? 'CONNECTED' : 'NOT_CONNECTED',
-    property: 'https://www.entirefm.com',
+    property: 'https://www.tafm.co.uk',
     message: hasGscCreds
       ? 'Connected and synchronized with Google Search Console API.'
       : 'NOT CONNECTED. Set GOOGLE_SEARCH_CONSOLE_CLIENT_EMAIL & GOOGLE_SEARCH_CONSOLE_PRIVATE_KEY in production env.',
@@ -62,7 +62,7 @@ class ContentIntelligenceStore {
       currentCtr: 0,
       currentPosition: 0,
       recommendedAction: 'Expand existing /ppm page with SFG20 statutory compliance table & CAFM integration breakdown.',
-      suggestedTitle: 'Planned Preventative Maintenance (PPM) Services | EntireFM',
+      suggestedTitle: 'Planned Preventative Maintenance (PPM) Services | TAFM',
       suggestedMeta: 'Comprehensive PPM facilities management contracts aligned with SFG20 and statutory UK compliance codes.',
       createdAt: new Date().toISOString(),
     },
@@ -105,7 +105,7 @@ class ContentIntelligenceStore {
       competitorsCovering: ['Mitie', 'Bellrock', 'CBRE'],
       entireFmCoverage: 'THIN',
       searchRelevance: 'High commercial intent from commercial landlords & managing agents.',
-      commercialRelevance: 'Direct link to EntireFM CAFM asset onboarding and compliance audits.',
+      commercialRelevance: 'Direct link to TAFM CAFM asset onboarding and compliance audits.',
       recommendedAction: 'Update /compliance and write focused technical trade guide.',
       priority: 'P0',
     },
@@ -114,7 +114,7 @@ class ContentIntelligenceStore {
       competitorsCovering: ['JLL', 'OCS'],
       entireFmCoverage: 'NONE',
       searchRelevance: 'Growing queries regarding OPSS commercial enforcement in 2026.',
-      commercialRelevance: 'Connects to EntireFM M&E and Landlord billing service charge reporting.',
+      commercialRelevance: 'Connects to TAFM M&E and Landlord billing service charge reporting.',
       recommendedAction: 'Create new article under /post/sub-metering-regulations-commercial-landlords.',
       priority: 'P1',
     },
@@ -243,7 +243,7 @@ class ContentIntelligenceStore {
         {
           title: 'AI in Facilities Management: Moving Beyond Automated Dispatch to True Fault Diagnostics',
           mixCategory: 'TECH_AI_COMMERCIAL',
-          rationale: 'Positions EntireCAFM and EntireFM tech-enabled delivery model without overpromising.',
+          rationale: 'Positions TAFM CAFM and TAFM tech-enabled delivery model without overpromising.',
           targetIntent: 'ai in facilities management automated dispatch fault triage',
           actionType: 'NEW_ARTICLE',
         },
@@ -274,7 +274,7 @@ class ContentIntelligenceStore {
         title: 'AI in Facilities Management: The 2026 Definitive Guide',
         freshnessStatus: 'CURRENT',
         lastUpdated: '2026-08-20',
-        signals: ['Up to date with current EntireCAFM capabilities'],
+        signals: ['Up to date with current TAFM CAFM capabilities'],
         suggestedAction: 'None.',
       },
     ];
@@ -306,9 +306,9 @@ class ContentIntelligenceStore {
         type: 'INTENTIONAL_MULTI_PAGE_CLUSTER',
         isProblem: false,
         pages: [
-          { path: '/fm-london', impressions: 0, clicks: 0, position: 0, title: 'Facilities Management London | EntireFM' },
+          { path: '/fm-london', impressions: 0, clicks: 0, position: 0, title: 'Facilities Management London | TAFM' },
           { path: '/facilities-management-london', impressions: 0, clicks: 0, position: 0, title: 'London Facilities Management Services' },
-          { path: '/london-facilities-management', impressions: 0, clicks: 0, position: 0, title: 'EntireFM London Hub' },
+          { path: '/london-facilities-management', impressions: 0, clicks: 0, position: 0, title: 'TAFM London Hub' },
         ],
         recommendedAction: 'Keep intentional geographic variations distinct. Protect all historic Wix URLs.',
       },

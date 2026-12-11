@@ -12,7 +12,7 @@ export function ScopedApprovalGraphic() {
           Approval is Specific, Not Blanket.
         </h3>
         <p className="text-xs text-slate-600 font-light">
-          EntireFM approves suppliers for defined service disciplines and verified geographic operating regions. Approval in one discipline does not grant unverified authority in another.
+          TAFM approves suppliers for defined service disciplines and verified geographic operating regions. Approval in one discipline does not grant unverified authority in another.
         </p>
       </div>
 

@@ -61,7 +61,7 @@ export function LegalLayout({
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -right-[15%] -top-[50%] h-[30rem] w-[30rem] rounded-full opacity-20 blur-[100px]"
-            style={{ background: 'radial-gradient(circle, #4F46E5 0%, transparent 70%)' }}
+            style={{ background: 'radial-gradient(circle, #E86A00 0%, transparent 70%)' }}
           />
 
           <div className="container-custom relative">
@@ -102,7 +102,7 @@ export function LegalLayout({
 
             {/* Key Takeaways Box (Layered Disclosure) */}
             {keyTakeaways.length > 0 && (
-              <div className="mt-8 rounded-xl border border-indigo-500/30 bg-indigo-950/40 p-5 backdrop-blur-xs sm:p-6">
+              <div className="mt-8 rounded-xl border border-brand-electric/30 bg-brand-carbon/40 p-5 backdrop-blur-xs sm:p-6">
                 <p className="flex items-center gap-2 text-xs font-normal uppercase tracking-wider text-brand-electric-bright">
                   <ShieldCheck className="h-4 w-4" />
                   Summary at a Glance
@@ -134,7 +134,7 @@ export function LegalLayout({
                   {/* Closing Corporate Authority Statement */}
                   <div className="mt-12 rounded-xl border border-slate-100 bg-slate-50 p-6 text-xs text-slate-500 leading-relaxed">
                     <p className="font-light text-slate-700">
-                      Authorised by: EntireFM Legal, Risk & Compliance Committee
+                      Authorised by: TAFM Legal, Risk & Compliance Committee
                     </p>
                     <p className="mt-1">
                       Operating Company: {LEGAL_CONFIG.tradingStatement}. Registered in {LEGAL_CONFIG.statutoryJurisdiction} (Company No. {LEGAL_CONFIG.companyNumber}).
@@ -155,7 +155,7 @@ export function LegalLayout({
                       <h3 className="text-base font-light text-slate-900">Related Governance Policies</h3>
                       <Link
                         href="/legal"
-                        className="inline-flex items-center gap-1 text-xs font-normal text-indigo-600 hover:underline"
+                        className="inline-flex items-center gap-1 text-xs font-normal text-brand-electric-ink hover:underline"
                       >
                         View Legal Centre
                         <ArrowRight className="h-3 w-3" />
@@ -167,9 +167,9 @@ export function LegalLayout({
                         <Link
                           key={p.href}
                           href={p.href}
-                          className="group rounded-xl border border-slate-200 bg-white p-4 transition-all hover:border-indigo-300 hover:shadow-xs"
+                          className="group rounded-xl border border-slate-200 bg-white p-4 transition-all hover:border-brand-purple hover:shadow-xs"
                         >
-                          <p className="text-sm font-normal text-slate-900 group-hover:text-indigo-600">
+                          <p className="text-sm font-normal text-slate-900 group-hover:text-brand-electric-ink">
                             {p.title}
                           </p>
                           {p.description && (

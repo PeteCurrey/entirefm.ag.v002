@@ -17,7 +17,7 @@ export function DualAudienceSplit() {
             </span>
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-            EntireFM is neither an impersonal job-brokerage platform nor a closed contractor clique. We build transparent commercial partnerships managed against defined technical and compliance standards.
+            TAFM is neither an impersonal job-brokerage platform nor a closed contractor clique. We build transparent commercial partnerships managed against defined technical and compliance standards.
           </p>
         </div>
 
@@ -41,7 +41,7 @@ export function DualAudienceSplit() {
               </div>
 
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                EntireFM does not simply search for contractors when a defect arises. Our supply chain is vetted, insured, audited, and performance-monitored before setting foot on your estate.
+                TAFM does not simply search for contractors when a defect arises. Our supply chain is vetted, insured, audited, and performance-monitored before setting foot on your estate.
               </p>
 
               <ul className="space-y-3">
@@ -50,7 +50,7 @@ export function DualAudienceSplit() {
                   'Real-Time Compliance Verification: Insurances, SSIP, RAMS, and operative tickets verified before dispatch.',
                   'Evidence-Led Job Sign-Off: Completion requires photographic evidence, calibrated readings, and certified reports.',
                   'Strict SLA & Quality Monitoring: Response times, first-time fix rates, and tenant feedback tracked continuously.',
-                  'Single Accountable Point of Contact: Complete contractual and statutory liability rests with EntireFM.',
+                  'Single Accountable Point of Contact: Complete contractual and statutory liability rests with TAFM.',
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-[13px] text-slate-700">
                     <CheckCircle2 className="h-4 w-4 text-emerald-600 shrink-0 mt-0.5" />
@@ -98,7 +98,7 @@ export function DualAudienceSplit() {
                   'Clear Digital Work Orders: Full asset details, access requirements, site contacts, and required evidence.',
                   'Prompt Commercial Settlements: Streamlined invoice workflows backed by validated CAFM job completions.',
                   'Fair Performance Management: High-performing suppliers receive priority dispatch and regional exclusivity.',
-                  'Strategic Preferred Tiering: Opportunities to scale nationally alongside EntireFM estate acquisitions.',
+                  'Strategic Preferred Tiering: Opportunities to scale nationally alongside TAFM estate acquisitions.',
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-[13px] text-brand-mist/90 font-light">
                     <CheckCircle2 className="h-4 w-4 text-brand-electric-bright shrink-0 mt-0.5" />
@@ -113,7 +113,7 @@ export function DualAudienceSplit() {
                 href="/suppliers/partner-with-entirefm"
                 className="inline-flex items-center gap-2 text-xs font-normal uppercase tracking-wider text-white hover:text-brand-electric-bright transition-colors"
               >
-                Partner With EntireFM <ArrowRight className="h-4 w-4 text-brand-electric-bright" />
+                Partner With TAFM <ArrowRight className="h-4 w-4 text-brand-electric-bright" />
               </Link>
             </div>
           </div>

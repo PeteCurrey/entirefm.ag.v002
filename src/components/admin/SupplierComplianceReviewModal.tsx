@@ -53,7 +53,7 @@ export function SupplierComplianceReviewModal({
           documentId,
           decision,
           rejectionReason: decision === 'REJECT' ? rejectionReason : undefined,
-          contractorVisibleNote: contractorVisibleNote || (decision === 'VERIFY' ? 'Verified by EntireFM' : rejectionReason),
+          contractorVisibleNote: contractorVisibleNote || (decision === 'VERIFY' ? 'Verified by TAFM' : rejectionReason),
           internalEntirefmNote: internalEntirefmNote || undefined,
         }),
       });
@@ -79,7 +79,7 @@ export function SupplierComplianceReviewModal({
         <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50">
           <div>
             <span className="text-[10px] uppercase tracking-widest text-slate-500 font-bold">
-              ENTIREFM COMPLIANCE VERIFICATION
+              TAFM COMPLIANCE VERIFICATION
             </span>
             <h2 className="text-base font-light text-slate-900">Review Supplier Document Evidence</h2>
           </div>
@@ -157,11 +157,11 @@ export function SupplierComplianceReviewModal({
             </div>
           )}
 
-          {/* Internal EntireFM Note (Quarantined) */}
+          {/* Internal TAFM Note (Quarantined) */}
           <div className="space-y-1.5 pt-2 border-t border-slate-100">
             <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-slate-600 font-bold">
               <Lock className="w-3 h-3 text-amber-600" />
-              <span>Internal EntireFM Notes (Strictly Confidential)</span>
+              <span>Internal TAFM Notes (Strictly Confidential)</span>
             </div>
             <p className="text-[10px] text-slate-500 font-sans">
               Internal notes are permanently quarantined and will NEVER be visible to the contractor.

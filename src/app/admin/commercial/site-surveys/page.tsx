@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { listSiteSurveys } from '@/server/commercial/pipeline';
 import { MapPin, Calendar, User, Wrench, ShieldCheck } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Site Surveys & Asset Audits | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Site Surveys & Asset Audits | TAFM Admin' };
 
 export default async function SiteSurveysPage() {
   const surveys = await listSiteSurveys();
@@ -12,7 +12,7 @@ export default async function SiteSurveysPage() {
     <main className="p-6 max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
             TECHNICAL DISCOVERY &amp; ASSET WALKS
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Commercial Site Surveys</h1>
@@ -58,7 +58,7 @@ export default async function SiteSurveysPage() {
                     <div className="text-[11px] text-zinc-500">{s.site_address}</div>
                   </td>
                   <td className="py-3.5 px-4 font-normal text-zinc-300">{s.survey_type}</td>
-                  <td className="py-3.5 px-4 font-normal text-pink-400">
+                  <td className="py-3.5 px-4 font-normal text-brand-electric-bright">
                     {new Date(s.scheduled_at).toLocaleDateString('en-GB')}
                   </td>
                   <td className="py-3.5 px-4 font-normal text-zinc-400">{s.surveyor_name}</td>

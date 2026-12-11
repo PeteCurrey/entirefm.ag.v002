@@ -23,8 +23,8 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Operative Competency Record | EntireFM Contractor Platform',
-  description: 'Verified operative qualifications, trade accreditations, and EntireFM dispatch eligibility.',
+  title: { absolute: 'Operative Competency Record | TAFM Contractor Platform' },
+  description: 'Verified operative qualifications, trade accreditations, and TAFM dispatch eligibility.',
 };
 
 export const dynamic = 'force-dynamic';
@@ -50,14 +50,14 @@ export default async function OperativeProfilePage({
       <div>
         <Link
           href="/contractor/workforce"
-          className="text-xs text-[#6D6D68] hover:text-white flex items-center gap-1.5 font-normal mb-2"
+          className="text-xs text-[#566378] hover:text-white flex items-center gap-1.5 font-normal mb-2"
         >
           <ArrowLeft className="w-3.5 h-3.5" /> Back to Workforce
         </Link>
       </div>
 
       {/* Header Banner */}
-      <div className="rounded-2xl border border-[#E8E8E5] bg-gradient-to-r from-brand-carbon via-brand-carbon/90 to-brand-void p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-xl">
+      <div className="rounded-2xl border border-[#E4E7ED] bg-gradient-to-r from-brand-carbon via-brand-carbon/90 to-brand-void p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-xl">
         <div className="flex items-center gap-5">
           <div className="w-16 h-16 rounded-2xl bg-brand-electric/10 text-brand-electric flex items-center justify-center font-light text-2xl border border-brand-electric/20 shrink-0">
             {operative.firstName.charAt(0)}{operative.lastName.charAt(0)}
@@ -74,22 +74,22 @@ export default async function OperativeProfilePage({
                     : 'bg-rose-500/10 text-rose-400 border-rose-500/20 font-bold'
                 }`}
               >
-                {operative.isEligibleForDispatch ? 'ELIGIBLE FOR ENTIREFM WORK' : 'DISPATCH ACTION REQUIRED'}
+                {operative.isEligibleForDispatch ? 'ELIGIBLE FOR TAFM WORK' : 'DISPATCH ACTION REQUIRED'}
               </span>
             </div>
-            <h1 className="text-2xl sm:text-3xl font-light text-[#111111] tracking-tight">{operative.fullName}</h1>
-            <p className="text-xs text-[#6D6D68] font-normal">
+            <h1 className="text-2xl sm:text-3xl font-light text-[#0b132b] tracking-tight">{operative.fullName}</h1>
+            <p className="text-xs text-[#566378] font-normal">
               {operative.jobTitle} &bull; {operative.employmentStatus} {operative.isSupervisor && '• Lead Supervisor'}
             </p>
           </div>
         </div>
 
         {/* Digital ID Block */}
-        <div className="p-4 rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] flex items-center gap-4 shrink-0">
+        <div className="p-4 rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] flex items-center gap-4 shrink-0">
           <QrCode className="w-8 h-8 text-brand-electric" />
           <div className="text-xs font-normal">
-            <span className="text-[10px] text-[#9A9A95] block">EntireFM Contractor ID</span>
-            <span className="text-[#111111] font-bold block mt-0.5">{operative.entirefmContractorIdNumber}</span>
+            <span className="text-[10px] text-[#9A9A95] block">TAFM Contractor ID</span>
+            <span className="text-[#0b132b] font-bold block mt-0.5">{operative.entirefmContractorIdNumber}</span>
             <span className="text-[10.5px] text-emerald-400 block mt-0.5">Verified Network Pass</span>
           </div>
         </div>
@@ -100,8 +100,8 @@ export default async function OperativeProfilePage({
         {/* Left Column: Overview & Contact */}
         <div className="space-y-6">
           {/* Contact & Employment */}
-          <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-6 space-y-4">
-            <h3 className="text-sm font-medium text-[#111111] border-b border-[#E8E8E5] pb-3 flex items-center gap-2">
+          <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-6 space-y-4">
+            <h3 className="text-sm font-medium text-[#0b132b] border-b border-[#E4E7ED] pb-3 flex items-center gap-2">
               <User className="w-4 h-4 text-brand-electric" />
               Operative Identity &amp; Contact
             </h3>
@@ -109,26 +109,26 @@ export default async function OperativeProfilePage({
             <div className="space-y-3 text-xs">
               <div>
                 <span className="text-[#9A9A95] block">Work Email Address</span>
-                <span className="text-[#111111] font-normal mt-0.5 block">{operative.email}</span>
+                <span className="text-[#0b132b] font-normal mt-0.5 block">{operative.email}</span>
               </div>
               <div>
                 <span className="text-[#9A9A95] block">Work Mobile</span>
-                <span className="text-[#111111] font-normal mt-0.5 block">{operative.phone || 'Not recorded'}</span>
+                <span className="text-[#0b132b] font-normal mt-0.5 block">{operative.phone || 'Not recorded'}</span>
               </div>
               <div>
                 <span className="text-[#9A9A95] block">Home / Base Postcode</span>
-                <span className="text-[#111111] font-normal mt-0.5 block">{operative.homePostcode || 'Local Hub'}</span>
+                <span className="text-[#0b132b] font-normal mt-0.5 block">{operative.homePostcode || 'Local Hub'}</span>
               </div>
               <div>
                 <span className="text-[#9A9A95] block">Start Date</span>
-                <span className="text-[#111111] font-normal mt-0.5 block">{operative.startDate || '—'}</span>
+                <span className="text-[#0b132b] font-normal mt-0.5 block">{operative.startDate || '—'}</span>
               </div>
             </div>
           </div>
 
           {/* Approved Engineering Trades */}
-          <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-6 space-y-4">
-            <h3 className="text-sm font-medium text-[#111111] border-b border-[#E8E8E5] pb-3 flex items-center gap-2">
+          <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-6 space-y-4">
+            <h3 className="text-sm font-medium text-[#0b132b] border-b border-[#E4E7ED] pb-3 flex items-center gap-2">
               <Wrench className="w-4 h-4 text-brand-electric" />
               Approved Engineering Trades
             </h3>
@@ -137,7 +137,7 @@ export default async function OperativeProfilePage({
               {operative.trades.map((t) => (
                 <span
                   key={t}
-                  className="px-2.5 py-1 rounded bg-[#FAFAF8] border border-[#E8E8E5] text-[#111111] text-xs font-light"
+                  className="px-2.5 py-1 rounded bg-[#FBFBFA] border border-[#E4E7ED] text-[#0b132b] text-xs font-light"
                 >
                   {t}
                 </span>
@@ -149,19 +149,19 @@ export default async function OperativeProfilePage({
         {/* Right Column: Qualifications, Training & Competencies */}
         <div className="lg:col-span-2 space-y-6">
           {/* Verified Qualifications */}
-          <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-6 space-y-4">
-            <div className="flex items-center justify-between border-b border-[#E8E8E5] pb-3">
-              <h3 className="text-sm font-medium text-[#111111] flex items-center gap-2">
+          <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-6 space-y-4">
+            <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
+              <h3 className="text-sm font-medium text-[#0b132b] flex items-center gap-2">
                 <Award className="w-4 h-4 text-brand-electric" />
                 Verified Trade Qualifications ({operative.qualifications.length})
               </h3>
             </div>
 
-            <div className="divide-y divide-[#E8E8E5]">
+            <div className="divide-y divide-[#E4E7ED]">
               {operative.qualifications.map((q) => (
                 <div key={q.id} className="py-3 flex items-center justify-between gap-3 text-xs">
                   <div className="space-y-0.5">
-                    <span className="text-[#111111] font-normal block">{q.name}</span>
+                    <span className="text-[#0b132b] font-normal block">{q.name}</span>
                     <span className="text-[11px] font-normal text-[#9A9A95] block">
                       {q.awardingBody} &bull; Ref: {q.certificateNumber || 'Verified'} &bull; Exp: {q.expiryDate || 'No Expiry'}
                     </span>
@@ -181,19 +181,19 @@ export default async function OperativeProfilePage({
           </div>
 
           {/* Statutory Training Courses */}
-          <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-6 space-y-4">
-            <div className="flex items-center justify-between border-b border-[#E8E8E5] pb-3">
-              <h3 className="text-sm font-medium text-[#111111] flex items-center gap-2">
+          <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-6 space-y-4">
+            <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
+              <h3 className="text-sm font-medium text-[#0b132b] flex items-center gap-2">
                 <GraduationCap className="w-4 h-4 text-cyan-400" />
                 Health &amp; Safety Training Refreshers ({operative.trainingRecords.length})
               </h3>
             </div>
 
-            <div className="divide-y divide-[#E8E8E5]">
+            <div className="divide-y divide-[#E4E7ED]">
               {operative.trainingRecords.map((t) => (
                 <div key={t.id} className="py-3 flex items-center justify-between gap-3 text-xs">
                   <div className="space-y-0.5">
-                    <span className="text-[#111111] font-normal block">{t.courseName}</span>
+                    <span className="text-[#0b132b] font-normal block">{t.courseName}</span>
                     <span className="text-[11px] font-normal text-[#9A9A95] block">
                       Provider: {t.provider} &bull; Completed: {t.completionDate} {t.expiryDate && `&bull; Exp: ${t.expiryDate}`}
                     </span>
@@ -213,17 +213,17 @@ export default async function OperativeProfilePage({
           </div>
 
           {/* Verified Competencies */}
-          <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-6 space-y-4">
-            <h3 className="text-sm font-medium text-[#111111] border-b border-[#E8E8E5] pb-3 flex items-center gap-2">
+          <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-6 space-y-4">
+            <h3 className="text-sm font-medium text-[#0b132b] border-b border-[#E4E7ED] pb-3 flex items-center gap-2">
               <ShieldCheck className="w-4 h-4 text-emerald-400" />
               Verified Competencies Held
             </h3>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
               {operative.competencies.map((comp) => (
-                <div key={comp} className="p-3 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] flex items-center gap-2">
+                <div key={comp} className="p-3 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span className="text-[#111111] font-light">{comp.replace(/_/g, ' ')}</span>
+                  <span className="text-[#0b132b] font-light">{comp.replace(/_/g, ' ')}</span>
                 </div>
               ))}
             </div>

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — INGESTION ORCHESTRATOR
+ * TAFM LIVE INTELLIGENCE PLATFORM — INGESTION ORCHESTRATOR
  * =============================================================
  * Schedules and coordinates background ingestion across all primary,
  * technical, trade, and procurement intelligence sources.

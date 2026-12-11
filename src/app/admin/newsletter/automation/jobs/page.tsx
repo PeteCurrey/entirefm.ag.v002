@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { Clock, CheckCircle2, AlertTriangle, RefreshCw } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Automation Jobs | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Automation Jobs | TAFM Admin' };
 
 export default function AutomationJobsPage() {
   const jobs = [

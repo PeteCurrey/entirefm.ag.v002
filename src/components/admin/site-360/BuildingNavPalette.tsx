@@ -65,7 +65,7 @@ export function BuildingNavPalette({
   ];
 
   return (
-    <div className="flex items-center gap-1 overflow-x-auto rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] p-1 shadow-[0_1px_2px_rgba(0,0,0,0.02)] cafm-scroll">
+    <div className="flex items-center gap-1 overflow-x-auto rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] p-1 shadow-[0_1px_2px_rgba(0,0,0,0.02)] cafm-scroll">
       {tabs.map((tab) => {
         const Icon = tab.icon;
         const isActive = activeTab === tab.id;
@@ -76,8 +76,8 @@ export function BuildingNavPalette({
             onClick={() => onChangeTab(tab.id)}
             className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-[7px] px-3 py-1.5 text-[12px] font-normal transition-all ${
               isActive
-                ? 'bg-[#FF6B24] text-white shadow-sm font-light'
-                : 'text-[#686866] hover:bg-[#F5F5F3] hover:text-[#101010]'
+                ? 'bg-[#FF9440] text-white shadow-sm font-light'
+                : 'text-[#686866] hover:bg-[#F7F7F6] hover:text-[#101010]'
             }`}
           >
             <Icon className="h-3.5 w-3.5" />
@@ -85,7 +85,7 @@ export function BuildingNavPalette({
             {tab.count !== undefined && (
               <span
                 className={`ml-1 rounded-[4px] px-1 py-0.2 font-normal text-[9.5px] ${
-                  isActive ? 'bg-white/25 text-white' : 'bg-[#F0F0EE] text-[#686866]'
+                  isActive ? 'bg-white/25 text-white' : 'bg-[#EFF0F3] text-[#686866]'
                 }`}
               >
                 {tab.count}

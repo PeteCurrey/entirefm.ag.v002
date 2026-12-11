@@ -10,8 +10,8 @@ export async function generateDraftFromTopic(topic: BlogTopicOpportunity): Promi
   const category = memoryStore.categories.find(c => c.id === topic.categoryId) || memoryStore.categories[0];
   const author = memoryStore.authors.find(a => a.isTechnicalTeam) || memoryStore.authors[0];
   const defaultImage = memoryStore.media[0] || {
-    url: '/images/editorial/entirefm-switchroom-survey-2000w.webp',
-    altText: `EntireFM building services engineering team on site for ${topic.title}`,
+    url: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
+    altText: `TAFM building services engineering team on site for ${topic.title}`,
   };
 
   const slug = topic.title
@@ -56,17 +56,17 @@ export async function generateDraftFromTopic(topic: BlogTopicOpportunity): Promi
     author,
     featuredImage: defaultImage.url,
     featuredImageAlt: defaultImage.altText,
-    featuredImageCaption: `EntireFM Technical Advisory · ${topic.topicTheme}`,
-    featuredImageSource: 'EntireFM Proprietary Photography',
+    featuredImageCaption: `TAFM Technical Advisory · ${topic.topicTheme}`,
+    featuredImageSource: 'TAFM Proprietary Photography',
     status: 'AI_DRAFT',
     generationMode: 'ai',
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString(),
     primaryKeyword: topic.searchIntent.split(/\s+/).slice(0, 3).join(' '),
     secondaryKeywords: [topic.topicTheme, 'facilities management compliance', 'commercial estate PPM'],
-    seoTitle: `${topic.title.slice(0, 55)} | EntireFM`,
+    seoTitle: `${topic.title.slice(0, 55)} | TAFM`,
     metaDescription: excerpt.slice(0, 155),
-    canonicalUrl: `https://www.entirefm.com/post/${slug}`,
+    canonicalUrl: `https://www.tafm.co.uk/post/${slug}`,
     robotsIndex: true,
     robotsFollow: true,
     sitemapInclude: true,

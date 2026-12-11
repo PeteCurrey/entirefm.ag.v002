@@ -1,5 +1,5 @@
 /**
- * ENTIREFM REGISTRATION SECURITY — HONEYPOT FIELD VALIDATOR
+ * TAFM REGISTRATION SECURITY — HONEYPOT FIELD VALIDATOR
  * ===========================================================
  * Server-side honeypot validation.
  *

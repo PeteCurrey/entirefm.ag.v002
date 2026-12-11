@@ -104,7 +104,7 @@ export function TemplateContact() {
 
   const breadcrumbs = [
     { name: 'Home', url: '/' },
-    { name: 'Contact EntireFM', url: '/contact-us' },
+    { name: 'Contact TAFM', url: '/contact-us' },
   ];
 
   const handlePathwayClick = (pathway: ContactPathway) => {
@@ -129,8 +129,8 @@ export function TemplateContact() {
           {/* Photographic Background */}
           <div className="absolute inset-0 -z-20">
             <Image
-              src="/images/editorial/entirefm-totem-headquarters-2000w.webp"
-              alt="EntireFM Commercial Operations Facility"
+              src="/images/tafm/tafm-facade-detail.jpg"
+              alt="TAFM Commercial Operations Facility"
               fill
               priority
               sizes="100vw"
@@ -144,13 +144,13 @@ export function TemplateContact() {
             className="absolute inset-0 -z-10"
             style={{
               background:
-                'linear-gradient(96deg, rgba(11,18,32,0.85) 0%, rgba(11,18,32,0.70) 45%, rgba(11,18,32,0.45) 78%, rgba(11,18,32,0.25) 100%)',
+                'linear-gradient(96deg, rgba(11,19,43,0.85) 0%, rgba(11,19,43,0.70) 45%, rgba(11,19,43,0.45) 78%, rgba(11,19,43,0.25) 100%)',
             }}
           />
           <div
             aria-hidden="true"
             className="absolute inset-x-0 bottom-0 -z-10 h-28"
-            style={{ background: 'linear-gradient(to top, rgba(11,18,32,0.85), transparent)' }}
+            style={{ background: 'linear-gradient(to top, rgba(11,19,43,0.85), transparent)' }}
           />
           <div
             aria-hidden="true"
@@ -169,7 +169,7 @@ export function TemplateContact() {
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm bg-white/[0.07] border border-white/15 backdrop-blur-sm mb-6">
                 <span className="h-2 w-2 rounded-full bg-brand-pink animate-pulse" />
                 <span className="text-xs font-normal uppercase tracking-wider text-brand-pink-light">
-                  CONTACT ENTIREFM
+                  CONTACT TAFM
                 </span>
               </div>
 
@@ -181,7 +181,7 @@ export function TemplateContact() {
 
               {/* Supporting Copy */}
               <p className="mt-6 max-w-2xl text-[1.0625rem] leading-relaxed text-brand-mist/80">
-                Whether you need a single-source FM partner, specialist maintenance support, a comprehensive site survey, or assistance with an existing contract, speak directly with the EntireFM team.
+                Whether you need a single-source FM partner, specialist maintenance support, a comprehensive site survey, or assistance with an existing contract, speak directly with the TAFM team.
               </p>
 
               {/* CTAs */}
@@ -329,7 +329,7 @@ export function TemplateContact() {
                     Nationwide Facilities Management & Specialist Engineering
                   </h2>
                   <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-light">
-                    EntireFM delivers single-source facilities management, planned maintenance, and technical engineering across commercial real estate, logistics hubs, industrial manufacturing sites, and multi-location retail estates nationwide.
+                    TAFM delivers single-source facilities management, planned maintenance, and technical engineering across commercial real estate, logistics hubs, industrial manufacturing sites, and multi-location retail estates nationwide.
                   </p>
                 </div>
 
@@ -515,7 +515,7 @@ export function TemplateContact() {
               <EnquiryForm
                 variant="light"
                 headline="Tell Us What You Need"
-                subheadline="Give us a little information about your estate or requirement and the right member of the EntireFM team will review it."
+                subheadline="Give us a little information about your estate or requirement and the right member of the TAFM team will review it."
                 ctaText="Submit Enquiry"
                 badgeText="COMMERCIAL ENQUIRY"
                 selectedService={selectedService}
@@ -545,7 +545,7 @@ export function TemplateContact() {
                     CLIENT SERVICES
                   </span>
                   <h3 className="text-2xl font-light text-white tracking-tight mb-3">
-                    Existing EntireFM Client?
+                    Existing TAFM Client?
                   </h3>
                   <p className="text-sm text-slate-300 leading-relaxed mb-6 font-light">
                     Need help with an existing site or contract? Log a reactive maintenance request, track active work orders, or speak directly with your dedicated account manager.

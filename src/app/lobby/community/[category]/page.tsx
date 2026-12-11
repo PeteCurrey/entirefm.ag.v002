@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   const { category } = await params;
   const found = COMMUNITY_CATEGORIES.find((c) => c.slug === category);
   return {
-    title: `${found ? found.name : 'Category'} | The Lobby Community — EntireFM`,
+    title: `${found ? found.name : 'Category'} | The Lobby Community — TAFM`,
     description: found?.shortDescription || 'FM practitioner technical discussion.',
   };
 }

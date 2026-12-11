@@ -70,7 +70,7 @@ export function AdminIntelligenceClient({
         <div>
           <div className="flex items-center gap-2 mb-1">
             <span className="text-xs font-semibold uppercase tracking-wider text-blue-600 bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200">
-              EntireFM Admin Intelligence
+              TAFM Admin Intelligence
             </span>
           </div>
           <h1 className="text-2xl font-bold text-gray-900">Intelligence Governance & Tender Radar</h1>
@@ -82,7 +82,7 @@ export function AdminIntelligenceClient({
         <div className="flex items-center gap-3">
           <Link
             href="/admin/intelligence/tenders"
-            className="px-4 py-2.5 text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg transition-colors flex items-center gap-1.5 shadow-sm"
+            className="px-4 py-2.5 text-xs font-bold bg-brand-electric hover:bg-brand-indigo text-white rounded-lg transition-colors flex items-center gap-1.5 shadow-sm"
           >
             Open Tender Radar ↗
           </Link>
@@ -105,8 +105,8 @@ export function AdminIntelligenceClient({
 
         <div className="bg-white p-5 rounded-xl border border-gray-200 shadow-sm">
           <span className="text-xs font-semibold text-gray-500 uppercase block">New Tender Matches</span>
-          <p className="text-3xl font-bold text-indigo-600 mt-1">{summary.newTenderMatches}</p>
-          <span className="text-xs text-gray-400 mt-1 block">Internal EntireFM BD opportunities</span>
+          <p className="text-3xl font-bold text-brand-electric-ink mt-1">{summary.newTenderMatches}</p>
+          <span className="text-xs text-gray-400 mt-1 block">Internal TAFM BD opportunities</span>
         </div>
 
         <div className="bg-white p-5 rounded-xl border border-gray-200 shadow-sm">
@@ -223,25 +223,25 @@ export function AdminIntelligenceClient({
         <div className="bg-white rounded-xl border border-gray-200 p-6 shadow-sm space-y-4">
           <div className="flex items-center justify-between border-b border-gray-100 pb-3">
             <div>
-              <h2 className="text-base font-bold text-gray-900">EntireFM Tender Radar Highlights</h2>
-              <span className="text-xs text-indigo-600 font-medium">Internal BD intelligence only</span>
+              <h2 className="text-base font-bold text-gray-900">TAFM Tender Radar Highlights</h2>
+              <span className="text-xs text-brand-electric-ink font-medium">Internal BD intelligence only</span>
             </div>
             <Link
               href="/admin/intelligence/tenders"
-              className="text-xs font-semibold text-indigo-600 hover:underline"
+              className="text-xs font-semibold text-brand-electric-ink hover:underline"
             >
               Full Radar →
             </Link>
           </div>
 
           {initialTenderHighlights.length === 0 ? (
-            <p className="text-sm text-gray-500 py-6 text-center">No active tender opportunities matching EntireFM criteria.</p>
+            <p className="text-sm text-gray-500 py-6 text-center">No active tender opportunities matching TAFM criteria.</p>
           ) : (
             <div className="space-y-3">
               {initialTenderHighlights.slice(0, 4).map((record) => (
-                <div key={record.id} className="p-4 rounded-lg border border-gray-200 hover:border-indigo-300 transition-all">
+                <div key={record.id} className="p-4 rounded-lg border border-gray-200 hover:border-brand-purple transition-all">
                   <div className="flex items-center justify-between gap-2 mb-1">
-                    <span className="text-xs font-bold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded">
+                    <span className="text-xs font-bold text-brand-electric-ink bg-brand-tint-50 px-2 py-0.5 rounded">
                       Match: {record.matchScore}% ({record.matchStrength})
                     </span>
                     {record.opportunity.estimatedValueFormatted && (

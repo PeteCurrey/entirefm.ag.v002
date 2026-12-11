@@ -30,8 +30,8 @@ import {
 import { Card, Badge, Button, StatTile } from '@/components/ui';
 
 export const metadata = {
-  title: 'Supplier Portal | EntireFM Partner Network',
-  description: 'Manage your EntireFM supplier application, compliance documentation, and partner relationship.',
+  title: { absolute: 'Supplier Portal | TAFM Partner Network' },
+  description: 'Manage your TAFM supplier application, compliance documentation, and partner relationship.',
 };
 
 export default async function SupplierPortalDashboardPage({
@@ -64,7 +64,7 @@ export default async function SupplierPortalDashboardPage({
           <div className="space-y-1">
             <span className="font-medium text-cafm-warning-darkText block">Application Under Technical Review</span>
             <p className="text-cafm-warning-text leading-relaxed font-normal text-[11.5px]">
-              Your supplier application is currently under review by the EntireFM Technical Assurance desk. The full <strong>EntireFM Contractor Platform</strong> becomes available once your organisation has been verified and approved.
+              Your supplier application is currently under review by the TAFM Technical Assurance desk. The full <strong>TAFM Contractor Platform</strong> becomes available once your organisation has been verified and approved.
             </p>
           </div>
         </div>
@@ -86,7 +86,7 @@ export default async function SupplierPortalDashboardPage({
               {companyName}
             </h1>
             <p className="text-xs text-cafm-text-secondary">
-              Application Reference: <strong className="text-cafm-text-primary font-medium">{appRef}</strong> &middot; EntireFM Partner Network
+              Application Reference: <strong className="text-cafm-text-primary font-medium">{appRef}</strong> &middot; TAFM Partner Network
             </p>
           </div>
 
@@ -179,7 +179,7 @@ export default async function SupplierPortalDashboardPage({
         <div className="lg:col-span-8 space-y-6 min-w-0">
           {/* Trade Capabilities / Scope Card */}
           <Card
-            title={isApproved ? 'Authorized EntireFM Scope' : 'Application Trade Declarations'}
+            title={isApproved ? 'Authorized TAFM Scope' : 'Application Trade Declarations'}
             subtitle="Registered trades and capability classifications"
             icon={<Wrench className="h-3.5 w-3.5" />}
             actions={
@@ -272,7 +272,7 @@ export default async function SupplierPortalDashboardPage({
                   <ArrowRight className="h-4 w-4 text-cafm-text-muted group-hover:text-cafm-orange group-hover:translate-x-0.5 transition-all" />
                 </div>
                 <p className="text-cafm-text-secondary text-[11.5px] leading-relaxed">
-                  Respond to Requests for Information (RFI) from the EntireFM Assurance review team.
+                  Respond to Requests for Information (RFI) from the TAFM Assurance review team.
                 </p>
               </Link>
             </Card>
@@ -314,7 +314,7 @@ export default async function SupplierPortalDashboardPage({
                   <ArrowRight className="h-4 w-4 text-cafm-text-muted group-hover:text-cafm-orange group-hover:translate-x-0.5 transition-all" />
                 </div>
                 <p className="text-cafm-text-secondary text-[11.5px] leading-relaxed">
-                  Download official EntireFM Service Report standards, codes of practice, and RAMS guidelines.
+                  Download official TAFM Service Report standards, codes of practice, and RAMS guidelines.
                 </p>
               </Link>
             </Card>
@@ -325,7 +325,7 @@ export default async function SupplierPortalDashboardPage({
         <div className="lg:col-span-4 space-y-6 min-w-0">
           <Card
             title={relationship.assigned_entirefm_team.length > 0 ? 'Relationship Manager' : 'Supplier Support Desk'}
-            subtitle="Dedicated EntireFM account liaison"
+            subtitle="Dedicated TAFM account liaison"
             icon={<Users className="h-3.5 w-3.5" />}
           >
             {relationship.assigned_entirefm_team.length > 0 ? (
@@ -367,10 +367,10 @@ export default async function SupplierPortalDashboardPage({
                     General Assurance Enquiries
                   </span>
                   <a
-                    href="mailto:supplier-support@entirefm.com"
+                    href="mailto:supplier-support@tafm.co.uk"
                     className="text-xs text-cafm-orange font-medium hover:underline block"
                   >
-                    supplier-support@entirefm.com
+                    supplier-support@tafm.co.uk
                   </a>
                 </div>
               </div>
@@ -380,7 +380,7 @@ export default async function SupplierPortalDashboardPage({
           <Card compact className="bg-cafm-surface-muted border-cafm-border">
             <span className="font-medium text-cafm-text-primary block text-[13px] mb-1">Need Assistance?</span>
             <p className="text-cafm-text-secondary text-[11.5px] leading-relaxed">
-              Contact the EntireFM Supply Chain Support Desk for technical assistance with onboarding, document verification, or assurance review.
+              Contact the TAFM Supply Chain Support Desk for technical assistance with onboarding, document verification, or assurance review.
             </p>
             <Link
               href="/supplier-portal/support"

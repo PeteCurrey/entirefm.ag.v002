@@ -7,13 +7,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/hvac-london",
-  "title": "Commercial HVAC Maintenance London | Chillers & Air Conditioning | EntireFM",
+  "title": "Commercial HVAC Maintenance London | Chillers & Air Conditioning | TAFM",
   "metaDescription": "Commercial HVAC servicing across London: chillers, VRF/VRV air conditioning, AHUs, heat pumps, F-Gas inspections, TM44 compliance, and emergency breakdown attendance.",
   "h1": "Commercial HVAC & Air Conditioning in London",
   "eyebrow": "Commercial Climate Engineering",
-  "heroIntro": "EntireFM provides comprehensive commercial HVAC, air conditioning, and ventilation maintenance for corporate offices, retail spaces, and commercial buildings across London.",
+  "heroIntro": "TAFM provides comprehensive commercial HVAC, air conditioning, and ventilation maintenance for corporate offices, retail spaces, and commercial buildings across London.",
   "heroDescription": "From rooftop chillers and VRF systems in Central London towers to air handling units (AHUs), commercial heat pumps, and F-Gas compliance logging, our certified HVAC engineers ensure optimal indoor air quality, thermal comfort, and energy efficiency.",
-  "heroImage": "/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp",
+  "heroImage": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
   "historicIntent": "Commercial search intent for HVAC in London",
   "primaryIntent": "commercial hvac maintenance london",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Commercial HVAC & Chiller Maintenance for London Commercial Estates",
-      "body": "London summer heat islands and high-density office occupancy place intense demands on cooling plant. EntireFM conducts seasonal servicing, coil cleaning, refrigerant leak checks, and airflow balancing to maintain peak performance."
+      "body": "London summer heat islands and high-density office occupancy place intense demands on cooling plant. TAFM conducts seasonal servicing, coil cleaning, refrigerant leak checks, and airflow balancing to maintain peak performance."
     },
     {
       "heading": "F-Gas Regulations & TM44 Energy Inspections",
@@ -80,7 +80,7 @@ const record: ContentRecord = {
     },
     {
       "question": "How do you handle F-Gas compliance for London commercial buildings?",
-      "answer": "Our REFCOM-certified engineers conduct mandatory periodic leak testing, maintain digital F-Gas registers in EntireCAFM, and log all refrigerant additions and recoveries."
+      "answer": "Our REFCOM-certified engineers conduct mandatory periodic leak testing, maintain digital F-Gas registers in TAFM CAFM, and log all refrigerant additions and recoveries."
     },
     {
       "question": "Do you offer emergency callouts for critical cooling failures?",

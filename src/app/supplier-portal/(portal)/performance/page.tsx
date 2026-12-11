@@ -16,7 +16,7 @@ export default async function SupplierPortalPerformancePage() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-200">
         <div>
           <span className="text-[10.5px] font-light uppercase tracking-wider text-slate-400">
-            ENTIRECAFM // PERFORMANCE SCORECARD
+            TAFM CAFM // PERFORMANCE SCORECARD
           </span>
           <h1 className="text-2xl font-extralight tracking-tight text-slate-900 mt-1">
             Operational Performance Transparency
@@ -62,7 +62,7 @@ export default async function SupplierPortalPerformancePage() {
         <div className="flex items-center gap-2">
           <HelpCircle className="h-4 w-4 text-brand-pink" />
           <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">
-            How EntireFM Measures Supplier Performance
+            How TAFM Measures Supplier Performance
           </h3>
         </div>
         <p className="text-xs text-slate-600 font-light leading-relaxed">

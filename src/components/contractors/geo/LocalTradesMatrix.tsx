@@ -40,7 +40,7 @@ export function LocalTradesMatrix({
             Trades We Are Onboarding in {locationName}
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 font-light leading-relaxed">
-            EntireFM is actively seeking professional contractors across key maintenance disciplines in {locationName} to support commercial facilities management contracts.
+            TAFM is actively seeking professional contractors across key maintenance disciplines in {locationName} to support commercial facilities management contracts.
           </p>
         </div>
 
@@ -48,7 +48,7 @@ export function LocalTradesMatrix({
           {disciplines.map((d, idx) => (
             <div
               key={idx}
-              className="bg-[#FAFAF8] border border-slate-200 rounded-sm p-6 space-y-4 shadow-xs hover:-translate-y-0.5 hover:border-[#EA580C]/40 transition-all flex flex-col justify-between"
+              className="bg-[#FBFBFA] border border-slate-200 rounded-sm p-6 space-y-4 shadow-xs hover:-translate-y-0.5 hover:border-[#FF7A00]/40 transition-all flex flex-col justify-between"
             >
               <div className="space-y-2.5">
                 <div className="flex items-center justify-between">
@@ -68,7 +68,7 @@ export function LocalTradesMatrix({
               <div className="pt-3 border-t border-slate-200/60 flex items-center justify-between text-xs">
                 <Link
                   href={`/contractors/${d.tradeSlug}`}
-                  className="font-medium text-[#EA580C] hover:underline inline-flex items-center gap-1"
+                  className="font-medium text-[#FF7A00] hover:underline inline-flex items-center gap-1"
                 >
                   <span>Trade Standards</span>
                   <ArrowRight className="w-3 h-3" />
@@ -76,7 +76,7 @@ export function LocalTradesMatrix({
 
                 <Link
                   href="/suppliers/apply"
-                  className="font-medium text-slate-900 hover:text-[#EA580C]"
+                  className="font-medium text-slate-900 hover:text-[#FF7A00]"
                 >
                   Apply &rarr;
                 </Link>

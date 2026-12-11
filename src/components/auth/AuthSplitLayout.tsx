@@ -16,8 +16,8 @@ interface AuthSplitLayoutProps {
 export function AuthSplitLayout({
   children,
   activeRoute = 'sign-in',
-  imageSrc = '/images/auth/entirefm-signin-bg.webp',
-  imageAlt = 'EntireFM corporate headquarters reception and architectural entrance lobby',
+  imageSrc = '/images/tafm/tafm-commercial-reception-cleaning.jpg',
+  imageAlt = 'TAFM corporate headquarters reception and architectural entrance lobby',
   badgeText = 'THE LOBBY · MEMBER ACCESS',
   headline = "A professional intelligence network for the people running Britain's buildings.",
   subheadline = 'Stay ahead of statutory changes, research with verified citations, and connect with commercial facilities leaders.',
@@ -27,15 +27,15 @@ export function AuthSplitLayout({
       {/* ── Top Header Bar ────────────────────────────────────────────── */}
       <header className="sticky top-0 z-40 w-full bg-white/90 backdrop-blur-md border-b border-neutral-200/80 px-4 sm:px-8 py-3.5">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
-          {/* Left: EntireFM & The Lobby Marks */}
+          {/* Left: TAFM & The Lobby Marks */}
           <div className="flex items-center gap-3 text-xs font-extralight text-neutral-600">
             <Link
               href="/"
               className="inline-flex items-center gap-1.5 text-xs font-light text-neutral-600 hover:text-neutral-900 transition-colors group"
-              aria-label="Return to EntireFM homepage"
+              aria-label="Return to TAFM homepage"
             >
               <ArrowLeft className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" />
-              <span>EntireFM.com</span>
+              <span>tafm.co.uk</span>
             </Link>
 
             <span className="text-neutral-300">|</span>
@@ -102,7 +102,7 @@ export function AuthSplitLayout({
             <div
               aria-hidden="true"
               className="pointer-events-none absolute left-0 bottom-0 h-96 w-96 rounded-full opacity-20 blur-[100px]"
-              style={{ background: 'radial-gradient(circle, #2563eb 0%, #7c3aed 70%, transparent 100%)' }}
+              style={{ background: 'radial-gradient(circle, #ff7a00 0%, #ff8f1f 70%, transparent 100%)' }}
             />
           </div>
 
@@ -140,7 +140,7 @@ export function AuthSplitLayout({
             </div>
 
             <div className="flex items-start gap-3">
-              <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-purple-500/20 text-purple-300 text-xs mt-0.5 border border-purple-500/30">
+              <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-electric/20 text-brand-electric-bright text-xs mt-0.5 border border-brand-electric/30">
                 <Sparkles className="w-3 h-3" />
               </span>
               <div>
@@ -166,7 +166,7 @@ export function AuthSplitLayout({
 
           {/* Bottom of Left Panel */}
           <div className="relative z-10 pt-4 border-t border-white/10 text-[11px] font-extralight text-brand-mist/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
-            <span>The Lobby by EntireFM</span>
+            <span>The Lobby by TAFM</span>
             <span className="text-brand-mist/40 hidden sm:inline">·</span>
             <span>Know what&apos;s changed. Understand what matters.</span>
           </div>

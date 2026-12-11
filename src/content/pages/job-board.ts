@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/job-board",
-  "title": "Job Board | Facilities Management & Engineering | Entire FM",
+  "title": "Job Board | Facilities Management & Engineering | TAFM",
   "metaDescription": "Specialist commercial job board across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
   "h1": "Job Board — Facilities Management & Engineering",
   "eyebrow": "Commercial Estate Operations",
-  "heroIntro": "Entire Facilities Management provides single-source job board for commercial property owners, managing agents, and industrial estates nationwide.",
+  "heroIntro": "Total Assured Facilities Management provides single-source job board for commercial property owners, managing agents, and industrial estates nationwide.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
   "historicIntent": "Historic commercial search intent for job board",
   "primaryIntent": "job board services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Delivering Excellence in Job Board",
-      "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+      "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
     }
   ],
   "capabilities": [
@@ -71,7 +71,7 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "How does EntireFM deliver job board contracts?",
+      "question": "How does TAFM deliver job board contracts?",
       "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
     }
   ],

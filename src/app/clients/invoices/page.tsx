@@ -31,15 +31,15 @@ export default async function ClientInvoicesPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-light text-[#111111] tracking-tight">Billing & Invoices</h1>
-        <p className="mt-1 text-[13px] text-[#6D6D68]">
+        <h1 className="text-2xl font-light text-[#0b132b] tracking-tight">Billing & Invoices</h1>
+        <p className="mt-1 text-[13px] text-[#566378]">
           Client invoices, payment schedules, and statement history for {session.orgName}.
         </p>
       </div>
 
-      <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm overflow-hidden">
+      <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm overflow-hidden">
         <table className="w-full text-left text-[13px]">
-          <thead className="border-b border-[#E8E8E5] bg-[#FAFAF8] text-[#6D6D68] font-medium text-[11px] uppercase">
+          <thead className="border-b border-[#E4E7ED] bg-[#FBFBFA] text-[#566378] font-medium text-[11px] uppercase">
             <tr>
               <th className="px-6 py-3">Invoice Number</th>
               <th className="px-6 py-3">Net Subtotal</th>
@@ -48,7 +48,7 @@ export default async function ClientInvoicesPage() {
               <th className="px-6 py-3">Payment Status</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-[#E8E8E5] text-[#111111]">
+          <tbody className="divide-y divide-[#E4E7ED] text-[#0b132b]">
             {list.length === 0 ? (
               <tr>
                 <td colSpan={5} className="px-6 py-8 text-center text-[#9A9A95]">
@@ -57,7 +57,7 @@ export default async function ClientInvoicesPage() {
               </tr>
             ) : (
               list.map((inv) => (
-                <tr key={inv.id} className="hover:bg-[#FAFAF8] transition-colors">
+                <tr key={inv.id} className="hover:bg-[#FBFBFA] transition-colors">
                   <td className="px-6 py-3.5 font-normal text-brand-electric-bright">{inv.invoice_number}</td>
                   <td className="px-6 py-3.5 font-normal">
                     £{Number(inv.subtotal_gbp || 0).toLocaleString('en-GB', { minimumFractionDigits: 2 })}

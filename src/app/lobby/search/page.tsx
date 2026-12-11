@@ -2,7 +2,7 @@ import { Suspense } from 'react';
 import { TemplateLobbySearch } from '@/templates/discovery/TemplateLobbySearch';
 
 export const metadata = {
-  title: 'Search The Lobby | EntireFM',
+  title: { absolute: 'Search The Lobby | TAFM' },
   description: 'Search statutory compliance, field engineering guides, active discussions, FM calculators, and expert practitioners.',
 };
 

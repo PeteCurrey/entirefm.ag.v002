@@ -1,5 +1,5 @@
 # LAUNCH BLOCKERS & READINESS REGISTER
-## EntireFM SEO Rebuild — Phase 08
+## TAFM SEO Rebuild — Phase 08
 **Status:** AUDITED PRE-LAUNCH
 
 ---

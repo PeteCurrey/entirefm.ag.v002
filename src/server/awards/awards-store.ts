@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LOBBY INDUSTRY AWARDS STORE — DATABASE-BACKED
+ * TAFM LOBBY INDUSTRY AWARDS STORE — DATABASE-BACKED
  * ========================================================
  * Persists verified UK FM industry award listings via PostgREST dbQuery.
  * Seed data (3 verified real awards) is managed in migration 0047.

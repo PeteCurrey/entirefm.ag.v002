@@ -1,5 +1,5 @@
 /**
- * ENTIRECAFM FIELD INTELLIGENCE & TALK-TO-QUOTE DOMAIN TYPES
+ * TAFM CAFM FIELD INTELLIGENCE & TALK-TO-QUOTE DOMAIN TYPES
  * ==========================================================
  * Strict schemas for contextual extraction, asset intelligence,
  * work scope differentiation, parts & labour resolution, and quote draft generation.

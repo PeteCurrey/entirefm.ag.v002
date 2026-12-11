@@ -1,8 +1,8 @@
 /**
- * ENTIREFM CONTRACTOR WORKFORCE & COMPETENCY SERVICE (CP-04)
+ * TAFM CONTRACTOR WORKFORCE & COMPETENCY SERVICE (CP-04)
  * ==========================================================
  * Canonical service for operative profiles, qualifications, training matrix,
- * EntireFM approvals, bulk workforce import, offboarding, and digital ID tokens.
+ * TAFM approvals, bulk workforce import, offboarding, and digital ID tokens.
  */
 
 import { dbQuery } from '@/server/db/client';
@@ -104,7 +104,7 @@ export interface OperativeProfile {
   qualifications: OperativeQualification[];
   trainingRecords: OperativeTrainingRecord[];
   
-  // EntireFM Vetting & Approval
+  // TAFM Vetting & Approval
   entirefmApprovalStatus: EntireFMOperativeApprovalStatus;
   entirefmApprovalNotes?: string; // quarantined from contractor in client responses
   entirefmRejectionReason?: string; // contractor visible
@@ -366,7 +366,7 @@ export async function saveContractorOperative(
       }),
     });
   } else {
-    await dbQuery(`persons?id=eq.${personId}`, {
+    await dbQuery(`persons?id=eq.${encodeURIComponent(personId)}`, {
       method: 'PATCH',
       body: JSON.stringify({
         first_name: params.firstName,
@@ -399,7 +399,7 @@ export async function saveContractorOperative(
   };
 
   if (params.operativeId) {
-    await dbQuery(`provider_resources?id=eq.${params.operativeId}`, {
+    await dbQuery(`provider_resources?id=eq.${encodeURIComponent(params.operativeId)}`, {
       method: 'PATCH',
       body: JSON.stringify(resourcePayload),
     });
@@ -532,7 +532,7 @@ export async function offboardContractorOperative(
 
   const now = new Date().toISOString();
 
-  await dbQuery(`provider_resources?id=eq.${operativeId}`, {
+  await dbQuery(`provider_resources?id=eq.${encodeURIComponent(operativeId)}`, {
     method: 'PATCH',
     body: JSON.stringify({
       is_active: false,
@@ -560,7 +560,7 @@ export async function offboardContractorOperative(
 }
 
 // ─────────────────────────────────────────────────────────────
-// 6. ENTIREFM OPERATIVE APPROVAL (ADMIN)
+// 6. TAFM OPERATIVE APPROVAL (ADMIN)
 // ─────────────────────────────────────────────────────────────
 export async function updateOperativeEntirefmApproval(
   params: {
@@ -572,12 +572,12 @@ export async function updateOperativeEntirefmApproval(
   session: UserSession
 ): Promise<{ success: boolean; error?: string }> {
   if (session.orgType !== 'ENTIREFM') {
-    return { success: false, error: 'FORBIDDEN: EntireFM staff authorisation required' };
+    return { success: false, error: 'FORBIDDEN: TAFM staff authorisation required' };
   }
 
   const now = new Date().toISOString();
 
-  await dbQuery(`provider_resources?id=eq.${params.operativeId}`, {
+  await dbQuery(`provider_resources?id=eq.${encodeURIComponent(params.operativeId)}`, {
     method: 'PATCH',
     body: JSON.stringify({
       entirefm_approval_status: params.approvalStatus,

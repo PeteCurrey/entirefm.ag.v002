@@ -30,7 +30,7 @@ export async function GET(req: Request) {
         category: 'OPERATIONS',
         severity: 'WARNING',
         reason: `Monthly Estate Report generator encountered errors during scheduled cron: ${result.errors.map((e) => `${e.orgName}: ${e.error}`).join('; ')}`,
-        actionUrl: '/admin/platform/clients',
+        actionUrl: '/admin/estate/clients',
         details: {
           processed: result.processed,
           skippedDormant: result.skippedDormant,
@@ -65,7 +65,7 @@ export async function GET(req: Request) {
       category: 'OPERATIONS',
       severity: 'CRITICAL',
       reason: `Scheduled monthly estate report cron encountered an unhandled exception: ${message}`,
-      actionUrl: '/admin/platform/clients',
+      actionUrl: '/admin/estate/clients',
     }).catch((e) => console.error('[MonthlyEstateReport:cron:fatal_alert_error]', e));
 
     return NextResponse.json({ error: message }, { status: 500 });

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — SOURCE REGISTRY
+ * TAFM LIVE INTELLIGENCE PLATFORM — SOURCE REGISTRY
  * =======================================================
  * Canonical configuration of all primary statutory, technical, trade,
  * procurement, and aggregator intelligence sources.
@@ -310,7 +310,7 @@ export const INTELLIGENCE_SOURCES: IntelligenceSource[] = [
     authorityTier: 3,
     accessType: 'api_key',
     baseDomain: 'changedetection.io',
-    baseUrl: process.env.CHANGEDETECTION_BASE_URL || 'https://changedetection.entirefm.com',
+    baseUrl: process.env.CHANGEDETECTION_BASE_URL || 'https://changedetection.tafm.co.uk',
     enabled: true,
     pollIntervalMinutes: 60,
     jurisdictions: ['United Kingdom'],

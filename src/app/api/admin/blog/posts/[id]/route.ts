@@ -1,10 +1,14 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getBlogPost, saveBlogPost, updatePostStatus } from '@/server/blog/posts';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export async function GET(
   _: NextRequest,
   context: { params: Promise<{ id: string }> }
 ) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   const { id } = await context.params;
   const post = await getBlogPost(id);
   if (!post) return NextResponse.json({ error: 'Not found' }, { status: 404 });
@@ -15,6 +19,9 @@ export async function PATCH(
   req: NextRequest,
   context: { params: Promise<{ id: string }> }
 ) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   const { id } = await context.params;
   try {
     const body = await req.json();

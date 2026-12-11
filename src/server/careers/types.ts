@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CAREERS & RECRUITMENT DOMAIN TYPES
+ * TAFM CAREERS & RECRUITMENT DOMAIN TYPES
  * ============================================
  * Strongly typed data structures for Vacancies, Job Applications,
  * Candidate Profiles, ATS Workflow Stages, and Talent Pool Registrations.

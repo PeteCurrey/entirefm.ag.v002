@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LEGAL & GOVERNANCE — PRODUCTION GATE ADVERSARIAL TEST SUITE
+ * TAFM LEGAL & GOVERNANCE — PRODUCTION GATE ADVERSARIAL TEST SUITE
  * ====================================================================
  * Executes rigorous programmatic verification of:
  * 1. Claim Verification State Machine & Human Approval Gating
@@ -66,7 +66,7 @@ function assert(condition: boolean, testId: string, name: string, details: strin
 }
 
 console.log('═══════════════════════════════════════════════════════════════');
-console.log('  ENTIREFM LEGAL & GOVERNANCE — PRODUCTION GATE ADVERSARIAL SUITE');
+console.log('  TAFM LEGAL & GOVERNANCE — PRODUCTION GATE ADVERSARIAL SUITE');
 console.log('═══════════════════════════════════════════════════════════════\n');
 
 // ── TEST 1: Claim State Machine & Approval Gating ────────────────────────────

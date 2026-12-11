@@ -3,7 +3,7 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 export const WORKING_AT_HEIGHT_CONTENT: Record<string, ContentRecord> = {
   '/working-at-height-rope-access-bmu': {
     path: '/working-at-height-rope-access-bmu',
-    title: 'Working at Height, Rope Access & BMU Services | EntireFM',
+    title: 'Working at Height, Rope Access & BMU Services | TAFM',
     metaDescription:
       'Safe, certified high-level access, industrial rope access, BMU cradle operations and commercial façade maintenance across UK buildings and complex estates.',
     h1: 'Working at Height, Rope Access & BMU Services',
@@ -35,7 +35,7 @@ export const WORKING_AT_HEIGHT_CONTENT: Record<string, ContentRecord> = {
     sections: [
       {
         heading: 'Safe access for the work most contractors cannot easily reach',
-        body: 'EntireFM delivers planned and reactive high-level access services across commercial estates, deploying industrial rope access, BMU cradles, and engineered rigging to inspect, maintain, repair, and clean difficult-to-access building envelopes.',
+        body: 'TAFM delivers planned and reactive high-level access services across commercial estates, deploying industrial rope access, BMU cradles, and engineered rigging to inspect, maintain, repair, and clean difficult-to-access building envelopes.',
       },
     ],
     breadcrumbs: [

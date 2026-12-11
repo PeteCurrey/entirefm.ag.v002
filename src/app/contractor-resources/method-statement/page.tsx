@@ -20,7 +20,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = generateRouteMetadata("/contractor-resources/method-statement", {
-  title: "Method Statement Guide for Contractors UK | Safe System of Work | EntireFM",
+  title: "Method Statement Guide for Contractors UK | Safe System of Work | TAFM",
   description:
     "How to write a professional Method Statement (Safe System of Work) for UK facilities management. Step-by-step sequence, equipment, plant, PPE, and emergency protocols.",
 });
@@ -83,10 +83,10 @@ export default function MethodStatementGuidePage() {
               <h2 className="text-2xl sm:text-3xl font-extralight text-slate-900 tracking-tight">
                 How the Method Statement Connects to the Job
               </h2>
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-4 text-center">
                   <div className="p-4 bg-white border border-slate-200 rounded-sm space-y-1">
-                    <span className="text-xs font-bold text-[#EA580C] uppercase block">STEP 1</span>
+                    <span className="text-xs font-bold text-[#FF7A00] uppercase block">STEP 1</span>
                     <h4 className="text-xs font-semibold text-slate-900">Risk Assessment</h4>
                     <p className="text-[11px] text-slate-500 font-light">Identifies hazards and required controls.</p>
                   </div>
@@ -104,7 +104,7 @@ export default function MethodStatementGuidePage() {
                   </div>
 
                   <div className="p-4 bg-white border border-slate-200 rounded-sm space-y-1">
-                    <span className="text-xs font-bold text-purple-600 uppercase block">STEP 4</span>
+                    <span className="text-xs font-bold text-brand-electric-ink uppercase block">STEP 4</span>
                     <h4 className="text-xs font-semibold text-slate-900">Review &amp; Evidence</h4>
                     <p className="text-[11px] text-slate-500 font-light">Photos, test sheets, and sign-offs captured.</p>
                   </div>
@@ -113,7 +113,7 @@ export default function MethodStatementGuidePage() {
                 {/* Deep Guide Quick Link */}
                 <div className="p-4 bg-[#FAF9FB] border border-slate-200 rounded-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                   <div className="space-y-0.5">
-                    <span className="text-[10px] font-mono font-bold text-[#EA580C] uppercase block">IN-DEPTH GUIDE</span>
+                    <span className="text-[10px] font-mono font-bold text-[#FF7A00] uppercase block">IN-DEPTH GUIDE</span>
                     <h4 className="text-sm font-semibold text-slate-900">What Is a Method Statement? Comprehensive Contractor Guide</h4>
                     <p className="text-xs text-slate-500 font-light">Explore safe systems of work, mandatory sections, and common drafting errors.</p>
                   </div>
@@ -144,8 +144,8 @@ export default function MethodStatementGuidePage() {
                   { n: "07", t: "Emergency, Fire & Spill Arrangements", d: "Nearest fire exit, assembly point, spill kit location, emergency rescue procedures." },
                   { n: "08", t: "Waste Management & Environmental Controls", d: "Licensed waste disposal, hazardous chemical containment, scrap metal recycling." },
                 ].map((item) => (
-                  <div key={item.n} className="flex items-start gap-3 p-3.5 bg-[#FAFAF8] border border-slate-200 rounded-sm">
-                    <span className="font-mono text-xs font-bold text-[#EA580C] shrink-0 mt-0.5">{item.n}</span>
+                  <div key={item.n} className="flex items-start gap-3 p-3.5 bg-[#FBFBFA] border border-slate-200 rounded-sm">
+                    <span className="font-mono text-xs font-bold text-[#FF7A00] shrink-0 mt-0.5">{item.n}</span>
                     <div>
                       <h4 className="text-xs sm:text-sm font-semibold text-slate-900">{item.t}</h4>
                       <p className="text-xs text-slate-600 font-light mt-0.5 leading-relaxed">{item.d}</p>
@@ -161,7 +161,7 @@ export default function MethodStatementGuidePage() {
         <div className="container-wide">
           <ContractorPortalCtaCard
             headline="Stop rewriting method statements from scratch."
-            description="The EntireFM Contractor Platform includes customisable method statement templates for commercial FM trades. Attach engineer qualifications, link valid insurance, and record digital sign-offs in one audited hub."
+            description="The TAFM Contractor Platform includes customisable method statement templates for commercial FM trades. Attach engineer qualifications, link valid insurance, and record digital sign-offs in one audited hub."
             bulletPoints={[
               "Pre-built step-by-step methods for HVAC, Electrical, Plumbing, Roofing and Cleaning",
               "Integrated document vault ensuring proof of insurance and operative qualifications",
@@ -170,7 +170,7 @@ export default function MethodStatementGuidePage() {
             ]}
             primaryBtnText="Explore Method Builder in Portal"
             primaryBtnHref="/suppliers/membership#platform-overview"
-            secondaryBtnText="Join EntireFM Network"
+            secondaryBtnText="Join TAFM Network"
             secondaryBtnHref="/suppliers/membership"
           />
         </div>
@@ -185,7 +185,7 @@ export default function MethodStatementGuidePage() {
         {/* RELATED RESOURCES */}
         <ContractorRelatedGrid
           heading="Related Method &amp; Safety Resources"
-          subheading="Deepen your operational documentation across the EntireFM contractor ecosystem."
+          subheading="Deepen your operational documentation across the TAFM contractor ecosystem."
           currentPath="/contractor-resources/method-statement"
         />
       </main>

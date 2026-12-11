@@ -1,5 +1,5 @@
 /**
- * ENTIREFM XERO CHART OF ACCOUNTS RESOLUTION SERVICE
+ * TAFM XERO CHART OF ACCOUNTS RESOLUTION SERVICE
  * ====================================================
  * Discovers and validates revenue account codes for sales invoice line items.
  *

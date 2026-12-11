@@ -6,12 +6,13 @@
  * GET   — Retrieve team member profile, organisation membership, and role
  * PATCH — Update team member profile (name, phone, job_title, status) and/or role
  *
- * Auth: ENTIREFM internal users only with 'users:manage' or 'users:view' permissions.
+ * Auth: TAFM internal users only with 'users:manage' or 'users:view' permissions.
  */
 
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession, hasPermission } from '@/server/identity';
 import { dbQuery } from '@/server/db/client';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -25,6 +26,10 @@ export async function GET(request: NextRequest, { params }: RouteParams) {
     if (!session || session.orgType !== 'ENTIREFM') {
       return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'users:view');
+    if (permissionDenied) return permissionDenied;
+
     if (!hasPermission(session, 'users:view') && !hasPermission(session, 'users:manage')) {
       return NextResponse.json({ error: 'Insufficient permissions' }, { status: 403 });
     }
@@ -80,6 +85,10 @@ export async function PATCH(request: NextRequest, { params }: RouteParams) {
     if (!session || session.orgType !== 'ENTIREFM') {
       return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'users:manage');
+    if (permissionDenied) return permissionDenied;
+
     if (!hasPermission(session, 'users:manage')) {
       return NextResponse.json({ error: 'Insufficient permissions — users:manage required' }, { status: 403 });
     }

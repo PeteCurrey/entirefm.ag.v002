@@ -9,12 +9,12 @@ import { getCurrentSession, getRolePermissions, INTERNAL_ROLES, CLIENT_ROLES, CO
 import { redirect } from 'next/navigation';
 import Link from 'next/link';
 
-export const metadata: Metadata = { title: 'Platform Access — EntireFM Admin' };
+export const metadata: Metadata = { title: 'Platform Access — TAFM Admin' };
 export const dynamic = 'force-dynamic';
 
 const ALL_ROLE_GROUPS = [
   {
-    label: 'Internal — EntireFM Operations',
+    label: 'Internal — TAFM Operations',
     colour: 'text-brand-electric-bright',
     badge: 'border-brand-electric/20 bg-brand-electric/5',
     portal: '/admin',
@@ -52,12 +52,12 @@ export default async function PlatformAccessPage() {
     <div className="space-y-8">
       <div className="flex items-start justify-between">
         <div>
-          <h1 className="text-2xl font-light text-[#111111] tracking-tight">Permission Bundles & Access Architecture</h1>
-          <p className="mt-1 text-[13px] text-[#6D6D68]">
+          <h1 className="text-2xl font-light text-[#0b132b] tracking-tight">Permission Bundles & Access Architecture</h1>
+          <p className="mt-1 text-[13px] text-[#566378]">
             All defined roles, their application portals, and the permission sets they carry.
           </p>
         </div>
-        <Link href="/admin/platform/users" className="rounded border border-[#E8E8E5] bg-white px-4 py-2 text-[12.5px] text-[#111111] hover:bg-[#FAFAF8] hover:text-white transition-colors">
+        <Link href="/admin/platform/users" className="rounded border border-[#E4E7ED] bg-white px-4 py-2 text-[12.5px] text-[#0b132b] hover:bg-[#FBFBFA] hover:text-[#0b132b] transition-colors">
           ← User Directory
         </Link>
       </div>
@@ -73,16 +73,16 @@ export default async function PlatformAccessPage() {
             {group.roles.map((role) => {
               const perms = getRolePermissions(role);
               return (
-                <div key={role} className="rounded border border-[#E8E8E5] bg-[#FAFAF8] p-4">
+                <div key={role} className="rounded border border-[#E4E7ED] bg-[#FBFBFA] p-4">
                   <div className="flex items-center gap-3 mb-3">
                     <span className={`text-[13px] font-normal${group.colour}`}>{role}</span>
-                    <span className="rounded border border-[#E8E8E5] bg-white px-2 py-0.5 font-normal text-[10px] text-[#9A9A95]">
+                    <span className="rounded border border-[#E4E7ED] bg-white px-2 py-0.5 font-normal text-[10px] text-[#9A9A95]">
                       {perms.length} permissions
                     </span>
                   </div>
                   <div className="flex flex-wrap gap-1.5">
                     {perms.map((p) => (
-                      <span key={p} className="rounded bg-white border border-[#E8E8E5] px-1.5 py-0.5 font-normal text-[10px] text-[#9A9A95]">
+                      <span key={p} className="rounded bg-white border border-[#E4E7ED] px-1.5 py-0.5 font-normal text-[10px] text-[#9A9A95]">
                         {p}
                       </span>
                     ))}

@@ -1,8 +1,8 @@
-# EntireFM Competitor & Search Market SEO Intelligence
+# TAFM Competitor & Search Market SEO Intelligence
 
 > **Document:** `/docs/seo-rebuild/COMPETITOR-SEO-INTELLIGENCE.md`  
 > **Phase:** 02A — Market Intelligence & Strategic Positioning  
-> **Target Entity:** EntireFM
+> **Target Entity:** TAFM
 
 ---
 
@@ -17,10 +17,10 @@ The UK Facilities Management organic search landscape is bifurcated into two dis
    * **Strengths:** Agility, explicit keyword-targeted landing pages (e.g., dedicated M&E contractor, commercial HVAC maintenance, industrial cleaning London), transparent self-delivery proof, accreditation callouts.
    * **Weaknesses:** Inconsistent technical SEO, weaker modern CAFM integration storytelling, sporadic regional depth outside their home base, missing programmatic service-location matrix pages.
 
-### The Strategic White Space for EntireFM:
-EntireFM occupies a prime position to outrank both:
-* **Vs. National Giants:** EntireFM offers localized, granular geographic and service landing pages (`/facilities-management-london`, `/mechanical-electrical`, `/industrial-cleaning`), visible 24/7 helpdesk response times, direct self-delivery transparency, and proprietary technology (`EntireCAFM`).
-* **Vs. Regional Challengers:** EntireFM boasts genuine nationwide delivery capability, 15+ years of operational history (est. 2009), verified accreditations, multi-sector breadth, and integrated Hard + Soft FM solutions.
+### The Strategic White Space for TAFM:
+TAFM occupies a prime position to outrank both:
+* **Vs. National Giants:** TAFM offers localized, granular geographic and service landing pages (`/facilities-management-london`, `/mechanical-electrical`, `/industrial-cleaning`), visible 24/7 helpdesk response times, direct self-delivery transparency, and proprietary technology (`TAFM CAFM`).
+* **Vs. Regional Challengers:** TAFM boasts genuine nationwide delivery capability, 15+ years of operational history (est. 2009), verified accreditations, multi-sector breadth, and integrated Hard + Soft FM solutions.
 
 ---
 
@@ -53,19 +53,19 @@ EntireFM occupies a prime position to outrank both:
 * **Core Focus:** Hard FM, M&E maintenance, HVAC, healthcare/education sectors in London & South East.
 * **SERP Strength:** Ranks on page 1 for "M&E contractor London", "hard FM maintenance London".
 * **Key Tactics:** Rich technical copy referencing SFG20, Gas Safe, REFCOM, NICEIC; detailed plant room maintenance scopes; London case studies.
-* **EntireFM Counter-Action:** Match and exceed technical compliance terminology (SFG20, CIBSE guides, FGAS, L8 Legionella) on `/mechanical-electrical`, `/hvac-contractor`, and `/fm-london`.
+* **TAFM Counter-Action:** Match and exceed technical compliance terminology (SFG20, CIBSE guides, FGAS, L8 Legionella) on `/mechanical-electrical`, `/hvac-contractor`, and `/fm-london`.
 
 #### 2. PPVS (`ppvs-fm.com`)
 * **Core Focus:** National commercial facilities management, reactive maintenance, waste management, commercial cleaning.
 * **SERP Strength:** High volume of location + service combinations; aggressive local targeting.
 * **Weaknesses:** Thin boilerplate copy on secondary city pages; aesthetic lacks corporate authority.
-* **EntireFM Counter-Action:** Implement high-information-gain location and service pages that incorporate real case studies, verified accreditations, and distinct regional response capabilities.
+* **TAFM Counter-Action:** Implement high-information-gain location and service pages that incorporate real case studies, verified accreditations, and distinct regional response capabilities.
 
 ---
 
 ## 3. High-Value Search Query Matrix & Competitor Ownership
 
-| Search Intent Category | Sample Search Queries | Current SERP Occupants | Ranking Weakness Identified | EntireFM Winning Strategy |
+| Search Intent Category | Sample Search Queries | Current SERP Occupants | Ranking Weakness Identified | TAFM Winning Strategy |
 |---|---|---|---|---|
 | **Broad National FM** | `facilities management company`, `facilities management services UK` | Mitie, CBRE, Wikipedia, IWFM, OCS | Informational/Corporate; low buyer intent on page | High-converting proposition: Hard + Soft FM, 24/7 helpdesk, immediate quote flow |
 | **London Commercial FM** | `facilities management London`, `facilities management company London`, `london facilities management` | Anabas, Artic, Premier Support, Kelen FM, local directories | High competition; fragmented; generic city copy | Retain multi-page historic architecture (`/facilities-management-london`, `/london-facilities-management`, `/fm-london`), each tailored to distinct commercial intents |
@@ -79,7 +79,7 @@ EntireFM occupies a prime position to outrank both:
 
 ## 4. Key SERP Features & Technical Requirements
 
-To win against established competitors, EntireFM must satisfy Google's Quality Rater Guidelines (E-E-A-T) and modern SERP layout standards:
+To win against established competitors, TAFM must satisfy Google's Quality Rater Guidelines (E-E-A-T) and modern SERP layout standards:
 
 1. **Rich Snippet Schemas:**
    * `LocalBusiness` / `ProfessionalService` on all location pages with regional geolocation coordinates and area served.

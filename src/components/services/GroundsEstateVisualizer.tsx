@@ -26,8 +26,8 @@ const GROUNDS_REALMS: GroundsRealm[] = [
     category: 'ESTATE CURATION & FIRST IMPRESSIONS',
     tagline: 'Precision turf mowing, shrub bed cultivation, and floral presentation.',
     description: 'Commercial ride-on flail and rotary mowing across business parks, multi-acre lawns, shrub bed edging, bark mulch replenishment, mechanical hedge trimming, and selective herbicide weed control.',
-    imageSrc: '/images/editorial/entirefm-totem-headquarters-2000w.webp',
-    imageAlt: 'EntireFM commercial business park grounds maintenance and landscaped entrance',
+    imageSrc: '/images/tafm/tafm-facade-detail.jpg',
+    imageAlt: 'TAFM commercial business park grounds maintenance and landscaped entrance',
     deliverables: [
       'Fortnightly Commercial Ride-On Lawn Mowing & Strimming',
       'Shrub Pruning, Deadheading & Soil Mulch Top-Dressing',
@@ -45,7 +45,7 @@ const GROUNDS_REALMS: GroundsRealm[] = [
     tagline: 'Certified tree risk audits, crown reduction, and 24/7 storm clearance.',
     description: 'NPTC-certified arborists conduct periodic Visual Tree Assessments (VTA), deadwood extraction, crown thinning, root protection audits, and 24/7 emergency response for wind-damaged or fallen timber.',
     imageSrc: '/images/locations/sheffield/facilities-management-sheffield-rooftop-plant-checks-1600w.webp',
-    imageAlt: 'EntireFM tree and high-level grounds surveying on commercial estate',
+    imageAlt: 'TAFM tree and high-level grounds surveying on commercial estate',
     deliverables: [
       'Comprehensive BS 5837 Arboricultural Hazard Surveys',
       'Crown Thinning, Lifting & Deadwood Removal',
@@ -62,8 +62,8 @@ const GROUNDS_REALMS: GroundsRealm[] = [
     category: 'SAFETY & BUSINESS CONTINUITY',
     tagline: 'Automated Met Office RST temperature triggers and proactive evening gritting.',
     description: 'Automated telemetry monitoring Road Surface Temperature (RST) triggers proactive out-of-hours gritting of estate access roads, HGV logistics yards, and pedestrian footpaths before ice forms.',
-    imageSrc: '/images/editorial/entirefm-entirefm-premises-vans-2000w.webp',
-    imageAlt: 'EntireFM winter gritting response fleet equipped for snow clearance',
+    imageSrc: '/images/tafm/tafm-fleet-van.jpg',
+    imageAlt: 'TAFM winter gritting response fleet equipped for snow clearance',
     deliverables: [
       'Automated RST Met Office Weather Feed Triggering (≤0°C)',
       'Marine-Grade Pure White Salt Spreading (Zero Interior Residue)',
@@ -81,7 +81,7 @@ const GROUNDS_REALMS: GroundsRealm[] = [
     tagline: 'Car park line marking, oil-water interceptors, and stormwater clearance.',
     description: 'High-pressure petrol jet-washing of block paving, commercial car park bay re-lining, bi-annual oil-water separator interceptor pumping, and vacuum tanker stormwater gully clearance to prevent flooding.',
     imageSrc: '/images/locations/derby/facilities-management-derby-cathedral-quarter-1600w.webp',
-    imageAlt: 'EntireFM commercial exterior paving maintenance and pressure jetting',
+    imageAlt: 'TAFM commercial exterior paving maintenance and pressure jetting',
     deliverables: [
       'Rotary Surface Pressure Washing on Flagged & Tarmac Areas',
       'Stormwater Gully Silt Vacuuming & High-Volume Jetting',
@@ -98,8 +98,8 @@ const GROUNDS_REALMS: GroundsRealm[] = [
     category: 'SUSTAINABILITY & ESG ACCREDITATION',
     tagline: 'Native wildflower meadows, green roof care, and zero-peat cultivation.',
     description: 'Partnering with commercial property managers to elevate GRESB and BREEAM sustainability ratings. Establishing native pollinator corridors, bird/bat box networks, living green wall care, and 100% peat-free grounds operations.',
-    imageSrc: '/images/editorial/entirefm-totem-headquarters-2000w.webp',
-    imageAlt: 'EntireFM sustainability and biodiversity landscaped estate',
+    imageSrc: '/images/tafm/tafm-facade-detail.jpg',
+    imageAlt: 'TAFM sustainability and biodiversity landscaped estate',
     deliverables: [
       'Native Wildflower Meadow Seeding & Management',
       'Bird, Bat & Pollinator Habitat Box Audits',

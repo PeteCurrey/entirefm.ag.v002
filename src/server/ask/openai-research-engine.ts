@@ -1,7 +1,7 @@
 /**
- * ENTIREFM ASK THE LOBBY — OPENAI RESPONSES & DEEP RESEARCH ENGINE
+ * TAFM ASK THE LOBBY — OPENAI RESPONSES & DEEP RESEARCH ENGINE
  * ================================================================
- * Server-only engine utilizing OpenAI models with controlled EntireFM tools and live search.
+ * Server-only engine utilizing OpenAI models with controlled TAFM tools and live search.
  * Supports standard quick grounded answers and multi-stage Deep Research reports.
  * Strict zero-fabrication: Never invents citations or produces fake completed stages.
  */
@@ -50,7 +50,7 @@ export class OpenAIResearchEngine {
     const cleanQuestion = question.trim();
     const now = new Date().toISOString();
 
-    // 1. Layer 1: Search EntireFM canonical stores
+    // 1. Layer 1: Search TAFM canonical stores
     const intelQueryResult = await intelligenceStore.query({
       search: cleanQuestion,
       jurisdiction: jurisdiction[0],
@@ -89,7 +89,7 @@ export class OpenAIResearchEngine {
         whatChanged: ['No verified statutory requirement or direct intelligence record matched this specific query in local records.'],
         whyItMatters: 'Statutory compliance requires verification against primary legislation rather than ungrounded assumptions.',
         whatYouNeedToDo: [
-          'Submit this query to Ask EntireFM for manual editorial investigation.',
+          'Submit this query to Ask TAFM for manual editorial investigation.',
           'Open a discussion with peer practitioners in The Lobby Community.',
         ],
         citations: [],
@@ -109,7 +109,7 @@ export class OpenAIResearchEngine {
         error: 'OPENAI_NOT_CONFIGURED',
         disclaimer: 'This result reflects local store status when external research API is not configured.',
         generatedAt: now,
-        modelUsed: 'EntireFM Local Intelligence Store',
+        modelUsed: 'TAFM Local Intelligence Store',
       };
     }
 
@@ -142,7 +142,7 @@ export class OpenAIResearchEngine {
       shortAnswer: 'INSUFFICIENT VERIFIED EVIDENCE: I could not locate a verified primary statutory instrument or official technical standard matching this query.',
       whatChanged: ['No verified legislative commencement or technical standard record was returned from authoritative repositories.'],
       whyItMatters: 'Facilities management governance requires verified source citations rather than speculative answers.',
-      whatYouNeedToDo: ['Submit this query to Ask EntireFM for technical desk research.'],
+      whatYouNeedToDo: ['Submit this query to Ask TAFM for technical desk research.'],
       citations: [],
       relatedActions: [],
       confidenceScore: 0.1,
@@ -167,10 +167,10 @@ export class OpenAIResearchEngine {
     // Track real execution stages
     const stages: DeepResearchStage[] = [];
 
-    // Stage 1: Query EntireFM Local Repositories
+    // Stage 1: Query TAFM Local Repositories
     stages.push({
       id: 'stg-1',
-      label: '1. Scoping statutory & regulatory parameters in EntireFM Intelligence',
+      label: '1. Scoping statutory & regulatory parameters in TAFM Intelligence',
       status: 'running',
     });
 
@@ -277,8 +277,8 @@ export class OpenAIResearchEngine {
       jurisdiction,
       shortAnswer: 'INSUFFICIENT VERIFIED EVIDENCE: Deep research across primary legislation, technical standards bodies, and procurement registries did not identify reliable citations matching this query.',
       whatChanged: ['No verified statutory requirement or technical standard was confirmed across queried authorities.'],
-      whyItMatters: 'EntireFM Deep Research strictly enforces citation grounding and will not speculate in the absence of verified source material.',
-      whatYouNeedToDo: ['Submit this query to Ask EntireFM for an engineer-led investigation.'],
+      whyItMatters: 'TAFM Deep Research strictly enforces citation grounding and will not speculate in the absence of verified source material.',
+      whatYouNeedToDo: ['Submit this query to Ask TAFM for an engineer-led investigation.'],
       deepResearchReport: {
         executiveSummary: 'No verified statutory instruments or technical standards were located for the queried parameters.',
         statutoryRequirements: [],
@@ -313,7 +313,7 @@ export class OpenAIResearchEngine {
     const model = mode === 'deep_research' ? this.researchModel : this.standardModel;
     const reasoningEffort = mode === 'deep_research' ? this.researchReasoning : this.quickReasoning;
 
-    const systemPrompt = `You are "Ask The Lobby", the grounded UK Facilities Management Research Desk powered by EntireFM.
+    const systemPrompt = `You are "Ask The Lobby", the grounded UK Facilities Management Research Desk powered by TAFM.
 You research questions about UK building safety, statutory compliance, M&E engineering (HVAC, electrical, fire, water hygiene), procurement tenders, and technical standards.
 
 STRICT ACCURACY AND GROUNDING RULES:
@@ -330,7 +330,7 @@ STRICT ACCURACY AND GROUNDING RULES:
 Jurisdiction: ${jurisdiction.join(', ')}
 Research Mode: ${mode === 'deep_research' ? 'Deep Research (Comprehensive Multi-Source)' : 'Quick Ask (Direct Grounded Answer)'}
 
-Existing EntireFM Context:
+Existing TAFM Context:
 ${localIntel.map((i) => `- [${i.authorityTier}] ${i.title} (${i.primarySource.name}) URL: ${i.canonicalUrl}`).join('\n') || 'None in local store.'}
 
 Respond with a complete JSON object matching this structure:
@@ -568,7 +568,7 @@ Respond with a complete JSON object matching this structure:
           {
             type: 'resource',
             title: 'Commercial EICR Specification Guide',
-            description: 'Download the standard EntireFM tender specification for commercial periodic electrical testing.',
+            description: 'Download the standard TAFM tender specification for commercial periodic electrical testing.',
             url: '/resources',
             badge: 'Resource',
           },
@@ -577,7 +577,7 @@ Respond with a complete JSON object matching this structure:
         isGrounded: true,
         disclaimer: 'This intelligence brief is synthesized from BS 7671:2018+A2:2022 and the Electricity at Work Regulations 1989. It does not replace site-specific competent engineering advice.',
         generatedAt: new Date().toISOString(),
-        modelUsed: 'EntireFM Authoritative Grounding Engine (BS 7671 / SI 1989/635)',
+        modelUsed: 'TAFM Authoritative Grounding Engine (BS 7671 / SI 1989/635)',
       };
     }
 
@@ -632,7 +632,7 @@ Respond with a complete JSON object matching this structure:
         confidenceScore: 0.96,
         isGrounded: true,
         generatedAt: new Date().toISOString(),
-        modelUsed: 'EntireFM Authoritative Grounding Engine (GB F-Gas / SI 2015/310)',
+        modelUsed: 'TAFM Authoritative Grounding Engine (GB F-Gas / SI 2015/310)',
       };
     }
 
@@ -754,7 +754,7 @@ Respond with a complete JSON object matching this structure:
       confidenceScore: 0.88,
       isGrounded: true,
       generatedAt: new Date().toISOString(),
-      modelUsed: 'EntireFM Grounded Intelligence Store',
+      modelUsed: 'TAFM Grounded Intelligence Store',
     };
   }
 

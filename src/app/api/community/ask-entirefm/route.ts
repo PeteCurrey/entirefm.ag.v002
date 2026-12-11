@@ -6,7 +6,7 @@ import { getMemberById } from '@/server/member/member-store';
 export async function POST(request: Request) {
   const session = getMemberSessionFromRequest(request);
   if (!session) {
-    return NextResponse.json({ error: 'Authentication required to submit questions to Ask EntireFM' }, { status: 401 });
+    return NextResponse.json({ error: 'Authentication required to submit questions to Ask TAFM' }, { status: 401 });
   }
 
   const member = await getMemberById(session.memberId);

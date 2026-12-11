@@ -111,7 +111,7 @@ export async function POST(
       new_status: newStatus,
       message:
         action === 'APPROVE'
-          ? `Quote ${quote.quote_number} has been approved. EntireFM Helpdesk will schedule attendance.`
+          ? `Quote ${quote.quote_number} has been approved. TAFM Helpdesk will schedule attendance.`
           : action === 'DECLINE'
           ? `Quote ${quote.quote_number} has been declined.`
           : `Your question regarding Quote ${quote.quote_number} has been sent to our commercial team.`,

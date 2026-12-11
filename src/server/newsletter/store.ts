@@ -1,6 +1,6 @@
 /**
 -- ============================================================================
--- ENTIREFM NEWSLETTER DATABASE STORE & MEMORY FALLBACK
+-- TAFM NEWSLETTER DATABASE STORE & MEMORY FALLBACK
 -- ============================================================================
 */
 
@@ -23,7 +23,7 @@ export const DEFAULT_AUTOMATION_SETTINGS: NewsletterAutomationSettings = {
   draftHourUtc: 8,
   killSwitchPaused: false,
   emailDeliveryProvider: 'RESEND',
-  sendingDomain: 'entirefm.com',
+  sendingDomain: 'tafm.co.uk',
   updatedAt: new Date().toISOString(),
 };
 
@@ -230,7 +230,7 @@ export async function unsubscribeByToken(
   await addSuppression(sub.email, 'UNSUBSCRIBED', 'ONE_CLICK_LINK', reason);
 
   if (isDbConfigured()) {
-    await dbQuery(`newsletter_subscribers?id=eq.${sub.id}`, {
+    await dbQuery(`newsletter_subscribers?id=eq.${encodeURIComponent(sub.id)}`, {
       method: 'PATCH',
       body: { status: 'UNSUBSCRIBED', updated_at: sub.updatedAt },
     });
@@ -246,7 +246,7 @@ export async function listSubscribers(
 
   if (isDbConfigured()) {
     let q = 'newsletter_subscribers?select=*&order=created_at.desc';
-    if (options.status) q += `&status=eq.${options.status}`;
+    if (options.status) q += `&status=eq.${encodeURIComponent(options.status)}`;
     const { data } = await dbQuery<any[]>(q);
     if (data) {
       list = data.map((row) => ({
@@ -397,7 +397,7 @@ export async function getCampaignById(id: string): Promise<NewsletterCampaign | 
   }
 
   if (isDbConfigured()) {
-    const { data } = await dbQuery<any[]>(`newsletter_campaigns?id=eq.${id}&select=*`);
+    const { data } = await dbQuery<any[]>(`newsletter_campaigns?id=eq.${encodeURIComponent(id)}&select=*`);
     if (data && data.length > 0) {
       const row = data[0];
       return {

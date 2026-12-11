@@ -77,13 +77,13 @@ export function GeoHero({
         className="absolute inset-0 -z-10"
         style={{
           background:
-            'linear-gradient(96deg, rgba(11,18,32,0.86) 0%, rgba(11,18,32,0.68) 38%, rgba(11,18,32,0.36) 70%, rgba(11,18,32,0.18) 100%)',
+            'linear-gradient(96deg, rgba(11,19,43,0.86) 0%, rgba(11,19,43,0.68) 38%, rgba(11,19,43,0.36) 70%, rgba(11,19,43,0.18) 100%)',
         }}
       />
       <div
         aria-hidden="true"
         className="absolute inset-x-0 bottom-0 -z-10 h-44"
-        style={{ background: 'linear-gradient(to top, rgba(11,18,32,0.78), transparent)' }}
+        style={{ background: 'linear-gradient(to top, rgba(11,19,43,0.78), transparent)' }}
       />
       <div aria-hidden="true" className="facet-rule pointer-events-none absolute inset-0 -z-10 opacity-30" />
 
@@ -159,7 +159,7 @@ export function GeoHero({
             <a
               href={contact.emailHref}
               className="inline-flex items-center gap-2 rounded-sm border border-white/15 bg-white/10 px-4 py-3 text-xs font-normal text-white backdrop-blur-md hover:bg-white/20 hover:border-brand-pink/50 transition-all duration-300"
-              title={`Direct email to EntireFM ${city} Operations Desk`}
+              title={`Direct email to TAFM ${city} Operations Desk`}
             >
               <Mail className="h-3.5 w-3.5 text-brand-pink-light" />
               <span>{contact.email}</span>

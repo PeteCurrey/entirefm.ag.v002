@@ -51,7 +51,7 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
   const [timezone, setTimezone] = useState('Europe/London (GMT/BST)');
 
   // System & CAFM Settings State
-  const [companyName, setCompanyName] = useState(session.orgName || 'EntireFM Core Operations');
+  const [companyName, setCompanyName] = useState(session.orgName || 'TAFM Core Operations');
   const [p1SlaHours, setP1SlaHours] = useState('2');
   const [p2SlaHours, setP2SlaHours] = useState('4');
   const [p3SlaHours, setP3SlaHours] = useState('24');
@@ -127,7 +127,7 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
   return (
     <div className="space-y-6">
       {/* Top Header & Back Navigation */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-[#E4E4E1] pb-5 gap-3">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-[#E4E7ED] pb-5 gap-3">
         <div>
           <div className="flex items-center gap-2 mb-1">
             <Link
@@ -137,8 +137,8 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
               <ArrowLeft className="h-3 w-3" />
               <span>Back to Control Centre</span>
             </Link>
-            <span className="text-[#9B9B97]">/</span>
-            <span className="text-[11px] text-[#FF6B24] uppercase font-light">
+            <span className="text-[#8B96A7]">/</span>
+            <span className="text-[11px] text-[#FF9440] uppercase font-light">
               Platform Configuration
             </span>
           </div>
@@ -179,27 +179,27 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
       )}
 
       {/* Greeting Live Preview HUD Card */}
-      <div className="rounded-[14px] border border-[#FED7AA] bg-[#FFF7ED] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-[0_1px_3px_rgba(255,107,36,0.04)]">
+      <div className="rounded-[14px] border border-[#FFD6AD] bg-[#FFF7ED] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-[0_1px_3px_rgba(255,107,36,0.04)]">
         <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FF6B24] text-white font-light text-[14px] shadow-sm">
+          <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FF9440] text-white font-light text-[14px] shadow-sm">
             {previewFirstName.charAt(0)}
           </div>
           <div>
-            <div className="text-[10.5px] uppercase tracking-wider text-[#C2410C] font-light">
+            <div className="text-[10.5px] uppercase tracking-wider text-[#E86A00] font-light">
               Live Dashboard Greeting Preview
             </div>
             <div className="text-[16px] font-light text-[#101010]">
-              Good morning, <span className="font-light text-[#FF6B24]">{previewFirstName}</span>
+              Good morning, <span className="font-light text-[#FF9440]">{previewFirstName}</span>
             </div>
           </div>
         </div>
-        <div className="font-normal text-[11px] text-[#686866] bg-[#FFFFFF] border border-[#FED7AA] px-3 py-1.5 rounded-[8px]">
+        <div className="font-normal text-[11px] text-[#686866] bg-[#FFFFFF] border border-[#FFD6AD] px-3 py-1.5 rounded-[8px]">
           Authenticated Role: <strong className="text-[#101010]">{session.role}</strong>
         </div>
       </div>
 
       {/* Main Settings Navigation Tabs */}
-      <div className="flex items-center gap-1 overflow-x-auto border-b border-[#E4E4E1] pb-2 font-normal text-[12px]">
+      <div className="flex items-center gap-1 overflow-x-auto border-b border-[#E4E7ED] pb-2 font-normal text-[12px]">
         {[
           { id: 'profile', label: 'Profile & Contact Info', icon: User },
           { id: 'system', label: 'System & CAFM Rules', icon: Settings },
@@ -259,7 +259,7 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="admin@entirefm.com"
+                placeholder="admin@tafm.co.uk"
                 icon={<Mail className="h-3.5 w-3.5" />}
                 helperText="Used for authentication, sign-off requests, and audit logs."
                 required
@@ -294,7 +294,7 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
               />
             </div>
 
-            <div className="mt-6 pt-4 border-t border-[#E4E4E1] flex justify-end">
+            <div className="mt-6 pt-4 border-t border-[#E4E7ED] flex justify-end">
               <Button
                 variant="primary"
                 size="md"
@@ -321,7 +321,7 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
                 label="Operating Organisation / Tenant Name"
                 value={companyName}
                 onChange={(e) => setCompanyName(e.target.value)}
-                placeholder="EntireFM Core Operations"
+                placeholder="TAFM Core Operations"
                 icon={<Building2 className="h-3.5 w-3.5" />}
               />
 
@@ -367,7 +367,7 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
               />
             </div>
 
-            <div className="mt-6 pt-4 border-t border-[#E4E4E1] flex justify-end">
+            <div className="mt-6 pt-4 border-t border-[#E4E7ED] flex justify-end">
               <Button
                 variant="primary"
                 size="md"
@@ -390,29 +390,29 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
         >
           <div className="space-y-4 text-[13px]">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-              <div className="rounded-[10px] border border-[#E4E4E1] bg-[#F9F9F8] p-4">
+              <div className="rounded-[10px] border border-[#E4E7ED] bg-[#F9F9F8] p-4">
                 <div className="font-medium text-[10px] uppercase text-[#686866]">Authority Tier</div>
                 <div className="text-xl font-light text-[#101010] mt-1">SUPER_ADMIN</div>
                 <div className="text-[11px] text-[#15803D] mt-0.5">Unrestricted System Scope</div>
               </div>
 
-              <div className="rounded-[10px] border border-[#E4E4E1] bg-[#F9F9F8] p-4">
+              <div className="rounded-[10px] border border-[#E4E7ED] bg-[#F9F9F8] p-4">
                 <div className="font-medium text-[10px] uppercase text-[#686866]">Session Token Signature</div>
                 <div className="text-xl font-light text-[#101010] mt-1">HMAC-SHA256</div>
                 <div className="text-[11px] text-[#686866] mt-0.5">Cryptographically Sealed</div>
               </div>
 
-              <div className="rounded-[10px] border border-[#E4E4E1] bg-[#F9F9F8] p-4">
+              <div className="rounded-[10px] border border-[#E4E7ED] bg-[#F9F9F8] p-4">
                 <div className="font-medium text-[10px] uppercase text-[#686866]">Session Validity</div>
                 <div className="text-xl font-light text-[#101010] mt-1">7 Days</div>
                 <div className="text-[11px] text-[#686866] mt-0.5">Auto-refreshed on activity</div>
               </div>
             </div>
 
-            <div className="rounded-[10px] border border-[#E4E4E1] bg-[#F9F9F8] p-4 space-y-2">
+            <div className="rounded-[10px] border border-[#E4E7ED] bg-[#F9F9F8] p-4 space-y-2">
               <div className="font-normal text-[#101010]">System Passwords & Bootstrap Access</div>
               <p className="text-[12px] text-[#686866]">
-                Your root administrator account (admin@entirefm.com) is provisioned with high-security authority across all 133+ operational modules.
+                Your root administrator account (admin@tafm.co.uk) is provisioned with high-security authority across all 133+ operational modules.
               </p>
             </div>
           </div>
@@ -423,7 +423,7 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
       {activeTab === 'ai' && (
         <form onSubmit={handleSave} className="space-y-6">
           <Card
-            title="Entire Intelligence Governance & Autonomy Thresholds"
+            title="TAFM Intelligence Governance & Autonomy Thresholds"
             subtitle="Control autonomous dispatch decisions and human sign-off thresholds."
           >
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -444,7 +444,7 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
               />
             </div>
 
-            <div className="mt-6 pt-4 border-t border-[#E4E4E1] flex justify-end">
+            <div className="mt-6 pt-4 border-t border-[#E4E7ED] flex justify-end">
               <Button
                 variant="primary"
                 size="md"
@@ -467,12 +467,12 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
             subtitle="Configure real-time alerts dispatched to your direct email and phone."
           >
             <div className="space-y-3">
-              <label className="flex items-center gap-3 p-3 rounded-[8px] border border-[#E4E4E1] bg-[#F9F9F8] cursor-pointer hover:bg-[#FFFFFF]">
+              <label className="flex items-center gap-3 p-3 rounded-[8px] border border-[#E4E7ED] bg-[#F9F9F8] cursor-pointer hover:bg-[#FFFFFF]">
                 <input
                   type="checkbox"
                   checked={notifyP1Critical}
                   onChange={(e) => setNotifyP1Critical(e.target.checked)}
-                  className="rounded text-[#FF6B24] focus:ring-[#FF6B24]"
+                  className="rounded text-[#FF9440] focus:ring-[#FF9440]"
                 />
                 <div>
                   <div className="font-normal text-[13px] text-[#101010]">P1 Critical Incident Emergency Broadcast</div>
@@ -480,12 +480,12 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
                 </div>
               </label>
 
-              <label className="flex items-center gap-3 p-3 rounded-[8px] border border-[#E4E4E1] bg-[#F9F9F8] cursor-pointer hover:bg-[#FFFFFF]">
+              <label className="flex items-center gap-3 p-3 rounded-[8px] border border-[#E4E7ED] bg-[#F9F9F8] cursor-pointer hover:bg-[#FFFFFF]">
                 <input
                   type="checkbox"
                   checked={notifySlaBreaches}
                   onChange={(e) => setNotifySlaBreaches(e.target.checked)}
-                  className="rounded text-[#FF6B24] focus:ring-[#FF6B24]"
+                  className="rounded text-[#FF9440] focus:ring-[#FF9440]"
                 />
                 <div>
                   <div className="font-normal text-[13px] text-[#101010]">SLA Breach Imminent Warnings (&lt;60m remaining)</div>
@@ -493,12 +493,12 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
                 </div>
               </label>
 
-              <label className="flex items-center gap-3 p-3 rounded-[8px] border border-[#E4E4E1] bg-[#F9F9F8] cursor-pointer hover:bg-[#FFFFFF]">
+              <label className="flex items-center gap-3 p-3 rounded-[8px] border border-[#E4E7ED] bg-[#F9F9F8] cursor-pointer hover:bg-[#FFFFFF]">
                 <input
                   type="checkbox"
                   checked={notifyQuoteApprovals}
                   onChange={(e) => setNotifyQuoteApprovals(e.target.checked)}
-                  className="rounded text-[#FF6B24] focus:ring-[#FF6B24]"
+                  className="rounded text-[#FF9440] focus:ring-[#FF9440]"
                 />
                 <div>
                   <div className="font-normal text-[13px] text-[#101010]">Major Remedial Quote Approval Required</div>
@@ -507,7 +507,7 @@ export function PlatformSettingsClient({ session }: PlatformSettingsClientProps)
               </label>
             </div>
 
-            <div className="mt-6 pt-4 border-t border-[#E4E4E1] flex justify-end">
+            <div className="mt-6 pt-4 border-t border-[#E4E7ED] flex justify-end">
               <Button
                 variant="primary"
                 size="md"

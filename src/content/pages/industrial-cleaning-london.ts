@@ -7,13 +7,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/industrial-cleaning-london",
-  "title": "Industrial Cleaning London | Warehouses & Plant Decontamination | EntireFM",
+  "title": "Industrial Cleaning London | Warehouses & Plant Decontamination | TAFM",
   "metaDescription": "Specialist industrial cleaning across London and Park Royal corridors: warehouse scrubbing, high-level structural cleaning, plant degreasing, and shutdown decontamination.",
   "h1": "Industrial Cleaning & Plant Maintenance in London",
   "eyebrow": "Heavy-Duty Industrial Cleaning",
-  "heroIntro": "EntireFM provides specialist industrial cleaning for logistics hubs, distribution centres, manufacturing units, and commercial trade parks across London and the M25 corridor.",
+  "heroIntro": "TAFM provides specialist industrial cleaning for logistics hubs, distribution centres, manufacturing units, and commercial trade parks across London and the M25 corridor.",
   "heroDescription": "From high-level beam vacuuming and structural steelwork degreasing to industrial ride-on floor scrubbing, builder cleans, and factory shutdown deep cleans, our certified operatives work to strict RAMS and safety standards.",
-  "heroImage": "/images/editorial/entirefm-totem-headquarters-2000w.webp",
+  "heroImage": "/images/tafm/tafm-facade-detail.jpg",
   "historicIntent": "Commercial search intent for industrial cleaning in London",
   "primaryIntent": "industrial cleaning london",
   "secondaryIntents": [
@@ -42,7 +42,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Specialist Equipment for Demanding Industrial Environments",
-      "body": "Industrial spaces require heavy-duty machinery. EntireFM deploys industrial scrubber-dryers, pressure washers, and IPAF-certified high-level access teams to deep-clean warehouses, workshops, and distribution hubs."
+      "body": "Industrial spaces require heavy-duty machinery. TAFM deploys industrial scrubber-dryers, pressure washers, and IPAF-certified high-level access teams to deep-clean warehouses, workshops, and distribution hubs."
     },
     {
       "heading": "Rigorous Health, Safety & RAMS Governance",

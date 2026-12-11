@@ -53,7 +53,7 @@ const TOOLS_DATA: ToolItem[] = [
     deliverables: ['Plant metadata extraction', 'SFG20 maintenance matching', 'Compliance observation log'],
     icon: Scan,
     relatedService: { label: 'Planned Maintenance (PPM)', href: '/ppm' },
-    bgImage: '/images/editorial/entirefm-engineers-office-testing-1200w.webp',
+    bgImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
   },
   {
     title: 'FM Compliance Checker',
@@ -65,7 +65,7 @@ const TOOLS_DATA: ToolItem[] = [
     deliverables: ['10-discipline risk score', 'Statutory legal basis mapping', 'Downloadable PDF review report'],
     icon: ShieldCheck,
     relatedService: { label: 'Compliance Centre', href: '/compliance' },
-    bgImage: '/images/editorial/entirefm-switchgear-inspection-1200w.webp',
+    bgImage: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
   },
   {
     title: 'FM Building Health Check',
@@ -77,7 +77,7 @@ const TOOLS_DATA: ToolItem[] = [
     deliverables: ['7-area gap analysis', 'Prioritised action points', 'Printable review report'],
     icon: Activity,
     relatedService: { label: 'Compliance Centre', href: '/compliance' },
-    bgImage: '/images/editorial/entirefm-distribution-board-testing-1200w.webp',
+    bgImage: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
   },
   {
     title: 'PPM Schedule Builder',
@@ -89,7 +89,7 @@ const TOOLS_DATA: ToolItem[] = [
     deliverables: ['Custom maintenance matrix', 'Statutory vs practice tags', 'CSV & PDF export'],
     icon: Wrench,
     relatedService: { label: 'Planned Maintenance (PPM)', href: '/ppm' },
-    bgImage: '/images/editorial/entirefm-hvac-plant-deck-1200w.webp',
+    bgImage: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
   },
   {
     title: 'Compliance Calendar Builder',
@@ -101,7 +101,7 @@ const TOOLS_DATA: ToolItem[] = [
     deliverables: ['12-month inspection roadmap', 'Governing legislation references', 'ICS calendar download'],
     icon: CalendarCheck,
     relatedService: { label: 'Fire & Emergency', href: '/fire-emergency-systems' },
-    bgImage: '/images/editorial/entirefm-hvac-refrigerant-check-1200w.webp',
+    bgImage: '/images/tafm/tafm-refrigerant-gauges.jpg',
   },
   {
     title: 'PPM Cost Estimator',
@@ -113,7 +113,7 @@ const TOOLS_DATA: ToolItem[] = [
     deliverables: ['Indicative budget range', 'Cost per sq ft / sq m breakdown', 'Transparent planning assumptions'],
     icon: Calculator,
     relatedService: { label: 'Mechanical & Electrical', href: '/mechanical-electrical' },
-    bgImage: '/images/editorial/entirefm-hvac-plantroom-pumps-1200w.webp',
+    bgImage: '/images/tafm/tafm-plant-engineering.jpg',
   },
   {
     title: 'FM ROI / TCO Calculator',
@@ -125,7 +125,7 @@ const TOOLS_DATA: ToolItem[] = [
     deliverables: ['Reactive vs planned analysis', 'Management overhead savings', 'Model comparison breakdown'],
     icon: TrendingUp,
     relatedService: { label: 'Total FM Contracts', href: '/hard-services' },
-    bgImage: '/images/editorial/entirefm-client-review-1200w.webp',
+    bgImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
   },
   {
     title: 'Contractor Consolidation Audit',
@@ -137,7 +137,7 @@ const TOOLS_DATA: ToolItem[] = [
     deliverables: ['Notice rollover risk alerts', 'Supplier fragmentation summary', 'Consolidation timeline'],
     icon: CalendarCheck,
     relatedService: { label: 'Planned Maintenance', href: '/ppm' },
-    bgImage: '/images/editorial/entirefm-entirefm-premises-vans-1200w.webp',
+    bgImage: '/images/tafm/tafm-fleet-van.jpg',
   },
   {
     title: 'Asset Lifecycle & CAPEX Planner',
@@ -149,7 +149,7 @@ const TOOLS_DATA: ToolItem[] = [
     deliverables: ['10-year capital cash flow chart', 'Urgent at-risk plant schedule', 'Downloadable multi-page appraisal pack'],
     icon: Calculator,
     relatedService: { label: 'Mechanical & Electrical', href: '/mechanical-electrical' },
-    bgImage: '/images/editorial/entirefm-rooftop-plant-night-1200w.webp',
+    bgImage: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
   },
   {
     title: 'SLA & Response Benchmark Tool',
@@ -161,7 +161,7 @@ const TOOLS_DATA: ToolItem[] = [
     deliverables: ['Discipline SLA variance scorecard', 'UK commercial Helpdesk bands', 'Ungated PDF & CSV export'],
     icon: Gauge,
     relatedService: { label: 'Hard Facilities Management', href: '/hard-services' },
-    bgImage: '/images/editorial/entirefm-site-arrival-1200w.webp',
+    bgImage: '/images/tafm/tafm-fleet-van.jpg',
   },
   {
     title: 'Drone Inspection Planner',
@@ -169,7 +169,7 @@ const TOOLS_DATA: ToolItem[] = [
     category: 'Drone & Aerial',
     tag: 'Aerial Survey Brief',
     timeEstimate: '5 mins',
-    description: 'Answer 10 structured questions about your building, roof, or estate to receive a tailored aerial inspection scope, deliverables list, and EntireFM service recommendation.',
+    description: 'Answer 10 structured questions about your building, roof, or estate to receive a tailored aerial inspection scope, deliverables list, and TAFM service recommendation.',
     deliverables: ['Personalised inspection scope recommendation', 'Suggested survey deliverables & data outputs', 'Gated formal PDF specification pack'],
     icon: Crosshair,
     relatedService: { label: 'Drone Services', href: '/services/drone-services' },
@@ -197,12 +197,12 @@ export function TemplateToolsHub({ route, content }: TemplateProps) {
       <Header />
       <main className="min-h-screen bg-[#F8FAFC] text-slate-900">
         {/* Dark Branded Hero */}
-        <section className="relative overflow-hidden pt-[calc(72px+2.5rem)] pb-16 sm:pt-[calc(72px+3.5rem)] sm:pb-20 bg-[#0B1220] text-white border-b border-slate-800">
+        <section className="relative overflow-hidden pt-[calc(72px+2.5rem)] pb-16 sm:pt-[calc(72px+3.5rem)] sm:pb-20 bg-[#0B132B] text-white border-b border-slate-800">
           {/* Hero Photographic Background */}
           <div className="absolute inset-0 -z-10 overflow-hidden pointer-events-none">
             <Image
-              src="/images/editorial/entirefm-client-review-2000w.webp"
-              alt="EntireFM Engineering Tools"
+              src="/images/tafm/tafm-ppm-asset-survey.jpg"
+              alt="TAFM Engineering Tools"
               fill
               priority
               sizes="100vw"
@@ -210,7 +210,7 @@ export function TemplateToolsHub({ route, content }: TemplateProps) {
             />
             <div
               aria-hidden="true"
-              className="absolute inset-0 bg-gradient-to-b from-[#0B1220]/60 via-[#0B1220]/80 to-[#0B1220]"
+              className="absolute inset-0 bg-gradient-to-b from-[#0B132B]/60 via-[#0B132B]/80 to-[#0B132B]"
             />
           </div>
 
@@ -385,7 +385,7 @@ export function TemplateToolsHub({ route, content }: TemplateProps) {
                   Why We Built Transparent FM Planning Tools
                 </h2>
                 <p className="mt-4 text-sm leading-relaxed text-slate-600">
-                  Too much commercial FM guidance relies on vague generalisations or forces users behind contact forms before revealing basic planning matrices. EntireFM provides direct access to structured scheduling logic, legal duty baselines, and transparent cost models.
+                  Too much commercial FM guidance relies on vague generalisations or forces users behind contact forms before revealing basic planning matrices. TAFM provides direct access to structured scheduling logic, legal duty baselines, and transparent cost models.
                 </p>
                 <div className="mt-6 space-y-3 text-xs text-slate-700">
                   <div className="flex items-start gap-2.5">

@@ -18,32 +18,32 @@ export function generateGeoContentRecords(): Record<string, ContentRecord> {
     records[hubPath] = {
       path: hubPath,
       title: isLondon
-        ? 'EntireFM London | Regional FM & Engineering Operations'
-        : `Facilities Management ${geo.name} | FM & Engineering | EntireFM`,
+        ? 'TAFM London | Regional FM & Engineering Operations'
+        : `Facilities Management ${geo.name} | FM & Engineering | TAFM`,
       metaDescription: isLondon
-        ? "Explore EntireFM's London operational coverage, engineering services, local FM delivery model and support for commercial properties across Greater London."
+        ? "Explore TAFM's London operational coverage, engineering services, local FM delivery model and support for commercial properties across Greater London."
         : geo.metaDescription,
       h1: isLondon
-        ? 'EntireFM London Regional Operations'
+        ? 'TAFM London Regional Operations'
         : `Facilities Management & Engineering in ${geo.name}`,
       eyebrow: isLondon
-        ? 'ENTIREFM LONDON · REGIONAL OPERATIONS HUB'
+        ? 'TAFM LONDON · REGIONAL OPERATIONS HUB'
         : `${geo.name.toUpperCase()} REGIONAL HUB · ${geo.region.toUpperCase()}`,
       heroIntro: isLondon
-        ? "Explore EntireFM's London operational coverage, engineering services, local FM delivery model and support for commercial properties across Greater London."
+        ? "Explore TAFM's London operational coverage, engineering services, local FM delivery model and support for commercial properties across Greater London."
         : geo.tagline,
       heroDescription: isLondon
-        ? "From the City of London and Canary Wharf to Park Royal, Croydon, and the M25 corridor, EntireFM delivers regional FM coordination, mobile engineering response, statutory compliance, and planned maintenance tailored to London commercial property environments."
-        : `EntireFM provides total facilities management, planned preventative maintenance (PPM), mechanical & electrical engineering, and specialist building services across ${geo.name} and the ${geo.region}.`,
+        ? "From the City of London and Canary Wharf to Park Royal, Croydon, and the M25 corridor, TAFM delivers regional FM coordination, mobile engineering response, statutory compliance, and planned maintenance tailored to London commercial property environments."
+        : `TAFM provides total facilities management, planned preventative maintenance (PPM), mechanical & electrical engineering, and specialist building services across ${geo.name} and the ${geo.region}.`,
       historicIntent: isLondon
-        ? 'EntireFM London regional operations and coverage hub'
+        ? 'TAFM London regional operations and coverage hub'
         : `Comprehensive ${geo.name} commercial facilities management and engineering operations hub`,
       primaryIntent: isLondon
         ? 'london regional operations'
         : `facilities management ${geo.name.toLowerCase()}`,
       secondaryIntents: isLondon
         ? [
-            'entirefm london',
+            'tafm london',
             'london service coverage',
             'london engineering coverage',
             'london fm operations',
@@ -102,7 +102,7 @@ export function generateGeoContentRecords(): Record<string, ContentRecord> {
             },
             {
               heading: 'SFG20 Asset Maintenance & Digital Compliance Vault',
-              body: `All statutory building maintenance across London premises is managed through EntireCAFM. Assets are barcoded during mobilisation, tasks are aligned to SFG20 industry standards, and digital audit certificates are archived with 24/7 client access.`,
+              body: `All statutory building maintenance across London premises is managed through TAFM CAFM. Assets are barcoded during mobilisation, tasks are aligned to SFG20 industry standards, and digital audit certificates are archived with 24/7 client access.`,
             },
           ]
         : [
@@ -116,7 +116,7 @@ export function generateGeoContentRecords(): Record<string, ContentRecord> {
             },
             {
               heading: `Statutory Compliance & SFG20 Standards`,
-              body: `All maintenance activities across ${geo.name} commercial properties are scheduled to SFG20 standards with electronic proof of compliance stored immutably in the EntireCAFM Compliance Vault.`,
+              body: `All maintenance activities across ${geo.name} commercial properties are scheduled to SFG20 standards with electronic proof of compliance stored immutably in the TAFM CAFM Compliance Vault.`,
             },
           ],
       breadcrumbs: [
@@ -144,7 +144,7 @@ export function generateGeoContentRecords(): Record<string, ContentRecord> {
     // 2. Local Service Overview Record (/locations/{city}/services)
     records[servicesPath] = {
       path: servicesPath,
-      title: `FM Services in ${geo.name} | Facilities Management Catalogue | EntireFM`,
+      title: `FM Services in ${geo.name} | Facilities Management Catalogue | TAFM`,
       metaDescription: `Explore our complete catalogue of facilities management services in ${geo.name}: M&E engineering, PPM schedules, commercial cleaning, working at height, and compliance.`,
       h1: `Facilities Management Services Available in ${geo.name}`,
       eyebrow: `${geo.name.toUpperCase()} SERVICE CATALOGUE · TOTAL FM`,
@@ -209,7 +209,7 @@ export function generateGeoContentRecords(): Record<string, ContentRecord> {
       ],
       conversionGoal: `Request a service proposal from our ${geo.name} regional desk via ${geo.email}`,
       verificationRequirements: [
-        `Catalogue reflects verified EntireFM service capabilities`,
+        `Catalogue reflects verified TAFM service capabilities`,
         `Links directly to existing legacy landing pages without duplicate URL creation`,
       ],
       contentStatus: 'CONTENT_COMPLETE',

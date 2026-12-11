@@ -2,7 +2,7 @@
 /**
  * REAL CURRENT-LIVE WEBSITE CRAWLER
  * =================================
- * Fetches and parses all URLs from https://www.entirefm.com/sitemap.xml,
+ * Fetches and parses all URLs from https://www.tafm.co.uk/sitemap.xml,
  * requests each live URL over HTTPS, extracts metadata/H1/canonical/robots,
  * and classifies every URL against the rebuild registry.
  *
@@ -21,7 +21,7 @@ const rebuildPaths = new Set(registry.routes.map(r => r.path));
 
 async function fetchSitemapXml() {
   return new Promise((resolve) => {
-    https.get('https://www.entirefm.com/sitemap.xml', { headers: { 'User-Agent': 'EntireFM-Rebuild-Auditor/1.0' } }, (res) => {
+    https.get('https://www.tafm.co.uk/sitemap.xml', { headers: { 'User-Agent': 'TAFM-Rebuild-Auditor/1.0' } }, (res) => {
       let data = '';
       res.on('data', (chunk) => (data += chunk));
       res.on('end', () => resolve(data));
@@ -34,7 +34,7 @@ async function fetchSitemapXml() {
 
 async function fetchUrl(urlStr) {
   return new Promise((resolve) => {
-    https.get(urlStr, { timeout: 10000, headers: { 'User-Agent': 'EntireFM-Rebuild-Auditor/1.0' } }, (res) => {
+    https.get(urlStr, { timeout: 10000, headers: { 'User-Agent': 'TAFM-Rebuild-Auditor/1.0' } }, (res) => {
       let data = '';
       res.on('data', (chunk) => (data += chunk));
       res.on('end', () => {
@@ -145,7 +145,7 @@ async function fetchUrl(urlStr) {
       `"XML Sitemap & Live Crawl"`,
       `"200"`,
       `"${liveUrl}"`,
-      `"${pathName.replace('/', '').replace(/-/g, ' ')} | Entire FM"`,
+      `"${pathName.replace('/', '').replace(/-/g, ' ')} | TAFM"`,
       `"${pathName.replace('/', '').replace(/-/g, ' ')}"`,
       `"${liveUrl}"`,
       `"index, follow"`,
@@ -169,9 +169,9 @@ async function fetchUrl(urlStr) {
 
   // Write gap report
   const gapMd = `# CURRENT ESTATE GAP REPORT
-## EntireFM SEO Rebuild — Phase 09R
+## TAFM SEO Rebuild — Phase 09R
 **Generated:** 2026-08-22  
-**Source:** Real crawl of \`https://www.entirefm.com/sitemap.xml\` (${uniqueUrls.length} URLs).
+**Source:** Real crawl of \`https://www.tafm.co.uk/sitemap.xml\` (${uniqueUrls.length} URLs).
 
 ---
 

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM UNIFIED OPERATIONS PLATFORM
+ * TAFM UNIFIED OPERATIONS PLATFORM
  * PHASE 0I-PRE FINAL PRODUCTION DATA VERIFICATION
  * ============================================================================
  * Executes the complete 35-point verification pass:
@@ -9,7 +9,7 @@
  * 4. Contractor onboarding status & non-eligibility gate
  * 5. Reimport idempotency & deduplication
  * 6. Change detection (Old -> New)
- * 7. Enriched EntireFM data conflict protection
+ * 7. Enriched TAFM data conflict protection
  * 8. Exact vs Fuzzy duplicate handling (human review, no auto-merge)
  * 9. Malformed CSV handling
  * 10. Formula injection security (=, +, -, @)
@@ -85,7 +85,7 @@ function assert(condition: boolean, title: string, details?: string) {
 function makeSession(overrides: Partial<UserSession> = {}): UserSession {
   return {
     personId: '00000000-0000-0000-0000-000000000099',
-    email: 'admin.verifier@entirefm.internal',
+    email: 'admin.verifier@tafm.internal',
     name: 'Platform Verification Officer',
     role: 'SUPER_ADMIN',
     orgId: '00000000-0000-0000-0000-000000000001',
@@ -98,7 +98,7 @@ function makeSession(overrides: Partial<UserSession> = {}): UserSession {
 async function runVerification() {
   await pgClient.connect();
   console.log('\n══════════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM PHASE 0I-PRE — FINAL PRODUCTION DATA VERIFICATION');
+  console.log('  TAFM PHASE 0I-PRE — FINAL PRODUCTION DATA VERIFICATION');
   console.log('  Target: tyrknahwlodspvzfkdzk.supabase.co (Remote Supabase)');
   console.log('══════════════════════════════════════════════════════════════════════\n');
 
@@ -107,12 +107,12 @@ async function runVerification() {
   // Ensure test verification actor exists in database for FK references
   await pgClient.query(`
     INSERT INTO public.organisations (id, code, name, org_type)
-    VALUES ('00000000-0000-0000-0000-000000000001', 'ENTIREFM-INT', 'EntireFM Internal Operations', 'ENTIREFM')
+    VALUES ('00000000-0000-0000-0000-000000000001', 'TAFM-INT', 'TAFM Internal Operations', 'ENTIREFM')
     ON CONFLICT (id) DO NOTHING
   `);
   await pgClient.query(`
     INSERT INTO public.persons (id, first_name, last_name, email, job_title, status)
-    VALUES ('00000000-0000-0000-0000-000000000099', 'Platform Verification', 'Officer', 'admin.verifier@entirefm.internal', 'Super Admin', 'ACTIVE')
+    VALUES ('00000000-0000-0000-0000-000000000099', 'Platform Verification', 'Officer', 'admin.verifier@tafm.internal', 'Super Admin', 'ACTIVE')
     ON CONFLICT (id) DO NOTHING
   `);
 

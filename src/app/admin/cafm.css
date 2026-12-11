@@ -1,13 +1,13 @@
 /**
- * ENTIRECAFM PRECISION DESIGN SYSTEM
+ * TAFM CAFM PRECISION DESIGN SYSTEM
  * ===================================
  * Swiss precision × Bloomberg operational density × High-end industrial control
  *
  * Core Principles:
- * - Pure White Canvas: #FFFFFF (Minimal #FAFAF8 secondary surface)
- * - Restrained Hairline Grid: #E8E8E5 dividers (1px)
- * - Typographic Hierarchy: #111111 primary, #6D6D68 secondary, #9A9A95 muted
- * - Surgical Orange Accent: #EA580C / #FF6B24
+ * - Pure White Canvas: #FFFFFF (Minimal #FBFBFA secondary surface)
+ * - Restrained Hairline Grid: #E4E7ED dividers (1px)
+ * - Typographic Hierarchy: #0b132b primary, #566378 secondary, #9A9A95 muted
+ * - Surgical Orange Accent: #FF7A00 / #FF9440
  * - Restrained Semantic States: Green (#15803D), Red (#DC2626), Amber (#D97706)
  * - Object-centric presentation: no floating card spam or bubble pills
  */
@@ -16,22 +16,22 @@
   /* Canvas & Surfaces */
   --cafm-canvas: #FFFFFF;
   --cafm-surface: #FFFFFF;
-  --cafm-surface-subtle: #FAFAF8;
+  --cafm-surface-subtle: #FBFBFA;
   --cafm-surface-elevated: #FFFFFF;
-  --cafm-border: #E8E8E5;
-  --cafm-border-strong: #D4D4D0;
+  --cafm-border: #E4E7ED;
+  --cafm-border-strong: #CFD5E0;
 
   /* Typography */
-  --cafm-text-primary: #111111;
-  --cafm-text-secondary: #6D6D68;
+  --cafm-text-primary: #0b132b;
+  --cafm-text-secondary: #566378;
   --cafm-text-muted: #9A9A95;
   --cafm-text-inverse: #FFFFFF;
 
   /* Operational Accent (Surgical Orange) */
-  --cafm-orange: #EA580C;
-  --cafm-orange-hover: #C2410C;
+  --cafm-orange: #FF7A00;
+  --cafm-orange-hover: #E86A00;
   --cafm-orange-subtle: #FFF7ED;
-  --cafm-orange-border: #FED7AA;
+  --cafm-orange-border: #FFD6AD;
 
   /* Semantic Operational States */
   --cafm-green: #15803D;
@@ -52,9 +52,9 @@
   --cafm-blue: #1D4ED8;
   --cafm-blue-bg: #EFF6FF;
   --cafm-blue-border: #BFDBFE;
-  --cafm-blue-dot: #2563EB;
+  --cafm-blue-dot: #FF7A00;
 
-  --cafm-neutral: #475569;
+  --cafm-neutral: #566378;
   --cafm-neutral-bg: #F8FAFC;
   --cafm-neutral-border: #E2E8F0;
 
@@ -168,7 +168,7 @@
   transform: translateY(0.5px);
 }
 
-/* ── EntireCAFM Precision Enterprise Cards & Panels ────────────────────── */
+/* ── TAFM CAFM Precision Enterprise Cards & Panels ────────────────────── */
 .cafm-card {
   background-color: var(--cafm-surface);
   border: 1px solid var(--cafm-border);
@@ -236,17 +236,17 @@
   background-color: #ffffff !important;
 }
 
-/* 2. Dark border hairlines → precision light hairlines (#E8E8E5) */
+/* 2. Dark border hairlines → precision light hairlines (#E4E7ED) */
 .cafm-app [class*="border-brand-edge-dark"] {
-  border-color: #E8E8E5 !important;
+  border-color: #E4E7ED !important;
 }
 .cafm-app [class*="divide-brand-edge-dark"] > * + * {
-  border-color: #E8E8E5 !important;
+  border-color: #E4E7ED !important;
 }
 
 /* 3. Off-white / mist text → charcoal contrast hierarchy */
 .cafm-app [class*="text-brand-mist"] {
-  color: #6D6D68 !important;
+  color: #566378 !important;
 }
 .cafm-app [class*="text-brand-silver"] {
   color: #9A9A95 !important;
@@ -254,18 +254,18 @@
 
 /* 4. text-white INSIDE formerly-dark containers → charcoal
    Exceptions: buttons and badges with coloured backgrounds are excluded via
-   parent class matching (those sit under bg-brand-electric / bg-[#EA580C], etc.) */
+   parent class matching (those sit under bg-brand-electric / bg-[#FF7A00], etc.) */
 .cafm-app [class*="bg-brand-carbon"] .text-white,
 .cafm-app [class*="bg-brand-void"] .text-white,
 .cafm-app [class*="bg-brand-graphite"] .text-white {
-  color: #111111 !important;
+  color: #0b132b !important;
 }
 
 /* 5. Hover states on dark-to-light mapped containers → subtle grey tint */
 .cafm-app [class*="hover:bg-brand-void"]:hover,
 .cafm-app [class*="hover:bg-brand-edge-dark"]:hover,
 .cafm-app [class*="hover:bg-brand-carbon"]:hover {
-  background-color: #F5F5F3 !important;
+  background-color: #F7F7F6 !important;
 }
 
 /* 6. Dark semantic status pill colours → light equivalents */
@@ -293,7 +293,7 @@
 .cafm-app [class*="bg-slate-900"] {
   background-color: #F8FAFC !important;
 }
-.cafm-app .text-zinc-400 { color: #6D6D68 !important; }
+.cafm-app .text-zinc-400 { color: #566378 !important; }
 .cafm-app [class*="border-zinc-800"] { border-color: #E2E8F0 !important; }
 
 

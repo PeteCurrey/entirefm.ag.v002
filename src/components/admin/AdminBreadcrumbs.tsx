@@ -30,10 +30,10 @@ const ROUTE_MAP: Record<string, { domain: string; module: string }> = {
   // Estate & Clients
   '/admin/estate/clients': { domain: 'Estate & Clients', module: 'Clients Hub' },
   '/admin/estate/sites': { domain: 'Estate & Clients', module: 'Managed Sites (Site 360)' },
-  '/admin/estate/spaces': { domain: 'Estate & Clients', module: 'Buildings & Spaces' },
+  '/admin/estate/buildings-spaces': { domain: 'Estate & Clients', module: 'Buildings & Spaces' },
   '/admin/estate/assets': { domain: 'Estate & Clients', module: 'Asset Registry' },
   '/admin/estate/contracts': { domain: 'Estate & Clients', module: 'Contracts & SLAs' },
-  '/admin/estate/team': { domain: 'Estate & Clients', module: 'EntireFM Team' },
+  '/admin/estate/team': { domain: 'Estate & Clients', module: 'TAFM Team' },
   '/admin/estate/imports': { domain: 'Estate & Clients', module: 'Data Import Centre' },
 
   // Planned Maintenance
@@ -46,51 +46,39 @@ const ROUTE_MAP: Record<string, { domain: string; module: string }> = {
   // Commercial
   '/admin/commercial': { domain: 'Commercial', module: 'Commercial Hub' },
   '/admin/commercial/quotes': { domain: 'Commercial', module: 'Quotes & Proposals' },
-  '/admin/commercial/sales-pipeline': { domain: 'Commercial', module: 'Sales Pipeline' },
-  '/admin/commercial/tenders': { domain: 'Commercial', module: 'Tenders & Bids' },
+  '/admin/commercial/pipeline': { domain: 'Commercial', module: 'Sales Pipeline' },
+  '/admin/intelligence/tenders': { domain: 'Commercial', module: 'Tenders & Bids' },
   '/admin/commercial/rate-cards': { domain: 'Commercial', module: 'Rate Cards & Margins' },
-  '/admin/commercial/calculator': { domain: 'Commercial', module: 'Commercial Calculator' },
-  '/admin/commercial/procurement': { domain: 'Commercial', module: 'Procurement & POs' },
-  '/admin/commercial/margins': { domain: 'Commercial', module: 'Margin Analysis' },
 
   // Supply Chain & Engineers
   '/admin/suppliers/directory': { domain: 'Supply Chain & Engineers', module: 'Supply Chain Directory' },
   '/admin/suppliers/applications': { domain: 'Supply Chain & Engineers', module: 'Contractor Applications' },
   '/admin/suppliers/workforce': { domain: 'Supply Chain & Engineers', module: 'Engineer Workforce' },
-  '/admin/suppliers/rates': { domain: 'Supply Chain & Engineers', module: 'Rate Agreements' },
-  '/admin/suppliers/scorecards': { domain: 'Supply Chain & Engineers', module: 'Performance Scorecards' },
-  '/admin/suppliers/tiering': { domain: 'Supply Chain & Engineers', module: 'Subcontractor Tiering' },
+  '/admin/suppliers/agreements': { domain: 'Supply Chain & Engineers', module: 'Rate Agreements' },
+  '/admin/suppliers/performance/scorecards': { domain: 'Supply Chain & Engineers', module: 'Performance Scorecards' },
 
   // Compliance & Assurance
-  '/admin/compliance/dashboard': { domain: 'Compliance & Assurance', module: 'Compliance Matrix' },
-  '/admin/compliance/documents': { domain: 'Compliance & Assurance', module: 'Certificates & Docs' },
+  '/admin/compliance': { domain: 'Compliance & Assurance', module: 'Compliance Matrix' },
+  '/admin/compliance/certificates': { domain: 'Compliance & Assurance', module: 'Certificates & Docs' },
   '/admin/compliance/audits': { domain: 'Compliance & Assurance', module: 'Audits & Inspections' },
-  '/admin/compliance/h-and-s': { domain: 'Compliance & Assurance', module: 'RAMS & H&S' },
-  '/admin/compliance/insurance': { domain: 'Compliance & Assurance', module: 'Insurance Registers' },
-  '/admin/compliance/remedial': { domain: 'Compliance & Assurance', module: 'Remedial Actions' },
-  '/admin/compliance/contractor': { domain: 'Compliance & Assurance', module: 'Contractor Compliance' },
+  '/admin/suppliers/rams': { domain: 'Compliance & Assurance', module: 'RAMS & H&S' },
+  '/admin/compliance/exceptions': { domain: 'Compliance & Assurance', module: 'Remedial Actions' },
+  '/admin/suppliers/compliance': { domain: 'Compliance & Assurance', module: 'Contractor Compliance' },
 
   // Finance & Invoicing
-  '/admin/finance/billing': { domain: 'Finance & Invoicing', module: 'Unbilled Work Records' },
+  '/admin/finance/billing-ready': { domain: 'Finance & Invoicing', module: 'Unbilled Work Records' },
   '/admin/finance/client-invoices': { domain: 'Finance & Invoicing', module: 'Client Invoices' },
-  '/admin/finance/contractor-pay': { domain: 'Finance & Invoicing', module: 'Contractor Pay Applications' },
-  '/admin/finance/credit-control': { domain: 'Finance & Invoicing', module: 'Credit Control' },
-  '/admin/finance/xero': { domain: 'Finance & Invoicing', module: 'Xero Sync & Status' },
+  '/admin/finance/supplier-invoices': { domain: 'Finance & Invoicing', module: 'Contractor Pay Applications' },
+  '/admin/integrations/xero': { domain: 'Finance & Invoicing', module: 'Xero Sync & Status' },
 
   // Intelligence & Reporting
-  '/admin/intelligence/kpis': { domain: 'Intelligence & Reporting', module: 'Executive KPI Dashboard' },
-  '/admin/intelligence/sla-analytics': { domain: 'Intelligence & Reporting', module: 'SLA Analytics' },
-  '/admin/intelligence/reports': { domain: 'Intelligence & Reporting', module: 'Scheduled Reports' },
-  '/admin/intelligence/profitability': { domain: 'Intelligence & Reporting', module: 'Contract Profitability' },
-  '/admin/intelligence/site-performance': { domain: 'Intelligence & Reporting', module: 'Site Performance' },
-  '/admin/intelligence/audit-log': { domain: 'Intelligence & Reporting', module: 'Audit Log' },
+  '/admin/intelligence': { domain: 'Intelligence & Reporting', module: 'Executive KPI Dashboard' },
+  '/admin/platform/audit': { domain: 'Intelligence & Reporting', module: 'Audit Log' },
 
   // System & Administration
-  '/admin/system/users': { domain: 'System & Administration', module: 'Users & Permissions' },
-  '/admin/system/settings': { domain: 'System & Administration', module: 'System Settings' },
-  '/admin/system/integrations': { domain: 'System & Administration', module: 'Integrations & Webhooks' },
-  '/admin/system/automations': { domain: 'System & Administration', module: 'Automation Rules' },
-  '/admin/system/backups': { domain: 'System & Administration', module: 'Backups & Archival' },
+  '/admin/platform/users': { domain: 'System & Administration', module: 'Users & Permissions' },
+  '/admin/platform/settings': { domain: 'System & Administration', module: 'System Settings' },
+  '/admin/platform/integrations': { domain: 'System & Administration', module: 'Integrations & Webhooks' },
 };
 
 export function AdminBreadcrumbs() {
@@ -133,14 +121,14 @@ export function AdminBreadcrumbs() {
     const segments = pathname.replace('/admin', '').split('/').filter(Boolean);
     if (segments.length === 0) return null;
     return (
-      <nav aria-label="Breadcrumb" className="mb-4 flex items-center gap-1.5 text-[11.5px] text-[#6D6D68]">
-        <Link href="/admin" className="hover:text-[#111111] transition-colors">
+      <nav aria-label="Breadcrumb" className="mb-4 flex items-center gap-1.5 text-[11.5px] text-[#566378]">
+        <Link href="/admin" className="hover:text-[#0b132b] transition-colors">
           Admin
         </Link>
         {segments.map((seg, idx) => (
           <React.Fragment key={idx}>
             <ChevronRight className="h-3 w-3 text-[#9A9A95]" />
-            <span className={idx === segments.length - 1 ? 'font-medium text-[#111111]' : ''}>
+            <span className={idx === segments.length - 1 ? 'font-medium text-[#0b132b]' : ''}>
               {seg.charAt(0).toUpperCase() + seg.slice(1).replace(/-/g, ' ')}
             </span>
           </React.Fragment>
@@ -162,10 +150,10 @@ export function AdminBreadcrumbs() {
     : null;
 
   return (
-    <nav aria-label="Breadcrumb" className="mb-4 flex items-center gap-1.5 text-[11.5px] text-[#6D6D68]">
+    <nav aria-label="Breadcrumb" className="mb-4 flex items-center gap-1.5 text-[11.5px] text-[#566378]">
       <Link
         href="/admin"
-        className="flex items-center gap-1 hover:text-[#111111] transition-colors"
+        className="flex items-center gap-1 hover:text-[#0b132b] transition-colors"
         title="Command Centre"
       >
         <Home className="h-3 w-3 text-[#9A9A95]" />
@@ -177,18 +165,18 @@ export function AdminBreadcrumbs() {
       {remainingPath || subFilterLabel ? (
         <Link
           href={matchedMeta.moduleHref}
-          className="hover:text-[#111111] transition-colors"
+          className="hover:text-[#0b132b] transition-colors"
         >
           {matchedMeta.module}
         </Link>
       ) : (
-        <span className="font-medium text-[#111111]">{matchedMeta.module}</span>
+        <span className="font-medium text-[#0b132b]">{matchedMeta.module}</span>
       )}
 
       {subFilterLabel && (
         <>
           <ChevronRight className="h-3 w-3 text-[#9A9A95]" />
-          <span className="font-medium text-[#EA580C] bg-[#EA580C]/10 px-1.5 py-0.5 rounded-[4px] text-[11px]">
+          <span className="font-medium text-[#FF7A00] bg-[#FF7A00]/10 px-1.5 py-0.5 rounded-[4px] text-[11px]">
             {subFilterLabel}
           </span>
         </>
@@ -197,7 +185,7 @@ export function AdminBreadcrumbs() {
       {remainingPath && (
         <>
           <ChevronRight className="h-3 w-3 text-[#9A9A95]" />
-          <span className="font-mono font-medium text-[#111111] bg-[#FAFAF8] border border-[#E8E8E5] px-1.5 py-0.5 rounded-[4px] text-[11px]">
+          <span className="font-mono font-medium text-[#0b132b] bg-[#FBFBFA] border border-[#E4E7ED] px-1.5 py-0.5 rounded-[4px] text-[11px]">
             {remainingPath}
           </span>
         </>

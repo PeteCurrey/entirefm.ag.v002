@@ -1,5 +1,5 @@
 /**
- * ENTIRECAFM TALK TO QUOTE — END-TO-END VERIFICATION SUITE
+ * TAFM CAFM TALK TO QUOTE — END-TO-END VERIFICATION SUITE
  * ========================================================
  * Tests the 10 commercial scenarios specified in the production brief.
  */
@@ -22,7 +22,7 @@ import { Quote } from '../src/server/commercial';
 
 async function runAllTests() {
   console.log('═══════════════════════════════════════════════════════════════════');
-  console.log('  ENTIRECAFM TALK TO QUOTE — PRODUCTION TEST SUITE');
+  console.log('  TAFM CAFM TALK TO QUOTE — PRODUCTION TEST SUITE');
   console.log('═══════════════════════════════════════════════════════════════════\n');
 
   let passed = 0;
@@ -47,7 +47,7 @@ async function runAllTests() {
     role: 'ENGINEER',
     permissions: ['quote:create', 'operations:read'],
     scopes: [],
-    email: 'dave.smith@entirefm.com',
+    email: 'dave.smith@tafm.co.uk',
   };
 
   // ──────────────────────────────────────────────────────────────────────────
@@ -340,7 +340,7 @@ async function runAllTests() {
 
     assert(
       html.includes('Entire<span class="logo-accent">FM</span>'),
-      'Test 9.1: PDF includes EntireFM brand header'
+      'Test 9.1: PDF includes TAFM brand header'
     );
     assert(
       html.includes('QT-2026-99001'),

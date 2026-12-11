@@ -97,22 +97,22 @@ export function LeadsWorkspaceClient({ initialLeads, totalCount }: LeadsWorkspac
   return (
     <div className="space-y-5">
       {/* Header Bar */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E8E8E5] pb-5">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E4E7ED] pb-5">
         <div>
-          <div className="text-[10.5px] font-normal uppercase tracking-wider text-[#EA580C]">
+          <div className="text-[10.5px] font-normal uppercase tracking-wider text-[#FF7A00]">
             COMMERCIAL PIPELINE &amp; QUALIFICATION
           </div>
-          <h1 className="text-2xl font-extralight text-[#111111] tracking-tight mt-0.5">
+          <h1 className="text-2xl font-extralight text-[#0b132b] tracking-tight mt-0.5">
             Inbound Leads
           </h1>
-          <p className="text-[13px] text-[#6D6D68] mt-0.5">
+          <p className="text-[13px] text-[#566378] mt-0.5">
             Track, qualify, and convert inbound commercial estate opportunities with multi-touch attribution.
           </p>
         </div>
         <div className="flex items-center gap-2">
           <Link
             href="/admin/growth"
-            className="inline-flex items-center gap-1.5 rounded-[6px] border border-[#E8E8E5] bg-[#FFFFFF] px-3 py-1.5 text-[12px] font-normal text-[#6D6D68] hover:border-[#D4D4D0] hover:text-[#111111] transition-all"
+            className="inline-flex items-center gap-1.5 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] px-3 py-1.5 text-[12px] font-normal text-[#566378] hover:border-[#CFD5E0] hover:text-[#0b132b] transition-all"
           >
             ← Growth Overview
           </Link>
@@ -131,14 +131,14 @@ export function LeadsWorkspaceClient({ initialLeads, totalCount }: LeadsWorkspac
                 onClick={() => setActiveTab(tab.id)}
                 className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[6px] text-[12px] font-normal transition-colors ${
                   isActive
-                    ? 'bg-[#111111] text-white shadow-xs'
-                    : 'text-[#6D6D68] hover:text-[#111111] hover:bg-[#FAFAF8]'
+                    ? 'bg-[#0b132b] text-white shadow-xs'
+                    : 'text-[#566378] hover:text-[#0b132b] hover:bg-[#FBFBFA]'
                 }`}
               >
                 <span>{tab.label}</span>
                 <span
                   className={`text-[10px] font-normal px-1.5 py-0.2 rounded ${
-                    isActive ? 'bg-white/20 text-white' : 'bg-[#E8E8E5] text-[#6D6D68]'
+                    isActive ? 'bg-white/20 text-white' : 'bg-[#E4E7ED] text-[#566378]'
                   }`}
                 >
                   {tab.count}
@@ -154,7 +154,7 @@ export function LeadsWorkspaceClient({ initialLeads, totalCount }: LeadsWorkspac
             <select
               value={serviceFilter}
               onChange={(e) => setServiceFilter(e.target.value)}
-              className="rounded-[6px] border border-[#E8E8E5] bg-[#FFFFFF] px-2.5 py-1.5 text-[12px] text-[#111111] focus:border-[#EA580C] focus:outline-none"
+              className="rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] px-2.5 py-1.5 text-[12px] text-[#0b132b] focus:border-[#FF7A00] focus:outline-none"
             >
               <option value="ALL">All Services</option>
               {services.map((s) => (
@@ -170,7 +170,7 @@ export function LeadsWorkspaceClient({ initialLeads, totalCount }: LeadsWorkspac
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search leads, companies…"
-              className="w-full rounded-[6px] border border-[#E8E8E5] bg-[#FFFFFF] pl-9 pr-3 py-1.5 text-[12px] text-[#111111] placeholder-[#9A9A95] focus:border-[#EA580C] focus:outline-none"
+              className="w-full rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] pl-9 pr-3 py-1.5 text-[12px] text-[#0b132b] placeholder-[#9A9A95] focus:border-[#FF7A00] focus:outline-none"
             />
           </div>
 
@@ -182,17 +182,17 @@ export function LeadsWorkspaceClient({ initialLeads, totalCount }: LeadsWorkspac
 
       {/* Enterprise Data Table */}
       {filteredLeads.length === 0 ? (
-        <div className="rounded-[8px] border border-dashed border-[#E8E8E5] bg-[#FFFFFF] p-12 text-center">
+        <div className="rounded-[8px] border border-dashed border-[#E4E7ED] bg-[#FFFFFF] p-12 text-center">
           <div className="font-normal text-[11px] text-[#9A9A95] uppercase">No matching inbound records</div>
-          <p className="text-[12.5px] text-[#6D6D68] mt-1 max-w-sm mx-auto">
+          <p className="text-[12.5px] text-[#566378] mt-1 max-w-sm mx-auto">
             Submissions via geographic, service, and interactive tool pages will populate here with multi-touch attribution.
           </p>
         </div>
       ) : (
-        <div className="overflow-x-auto rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] shadow-xs">
+        <div className="overflow-x-auto rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-xs">
           <table className="w-full min-w-[55rem] border-collapse text-left text-[12.5px]">
             <thead>
-              <tr className="border-b border-[#E8E8E5] bg-[#FAFAF8] text-[11px] font-normal text-[#6D6D68] uppercase tracking-wider">
+              <tr className="border-b border-[#E4E7ED] bg-[#FBFBFA] text-[11px] font-normal text-[#566378] uppercase tracking-wider">
                 <th className="py-3 px-4">Received</th>
                 <th className="py-3 px-4">Contact / Company</th>
                 <th className="py-3 px-4">Requirement</th>
@@ -201,7 +201,7 @@ export function LeadsWorkspaceClient({ initialLeads, totalCount }: LeadsWorkspac
                 <th className="py-3 px-4 text-right">Action</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E8E8E5]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {filteredLeads.map((l) => {
                 const status = (l.qualification_status || 'NEW').toUpperCase();
                 const statusType: 'new' | 'active' | 'warning' | 'neutral' | 'completed' =
@@ -216,9 +216,9 @@ export function LeadsWorkspaceClient({ initialLeads, totalCount }: LeadsWorkspac
                 return (
                   <tr
                     key={l.id || l.enquiry_id}
-                    className="hover:bg-[#FAFAF8] transition-colors group"
+                    className="hover:bg-[#FBFBFA] transition-colors group"
                   >
-                    <td className="py-3.5 px-4 font-normal text-[11.5px] text-[#6D6D68] whitespace-nowrap">
+                    <td className="py-3.5 px-4 font-normal text-[11.5px] text-[#566378] whitespace-nowrap">
                       {new Date(l.received_at).toLocaleDateString('en-GB', {
                         day: '2-digit',
                         month: 'short',
@@ -227,23 +227,23 @@ export function LeadsWorkspaceClient({ initialLeads, totalCount }: LeadsWorkspac
                       })}
                     </td>
                     <td className="py-3.5 px-4">
-                      <div className="font-light text-[13.5px] text-[#111111] group-hover:text-[#EA580C] transition-colors">
+                      <div className="font-light text-[13.5px] text-[#0b132b] group-hover:text-[#FF7A00] transition-colors">
                         {l.name}
                       </div>
-                      <div className="text-[11.5px] text-[#6D6D68]">
+                      <div className="text-[11.5px] text-[#566378]">
                         {l.company ? `${l.company} · ` : ''}{l.email}
                       </div>
                     </td>
                     <td className="py-3.5 px-4">
-                      <div className="text-[#111111] font-normal">
+                      <div className="text-[#0b132b] font-normal">
                         {l.service || 'Planned PPM & Facilities Management'}
                       </div>
-                      <div className="text-[11.5px] text-[#6D6D68]">
+                      <div className="text-[11.5px] text-[#566378]">
                         {l.location || 'United Kingdom'}
                       </div>
                     </td>
                     <td className="py-3.5 px-4">
-                      <div className="font-normal text-[11px] text-[#6D6D68] truncate max-w-xs">
+                      <div className="font-normal text-[11px] text-[#566378] truncate max-w-xs">
                         {l.first_touch_url || l.landing_page || '/'}
                       </div>
                       <div className="text-[10.5px] text-[#9A9A95] font-normal mt-0.5">
@@ -255,7 +255,7 @@ export function LeadsWorkspaceClient({ initialLeads, totalCount }: LeadsWorkspac
                         <StatusDot
                           status={statusType}
                           label={
-                            <span className="font-medium text-[11px] uppercase tracking-wider text-[#111111]">
+                            <span className="font-medium text-[11px] uppercase tracking-wider text-[#0b132b]">
                               {status}
                             </span>
                           }
@@ -277,7 +277,7 @@ export function LeadsWorkspaceClient({ initialLeads, totalCount }: LeadsWorkspac
                       <div className="flex items-center justify-end gap-3">
                         <Link
                           href={`/admin/growth/leads/${l.id}`}
-                          className="inline-flex items-center gap-1 text-[12px] font-normal text-[#EA580C] hover:text-[#C2410C] hover:underline"
+                          className="inline-flex items-center gap-1 text-[12px] font-normal text-[#FF7A00] hover:text-[#E86A00] hover:underline"
                         >
                           <span>View</span>
                           <ArrowRight className="h-3 w-3" />

@@ -4,7 +4,7 @@ import { getCurrentSession } from '@/server/identity';
 import { listSupplierUsersByOrg } from '@/server/suppliers/supplier-auth-store';
 
 export const metadata = {
-  title: 'Supplier Team & Users | EntireFM Partner Network',
+  title: { absolute: 'Supplier Team & Users | TAFM Partner Network' },
   description: 'Manage authorised portal users for your supplier organisation.',
 };
 

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PHASE 0L — PREDICTIVE FOUNDATION TESTS
+ * TAFM PHASE 0L — PREDICTIVE FOUNDATION TESTS
  * =================================================
  * Tests: model registry, feature registry, state machine, dataset governance,
  *        temporal isolation enforcement, approval records, drift events,

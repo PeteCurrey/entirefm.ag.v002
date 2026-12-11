@@ -14,9 +14,9 @@ import { ArrowRight, CheckCircle2, FileText, Upload, Clock, UserCheck, ShieldChe
 import { generateRouteMetadata } from '@/lib/metadata/generate-metadata';
 
 export const metadata: Metadata = generateRouteMetadata('/suppliers/onboarding', {
-  title: 'Supplier Onboarding Journey & Mobilisation Protocol | EntireFM',
+  title: 'Supplier Onboarding Journey & Mobilisation Protocol | TAFM',
   description:
-    'Learn about EntireFM’s structured 4-phase supplier onboarding protocol, document vault due diligence, dual-control banking security, and digital CAFM dispatch activation.',
+    'Learn about TAFM’s structured 4-phase supplier onboarding protocol, document vault due diligence, dual-control banking security, and digital CAFM dispatch activation.',
 });
 
 export default function OnboardingPage() {
@@ -37,8 +37,8 @@ export default function OnboardingPage() {
           title="Structured onboarding."
           subtitle="Seamless work allocation."
           intro="Our onboarding framework is designed to get qualified contractors and specialist SMEs approved efficiently while ensuring total regulatory and commercial compliance."
-          imageSrc="/images/editorial/entirefm-switchroom-survey-2000w.webp"
-          imageAlt="EntireFM compliance onboarding team reviewing supplier documentation"
+          imageSrc="/images/tafm/tafm-electrical-engineer-switchboard.jpg"
+          imageAlt="TAFM compliance onboarding team reviewing supplier documentation"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Start Supplier Application', href: '/suppliers/apply' }}
           secondaryCta={{ label: 'Review Required Documents', href: '/suppliers/compliance' }}
@@ -58,7 +58,7 @@ export default function OnboardingPage() {
         <ContractorPackShowcase
           eyebrow="MOBILISATION &amp; ON-SITE ACCREDITATION"
           title="Contractor Welcome Pack &amp; Verified Operative ID"
-          subtitle="During Phase 4 (Mobilisation), approved suppliers receive their physical welcome pack, branded PPE, and QR-verified ID cards for site access across EntireFM client properties."
+          subtitle="During Phase 4 (Mobilisation), approved suppliers receive their physical welcome pack, branded PPE, and QR-verified ID cards for site access across TAFM client properties."
         />
 
         {/* 3. DUAL-CONTROL BANKING VERIFICATION & ANTI-FRAUD SECTION */}
@@ -71,7 +71,7 @@ export default function OnboardingPage() {
                   Dual-Control Bank Mandate Verification
                 </h2>
                 <p className="text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-                  Supplier payment security is of paramount importance. To protect our supply chain from invoice fraud, CEO impersonation, and fraudulent mandate change requests, EntireFM enforces a strict dual-control protocol.
+                  Supplier payment security is of paramount importance. To protect our supply chain from invoice fraud, CEO impersonation, and fraudulent mandate change requests, TAFM enforces a strict dual-control protocol.
                 </p>
 
                 <div className="space-y-3 pt-2">

@@ -7,5 +7,5 @@
  * that env var may be overridden to a staging or preview URL.
  */
 
-export const PRODUCTION_CANONICAL_HOST = 'https://www.entirefm.com' as const;
-export const PRODUCTION_HOSTNAME = 'www.entirefm.com' as const;
+export const PRODUCTION_CANONICAL_HOST = 'https://www.tafm.co.uk' as const;
+export const PRODUCTION_HOSTNAME = 'www.tafm.co.uk' as const;

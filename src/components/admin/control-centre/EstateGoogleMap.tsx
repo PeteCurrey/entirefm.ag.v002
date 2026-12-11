@@ -110,27 +110,27 @@ interface SiteMarkerData extends SiteWithTelemetry {
 
 function buildMapStyle(): google.maps.MapTypeStyle[] {
   return [
-    { elementType: 'geometry', stylers: [{ color: '#f5f5f3' }] },
+    { elementType: 'geometry', stylers: [{ color: '#f7f7f6' }] },
     { elementType: 'labels.icon', stylers: [{ visibility: 'off' }] },
-    { elementType: 'labels.text.fill', stylers: [{ color: '#6d6d68' }] },
+    { elementType: 'labels.text.fill', stylers: [{ color: '#566378' }] },
     { elementType: 'labels.text.stroke', stylers: [{ color: '#ffffff' }] },
-    { featureType: 'administrative', elementType: 'geometry', stylers: [{ color: '#e8e8e5' }] },
-    { featureType: 'administrative.country', elementType: 'labels.text.fill', stylers: [{ color: '#111111' }] },
-    { featureType: 'administrative.locality', elementType: 'labels.text.fill', stylers: [{ color: '#111111' }] },
+    { featureType: 'administrative', elementType: 'geometry', stylers: [{ color: '#e4e7ed' }] },
+    { featureType: 'administrative.country', elementType: 'labels.text.fill', stylers: [{ color: '#0b132b' }] },
+    { featureType: 'administrative.locality', elementType: 'labels.text.fill', stylers: [{ color: '#0b132b' }] },
     { featureType: 'poi', stylers: [{ visibility: 'off' }] },
-    { featureType: 'road', elementType: 'geometry', stylers: [{ color: '#e8e8e5' }] },
-    { featureType: 'road', elementType: 'geometry.stroke', stylers: [{ color: '#d4d4d0' }] },
-    { featureType: 'road', elementType: 'labels.text.fill', stylers: [{ color: '#9b9b97' }] },
-    { featureType: 'road.highway', elementType: 'geometry', stylers: [{ color: '#d4d4d0' }] },
+    { featureType: 'road', elementType: 'geometry', stylers: [{ color: '#e4e7ed' }] },
+    { featureType: 'road', elementType: 'geometry.stroke', stylers: [{ color: '#cfd5e0' }] },
+    { featureType: 'road', elementType: 'labels.text.fill', stylers: [{ color: '#8b96a7' }] },
+    { featureType: 'road.highway', elementType: 'geometry', stylers: [{ color: '#cfd5e0' }] },
     { featureType: 'road.highway', elementType: 'geometry.stroke', stylers: [{ color: '#c0c0bc' }] },
     { featureType: 'transit', stylers: [{ visibility: 'off' }] },
     { featureType: 'water', elementType: 'geometry', stylers: [{ color: '#dce8f0' }] },
-    { featureType: 'water', elementType: 'labels.text.fill', stylers: [{ color: '#9b9b97' }] },
+    { featureType: 'water', elementType: 'labels.text.fill', stylers: [{ color: '#8b96a7' }] },
   ];
 }
 
 function getMarkerColors(site: SiteWithTelemetry, isSelected: boolean) {
-  if (isSelected) return { fill: '#EA580C', stroke: '#C2410C' };
+  if (isSelected) return { fill: '#FF7A00', stroke: '#E86A00' };
   if (site.healthStatus === 'CRITICAL') return { fill: '#DC2626', stroke: '#B91C1C' };
   if (site.healthStatus === 'WARNING') return { fill: '#D97706', stroke: '#B45309' };
   return { fill: '#16A34A', stroke: '#15803D' };
@@ -155,22 +155,22 @@ function buildMarkerIcon(
 
 const PRIORITY_LABELS: Record<string, { label: string; color: string; bg: string }> = {
   P1_CRITICAL: { label: 'P1 Critical', color: '#B91C1C', bg: '#FEF2F2' },
-  P2_HIGH: { label: 'P2 High', color: '#C2410C', bg: '#FFF7ED' },
+  P2_HIGH: { label: 'P2 High', color: '#E86A00', bg: '#FFF7ED' },
   P3_MEDIUM: { label: 'P3 Medium', color: '#B45309', bg: '#FFFBEB' },
   P4_LOW: { label: 'P4 Low', color: '#166534', bg: '#F0FDF4' },
-  P5_SCHEDULED: { label: 'Scheduled', color: '#6D6D68', bg: '#F5F5F3' },
+  P5_SCHEDULED: { label: 'Scheduled', color: '#566378', bg: '#F7F7F6' },
 };
 
 const STATUS_LABELS: Record<string, { label: string; bg: string; text: string }> = {
-  DRAFT: { label: 'Draft', bg: '#F5F5F3', text: '#6D6D68' },
+  DRAFT: { label: 'Draft', bg: '#F7F7F6', text: '#566378' },
   OPEN: { label: 'Open', bg: '#EFF6FF', text: '#1D4ED8' },
   ISSUED: { label: 'Issued', bg: '#F0FDF4', text: '#15803D' },
   ACCEPTED: { label: 'Accepted', bg: '#F0FDF4', text: '#15803D' },
   SCHEDULED: { label: 'Scheduled', bg: '#FAF5FF', text: '#7E22CE' },
-  IN_PROGRESS: { label: 'In Progress', bg: '#FFF7ED', text: '#C2410C' },
+  IN_PROGRESS: { label: 'In Progress', bg: '#FFF7ED', text: '#E86A00' },
   COMPLETION_PENDING: { label: 'Pending Sign-off', bg: '#FFFBEB', text: '#B45309' },
   COMPLETED: { label: 'Completed', bg: '#F0FDF4', text: '#166534' },
-  CLOSED: { label: 'Closed', bg: '#F5F5F3', text: '#9B9B97' },
+  CLOSED: { label: 'Closed', bg: '#F7F7F6', text: '#8B96A7' },
   CANCELLED: { label: 'Cancelled', bg: '#FEF2F2', text: '#991B1B' },
 };
 
@@ -224,7 +224,7 @@ function SiteJobsPopupPanel({
   return (
     <div className="flex flex-col h-full bg-white shadow-xl">
       {/* Panel Header */}
-      <div className="px-4 pt-4 pb-3 border-b border-[#E8E8E5] bg-[#FAFAF8] flex-shrink-0">
+      <div className="px-4 pt-4 pb-3 border-b border-[#E4E7ED] bg-[#FBFBFA] flex-shrink-0">
         <div className="flex items-start justify-between gap-2">
           <div className="flex-1 min-w-0">
             <div className="flex items-center gap-1.5 mb-1">
@@ -237,23 +237,23 @@ function SiteJobsPopupPanel({
                     : 'bg-[#16A34A]'
                 }`}
               />
-              <span className="text-[10px] uppercase font-medium tracking-wider text-[#6D6D68]">
+              <span className="text-[10px] uppercase font-medium tracking-wider text-[#566378]">
                 {site.site_code}
               </span>
               <span className="text-[#D0D0CD]">·</span>
-              <span className="text-[10px] text-[#6D6D68] uppercase font-normal">
+              <span className="text-[10px] text-[#566378] uppercase font-normal">
                 {site.city}
               </span>
             </div>
-            <h3 className="text-[14px] font-medium text-[#111111] truncate">{site.name}</h3>
-            <div className="flex items-center gap-1 mt-0.5 text-[11px] text-[#6D6D68]">
-              <MapPin className="h-3 w-3 flex-shrink-0 text-[#9B9B97]" />
+            <h3 className="text-[14px] font-medium text-[#0b132b] truncate">{site.name}</h3>
+            <div className="flex items-center gap-1 mt-0.5 text-[11px] text-[#566378]">
+              <MapPin className="h-3 w-3 flex-shrink-0 text-[#8B96A7]" />
               <span className="truncate">{site.address_line1 || site.city}, {site.postcode}</span>
             </div>
           </div>
           <button
             onClick={onClose}
-            className="flex-shrink-0 p-1.5 rounded-[4px] text-[#9B9B97] hover:text-[#111111] hover:bg-[#F0F0EE] transition-colors"
+            className="flex-shrink-0 p-1.5 rounded-[4px] text-[#8B96A7] hover:text-[#0b132b] hover:bg-[#EFF0F3] transition-colors"
             title="Close jobs panel"
           >
             <X className="h-4 w-4" />
@@ -261,36 +261,36 @@ function SiteJobsPopupPanel({
         </div>
 
         {/* Telemetry Micro-Indicators */}
-        <div className="grid grid-cols-3 gap-1.5 mt-3 pt-2.5 border-t border-[#E8E8E5]">
-          <div className="bg-white rounded-[4px] border border-[#E8E8E5] p-1.5 text-center">
-            <div className="text-[9px] text-[#6D6D68] uppercase font-normal">Open Jobs</div>
-            <div className={`text-[13px] font-medium ${(site.openJobsCount || activeJobs.length) > 0 ? 'text-[#111111]' : 'text-[#9B9B97]'}`}>
+        <div className="grid grid-cols-3 gap-1.5 mt-3 pt-2.5 border-t border-[#E4E7ED]">
+          <div className="bg-white rounded-[4px] border border-[#E4E7ED] p-1.5 text-center">
+            <div className="text-[9px] text-[#566378] uppercase font-normal">Open Jobs</div>
+            <div className={`text-[13px] font-medium ${(site.openJobsCount || activeJobs.length) > 0 ? 'text-[#0b132b]' : 'text-[#8B96A7]'}`}>
               {activeJobs.length || site.openJobsCount || 0}
             </div>
           </div>
-          <div className="bg-white rounded-[4px] border border-[#E8E8E5] p-1.5 text-center">
-            <div className="text-[9px] text-[#6D6D68] uppercase font-normal">SLA</div>
+          <div className="bg-white rounded-[4px] border border-[#E4E7ED] p-1.5 text-center">
+            <div className="text-[9px] text-[#566378] uppercase font-normal">SLA</div>
             <div className="text-[13px] font-medium text-[#15803D]">
               {site.compliancePercent != null ? `${site.compliancePercent.toFixed(0)}%` : '98%'}
             </div>
           </div>
-          <div className="bg-white rounded-[4px] border border-[#E8E8E5] p-1.5 text-center">
-            <div className="text-[9px] text-[#6D6D68] uppercase font-normal">Techs</div>
-            <div className="text-[13px] font-medium text-[#EA580C]">
+          <div className="bg-white rounded-[4px] border border-[#E4E7ED] p-1.5 text-center">
+            <div className="text-[9px] text-[#566378] uppercase font-normal">Techs</div>
+            <div className="text-[13px] font-medium text-[#FF7A00]">
               {site.engineersPresent ?? 0}
             </div>
           </div>
         </div>
 
         {/* Tabs: Active vs All Jobs */}
-        <div className="flex items-center justify-between mt-3 pt-2 border-t border-[#E8E8E5]">
-          <div className="flex items-center gap-1 bg-[#F0F0EE] p-0.5 rounded-[4px]">
+        <div className="flex items-center justify-between mt-3 pt-2 border-t border-[#E4E7ED]">
+          <div className="flex items-center gap-1 bg-[#EFF0F3] p-0.5 rounded-[4px]">
             <button
               onClick={() => setActiveTab('ACTIVE')}
               className={`rounded-[3px] px-2 py-1 text-[10.5px] font-normal transition-colors ${
                 activeTab === 'ACTIVE'
-                  ? 'bg-white text-[#111111] shadow-xs'
-                  : 'text-[#6D6D68] hover:text-[#111111]'
+                  ? 'bg-white text-[#0b132b] shadow-xs'
+                  : 'text-[#566378] hover:text-[#0b132b]'
               }`}
             >
               Active Jobs ({activeJobs.length})
@@ -299,8 +299,8 @@ function SiteJobsPopupPanel({
               onClick={() => setActiveTab('ALL')}
               className={`rounded-[3px] px-2 py-1 text-[10.5px] font-normal transition-colors ${
                 activeTab === 'ALL'
-                  ? 'bg-white text-[#111111] shadow-xs'
-                  : 'text-[#6D6D68] hover:text-[#111111]'
+                  ? 'bg-white text-[#0b132b] shadow-xs'
+                  : 'text-[#566378] hover:text-[#0b132b]'
               }`}
             >
               All Records ({allJobs.length})
@@ -310,7 +310,7 @@ function SiteJobsPopupPanel({
           <button
             onClick={loadJobs}
             disabled={loading}
-            className="flex items-center gap-1 text-[10.5px] text-[#6D6D68] hover:text-[#EA580C] transition-colors disabled:opacity-40"
+            className="flex items-center gap-1 text-[10.5px] text-[#566378] hover:text-[#FF7A00] transition-colors disabled:opacity-40"
             title="Refresh jobs"
           >
             <RefreshCw className={`h-3 w-3 ${loading ? 'animate-spin' : ''}`} />
@@ -319,11 +319,11 @@ function SiteJobsPopupPanel({
       </div>
 
       {/* Jobs List Content Area */}
-      <div className="flex-1 overflow-y-auto divide-y divide-[#E8E8E5]">
+      <div className="flex-1 overflow-y-auto divide-y divide-[#E4E7ED]">
         {loading && (
           <div className="flex flex-col items-center justify-center py-14 gap-3">
-            <Loader2 className="h-5 w-5 text-[#EA580C] animate-spin" />
-            <span className="text-[11.5px] text-[#6D6D68]">Loading facility work orders…</span>
+            <Loader2 className="h-5 w-5 text-[#FF7A00] animate-spin" />
+            <span className="text-[11.5px] text-[#566378]">Loading facility work orders…</span>
           </div>
         )}
 
@@ -333,7 +333,7 @@ function SiteJobsPopupPanel({
             <p className="text-[12px] text-[#686866]">{error}</p>
             <button
               onClick={loadJobs}
-              className="text-[11px] text-[#EA580C] hover:underline"
+              className="text-[11px] text-[#FF7A00] hover:underline"
             >
               Retry
             </button>
@@ -344,16 +344,16 @@ function SiteJobsPopupPanel({
           <div className="flex flex-col items-center justify-center py-12 gap-3 px-6 text-center">
             <CheckCircle className="h-7 w-7 text-[#16A34A]/40" />
             <div>
-              <p className="text-[12.5px] font-medium text-[#111111]">
+              <p className="text-[12.5px] font-medium text-[#0b132b]">
                 {activeTab === 'ACTIVE' ? 'No active work orders' : 'No records found'}
               </p>
-              <p className="text-[11px] text-[#9B9B97] mt-0.5">
+              <p className="text-[11px] text-[#8B96A7] mt-0.5">
                 All maintenance items for this facility are nominal and up to date.
               </p>
             </div>
             <Link
               href={`/admin/operations/work-orders?siteId=${site.id}&action=new`}
-              className="inline-flex items-center gap-1.5 rounded-[5px] bg-[#111111] hover:bg-[#EA580C] text-white px-3 py-1.5 text-[11px] font-normal transition-colors mt-1"
+              className="inline-flex items-center gap-1.5 rounded-[5px] bg-[#0b132b] hover:bg-[#FF7A00] text-white px-3 py-1.5 text-[11px] font-normal transition-colors mt-1"
             >
               <Plus className="h-3 w-3" />
               <span>Log New Job</span>
@@ -367,19 +367,19 @@ function SiteJobsPopupPanel({
               const pri = PRIORITY_LABELS[job.priority] ?? PRIORITY_LABELS.P4_LOW;
               const statusBadge = STATUS_LABELS[job.status] ?? {
                 label: job.status,
-                bg: '#F5F5F3',
-                text: '#6D6D68',
+                bg: '#F7F7F6',
+                text: '#566378',
               };
               const overdue = isOverdue(job.sla_resolution_due_at);
 
               return (
                 <div
                   key={job.id}
-                  className="group p-3.5 hover:bg-[#FAFAF8] transition-colors border-b border-[#E8E8E5] last:border-b-0 space-y-2"
+                  className="group p-3.5 hover:bg-[#FBFBFA] transition-colors border-b border-[#E4E7ED] last:border-b-0 space-y-2"
                 >
                   {/* Top Bar: Reference & Status Badges */}
                   <div className="flex items-center justify-between gap-2">
-                    <span className="font-mono text-[10px] text-[#6D6D68] uppercase tracking-wide bg-[#F0F0EE] px-1.5 py-0.5 rounded-[3px]">
+                    <span className="font-mono text-[10px] text-[#566378] uppercase tracking-wide bg-[#EFF0F3] px-1.5 py-0.5 rounded-[3px]">
                       {job.work_order_number}
                     </span>
                     <div className="flex items-center gap-1">
@@ -402,34 +402,34 @@ function SiteJobsPopupPanel({
                   <div>
                     <Link
                       href={`/admin/operations/work-orders/${job.id}`}
-                      className="text-[12.5px] font-medium text-[#111111] group-hover:text-[#EA580C] line-clamp-2 leading-snug transition-colors block"
+                      className="text-[12.5px] font-medium text-[#0b132b] group-hover:text-[#FF7A00] line-clamp-2 leading-snug transition-colors block"
                     >
                       {job.title}
                     </Link>
                     {job.description && (
-                      <p className="text-[11px] text-[#6D6D68] line-clamp-1 mt-0.5">
+                      <p className="text-[11px] text-[#566378] line-clamp-1 mt-0.5">
                         {job.description}
                       </p>
                     )}
                   </div>
 
                   {/* Metadata Row: Work Type & Asset */}
-                  <div className="flex items-center gap-2 text-[10.5px] text-[#9B9B97] flex-wrap">
-                    <span className="rounded-[3px] bg-[#FAFAF8] border border-[#E8E8E5] px-1.5 py-0.5 text-[9.5px] text-[#6D6D68] uppercase">
+                  <div className="flex items-center gap-2 text-[10.5px] text-[#8B96A7] flex-wrap">
+                    <span className="rounded-[3px] bg-[#FBFBFA] border border-[#E4E7ED] px-1.5 py-0.5 text-[9.5px] text-[#566378] uppercase">
                       {job.work_type}
                     </span>
                     {job.asset && (
                       <span className="truncate">
-                        Asset: <strong className="font-normal text-[#6D6D68]">{job.asset.name}</strong>
+                        Asset: <strong className="font-normal text-[#566378]">{job.asset.name}</strong>
                       </span>
                     )}
                   </div>
 
                   {/* Due Date & Action Button */}
-                  <div className="flex items-center justify-between pt-1 border-t border-[#F0F0EE]">
+                  <div className="flex items-center justify-between pt-1 border-t border-[#EFF0F3]">
                     <div>
                       {job.sla_resolution_due_at ? (
-                        <div className={`flex items-center gap-1 text-[10.5px] ${overdue && !['COMPLETED', 'CLOSED', 'CANCELLED'].includes(job.status) ? 'text-[#B91C1C] font-medium' : 'text-[#6D6D68]'}`}>
+                        <div className={`flex items-center gap-1 text-[10.5px] ${overdue && !['COMPLETED', 'CLOSED', 'CANCELLED'].includes(job.status) ? 'text-[#B91C1C] font-medium' : 'text-[#566378]'}`}>
                           <Clock className="h-3 w-3" />
                           <span>
                             {overdue && !['COMPLETED', 'CLOSED', 'CANCELLED'].includes(job.status) ? 'SLA Overdue: ' : 'Target: '}
@@ -440,14 +440,14 @@ function SiteJobsPopupPanel({
                           </span>
                         </div>
                       ) : (
-                        <span className="text-[10px] text-[#9B9B97]">Standard SLA</span>
+                        <span className="text-[10px] text-[#8B96A7]">Standard SLA</span>
                       )}
                     </div>
 
                     {/* Prominent CTA to click through to full job card */}
                     <Link
                       href={`/admin/operations/work-orders/${job.id}`}
-                      className="inline-flex items-center gap-1 rounded-[4px] bg-[#111111] hover:bg-[#EA580C] text-white px-2.5 py-1 text-[11px] font-normal transition-colors shadow-xs"
+                      className="inline-flex items-center gap-1 rounded-[4px] bg-[#0b132b] hover:bg-[#FF7A00] text-white px-2.5 py-1 text-[11px] font-normal transition-colors shadow-xs"
                       title="Open full work order record"
                     >
                       <span>Full Job Card</span>
@@ -462,17 +462,17 @@ function SiteJobsPopupPanel({
       </div>
 
       {/* Panel Footer */}
-      <div className="p-3 border-t border-[#E8E8E5] bg-[#FAFAF8] flex items-center gap-2 flex-shrink-0">
+      <div className="p-3 border-t border-[#E4E7ED] bg-[#FBFBFA] flex items-center gap-2 flex-shrink-0">
         <Link
           href={`/admin/operations/work-orders?siteId=${site.id}`}
-          className="flex-1 inline-flex items-center justify-center gap-1 rounded-[5px] border border-[#E8E8E5] bg-white hover:bg-[#F5F5F3] px-3 py-1.5 text-[11.5px] font-normal text-[#111111] transition-colors"
+          className="flex-1 inline-flex items-center justify-center gap-1 rounded-[5px] border border-[#E4E7ED] bg-white hover:bg-[#F7F7F6] px-3 py-1.5 text-[11.5px] font-normal text-[#0b132b] transition-colors"
         >
           <span>All Site Jobs</span>
           <ArrowUpRight className="h-3 w-3" />
         </Link>
         <Link
           href={`/admin/estate/sites/${site.id}`}
-          className="flex-1 inline-flex items-center justify-center gap-1 rounded-[5px] bg-[#EA580C] hover:bg-[#C2410C] px-3 py-1.5 text-[11.5px] font-normal text-white transition-colors"
+          className="flex-1 inline-flex items-center justify-center gap-1 rounded-[5px] bg-[#FF7A00] hover:bg-[#E86A00] px-3 py-1.5 text-[11.5px] font-normal text-white transition-colors"
         >
           <span>Site 360 Workspace</span>
           <ArrowUpRight className="h-3 w-3" />
@@ -703,11 +703,11 @@ export function EstateGoogleMap({
 
   if (mapError) {
     return (
-      <div className={`relative ${mapContainerHeight} w-full flex flex-col items-center justify-center bg-[#FAFAF8] border-t border-[#E8E8E5] gap-4`}>
+      <div className={`relative ${mapContainerHeight} w-full flex flex-col items-center justify-center bg-[#FBFBFA] border-t border-[#E4E7ED] gap-4`}>
         <MapPin className="h-8 w-8 text-[#D0D0CD]" />
         <div className="text-center">
           <p className="text-[13px] font-normal text-[#686866]">Map unavailable</p>
-          <p className="text-[11.5px] text-[#9B9B97] mt-1 max-w-xs">{mapError}</p>
+          <p className="text-[11.5px] text-[#8B96A7] mt-1 max-w-xs">{mapError}</p>
         </div>
       </div>
     );
@@ -725,24 +725,24 @@ export function EstateGoogleMap({
           className={`relative flex-1 transition-all duration-300 ${mapContainerHeight} min-w-0`}
           style={activeSite ? { flex: '1 1 0%' } : { flex: '1 1 100%' }}
         >
-          <div ref={mapDivRef} className="absolute inset-0 bg-[#F5F5F3]" />
+          <div ref={mapDivRef} className="absolute inset-0 bg-[#F7F7F6]" />
 
           {/* Loading overlay */}
           {!mapLoaded && (
-            <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#FAFAF8] gap-3 z-10">
-              <div className="h-6 w-6 rounded-full border-2 border-[#E8E8E5] border-t-[#EA580C] animate-spin" />
-              <span className="text-[11.5px] text-[#9B9B97]">Initialising UK Estate Map…</span>
+            <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#FBFBFA] gap-3 z-10">
+              <div className="h-6 w-6 rounded-full border-2 border-[#E4E7ED] border-t-[#FF7A00] animate-spin" />
+              <span className="text-[11.5px] text-[#8B96A7]">Initialising UK Estate Map…</span>
             </div>
           )}
 
           {/* Map Toolbar (Top Left) */}
           {mapLoaded && (
             <div className="absolute top-3 left-3 flex items-center gap-2 z-10">
-              <div className="flex items-center rounded-[6px] border border-[#E8E8E5] bg-white/95 backdrop-blur-sm shadow-xs overflow-hidden">
+              <div className="flex items-center rounded-[6px] border border-[#E4E7ED] bg-white/95 backdrop-blur-sm shadow-xs overflow-hidden">
                 <button
                   onClick={() => setMapMode('roadmap')}
                   className={`flex items-center gap-1.5 px-2.5 py-1.5 text-[11px] transition-colors ${
-                    mapMode === 'roadmap' ? 'bg-[#111111] text-white' : 'text-[#6D6D68] hover:text-[#111111]'
+                    mapMode === 'roadmap' ? 'bg-[#0b132b] text-white' : 'text-[#566378] hover:text-[#0b132b]'
                   }`}
                 >
                   <Layers className="h-3 w-3" />
@@ -751,7 +751,7 @@ export function EstateGoogleMap({
                 <button
                   onClick={() => setMapMode('hybrid')}
                   className={`flex items-center gap-1.5 px-2.5 py-1.5 text-[11px] transition-colors ${
-                    mapMode === 'hybrid' ? 'bg-[#111111] text-white' : 'text-[#6D6D68] hover:text-[#111111]'
+                    mapMode === 'hybrid' ? 'bg-[#0b132b] text-white' : 'text-[#566378] hover:text-[#0b132b]'
                   }`}
                 >
                   <Navigation className="h-3 w-3" />
@@ -760,7 +760,7 @@ export function EstateGoogleMap({
               </div>
               <button
                 onClick={fitAll}
-                className="flex items-center gap-1.5 rounded-[6px] border border-[#E8E8E5] bg-white/95 backdrop-blur-sm shadow-xs px-2.5 py-1.5 text-[11px] text-[#6D6D68] hover:text-[#111111] transition-colors"
+                className="flex items-center gap-1.5 rounded-[6px] border border-[#E4E7ED] bg-white/95 backdrop-blur-sm shadow-xs px-2.5 py-1.5 text-[11px] text-[#566378] hover:text-[#0b132b] transition-colors"
                 title="Fit all UK facilities in view"
               >
                 <Navigation className="h-3 w-3" />
@@ -771,14 +771,14 @@ export function EstateGoogleMap({
 
           {/* Map Legend (Top Right) */}
           {mapLoaded && (
-            <div className="absolute top-3 right-3 z-10 flex flex-col gap-1 rounded-[6px] border border-[#E8E8E5] bg-white/95 backdrop-blur-sm shadow-xs px-2.5 py-2">
+            <div className="absolute top-3 right-3 z-10 flex flex-col gap-1 rounded-[6px] border border-[#E4E7ED] bg-white/95 backdrop-blur-sm shadow-xs px-2.5 py-2">
               {[
                 { label: 'Nominal', color: '#16A34A', border: '#15803D' },
                 { label: 'Warning', color: '#D97706', border: '#B45309' },
                 { label: 'Critical', color: '#DC2626', border: '#B91C1C' },
-                { label: 'Selected', color: '#EA580C', border: '#C2410C' },
+                { label: 'Selected', color: '#FF7A00', border: '#E86A00' },
               ].map(({ label, color, border }) => (
-                <div key={label} className="flex items-center gap-1.5 text-[10px] text-[#6D6D68]">
+                <div key={label} className="flex items-center gap-1.5 text-[10px] text-[#566378]">
                   <span
                     className="h-2 w-2 rounded-full flex-shrink-0"
                     style={{ backgroundColor: color, borderWidth: 1, borderColor: border, borderStyle: 'solid' }}
@@ -793,7 +793,7 @@ export function EstateGoogleMap({
         {/* Pop-up Jobs Panel (Docks to the right on desktop, with slide-in transition) */}
         {activeSite && (
           <div
-            className={`flex flex-col border-l border-[#E8E8E5] bg-white overflow-hidden transition-all duration-300 z-20 ${
+            className={`flex flex-col border-l border-[#E4E7ED] bg-white overflow-hidden transition-all duration-300 z-20 ${
               fullscreen ? 'w-[420px] flex-shrink-0' : 'w-[340px] md:w-[380px] flex-shrink-0'
             }`}
             style={{ maxHeight: fullscreen ? '100%' : 460 }}
@@ -809,8 +809,8 @@ export function EstateGoogleMap({
 
       {/* Facility Quick Jump Selector Strip (Bottom Bar) */}
       {mapLoaded && resolvedSites.length > 0 && (
-        <div className="flex items-center gap-2 px-4 py-2 border-t border-[#E8E8E5] bg-[#FAFAF8] overflow-x-auto flex-shrink-0">
-          <span className="text-[10px] text-[#9B9B97] uppercase tracking-wider font-normal flex-shrink-0">
+        <div className="flex items-center gap-2 px-4 py-2 border-t border-[#E4E7ED] bg-[#FBFBFA] overflow-x-auto flex-shrink-0">
+          <span className="text-[10px] text-[#8B96A7] uppercase tracking-wider font-normal flex-shrink-0">
             Jump to Facility:
           </span>
           {resolvedSites.map((site) => {
@@ -826,8 +826,8 @@ export function EstateGoogleMap({
                 }}
                 className={`flex-shrink-0 inline-flex items-center gap-1.5 rounded-[5px] border px-2.5 py-1 text-[11px] font-normal transition-all ${
                   isSelected
-                    ? 'bg-[#EA580C] border-[#EA580C] text-white shadow-xs'
-                    : 'bg-white border-[#E8E8E5] text-[#6D6D68] hover:border-[#EA580C] hover:text-[#111111]'
+                    ? 'bg-[#FF7A00] border-[#FF7A00] text-white shadow-xs'
+                    : 'bg-white border-[#E4E7ED] text-[#566378] hover:border-[#FF7A00] hover:text-[#0b132b]'
                 }`}
               >
                 <span
@@ -842,7 +842,7 @@ export function EstateGoogleMap({
                   }`}
                 />
                 <span>{site.name.split('—')[0]?.trim() || site.name}</span>
-                <span className={`text-[9.5px] uppercase ${isSelected ? 'text-white/80' : 'text-[#9B9B97]'}`}>
+                <span className={`text-[9.5px] uppercase ${isSelected ? 'text-white/80' : 'text-[#8B96A7]'}`}>
                   ({site.city})
                 </span>
               </button>

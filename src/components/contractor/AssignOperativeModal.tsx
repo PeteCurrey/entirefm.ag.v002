@@ -121,27 +121,27 @@ export function AssignOperativeModal({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#FAFAF8] backdrop-blur-sm animate-in fade-in duration-150">
-      <div className="bg-white border border-[#E8E8E5] rounded-xl w-full max-w-2xl overflow-hidden shadow-2xl animate-in zoom-in-95 duration-150 flex flex-col max-h-[85vh]">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#FBFBFA] backdrop-blur-sm animate-in fade-in duration-150">
+      <div className="bg-white border border-[#E4E7ED] rounded-xl w-full max-w-2xl overflow-hidden shadow-2xl animate-in zoom-in-95 duration-150 flex flex-col max-h-[85vh]">
         {/* Header */}
-        <div className="flex items-center justify-between px-6 py-4 border-b border-[#E8E8E5] bg-[#FAFAF8]">
+        <div className="flex items-center justify-between px-6 py-4 border-b border-[#E4E7ED] bg-[#FBFBFA]">
           <div>
             <span className="text-[10px] uppercase tracking-widest text-brand-electric-bright font-bold">
               COMPETENCY-VALIDATED DISPATCH
             </span>
-            <h2 className="text-base font-light text-[#111111]">
+            <h2 className="text-base font-light text-[#0b132b]">
               Assign Qualified Engineer &bull; {workOrderReq.workOrderNumber || 'Work Order'}
             </h2>
           </div>
-          <button onClick={onClose} className="text-[#6D6D68] hover:text-white p-1 rounded-lg hover:bg-[#F5F5F3]">
+          <button onClick={onClose} className="text-[#566378] hover:text-white p-1 rounded-lg hover:bg-[#F7F7F6]">
             <X className="w-5 h-5" />
           </button>
         </div>
 
         {/* Requirements Strip */}
-        <div className="px-6 py-3 bg-[#FAFAF8] border-b border-[#E8E8E5] flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div className="px-6 py-3 bg-[#FBFBFA] border-b border-[#E4E7ED] flex flex-wrap items-center justify-between gap-2 text-xs">
           <div>
-            <span className="text-[#111111] font-normal block">{workOrderReq.title}</span>
+            <span className="text-[#0b132b] font-normal block">{workOrderReq.title}</span>
             <span className="text-[#9A9A95] text-[11px] font-normal">
               Required Trade: <strong className="text-brand-electric">{workOrderReq.trade}</strong>
             </span>
@@ -175,7 +175,7 @@ export function AssignOperativeModal({
                 </span>
 
                 {eligibleList.length === 0 ? (
-                  <div className="p-3 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] text-[#9A9A95] font-sans text-xs">
+                  <div className="p-3 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] text-[#9A9A95] font-sans text-xs">
                     No fully eligible operatives found for this work scope.
                   </div>
                 ) : (
@@ -189,12 +189,12 @@ export function AssignOperativeModal({
                           className={`p-3.5 rounded-lg border cursor-pointer transition-colors flex items-center justify-between gap-3 ${
                             isSelected
                               ? 'bg-brand-electric/10 border-brand-electric text-white'
-                              : 'bg-[#FAFAF8] border-[#E8E8E5] text-[#111111] hover:border-[#E8E8E5]'
+                              : 'bg-[#FBFBFA] border-[#E4E7ED] text-[#0b132b] hover:border-[#E4E7ED]'
                           }`}
                         >
                           <div className="space-y-0.5">
                             <div className="flex items-center gap-2">
-                              <span className="font-semibold text-[#111111] font-sans text-sm">{op.fullName}</span>
+                              <span className="font-semibold text-[#0b132b] font-sans text-sm">{op.fullName}</span>
                               <span className="px-1.5 py-0.2 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-[9.5px]">
                                 {evaluation.status}
                               </span>
@@ -216,7 +216,7 @@ export function AssignOperativeModal({
 
               {/* 2. Action Required / Ineligible Operatives */}
               {ineligibleList.length > 0 && (
-                <div className="space-y-2 pt-3 border-t border-[#E8E8E5]">
+                <div className="space-y-2 pt-3 border-t border-[#E4E7ED]">
                   <span className="text-rose-400 uppercase text-[10.5px] font-bold tracking-wider block">
                     Action Required / Ineligible ({ineligibleList.length})
                   </span>
@@ -231,12 +231,12 @@ export function AssignOperativeModal({
                           className={`p-3.5 rounded-lg border cursor-pointer transition-colors space-y-2 ${
                             isSelected
                               ? 'bg-rose-950/20 border-rose-500/40 text-white'
-                              : 'bg-[#FAFAF8] border-[#E8E8E5] text-[#6D6D68]'
+                              : 'bg-[#FBFBFA] border-[#E4E7ED] text-[#566378]'
                           }`}
                         >
                           <div className="flex items-center justify-between">
                             <div className="flex items-center gap-2">
-                              <span className="font-semibold text-[#111111] font-sans text-sm">{op.fullName}</span>
+                              <span className="font-semibold text-[#0b132b] font-sans text-sm">{op.fullName}</span>
                               <span className="px-1.5 py-0.2 rounded bg-rose-500/10 text-rose-400 border border-rose-500/20 text-[9.5px]">
                                 {evaluation.blockLevel}
                               </span>
@@ -265,7 +265,7 @@ export function AssignOperativeModal({
                 <div className="p-4 rounded-lg bg-amber-950/20 border border-amber-500/30 space-y-2 animate-in fade-in">
                   <div className="flex items-center gap-1.5 text-amber-300 font-bold">
                     <Lock className="w-4 h-4" />
-                    <span>EntireFM Operational Assignment Override</span>
+                    <span>TAFM Operational Assignment Override</span>
                   </div>
                   <p className="text-[11px] text-amber-200/80 font-sans">
                     Authorised staff override will record an immutable audit log. State reason for exceptional deployment:
@@ -276,7 +276,7 @@ export function AssignOperativeModal({
                     value={overrideReason}
                     onChange={(e) => setOverrideReason(e.target.value)}
                     placeholder="e.g. Operative attending under direct level 3 supervisor supervision with verified site induction..."
-                    className="w-full p-2.5 rounded bg-[#FAFAF8] border border-amber-500/40 text-white font-sans text-xs focus:outline-none focus:border-amber-400"
+                    className="w-full p-2.5 rounded bg-[#FBFBFA] border border-amber-500/40 text-white font-sans text-xs focus:outline-none focus:border-amber-400"
                   />
                 </div>
               )}
@@ -285,10 +285,10 @@ export function AssignOperativeModal({
         </div>
 
         {/* Footer */}
-        <div className="p-4 border-t border-[#E8E8E5] bg-[#FAFAF8] flex items-center justify-between">
+        <div className="p-4 border-t border-[#E4E7ED] bg-[#FBFBFA] flex items-center justify-between">
           <button
             onClick={onClose}
-            className="px-4 py-2 rounded-lg border border-[#E8E8E5] text-xs text-[#111111] hover:text-white"
+            className="px-4 py-2 rounded-lg border border-[#E4E7ED] text-xs text-[#0b132b] hover:text-white"
           >
             Cancel
           </button>

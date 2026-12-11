@@ -62,7 +62,7 @@ const PHASES: OnboardingPhase[] = [
     title: 'Document Vault & Technical Desk Review',
     targetDuration: '1–2 Business Days (Desk Review)',
     badge: 'STAGE 2 // EVIDENCE ASSURANCE',
-    overview: 'Upload required insurance schedules, trade licensing certificates, and H&S policies to our secure document vault for assessment by specialist EntireFM discipline managers.',
+    overview: 'Upload required insurance schedules, trade licensing certificates, and H&S policies to our secure document vault for assessment by specialist TAFM discipline managers.',
     icon: FileCheck,
     steps: [
       {
@@ -77,8 +77,8 @@ const PHASES: OnboardingPhase[] = [
       },
       {
         title: 'Discipline Desk Assessment & Scoped Decision',
-        description: 'EntireFM Technical Managers review evidence and issue formal approval for specific trade categories.',
-        responsibleParty: 'EntireFM Technical Director',
+        description: 'TAFM Technical Managers review evidence and issue formal approval for specific trade categories.',
+        responsibleParty: 'TAFM Technical Director',
       },
     ],
     keyDeliverable: 'Formal Scoped Trade & Geographic Approval Matrix',
@@ -103,8 +103,8 @@ const PHASES: OnboardingPhase[] = [
       },
       {
         title: 'Dual-Control Phone Verification of Bank Remittance',
-        description: 'EntireFM Finance conducts independent voice verification of bank account details to eliminate mandate fraud.',
-        responsibleParty: 'EntireFM Finance + Supplier Financial Officer',
+        description: 'TAFM Finance conducts independent voice verification of bank account details to eliminate mandate fraud.',
+        responsibleParty: 'TAFM Finance + Supplier Financial Officer',
       },
     ],
     keyDeliverable: 'Fully Executed Supply Chain Framework Agreement & Verified Bank Mandate',
@@ -114,13 +114,13 @@ const PHASES: OnboardingPhase[] = [
     title: 'CAFM Activation & First Work Order Dispatch',
     targetDuration: 'Same Day Activation (Immediate Live Status)',
     badge: 'STAGE 4 // OPERATIONAL MOBILISATION',
-    overview: 'Receive full access to the EntireFM Supplier Portal and EntireCAFM dispatch feeds. Your engineers are cleared for site mobilisation and job allocations.',
+    overview: 'Receive full access to the TAFM Supplier Portal and TAFM CAFM dispatch feeds. Your engineers are cleared for site mobilisation and job allocations.',
     icon: Smartphone,
     steps: [
       {
         title: 'Supplier Portal & User Access Handover',
         description: 'Dispatch desk receives live dashboard access for work orders, SLA tracking, and document management.',
-        responsibleParty: 'EntireFM Helpdesk Manager',
+        responsibleParty: 'TAFM Helpdesk Manager',
       },
       {
         title: 'Mobile Engineer App Integration & RAMS Briefing',
@@ -130,7 +130,7 @@ const PHASES: OnboardingPhase[] = [
       {
         title: 'First Work Order Dispatch & Milestone Payment Setup',
         description: 'Live job opportunities allocated based on approved trade competence and regional availability.',
-        responsibleParty: 'EntireFM Dispatch Desk',
+        responsibleParty: 'TAFM Dispatch Desk',
       },
     ],
     keyDeliverable: 'Live Active Partner Status on Nationwide CAFM Dispatch Roster',

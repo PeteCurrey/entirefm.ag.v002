@@ -1,5 +1,5 @@
 /**
- * ENTIREFM DIGITAL PR & INDUSTRY AUTHORITY DOMAIN MODULE
+ * TAFM DIGITAL PR & INDUSTRY AUTHORITY DOMAIN MODULE
  * =======================================================
  * Manages PR campaigns, media targets, expert commentary, and earned coverage.
  */
@@ -181,7 +181,7 @@ class PrMemoryStore {
         topic_title: 'Addressing the UK Commercial Estate Asset Data Deficit',
         why_it_matters_to_fm: 'Poor asset hierarchies cause post-tender budget blowouts and prevent predictive maintenance models from functioning.',
         draft_comment: 'This matters because facilities teams often treat asset registers as a one-off administrative task. Once predictive maintenance is introduced, poor asset hierarchies become an active operational failure point because automated models are only as reliable as the underlying field data.',
-        approved_by: 'EntireFM Technical Director',
+        approved_by: 'TAFM Technical Director',
         status: 'APPROVED',
         created_at: '2026-08-23T22:00:00Z',
       },

@@ -35,7 +35,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Legal & Governance Human Approval Console | EntireFM Admin',
+  title: { absolute: 'Legal & Governance Human Approval Console | TAFM Admin' },
   description: 'Enterprise governance console for policy approvals, claims registry, complaints queue, subprocessor oversight, and statutory compliance.',
 };
 
@@ -269,14 +269,14 @@ export default async function AdminLegalPage() {
         <div className="flex items-center justify-between">
           <div>
             <h2 className="text-base font-light text-white flex items-center gap-2">
-              <Scale className="h-4 w-4 text-indigo-400" />
+              <Scale className="h-4 w-4 text-brand-electric-bright" />
               External Legal Review Queue (High-Impact Clauses)
             </h2>
             <p className="text-xs text-slate-400 mt-0.5">
               Clauses with significant liability, dispute resolution, or regulatory impact held pending solicitor review.
             </p>
           </div>
-          <span className="text-xs bg-indigo-950 text-indigo-300 border border-indigo-800 px-3 py-1 rounded-full font-light">
+          <span className="text-xs bg-brand-carbon text-brand-electric-bright border border-brand-indigo px-3 py-1 rounded-full font-light">
             {legalReviewClaims.length} Items in Legal Review
           </span>
         </div>
@@ -286,7 +286,7 @@ export default async function AdminLegalPage() {
             <div key={claim.claimId} className="rounded-xl bg-slate-900 border border-slate-800 p-4 space-y-2">
               <div className="flex items-center justify-between">
                 <span className="font-light text-white">{claim.claimId}</span>
-                <span className="text-[10px] font-normal bg-indigo-950 text-indigo-300 border border-indigo-800 px-2 py-0.5 rounded">
+                <span className="text-[10px] font-normal bg-brand-carbon text-brand-electric-bright border border-brand-indigo px-2 py-0.5 rounded">
                   LEGAL_REVIEW_REQUIRED
                 </span>
               </div>

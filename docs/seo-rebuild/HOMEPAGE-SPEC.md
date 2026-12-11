@@ -1,4 +1,4 @@
-# EntireFM Homepage Specification
+# TAFM Homepage Specification
 
 > **Document:** `/docs/seo-rebuild/HOMEPAGE-SPEC.md`  
 > **Phase:** 02I — Flagship Commercial & SEO Asset  
@@ -9,7 +9,7 @@
 ## 1. Homepage Metadata & Semantic Profile
 
 * **Path:** `/` (Canonical)
-* **Title Tag:** `Entire Facilities Management | UK Hard & Soft FM, M&E & Maintenance`
+* **Title Tag:** `Total Assured Facilities Management | UK Hard & Soft FM, M&E & Maintenance`
 * **Meta Description:** `Nationwide facilities management specialists delivering technical Hard FM, M&E engineering, SFG20 PPM, industrial cleaning, and 24/7 reactive support since 2009.`
 * **H1:** `Nationwide Facilities Management & Commercial Building Maintenance`
 * **Sub-Headline:** `Single-source Hard FM, M&E engineering, preventative maintenance, and specialist cleaning protecting complex commercial estates across the UK.`
@@ -43,9 +43,9 @@
   5. [`Industrial Cleaning & Sanitisation`](/industrial-cleaning) — Factory degreasing, warehouse scrubbing, specialist cleaning.
   6. [`24/7 Reactive Emergency Support`](/24-7-fm-support) — Rapid dispatch emergency helpdesk.
 
-### Section 4: Operational Differentiation ("Why EntireFM")
+### Section 4: Operational Differentiation ("Why TAFM")
 * **Self-Delivery Model:** In-house qualified engineers rather than faceless multi-tier subcontracting.
-* **Proprietary CAFM:** Overview of `EntireCAFM` client portal — real-time job tracking, digital asset registers, and instant certificate access.
+* **Proprietary CAFM:** Overview of `TAFM CAFM` client portal — real-time job tracking, digital asset registers, and instant certificate access.
 * **Single-Point Accountability:** Dedicated Account Director and single transparent monthly invoicing.
 
 ### Section 5: Commercial Sector Portfolio
@@ -69,7 +69,7 @@
 ### Section 7: Case Studies & Real Results
 * Interactive carousel highlighting real project outcomes (London Commercial Office, Midlands 3PL Logistics Hub, South Yorkshire Manufacturing Facility).
 
-### Section 8: Proprietary Technology Spotlight (`EntireCAFM`)
+### Section 8: Proprietary Technology Spotlight (`TAFM CAFM`)
 * Interactive preview of the CAFM dashboard showing asset compliance gauges, work order statuses, and live engineer GPS tracking.
 
 ### Section 9: FM Intelligence & Tools Hub
@@ -78,10 +78,10 @@
 ### Section 10: FAQ Module (Schema-Enabled)
 * Addressing common commercial buyer questions:
   1. What is the difference between Hard and Soft FM?
-  2. How quickly can EntireFM respond to an emergency breakdown?
+  2. How quickly can TAFM respond to an emergency breakdown?
   3. Do you provide self-delivered or subcontracted services?
-  4. What accreditations do EntireFM engineers hold?
-  5. How does the EntireCAFM platform work for multi-site clients?
+  4. What accreditations do TAFM engineers hold?
+  5. How does the TAFM CAFM platform work for multi-site clients?
 
 ### Section 11: Embedded High-Conversion Quote Engine
 * Full embedded commercial form (Service, Sector, Postcode, Site Count, Contact Details).

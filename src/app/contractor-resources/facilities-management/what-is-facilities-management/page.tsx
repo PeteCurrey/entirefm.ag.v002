@@ -43,25 +43,25 @@ export default function WhatIsFacilitiesManagementPage() {
               '@type': 'Article',
               headline: config.h1,
               description: config.metaDescription,
-              image: `https://www.entirefm.com${config.heroImage.src}`,
+              image: `https://www.tafm.co.uk${config.heroImage.src}`,
               author: {
                 '@type': 'Organization',
-                name: 'EntireFM Technical Intelligence',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM Technical Intelligence',
+                url: 'https://www.tafm.co.uk',
               },
               publisher: {
                 '@type': 'Organization',
-                name: 'EntireFM',
+                name: 'TAFM',
                 logo: {
                   '@type': 'ImageObject',
-                  url: 'https://www.entirefm.com/logos/06-crystalline-colour-mark.webp',
+                  url: 'https://www.tafm.co.uk/logos/tafm-lockup-navy.svg',
                 },
               },
               datePublished: '2026-02-10T08:00:00+00:00',
               dateModified: '2026-08-20T10:00:00+00:00',
               mainEntityOfPage: {
                 '@type': 'WebPage',
-                '@id': 'https://www.entirefm.com/contractor-resources/facilities-management/what-is-facilities-management',
+                '@id': 'https://www.tafm.co.uk/contractor-resources/facilities-management/what-is-facilities-management',
               },
             }),
           }}
@@ -77,7 +77,7 @@ export default function WhatIsFacilitiesManagementPage() {
           imageAlt={config.heroImage.alt}
           breadcrumbs={config.breadcrumbs}
           primaryCta={{ label: 'Explore Hard vs Soft FM', href: '#hard-vs-soft' }}
-          secondaryCta={{ label: 'Join EntireFM Network', href: '/contractors/join' }}
+          secondaryCta={{ label: 'Join TAFM Network', href: '/contractors/join' }}
           facts={[
             { figure: 'Hard FM', label: 'Building Engineering', detail: 'M&E, HVAC, plant, fabric' },
             { figure: 'Soft FM', label: 'Building Services', detail: 'Cleaning, security, grounds' },
@@ -143,22 +143,22 @@ export default function WhatIsFacilitiesManagementPage() {
                   Modern facilities management relies entirely on <strong>CAFM (Computer-Aided Facility Management)</strong> software platforms.
                 </p>
                 <p>
-                  When working with FM companies like EntireFM, contractors interact with the CAFM platform throughout the job lifecycle:
+                  When working with FM companies like TAFM, contractors interact with the CAFM platform throughout the job lifecycle:
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 text-xs">
-                  <div className="p-4 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-1.5">
+                  <div className="p-4 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-1.5">
                     <span className="font-semibold text-slate-900 block">1. Electronic Dispatch</span>
                     <span className="text-slate-600 font-light block">
                       Receiving work orders directly to mobile devices with pre-authorised Purchase Orders, building access codes, and site drawings.
                     </span>
                   </div>
-                  <div className="p-4 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-1.5">
+                  <div className="p-4 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-1.5">
                     <span className="font-semibold text-slate-900 block">2. Asset Verification</span>
                     <span className="text-slate-600 font-light block">
                       Scanning physical asset barcodes or QR codes on plant to view maintenance histories, refrigerant charges, and past defect notes.
                     </span>
                   </div>
-                  <div className="p-4 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-1.5">
+                  <div className="p-4 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-1.5">
                     <span className="font-semibold text-slate-900 block">3. Digital Sign-Off</span>
                     <span className="text-slate-600 font-light block">
                       Capturing client signatures, uploading before/after photos, and generating statutory compliance sheets in real time.
@@ -186,7 +186,7 @@ export default function WhatIsFacilitiesManagementPage() {
         <div className="container-custom">
           <ContractorConversionBanner
             eyebrow="CONNECT WITH COMMERCIAL FM"
-            title="Join the EntireFM Contractor Network"
+            title="Join the TAFM Contractor Network"
             description="Work with an established UK facilities management provider. Connect your trade business with commercial maintenance contracts (£95+VAT annual membership)."
             primaryCtaLabel="Apply to Join Network"
             primaryCtaHref="/contractors/join"

@@ -39,7 +39,7 @@ export function CommunicationsPageClient({ initialThreads }: Props) {
           className={`rounded-[4px] px-2 py-0.5 text-[10px] font-medium ${
             row.status === 'OPEN'
               ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
-              : 'bg-[#FAFAF8] text-[#686866] border border-[#E4E4E1]'
+              : 'bg-[#FBFBFA] text-[#686866] border border-[#E4E7ED]'
           }`}
         >
           {row.status}

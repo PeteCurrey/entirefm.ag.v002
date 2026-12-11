@@ -1,7 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession, hasPermission } from '@/server/identity';
-import { getWorkOrder, updateWorkOrderStatus, deleteWorkOrder, WorkStatus } from '@/server/work';
+import { getWorkOrder, updateWorkOrderStatus, deleteWorkOrder, isWorkflowViolation, WorkStatus } from '@/server/work';
 import { dbQuery } from '@/server/db/client';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -11,10 +12,19 @@ interface RouteContext {
 
 export async function GET(request: NextRequest, context: RouteContext) {
   try {
+    // Auth was previously conditional on NODE_ENV === 'production', which left
+    // these handlers open in every other environment, preview deployments
+    // included. Authorisation is not an environment-specific concern.
     const session = await getCurrentSession();
-    if (!session && process.env.NODE_ENV === 'production') {
+    if (!session) {
       return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
     }
+    if (session.orgType !== 'ENTIREFM') {
+      return NextResponse.json({ success: false, error: 'Forbidden' }, { status: 403 });
+    }
+
+    const permissionDenied = denyWithoutPermission(session, 'operations:read');
+    if (permissionDenied) return permissionDenied;
 
     const { id } = await context.params;
     const workOrder = await getWorkOrder(id);
@@ -31,10 +41,19 @@ export async function GET(request: NextRequest, context: RouteContext) {
 
 export async function PATCH(request: NextRequest, context: RouteContext) {
   try {
+    // Auth was previously conditional on NODE_ENV === 'production', which left
+    // these handlers open in every other environment, preview deployments
+    // included. Authorisation is not an environment-specific concern.
     const session = await getCurrentSession();
-    if (!session && process.env.NODE_ENV === 'production') {
+    if (!session) {
       return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
     }
+    if (session.orgType !== 'ENTIREFM') {
+      return NextResponse.json({ success: false, error: 'Forbidden' }, { status: 403 });
+    }
+
+    const permissionDenied = denyWithoutPermission(session, 'operations:write');
+    if (permissionDenied) return permissionDenied;
 
     const { id } = await context.params;
     const body = await request.json();
@@ -44,8 +63,10 @@ export async function PATCH(request: NextRequest, context: RouteContext) {
 
     if (status) {
       updatedWo = await updateWorkOrderStatus(id, status as WorkStatus, {
-        session: session || undefined,
+        session,
         notes,
+        managerOverride: body.manager_override === true,
+        overrideReason: body.override_reason,
       });
     }
 
@@ -71,16 +92,33 @@ export async function PATCH(request: NextRequest, context: RouteContext) {
 
     return NextResponse.json({ success: true, workOrder: updatedWo });
   } catch (error: any) {
+    // Illegal transition, blocked evidence gate, unmet closure prerequisite or
+    // a concurrent change: a client conflict, not a server fault.
+    if (isWorkflowViolation(error)) {
+      return NextResponse.json(
+        { success: false, error: error.message, code: error.code, reasons: error.reasons },
+        { status: error.httpStatus }
+      );
+    }
     return NextResponse.json({ success: false, error: error.message }, { status: 500 });
   }
 }
 
 export async function DELETE(request: NextRequest, context: RouteContext) {
   try {
+    // Auth was previously conditional on NODE_ENV === 'production', which left
+    // these handlers open in every other environment, preview deployments
+    // included. Authorisation is not an environment-specific concern.
     const session = await getCurrentSession();
-    if (!session && process.env.NODE_ENV === 'production') {
+    if (!session) {
       return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
     }
+    if (session.orgType !== 'ENTIREFM') {
+      return NextResponse.json({ success: false, error: 'Forbidden' }, { status: 403 });
+    }
+
+    const permissionDenied = denyWithoutPermission(session, 'operations:write');
+    if (permissionDenied) return permissionDenied;
 
     const { id } = await context.params;
     await deleteWorkOrder(id);

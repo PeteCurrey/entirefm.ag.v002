@@ -38,7 +38,7 @@ export function LocalFaqAccordion({ locationName, faqs }: LocalFaqAccordionProps
             Frequently Asked Questions: {locationName} Contractors
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 font-light leading-relaxed">
-            Guidance on operating with EntireFM in {locationName}, onboarding requirements, and commercial dispatch.
+            Guidance on operating with TAFM in {locationName}, onboarding requirements, and commercial dispatch.
           </p>
         </div>
 
@@ -46,9 +46,9 @@ export function LocalFaqAccordion({ locationName, faqs }: LocalFaqAccordionProps
           {faqs.map((faq, idx) => (
             <details
               key={idx}
-              className="group border border-slate-200 rounded-sm bg-white overflow-hidden shadow-xs transition-colors open:bg-[#FAFAF8]"
+              className="group border border-slate-200 rounded-sm bg-white overflow-hidden shadow-xs transition-colors open:bg-[#FBFBFA]"
             >
-              <summary className="p-5 text-sm sm:text-base font-medium text-slate-900 cursor-pointer flex items-center justify-between gap-4 hover:text-[#EA580C] select-none">
+              <summary className="p-5 text-sm sm:text-base font-medium text-slate-900 cursor-pointer flex items-center justify-between gap-4 hover:text-[#FF7A00] select-none">
                 <span>{faq.question}</span>
                 <span className="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-lg">
                   &darr;

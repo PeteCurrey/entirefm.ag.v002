@@ -10,8 +10,8 @@ import { LEARN_RESOURCES } from '@/data/lobby/learn-data';
 const LEVEL_LABELS: Record<string, string> = {
   Foundation: 'bg-sky-50 text-sky-700',
   Practitioner: 'bg-teal-50 text-teal-700',
-  Senior: 'bg-indigo-50 text-indigo-700',
-  Leadership: 'bg-purple-50 text-purple-700',
+  Senior: 'bg-brand-tint-50 text-brand-electric-ink',
+  Leadership: 'bg-brand-tint-50 text-brand-electric-ink',
   Specialist: 'bg-orange-50 text-orange-700',
 };
 
@@ -52,7 +52,7 @@ export function TemplateLobbyLearnPlaybooks() {
             >
               <div className="flex-1 space-y-2">
                 <div className="flex items-center gap-2">
-                  <BookMarked className="w-4 h-4 text-violet-500 shrink-0" />
+                  <BookMarked className="w-4 h-4 text-brand-electric-ink shrink-0" />
                   <span className="text-[10px] font-mono text-neutral-400">{r.topic}</span>
                 </div>
                 <h3 className="text-base font-light text-neutral-900">{r.title}</h3>

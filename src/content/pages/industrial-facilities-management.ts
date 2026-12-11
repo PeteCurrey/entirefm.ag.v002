@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/industrial-facilities-management",
-  "title": "Industrial Facilities Management | Factory & Plant Maintenance | Entire FM",
+  "title": "Industrial Facilities Management | Factory & Plant Maintenance | TAFM",
   "metaDescription": "Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.",
   "h1": "Industrial Facilities Management & Manufacturing Plant Maintenance",
   "eyebrow": "Industrial Sector Scope",
   "heroIntro": "Heavy-duty facilities management and engineering support tailored to manufacturing plants, factories, and industrial processing estates. Maximising production uptime and maintaining rigorous health and safety compliance.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
   "historicIntent": "Historic commercial search intent for industrial facilities management",
   "primaryIntent": "industrial facilities management services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Engineered for Heavy Manufacturing and Continuous Production",
-      "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
+      "body": "Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards."
     }
   ],
   "capabilities": [

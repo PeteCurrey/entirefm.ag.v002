@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CP-09R2 — LIVE AUTHORITATIVE INTELLIGENCE CONNECTORS
+ * TAFM CP-09R2 — LIVE AUTHORITATIVE INTELLIGENCE CONNECTORS
  * ===============================================================
  * Production-hardened external data ingestion connectors for:
  * 1. GOV.UK Search API (public, no key required)
@@ -55,7 +55,7 @@ export async function fetchGovUkSearch(
 
   try {
     const res = await fetch(url, {
-      headers: { 'Accept': 'application/json', 'User-Agent': 'EntireFM-Intelligence-Engine/1.0' },
+      headers: { 'Accept': 'application/json', 'User-Agent': 'TAFM-Intelligence-Engine/1.0' },
       signal: AbortSignal.timeout(10000),
     });
 
@@ -137,7 +137,7 @@ export async function fetchGovUkContent(basePath: string): Promise<NormalisedInt
 
   try {
     const res = await fetch(url, {
-      headers: { 'Accept': 'application/json', 'User-Agent': 'EntireFM-Intelligence-Engine/1.0' },
+      headers: { 'Accept': 'application/json', 'User-Agent': 'TAFM-Intelligence-Engine/1.0' },
       signal: AbortSignal.timeout(10000),
     });
 
@@ -204,7 +204,7 @@ export async function fetchLegislationUkFeed(): Promise<NormalisedIntelligenceIt
 
   try {
     const res = await fetch(url, {
-      headers: { 'Accept': 'application/atom+xml, application/xml, text/xml', 'User-Agent': 'EntireFM-Intelligence-Engine/1.0' },
+      headers: { 'Accept': 'application/atom+xml, application/xml, text/xml', 'User-Agent': 'TAFM-Intelligence-Engine/1.0' },
       signal: AbortSignal.timeout(10000),
     });
 
@@ -286,7 +286,7 @@ export async function fetchHseMediaWire(): Promise<NormalisedIntelligenceItem[]>
 
   try {
     const res = await fetch(url, {
-      headers: { 'Accept': 'application/rss+xml, application/xml, text/xml', 'User-Agent': 'EntireFM-Intelligence-Engine/1.0' },
+      headers: { 'Accept': 'application/rss+xml, application/xml, text/xml', 'User-Agent': 'TAFM-Intelligence-Engine/1.0' },
       signal: AbortSignal.timeout(10000),
     });
 
@@ -362,7 +362,7 @@ export async function fetchOpssProductSafety(): Promise<NormalisedIntelligenceIt
 
   try {
     const res = await fetch(url, {
-      headers: { 'Accept': 'application/json', 'User-Agent': 'EntireFM-Intelligence-Engine/1.0' },
+      headers: { 'Accept': 'application/json', 'User-Agent': 'TAFM-Intelligence-Engine/1.0' },
       signal: AbortSignal.timeout(10000),
     });
 
@@ -430,7 +430,7 @@ export async function fetchContractsFinderOcds(): Promise<TenderOpportunity[]> {
 
   try {
     const res = await fetch(url, {
-      headers: { 'Accept': 'application/json', 'User-Agent': 'EntireFM-BD-Engine/1.0' },
+      headers: { 'Accept': 'application/json', 'User-Agent': 'TAFM-BD-Engine/1.0' },
       signal: AbortSignal.timeout(20000),
     });
 

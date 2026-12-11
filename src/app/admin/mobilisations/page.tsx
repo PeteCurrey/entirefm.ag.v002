@@ -16,7 +16,7 @@ import {
   Building,
 } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Operational Mobilisation Engine | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Operational Mobilisation Engine | TAFM Admin' };
 
 export default async function MobilisationsOverviewPage() {
   const metrics = await getMobilisationDashboardMetrics();
@@ -27,12 +27,12 @@ export default async function MobilisationsOverviewPage() {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <span className="text-[11px] uppercase tracking-widest text-pink-400 font-light">
-            ENTIRECAFM OPERATIONAL MOBILISATION ENGINE
+          <span className="text-[11px] uppercase tracking-widest text-brand-electric-bright font-light">
+            TAFM CAFM OPERATIONAL MOBILISATION ENGINE
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Contract Mobilisation Control</h1>
           <p className="text-sm text-zinc-400">
-            Controlled operational onboarding transitioning won commercial contracts into live EntireCAFM delivery.
+            Controlled operational onboarding transitioning won commercial contracts into live TAFM CAFM delivery.
           </p>
         </div>
         <div className="flex items-center gap-2">
@@ -69,7 +69,7 @@ export default async function MobilisationsOverviewPage() {
 
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
           <div className="text-zinc-500 text-[10px] uppercase font-medium">READY FOR GO-LIVE</div>
-          <div className="mt-1 text-xl font-light text-pink-400">{metrics.readyForGoLiveCount}</div>
+          <div className="mt-1 text-xl font-light text-brand-electric-bright">{metrics.readyForGoLiveCount}</div>
         </div>
 
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
@@ -111,7 +111,7 @@ export default async function MobilisationsOverviewPage() {
                     <div className="text-[11px] text-zinc-500">{mob.name}</div>
                   </td>
                   <td className="py-3.5 px-4 font-normal text-zinc-400">{mob.template_type}</td>
-                  <td className="py-3.5 px-4 text-pink-400 font-normal">
+                  <td className="py-3.5 px-4 text-brand-electric-bright font-normal">
                     {new Date(mob.target_go_live_date).toLocaleDateString('en-GB')}
                   </td>
                   <td className="py-3.5 px-4 font-normal text-zinc-400">{mob.operations_owner}</td>
@@ -121,7 +121,7 @@ export default async function MobilisationsOverviewPage() {
                         mob.status === 'LIVE_STABILISATION' || mob.status === 'COMPLETE'
                           ? 'bg-emerald-950/60 text-emerald-300 border-emerald-800/40'
                           : mob.status === 'GO_LIVE_REVIEW' || mob.status === 'READY'
-                          ? 'bg-pink-950/60 text-pink-300 border-pink-800/40'
+                          ? 'bg-brand-magenta/60 text-brand-purple border-brand-magenta/40'
                           : mob.status === 'AT_RISK'
                           ? 'bg-red-950/60 text-red-300 border-red-800/40'
                           : 'bg-zinc-800 text-zinc-300 border-zinc-700'

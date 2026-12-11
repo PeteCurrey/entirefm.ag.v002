@@ -41,7 +41,7 @@ export function StatusDot({
   className?: string;
 }) {
   const dotColor = {
-    new: 'bg-[#EA580C]',
+    new: 'bg-[#FF7A00]',
     active: 'bg-[#16A34A]',
     completed: 'bg-[#16A34A]',
     warning: 'bg-[#D97706]',
@@ -104,8 +104,8 @@ export function DataTable<T extends { id?: string | number }>({
                     }}
                     className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-[12px] font-normal rounded-[6px] transition-all whitespace-nowrap ${
                       isActive
-                        ? 'bg-[#FFFFFF] text-[#111111] font-medium border border-[#E8E8E5] shadow-xs'
-                        : 'text-[#6D6D68] hover:text-[#111111] hover:bg-[#FAFAF8]'
+                        ? 'bg-[#FFFFFF] text-[#0b132b] font-medium border border-[#E4E7ED] shadow-xs'
+                        : 'text-[#566378] hover:text-[#0b132b] hover:bg-[#FBFBFA]'
                     }`}
                   >
                     <span>{tab.label}</span>
@@ -113,8 +113,8 @@ export function DataTable<T extends { id?: string | number }>({
                       <span
                         className={`rounded-[4px] px-1.5 py-0.2 font-normal text-[9.5px] ${
                           isActive
-                            ? 'bg-[#EA580C]/10 text-[#EA580C]'
-                            : 'bg-[#F0F0EE] text-[#6D6D68]'
+                            ? 'bg-[#FF7A00]/10 text-[#FF7A00]'
+                            : 'bg-[#EFF0F3] text-[#566378]'
                         }`}
                       >
                         {tab.count}
@@ -140,7 +140,7 @@ export function DataTable<T extends { id?: string | number }>({
                     setCurrentPage(1);
                   }}
                   placeholder={searchPlaceholder}
-                  className="w-full rounded-[6px] border border-[#E8E8E5] bg-[#FFFFFF] pl-9 pr-3 py-1 text-[12px] text-[#111111] placeholder-[#9A9A95] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] pl-9 pr-3 py-1 text-[12px] text-[#0b132b] placeholder-[#9A9A95] focus:border-[#FF7A00] focus:outline-none"
                 />
               </div>
             )}
@@ -154,10 +154,10 @@ export function DataTable<T extends { id?: string | number }>({
 
       {/* Table Surface */}
       {paginatedData.length > 0 ? (
-        <div className="overflow-x-auto rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] shadow-xs">
+        <div className="overflow-x-auto rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-xs">
           <table className="w-full min-w-[50rem] border-collapse text-left text-[12.5px]">
             <thead>
-              <tr className="border-b border-[#E8E8E5] bg-[#FAFAF8] text-[11px] font-normal text-[#6D6D68] uppercase tracking-wider">
+              <tr className="border-b border-[#E4E7ED] bg-[#FBFBFA] text-[11px] font-normal text-[#566378] uppercase tracking-wider">
                 {columns.map((col, idx) => (
                   <th key={idx} className={`px-4 py-3 ${col.className || ''}`}>
                     {col.header}
@@ -165,26 +165,26 @@ export function DataTable<T extends { id?: string | number }>({
                 ))}
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E8E8E5]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {paginatedData.map((row, rowIdx) => {
                 const isSelected = selectedId !== undefined && selectedId !== null && (row.id === selectedId || (row as any).enquiry_id === selectedId);
                 return (
                   <tr
                     key={row.id || (row as any).enquiry_id || rowIdx}
                     onClick={() => onRowClick && onRowClick(row)}
-                    className={`text-[#111111] transition-colors relative ${
+                    className={`text-[#0b132b] transition-colors relative ${
                       isSelected
                         ? 'bg-[#FFF7ED]/50 font-medium'
                         : onRowClick
-                        ? 'cursor-pointer hover:bg-[#FAFAF8]'
-                        : 'hover:bg-[#FAFAF8]'
+                        ? 'cursor-pointer hover:bg-[#FBFBFA]'
+                        : 'hover:bg-[#FBFBFA]'
                     }`}
                   >
                     {columns.map((col, cIdx) => (
                       <td
                         key={cIdx}
                         className={`px-4 py-3.5 ${
-                          cIdx === 0 && isSelected ? 'border-l-[3px] border-[#EA580C]' : ''
+                          cIdx === 0 && isSelected ? 'border-l-[3px] border-[#FF7A00]' : ''
                         } ${col.className || ''}`}
                       >
                         {typeof col.accessor === 'function'
@@ -202,7 +202,7 @@ export function DataTable<T extends { id?: string | number }>({
         </div>
       ) : (
         emptyState || (
-          <div className="rounded-[12px] border border-dashed border-[#E4E4E1] bg-[#FFFFFF] p-8 text-center text-[12.5px] text-[#686866]">
+          <div className="rounded-[12px] border border-dashed border-[#E4E7ED] bg-[#FFFFFF] p-8 text-center text-[12.5px] text-[#686866]">
             No matching records found.
           </div>
         )
@@ -218,7 +218,7 @@ export function DataTable<T extends { id?: string | number }>({
             <button
               onClick={() => setCurrentPage((p) => Math.max(p - 1, 1))}
               disabled={currentPage === 1}
-              className="inline-flex items-center gap-1 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] px-2.5 py-1 text-[11px] font-normal text-[#101010] hover:bg-[#F5F5F3] disabled:opacity-40 disabled:pointer-events-none transition-colors"
+              className="inline-flex items-center gap-1 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] px-2.5 py-1 text-[11px] font-normal text-[#101010] hover:bg-[#F7F7F6] disabled:opacity-40 disabled:pointer-events-none transition-colors"
             >
               <ChevronLeft className="h-3 w-3" />
               Previous
@@ -226,7 +226,7 @@ export function DataTable<T extends { id?: string | number }>({
             <button
               onClick={() => setCurrentPage((p) => Math.min(p + 1, totalPages))}
               disabled={currentPage === totalPages}
-              className="inline-flex items-center gap-1 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] px-2.5 py-1 text-[11px] font-normal text-[#101010] hover:bg-[#F5F5F3] disabled:opacity-40 disabled:pointer-events-none transition-colors"
+              className="inline-flex items-center gap-1 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] px-2.5 py-1 text-[11px] font-normal text-[#101010] hover:bg-[#F7F7F6] disabled:opacity-40 disabled:pointer-events-none transition-colors"
             >
               Next
               <ChevronRight className="h-3 w-3" />

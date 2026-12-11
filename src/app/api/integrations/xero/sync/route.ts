@@ -1,6 +1,6 @@
 /**
  * POST /api/integrations/xero/sync
- * Manually initiates synchronisation between EntireCAFM and Xero.
+ * Manually initiates synchronisation between TAFM CAFM and Xero.
  * Supports full batch sync (contacts + invoices + payments) or targeted single invoice sync.
  * Requires: accounting:sync or finance:admin
  */

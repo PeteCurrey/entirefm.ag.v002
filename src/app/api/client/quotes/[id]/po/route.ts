@@ -22,7 +22,7 @@ export async function POST(
       return NextResponse.json({ error: 'clientPoRef is required' }, { status: 400 });
     }
 
-    const { error } = await dbQuery(`quotes?id=eq.${id}`, {
+    const { error } = await dbQuery(`quotes?id=eq.${encodeURIComponent(id)}`, {
       method: 'PATCH',
       body: JSON.stringify({
         client_po_ref: clientPoRef,

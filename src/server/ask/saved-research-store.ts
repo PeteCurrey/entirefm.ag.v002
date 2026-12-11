@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LOBBY SAVED RESEARCH STORE — DATABASE-BACKED
+ * TAFM LOBBY SAVED RESEARCH STORE — DATABASE-BACKED
  * ======================================================
  * Durable Member-owned research repository.
  * Preserves immutable answer snapshots and cited source provenance at the time of research.
@@ -68,7 +68,7 @@ export async function saveResearch(
     jurisdiction: answer.jurisdiction?.join(', ') || 'United Kingdom',
     created_at: answer.generatedAt || now,
     saved_at: now,
-    model_used: answer.modelUsed || 'EntireFM Intelligence Engine',
+    model_used: answer.modelUsed || 'TAFM Intelligence Engine',
     source_count: answer.citations?.length || 0,
     version: 1,
   };

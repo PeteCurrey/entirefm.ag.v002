@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { approveQuoteToIssue } from '@/server/commercial';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export async function POST(
   request: NextRequest,
@@ -10,6 +11,9 @@ export async function POST(
   if (!session) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
   }
+
+  const permissionDenied = denyWithoutPermission(session, 'quote:approve');
+  if (permissionDenied) return permissionDenied;
 
   const { id } = await params;
 

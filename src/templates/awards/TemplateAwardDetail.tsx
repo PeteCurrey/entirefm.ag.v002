@@ -73,7 +73,7 @@ export function TemplateAwardDetail({ award, otherAwards }: TemplateAwardDetailP
         {award.whyItMatters && (
           <div className="bg-white border-l-4 border-amber-500 p-6 sm:p-7 rounded-sm shadow-subtle space-y-2 border border-neutral-200/80">
             <span className="text-[10px] uppercase tracking-[0.2em] text-amber-600 font-semibold block">
-              ENTIREFM INDUSTRY BENCHMARK VIEWPOINT
+              TAFM INDUSTRY BENCHMARK VIEWPOINT
             </span>
             <p className="text-sm sm:text-base font-light text-neutral-800 leading-relaxed">
               {award.whyItMatters}

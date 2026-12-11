@@ -11,13 +11,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/fm-london",
-  "title": "Outsourced Facilities Management London | EntireFM",
-  "metaDescription": "Outsource hard FM, soft FM, compliance, PPM and reactive maintenance across your London estate under one accountable EntireFM service model.",
+  "title": "Outsourced Facilities Management London | TAFM",
+  "metaDescription": "Outsource hard FM, soft FM, compliance, PPM and reactive maintenance across your London estate under one accountable TAFM service model.",
   "h1": "Outsourced Facilities Management in London",
   "eyebrow": "Single-Source FM Contracts",
   "heroIntro": "Consolidate multiple trade contractors and fragmented supplier relationships across London commercial estates into a single accountable facilities management contract.",
-  "heroDescription": "EntireFM delivers integrated hard FM, soft FM, planned maintenance, and statutory compliance under a unified operating model with defined SLAs, transparent EntireCAFM reporting, and structured contract mobilisation.",
-  "heroImage": "/images/editorial/entirefm-london-hero-002.png",
+  "heroDescription": "TAFM delivers integrated hard FM, soft FM, planned maintenance, and statutory compliance under a unified operating model with defined SLAs, transparent TAFM CAFM reporting, and structured contract mobilisation.",
+  "heroImage": "/images/tafm/tafm-london-commercial-estates.jpg",
   "historicIntent": "Historic commercial search intent for fm london",
   "primaryIntent": "outsourced facilities management london",
   "secondaryIntents": [
@@ -39,7 +39,7 @@ const record: ContentRecord = {
     "Supplier consolidation and single accountability",
     "Integrated hard and soft FM delivery",
     "Contract mobilisation and site onboarding",
-    "EntireCAFM technology and compliance visibility",
+    "TAFM CAFM technology and compliance visibility",
     "Service level agreements and KPI governance"
   ],
   "requiredSections": [
@@ -52,7 +52,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Consolidating Fragmented Trade Suppliers Under Single Accountability",
-      "body": "Managing a spread of separate contractors (such as mechanical engineers, electrical contractors, cleaning agencies, fire technicians, and water hygiene providers) inflates administrative overhead and creates dangerous compliance blindspots. EntireFM replaces fragmented supply with a single accountable contract, ensuring full operational ownership across all London premises with zero responsibility shifting between subcontractors."
+      "body": "Managing a spread of separate contractors (such as mechanical engineers, electrical contractors, cleaning agencies, fire technicians, and water hygiene providers) inflates administrative overhead and creates dangerous compliance blindspots. TAFM replaces fragmented supply with a single accountable contract, ensuring full operational ownership across all London premises with zero responsibility shifting between subcontractors."
     },
     {
       "heading": "Integrated Hard and Soft FM Delivery Across London Estates",
@@ -60,11 +60,11 @@ const record: ContentRecord = {
     },
     {
       "heading": "Structured Contract Mobilisation and Site Onboarding Process",
-      "body": "A successful outsourced FM partnership begins with meticulous contract mobilisation. Our proven 8-step transition framework eliminates service disruption when taking over from incumbent providers: comprehensive plant verification surveys, statutory compliance audits, digital asset barcoding in EntireCAFM, SFG20 PPM schedule setup, contractual SLA agreements, TUPE/subcontractor transition management, 24/7 reactive escalation configuration, and client portal governance kickoff."
+      "body": "A successful outsourced FM partnership begins with meticulous contract mobilisation. Our proven 8-step transition framework eliminates service disruption when taking over from incumbent providers: comprehensive plant verification surveys, statutory compliance audits, digital asset barcoding in TAFM CAFM, SFG20 PPM schedule setup, contractual SLA agreements, TUPE/subcontractor transition management, 24/7 reactive escalation configuration, and client portal governance kickoff."
     },
     {
-      "heading": "EntireCAFM Technology, Real-Time SLA Tracking and Compliance Visibility",
-      "body": "Every outsourced contract is powered by EntireCAFM. Property managers, building operators, and financial controllers receive real-time visibility over work order status, engineer attendance tracking with time-stamped proof of work, statutory certification archives, quotations, and asset maintenance history."
+      "heading": "TAFM CAFM Technology, Real-Time SLA Tracking and Compliance Visibility",
+      "body": "Every outsourced contract is powered by TAFM CAFM. Property managers, building operators, and financial controllers receive real-time visibility over work order status, engineer attendance tracking with time-stamped proof of work, statutory certification archives, quotations, and asset maintenance history."
     },
     {
       "heading": "Contract Governance, KPI Management and Executive Reporting",
@@ -76,7 +76,7 @@ const record: ContentRecord = {
     },
     {
       "heading": "Procurement Simplification and Commercial Transparency",
-      "body": "Consolidating FM suppliers under EntireFM drastically reduces vendor management overhead, simplifies accounts payable into consolidated monthly billing, and delivers transparent, audit-ready expenditure reporting."
+      "body": "Consolidating FM suppliers under TAFM drastically reduces vendor management overhead, simplifies accounts payable into consolidated monthly billing, and delivers transparent, audit-ready expenditure reporting."
     }
   ],
   "capabilities": [
@@ -96,7 +96,7 @@ const record: ContentRecord = {
       "tag": "Mobilisation"
     },
     {
-      "name": "EntireCAFM Portal & Digital Vault",
+      "name": "TAFM CAFM Portal & Digital Vault",
       "description": "Live work-order tracking, 100% digital compliance certificate archiving, and real-time KPI dashboards.",
       "tag": "Technology"
     }
@@ -104,8 +104,8 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "How does outsourcing multiple FM disciplines to EntireFM benefit London organisations?",
-      "answer": "Consolidating multiple trade contractors under a single EntireFM contract reduces procurement overhead, eliminates responsibility shifting, and unifies all maintenance, compliance, and cleaning under one SLA-governed operating model with transparent CAFM reporting."
+      "question": "How does outsourcing multiple FM disciplines to TAFM benefit London organisations?",
+      "answer": "Consolidating multiple trade contractors under a single TAFM contract reduces procurement overhead, eliminates responsibility shifting, and unifies all maintenance, compliance, and cleaning under one SLA-governed operating model with transparent CAFM reporting."
     },
     {
       "question": "How is contract mobilisation and incumbent supplier handover handled in London?",
@@ -113,14 +113,14 @@ const record: ContentRecord = {
     },
     {
       "question": "How do SLA governance and KPI reporting work under an integrated contract?",
-      "answer": "Service levels, response windows (e.g. P1 emergency 2-4h), and completion targets are contractually defined and tracked in real time through our EntireCAFM portal with time-stamped proof-of-work documentation."
+      "answer": "Service levels, response windows (e.g. P1 emergency 2-4h), and completion targets are contractually defined and tracked in real time through our TAFM CAFM portal with time-stamped proof-of-work documentation."
     },
     {
       "question": "Can existing specialist subcontractors be retained within an outsourced model?",
       "answer": "Yes. Where incumbent specialist contractors perform well, they can be retained within our managed supply chain structure under unified compliance, health & safety, and invoicing governance."
     },
     {
-      "question": "How does EntireFM's outsourced model support multi-site London estates?",
+      "question": "How does TAFM's outsourced model support multi-site London estates?",
       "answer": "We provide portfolio-wide asset registers, consistent PPM standards, centralised helpdesk dispatch, and property-by-property cost reconciliation across all London and M25 locations."
     }
   ],

@@ -115,7 +115,7 @@ function ResetPasswordForm() {
           <div className="pt-2">
             <Link
               href="/sign-in"
-              className="w-full bg-[#0B1220] hover:bg-[#1E293B] text-white py-3 px-4 rounded-[6px] text-xs font-light tracking-wide flex items-center justify-center gap-2 transition-all shadow-sm"
+              className="w-full bg-[#0B132B] hover:bg-[#1C2541] text-white py-3 px-4 rounded-[6px] text-xs font-light tracking-wide flex items-center justify-center gap-2 transition-all shadow-sm"
             >
               <span>Continue to Sign In</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -180,7 +180,7 @@ function ResetPasswordForm() {
             <button
               type="submit"
               disabled={isSubmitting || !password || !confirmPassword}
-              className="w-full bg-[#0B1220] hover:bg-[#1E293B] text-white py-3.5 px-6 rounded-[6px] text-sm font-light tracking-wide flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-sm group"
+              className="w-full bg-[#0B132B] hover:bg-[#1C2541] text-white py-3.5 px-6 rounded-[6px] text-sm font-light tracking-wide flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-sm group"
             >
               {isSubmitting ? (
                 <>
@@ -218,7 +218,7 @@ export function TemplateMemberResetPassword() {
   return (
     <AuthSplitLayout
       activeRoute="reset-password"
-      imageSrc="/images/editorial/entirefm-distribution-board-testing-1200w.webp"
+      imageSrc="/images/tafm/tafm-three-phase-eicr-testing.jpg"
       imageAlt="Commercial electrical testing and engineering inspection"
       badgeText="THE LOBBY · PASSWORD RESET"
       headline="Choose a new secure password for your Lobby Member account."

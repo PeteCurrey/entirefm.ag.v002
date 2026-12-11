@@ -1,5 +1,5 @@
 /**
- * ENTIREFM REGISTRATION SECURITY — LAYERED RISK SCORER
+ * TAFM REGISTRATION SECURITY — LAYERED RISK SCORER
  * =====================================================
  * Pragmatic multi-signal scoring model to evaluate registration requests.
  *

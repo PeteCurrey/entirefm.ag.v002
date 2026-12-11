@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LOBBY COMMUNITY STORE — DATABASE-BACKED
+ * TAFM LOBBY COMMUNITY STORE — DATABASE-BACKED
  * =================================================
  * All 9 community collections persisted via PostgREST dbQuery.
  * No in-memory Maps. Every exported function signature is identical
@@ -756,7 +756,7 @@ export async function submitChallengeAnswer(
   };
 }
 
-// ─── Ask EntireFM ─────────────────────────────────────────────────────────────
+// ─── Ask TAFM ─────────────────────────────────────────────────────────────
 
 export async function submitAskEntireFM(data: {
   memberId: string;

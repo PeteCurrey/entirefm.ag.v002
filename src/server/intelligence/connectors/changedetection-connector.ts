@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — CHANGEDETECTION.IO CONNECTOR
+ * TAFM LIVE INTELLIGENCE PLATFORM — CHANGEDETECTION.IO CONNECTOR
  * =================================================================
  * Server-only connector for monitored awards and event web pages.
  * Uses CHANGEDETECTION_BASE_URL and CHANGEDETECTION_API_KEY.

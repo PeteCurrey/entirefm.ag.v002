@@ -1,5 +1,5 @@
 /**
- * ENTIREFM RELIABILITY — SIGNAL ENGINE & RELIABILITY PROFILE (Phase 0L)
+ * TAFM RELIABILITY — SIGNAL ENGINE & RELIABILITY PROFILE (Phase 0L)
  * =======================================================================
  * Generates deterministic reliability signals incorporating full asset context.
  * Telemetry is never interpreted in isolation.
@@ -19,12 +19,12 @@ const POLICY_VERSION = '1.0';
 
 export async function buildAssetContext(assetId: string): Promise<AssetContextSnapshot> {
   const { data: assets } = await dbQuery<any[]>(
-    `assets?id=eq.${assetId}&select=criticality,condition,lifecycle_status,installation_date,commission_date,expected_life_years`
+    `assets?id=eq.${encodeURIComponent(assetId)}&select=criticality,condition,lifecycle_status,installation_date,commission_date,expected_life_years`
   );
   const asset = assets?.[0];
 
   const { data: failures } = await dbQuery<any[]>(
-    `asset_failure_events?asset_id=eq.${assetId}&failed_at=gte.${new Date(Date.now() - 90 * 86400000).toISOString()}&select=id,failure_category`
+    `asset_failure_events?asset_id=eq.${encodeURIComponent(assetId)}&failed_at=gte.${encodeURIComponent(new Date(Date.now() - 90 * 86400000).toISOString())}&select=id,failure_category`
   );
   const failureCount90d = failures?.length ?? 0;
 
@@ -35,7 +35,7 @@ export async function buildAssetContext(assetId: string): Promise<AssetContextSn
   const repeatFailureDetected = Object.values(categoryMap).some(c => c >= 3);
 
   const { data: ppmVisits } = await dbQuery<any[]>(
-    `maintenance_visits?asset_id=eq.${assetId}&status=eq.COMPLETED&order=completed_at.desc&limit=1&select=completed_at`
+    `maintenance_visits?asset_id=eq.${encodeURIComponent(assetId)}&status=eq.COMPLETED&order=completed_at.desc&limit=1&select=completed_at`
   );
   const lastPpm = ppmVisits?.[0]?.completed_at;
   const daysSinceLastPpm = lastPpm
@@ -208,11 +208,11 @@ export async function getReliabilityProfile(
   assetId: string
 ): Promise<AssetReliabilityProfile | null> {
   const [assetRes, anomaliesRes, signalsRes, sourcesRes, obs24hRes] = await Promise.all([
-    dbQuery<any[]>(`assets?id=eq.${assetId}&select=id,reference,name,criticality,condition,lifecycle_status,installation_date,commission_date,expected_life_years`),
-    dbQuery<any[]>(`asset_telemetry_anomalies?asset_id=eq.${assetId}&is_active=eq.true&select=id,anomaly_scope,severity`),
-    dbQuery<any[]>(`asset_reliability_signals?asset_id=eq.${assetId}&is_active=eq.true&select=id,signal_type,severity`),
-    dbQuery<any[]>(`asset_telemetry_sources?asset_id=eq.${assetId}&select=id,connector_state`),
-    dbQuery<any[]>(`telemetry_observations?asset_id=eq.${assetId}&observed_at=gte.${new Date(Date.now() - 86400000).toISOString()}&select=id`),
+    dbQuery<any[]>(`assets?id=eq.${encodeURIComponent(assetId)}&select=id,reference,name,criticality,condition,lifecycle_status,installation_date,commission_date,expected_life_years`),
+    dbQuery<any[]>(`asset_telemetry_anomalies?asset_id=eq.${encodeURIComponent(assetId)}&is_active=eq.true&select=id,anomaly_scope,severity`),
+    dbQuery<any[]>(`asset_reliability_signals?asset_id=eq.${encodeURIComponent(assetId)}&is_active=eq.true&select=id,signal_type,severity`),
+    dbQuery<any[]>(`asset_telemetry_sources?asset_id=eq.${encodeURIComponent(assetId)}&select=id,connector_state`),
+    dbQuery<any[]>(`telemetry_observations?asset_id=eq.${encodeURIComponent(assetId)}&observed_at=gte.${encodeURIComponent(new Date(Date.now() - 86400000).toISOString())}&select=id`),
   ]);
 
   const asset = assetRes.data?.[0];

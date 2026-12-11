@@ -29,7 +29,7 @@ export default async function SupplierSignInPage({ searchParams }: Props) {
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
           <Link href="/" className="flex items-center gap-3">
             <span className="text-[17px] font-light tracking-tight text-white">
-              Entire<span className="font-light text-brand-pink">FM</span>
+              T<span className="font-light text-brand-pink">A</span>FM
             </span>
             <span className="rounded border border-slate-700 bg-slate-900/60 px-2 py-0.5 font-light text-[10.5px] uppercase tracking-wider text-slate-400">
               Supplier Portal
@@ -56,7 +56,7 @@ export default async function SupplierSignInPage({ searchParams }: Props) {
                   <span>Email address verified</span>
                 </div>
                 <p className="text-[12px] text-emerald-300/80 leading-relaxed pl-6">
-                  Your supplier account is now verified. Sign in to continue your EntireFM supplier application.
+                  Your supplier account is now verified. Sign in to continue your TAFM supplier application.
                 </p>
               </div>
             )}
@@ -135,7 +135,7 @@ export default async function SupplierSignInPage({ searchParams }: Props) {
             {/* Register link */}
             <div className="mt-7 border-t border-slate-800/60 pt-6 text-center space-y-2">
               <p className="text-[13px] text-slate-400">
-                New to EntireFM?{' '}
+                New to TAFM?{' '}
                 <Link
                   href="/supplier-portal/register"
                   className="text-brand-pink font-medium hover:underline"
@@ -147,13 +147,13 @@ export default async function SupplierSignInPage({ searchParams }: Props) {
           </div>
 
           <p className="mt-5 text-center text-[11.5px] text-slate-500 font-light">
-            EntireFM Partner Network · Secure Supplier Portal
+            TAFM Partner Network · Secure Supplier Portal
           </p>
         </div>
       </main>
 
       <footer className="border-t border-slate-800/60 py-4 text-center text-[11px] text-slate-500">
-        EntireFM Unified Operations Platform · Secure Supplier Access
+        TAFM Unified Operations Platform · Secure Supplier Access
       </footer>
     </div>
   );

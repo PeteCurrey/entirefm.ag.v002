@@ -1,5 +1,5 @@
 /**
- * ENTIREFM — RED-01 PRODUCTION COMMERCIAL TRUTH TEST SUITE
+ * TAFM — RED-01 PRODUCTION COMMERCIAL TRUTH TEST SUITE
  * ========================================================
  * Verifies that fabricated fallback constants have been permanently removed
  * and that System B dispatch & PPM batch planning operate strictly on
@@ -42,7 +42,7 @@ function assert(condition: boolean, message: string): void {
 
 async function runTests() {
   console.log('═════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM RED-01 COMMERCIAL TRUTH & DISPATCH INTEGRITY SUITE');
+  console.log('  TAFM RED-01 COMMERCIAL TRUTH & DISPATCH INTEGRITY SUITE');
   console.log('═════════════════════════════════════════════════════════════════\n');
 
   // =========================================================================

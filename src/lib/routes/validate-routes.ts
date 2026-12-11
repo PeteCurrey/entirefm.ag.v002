@@ -187,7 +187,7 @@ export function validateRoutes(): ValidationResult {
 
 if (require.main === module || process.argv[1]?.includes('validate-routes')) {
   console.log('\n══════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SEO ARCHITECTURE VALIDATION');
+  console.log('  TAFM SEO ARCHITECTURE VALIDATION');
   console.log('══════════════════════════════════════════════════════\n');
 
   let result: ValidationResult;

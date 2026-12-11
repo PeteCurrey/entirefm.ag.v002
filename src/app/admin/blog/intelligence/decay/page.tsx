@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { getGscStatus } from '@/server/blog/intelligence-store';
 
-export const metadata: Metadata = { title: 'Content Decay Monitor | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Content Decay Monitor | TAFM Admin' };
 
 export default function ContentDecayPage() {
   const gsc = getGscStatus();

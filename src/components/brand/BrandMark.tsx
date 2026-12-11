@@ -1,44 +1,56 @@
 import React from 'react';
-import { buildMarkEdges, buildMarkPlates, MARK_BOUNDS } from '@/lib/brand/mark-geometry';
+import {
+  CAP_HEIGHT,
+  MONOGRAM_ACCENT,
+  MONOGRAM_LEFT,
+  MONOGRAM_RIGHT,
+  MONOGRAM_WIDTH,
+  TAFM_ORANGE,
+} from '@/lib/brand/tafm-mark-geometry';
 
 /**
- * THE MARK, AS VECTOR
- * ===================
- * Inline SVG rather than the supplied raster, for one concrete reason: the
- * header is now transparent over photography, and every supplied logo file
- * carries a baked dark background with visible noise around it. At 36px on a
- * graphite bar nobody could tell. Over a London skyline it is a grubby dark
- * rectangle sitting where the logo should be.
+ * THE TAFM MARK
+ * =============
+ * The A from the TAFM lockup, standing alone: two diagonals and the orange
+ * wedge that crosses them.
  *
- * Drawing it from `mark-geometry` fixes that and buys three other things: it
- * stays crisp at any size, it is one small component instead of a 1MB image,
- * and — the reason it exists at all — the individual plates are addressable,
- * so they can be flown in one at a time.
+ * WHY THE A AND NOT THE WORDMARK
+ * ------------------------------
+ * This component fills a 44px slot in the header and a 20px slot in a
+ * favicon. Four letters at 20px is a grey smudge; one letter is still a
+ * letter, and it is the half of the lockup that carries the orange. The full
+ * four-letter lockup lives in `TafmLockup`, which is what the footer, the
+ * auth screens and the OG images use.
+ *
+ * WHY VECTOR AND NOT THE SUPPLIED ARTWORK
+ * ---------------------------------------
+ * The header is transparent over photography. Every supplied logo file
+ * carries a baked navy background, which over a city skyline is a dark
+ * rectangle sitting where the logo should be. Drawing it from geometry fixes
+ * that and buys three other things: it stays crisp at any size, it is one
+ * small component rather than a 1MB image, and — the reason it exists at all
+ * — the individual strokes are addressable, so they can be flown in one at a
+ * time by `MarkAssembly`.
  *
  * TWO STATES
  * ----------
- *   wire    outlines only. What the header shows before the fragments land.
- *   solid   the assembled mark, shaded.
+ *   wire    outlines only. What the header shows before the strokes land.
+ *   solid   the assembled mark, filled.
  *
  * Both layers are always rendered and cross-faded, so the transition costs
  * nothing at the moment it happens and the geometry cannot drift between the
- * two states — they are generated from the same loop.
+ * two states — they are the same paths.
+ *
+ * COLOUR
+ * ------
+ * The two diagonals inherit `currentColor`, so the mark sits correctly on
+ * navy, on white and over photography without the caller passing anything.
+ * The wedge is always TAFM orange: it is the one element of the identity
+ * that never changes colour.
  */
 
-const PAD = 0.16;
-const VIEW_BOX = [
-  MARK_BOUNDS.minX - PAD,
-  -MARK_BOUNDS.maxY - PAD,
-  MARK_BOUNDS.maxX - MARK_BOUNDS.minX + PAD * 2,
-  MARK_BOUNDS.maxY - MARK_BOUNDS.minY + PAD * 2,
-].join(' ');
-
-const EDGES = buildMarkEdges();
-const PLATES = buildMarkPlates();
-
-/** SVG's y axis points down; the model's points up. */
-export const toSvgPoints = (points: Array<[number, number]>) =>
-  points.map(([x, y]) => `${x.toFixed(4)},${(-y).toFixed(4)}`).join(' ');
+const PAD = 6;
+const VIEW_BOX = `${-PAD} ${-PAD} ${MONOGRAM_WIDTH + PAD * 2} ${CAP_HEIGHT + PAD * 2}`;
 
 interface BrandMarkProps {
   state?: 'wire' | 'solid';
@@ -49,219 +61,38 @@ interface BrandMarkProps {
 
 export function BrandMark({ state = 'solid', className = '', transitionMs = 520 }: BrandMarkProps) {
   const solid = state === 'solid';
+  const ease = `opacity ${transitionMs}ms cubic-bezier(0.22, 0.61, 0.36, 1)`;
 
   return (
     <svg
       viewBox={VIEW_BOX}
       className={`brand-mark-svg ${className}`}
       role="img"
-      aria-label="EntireFM"
+      aria-label="TAFM"
       shapeRendering="geometricPrecision"
     >
-      <defs>
-        {/* Gradients for each facet to give crystalline depth */}
-        {PLATES.map((plate) => (
-          <linearGradient
-            key={`grad-${plate.index}`}
-            id={`efm-facet-grad-${plate.index}`}
-            x1="0%"
-            y1="0%"
-            x2="100%"
-            y2="100%"
-          >
-            <stop offset="0%" stopColor={plate.fill} />
-            <stop offset="100%" stopColor={plate.altFill || plate.fill} />
-          </linearGradient>
-        ))}
-
-        {/* Neon electric cyan glow for left lobe */}
-        <filter id="efmGlowCyan" x="-40%" y="-40%" width="180%" height="180%">
-          <feDropShadow dx="0" dy="0" stdDeviation="0.035" floodColor="#00d2ff" floodOpacity="0.9" />
-          <feDropShadow dx="0" dy="0" stdDeviation="0.08" floodColor="#2563eb" floodOpacity="0.65" />
-        </filter>
-
-        {/* Neon magenta/purple glow for right lobe */}
-        <filter id="efmGlowMagenta" x="-40%" y="-40%" width="180%" height="180%">
-          <feDropShadow dx="0" dy="0" stdDeviation="0.035" floodColor="#e879f9" floodOpacity="0.9" />
-          <feDropShadow dx="0" dy="0" stdDeviation="0.08" floodColor="#a855f7" floodOpacity="0.65" />
-        </filter>
-
-        {/* Gentle crystalline shine sweep gradient */}
-        <linearGradient id="efmShineSweep" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#ffffff" stopOpacity="0" />
-          <stop offset="35%" stopColor="#ffffff" stopOpacity="0.05" />
-          <stop offset="50%" stopColor="#ffffff" stopOpacity="0.65" />
-          <stop offset="65%" stopColor="#ffffff" stopOpacity="0.05" />
-          <stop offset="100%" stopColor="#ffffff" stopOpacity="0" />
-        </linearGradient>
-
-        {/* Ribbon clip path for the shine sweep */}
-        <clipPath id="efmRibbonClip">
-          {PLATES.map((plate) => (
-            <polygon key={`clip-${plate.index}`} points={toSvgPoints(plate.points)} />
-          ))}
-        </clipPath>
-
-        <style>{`
-          @keyframes efmMarkShine {
-            0% {
-              transform: translateX(-160%) skewX(-20deg);
-              opacity: 0;
-            }
-            12% {
-              opacity: 0.75;
-            }
-            26% {
-              transform: translateX(160%) skewX(-20deg);
-              opacity: 0;
-            }
-            100% {
-              transform: translateX(160%) skewX(-20deg);
-              opacity: 0;
-            }
-          }
-          .efm-shine-sweep {
-            animation: efmMarkShine 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-          }
-          .group:hover .efm-shine-sweep {
-            animation: efmMarkShine 1.8s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
-          }
-        `}</style>
-      </defs>
-
-      {/* Wireframe — the resting state before the plates arrive */}
-      <Wire
-        stroke="currentColor"
-        width={0.03}
-        opacity={solid ? 0 : 1}
-        transitionMs={transitionMs}
-      />
-
-      {/* Assembled solid crystalline mark with glow and gentle shine */}
+      {/* ── Wire: the mark as outlines, waiting ───────────────────────── */}
       <g
-        style={{
-          opacity: solid ? 1 : 0,
-          transition: `opacity ${transitionMs}ms cubic-bezier(0.22, 0.61, 0.36, 1)`,
-        }}
+        fill="none"
+        stroke="currentColor"
+        strokeWidth={2}
+        strokeLinejoin="round"
+        opacity={solid ? 0 : 0.55}
+        style={{ transition: ease }}
       >
-        {/* 1. Rich Crystalline Faceted Plates */}
-        <g>
-          {PLATES.map((plate) => (
-            <polygon
-              key={plate.index}
-              points={toSvgPoints(plate.points)}
-              fill={`url(#efm-facet-grad-${plate.index})`}
-            />
-          ))}
-        </g>
+        <path d={MONOGRAM_LEFT} />
+        <path d={MONOGRAM_RIGHT} />
+        <path d={MONOGRAM_ACCENT} stroke={TAFM_ORANGE} opacity={0.8} />
+      </g>
 
-        {/* 2. Lit Silver-White Seams and Internal Ridges */}
-        <Wire stroke="rgba(255,255,255,0.72)" width={0.015} opacity={1} transitionMs={0} />
-
-        {/* 3. Hot Specular Ridge Highlights */}
-        <g stroke="rgba(255,255,255,0.95)" strokeWidth={0.018} strokeLinecap="round">
-          {PLATES.filter((p) => p.highlight).map((p) => (
-            <line
-              key={`hl-${p.index}`}
-              x1={p.points[0][0].toFixed(4)}
-              y1={(-p.points[0][1]).toFixed(4)}
-              x2={p.points[1][0].toFixed(4)}
-              y2={(-p.points[1][1]).toFixed(4)}
-            />
-          ))}
-        </g>
-
-        {/* 4. Left Neon Cyan Perimeter Glow */}
-        <g
-          stroke="#00d2ff"
-          strokeWidth={0.024}
-          strokeLinecap="round"
-          opacity={0.95}
-          filter="url(#efmGlowCyan)"
-        >
-          {EDGES.slice(4, 16)
-            .filter((_, i) => i % 4 === 0)
-            .map(([a, b], i) => (
-              <line
-                key={`glow-l-${i}`}
-                x1={a[0].toFixed(4)}
-                y1={(-a[1]).toFixed(4)}
-                x2={b[0].toFixed(4)}
-                y2={(-b[1]).toFixed(4)}
-              />
-            ))}
-        </g>
-
-        {/* 5. Right Neon Magenta Perimeter Glow */}
-        <g
-          stroke="#e879f9"
-          strokeWidth={0.024}
-          strokeLinecap="round"
-          opacity={0.95}
-          filter="url(#efmGlowMagenta)"
-        >
-          {EDGES.slice(28, 44)
-            .filter((_, i) => i % 4 === 0)
-            .map(([a, b], i) => (
-              <line
-                key={`glow-r-${i}`}
-                x1={a[0].toFixed(4)}
-                y1={(-a[1]).toFixed(4)}
-                x2={b[0].toFixed(4)}
-                y2={(-b[1]).toFixed(4)}
-              />
-            ))}
-        </g>
-
-        {/* 6. Gentle Crystalline Shine Sweep Effect */}
-        <g clipPath="url(#efmRibbonClip)" opacity={0.6} style={{ mixBlendMode: 'overlay' }}>
-          <rect
-            className="efm-shine-sweep"
-            x="-2.5"
-            y="-1.5"
-            width="5"
-            height="3"
-            fill="url(#efmShineSweep)"
-          />
-        </g>
+      {/* ── Solid: the assembled mark ─────────────────────────────────── */}
+      <g opacity={solid ? 1 : 0} style={{ transition: ease }}>
+        <path d={MONOGRAM_LEFT} fill="currentColor" />
+        <path d={MONOGRAM_RIGHT} fill="currentColor" />
+        <path d={MONOGRAM_ACCENT} fill={TAFM_ORANGE} />
       </g>
     </svg>
   );
 }
 
-/** The mark's edges. Shared by the wireframe state and the lit seams. */
-function Wire({
-  stroke,
-  width,
-  opacity,
-  transitionMs,
-}: {
-  stroke: string;
-  width: number;
-  opacity: number;
-  transitionMs: number;
-}) {
-  return (
-    <g
-      style={{
-        opacity,
-        transition: transitionMs
-          ? `opacity ${transitionMs}ms cubic-bezier(0.22, 0.61, 0.36, 1)`
-          : undefined,
-      }}
-    >
-      {EDGES.map(([a, b], i) => (
-        <line
-          key={i}
-          x1={a[0].toFixed(4)}
-          y1={(-a[1]).toFixed(4)}
-          x2={b[0].toFixed(4)}
-          y2={(-b[1]).toFixed(4)}
-          stroke={stroke}
-          strokeWidth={width}
-          strokeLinecap="round"
-        />
-      ))}
-    </g>
-  );
-}
+export default BrandMark;

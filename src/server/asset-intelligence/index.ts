@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ASSET INTELLIGENCE ENGINE (Phase 0K)
+ * TAFM ASSET INTELLIGENCE ENGINE (Phase 0K)
  * ================================================
  * Canonical computation module for Asset Intelligence, Lifecycle Cost,
  * Failure Analysis, Condition Management, and Predictive Readiness.
@@ -52,6 +52,13 @@ import type {
   SiteAssetExposure,
   WarrantyStatus,
 } from './types';
+import {
+  SYSTEM_SCOPE,
+  scopeReachesAsset,
+  scopeReachesSite,
+  scopeToSiteFilter,
+  type QueryScope,
+} from '@/server/identity/scope';
 
 // ─── CONSTANTS ────────────────────────────────────────────────────────────────
 
@@ -380,7 +387,7 @@ export function explainPredictiveEligibility(criteria: PredictiveReadinessCriter
 
   const status = computePredictiveReadiness(criteria);
   const meaning = status === 'MODEL_ELIGIBLE'
-    ? 'Asset satisfies minimum data criteria for evaluation by a future validated predictive model. EntireCAFM does not autonomously predict failures.'
+    ? 'Asset satisfies minimum data criteria for evaluation by a future validated predictive model. TAFM CAFM does not autonomously predict failures.'
     : status === 'TELEMETRY_READY'
     ? 'Asset has active, validated, recent telemetry data streaming but has not met full model training baseline requirements.'
     : status === 'TELEMETRY_CONFIGURED'
@@ -555,7 +562,7 @@ export async function recordConditionAssessment(params: {
   }
 
   // Get current condition for diff
-  const { data: current } = await dbQuery<any[]>(`assets?id=eq.${params.assetId}&select=condition,condition_source`);
+  const { data: current } = await dbQuery<any[]>(`assets?id=eq.${encodeURIComponent(params.assetId)}&select=condition,condition_source`);
   const previousCondition = current?.[0]?.condition ?? null;
 
   // Write assessment record
@@ -580,7 +587,7 @@ export async function recordConditionAssessment(params: {
   });
 
   // Update the asset's condition record
-  await dbQuery<any>(`assets?id=eq.${params.assetId}`, {
+  await dbQuery<any>(`assets?id=eq.${encodeURIComponent(params.assetId)}`, {
     method: 'PATCH',
     body: {
       condition: params.condition,
@@ -594,18 +601,26 @@ export async function recordConditionAssessment(params: {
   return { success: true, id: assessmentId };
 }
 
-export async function getConditionAssessmentHistory(assetId: string): Promise<ConditionAssessment[]> {
+export async function getConditionAssessmentHistory(
+  assetId: string,
+  scope: QueryScope
+): Promise<ConditionAssessment[]> {
+  if (!(await scopeReachesAsset(scope, assetId))) return [];
   const { data } = await dbQuery<ConditionAssessment[]>(
-    `asset_condition_assessments?asset_id=eq.${assetId}&order=assessed_at.desc`
+    `asset_condition_assessments?asset_id=eq.${encodeURIComponent(assetId)}&order=assessed_at.desc`
   );
   return data || [];
 }
 
 // ─── FAILURE EVENTS ───────────────────────────────────────────────────────────
 
-export async function getAssetFailureHistory(assetId: string): Promise<AssetFailureEvent[]> {
+export async function getAssetFailureHistory(
+  assetId: string,
+  scope: QueryScope
+): Promise<AssetFailureEvent[]> {
+  if (!(await scopeReachesAsset(scope, assetId))) return [];
   const { data } = await dbQuery<AssetFailureEvent[]>(
-    `asset_failure_events?asset_id=eq.${assetId}&order=failed_at.desc`
+    `asset_failure_events?asset_id=eq.${encodeURIComponent(assetId)}&order=failed_at.desc`
   );
   return data || [];
 }
@@ -650,8 +665,10 @@ export async function createFailureEvent(params: {
 
 export async function getAssetCostLedger(
   assetId: string,
+  scope: QueryScope,
   periodDays = 365
-): Promise<AssetCostLedger> {
+): Promise<AssetCostLedger | null> {
+  if (!(await scopeReachesAsset(scope, assetId))) return null;
   const since = new Date();
   since.setDate(since.getDate() - periodDays);
   const sinceStr = since.toISOString().split('T')[0];
@@ -696,15 +713,21 @@ export async function getAssetCostLedger(
 // ─── REPEAT FAILURE DETECTION ─────────────────────────────────────────────────
 
 export async function getRepeatFailureAssets(
-  filters?: { siteId?: string; clientAccountId?: string },
+  filters: { scope: QueryScope; siteId?: string; clientAccountId?: string },
   windowDays = 90,
   minOccurrences = 3
 ): Promise<RepeatFailureResult[]> {
+  const tenancy = await scopeToSiteFilter(filters.scope, 'asset.site_id');
+  if (tenancy.denyAll) return [];
   const cutoff = new Date();
   cutoff.setDate(cutoff.getDate() - windowDays);
   const cutoffStr = cutoff.toISOString();
 
-  let endpoint = `asset_failure_events?failed_at=gte.${cutoffStr}&select=asset_id,failure_category,failed_at,asset:assets(asset_reference,name,site:sites(name))&order=failed_at.asc`;
+  // The siteId filter was accepted and then never applied, so a request for one
+  // site returned every site's failures.
+  let endpoint = `asset_failure_events?failed_at=gte.${encodeURIComponent(cutoffStr)}&select=asset_id,failure_category,failed_at,asset:assets!inner(asset_reference,name,site_id,site:sites(name))&order=failed_at.asc`;
+  endpoint += tenancy.filter;
+  if (filters.siteId) endpoint += `&asset.site_id=eq.${encodeURIComponent(filters.siteId)}`;
 
   const { data: events } = await dbQuery<any[]>(endpoint);
   if (!events || events.length === 0) return [];
@@ -759,10 +782,12 @@ export async function getRepeatFailureAssets(
 // ─── HIGH COST ASSETS ─────────────────────────────────────────────────────────
 
 export async function getHighCostAssets(
-  filters?: { siteId?: string; clientAccountId?: string },
+  filters: { scope: QueryScope; siteId?: string; clientAccountId?: string },
   periodDays = 365,
   limit = 20
 ): Promise<RankedAsset[]> {
+  const tenancy = await scopeToSiteFilter(filters.scope);
+  if (tenancy.denyAll) return [];
   // Get all assets, then for each gather attributable cost
   // This is intentionally simple for Phase 0K — production would use a materialised view
   const since = new Date();
@@ -771,7 +796,8 @@ export async function getHighCostAssets(
   const periodLabel = `Last ${periodDays} days`;
 
   let assetEndpoint = 'assets?select=id,asset_reference,name,category,condition,criticality,site:sites(name,site_code)&lifecycle_status=eq.ACTIVE&order=asset_reference.asc';
-  if (filters?.siteId) assetEndpoint += `&site_id=eq.${filters.siteId}`;
+  assetEndpoint += tenancy.filter;
+  if (filters.siteId) assetEndpoint += `&site_id=eq.${encodeURIComponent(filters.siteId)}`;
 
   const { data: assets } = await dbQuery<any[]>(assetEndpoint);
   if (!assets || assets.length === 0) return [];
@@ -782,11 +808,11 @@ export async function getHighCostAssets(
   const chunkSize = 25;
   for (let i = 0; i < assets.length; i += chunkSize) {
     const chunk = assets.slice(i, i + chunkSize);
-    const ledgers = await Promise.all(chunk.map((a) => getAssetCostLedger(a.id, periodDays)));
+    const ledgers = await Promise.all(chunk.map((a) => getAssetCostLedger(a.id, SYSTEM_SCOPE, periodDays)));
     for (let j = 0; j < chunk.length; j++) {
       const asset = chunk[j];
       const ledger = ledgers[j];
-      const cost = ledger.periods[0]?.total_directly_attributed_gbp ?? 0;
+      const cost = ledger?.periods[0]?.total_directly_attributed_gbp ?? 0;
       if (cost > 0) {
         ranked.push({
           asset_id: asset.id,
@@ -814,11 +840,15 @@ export async function getHighCostAssets(
 // ─── ASSETS APPROACHING EXPECTED LIFE ────────────────────────────────────────
 
 export async function getAssetsApproachingExpectedLife(
-  filters?: { siteId?: string },
+  filters: { scope: QueryScope; siteId?: string },
   thresholdPct = APPROACHING_LIFE_PCT
 ): Promise<RankedAsset[]> {
+  const tenancy = await scopeToSiteFilter(filters.scope);
+  if (tenancy.denyAll) return [];
+
   let endpoint = 'assets?select=id,asset_reference,name,category,condition,criticality,installation_date,commission_date,expected_life_years,site:sites(name,site_code)&lifecycle_status=eq.ACTIVE';
-  if (filters?.siteId) endpoint += `&site_id=eq.${filters.siteId}`;
+  endpoint += tenancy.filter;
+  if (filters.siteId) endpoint += `&site_id=eq.${encodeURIComponent(filters.siteId)}`;
 
   const { data: assets } = await dbQuery<any[]>(endpoint);
   if (!assets || assets.length === 0) return [];
@@ -859,9 +889,11 @@ export async function getAssetIntelligenceProfile(
   session: UserSession
 ): Promise<AssetIntelligenceProfile | null> {
   if (!hasPermission(session, 'asset_intelligence:view' as any)) return null;
+  // The permission says what kind of data; the scope says whose.
+  if (!(await scopeReachesAsset(session, assetId))) return null;
 
   const { data: assetArr } = await dbQuery<any[]>(
-    `assets?id=eq.${assetId}&select=*,site:sites(name,site_code)&limit=1`
+    `assets?id=eq.${encodeURIComponent(assetId)}&select=*,site:sites(name,site_code)&limit=1`
   );
   const asset = assetArr?.[0];
   if (!asset) return null;
@@ -870,16 +902,16 @@ export async function getAssetIntelligenceProfile(
   const expectedLife = computeExpectedLifeProfile(asset);
   const expectedLifeRemaining = computeExpectedLifeRemaining(age, expectedLife);
 
-  const failures = await getAssetFailureHistory(assetId);
+  const failures = await getAssetFailureHistory(assetId, SYSTEM_SCOPE);
   const since12m = new Date();
   since12m.setFullYear(since12m.getFullYear() - 1);
   const failures12m = failures.filter(
     (f) => f.failed_at && new Date(f.failed_at) >= since12m
   );
 
-  const costLedger = await getAssetCostLedger(assetId, 365);
+  const costLedger = await getAssetCostLedger(assetId, SYSTEM_SCOPE, 365);
   const reactiveCost12m: number | 'NO_DATA' =
-    costLedger.data_status === 'NO_DATA'
+    !costLedger || costLedger.data_status === 'NO_DATA'
       ? 'NO_DATA'
       : costLedger.periods[0]?.reactive_cost_gbp ?? 'NO_DATA';
 
@@ -896,13 +928,13 @@ export async function getAssetIntelligenceProfile(
 
   // PPM count
   const { data: ppmEvents } = await dbQuery<any[]>(
-    `work_orders?asset_id=eq.${assetId}&work_type=in.(PPM,STATUTORY)&select=id&order=created_at.desc`
+    `work_orders?asset_id=eq.${encodeURIComponent(assetId)}&work_type=in.(PPM,STATUTORY)&select=id&order=created_at.desc`
   );
   const ppmCount12m = (ppmEvents || []).length;
 
   // Telemetry
   const { data: telemetry } = await dbQuery<any[]>(
-    `asset_telemetry_sources?asset_id=eq.${assetId}&select=id,status,last_seen_at,metric_name,unit&limit=1`
+    `asset_telemetry_sources?asset_id=eq.${encodeURIComponent(assetId)}&select=id,status,last_seen_at,metric_name,unit&limit=1`
   );
   const tele = telemetry?.[0];
   const lastSeenHoursAgo = tele?.last_seen_at
@@ -953,7 +985,7 @@ export async function getAssetIntelligenceProfile(
 
   // Persist active signals (upsert pattern: delete old, insert new)
   try {
-    await dbQuery(`asset_intelligence_signals?asset_id=eq.${assetId}&is_active=eq.true`, {
+    await dbQuery(`asset_intelligence_signals?asset_id=eq.${encodeURIComponent(assetId)}&is_active=eq.true`, {
       method: 'PATCH',
       body: { is_active: false, resolved_at: new Date().toISOString() },
     });
@@ -968,7 +1000,7 @@ export async function getAssetIntelligenceProfile(
   }
 
   const { data: activeSignals } = await dbQuery<AssetSignal[]>(
-    `asset_intelligence_signals?asset_id=eq.${assetId}&is_active=eq.true&order=severity.desc`
+    `asset_intelligence_signals?asset_id=eq.${encodeURIComponent(assetId)}&is_active=eq.true&order=severity.desc`
   );
 
   const conditionRecord: ConditionRecord = {
@@ -997,17 +1029,20 @@ export async function getAssetIntelligenceProfile(
     reactive_cost_12m_gbp: reactiveCost12m,
     ppm_count_12m: ppmCount12m,
     repeat_failure: repeatFailure,
-    data_status: failures.length > 0 || costLedger.data_status === 'LIVE' ? 'LIVE' : 'NO_DATA',
+    data_status: failures.length > 0 || costLedger?.data_status === 'LIVE' ? 'LIVE' : 'NO_DATA',
   };
 }
 
 // ─── ASSET DATA QUALITY ───────────────────────────────────────────────────────
 
 export async function getAssetDataQuality(
-  filters?: { siteId?: string; clientAccountId?: string }
+  filters: { scope: QueryScope; siteId?: string; clientAccountId?: string }
 ): Promise<AssetDataQuality> {
+  const tenancy = await scopeToSiteFilter(filters.scope);
+
   let endpoint = 'assets?select=id,asset_reference,installation_date,manufacturer,model,serial_number,expected_life_years,condition_source,criticality&lifecycle_status=eq.ACTIVE';
-  if (filters?.siteId) endpoint += `&site_id=eq.${filters.siteId}`;
+  endpoint += tenancy.filter;
+  if (filters.siteId) endpoint += `&site_id=eq.${encodeURIComponent(filters.siteId)}`;
 
   const { data: assets } = await dbQuery<any[]>(endpoint);
 
@@ -1097,7 +1132,7 @@ export async function getAssetDataQuality(
 }
 
 export async function getEnrichmentQueue(
-  filters?: { siteId?: string }
+  filters: { scope: QueryScope; siteId?: string }
 ): Promise<EnrichmentQueue> {
   const dq = await getAssetDataQuality(filters);
   if (dq.data_status === 'NO_DATA') {
@@ -1160,10 +1195,17 @@ export async function getEnrichmentQueue(
 
 // ─── SITE EXPOSURE ────────────────────────────────────────────────────────────
 
-export async function getSiteAssetExposure(siteId: string): Promise<SiteAssetExposure> {
-  const { data: site } = await dbQuery<any[]>(`sites?id=eq.${siteId}&select=name&limit=1`);
+export async function getSiteAssetExposure(
+  siteId: string,
+  scope: QueryScope
+): Promise<SiteAssetExposure | null> {
+  const { data: site } = await dbQuery<any[]>(
+    `sites?id=eq.${encodeURIComponent(siteId)}&select=name,organisation_id&limit=1`
+  );
+  if (!(await scopeReachesSite(scope, siteId, site?.[0]?.organisation_id))) return null;
+
   const { data: assets } = await dbQuery<any[]>(
-    `assets?site_id=eq.${siteId}&select=id,condition,criticality,lifecycle_status,installation_date,expected_life_years,condition_source&lifecycle_status=in.(ACTIVE,OUT_OF_SERVICE)`
+    `assets?site_id=eq.${encodeURIComponent(siteId)}&select=id,condition,criticality,lifecycle_status,installation_date,expected_life_years,condition_source&lifecycle_status=in.(ACTIVE,OUT_OF_SERVICE)`
   );
 
   if (!assets || assets.length === 0) {
@@ -1210,7 +1252,7 @@ export async function getSiteAssetExposure(siteId: string): Promise<SiteAssetExp
     `asset_replacement_reviews?status=in.(OPEN,ASSESSMENT_REQUIRED,QUOTE_REQUIRED,CLIENT_REVIEW)&select=id`
   );
 
-  const repeatResults = await getRepeatFailureAssets({ siteId });
+  const repeatResults = await getRepeatFailureAssets({ scope: SYSTEM_SCOPE, siteId });
 
   return {
     site_id: siteId,
@@ -1234,10 +1276,15 @@ export async function getSiteAssetExposure(siteId: string): Promise<SiteAssetExp
 
 export async function computeRepairToReplacementRatio(
   assetId: string,
+  scope: QueryScope,
   periodDays = 365
 ): Promise<RepairToReplacementRatio | { data_status: 'NO_DATA'; reason: string }> {
+  if (!(await scopeReachesAsset(scope, assetId))) {
+    return { data_status: 'NO_DATA', reason: 'Asset is not within your authorised scope.' };
+  }
+
   const { data: assetArr } = await dbQuery<any[]>(
-    `assets?id=eq.${assetId}&select=replacement_cost_estimate_gbp,replacement_cost_source,replacement_cost_source_date,replacement_cost_confidence&limit=1`
+    `assets?id=eq.${encodeURIComponent(assetId)}&select=replacement_cost_estimate_gbp,replacement_cost_source,replacement_cost_source_date,replacement_cost_confidence&limit=1`
   );
   const asset = assetArr?.[0];
 
@@ -1245,8 +1292,8 @@ export async function computeRepairToReplacementRatio(
     return { data_status: 'NO_DATA', reason: 'No replacement cost estimate configured for this asset.' };
   }
 
-  const ledger = await getAssetCostLedger(assetId, periodDays);
-  const repairSpend = ledger.periods[0]?.total_directly_attributed_gbp ?? 0;
+  const ledger = await getAssetCostLedger(assetId, SYSTEM_SCOPE, periodDays);
+  const repairSpend = ledger?.periods[0]?.total_directly_attributed_gbp ?? 0;
   if (repairSpend === 0) {
     return { data_status: 'NO_DATA', reason: 'No attributable repair cost found for this period.' };
   }
@@ -1271,11 +1318,15 @@ export async function computeRepairToReplacementRatio(
 // ─── REPLACEMENT REVIEWS ──────────────────────────────────────────────────────
 
 export async function getReplacementReviewCandidates(
-  filters?: { siteId?: string },
+  filters: { scope: QueryScope; siteId?: string },
   session?: UserSession
 ): Promise<ReplacementReviewCandidate[]> {
+  const tenancy = await scopeToSiteFilter(filters.scope);
+  if (tenancy.denyAll) return [];
+
   let endpoint = 'assets?select=id,asset_reference,name,condition,criticality,installation_date,commission_date,expected_life_years,replacement_cost_estimate_gbp,replacement_cost_source_date,site:sites(name,site_code)&lifecycle_status=eq.ACTIVE';
-  if (filters?.siteId) endpoint += `&site_id=eq.${filters.siteId}`;
+  endpoint += tenancy.filter;
+  if (filters.siteId) endpoint += `&site_id=eq.${encodeURIComponent(filters.siteId)}`;
 
   const { data: assets } = await dbQuery<any[]>(endpoint);
   if (!assets || assets.length === 0) return [];
@@ -1303,7 +1354,7 @@ export async function getReplacementReviewCandidates(
 
     if (signals.length >= 2 || (signals.length >= 1 && asset.criticality === 'CRITICAL')) {
       const { data: openReview } = await dbQuery<any[]>(
-        `asset_replacement_reviews?asset_id=eq.${asset.id}&status=in.(OPEN,ASSESSMENT_REQUIRED,QUOTE_REQUIRED,CLIENT_REVIEW)&select=id&limit=1`
+        `asset_replacement_reviews?asset_id=eq.${encodeURIComponent(asset.id)}&status=in.(OPEN,ASSESSMENT_REQUIRED,QUOTE_REQUIRED,CLIENT_REVIEW)&select=id&limit=1`
       );
       const repeatInfo = repeatResults.find((r) => r.asset_id === asset.id);
 
@@ -1342,7 +1393,7 @@ export async function createReplacementReview(params: {
   }
 
   const { data: existing } = await dbQuery<any[]>(
-    `asset_replacement_reviews?asset_id=eq.${params.assetId}&status=in.(OPEN,ASSESSMENT_REQUIRED,QUOTE_REQUIRED,CLIENT_REVIEW)&select=id&limit=1`
+    `asset_replacement_reviews?asset_id=eq.${encodeURIComponent(params.assetId)}&status=in.(OPEN,ASSESSMENT_REQUIRED,QUOTE_REQUIRED,CLIENT_REVIEW)&select=id&limit=1`
   );
   if (existing && existing.length > 0) {
     return { success: false, error: 'An active replacement review already exists for this asset.' };
@@ -1366,12 +1417,15 @@ export async function createReplacementReview(params: {
 // ─── ASSET CLASS PERFORMANCE ──────────────────────────────────────────────────
 
 export async function getAssetClassPerformance(
-  filters?: { category?: string; periodDays?: number }
+  filters: { scope: QueryScope; category?: string; periodDays?: number }
 ): Promise<AssetClassPerformance[]> {
-  const periodDays = filters?.periodDays || 365;
+  const periodDays = filters.periodDays || 365;
+  const tenancy = await scopeToSiteFilter(filters.scope);
+  if (tenancy.denyAll) return [];
 
   let endpoint = 'assets?select=id,category,manufacturer,model&lifecycle_status=eq.ACTIVE';
-  if (filters?.category) endpoint += `&category=eq.${filters.category}`;
+  endpoint += tenancy.filter;
+  if (filters.category) endpoint += `&category=eq.${encodeURIComponent(filters.category)}`;
 
   const { data: assets } = await dbQuery<any[]>(endpoint);
   if (!assets || assets.length === 0) return [];
@@ -1401,9 +1455,9 @@ export async function getAssetClassPerformance(
 
     // Fetch cost ledgers in parallel for performance
     const costSample = group.assetIds.slice(0, 50);
-    const ledgers = await Promise.all(costSample.map((id) => getAssetCostLedger(id, periodDays)));
+    const ledgers = await Promise.all(costSample.map((id) => getAssetCostLedger(id, SYSTEM_SCOPE, periodDays)));
     for (const ledger of ledgers) {
-      totalCost += ledger.periods[0]?.reactive_cost_gbp ?? 0;
+      totalCost += ledger?.periods[0]?.reactive_cost_gbp ?? 0;
     }
 
     const { data: failures } = await dbQuery<any[]>(
@@ -1431,10 +1485,13 @@ export async function getAssetClassPerformance(
 // ─── ASSET LIFECYCLE PROFILE (standalone) ────────────────────────────────────
 
 export async function getAssetLifecycleProfile(
-  assetId: string
+  assetId: string,
+  scope: QueryScope
 ): Promise<AssetLifecycleProfile | null> {
+  if (!(await scopeReachesAsset(scope, assetId))) return null;
+
   const { data: assetArr } = await dbQuery<any[]>(
-    `assets?id=eq.${assetId}&select=id,installation_date,commission_date,expected_life_years,expected_life_source,expected_life_source_date,expected_life_confidence,warranty_expiry,lifecycle_status,predecessor_asset_id,successor_asset_id,condition_source,condition_assessed_at&limit=1`
+    `assets?id=eq.${encodeURIComponent(assetId)}&select=id,installation_date,commission_date,expected_life_years,expected_life_source,expected_life_source_date,expected_life_confidence,warranty_expiry,lifecycle_status,predecessor_asset_id,successor_asset_id,condition_source,condition_assessed_at&limit=1`
   );
   const asset = assetArr?.[0];
   if (!asset) return null;
@@ -1443,12 +1500,12 @@ export async function getAssetLifecycleProfile(
   const expectedLife = computeExpectedLifeProfile(asset);
   const expectedLifeRemaining = computeExpectedLifeRemaining(age, expectedLife);
 
-  const failures = await getAssetFailureHistory(assetId);
+  const failures = await getAssetFailureHistory(assetId, SYSTEM_SCOPE);
   const { data: workEvents } = await dbQuery<any[]>(
-    `work_orders?asset_id=eq.${assetId}&select=id&limit=100`
+    `work_orders?asset_id=eq.${encodeURIComponent(assetId)}&select=id&limit=100`
   );
   const { data: telemetry } = await dbQuery<any[]>(
-    `asset_telemetry_sources?asset_id=eq.${assetId}&select=id,status,last_seen_at,metric_name,unit&limit=1`
+    `asset_telemetry_sources?asset_id=eq.${encodeURIComponent(assetId)}&select=id,status,last_seen_at,metric_name,unit&limit=1`
   );
   const tele = telemetry?.[0];
   const lastSeenHoursAgo = tele?.last_seen_at
@@ -1501,12 +1558,17 @@ export async function getAssetIntelligenceSummary(
       high_cost_assets: [],
       repeat_failure_assets: [],
       replacement_candidates: [],
-      data_quality: await getAssetDataQuality(),
+      data_quality: await getAssetDataQuality({ scope: session }),
       period_label: `Last ${periodDays} days`,
     };
   }
 
-  const { data: totalArr } = await dbQuery<any[]>('assets?select=id&lifecycle_status=eq.ACTIVE');
+  // The headline count is scoped too, so a client's summary is about its own
+  // estate rather than the whole platform's.
+  const totalTenancy = await scopeToSiteFilter(session);
+  const { data: totalArr } = totalTenancy.denyAll
+    ? { data: [] as any[] }
+    : await dbQuery<any[]>(`assets?select=id&lifecycle_status=eq.ACTIVE${totalTenancy.filter}`);
   const totalAssets = totalArr?.length || 0;
 
   if (totalAssets === 0) {
@@ -1518,16 +1580,16 @@ export async function getAssetIntelligenceSummary(
       high_cost_assets: [],
       repeat_failure_assets: [],
       replacement_candidates: [],
-      data_quality: await getAssetDataQuality(),
+      data_quality: await getAssetDataQuality({ scope: session }),
       period_label: `Last ${periodDays} days`,
     };
   }
 
   const [highCost, repeatFailure, replacementCandidates, dataQuality] = await Promise.all([
-    getHighCostAssets(undefined, periodDays, 10),
-    getRepeatFailureAssets(),
-    getReplacementReviewCandidates(),
-    getAssetDataQuality(),
+    getHighCostAssets({ scope: session }, periodDays, 10),
+    getRepeatFailureAssets({ scope: session }),
+    getReplacementReviewCandidates({ scope: session }, session),
+    getAssetDataQuality({ scope: session }),
   ]);
 
   const { data: signalStats } = await dbQuery<any[]>(

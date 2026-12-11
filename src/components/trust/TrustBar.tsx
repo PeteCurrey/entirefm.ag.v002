@@ -5,7 +5,7 @@ import { getVerifiedAccreditations } from '@/config/verified-claims';
 /**
  * TRUST BAR
  * =========
- * A narrow band beneath the hero stating what EntireFM is, in four facts.
+ * A narrow band beneath the hero stating what TAFM is, in four facts.
  * Deliberately quiet — it sits between the hero and the first content section
  * and should read as a caption, not a second headline.
  */

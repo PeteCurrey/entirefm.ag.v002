@@ -3,7 +3,7 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   "/facilities-management-glossary": {
       "path": "/facilities-management-glossary",
-      "title": "Facilities Management Glossary: FM Terms Explained | EntireFM",
+      "title": "Facilities Management Glossary: FM Terms Explained | TAFM",
       "metaDescription": "Plain-English A–Z guide explaining facilities management, M&E engineering, SFG20, EICR, CAFM, PPM, TM44, and statutory compliance terms for commercial property managers.",
       "h1": "Facilities Management Glossary: FM Terms Explained",
       "eyebrow": "Technical Reference & Directory",
@@ -52,7 +52,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-london": {
       "path": "/facilities-management-glossary-london",
-      "title": "Facilities Management Glossary London: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary London: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for London commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: London Commercial Property FM Terms",
       "eyebrow": "London Commercial Estate Standards · London & South East",
@@ -98,7 +98,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-manchester": {
       "path": "/facilities-management-glossary-manchester",
-      "title": "Facilities Management Glossary Manchester: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Manchester: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Manchester commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Manchester Commercial Property FM Terms",
       "eyebrow": "Manchester Commercial Estate Standards · North West",
@@ -144,7 +144,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-birmingham": {
       "path": "/facilities-management-glossary-birmingham",
-      "title": "Facilities Management Glossary Birmingham: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Birmingham: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Birmingham commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Birmingham Commercial Property FM Terms",
       "eyebrow": "Birmingham Commercial Estate Standards · West Midlands",
@@ -190,7 +190,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-leeds": {
       "path": "/facilities-management-glossary-leeds",
-      "title": "Facilities Management Glossary Leeds: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Leeds: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Leeds commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Leeds Commercial Property FM Terms",
       "eyebrow": "Leeds Commercial Estate Standards · Yorkshire",
@@ -236,7 +236,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-sheffield": {
       "path": "/facilities-management-glossary-sheffield",
-      "title": "Facilities Management Glossary Sheffield: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Sheffield: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Sheffield commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Sheffield Commercial Property FM Terms",
       "eyebrow": "Sheffield Commercial Estate Standards · South Yorkshire",
@@ -282,7 +282,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-liverpool": {
       "path": "/facilities-management-glossary-liverpool",
-      "title": "Facilities Management Glossary Liverpool: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Liverpool: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Liverpool commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Liverpool Commercial Property FM Terms",
       "eyebrow": "Liverpool Commercial Estate Standards · Merseyside",
@@ -328,7 +328,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-nottingham": {
       "path": "/facilities-management-glossary-nottingham",
-      "title": "Facilities Management Glossary Nottingham: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Nottingham: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Nottingham commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Nottingham Commercial Property FM Terms",
       "eyebrow": "Nottingham Commercial Estate Standards · East Midlands",
@@ -374,7 +374,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-derby": {
       "path": "/facilities-management-glossary-derby",
-      "title": "Facilities Management Glossary Derby: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Derby: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Derby commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Derby Commercial Property FM Terms",
       "eyebrow": "Derby Commercial Estate Standards · East Midlands",
@@ -420,7 +420,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-chesterfield": {
       "path": "/facilities-management-glossary-chesterfield",
-      "title": "Facilities Management Glossary Chesterfield: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Chesterfield: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Chesterfield commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Chesterfield Commercial Property FM Terms",
       "eyebrow": "Chesterfield Commercial Estate Standards · North Derbyshire",
@@ -466,7 +466,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-lincoln": {
       "path": "/facilities-management-glossary-lincoln",
-      "title": "Facilities Management Glossary Lincoln: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Lincoln: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Lincoln commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Lincoln Commercial Property FM Terms",
       "eyebrow": "Lincoln Commercial Estate Standards · Lincolnshire",
@@ -512,7 +512,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-doncaster": {
       "path": "/facilities-management-glossary-doncaster",
-      "title": "Facilities Management Glossary Doncaster: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Doncaster: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Doncaster commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Doncaster Commercial Property FM Terms",
       "eyebrow": "Doncaster Commercial Estate Standards · South Yorkshire",
@@ -558,7 +558,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-rotherham": {
       "path": "/facilities-management-glossary-rotherham",
-      "title": "Facilities Management Glossary Rotherham: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Rotherham: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Rotherham commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Rotherham Commercial Property FM Terms",
       "eyebrow": "Rotherham Commercial Estate Standards · South Yorkshire",
@@ -604,7 +604,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-bradford": {
       "path": "/facilities-management-glossary-bradford",
-      "title": "Facilities Management Glossary Bradford: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Bradford: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Bradford commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Bradford Commercial Property FM Terms",
       "eyebrow": "Bradford Commercial Estate Standards · West Yorkshire",
@@ -650,7 +650,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-bolton": {
       "path": "/facilities-management-glossary-bolton",
-      "title": "Facilities Management Glossary Bolton: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Bolton: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Bolton commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Bolton Commercial Property FM Terms",
       "eyebrow": "Bolton Commercial Estate Standards · Greater Manchester",
@@ -696,7 +696,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-bury": {
       "path": "/facilities-management-glossary-bury",
-      "title": "Facilities Management Glossary Bury: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Bury: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Bury commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Bury Commercial Property FM Terms",
       "eyebrow": "Bury Commercial Estate Standards · Greater Manchester",
@@ -742,7 +742,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-preston": {
       "path": "/facilities-management-glossary-preston",
-      "title": "Facilities Management Glossary Preston: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Preston: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Preston commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Preston Commercial Property FM Terms",
       "eyebrow": "Preston Commercial Estate Standards · Lancashire",
@@ -788,7 +788,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-wigan": {
       "path": "/facilities-management-glossary-wigan",
-      "title": "Facilities Management Glossary Wigan: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Wigan: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Wigan commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Wigan Commercial Property FM Terms",
       "eyebrow": "Wigan Commercial Estate Standards · Greater Manchester",
@@ -834,7 +834,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-oxford": {
       "path": "/facilities-management-glossary-oxford",
-      "title": "Facilities Management Glossary Oxford: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Oxford: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Oxford commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Oxford Commercial Property FM Terms",
       "eyebrow": "Oxford Commercial Estate Standards · Thames Valley",
@@ -880,7 +880,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-telford": {
       "path": "/facilities-management-glossary-telford",
-      "title": "Facilities Management Glossary Telford: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Telford: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Telford commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Telford Commercial Property FM Terms",
       "eyebrow": "Telford Commercial Estate Standards · Shropshire",
@@ -926,7 +926,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-grimsby": {
       "path": "/facilities-management-glossary-grimsby",
-      "title": "Facilities Management Glossary Grimsby: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Grimsby: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Grimsby commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Grimsby Commercial Property FM Terms",
       "eyebrow": "Grimsby Commercial Estate Standards · Humber",
@@ -972,7 +972,7 @@ export const GLOSSARY_CONTENT: Record<string, ContentRecord> = {
   },
   "/facilities-management-glossary-matlock": {
       "path": "/facilities-management-glossary-matlock",
-      "title": "Facilities Management Glossary Matlock: FM Terms & Compliance Standards | EntireFM",
+      "title": "Facilities Management Glossary Matlock: FM Terms & Compliance Standards | TAFM",
       "metaDescription": "Plain-English facilities management glossary for Matlock commercial property directors and estate managers. Local estate context, M&E standards, and statutory compliance terms explained.",
       "h1": "Facilities Management Glossary: Matlock Commercial Property FM Terms",
       "eyebrow": "Matlock Commercial Estate Standards · Derbyshire Dales",

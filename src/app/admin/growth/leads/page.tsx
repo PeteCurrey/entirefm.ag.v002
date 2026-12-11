@@ -3,7 +3,7 @@ import { listExtendedLeads } from '@/server/growth/store';
 import { LeadsWorkspaceClient } from '@/components/admin/growth/LeadsWorkspaceClient';
 
 export const metadata: Metadata = {
-  title: 'Inbound Leads & Qualification — EntireCAFM',
+  title: { absolute: 'Inbound Leads & Qualification — TAFM CAFM' },
   robots: { index: false, follow: false, nocache: true },
 };
 

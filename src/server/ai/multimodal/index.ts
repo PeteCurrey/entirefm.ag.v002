@@ -1,7 +1,7 @@
 /**
- * ENTIREFM MULTIMODAL AI SPECIALIST LAYER (Phase 01)
+ * TAFM MULTIMODAL AI SPECIALIST LAYER (Phase 01)
  * ===================================================
- * Reusable Multimodal Intelligence exports for EntireFM CAFM.
+ * Reusable Multimodal Intelligence exports for TAFM CAFM.
  */
 
 export * from './types';

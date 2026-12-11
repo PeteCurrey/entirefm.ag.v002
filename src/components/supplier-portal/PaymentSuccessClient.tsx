@@ -94,7 +94,7 @@ export function PaymentSuccessClient() {
           <strong className="text-slate-900 font-medium">
             {appData?.applicationRef || 'SUP-260826-CONFIRMED'}
           </strong>
-          . EntireFM has received your assurance documentation.
+          . TAFM has received your assurance documentation.
         </p>
       </div>
 

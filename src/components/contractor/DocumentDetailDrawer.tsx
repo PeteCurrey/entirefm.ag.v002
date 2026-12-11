@@ -30,20 +30,20 @@ export function DocumentDetailDrawer({ document, onClose, onReplaceRequest }: Pr
   const isExpiring = document.daysRemaining !== null && document.daysRemaining !== undefined && document.daysRemaining >= 0 && document.daysRemaining <= 30;
 
   return (
-    <div className="fixed inset-0 z-50 overflow-hidden bg-[#FAFAF8] backdrop-blur-xs flex justify-end animate-in fade-in duration-150">
-      <div className="w-full max-w-xl bg-white border-l border-[#E8E8E5] h-full flex flex-col shadow-2xl animate-in slide-in-from-right duration-200">
+    <div className="fixed inset-0 z-50 overflow-hidden bg-[#FBFBFA] backdrop-blur-xs flex justify-end animate-in fade-in duration-150">
+      <div className="w-full max-w-xl bg-white border-l border-[#E4E7ED] h-full flex flex-col shadow-2xl animate-in slide-in-from-right duration-200">
         {/* Drawer Header */}
-        <div className="flex items-start justify-between p-6 border-b border-[#E8E8E5] bg-[#FAFAF8]">
+        <div className="flex items-start justify-between p-6 border-b border-[#E4E7ED] bg-[#FBFBFA]">
           <div className="space-y-1">
             <span className="text-[10px] uppercase tracking-widest text-brand-electric-bright font-bold">
               {document.category} &bull; VAULT ASSET
             </span>
-            <h2 className="text-xl font-light text-[#111111] leading-snug">{document.documentTitle}</h2>
+            <h2 className="text-xl font-light text-[#0b132b] leading-snug">{document.documentTitle}</h2>
             <p className="text-xs font-normal text-[#9A9A95]">{document.fileName}</p>
           </div>
           <button
             onClick={onClose}
-            className="text-[#6D6D68] hover:text-white p-1.5 rounded-lg hover:bg-[#F5F5F3] transition-colors"
+            className="text-[#566378] hover:text-white p-1.5 rounded-lg hover:bg-[#F7F7F6] transition-colors"
           >
             <X className="w-5 h-5" />
           </button>
@@ -52,7 +52,7 @@ export function DocumentDetailDrawer({ document, onClose, onReplaceRequest }: Pr
         {/* Drawer Body */}
         <div className="flex-1 overflow-y-auto p-6 space-y-6">
           {/* Status Banner */}
-          <div className="p-4 rounded-xl border border-[#E8E8E5] bg-[#FAFAF8] flex items-center justify-between gap-4">
+          <div className="p-4 rounded-xl border border-[#E4E7ED] bg-[#FBFBFA] flex items-center justify-between gap-4">
             <div>
               <span className="text-[10px] font-medium uppercase tracking-wider text-[#9A9A95] block">
                 Verification State
@@ -65,13 +65,13 @@ export function DocumentDetailDrawer({ document, onClose, onReplaceRequest }: Pr
                       : document.verificationState === 'REJECTED'
                       ? 'bg-rose-500/10 text-rose-400 border-rose-500/20'
                       : document.verificationState === 'SUPERSEDED'
-                      ? 'bg-[#F5F5F3] text-[#111111] border-[#E8E8E5]'
+                      ? 'bg-[#F7F7F6] text-[#0b132b] border-[#E4E7ED]'
                       : 'bg-amber-500/10 text-amber-400 border-amber-500/20'
                   }`}
                 >
                   {document.verificationState}
                 </span>
-                <span className="text-xs text-[#6D6D68]">
+                <span className="text-xs text-[#566378]">
                   Version {document.version} {document.isCurrent ? '(Active)' : '(Archived)'}
                 </span>
               </div>
@@ -108,17 +108,17 @@ export function DocumentDetailDrawer({ document, onClose, onReplaceRequest }: Pr
 
           {/* Structured Document Attributes */}
           <div className="space-y-3">
-            <h3 className="text-xs font-normal uppercase tracking-wider text-[#6D6D68] border-b border-[#E8E8E5] pb-2">
+            <h3 className="text-xs font-normal uppercase tracking-wider text-[#566378] border-b border-[#E4E7ED] pb-2">
               Document Specifications
             </h3>
             <div className="grid grid-cols-2 gap-4 text-xs">
               <div>
                 <span className="text-[#9A9A95] block">Insurer / Authority</span>
-                <span className="text-[#111111] font-normal mt-0.5 block">{document.insurerOrIssuer || '—'}</span>
+                <span className="text-[#0b132b] font-normal mt-0.5 block">{document.insurerOrIssuer || '—'}</span>
               </div>
               <div>
                 <span className="text-[#9A9A95] block">Policy / Reg Number</span>
-                <span className="text-[#111111] font-normal mt-0.5 block">{document.policyNumber || '—'}</span>
+                <span className="text-[#0b132b] font-normal mt-0.5 block">{document.policyNumber || '—'}</span>
               </div>
               <div>
                 <span className="text-[#9A9A95] block">Cover Limit</span>
@@ -128,48 +128,48 @@ export function DocumentDetailDrawer({ document, onClose, onReplaceRequest }: Pr
               </div>
               <div>
                 <span className="text-[#9A9A95] block">Issue Date</span>
-                <span className="text-[#111111] font-normal mt-0.5 block">{document.issueDate || '—'}</span>
+                <span className="text-[#0b132b] font-normal mt-0.5 block">{document.issueDate || '—'}</span>
               </div>
               <div>
                 <span className="text-[#9A9A95] block">File Size</span>
-                <span className="text-[#111111] font-normal mt-0.5 block">
+                <span className="text-[#0b132b] font-normal mt-0.5 block">
                   {(document.fileSizeBytes / 1024).toFixed(1)} KB
                 </span>
               </div>
               <div>
                 <span className="text-[#9A9A95] block">Uploaded By</span>
-                <span className="text-[#111111] mt-0.5 block">{document.uploadedByName || 'Administrator'}</span>
+                <span className="text-[#0b132b] mt-0.5 block">{document.uploadedByName || 'Administrator'}</span>
               </div>
             </div>
           </div>
 
           {/* Version History & Replacement Details */}
           <div className="space-y-3">
-            <h3 className="text-xs font-normal uppercase tracking-wider text-[#6D6D68] border-b border-[#E8E8E5] pb-2 flex items-center justify-between">
+            <h3 className="text-xs font-normal uppercase tracking-wider text-[#566378] border-b border-[#E4E7ED] pb-2 flex items-center justify-between">
               <span>Lifecycle &amp; Audit Trail</span>
               <History className="w-3.5 h-3.5 text-[#9A9A95]" />
             </h3>
             <div className="space-y-2 text-xs">
-              <div className="flex items-center justify-between py-1.5 border-b border-[#E8E8E5]">
-                <span className="text-[#6D6D68]">Uploaded to Vault</span>
-                <span className="text-[#111111] font-normal">
+              <div className="flex items-center justify-between py-1.5 border-b border-[#E4E7ED]">
+                <span className="text-[#566378]">Uploaded to Vault</span>
+                <span className="text-[#0b132b] font-normal">
                   {new Date(document.uploadedAt).toLocaleDateString('en-GB')}
                 </span>
               </div>
-              <div className="flex items-center justify-between py-1.5 border-b border-[#E8E8E5]">
-                <span className="text-[#6D6D68]">Lifecycle State</span>
-                <span className="text-[#111111] font-normal">{document.lifecycleState}</span>
+              <div className="flex items-center justify-between py-1.5 border-b border-[#E4E7ED]">
+                <span className="text-[#566378]">Lifecycle State</span>
+                <span className="text-[#0b132b] font-normal">{document.lifecycleState}</span>
               </div>
               <div className="flex items-center justify-between py-1.5">
-                <span className="text-[#6D6D68]">Linked Requirement</span>
-                <span className="text-[#111111] font-normal text-[11px]">{document.linkedRequirementCode || 'GENERAL_VAULT'}</span>
+                <span className="text-[#566378]">Linked Requirement</span>
+                <span className="text-[#0b132b] font-normal text-[11px]">{document.linkedRequirementCode || 'GENERAL_VAULT'}</span>
               </div>
             </div>
           </div>
         </div>
 
         {/* Drawer Footer Actions */}
-        <div className="p-6 border-t border-[#E8E8E5] bg-[#FAFAF8] flex items-center gap-3">
+        <div className="p-6 border-t border-[#E4E7ED] bg-[#FBFBFA] flex items-center gap-3">
           <button
             onClick={() => onReplaceRequest(document)}
             className="flex-1 px-4 py-2.5 rounded-lg bg-brand-electric text-white text-xs font-medium hover:bg-brand-electric/85 transition-colors flex items-center justify-center gap-2 shadow-md shadow-brand-electric/20"
@@ -181,7 +181,7 @@ export function DocumentDetailDrawer({ document, onClose, onReplaceRequest }: Pr
             href={document.fileUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="px-4 py-2.5 rounded-lg border border-[#E8E8E5] text-white text-xs font-normal hover:bg-[#F5F5F3] transition-colors flex items-center gap-1.5"
+            className="px-4 py-2.5 rounded-lg border border-[#E4E7ED] text-white text-xs font-normal hover:bg-[#F7F7F6] transition-colors flex items-center gap-1.5"
           >
             <Download className="w-3.5 h-3.5" />
             Download

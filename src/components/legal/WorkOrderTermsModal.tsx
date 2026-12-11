@@ -246,9 +246,9 @@ export function WorkOrderTermsModal({
 
             {workOrder.asbestosStatus === 'SPECIALIST_REVIEW_REQUIRED' && (
               <div className="bg-red-50 border border-red-200 rounded-lg p-3 text-red-950 space-y-1">
-                <p className="font-light">⚠️ EntireFM QHSE Competent Review Required</p>
+                <p className="font-light">⚠️ TAFM QHSE Competent Review Required</p>
                 <p className="text-xs text-red-800">
-                  Suspected ACM identified in work zone. Work order cannot proceed to execution until cleared by an authorized EntireFM QHSE manager.
+                  Suspected ACM identified in work zone. Work order cannot proceed to execution until cleared by an authorized TAFM QHSE manager.
                 </p>
               </div>
             )}
@@ -266,7 +266,7 @@ export function WorkOrderTermsModal({
             <h4 className="font-light text-slate-900 text-sm">Binding Work Order Terms:</h4>
             <ol className="list-decimal pl-4 space-y-2">
               <li>
-                <strong>Scope Limitation:</strong> You are authorised to perform only the instructed scope. Any variation or additional chargeable works requires prior written EntireFM approval, except for immediate emergency make-safe actions.
+                <strong>Scope Limitation:</strong> You are authorised to perform only the instructed scope. Any variation or additional chargeable works requires prior written TAFM approval, except for immediate emergency make-safe actions.
               </li>
               <li>
                 <strong>Evidence & Completion:</strong> Payment is strictly conditional on submitting time-stamped attendance logs, clear photographic evidence before/after, and certified compliance sheets within 24 hours of job completion.
@@ -275,7 +275,7 @@ export function WorkOrderTermsModal({
                 <strong>Competence & Verification:</strong> All personnel deployed must hold verified trade credentials (e.g. Gas Safe, NICEIC, F-Gas) and active contractor vetting status appropriate to the risk class.
               </li>
               <li>
-                <strong>No Direct Client Solicitation:</strong> Contractor covenants not to solicit or accept direct maintenance instructions from the client without EntireFM involvement.
+                <strong>No Direct Client Solicitation:</strong> Contractor covenants not to solicit or accept direct maintenance instructions from the client without TAFM involvement.
               </li>
             </ol>
           </div>
@@ -321,7 +321,7 @@ export function WorkOrderTermsModal({
                 className="mt-0.5 rounded border-slate-300 text-teal-600 focus:ring-teal-500"
               />
               <span>
-                I agree to the Work Order Execution Terms (v{workOrder.termsVersion}) and EntireFM Contractor Network Agreement on behalf of the contractor entity.
+                I agree to the Work Order Execution Terms (v{workOrder.termsVersion}) and TAFM Contractor Network Agreement on behalf of the contractor entity.
               </span>
             </label>
 

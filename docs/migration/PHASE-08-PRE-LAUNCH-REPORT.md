@@ -1,5 +1,5 @@
 # PHASE 08 — PRE-LAUNCH TECHNICAL SEO, MIGRATION QA & PRODUCTION CUTOVER READINESS REPORT
-## EntireFM SEO Recovery Rebuild
+## TAFM SEO Recovery Rebuild
 **Generated:** 2026-08-22  
 **Final Release Verdict:** `READY_FOR_HUMAN_LAUNCH_APPROVAL`  
 **Deployment Status:** HELD (Awaiting explicit human cutover authorisation per Phase 08 brief)
@@ -106,4 +106,4 @@ All 3 historic London routes remain independent, self-canonical, and fully diffe
 ══════════════════════════════════════════════════════════════
 ```
 
-**STOP CONDITION:** Staging remains non-indexed (`noindex`), DNS remains untouched, and no live deployment has been made to `entirefm.com`. All cutover scripts (`production-smoke-test.js` and `test-historic-routes-production.js`) are staged and ready for execution upon your explicit approval for **Phase 09**.
+**STOP CONDITION:** Staging remains non-indexed (`noindex`), DNS remains untouched, and no live deployment has been made to `tafm.co.uk`. All cutover scripts (`production-smoke-test.js` and `test-historic-routes-production.js`) are staged and ready for execution upon your explicit approval for **Phase 09**.

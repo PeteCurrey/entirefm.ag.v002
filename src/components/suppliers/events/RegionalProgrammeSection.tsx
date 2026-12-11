@@ -39,19 +39,19 @@ const REGIONAL_HUBS: RegionalHubProgramme[] = [
 
 export function RegionalProgrammeSection() {
   return (
-    <section className="py-20 lg:py-28 bg-[#FAFAF8] border-b border-[#E8E8E5]">
+    <section className="py-20 lg:py-28 bg-[#FBFBFA] border-b border-[#E4E7ED]">
       <div className="container-custom">
         <div className="max-w-3xl mb-12 space-y-3">
           <div className="inline-flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C]" />
-            <span className="text-[11px] font-bold uppercase tracking-wider text-[#EA580C]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00]" />
+            <span className="text-[11px] font-bold uppercase tracking-wider text-[#FF7A00]">
               REGIONAL DELIVERY NETWORK
             </span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[#111111]">
+          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[#0b132b]">
             Four regional programme hubs.
           </h2>
-          <p className="text-sm sm:text-base text-[#6D6D68] font-light leading-relaxed">
+          <p className="text-sm sm:text-base text-[#566378] font-light leading-relaxed">
             Our events rotate regionally across four established hub zones, ensuring local specialist contractors, facilities managers, and engineering SMEs can participate in person.
           </p>
         </div>
@@ -60,15 +60,15 @@ export function RegionalProgrammeSection() {
           {REGIONAL_HUBS.map((hub) => (
             <div
               key={hub.city}
-              className="p-6 bg-white border border-[#E8E8E5] rounded-[8px] shadow-xs space-y-4 hover:border-[#EA580C]/40 transition-all duration-200 group"
+              className="p-6 bg-white border border-[#E4E7ED] rounded-[8px] shadow-xs space-y-4 hover:border-[#FF7A00]/40 transition-all duration-200 group"
             >
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <div className="p-2.5 rounded-[6px] bg-[#FAFAF8] border border-[#E8E8E5] text-[#EA580C] group-hover:bg-[#EA580C]/10 transition-colors">
+                  <div className="p-2.5 rounded-[6px] bg-[#FBFBFA] border border-[#E4E7ED] text-[#FF7A00] group-hover:bg-[#FF7A00]/10 transition-colors">
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="text-base font-semibold text-[#111111] group-hover:text-[#EA580C] transition-colors">
+                    <h3 className="text-base font-semibold text-[#0b132b] group-hover:text-[#FF7A00] transition-colors">
                       {hub.city}
                     </h3>
                     <span className="text-xs text-[#9A9A95] font-light">
@@ -81,7 +81,7 @@ export function RegionalProgrammeSection() {
                 </span>
               </div>
 
-              <div className="space-y-3 pt-3 border-t border-[#E8E8E5] text-xs">
+              <div className="space-y-3 pt-3 border-t border-[#E4E7ED] text-xs">
                 <div>
                   <span className="font-bold uppercase tracking-wider text-[10px] text-[#9A9A95] block mb-1">
                     Regional Engineering Focus:
@@ -94,7 +94,7 @@ export function RegionalProgrammeSection() {
                   <span className="font-bold uppercase tracking-wider text-[10px] text-[#9A9A95] block mb-1">
                     Hub Locations:
                   </span>
-                  <p className="text-[#6D6D68] font-light leading-relaxed">
+                  <p className="text-[#566378] font-light leading-relaxed">
                     {hub.potentialVenues}
                   </p>
                 </div>

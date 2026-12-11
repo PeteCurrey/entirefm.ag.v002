@@ -110,7 +110,7 @@ export function TemplateJobDetail({ job, relatedJobs }: Props) {
                       {job.isEntireFMVerifiedEmployer && (
                         <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-xs font-medium bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
                           <ShieldCheck className="w-3.5 h-3.5" />
-                          Verified EntireFM Contractor
+                          Verified TAFM Contractor
                         </span>
                       )}
                     </div>
@@ -173,9 +173,9 @@ export function TemplateJobDetail({ job, relatedJobs }: Props) {
                   <div className="my-6 rounded-xl border border-emerald-500/20 bg-emerald-500/5 p-4 flex items-start gap-3">
                     <ShieldCheck className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
                     <div className="text-xs">
-                      <h4 className="font-semibold text-emerald-300">Verified EntireFM Contractor Employer</h4>
+                      <h4 className="font-semibold text-emerald-300">Verified TAFM Contractor Employer</h4>
                       <p className="text-emerald-200/80 mt-0.5">
-                        This employer is an approved operating business in EntireFM's contractor network with verified insurance, compliance accreditations, and active service contracts.
+                        This employer is an approved operating business in TAFM's contractor network with verified insurance, compliance accreditations, and active service contracts.
                       </p>
                     </div>
                   </div>
@@ -235,7 +235,7 @@ export function TemplateJobDetail({ job, relatedJobs }: Props) {
                 <p className="text-xs text-brand-silver mb-5">
                   {job.applicationMethod === 'external_url'
                     ? 'This employer accepts applications via their external careers portal.'
-                    : 'Apply with your verified EntireFM Lobby Member profile in 1 click.'}
+                    : 'Apply with your verified TAFM Lobby Member profile in 1 click.'}
                 </p>
 
                 {job.applicationMethod === 'external_url' && job.externalApplyUrl ? (

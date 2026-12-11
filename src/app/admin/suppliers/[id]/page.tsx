@@ -351,7 +351,7 @@ export default async function SupplierProfile360Page({ params }: { params: Promi
                   <span className="text-slate-500">Commercial Route:</span>
                   <span className={`font-light ${authDraft.membershipPaymentStatus === 'WAIVED' ? 'text-emerald-700 font-bold' : 'text-slate-900'}`}>
                     {authDraft.membershipPaymentStatus === 'WAIVED'
-                      ? 'EntireFM Invitation (Fee Waived)'
+                      ? 'TAFM Invitation (Fee Waived)'
                       : authDraft.membershipPaymentStatus === 'PAID'
                       ? 'Organic Direct Payment'
                       : 'Pending Settlement'}

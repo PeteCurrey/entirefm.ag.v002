@@ -33,7 +33,7 @@ export function DefectsPageClient({ initialDefects }: Props) {
               ? 'bg-rose-50 text-rose-700 border border-rose-200'
               : row.severity === 'MAJOR'
               ? 'bg-amber-50 text-amber-700 border border-amber-200'
-              : 'bg-[#FAFAF8] text-[#686866] border border-[#E4E4E1]'
+              : 'bg-[#FBFBFA] text-[#686866] border border-[#E4E7ED]'
           }`}
         >
           {row.severity}
@@ -51,7 +51,7 @@ export function DefectsPageClient({ initialDefects }: Props) {
     {
       header: 'Current State',
       accessor: (row) => (
-        <span className="rounded-[4px] bg-[#FAFAF8] px-2 py-0.5 font-normal text-[10.5px] text-[#101010] border border-[#E4E4E1]">
+        <span className="rounded-[4px] bg-[#FBFBFA] px-2 py-0.5 font-normal text-[10.5px] text-[#101010] border border-[#E4E7ED]">
           {row.current_state}
         </span>
       ),

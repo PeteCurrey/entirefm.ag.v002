@@ -122,7 +122,7 @@ export function TemplateContractorAudit({ route, content }: TemplateProps) {
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.setAttribute('href', url);
-    link.setAttribute('download', `EntireFM-Contractor-Consolidation-Audit-${new Date().toISOString().split('T')[0]}.csv`);
+    link.setAttribute('download', `TAFM-Contractor-Consolidation-Audit-${new Date().toISOString().split('T')[0]}.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -242,7 +242,7 @@ export function TemplateContractorAudit({ route, content }: TemplateProps) {
             <ToolConversionCTA
               toolName="Contractor Consolidation Audit"
               heading="Ready to eliminate contractor fragmentation?"
-              subheading="EntireFM delivers unified Hard &amp; Soft facilities management with dedicated commercial managers, guaranteed SLAs, and single-source invoicing across your commercial portfolio."
+              subheading="TAFM delivers unified Hard &amp; Soft facilities management with dedicated commercial managers, guaranteed SLAs, and single-source invoicing across your commercial portfolio."
               primaryActionLabel="Schedule Consolidation Appraisal"
               primaryActionHref="/contact-us#enquiry"
             />

@@ -1,4 +1,4 @@
-# EntireFM Page Template Specifications
+# TAFM Page Template Specifications
 
 > **Document:** `/docs/seo-rebuild/PAGE-TEMPLATES.md`  
 > **Phase:** 02J — Component-Level Content Skeletons & UX Anatomy  
@@ -19,7 +19,7 @@
 ├────────────────────────────────────────────────────────┤
 │ 4. Statutory Compliance & Standards (SFG20, Gas Safe)  │
 ├────────────────────────────────────────────────────────┤
-│ 5. Operational Delivery: How EntireFM Delivers It      │
+│ 5. Operational Delivery: How TAFM Delivers It      │
 │    (CAFM integration, van fleet, qualified engineers)  │
 ├────────────────────────────────────────────────────────┤
 │ 6. Sectors Benefiting From This Service (Cross-Links)  │

@@ -9,7 +9,7 @@ import { ContractorRelatedGrid } from "@/components/contractor-resources/Contrac
 import { generateRouteMetadata } from "@/lib/metadata/generate-metadata";
 
 export const metadata: Metadata = generateRouteMetadata("/contractor-resources/plantroom-pre-work-checklist", {
-  title: "Plantroom Pre-Work Isolation & Safety Checklist | EntireFM Resources",
+  title: "Plantroom Pre-Work Isolation & Safety Checklist | TAFM Resources",
   description:
     "Commercial plantroom pre-work safety checklist covering mechanical isolations, Lock-Out Tag-Out (LOTO), pressure release, hot works permits, and emergency egress.",
 });
@@ -22,7 +22,7 @@ const PLANT_SECTIONS = [
     "fields": [
       {
         "label": "General Permit to Work (PTW)",
-        "description": "PTW signed by EntireFM facilities manager and contractor lead engineer."
+        "description": "PTW signed by TAFM facilities manager and contractor lead engineer."
       },
       {
         "label": "Specialist Permits",
@@ -119,7 +119,7 @@ const PLANT_FAQS = [
     answer: "A Hot Works permit requires removal of combustibles within a 10-metre radius, active fire watch during works, deployment of appropriate fire extinguishers, and a minimum 60-minute continuous post-work fire watch after all heat sources are extinguished.",
   },
   {
-    question: "How does EntireFM verify plantroom permits?",
+    question: "How does TAFM verify plantroom permits?",
     answer: "Permits to Work and associated pre-work isolation checklists are submitted digitally through the Contractor Portal prior to site arrival for FM authoriser sign-off.",
   },
 ];
@@ -169,7 +169,7 @@ export default function PlantroomChecklistPage() {
         </section>
 
         <ContractorPortalCtaCard
-          headline="Manage plantroom permits digitally in EntireFM"
+          headline="Manage plantroom permits digitally in TAFM"
           description="Contractor Platform members upload LOTO logs, attach LOLER lifting certificates, and manage hot works permits through the Contractor Portal."
           primaryBtnText="Explore Contractor Membership (£95/yr)"
           primaryBtnHref="/suppliers/membership"

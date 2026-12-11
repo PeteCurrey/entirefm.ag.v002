@@ -128,9 +128,9 @@ export function TemplateSupplyChain({ route, content }: TemplateProps) {
         <ServiceHero
           eyebrow="SUPPLY CHAIN // APPROVED CONTRACTOR HUB"
           title="National Specialist Subcontractor &amp; Supplier Network"
-          intro="EntireFM maintains rigorous vetting standards for all approved subcontractors, specialist trades, and material suppliers to ensure consistent safety, quality, and statutory compliance across our UK client portfolio."
-          imageSrc="/images/editorial/entirefm-switchroom-survey-2000w.webp"
-          imageAlt="EntireFM compliance team reviewing specialist contractor certification"
+          intro="TAFM maintains rigorous vetting standards for all approved subcontractors, specialist trades, and material suppliers to ensure consistent safety, quality, and statutory compliance across our UK client portfolio."
+          imageSrc="/images/tafm/tafm-electrical-engineer-switchboard.jpg"
+          imageAlt="TAFM compliance team reviewing specialist contractor certification"
           breadcrumbs={[
             { name: 'Home', url: '/' },
             { name: 'Supply Chain & Approved Contractors', url: route.path },
@@ -140,7 +140,7 @@ export function TemplateSupplyChain({ route, content }: TemplateProps) {
           serviceFacts={[
             { label: 'Network Vetting', value: '100% SSIP & RAMS' },
             { label: 'Payment Terms', value: 'Prompt Commercial' },
-            { label: 'Job Dispatch', value: 'EntireCAFM Portal' },
+            { label: 'Job Dispatch', value: 'TAFM CAFM Portal' },
           ]}
         />
 
@@ -148,11 +148,11 @@ export function TemplateSupplyChain({ route, content }: TemplateProps) {
 
         {/* 2. ONBOARDING WORKFLOW & STANDARDS */}
         <SectorSnapshot
-          leadText="Joining the EntireFM contractor network gives specialist engineering firms direct access to high-volume commercial, retail, and corporate work orders backed by transparent digital invoicing."
+          leadText="Joining the TAFM contractor network gives specialist engineering firms direct access to high-volume commercial, retail, and corporate work orders backed by transparent digital invoicing."
           priorities={[
             { title: '1. Online Application', subtitle: 'Submit trade scope, coverage, and insurance verification', iconName: 'proposalReporting' },
             { title: '2. Compliance Audit', subtitle: 'Due diligence on SSIP, H&S policies, and operative tickets', iconName: 'complianceAudit' },
-            { title: '3. Portal Onboarding', subtitle: 'EntireCAFM subcontractor credentials and dispatch training', iconName: 'dataInsights' },
+            { title: '3. Portal Onboarding', subtitle: 'TAFM CAFM subcontractor credentials and dispatch training', iconName: 'dataInsights' },
             { title: '4. Work Order Allocation', subtitle: 'Receive scheduled PPM and reactive engineering work orders', iconName: 'operationalExcellence' },
           ]}
         />
@@ -228,7 +228,7 @@ export function TemplateSupplyChain({ route, content }: TemplateProps) {
                 </div>
                 <h3 className="text-xl font-light text-emerald-900">Application Submitted for Review</h3>
                 <p className="text-xs sm:text-sm text-emerald-800 max-w-lg mx-auto leading-relaxed">
-                  Thank you for applying to the EntireFM Approved Contractor Network. Your submission has been securely logged. Our procurement team will review your credentials and contact you to request certificate documentation.
+                  Thank you for applying to the TAFM Approved Contractor Network. Your submission has been securely logged. Our procurement team will review your credentials and contact you to request certificate documentation.
                 </p>
                 <div className="pt-3">
                   <button

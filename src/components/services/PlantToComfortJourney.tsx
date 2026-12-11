@@ -21,8 +21,8 @@ const JOURNEY_STEPS: JourneyStep[] = [
     stage: 'AIR INTAKE & FILTRATION',
     title: 'Outside Air Intake & Advanced Filtration',
     description: 'Fresh ambient air is drawn through acoustic weather louvres and passed through multi-stage pre-filters and fine bag filters to eliminate particulate matter before reaching mechanical plant.',
-    imageSrc: '/images/editorial/entirefm-hvac-thermal-survey-2000w.webp',
-    imageAlt: 'EntireFM engineer conducting a thermal survey on air handling filtration',
+    imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+    imageAlt: 'TAFM engineer conducting a thermal survey on air handling filtration',
     icon: Wind,
     technicalDetails: ['G4 Pre-filter & F7 Bag Filter Replacement', 'Differential Pressure Gauge Audits', 'Acoustic Attenuation & Damper Checks'],
   },
@@ -31,8 +31,8 @@ const JOURNEY_STEPS: JourneyStep[] = [
     stage: 'THERMAL CONDITIONING',
     title: 'Thermal Conditioning & Refrigerant Exchange',
     description: 'The air stream is heated or cooled via chilled water coils, DX evaporators, or condensing boiler heating matrices, regulated by precise refrigerant pressure circuits.',
-    imageSrc: '/images/editorial/entirefm-hvac-refrigerant-check-2000w.webp',
-    imageAlt: 'EntireFM engineers testing HVAC refrigerant pressures',
+    imageSrc: '/images/tafm/tafm-refrigerant-gauges.jpg',
+    imageAlt: 'TAFM engineers testing HVAC refrigerant pressures',
     icon: Snowflake,
     technicalDetails: ['Refrigerant Leak Testing to F-Gas Intervals', 'Chiller Compressor Oil & Vibration Analysis', 'Heating Matrix Descaling & Balancing'],
   },
@@ -41,8 +41,8 @@ const JOURNEY_STEPS: JourneyStep[] = [
     stage: 'AIR DISTRIBUTION',
     title: 'High-Efficiency Air Handling & Fan Delivery',
     description: 'High-efficiency EC plug fans and variable speed drives (VFDs) modulate static pressure to deliver volume-controlled air throughout supply ductwork networks.',
-    imageSrc: '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
-    imageAlt: 'EntireFM engineers inspecting rooftop air handling unit fans and motors',
+    imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
+    imageAlt: 'TAFM engineers inspecting rooftop air handling unit fans and motors',
     icon: Wind,
     technicalDetails: ['VFD Frequency Inverter Calibration', 'Fan Motor Bearing Lubrication & Alignment', 'Duct Static Pressure Balance Verification'],
   },
@@ -51,8 +51,8 @@ const JOURNEY_STEPS: JourneyStep[] = [
     stage: 'BMS ENVIRONMENTAL CONTROL',
     title: 'BMS Automation & Environmental Zoning',
     description: 'Modulating motorized dampers and 2-port/3-port control valves adjust flow rates based on real-time room temperature setpoints and CO2 demand profiles.',
-    imageSrc: '/images/editorial/entirefm-client-review-2000w.webp',
-    imageAlt: 'EntireFM engineer reviewing HVAC building management system telemetry',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    imageAlt: 'TAFM engineer reviewing HVAC building management system telemetry',
     icon: Cpu,
     technicalDetails: ['Motorized Actuator & Damper Testing', 'Zone Thermostat Sensor Calibration', 'Time Schedule & Deadband Optimization'],
   },
@@ -61,8 +61,8 @@ const JOURNEY_STEPS: JourneyStep[] = [
     stage: 'OCCUPANT COMFORT',
     title: 'Occupant Comfort & Indoor Air Quality (IAQ)',
     description: 'Conditioned, filtered air enters occupied office spaces, clinical suites, or retail floors via ceiling swirl diffusers and fan coil units, maintaining quiet, stable temperatures.',
-    imageSrc: '/images/editorial/entirefm-hvac-cassette-service-2000w.webp',
-    imageAlt: 'EntireFM engineer servicing a ceiling cassette air conditioning unit',
+    imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+    imageAlt: 'TAFM engineer servicing a ceiling cassette air conditioning unit',
     icon: Users,
     technicalDetails: ['Condensate Pump & Tray Chemical Cleansing', 'Supply/Extract Air Balancing', 'Indoor Air Quality (IAQ) Compliance Checks'],
   },
@@ -87,7 +87,7 @@ export function PlantToComfortJourney() {
             From Plant Deck to Occupant Comfort
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed font-light">
-            Understanding the complete lifecycle of climate engineering — how EntireFM manages every stage from rooftop chillers and AHUs to terminal indoor air quality.
+            Understanding the complete lifecycle of climate engineering — how TAFM manages every stage from rooftop chillers and AHUs to terminal indoor air quality.
           </p>
         </div>
 

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — MASTER CANONICAL STORE
+ * TAFM LIVE INTELLIGENCE PLATFORM — MASTER CANONICAL STORE
  * =============================================================
  * Persistent, database-backed query engine for all canonical intelligence items,
  * statutory updates, consultations, trade news, and ingestion run audits.

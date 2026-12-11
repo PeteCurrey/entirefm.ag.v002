@@ -22,8 +22,8 @@ if (!isStaticAllowed) {
 }
 
 // Test Case 2: Production domain request
-const isProdHostAllowed = canIndexRequest('www.entirefm.com');
-console.log('Test 2 (Production Hostname www.entirefm.com):', isProdHostAllowed ? 'ALLOWED (PASS)' : 'BLOCKED');
+const isProdHostAllowed = canIndexRequest('www.tafm.co.uk');
+console.log('Test 2 (Production Hostname www.tafm.co.uk):', isProdHostAllowed ? 'ALLOWED (PASS)' : 'BLOCKED');
 
 if (!isProdHostAllowed) {
   console.error('  ✗ FAIL: Production host indexing is blocked!');

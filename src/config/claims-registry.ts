@@ -1,8 +1,8 @@
 /**
- * ENTIREFM CENTRAL LEGAL CLAIM REGISTRY & GOVERNANCE GATE
+ * TAFM CENTRAL LEGAL CLAIM REGISTRY & GOVERNANCE GATE
  * ========================================================
  * Forensic single source of truth for all corporate, legal, technical,
- * insurance, compliance, and operational claims across EntireFM.
+ * insurance, compliance, and operational claims across TAFM.
  *
  * CRITICAL RULE:
  * AI / code may PROPOSE policy claims ('PROPOSED_BUSINESS_POLICY').
@@ -120,7 +120,7 @@ export const LEGAL_CLAIM_REGISTRY: LegalClaimEntry[] = [
   {
     claimId: 'CORP_TRADING_NAME',
     category: 'CORPORATE',
-    claim: 'EntireFM is an active business trading name of Alkota Group Limited.',
+    claim: 'TAFM is an active business trading name of Alkota Group Limited.',
     status: 'PROPOSED_BUSINESS_POLICY',
     sourceType: 'BUSINESS_POLICY',
     sourceReference: 'Awaiting formal executive sign-off on trading name declaration format',
@@ -128,14 +128,14 @@ export const LEGAL_CLAIM_REGISTRY: LegalClaimEntry[] = [
     approvedAt: null,
     lastVerifiedAt: '2026-08-24',
     reviewDueAt: '2026-09-01',
-    publicWording: 'EntireFM (trading name of Alkota Group Limited)',
+    publicWording: 'TAFM (trading name of Alkota Group Limited)',
     internalNotes: 'Awaiting human sign-off from Pete Currey.',
     affectedPages: ['/legal/disclosures', '/legal/terms-of-business'],
   },
   {
     claimId: 'CORP_VAT_NUMBER',
     category: 'CORPORATE',
-    claim: 'EntireFM / Alkota Group Limited UK VAT Registration Number',
+    claim: 'TAFM / Alkota Group Limited UK VAT Registration Number',
     status: 'CONFIG_REQUIRED',
     sourceType: 'UNVERIFIED',
     sourceReference: 'Awaiting VAT Registration Certificate from Business Owner',
@@ -244,7 +244,7 @@ export const LEGAL_CLAIM_REGISTRY: LegalClaimEntry[] = [
   {
     claimId: 'ACCRED_CONTRACTOR_PREQUALIFICATION',
     category: 'CONTRACTOR',
-    claim: 'EntireFM operates a risk-tiered contractor prequalification matrix (trade certifications, insurance, RAMS capability, SSIP where applicable).',
+    claim: 'TAFM operates a risk-tiered contractor prequalification matrix (trade certifications, insurance, RAMS capability, SSIP where applicable).',
     status: 'PROPOSED_BUSINESS_POLICY',
     sourceType: 'BUSINESS_POLICY',
     sourceReference: 'Contractor Competence & Prequalification Matrix Proposal',
@@ -288,7 +288,7 @@ export const LEGAL_CLAIM_REGISTRY: LegalClaimEntry[] = [
     approvedAt: '2026-08-24',
     lastVerifiedAt: '2026-08-24',
     reviewDueAt: '2027-08-24',
-    publicWording: 'EntireFM maintains appropriate technical and organisational measures, including role-based access control, cryptographic session signing, industry-standard transport encryption, and tenant data isolation.',
+    publicWording: 'TAFM maintains appropriate technical and organisational measures, including role-based access control, cryptographic session signing, industry-standard transport encryption, and tenant data isolation.',
     internalNotes: 'Uses durable outcome-based language. Sensitive internal algorithm names, cookie details, and unverified hardware claims are strictly excluded from public copy.',
     affectedPages: ['/legal/security', '/legal/data-processing'],
   },
@@ -305,7 +305,7 @@ export const LEGAL_CLAIM_REGISTRY: LegalClaimEntry[] = [
     approvedAt: null,
     lastVerifiedAt: '2026-08-24',
     reviewDueAt: '2026-09-01',
-    publicWording: 'AI-assisted features in EntireFM provide analytical triage and drafting assistance. Critical safety, contractor appointment, disciplinary, and commercial decisions remain subject to human operational review.',
+    publicWording: 'AI-assisted features in TAFM provide analytical triage and drafting assistance. Critical safety, contractor appointment, disciplinary, and commercial decisions remain subject to human operational review.',
     internalNotes: 'Awaiting formal human policy approval.',
     affectedPages: ['/legal/ai'],
   },

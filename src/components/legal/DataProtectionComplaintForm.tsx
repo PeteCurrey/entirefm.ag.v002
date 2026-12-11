@@ -46,7 +46,7 @@ export function DataProtectionComplaintForm() {
 
       setSuccessData(data);
     } catch (err: any) {
-      setErrorMsg(err.message || 'An unexpected error occurred. Please try again or email privacy@entirefm.com.');
+      setErrorMsg(err.message || 'An unexpected error occurred. Please try again or email privacy@tafm.co.uk.');
     } finally {
       setIsSubmitting(false);
     }
@@ -100,7 +100,7 @@ export function DataProtectionComplaintForm() {
                 <li>Our Data Protection Officer will review your submission and initiate an investigation.</li>
                 <li>You will receive a formal written acknowledgement to <strong className="text-slate-900">{formData.email}</strong> within statutory timelines (UK GDPR Article 12(3)).</li>
                 <li>If your complaint relates to direct marketing opt-out, your details have been immediately marked for suppression across all outreach channels.</li>
-                <li>If you require further information in the interim, contact <a href={`mailto:${LEGAL_CONFIG.dataProtectionOfficer.email}`} className="text-indigo-600 underline font-light">{LEGAL_CONFIG.dataProtectionOfficer.email}</a> quoting your reference.</li>
+                <li>If you require further information in the interim, contact <a href={`mailto:${LEGAL_CONFIG.dataProtectionOfficer.email}`} className="text-brand-electric-ink underline font-light">{LEGAL_CONFIG.dataProtectionOfficer.email}</a> quoting your reference.</li>
               </ul>
             </div>
           </div>
@@ -129,7 +129,7 @@ export function DataProtectionComplaintForm() {
             value={formData.fullName}
             onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
             placeholder="e.g. Sarah Jenkins"
-            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-indigo-600 focus:outline-hidden focus:ring-1 focus:ring-indigo-600"
+            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-brand-electric focus:outline-hidden focus:ring-1 focus:ring-brand-electric"
           />
         </div>
 
@@ -143,7 +143,7 @@ export function DataProtectionComplaintForm() {
             value={formData.email}
             onChange={(e) => setFormData({ ...formData, email: e.target.value })}
             placeholder="e.g. s.jenkins@company.co.uk"
-            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-indigo-600 focus:outline-hidden focus:ring-1 focus:ring-indigo-600"
+            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-brand-electric focus:outline-hidden focus:ring-1 focus:ring-brand-electric"
           />
         </div>
       </div>
@@ -158,7 +158,7 @@ export function DataProtectionComplaintForm() {
             value={formData.phone}
             onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
             placeholder="e.g. 07700 900123"
-            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-indigo-600 focus:outline-hidden focus:ring-1 focus:ring-indigo-600"
+            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-brand-electric focus:outline-hidden focus:ring-1 focus:ring-brand-electric"
           />
         </div>
 
@@ -171,7 +171,7 @@ export function DataProtectionComplaintForm() {
             value={formData.organisationName}
             onChange={(e) => setFormData({ ...formData, organisationName: e.target.value })}
             placeholder="e.g. Acme Commercial Estates Ltd"
-            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-indigo-600 focus:outline-hidden focus:ring-1 focus:ring-indigo-600"
+            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-brand-electric focus:outline-hidden focus:ring-1 focus:ring-brand-electric"
           />
         </div>
       </div>
@@ -179,12 +179,12 @@ export function DataProtectionComplaintForm() {
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <label className="block text-xs font-normal text-slate-700 uppercase tracking-wider">
-            Relationship with EntireFM *
+            Relationship with TAFM *
           </label>
           <select
             value={formData.relationship}
             onChange={(e) => setFormData({ ...formData, relationship: e.target.value })}
-            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs focus:border-indigo-600 focus:outline-hidden focus:ring-1 focus:ring-indigo-600"
+            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs focus:border-brand-electric focus:outline-hidden focus:ring-1 focus:ring-brand-electric"
           >
             <option value="Prospective Client / B2B Contact">Prospective Client / B2B Marketing Contact</option>
             <option value="Client Personnel / Property Manager">Client Personnel / Property Manager</option>
@@ -204,7 +204,7 @@ export function DataProtectionComplaintForm() {
           <select
             value={formData.complaintType}
             onChange={(e) => setFormData({ ...formData, complaintType: e.target.value })}
-            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs focus:border-indigo-600 focus:outline-hidden focus:ring-1 focus:ring-indigo-600"
+            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs focus:border-brand-electric focus:outline-hidden focus:ring-1 focus:ring-brand-electric"
           >
             <option value="Direct Marketing / Right to Object (Opt-out)">Direct Marketing / Right to Object (Opt-out Request)</option>
             <option value="Subject Access Request (SAR) Issue">Subject Access Request (SAR) Delay or Scope Issue</option>
@@ -227,7 +227,7 @@ export function DataProtectionComplaintForm() {
             type="date"
             value={formData.incidentDate}
             onChange={(e) => setFormData({ ...formData, incidentDate: e.target.value })}
-            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-indigo-600 focus:outline-hidden focus:ring-1 focus:ring-indigo-600"
+            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-brand-electric focus:outline-hidden focus:ring-1 focus:ring-brand-electric"
           />
         </div>
 
@@ -240,7 +240,7 @@ export function DataProtectionComplaintForm() {
             value={formData.referenceNumber}
             onChange={(e) => setFormData({ ...formData, referenceNumber: e.target.value })}
             placeholder="e.g. WO-84920 or Quote Q-1029"
-            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-indigo-600 focus:outline-hidden focus:ring-1 focus:ring-indigo-600"
+            className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-brand-electric focus:outline-hidden focus:ring-1 focus:ring-brand-electric"
           />
         </div>
       </div>
@@ -255,7 +255,7 @@ export function DataProtectionComplaintForm() {
           value={formData.description}
           onChange={(e) => setFormData({ ...formData, description: e.target.value })}
           placeholder="Please provide full particulars of the matter, including any communication received, email subjects, dates, or specific personal data involved."
-          className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white p-4 text-sm text-slate-900 shadow-xs focus:border-indigo-600 focus:outline-hidden focus:ring-1 focus:ring-indigo-600"
+          className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white p-4 text-sm text-slate-900 shadow-xs focus:border-brand-electric focus:outline-hidden focus:ring-1 focus:ring-brand-electric"
         />
       </div>
 
@@ -269,17 +269,17 @@ export function DataProtectionComplaintForm() {
           value={formData.desiredOutcome}
           onChange={(e) => setFormData({ ...formData, desiredOutcome: e.target.value })}
           placeholder="e.g. Immediate suppression from all marketing lists, rectification of contact record, full SAR disclosure."
-          className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-indigo-600 focus:outline-hidden focus:ring-1 focus:ring-indigo-600"
+          className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 shadow-xs focus:border-brand-electric focus:outline-hidden focus:ring-1 focus:ring-brand-electric"
         />
       </div>
 
       <div className="rounded-xl bg-slate-50 p-4 text-xs text-slate-500">
         <p className="flex items-center gap-1.5 font-light text-slate-700">
-          <Lock className="h-3.5 w-3.5 text-indigo-600" />
+          <Lock className="h-3.5 w-3.5 text-brand-electric-ink" />
           Confidentiality & Statutory Governance
         </p>
         <p className="mt-1 leading-relaxed">
-          Information provided on this form is processed solely by the EntireFM Data Protection team to investigate and resolve your complaint under UK GDPR Article 12 and Data Protection Act 2018. It is never used for commercial or marketing purposes.
+          Information provided on this form is processed solely by the TAFM Data Protection team to investigate and resolve your complaint under UK GDPR Article 12 and Data Protection Act 2018. It is never used for commercial or marketing purposes.
         </p>
       </div>
 

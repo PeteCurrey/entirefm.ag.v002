@@ -127,7 +127,7 @@ async function main() {
   await client.connect();
 
   console.log('\n════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM — REMOTE DATABASE PROVENANCE AUDIT');
+  console.log('  TAFM — REMOTE DATABASE PROVENANCE AUDIT');
   console.log('  Remote: tyrknahwlodspvzfkdzk.supabase.co');
   console.log('════════════════════════════════════════════════════════════════\n');
 

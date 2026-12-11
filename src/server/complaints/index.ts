@@ -1,5 +1,5 @@
 /**
- * ENTIREFM COMPLAINTS & DISPUTE RESOLUTION DOMAIN MODULE
+ * TAFM COMPLAINTS & DISPUTE RESOLUTION DOMAIN MODULE
  * =======================================================
  * Single Source of Truth for:
  * 1. Multi-category complaint intake & routing (Service, Contractor, Billing, H&S, Data Privacy, AI, Accessibility, Speak Up).

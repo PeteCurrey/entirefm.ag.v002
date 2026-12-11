@@ -34,13 +34,13 @@ export default async function ImportTemplatesPage() {
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {presets.map((preset) => (
-            <div key={preset.name} className="rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] p-5 space-y-3">
+            <div key={preset.name} className="rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] p-5 space-y-3">
               <div className="flex items-center gap-2">
                 <div className="flex h-8 w-8 items-center justify-center rounded-[8px] bg-[#101010] text-white">
                   <FileSpreadsheet className="h-4 w-4" />
                 </div>
                 <div>
-                  <span className="rounded-[4px] bg-[#F0F0EE] px-1.5 py-0.5 font-normal text-[10px] text-[#686866]">
+                  <span className="rounded-[4px] bg-[#EFF0F3] px-1.5 py-0.5 font-normal text-[10px] text-[#686866]">
                     {preset.entityType}
                   </span>
                   <h3 className="font-light text-[13.5px] text-[#101010] mt-0.5">{preset.name}</h3>
@@ -49,11 +49,11 @@ export default async function ImportTemplatesPage() {
               <p className="text-[12px] text-[#686866]">
                 {Object.keys(preset.mappings).length} mapped columns configured.
               </p>
-              <div className="pt-2 border-t border-[#E4E4E1] flex items-center justify-between">
-                <span className="font-normal text-[10.5px] text-[#9B9B97]">Source: {preset.sourceSystem}</span>
+              <div className="pt-2 border-t border-[#E4E7ED] flex items-center justify-between">
+                <span className="font-normal text-[10.5px] text-[#8B96A7]">Source: {preset.sourceSystem}</span>
                 <Link
                   href={`/admin/platform/imports/new?type=${preset.entityType}`}
-                  className="inline-flex items-center gap-1 text-[12px] font-normal text-[#FF6B24] hover:underline"
+                  className="inline-flex items-center gap-1 text-[12px] font-normal text-[#FF9440] hover:underline"
                 >
                   Use <ArrowRight className="h-3 w-3" />
                 </Link>
@@ -69,8 +69,8 @@ export default async function ImportTemplatesPage() {
           <h2 className="text-[11px] font-normal uppercase tracking-wider text-[#686866]">
             SAVED CUSTOM TEMPLATES
           </h2>
-          <div className="rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] overflow-hidden">
-            <div className="divide-y divide-[#E4E4E1]">
+          <div className="rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] overflow-hidden">
+            <div className="divide-y divide-[#E4E7ED]">
               {userTemplates.map((t) => (
                 <div key={t.id} className="p-4 flex items-center justify-between">
                   <div>
@@ -79,7 +79,7 @@ export default async function ImportTemplatesPage() {
                   </div>
                   <Link
                     href={`/admin/platform/imports/new?type=${t.entity_type}`}
-                    className="text-[12px] font-normal text-[#FF6B24] hover:underline"
+                    className="text-[12px] font-normal text-[#FF9440] hover:underline"
                   >
                     Start Import →
                   </Link>

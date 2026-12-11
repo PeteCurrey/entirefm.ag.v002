@@ -154,27 +154,27 @@ export function DocumentEditorClient({
   };
 
   return (
-    <div className="fixed inset-0 bg-[#FAFAF8] backdrop-blur-md z-50 overflow-y-auto p-4 sm:p-6 flex items-start justify-center">
-      <div className="max-w-3xl w-full bg-white border border-[#E8E8E5] rounded-2xl shadow-2xl overflow-hidden my-8">
+    <div className="fixed inset-0 bg-[#FBFBFA] backdrop-blur-md z-50 overflow-y-auto p-4 sm:p-6 flex items-start justify-center">
+      <div className="max-w-3xl w-full bg-white border border-[#E4E7ED] rounded-2xl shadow-2xl overflow-hidden my-8">
         {/* Editor Header */}
-        <div className="p-6 border-b border-[#E8E8E5] flex items-start justify-between bg-[#FAFAF8]">
+        <div className="p-6 border-b border-[#E4E7ED] flex items-start justify-between bg-[#FBFBFA]">
           <div className="space-y-1">
             <div className="flex items-center gap-2">
               <span className="text-[10px] uppercase font-bold text-brand-electric-bright tracking-wider">
                 {template.categoryLabel}
               </span>
               {existingDocument?.version && (
-                <span className="text-[10px] px-2 py-0.5 rounded bg-[#FAFAF8] border border-[#E8E8E5] text-[#6D6D68] font-mono">
+                <span className="text-[10px] px-2 py-0.5 rounded bg-[#FBFBFA] border border-[#E4E7ED] text-[#566378] font-mono">
                   v{existingDocument.version}
                 </span>
               )}
             </div>
-            <h2 className="text-xl font-light text-[#111111]">{template.title}</h2>
-            <p className="text-xs text-[#6D6D68]">{template.description}</p>
+            <h2 className="text-xl font-light text-[#0b132b]">{template.title}</h2>
+            <p className="text-xs text-[#566378]">{template.description}</p>
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 rounded-lg text-[#9A9A95] hover:text-white hover:bg-[#FAFAF8]"
+            className="p-1.5 rounded-lg text-[#9A9A95] hover:text-white hover:bg-[#FBFBFA]"
           >
             <X className="w-5 h-5" />
           </button>
@@ -190,34 +190,34 @@ export function DocumentEditorClient({
           )}
 
           {/* Core Metadata */}
-          <div className="rounded-xl border border-[#E8E8E5] bg-[#FAFAF8] p-4 space-y-3">
-            <h3 className="text-xs font-semibold text-[#111111] uppercase tracking-wider">Document Header &amp; Customer</h3>
+          <div className="rounded-xl border border-[#E4E7ED] bg-[#FBFBFA] p-4 space-y-3">
+            <h3 className="text-xs font-semibold text-[#0b132b] uppercase tracking-wider">Document Header &amp; Customer</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
               <div>
-                <label className="text-[#6D6D68] block mb-1">Document Title *</label>
+                <label className="text-[#566378] block mb-1">Document Title *</label>
                 <input
                   type="text"
                   required
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                 />
               </div>
 
               <div>
-                <label className="text-[#6D6D68] block mb-1">Branding Scope</label>
+                <label className="text-[#566378] block mb-1">Branding Scope</label>
                 <select
                   value={isEntireFmJob ? 'ENTIREFM' : 'WHITE_LABEL'}
                   onChange={(e) => setIsEntireFmJob(e.target.value === 'ENTIREFM')}
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                 >
                   <option value="WHITE_LABEL">Contractor White-Label (Own Business)</option>
-                  <option value="ENTIREFM">EntireFM Partner Network Job</option>
+                  <option value="ENTIREFM">TAFM Partner Network Job</option>
                 </select>
               </div>
 
               <div>
-                <label className="text-[#6D6D68] block mb-1">Customer / Client Name</label>
+                <label className="text-[#566378] block mb-1">Customer / Client Name</label>
                 {clientOptions.length > 0 ? (
                   <div className="space-y-1">
                     <input
@@ -226,7 +226,7 @@ export function DocumentEditorClient({
                       value={clientName}
                       onChange={(e) => setClientName(e.target.value)}
                       placeholder="Select or type customer name..."
-                      className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                      className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                     />
                     <datalist id="contractor-clients-list">
                       {clientOptions.map((opt) => (
@@ -240,30 +240,30 @@ export function DocumentEditorClient({
                     value={clientName}
                     onChange={(e) => setClientName(e.target.value)}
                     placeholder="e.g. Apex Corporate Ltd"
-                    className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                    className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                   />
                 )}
               </div>
 
               <div>
-                <label className="text-[#6D6D68] block mb-1">Site Location / Address</label>
+                <label className="text-[#566378] block mb-1">Site Location / Address</label>
                 <input
                   type="text"
                   value={siteName}
                   onChange={(e) => setSiteName(e.target.value)}
                   placeholder="e.g. Unit 4, Gateway Logistics Park"
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                 />
               </div>
 
               <div>
-                <label className="text-[#6D6D68] block mb-1">Lead Operative / Engineer</label>
+                <label className="text-[#566378] block mb-1">Lead Operative / Engineer</label>
                 <input
                   type="text"
                   value={operativeName}
                   onChange={(e) => setOperativeName(e.target.value)}
                   placeholder="e.g. Dave Miller (Lead Tech)"
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                 />
               </div>
             </div>
@@ -271,11 +271,11 @@ export function DocumentEditorClient({
 
           {/* Dynamic Template Sections & Fields */}
           {template.sections.map((section) => (
-            <div key={section.id} className="rounded-xl border border-[#E8E8E5] bg-[#FAFAF8] p-4 space-y-3">
-              <h3 className="text-xs font-semibold text-[#111111] uppercase tracking-wider border-b border-[#E8E8E5] pb-2">
+            <div key={section.id} className="rounded-xl border border-[#E4E7ED] bg-[#FBFBFA] p-4 space-y-3">
+              <h3 className="text-xs font-semibold text-[#0b132b] uppercase tracking-wider border-b border-[#E4E7ED] pb-2">
                 {section.title}
               </h3>
-              {section.description && <p className="text-[11px] text-[#6D6D68]">{section.description}</p>}
+              {section.description && <p className="text-[11px] text-[#566378]">{section.description}</p>}
 
               <div className="space-y-3 text-xs">
                 {section.fields.map((field) => {
@@ -284,7 +284,7 @@ export function DocumentEditorClient({
                   if (field.type === 'textarea') {
                     return (
                       <div key={field.id}>
-                        <label className="text-[#6D6D68] block mb-1 font-medium">
+                        <label className="text-[#566378] block mb-1 font-medium">
                           {field.label} {field.required && <span className="text-rose-400">*</span>}
                         </label>
                         <textarea
@@ -292,7 +292,7 @@ export function DocumentEditorClient({
                           value={val}
                           onChange={(e) => handleFieldChange(field.id, e.target.value)}
                           placeholder={field.placeholder || `Enter ${field.label.toLowerCase()}...`}
-                          className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white placeholder-brand-mist/30"
+                          className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white placeholder-brand-mist/30"
                         />
                       </div>
                     );
@@ -301,13 +301,13 @@ export function DocumentEditorClient({
                   if (field.type === 'select') {
                     return (
                       <div key={field.id}>
-                        <label className="text-[#6D6D68] block mb-1 font-medium">
+                        <label className="text-[#566378] block mb-1 font-medium">
                           {field.label} {field.required && <span className="text-rose-400">*</span>}
                         </label>
                         <select
                           value={val}
                           onChange={(e) => handleFieldChange(field.id, e.target.value)}
-                          className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                          className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                         >
                           <option value="">Select option...</option>
                           {(field.options || []).map((opt) => (
@@ -322,21 +322,21 @@ export function DocumentEditorClient({
 
                   if (field.type === 'checkbox') {
                     return (
-                      <label key={field.id} className="flex items-center gap-2 cursor-pointer p-2 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5]">
+                      <label key={field.id} className="flex items-center gap-2 cursor-pointer p-2 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED]">
                         <input
                           type="checkbox"
                           checked={!!val}
                           onChange={(e) => handleFieldChange(field.id, e.target.checked)}
-                          className="rounded border-[#E8E8E5] bg-[#FAFAF8] text-brand-electric focus:ring-0"
+                          className="rounded border-[#E4E7ED] bg-[#FBFBFA] text-brand-electric focus:ring-0"
                         />
-                        <span className="text-[#111111] text-xs">{field.label}</span>
+                        <span className="text-[#0b132b] text-xs">{field.label}</span>
                       </label>
                     );
                   }
 
                   return (
                     <div key={field.id}>
-                      <label className="text-[#6D6D68] block mb-1 font-medium">
+                      <label className="text-[#566378] block mb-1 font-medium">
                         {field.label} {field.required && <span className="text-rose-400">*</span>}
                       </label>
                       <input
@@ -344,7 +344,7 @@ export function DocumentEditorClient({
                         value={val}
                         onChange={(e) => handleFieldChange(field.id, e.target.value)}
                         placeholder={field.placeholder}
-                        className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white placeholder-brand-mist/30"
+                        className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white placeholder-brand-mist/30"
                       />
                     </div>
                   );
@@ -354,17 +354,17 @@ export function DocumentEditorClient({
           ))}
 
           {/* ─── DIGITAL SIGNATURES ─────────────────────────────────────── */}
-          <div className="rounded-xl border border-[#E8E8E5] bg-[#FAFAF8] p-4 space-y-3">
-            <h3 className="text-xs font-semibold text-[#111111] uppercase tracking-wider flex items-center gap-1.5">
+          <div className="rounded-xl border border-[#E4E7ED] bg-[#FBFBFA] p-4 space-y-3">
+            <h3 className="text-xs font-semibold text-[#0b132b] uppercase tracking-wider flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-brand-electric" /> Authorisation &amp; Signatures ({signatures.length})
             </h3>
 
             {signatures.length > 0 && (
               <div className="space-y-2">
                 {signatures.map((sig, idx) => (
-                  <div key={idx} className="p-2.5 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] flex items-center justify-between text-xs">
+                  <div key={idx} className="p-2.5 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] flex items-center justify-between text-xs">
                     <div>
-                      <span className="text-[#111111] font-medium block">{sig.name}</span>
+                      <span className="text-[#0b132b] font-medium block">{sig.name}</span>
                       <span className="text-[10px] text-[#9A9A95]">
                         {sig.role} &bull; {new Date(sig.signed_at).toLocaleString()}
                       </span>
@@ -387,12 +387,12 @@ export function DocumentEditorClient({
                 value={signerName}
                 onChange={(e) => setSignerName(e.target.value)}
                 placeholder="Signer Full Name"
-                className="w-full rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-1.5 text-white"
+                className="w-full rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-1.5 text-white"
               />
               <select
                 value={signerRole}
                 onChange={(e) => setSignerRole(e.target.value as any)}
-                className="w-full rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-1.5 text-white"
+                className="w-full rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-1.5 text-white"
               >
                 <option value="OPERATIVE">Operative / Engineer</option>
                 <option value="CUSTOMER">Customer Sign-Off</option>
@@ -409,16 +409,16 @@ export function DocumentEditorClient({
           </div>
 
           {/* ─── PHOTO & EVIDENCE ATTACHMENTS ───────────────────────────── */}
-          <div className="rounded-xl border border-[#E8E8E5] bg-[#FAFAF8] p-4 space-y-3">
-            <h3 className="text-xs font-semibold text-[#111111] uppercase tracking-wider flex items-center gap-1.5">
+          <div className="rounded-xl border border-[#E4E7ED] bg-[#FBFBFA] p-4 space-y-3">
+            <h3 className="text-xs font-semibold text-[#0b132b] uppercase tracking-wider flex items-center gap-1.5">
               <Camera className="w-3.5 h-3.5 text-brand-electric" /> Worksite Evidence &amp; Photo Attachments ({photos.length})
             </h3>
 
             {photos.length > 0 && (
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
                 {photos.map((p, idx) => (
-                  <div key={idx} className="p-2 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] space-y-1 text-xs relative">
-                    <p className="font-medium text-[#111111] truncate">{p.caption}</p>
+                  <div key={idx} className="p-2 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] space-y-1 text-xs relative">
+                    <p className="font-medium text-[#0b132b] truncate">{p.caption}</p>
                     <p className="text-[9.5px] text-[#9A9A95] truncate font-mono">{p.url}</p>
                     <button
                       type="button"
@@ -438,14 +438,14 @@ export function DocumentEditorClient({
                 value={photoCaption}
                 onChange={(e) => setPhotoCaption(e.target.value)}
                 placeholder="Caption (e.g. Distribution Board Complete)"
-                className="w-full rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-1.5 text-white"
+                className="w-full rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-1.5 text-white"
               />
               <input
                 type="text"
                 value={photoUrl}
                 onChange={(e) => setPhotoUrl(e.target.value)}
                 placeholder="Photo URL or Storage Link"
-                className="w-full rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-1.5 text-white font-mono text-[11px]"
+                className="w-full rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-1.5 text-white font-mono text-[11px]"
               />
               <button
                 type="button"
@@ -459,10 +459,10 @@ export function DocumentEditorClient({
         </div>
 
         {/* Editor Footer Actions */}
-        <div className="p-4 border-t border-[#E8E8E5] bg-[#FAFAF8] flex items-center justify-between">
+        <div className="p-4 border-t border-[#E4E7ED] bg-[#FBFBFA] flex items-center justify-between">
           <button
             onClick={onClose}
-            className="px-4 py-2 rounded-xl border border-[#E8E8E5] text-xs text-[#111111] hover:text-white"
+            className="px-4 py-2 rounded-xl border border-[#E4E7ED] text-xs text-[#0b132b] hover:text-white"
           >
             Cancel
           </button>
@@ -471,7 +471,7 @@ export function DocumentEditorClient({
             <button
               onClick={() => handleSave('DRAFT')}
               disabled={isSaving}
-              className="px-4 py-2 rounded-xl border border-[#E8E8E5] bg-white shadow-sm text-xs text-[#111111] hover:text-white transition-all disabled:opacity-50"
+              className="px-4 py-2 rounded-xl border border-[#E4E7ED] bg-white shadow-sm text-xs text-[#0b132b] hover:text-white transition-all disabled:opacity-50"
             >
               Save Draft
             </button>

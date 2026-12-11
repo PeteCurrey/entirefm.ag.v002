@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/mechanical-electrical",
-  "title": "Mechanical & Electrical Engineering Contractors | M&E Services | Entire FM",
+  "title": "Mechanical & Electrical Engineering Contractors | M&E Services | TAFM",
   "metaDescription": "Specialist commercial Mechanical & Electrical (M&E) engineering contractors. Power distribution, switchgear, HVAC, lighting compliance, and reactive support.",
   "h1": "Mechanical & Electrical (M&E) Engineering Contractors",
   "eyebrow": "Hard FM & Building Engineering",
   "heroIntro": "Complete commercial building engineering services. We manage, maintain, and certify complex mechanical and electrical infrastructure across corporate estates and industrial facilities.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
   "historicIntent": "Historic commercial search intent for mechanical electrical",
   "primaryIntent": "mechanical electrical services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Total Mechanical & Electrical Asset Lifecycle Care",
-      "body": "EntireFM acts as the primary M&E contractor for commercial property owners, managing agents, and facility directors. Our multi-skilled engineering teams take complete responsibility for building services, ensuring continuous operational availability, statutory safety certification, and optimised energy efficiency.",
+      "body": "TAFM acts as the primary M&E contractor for commercial property owners, managing agents, and facility directors. Our multi-skilled engineering teams take complete responsibility for building services, ensuring continuous operational availability, statutory safety certification, and optimised energy efficiency.",
       "bullets": [
         "Full statutory compliance management with digital certification via our CAFM portal",
         "Direct engineering delivery model reducing sub-contractor markups and response delays",
@@ -53,7 +53,7 @@ const record: ContentRecord = {
     },
     {
       "heading": "Reactive Engineering & Breakdown Support",
-      "body": "When critical plant fails, building operations stop. EntireFM operates a central technical operations desk coordinating engineer dispatch for power outages, HVAC failures, boiler breakdowns, and water leaks across all UK operational regions."
+      "body": "When critical plant fails, building operations stop. TAFM operates a central technical operations desk coordinating engineer dispatch for power outages, HVAC failures, boiler breakdowns, and water leaks across all UK operational regions."
     }
   ],
   "capabilities": [
@@ -91,7 +91,7 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "What is included in an EntireFM Mechanical & Electrical contract?",
+      "question": "What is included in a TAFM Mechanical & Electrical contract?",
       "answer": "Our M&E contracts cover electrical distribution, emergency lighting, commercial gas, heating plant, air conditioning, ventilation, water hygiene, access control, and reactive callout support."
     },
     {

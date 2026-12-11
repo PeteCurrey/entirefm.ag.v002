@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * ENTIREFM HELPDESK EXCEPTION DESK — CLIENT COMPONENT (Phase 0M)
+ * TAFM HELPDESK EXCEPTION DESK — CLIENT COMPONENT (Phase 0M)
  * ==============================================================
  * Exception queue: unresolved estate, model disagreements, no eligible provider,
  * contractor declines, SLA risk, and operator override controls.
@@ -37,7 +37,7 @@ interface HelpdeskException {
 }
 
 const STATUS_CONFIG: Record<ExceptionStatus, { label: string; color: string; icon: string }> = {
-  MODEL_DISAGREEMENT: { label: 'Model Disagreement', color: 'bg-purple-100 text-purple-800', icon: '⚡' },
+  MODEL_DISAGREEMENT: { label: 'Model Disagreement', color: 'bg-brand-tint-100 text-brand-electric-ink', icon: '⚡' },
   UNRESOLVED_ESTATE: { label: 'Unresolved Estate', color: 'bg-yellow-100 text-yellow-800', icon: '🏢' },
   NO_ELIGIBLE_PROVIDER: { label: 'No Eligible Provider', color: 'bg-red-100 text-red-800', icon: '⚠️' },
   CONTRACTOR_DECLINED: { label: 'Contractor Declined', color: 'bg-orange-100 text-orange-800', icon: '↩️' },
@@ -176,7 +176,7 @@ export default function HelpdeskExceptionDeskClient() {
                     key={ex.id}
                     onClick={() => setSelected(ex)}
                     className={`px-4 py-3 cursor-pointer transition-colors ${
-                      isSelected ? 'bg-indigo-50 border-l-2 border-l-indigo-500' : 'hover:bg-gray-50 border-l-2 border-l-transparent'
+                      isSelected ? 'bg-brand-tint-50 border-l-2 border-l-brand-electric' : 'hover:bg-gray-50 border-l-2 border-l-transparent'
                     } ${isTriaged ? 'opacity-50' : ''}`}
                   >
                     <div className="flex items-start justify-between gap-2">
@@ -299,11 +299,11 @@ function ExceptionDetailPanel({ exception: ex, onTriaged, onClose }: ExceptionDe
 
       {/* AI Triage Summary */}
       {ex.ai_summary && (
-        <div className="bg-indigo-50 border border-indigo-100 rounded-lg p-3 mb-4">
-          <p className="text-xs font-semibold text-indigo-700 mb-1">AI Triage Summary</p>
-          <p className="text-sm text-indigo-900">"{ex.ai_summary}"</p>
+        <div className="bg-brand-tint-50 border border-brand-tint-100 rounded-lg p-3 mb-4">
+          <p className="text-xs font-semibold text-brand-electric-ink mb-1">AI Triage Summary</p>
+          <p className="text-sm text-brand-electric-ink">"{ex.ai_summary}"</p>
           {ex.model_provider && (
-            <p className="text-[10px] text-indigo-400 mt-1">via {ex.model_provider}</p>
+            <p className="text-[10px] text-brand-electric-bright mt-1">via {ex.model_provider}</p>
           )}
         </div>
       )}
@@ -316,10 +316,10 @@ function ExceptionDetailPanel({ exception: ex, onTriaged, onClose }: ExceptionDe
 
       {/* Model Disagreement Notes */}
       {ex.disagreement_notes && ex.disagreement_notes.length > 0 && (
-        <div className="bg-purple-50 border border-purple-100 rounded-lg p-3 mb-4">
-          <p className="text-xs font-semibold text-purple-700 mb-1">⚡ Dual-Model Disagreement</p>
+        <div className="bg-brand-tint-50 border border-brand-tint-100 rounded-lg p-3 mb-4">
+          <p className="text-xs font-semibold text-brand-electric-ink mb-1">⚡ Dual-Model Disagreement</p>
           {ex.disagreement_notes.map((note, i) => (
-            <p key={i} className="text-sm text-purple-900">• {note}</p>
+            <p key={i} className="text-sm text-brand-electric-ink">• {note}</p>
           ))}
         </div>
       )}
@@ -367,7 +367,7 @@ function ExceptionDetailPanel({ exception: ex, onTriaged, onClose }: ExceptionDe
           {overrideAction && (
             <div className="space-y-3">
               <textarea
-                className="w-full border border-gray-200 rounded-lg p-2.5 text-sm resize-none h-20 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                className="w-full border border-gray-200 rounded-lg p-2.5 text-sm resize-none h-20 focus:outline-none focus:ring-2 focus:ring-brand-electric"
                 placeholder="Operator note (required for audit log)..."
                 value={overrideNote}
                 onChange={(e) => setOverrideNote(e.target.value)}
@@ -375,7 +375,7 @@ function ExceptionDetailPanel({ exception: ex, onTriaged, onClose }: ExceptionDe
               <button
                 onClick={() => void handleOverride()}
                 disabled={submitting || !overrideNote.trim()}
-                className="w-full py-2.5 bg-indigo-600 text-white text-sm font-medium rounded-lg hover:bg-indigo-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+                className="w-full py-2.5 bg-brand-electric text-white text-sm font-medium rounded-lg hover:bg-brand-indigo disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
               >
                 {submitting ? 'Saving...' : `Confirm: ${overrideAction}`}
               </button>

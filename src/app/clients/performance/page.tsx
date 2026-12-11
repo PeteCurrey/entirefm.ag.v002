@@ -6,7 +6,7 @@ import { getEstatePerformanceAnalytics } from '@/server/analytics/estate-perform
 import { EstatePerformanceClient } from '@/components/analytics/EstatePerformanceClient';
 
 export const metadata: Metadata = {
-  title: 'Estate Performance & Monthly Analytics — EntireFM Client Portal',
+  title: { absolute: 'Estate Performance & Monthly Analytics — TAFM Client Portal' },
   description: 'Executive monthly estate performance reporting, SLA compliance, and spend analytics.',
   robots: { index: false, follow: false, nocache: true },
 };

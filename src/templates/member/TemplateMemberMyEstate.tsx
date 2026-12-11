@@ -546,15 +546,15 @@ export function TemplateMemberMyEstate() {
     const events = asset.flaggedIssues.map((issue, idx) => ({
       id: `compliance-${asset.id}-${idx}`,
       title: `[Compliance Review] ${assetLabel}`,
-      description: `Asset: ${assetLabel}${asset.manufacturer ? ` — ${asset.manufacturer}` : ''}${asset.model ? ` ${asset.model}` : ''}\n\nFlagged Issue: ${issue}\n\nManaged via EntireFM My Estate.`,
+      description: `Asset: ${assetLabel}${asset.manufacturer ? ` — ${asset.manufacturer}` : ''}${asset.model ? ` ${asset.model}` : ''}\n\nFlagged Issue: ${issue}\n\nManaged via TAFM My Estate.`,
       startDate: new Date(Date.now() + 7 * 24 * 60 * 60 * 1000), // 1 week from now by default
       durationMinutes: 60,
       reminderDaysBefore: 7,
       categories: ['Compliance', 'EstateManagement'],
     }));
 
-    const icsContent = generateIcsCalendar(`EntireFM Compliance — ${assetLabel}`, events);
-    downloadIcsFile(icsContent, `EntireFM_Compliance_${assetLabel.replace(/[^a-zA-Z0-9]/g, '_')}.ics`);
+    const icsContent = generateIcsCalendar(`TAFM Compliance — ${assetLabel}`, events);
+    downloadIcsFile(icsContent, `TAFM_Compliance_${assetLabel.replace(/[^a-zA-Z0-9]/g, '_')}.ics`);
   };
 
   // ── Auth Gate ──────────────────────────────────────────────────────────────
@@ -1027,7 +1027,7 @@ export function TemplateMemberMyEstate() {
                   </span>
                 </div>
                 <p className="text-xs text-neutral-500 font-light mt-1">
-                  Authoritative client-side asset register managed under your EntireFM service agreement. Read-only view.
+                  Authoritative client-side asset register managed under your TAFM service agreement. Read-only view.
                 </p>
               </div>
 

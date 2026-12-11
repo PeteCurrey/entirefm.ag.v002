@@ -21,7 +21,7 @@ export const DEFAULT_CATEGORIES: BlogCategory[] = [
   { id: 'cat-4', name: 'Engineering & M&E', slug: 'engineering-me', description: 'HVAC, commercial boilers, switchgear and mechanical plant engineering.', icon: 'Zap', isActive: true, sortOrder: 4 },
   { id: 'cat-5', name: 'FM Strategy & Workplace', slug: 'fm-strategy', description: 'Procurement models, contract mobilization, managing agent governance and workplace design.', icon: 'Building2', isActive: true, sortOrder: 5 },
   { id: 'cat-6', name: 'Energy & Sustainability', slug: 'energy-sustainability', description: 'Decarbonisation, TM44 energy inspections, building efficiency and net zero.', icon: 'Leaf', isActive: true, sortOrder: 6 },
-  { id: 'cat-7', name: 'EntireFM News', slug: 'entirefm-news', description: 'Company milestones, contract awards, accreditations and technical team insights.', icon: 'Newspaper', isActive: true, sortOrder: 7 },
+  { id: 'cat-7', name: 'TAFM News', slug: 'entirefm-news', description: 'Company milestones, contract awards, accreditations and technical team insights.', icon: 'Newspaper', isActive: true, sortOrder: 7 },
 ];
 
 /**
@@ -30,16 +30,16 @@ export const DEFAULT_CATEGORIES: BlogCategory[] = [
 export const DEFAULT_AUTHORS: BlogAuthor[] = [
   {
     id: 'auth-1',
-    name: 'EntireFM Technical Team',
+    name: 'TAFM Technical Team',
     slug: 'entirefm-technical-team',
     role: 'Engineering & Compliance Advisory',
-    bio: 'The EntireFM Technical Team comprises Chartered Building Services Engineers, SFG20 compliance specialists, and senior operations managers overseeing commercial property portfolios across the UK.',
+    bio: 'The TAFM Technical Team comprises Chartered Building Services Engineers, SFG20 compliance specialists, and senior operations managers overseeing commercial property portfolios across the UK.',
     isTechnicalTeam: true,
     isActive: true,
   },
   {
     id: 'auth-2',
-    name: 'EntireFM Operations Desk',
+    name: 'TAFM Operations Desk',
     slug: 'entirefm-operations-desk',
     role: 'Editorial & Industry Intelligence',
     bio: 'Editorial desk covering UK regulatory updates, facilities management procurement frameworks, and modern CAFM automation.',
@@ -63,11 +63,11 @@ export const DEFAULT_SOURCES: BlogSource[] = [
  * INITIAL SEED MEDIA
  */
 export const DEFAULT_MEDIA: BlogMediaItem[] = [
-  { id: 'med-1', title: 'Commercial Switchgear Testing', url: '/images/editorial/entirefm-switchgear-inspection-2000w.webp', altText: 'EntireFM electrical engineer inspecting commercial switchgear', sourceType: 'PHOTOGRAPHY', licenseInfo: 'EntireFM Proprietary', tags: ['Electrical', 'Engineering'], usageCount: 4, createdAt: '2026-08-20T10:00:00Z' },
-  { id: 'med-2', title: 'Rooftop HVAC Plant Maintenance', url: '/images/editorial/entirefm-rooftop-plant-night-2000w.webp', altText: 'Commercial rooftop chiller and condenser plant maintained out of hours', sourceType: 'PHOTOGRAPHY', licenseInfo: 'EntireFM Proprietary', tags: ['HVAC', 'Plant'], usageCount: 6, createdAt: '2026-08-20T10:00:00Z' },
-  { id: 'med-3', title: 'Commercial Office Corridor & Directory', url: '/images/editorial/entirefm-corporate-corridor-2000w.webp', altText: 'Modern commercial office corridor and facilities management signage', sourceType: 'PHOTOGRAPHY', licenseInfo: 'EntireFM Proprietary', tags: ['Offices', 'Workplace'], usageCount: 3, createdAt: '2026-08-20T10:00:00Z' },
-  { id: 'med-4', title: 'Logistics Distribution Centre at Dusk', url: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp', altText: 'EntireFM facilities management exterior at commercial logistics depot', sourceType: 'PHOTOGRAPHY', licenseInfo: 'EntireFM Proprietary', tags: ['Logistics', 'Warehousing'], usageCount: 5, createdAt: '2026-08-20T10:00:00Z' },
-  { id: 'med-5', title: 'Booster Pump & Pressurisation Set', url: '/images/editorial/entirefm-plumbing-booster-set-2000w.webp', altText: 'Plumbing booster set and water pump station inspection', sourceType: 'PHOTOGRAPHY', licenseInfo: 'EntireFM Proprietary', tags: ['Plumbing', 'Water'], usageCount: 2, createdAt: '2026-08-20T10:00:00Z' },
+  { id: 'med-1', title: 'Commercial Switchgear Testing', url: '/images/tafm/tafm-commercial-switchgear-compliance.jpg', altText: 'TAFM electrical engineer inspecting commercial switchgear', sourceType: 'PHOTOGRAPHY', licenseInfo: 'TAFM Proprietary', tags: ['Electrical', 'Engineering'], usageCount: 4, createdAt: '2026-08-20T10:00:00Z' },
+  { id: 'med-2', title: 'Rooftop HVAC Plant Maintenance', url: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg', altText: 'Commercial rooftop chiller and condenser plant maintained out of hours', sourceType: 'PHOTOGRAPHY', licenseInfo: 'TAFM Proprietary', tags: ['HVAC', 'Plant'], usageCount: 6, createdAt: '2026-08-20T10:00:00Z' },
+  { id: 'med-3', title: 'Commercial Office Corridor & Directory', url: '/images/tafm/tafm-atrium-corridor.jpg', altText: 'Modern commercial office corridor and facilities management signage', sourceType: 'PHOTOGRAPHY', licenseInfo: 'TAFM Proprietary', tags: ['Offices', 'Workplace'], usageCount: 3, createdAt: '2026-08-20T10:00:00Z' },
+  { id: 'med-4', title: 'Logistics Distribution Centre at Dusk', url: '/images/tafm/tafm-electrical-engineer-switchboard.jpg', altText: 'TAFM facilities management exterior at commercial logistics depot', sourceType: 'PHOTOGRAPHY', licenseInfo: 'TAFM Proprietary', tags: ['Logistics', 'Warehousing'], usageCount: 5, createdAt: '2026-08-20T10:00:00Z' },
+  { id: 'med-5', title: 'Booster Pump & Pressurisation Set', url: '/images/tafm/tafm-potable-water-booster-pump.jpg', altText: 'Plumbing booster set and water pump station inspection', sourceType: 'PHOTOGRAPHY', licenseInfo: 'TAFM Proprietary', tags: ['Plumbing', 'Water'], usageCount: 2, createdAt: '2026-08-20T10:00:00Z' },
 ];
 
 /**
@@ -121,8 +121,8 @@ class MemoryBlogStore {
       content: `Facilities management is the organisational function that integrates people, place and process within the built environment. In modern commercial property operations, facilities management is not a disconnected collection of individual trade callouts — it is the coordinated engineering discipline that ensures a building supports operational productivity rather than interrupting it.\n\n## The Core Boundary: Hard FM vs Soft FM\n\nHard FM encompasses the physical, statutory and mechanical infrastructure of a commercial property: commercial HVAC, boiler plant, high-voltage and low-voltage electrical distribution, emergency lighting, fire suppression, and building fabric. Soft FM encompasses workplace services including contract cleaning, security, grounds maintenance, and waste management.\n\n## Why Asset Register Precision Matters\n\nEvery effective planned preventative maintenance (PPM) contract begins with an immutable asset register. Without exact make, model, serial numbers, and condition ratings, maintenance schedules remain guesswork.`,
       categoryId: 'cat-5',
       authorId: 'auth-1',
-      featuredImage: '/images/editorial/entirefm-switchroom-survey-2000w.webp',
-      featuredImageAlt: 'EntireFM building services engineer conducting asset condition audit in electrical switchroom',
+      featuredImage: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
+      featuredImageAlt: 'TAFM building services engineer conducting asset condition audit in electrical switchroom',
       status: 'PUBLISHED',
       generationMode: 'manual',
       publishedAt: '2026-08-20T09:00:00Z',
@@ -130,9 +130,9 @@ class MemoryBlogStore {
       updatedAt: '2026-08-23T12:00:00Z',
       primaryKeyword: 'what is facilities management',
       secondaryKeywords: ['facilities management scope', 'hard vs soft fm', 'fm asset register'],
-      seoTitle: 'What is Facilities Management? Scope, Hard & Soft FM | EntireFM',
+      seoTitle: 'What is Facilities Management? Scope, Hard & Soft FM | TAFM',
       metaDescription: 'A plain-English guide to facilities management scope, hard vs soft FM engineering, asset registers, and statutory compliance frameworks.',
-      canonicalUrl: 'https://www.entirefm.com/post/what-is-facilities-management',
+      canonicalUrl: 'https://www.tafm.co.uk/post/what-is-facilities-management',
       robotsIndex: true,
       robotsFollow: true,
       sitemapInclude: true,
@@ -164,8 +164,8 @@ class MemoryBlogStore {
       content: `Artificial intelligence is frequently marketed as an autonomous replacement for building engineering teams. In practical facilities operations, AI is an analytical amplifier for high-quality operational asset data — not a substitute for qualified engineers.\n\n## Predictive Maintenance vs Traditional PPM\n\nPredictive maintenance relies on IoT vibration, acoustic, and thermal telemetry to forecast bearing wear or chiller refrigerant leakage before catastrophic breakdown occurs. However, predictive maintenance does not eliminate statutory planned preventative maintenance (SFG20). Periodic fixed-wire testing (EICR) and emergency lighting duration tests remain legally mandated regardless of AI monitoring.\n\n## Data Readiness: The Core Prerequisite\n\nA CAFM system with dirty asset registers and missing maintenance logs cannot be saved by AI algorithms. Before deploying machine learning models, property managers must establish disciplined asset taxonomy and digital work-order tracking.`,
       categoryId: 'cat-1',
       authorId: 'auth-1',
-      featuredImage: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
-      featuredImageAlt: 'EntireFM engineer analyzing building sensor telemetry and electrical switchgear diagnostics',
+      featuredImage: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
+      featuredImageAlt: 'TAFM engineer analyzing building sensor telemetry and electrical switchgear diagnostics',
       status: 'PUBLISHED',
       generationMode: 'ai_assisted',
       publishedAt: '2026-08-22T09:00:00Z',
@@ -173,9 +173,9 @@ class MemoryBlogStore {
       updatedAt: '2026-08-23T14:00:00Z',
       primaryKeyword: 'AI in facilities management',
       secondaryKeywords: ['predictive maintenance vs ppm', 'CAFM artificial intelligence', 'smart building data'],
-      seoTitle: 'AI in Facilities Management: Predictive Maintenance & CAFM | EntireFM',
+      seoTitle: 'AI in Facilities Management: Predictive Maintenance & CAFM | TAFM',
       metaDescription: 'Discover where AI and machine learning genuinely enhance commercial facilities management, predictive maintenance, and CAFM operations.',
-      canonicalUrl: 'https://www.entirefm.com/post/ai-in-facilities-management-practical-applications',
+      canonicalUrl: 'https://www.tafm.co.uk/post/ai-in-facilities-management-practical-applications',
       robotsIndex: true,
       robotsFollow: true,
       sitemapInclude: true,
@@ -207,7 +207,7 @@ class MemoryBlogStore {
       content: `The Building Engineering Services Association (BESA) publishes SFG20 as the definitive standard for building maintenance task schedules. For commercial landlords and managing agents, aligning contracts with SFG20 prevents both over-maintaining non-critical plant and missing mandatory statutory testing.\n\n## The Three Task Classifications\n\n1. **Statutory**: Legally mandated tasks (e.g. annual gas safety inspections, 5-yearly EICRs, monthly emergency lighting flick tests).\n2. **Mandatory / Business-Critical**: Maintenance required to preserve insurance warranties or prevent catastrophic operational shutdown (e.g. chiller oil changes, high-voltage switchgear servicing).\n3. **Discretionary / Good Practice**: Cosmetic and non-urgent fabric preservation tasks that can be dialed back during budget constraints.\n\n## CAFM Integration\n\nWhen SFG20 task definitions are integrated directly into CAFM work orders, engineers receive precise checklists on their mobile devices, ensuring consistent testing procedures across multi-site estates.`,
       categoryId: 'cat-2',
       authorId: 'auth-1',
-      featuredImage: '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
+      featuredImage: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
       featuredImageAlt: 'Rooftop plant deck with HVAC chillers maintained to SFG20 standards',
       status: 'SCHEDULED',
       generationMode: 'ai_assisted',
@@ -216,9 +216,9 @@ class MemoryBlogStore {
       updatedAt: '2026-08-23T15:00:00Z',
       primaryKeyword: 'SFG20 maintenance standard',
       secondaryKeywords: ['SFG20 compliance', 'statutory maintenance tasks', 'commercial PPM schedule'],
-      seoTitle: 'SFG20 Maintenance Standard Guide for Commercial Estates | EntireFM',
+      seoTitle: 'SFG20 Maintenance Standard Guide for Commercial Estates | TAFM',
       metaDescription: 'A clear guide to SFG20 maintenance specifications, statutory compliance intervals, and building maintenance budgeting.',
-      canonicalUrl: 'https://www.entirefm.com/post/sfg20-compliance-guide-commercial-estates',
+      canonicalUrl: 'https://www.tafm.co.uk/post/sfg20-compliance-guide-commercial-estates',
       robotsIndex: true,
       robotsFollow: true,
       sitemapInclude: true,
@@ -256,7 +256,7 @@ class MemoryBlogStore {
         categoryId: 'cat-3',
         categoryName: 'Compliance & Safety',
         searchIntent: 'Building Safety Act commercial property compliance golden thread requirements',
-        commercialRelevance: 'Directly supports EntireFM compliance auditing, CAFM digital logbooks, and managing agent contracts.',
+        commercialRelevance: 'Directly supports TAFM compliance auditing, CAFM digital logbooks, and managing agent contracts.',
         supportingSources: [
           { name: 'GOV.UK Building Safety Regulator', url: 'https://www.gov.uk/guidance/the-building-safety-regulator', publisher: 'Health and Safety Executive' },
           { name: 'CIBSE Building Safety Guidance', url: 'https://www.cibse.org', publisher: 'CIBSE' },
@@ -276,7 +276,7 @@ class MemoryBlogStore {
         categoryId: 'cat-4',
         categoryName: 'Engineering & M&E',
         searchIntent: 'F-gas regulation changes commercial chiller maintenance refrigerant quotas',
-        commercialRelevance: 'Positions EntireFM HVAC engineering and leak detection capabilities to commercial estate owners.',
+        commercialRelevance: 'Positions TAFM HVAC engineering and leak detection capabilities to commercial estate owners.',
         supportingSources: [
           { name: 'Environment Agency F-Gas Guidance', url: 'https://www.gov.uk/guidance/fluorinated-greenhouse-gases-f-gas-guidance-for-businesses', publisher: 'Environment Agency' },
           { name: 'REFCOM Technical Bulletin', url: 'https://www.refcom.org.uk', publisher: 'BESA REFCOM' },
@@ -296,7 +296,7 @@ class MemoryBlogStore {
         categoryId: 'cat-5',
         categoryName: 'FM Strategy & Workplace',
         searchIntent: 'facilities management contract mobilization handover process asset register survey',
-        commercialRelevance: 'Highlights EntireFM structured 30-to-90-day onboarding, TUPE experience, and initial asset surveys.',
+        commercialRelevance: 'Highlights TAFM structured 30-to-90-day onboarding, TUPE experience, and initial asset surveys.',
         supportingSources: [
           { name: 'IWFM Good Practice Guide to Procurement', url: 'https://www.iwfm.org.uk', publisher: 'IWFM' },
         ],
@@ -315,7 +315,7 @@ class MemoryBlogStore {
         categoryId: 'cat-6',
         categoryName: 'Energy & Sustainability',
         searchIntent: 'commercial EV charging installation electrical distribution capacity load balancing',
-        commercialRelevance: 'Connects to EntireFM M&E electrical engineering and EV infrastructure capabilities.',
+        commercialRelevance: 'Connects to TAFM M&E electrical engineering and EV infrastructure capabilities.',
         supportingSources: [
           { name: 'Ofgem EV Infrastructure Regulations', url: 'https://www.ofgem.gov.uk', publisher: 'Ofgem' },
           { name: 'IET Code of Practice for EV Charging', url: 'https://theiet.org', publisher: 'IET' },

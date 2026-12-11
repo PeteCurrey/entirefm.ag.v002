@@ -77,7 +77,7 @@ export function ComplianceInsuranceTable() {
             Minimum Mandatory Insurance Cover Limits
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-            EntireFM applies clear, risk-proportional insurance requirements across all trade categories. Policies must be placed with reputable UK/EU insurers with no unapproved safety exclusions.
+            TAFM applies clear, risk-proportional insurance requirements across all trade categories. Policies must be placed with reputable UK/EU insurers with no unapproved safety exclusions.
           </p>
         </div>
 

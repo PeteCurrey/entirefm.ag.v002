@@ -5,7 +5,7 @@ import { Footer } from '@/components/layout/Footer';
 import { PaymentSuccessClient } from '@/components/supplier-portal/PaymentSuccessClient';
 
 export const metadata: Metadata = {
-  title: 'Payment Confirmed & Application Submitted | EntireFM Supplier Portal',
+  title: { absolute: 'Payment Confirmed & Application Submitted | TAFM Supplier Portal' },
   description: 'Your Initial Supplier Assurance Review payment has been received and your application is now under review.',
 };
 

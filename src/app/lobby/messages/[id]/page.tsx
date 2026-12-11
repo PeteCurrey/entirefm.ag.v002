@@ -1,7 +1,7 @@
 import { TemplateMessagesInbox } from '@/templates/messages/TemplateMessagesInbox';
 
 export const metadata = {
-  title: 'Conversation | The Lobby Messages — EntireFM',
+  title: { absolute: 'Conversation | The Lobby Messages — TAFM' },
   robots: { index: false, follow: false },
 };
 

@@ -181,7 +181,7 @@ export function TemplateComplianceCalendar({ route, content }: TemplateProps) {
       return {
         id: `efm-${evt.id}`,
         title: `[Statutory Compliance] ${evt.title}`,
-        description: `Legislation: ${evt.legislation}\nDuty Holder: ${evt.dutyHolder}\nRationale: ${evt.rationale}\n\nManaged via EntireFM Statutory Compliance Portal.`,
+        description: `Legislation: ${evt.legislation}\nDuty Holder: ${evt.dutyHolder}\nRationale: ${evt.rationale}\n\nManaged via TAFM Statutory Compliance Portal.`,
         startDate: date,
         durationMinutes: 120,
         reminderDaysBefore: 7,
@@ -189,8 +189,8 @@ export function TemplateComplianceCalendar({ route, content }: TemplateProps) {
       };
     });
 
-    const icsContent = generateIcsCalendar('EntireFM Statutory Compliance Schedule 2026', calendarEvents);
-    downloadIcsFile(icsContent, 'EntireFM_Statutory_Compliance_Calendar.ics');
+    const icsContent = generateIcsCalendar('TAFM Statutory Compliance Schedule 2026', calendarEvents);
+    downloadIcsFile(icsContent, 'TAFM_Statutory_Compliance_Calendar.ics');
   };
 
   const handleDownloadCsv = () => {
@@ -202,7 +202,7 @@ export function TemplateComplianceCalendar({ route, content }: TemplateProps) {
       { header: 'Competent Person', accessor: (d) => d.dutyHolder },
       { header: 'Rationale', accessor: (d) => d.rationale },
     ]);
-    downloadCsvFile(csvContent, 'EntireFM_Statutory_Compliance_Matrix.csv');
+    downloadCsvFile(csvContent, 'TAFM_Statutory_Compliance_Matrix.csv');
   };
 
   const handleDownloadPdf = () => {
@@ -461,7 +461,7 @@ export function TemplateComplianceCalendar({ route, content }: TemplateProps) {
             <ToolConversionCTA
               toolName="Compliance Calendar"
               heading="Require automated statutory compliance management?"
-              subheading="EntireFM automates all statutory calendar duties with digital logbook certification, automated reminder triggers, and certified engineer dispatch."
+              subheading="TAFM automates all statutory calendar duties with digital logbook certification, automated reminder triggers, and certified engineer dispatch."
               primaryActionLabel="Request Compliance Onboarding"
               primaryActionHref="/contact-us#enquiry"
             />

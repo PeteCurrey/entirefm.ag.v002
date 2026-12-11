@@ -25,7 +25,7 @@ interface TestResult {
 const results: TestResult[] = [];
 
 console.log('\n══════════════════════════════════════════════════════');
-console.log('  ENTIREFM GEO SEO EXPANSION PHASE 1 VERIFICATION');
+console.log('  TAFM GEO SEO EXPANSION PHASE 1 VERIFICATION');
 console.log('══════════════════════════════════════════════════════\n');
 
 // ── TEST 1: Total Route Count & Registry Integrity
@@ -98,7 +98,7 @@ for (const slug of citySlugs) {
     results.push({ category: 'City Hubs', passed: false, message: `Invalid route flags on ${hubPath}` });
     continue;
   }
-  if (geo.email !== `${slug}@entirefm.com`) {
+  if (geo.email !== `${slug}@tafm.co.uk`) {
     results.push({ category: 'City Hubs', passed: false, message: `Incorrect email pattern on ${hubPath}: ${geo.email}` });
     continue;
   }

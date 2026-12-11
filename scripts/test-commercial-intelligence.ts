@@ -1,5 +1,5 @@
 /**
- * EntireFM Phase 0G Comprehensive Test Suite:
+ * TAFM Phase 0G Comprehensive Test Suite:
  * Commercial Intelligence & Talk-to-Quote Verification
  *
  * Scenarios:
@@ -54,7 +54,7 @@ function assert(condition: boolean, msg: string) {
 
 async function runCommercialTests() {
   console.log('\n==========================================================');
-  console.log('ENTIREFM PHASE 0G: COMMERCIAL INTELLIGENCE TEST SUITE');
+  console.log('TAFM PHASE 0G: COMMERCIAL INTELLIGENCE TEST SUITE');
   console.log('==========================================================\n');
 
   // 1. Exact Financial Arithmetic & Rounding

@@ -61,7 +61,7 @@ export function AdminWorkforceClient({ suppliers, initialResources }: Props) {
         </div>
 
         <div className="bg-white border border-slate-200 p-5 rounded-sm shadow-sm space-y-1">
-          <span className="text-[10px] font-normal uppercase text-slate-400">ENTIREFM APPROVED</span>
+          <span className="text-[10px] font-normal uppercase text-slate-400">TAFM APPROVED</span>
           <div className="text-2xl font-light text-emerald-600">{approvedCount}</div>
           <span className="text-[10.5px] font-normal text-slate-500">Site Attendance Cleared</span>
         </div>
@@ -137,7 +137,7 @@ export function AdminWorkforceClient({ suppliers, initialResources }: Props) {
                 <th className="py-3 px-4">Operative</th>
                 <th className="py-3 px-4">Employer Contractor</th>
                 <th className="py-3 px-4">Role &amp; Trades</th>
-                <th className="py-3 px-4">EntireFM Status</th>
+                <th className="py-3 px-4">TAFM Status</th>
                 <th className="py-3 px-4 text-right">Action</th>
               </tr>
             </thead>

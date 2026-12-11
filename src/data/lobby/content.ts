@@ -9,7 +9,7 @@ export const LOBBY_DATA: LobbyContent = {
     publishedAt: '27 August 2026',
     readingTime: '5 min intelligence brief',
     author: {
-      name: 'EntireFM Technical Directorate',
+      name: 'TAFM Technical Directorate',
       role: 'Building Compliance & Engineering Operations',
     },
     keyTakeaways: [
@@ -123,7 +123,7 @@ export const LOBBY_DATA: LobbyContent = {
   fromTheField: {
     id: 'ftf-2026-08',
     imageKey: 'hvac-rooftop-condensers',
-    imageSrc: '/images/editorial/entirefm-hvac-rooftop-condensers-1280w.webp',
+    imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     imageAlt: 'Commercial rooftop HVAC condenser bank and chiller deck inspection',
     locationContext: '210,000 sq ft Commercial Headquarters, West Midlands',
     environmentType: 'Rooftop Plant Deck & Chilled Water Infrastructure',
@@ -151,7 +151,7 @@ export const LOBBY_DATA: LobbyContent = {
     fullAnswerSummary:
       'Never accept a generic "clean bill of health" statement. You must demand the contemporaneous engineering sign-off sheets, as-built M&E schematics, operation and maintenance (O&M) manuals, and active manufacturer warranty documentation. Any missing certificate must be documented on the handover deed as an incumbent liability to be resolved prior to commercial settlement.',
     responder: {
-      name: 'EntireFM Helpdesk & Mobilisation Desk',
+      name: 'TAFM Helpdesk & Mobilisation Desk',
       role: 'Commercial Operations & Governance Team',
     },
   },

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ENERGY, UTILITIES & BUILDING PERFORMANCE DOMAIN MODULE (Phase 9)
+ * TAFM ENERGY, UTILITIES & BUILDING PERFORMANCE DOMAIN MODULE (Phase 9)
  * =========================================================================
  * Rigorous interval consumption analytics, high-baseload detection, out-of-hours tracking,
  * HVAC control conflict signals, M&V project tracking, and UK government carbon factors.
@@ -91,7 +91,7 @@ export async function listMeters(siteId?: string): Promise<MeterRecord[]> {
 
   if (isDbConfigured()) {
     let q = 'meters?select=*&order=name.asc';
-    if (siteId) q += `&site_id=eq.${siteId}`;
+    if (siteId) q += `&site_id=eq.${encodeURIComponent(siteId)}`;
     const { data } = await dbQuery<any[]>(q);
     if (data) {
       list = data.map((r) => ({

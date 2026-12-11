@@ -25,7 +25,7 @@ function sleep(ms: number) {
 
 async function backfillSiteGeocodes() {
   console.log('\n═══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM — BACKFILL SITE COORDINATES (GEOCODING)');
+  console.log('  TAFM — BACKFILL SITE COORDINATES (GEOCODING)');
   console.log('═══════════════════════════════════════════════════════════════\n');
 
   if (!isDbConfigured()) {

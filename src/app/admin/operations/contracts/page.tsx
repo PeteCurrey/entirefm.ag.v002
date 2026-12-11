@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { listContracts } from '@/server/estate';
 import { ShieldCheck, ArrowRight, Building, Layers } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Live Contract Operational Health | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Live Contract Operational Health | TAFM Admin' };
 
 export default async function OperationsContractsPage() {
   const contracts = await listContracts();
@@ -12,7 +12,7 @@ export default async function OperationsContractsPage() {
     <main className="p-6 max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
             MULTI-DOMAIN CONTRACT HEALTH &amp; TELEMETRY
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Live Contract Health</h1>
@@ -59,7 +59,7 @@ export default async function OperationsContractsPage() {
                     <div className="text-[11px] text-zinc-500 font-normal">{c.contract_reference}</div>
                   </td>
                   <td className="py-3.5 px-4 font-normal text-zinc-400">{c.contract_type}</td>
-                  <td className="py-3.5 px-4 font-normal text-pink-400">
+                  <td className="py-3.5 px-4 font-normal text-brand-electric-bright">
                     {new Date(c.start_date).toLocaleDateString('en-GB')}
                   </td>
                   <td className="py-3.5 px-4 font-normal text-zinc-300">

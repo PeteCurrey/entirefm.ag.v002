@@ -1,5 +1,5 @@
 /**
- * ENTIREFM HELPDESK EXCEPTIONS API — GET (Phase 0M)
+ * TAFM HELPDESK EXCEPTIONS API — GET (Phase 0M)
  * ==================================================
  * Returns the current list of helpdesk exceptions requiring operator attention.
  * Sources: service requests with triage_status requiring review.
@@ -7,8 +7,12 @@
 
 import { NextResponse } from 'next/server';
 import { dbQuery } from '@/server/db/client';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export async function GET() {
+  const guard = await requireAdminApi('helpdesk:manage');
+  if (!guard.ok) return guard.response;
+
   try {
     // Fetch service requests with statuses that represent exceptions
     const { data: serviceRequests } = await dbQuery<any[]>(

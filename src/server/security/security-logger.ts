@@ -1,5 +1,5 @@
 /**
- * ENTIREFM REGISTRATION SECURITY — SECURITY EVENT LOGGER
+ * TAFM REGISTRATION SECURITY — SECURITY EVENT LOGGER
  * =======================================================
  * Persists security events to public.registration_security_events.
  *

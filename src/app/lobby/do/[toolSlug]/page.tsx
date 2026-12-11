@@ -102,18 +102,18 @@ export async function generateMetadata({ params }: { params: Promise<{ toolSlug:
 
   if (!tool) {
     return {
-      title: 'FM Tool | The Lobby — EntireFM',
+      title: 'FM Tool | The Lobby — TAFM',
     };
   }
 
   return {
-    title: `${tool.name} · FM Toolbox | The Lobby — EntireFM`,
+    title: `${tool.name} · FM Toolbox | The Lobby — TAFM`,
     description: tool.description,
     alternates: {
       canonical: `${PRODUCTION_CANONICAL_HOST}/lobby/do/${toolSlug}`,
     },
     openGraph: {
-      title: `${tool.name} · FM Toolbox | The Lobby — EntireFM`,
+      title: `${tool.name} · FM Toolbox | The Lobby — TAFM`,
       description: tool.description,
       url: `${PRODUCTION_CANONICAL_HOST}/lobby/do/${toolSlug}`,
       type: 'website',

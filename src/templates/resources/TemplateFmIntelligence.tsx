@@ -90,7 +90,7 @@ export function TemplateFmIntelligence({ route, content }: TemplateProps) {
   ];
 
   return (
-    <div className="bg-[#060A14] text-white min-h-screen flex flex-col font-sans selection:bg-brand-pink selection:text-white">
+    <div className="bg-[#050A16] text-white min-h-screen flex flex-col font-sans selection:bg-brand-pink selection:text-white">
       <Header />
 
       <main id="main" className="flex-grow">
@@ -105,7 +105,7 @@ export function TemplateFmIntelligence({ route, content }: TemplateProps) {
           technicalTier="Level 3 · Strategic Research"
           audience="Property Directors, Facilities Managers &amp; Asset Owners"
           standard="HSE, BESA, CIBSE &amp; BSI Standards"
-          imageSrc="/images/editorial/entirefm-client-review-2000w.webp"
+          imageSrc="/images/tafm/tafm-ppm-asset-survey.jpg"
         />
 
         <TrustBar />
@@ -186,11 +186,11 @@ export function TemplateFmIntelligence({ route, content }: TemplateProps) {
             {/* 2C. EDITORIAL PHOTO BREAK */}
             <EditorialImageBreak
               layout="split-60-40"
-              imageSrc="/images/editorial/entirefm-client-review-2000w.webp"
-              imageAlt="EntireFM operations director conducting quarterly facilities performance review with commercial client"
+              imageSrc="/images/tafm/tafm-ppm-asset-survey.jpg"
+              imageAlt="TAFM operations director conducting quarterly facilities performance review with commercial client"
               eyebrow="Commercial Accountability"
               title="Quarterly Estate Performance &amp; Compliance Review"
-              description="EntireFM provides commercial property owners and managing agents with complete transparency across asset uptime, statutory test certificates, and forward capital planning recommendations."
+              description="TAFM provides commercial property owners and managing agents with complete transparency across asset uptime, statutory test certificates, and forward capital planning recommendations."
               technicalCaption="Client Operations Review — Real-time CAFM compliance verification."
             />
 
@@ -279,21 +279,21 @@ export function TemplateFmIntelligence({ route, content }: TemplateProps) {
                   href: '/compliance',
                   category: 'Compliance',
                   description: 'Comprehensive guides separating statutory legislation, British Standards, and industry codes of practice.',
-                  imageSrc: '/images/editorial/entirefm-distribution-board-testing-1200w.webp',
+                  imageSrc: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
                 },
                 {
                   title: 'Interactive PPM Schedule Builder',
                   href: '/tools/ppm-schedule-builder',
                   category: 'Interactive Tools',
                   description: 'Asset-led planned maintenance matrix aligned with SFG20 task frequencies.',
-                  imageSrc: '/images/editorial/entirefm-hvac-plant-deck-1200w.webp',
+                  imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
                 },
                 {
                   title: 'FM ROI & Total Cost of Ownership Calculator',
                   href: '/tools/fm-roi-calculator',
                   category: 'Commercial Strategy',
                   description: 'Compare multiple uncoordinated contractors against a single accountable delivery contract.',
-                  imageSrc: '/images/editorial/entirefm-client-review-2000w.webp',
+                  imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
                 },
               ]}
             />

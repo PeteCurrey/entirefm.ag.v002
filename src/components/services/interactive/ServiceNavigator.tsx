@@ -335,7 +335,7 @@ export function ServiceNavigator() {
                         className="w-full btn-secondary text-center justify-center text-xs py-3"
                       >
                         <PhoneCall className="w-3.5 h-3.5 mr-1 text-brand-pink-light" />
-                        <span>Talk to EntireFM about this scope</span>
+                        <span>Talk to TAFM about this scope</span>
                       </a>
                     </div>
                   </div>

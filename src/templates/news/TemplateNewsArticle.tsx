@@ -97,11 +97,11 @@ export function TemplateNewsArticle({ article, relatedArticles }: TemplateNewsAr
           )}
         </div>
 
-        {/* EntireFM Editorial Viewpoint / Why It Matters Box */}
+        {/* TAFM Editorial Viewpoint / Why It Matters Box */}
         {article.whyItMatters && (
           <div className="bg-white border-l-4 border-brand-electric p-6 sm:p-7 rounded-sm shadow-subtle space-y-2 border border-neutral-200/80">
             <span className="text-[10px] uppercase tracking-[0.2em] text-brand-electric font-semibold block">
-              ENTIREFM EDITORIAL INTERPRETATION · WHY IT MATTERS FOR FM
+              TAFM EDITORIAL INTERPRETATION · WHY IT MATTERS FOR FM
             </span>
             <p className="text-sm sm:text-base font-light text-neutral-800 leading-relaxed">
               {article.whyItMatters}

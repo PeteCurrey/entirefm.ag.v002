@@ -1,5 +1,5 @@
 /**
- * ENTIREFM RELIABILITY — DETERMINISTIC ANOMALY DETECTION (Phase 0L)
+ * TAFM RELIABILITY — DETERMINISTIC ANOMALY DETECTION (Phase 0L)
  * ==================================================================
  * All anomaly types are deterministic — no mystery scores.
  * Every anomaly is accompanied by structured evidence.
@@ -52,7 +52,7 @@ export async function detectBaselineDeviation(
   if (baseline.status !== 'ACTIVE') return null;
 
   const { data: recent } = await dbQuery<any[]>(
-    `telemetry_observations?asset_id=eq.${assetId}&metric_code=eq.${metricCode}&quality=in.(VALID,SUSPECT)&order=observed_at.desc&limit=1`
+    `telemetry_observations?asset_id=eq.${encodeURIComponent(assetId)}&metric_code=eq.${encodeURIComponent(metricCode)}&quality=in.(VALID,SUSPECT)&order=observed_at.desc&limit=1`
   );
   const obs = recent?.[0];
   if (!obs || obs.normalised_value === null) return null;
@@ -92,7 +92,7 @@ export async function detectPersistentDeviation(
   ).toISOString();
 
   const { data: window } = await dbQuery<any[]>(
-    `telemetry_observations?asset_id=eq.${assetId}&metric_code=eq.${metricCode}&observed_at=gte.${since}&quality=in.(VALID,SUSPECT)&order=observed_at.asc&limit=1000`
+    `telemetry_observations?asset_id=eq.${encodeURIComponent(assetId)}&metric_code=eq.${encodeURIComponent(metricCode)}&observed_at=gte.${encodeURIComponent(since)}&quality=in.(VALID,SUSPECT)&order=observed_at.asc&limit=1000`
   );
 
   if (!window || window.length < 5) return false;
@@ -140,7 +140,7 @@ export async function detectSensorFlatline(
   metricCode: string
 ): Promise<boolean> {
   const { data: recent } = await dbQuery<any[]>(
-    `telemetry_observations?asset_id=eq.${assetId}&sensor_id=eq.${sensorId}&metric_code=eq.${metricCode}&quality=in.(VALID,SUSPECT)&order=observed_at.desc&limit=${FLATLINE_SAMPLES + 5}`
+    `telemetry_observations?asset_id=eq.${encodeURIComponent(assetId)}&sensor_id=eq.${encodeURIComponent(sensorId)}&metric_code=eq.${encodeURIComponent(metricCode)}&quality=in.(VALID,SUSPECT)&order=observed_at.desc&limit=${FLATLINE_SAMPLES + 5}`
   );
 
   if (!recent || recent.length < FLATLINE_SAMPLES) return false;
@@ -175,7 +175,7 @@ export async function detectExcessRuntime(
 ): Promise<boolean> {
   const since24h = new Date(Date.now() - 86400000).toISOString();
   const { data: runtimeObs } = await dbQuery<any[]>(
-    `telemetry_observations?asset_id=eq.${assetId}&metric_code=eq.COMPRESSOR_RUN_STATE&observed_at=gte.${since24h}&quality=in.(VALID,SUSPECT)&order=observed_at.asc&limit=10000`
+    `telemetry_observations?asset_id=eq.${encodeURIComponent(assetId)}&metric_code=eq.COMPRESSOR_RUN_STATE&observed_at=gte.${encodeURIComponent(since24h)}&quality=in.(VALID,SUSPECT)&order=observed_at.asc&limit=10000`
   );
 
   if (!runtimeObs || runtimeObs.length < 2) return false;
@@ -219,7 +219,7 @@ export async function detectStartStopCycling(
 ): Promise<boolean> {
   const since1h = new Date(Date.now() - 3600000).toISOString();
   const { data: startObs } = await dbQuery<any[]>(
-    `telemetry_observations?asset_id=eq.${assetId}&metric_code=eq.START_COUNT&observed_at=gte.${since1h}&quality=in.(VALID,SUSPECT)&order=observed_at.asc&limit=500`
+    `telemetry_observations?asset_id=eq.${encodeURIComponent(assetId)}&metric_code=eq.START_COUNT&observed_at=gte.${encodeURIComponent(since1h)}&quality=in.(VALID,SUSPECT)&order=observed_at.asc&limit=500`
   );
 
   if (!startObs || startObs.length < 2) return false;
@@ -255,7 +255,7 @@ export async function getActiveAnomalies(
   assetId: string
 ): Promise<AnomalyRecord[]> {
   const { data } = await dbQuery<AnomalyRecord[]>(
-    `asset_telemetry_anomalies?asset_id=eq.${assetId}&is_active=eq.true&order=created_at.desc&limit=50`
+    `asset_telemetry_anomalies?asset_id=eq.${encodeURIComponent(assetId)}&is_active=eq.true&order=created_at.desc&limit=50`
   );
   return data ?? [];
 }
@@ -272,7 +272,7 @@ export async function runAnomalyDetection(assetId: string): Promise<{
   let assetCount = 0;
 
   const { data: sensors } = await dbQuery<any[]>(
-    `telemetry_sensors?asset_id=eq.${assetId}&status=eq.ACTIVE&limit=50`
+    `telemetry_sensors?asset_id=eq.${encodeURIComponent(assetId)}&status=eq.ACTIVE&limit=50`
   );
 
   for (const sensor of sensors ?? []) {

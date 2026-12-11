@@ -91,7 +91,7 @@ export function EstatePulseStrip({
               onClick={() => onMetricClick?.(m.key)}
               className={`p-4 text-left transition-all relative ${
                 isActive
-                  ? 'bg-cafm-surface-muted shadow-[inset_0_-2px_0_#EA580C]'
+                  ? 'bg-cafm-surface-muted shadow-[inset_0_-2px_0_#FF7A00]'
                   : 'hover:bg-cafm-surface-muted'
               }`}
             >

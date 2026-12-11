@@ -26,7 +26,7 @@ const OPERATIONAL_ROLES = [
   {
     role: 'Self-Delivered Specialist Trades',
     discipline: 'Physical Remediation',
-    desc: 'EntireFM directly-employed commercial roofers, rope-access technicians, HVAC engineers, and mastic specialists dispatched to execute required repairs.',
+    desc: 'TAFM directly-employed commercial roofers, rope-access technicians, HVAC engineers, and mastic specialists dispatched to execute required repairs.',
     icon: Wrench,
   },
   {
@@ -87,7 +87,7 @@ export function DronePeopleGovernance() {
 
             <div className="lg:col-span-5 text-slate-600 text-base sm:text-lg font-light leading-relaxed">
               <p>
-                EntireFM is an engineering and facilities management business. Behind every flight is a multidisciplinary chain of qualified pilots, technical surveyors, and physical trade specialists who ensure aerial data converts into real estate integrity.
+                TAFM is an engineering and facilities management business. Behind every flight is a multidisciplinary chain of qualified pilots, technical surveyors, and physical trade specialists who ensure aerial data converts into real estate integrity.
               </p>
             </div>
           </div>
@@ -96,8 +96,8 @@ export function DronePeopleGovernance() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div className="relative rounded-sm overflow-hidden bg-slate-950 min-h-[340px] p-8 flex flex-col justify-end text-white shadow-md">
               <Image
-                src="/images/editorial/entirefm-engineers-office-testing-2000w.webp"
-                alt="EntireFM technical surveying and diagnostic engineering review"
+                src="/images/tafm/tafm-ppm-asset-survey.jpg"
+                alt="TAFM technical surveying and diagnostic engineering review"
                 fill
                 className="object-cover object-center filter brightness-[0.80] contrast-[1.05]"
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -118,8 +118,8 @@ export function DronePeopleGovernance() {
 
             <div className="relative rounded-sm overflow-hidden bg-slate-950 min-h-[340px] p-8 flex flex-col justify-end text-white shadow-md">
               <Image
-                src="/images/editorial/entirefm-entirefm-premises-vans-2000w.webp"
-                alt="EntireFM mobile engineering fleet and trade mobilisation"
+                src="/images/tafm/tafm-fleet-van.jpg"
+                alt="TAFM mobile engineering fleet and trade mobilisation"
                 fill
                 className="object-cover object-center filter brightness-[0.80] contrast-[1.05]"
                 sizes="(max-width: 1024px) 100vw, 50vw"

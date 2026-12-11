@@ -1,11 +1,11 @@
 {
-  "name": "EntireFM Field",
-  "short_name": "EFM Field",
-  "description": "EntireFM Field Engineer Application",
+  "name": "TAFM Field",
+  "short_name": "TAFM Field",
+  "description": "TAFM Field Engineer Application",
   "start_url": "/engineer",
   "display": "standalone",
-  "background_color": "#0a0a0f",
-  "theme_color": "#0a0a0f",
+  "background_color": "#0B132B",
+  "theme_color": "#0B132B",
   "orientation": "portrait-primary",
   "scope": "/engineer",
   "icons": [

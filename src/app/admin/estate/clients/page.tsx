@@ -5,7 +5,7 @@ import { listEligibleAccountManagers } from '@/server/estate/account-managers';
 import { ClientsPageClient } from './ClientsPageClient';
 
 export const metadata: Metadata = {
-  title: 'Client Accounts | EntireFM Estate CAFM',
+  title: { absolute: 'Client Accounts | TAFM Estate CAFM' },
   description: 'Manage client accounts, organisations, assigned account teams, and multi-site property portfolios.',
 };
 

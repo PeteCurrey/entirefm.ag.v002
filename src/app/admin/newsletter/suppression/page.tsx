@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { listSuppressions } from '@/server/newsletter/store';
 import { ShieldCheck, AlertOctagon, UserX } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Suppression & Compliance | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Suppression & Compliance | TAFM Admin' };
 
 export default async function SuppressionListPage() {
   const suppressions = await listSuppressions();

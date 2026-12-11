@@ -1,6 +1,6 @@
 /**
  * CLIENT PORTAL — CLIENT INVOICE DETAIL
- * NEVER expose: supplier costs, EntireFM margin, rate card details.
+ * NEVER expose: supplier costs, TAFM margin, rate card details.
  */
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
@@ -36,6 +36,6 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ id:
   return NextResponse.json({
     invoice,
     lines: lines || [],
-    // Supplier costs, EntireFM margin, and rate cards are NEVER included here
+    // Supplier costs, TAFM margin, and rate cards are NEVER included here
   });
 }

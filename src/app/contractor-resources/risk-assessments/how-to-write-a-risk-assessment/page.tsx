@@ -43,25 +43,25 @@ export default function HowToWriteRiskAssessmentPage() {
               '@type': 'TechArticle',
               headline: config.h1,
               description: config.metaDescription,
-              image: `https://www.entirefm.com${config.heroImage.src}`,
+              image: `https://www.tafm.co.uk${config.heroImage.src}`,
               author: {
                 '@type': 'Organization',
-                name: 'EntireFM Safety Assurance Desk',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM Safety Assurance Desk',
+                url: 'https://www.tafm.co.uk',
               },
               publisher: {
                 '@type': 'Organization',
-                name: 'EntireFM',
+                name: 'TAFM',
                 logo: {
                   '@type': 'ImageObject',
-                  url: 'https://www.entirefm.com/logos/06-crystalline-colour-mark.webp',
+                  url: 'https://www.tafm.co.uk/logos/tafm-lockup-navy.svg',
                 },
               },
               datePublished: '2026-02-05T08:00:00+00:00',
               dateModified: '2026-08-20T10:00:00+00:00',
               mainEntityOfPage: {
                 '@type': 'WebPage',
-                '@id': 'https://www.entirefm.com/contractor-resources/risk-assessments/how-to-write-a-risk-assessment',
+                '@id': 'https://www.tafm.co.uk/contractor-resources/risk-assessments/how-to-write-a-risk-assessment',
               },
             }),
           }}
@@ -128,7 +128,7 @@ export default function HowToWriteRiskAssessmentPage() {
               <h3 className="text-2xl font-light text-slate-900 tracking-tight">
                 Plantroom Risk Assessment Matrix: Replacing a Heating Pump
               </h3>
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4 text-xs">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4 text-xs">
                 <p className="text-slate-700 font-light leading-relaxed">
                   Here is how an engineer applies initial scoring, ERICPD control measures, and residual scoring for a commercial pump replacement:
                 </p>
@@ -154,7 +154,7 @@ export default function HowToWriteRiskAssessmentPage() {
                         </td>
                         <td className="p-3 font-mono font-bold text-emerald-700">1 × 5 = 5 (Low)</td>
                       </tr>
-                      <tr className="hover:bg-slate-50 bg-[#FAFAF8]">
+                      <tr className="hover:bg-slate-50 bg-[#FBFBFA]">
                         <td className="p-3 font-semibold text-slate-900">Scalding Water &amp; Pressure</td>
                         <td className="p-3 text-slate-600">Site Engineer &amp; Apprentice</td>
                         <td className="p-3 font-mono font-bold text-red-600">4 × 4 = 16 (High)</td>
@@ -196,8 +196,8 @@ export default function HowToWriteRiskAssessmentPage() {
         <div className="container-custom">
           <ContractorConversionBanner
             eyebrow="JOIN OUR NETWORK"
-            title="Join the EntireFM Contractor Network"
-            description="EntireFM works with competent trade contractors across commercial FM contracts. £95+VAT annual membership payable upon application submission."
+            title="Join the TAFM Contractor Network"
+            description="TAFM works with competent trade contractors across commercial FM contracts. £95+VAT annual membership payable upon application submission."
             primaryCtaLabel="Apply to Join Network"
             primaryCtaHref="/contractors/join"
             secondaryCtaLabel="What Are RAMS? Overview"

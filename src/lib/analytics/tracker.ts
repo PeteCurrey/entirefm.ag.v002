@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CLIENT-SIDE ANALYTICS & ATTRIBUTION TRACKER
+ * TAFM CLIENT-SIDE ANALYTICS & ATTRIBUTION TRACKER
  * ====================================================
  * Privacy-safe, zero-PII session and journey memory helper.
  * Strictly respects user consent preferences stored in 'efm_consent_prefs'.

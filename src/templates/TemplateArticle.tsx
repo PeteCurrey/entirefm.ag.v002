@@ -73,25 +73,25 @@ function BlogIndex({ route, content }: TemplateProps) {
   const regularPosts = selectedCategory === 'All Topics' ? filteredPosts.slice(1) : filteredPosts;
 
   return (
-    <div className="bg-[#060A14] text-white min-h-screen flex flex-col font-sans selection:bg-brand-pink selection:text-white">
+    <div className="bg-[#050A16] text-white min-h-screen flex flex-col font-sans selection:bg-brand-pink selection:text-white">
       <Header />
 
       <main id="main" className="flex-grow">
         {/* ========================================================================= */}
         {/* 1. CINEMATIC HERO (85svh)                                                 */}
         {/* ========================================================================= */}
-        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#060A14] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
+        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#050A16] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
           <div className="absolute inset-0 z-0">
             <Image
-              src="/images/editorial/entirefm-client-review-2000w.webp"
-              alt="EntireFM Insights and Articles"
+              src="/images/tafm/tafm-ppm-asset-survey.jpg"
+              alt="TAFM Insights and Articles"
               fill
               priority
               className="w-full h-full object-cover object-center filter brightness-[0.32] contrast-[1.1]"
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#060A14] via-[#060A14]/80 to-[#060A14]/40" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#060A14] via-[#060A14]/90 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#050A16] via-[#050A16]/80 to-[#050A16]/40" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#050A16] via-[#050A16]/90 to-transparent" />
           </div>
 
           <div className="container-custom relative z-10 w-full">
@@ -172,7 +172,7 @@ function BlogIndex({ route, content }: TemplateProps) {
                       </p>
                     </div>
                     <div className="pt-4 border-t border-slate-200 flex items-center justify-between">
-                      <span className="text-xs text-slate-500 font-light">By EntireFM Technical Team</span>
+                      <span className="text-xs text-slate-500 font-light">By TAFM Technical Team</span>
                       <Link
                         href={featuredPost.path}
                         className="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-medium text-brand-pink hover:text-slate-900 transition-colors"
@@ -202,7 +202,7 @@ function BlogIndex({ route, content }: TemplateProps) {
         {/* ========================================================================= */}
         {/* 3. ARTICLES GRID                                                          */}
         {/* ========================================================================= */}
-        <section className="py-24 bg-[#0B1220] text-white border-b border-brand-edge-dark">
+        <section className="py-24 bg-[#0B132B] text-white border-b border-brand-edge-dark">
           <div className="container-custom space-y-12">
             
             <div className="flex items-center justify-between border-b border-white/10 pb-4">
@@ -294,14 +294,14 @@ function Article({ route, content }: TemplateProps) {
   const others = POSTS_BY_DATE.filter((p) => p.path !== route.path).slice(0, 3);
 
   return (
-    <div className="bg-[#060A14] text-white min-h-screen flex flex-col font-sans selection:bg-brand-pink selection:text-white">
+    <div className="bg-[#050A16] text-white min-h-screen flex flex-col font-sans selection:bg-brand-pink selection:text-white">
       <Header />
 
       <main id="main" className="flex-grow">
         {/* ========================================================================= */}
         {/* 1. CINEMATIC ARTICLE HERO (85svh)                                         */}
         {/* ========================================================================= */}
-        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#060A14] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
+        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#050A16] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
           <div className="absolute inset-0 z-0">
             {image ? (
               <Image
@@ -314,7 +314,7 @@ function Article({ route, content }: TemplateProps) {
               />
             ) : (
               <Image
-                src="/images/editorial/entirefm-client-review-2000w.webp"
+                src="/images/tafm/tafm-ppm-asset-survey.jpg"
                 alt={content.h1}
                 fill
                 priority
@@ -322,8 +322,8 @@ function Article({ route, content }: TemplateProps) {
                 sizes="100vw"
               />
             )}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#060A14] via-[#060A14]/80 to-[#060A14]/40" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#060A14] via-[#060A14]/90 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#050A16] via-[#050A16]/80 to-[#050A16]/40" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#050A16] via-[#050A16]/90 to-transparent" />
           </div>
 
           <div className="container-custom relative z-10 w-full">
@@ -349,7 +349,7 @@ function Article({ route, content }: TemplateProps) {
               </p>
 
               <div className="flex flex-wrap items-center gap-6 pt-4 text-xs text-slate-300 font-light border-t border-white/15">
-                <span className="text-white font-medium">EntireFM Technical Team</span>
+                <span className="text-white font-medium">TAFM Technical Team</span>
                 {published && (
                   <span>
                     Published <time dateTime={published}>{longDate(published)}</time>
@@ -429,7 +429,7 @@ function Article({ route, content }: TemplateProps) {
 
             {/* In-Article Newsletter Briefing Card */}
             <NewsletterInlineCard
-              title="Read EntireFM Without Checking EntireFM"
+              title="Read TAFM Without Checking TAFM"
               subtitle="A concise weekly briefing covering the facilities management developments worth knowing about."
               signupPage={route.path}
             />
@@ -441,7 +441,7 @@ function Article({ route, content }: TemplateProps) {
         {/* 3. RELATED READING                                                        */}
         {/* ========================================================================= */}
         {others.length > 0 && (
-          <section className="py-24 bg-[#0B1220] text-white border-b border-brand-edge-dark">
+          <section className="py-24 bg-[#0B132B] text-white border-b border-brand-edge-dark">
             <div className="container-custom space-y-12">
               <div className="flex items-center justify-between border-b border-white/10 pb-4">
                 <h3 className="text-2xl font-light text-white tracking-tight">

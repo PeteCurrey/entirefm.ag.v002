@@ -1,46 +1,74 @@
 /**
  * BRAND ASSETS — SINGLE SOURCE OF TRUTH
  * =====================================
- * Authoritative registry of all approved EntireFM brand logos,
- * official brand icons, and environmental photographic assets.
+ * Authoritative registry of the approved TAFM brand logos, official brand
+ * icons, and environmental photographic assets.
+ *
+ * WHAT THESE ARE FOR
+ * ------------------
+ * Files, not components. Anything rendering the logo inside the app should
+ * use `<TafmLockup>` or `<BrandMark>`, which draw it from geometry and so
+ * stay crisp, inherit colour and need no network request. These paths exist
+ * for the places that can only take a URL: schema.org `logo`, Open Graph
+ * images, PDF headers and outbound email.
+ *
+ * The six crystalline-infinity files this used to list — wireframe, brushed
+ * metal and hybrid lockups of the EntireFM mark — are the previous identity
+ * and are not part of TAFM.
  */
 
 export const BRAND_LOGOS = {
+  /** The A, on its own. Favicons, avatars, anywhere under ~90px wide. */
   primaryMark: {
-    src: '/logos/06-crystalline-colour-mark.webp',
-    svg: '/logos/06-crystalline-colour-mark.svg',
-    png: '/logos/06-crystalline-colour-mark.png',
-    alt: 'EntireFM Crystalline Infinity Mark',
+    src: '/logos/tafm-mark-navy.svg',
+    svg: '/logos/tafm-mark-navy.svg',
+    png: '/logos/tafm-mark-navy.svg',
+    alt: 'TAFM mark',
   },
-  wireframeLockup: {
-    src: '/logos/01-wireframe-full-lockup.webp',
-    svg: '/logos/01-wireframe-full-lockup.svg',
-    png: '/logos/01-wireframe-full-lockup.png',
-    alt: 'EntireFM Wireframe Full Brand Lockup',
+  /** The A in white, for the navy ground and over photography. */
+  primaryMarkLight: {
+    src: '/logos/tafm-mark-white.svg',
+    svg: '/logos/tafm-mark-white.svg',
+    png: '/logos/tafm-mark-white.svg',
+    alt: 'TAFM mark',
   },
-  wireframeMark: {
-    src: '/logos/02-wireframe-mark.webp',
-    svg: '/logos/02-wireframe-mark.svg',
-    png: '/logos/02-wireframe-mark.png',
-    alt: 'EntireFM Wireframe Infinity Mark',
+  /** TAFM over the strapline. The primary asset: documents, email, OG. */
+  fullLockup: {
+    src: '/logos/tafm-lockup-navy.svg',
+    svg: '/logos/tafm-lockup-navy.svg',
+    png: '/logos/tafm-lockup-navy.svg',
+    alt: 'TAFM — Total Assured Facilities Management',
   },
-  brushedMetalLockup: {
-    src: '/logos/03-brushed-metal-full-lockup.webp',
-    svg: '/logos/03-brushed-metal-full-lockup.svg',
-    png: '/logos/03-brushed-metal-full-lockup.png',
-    alt: 'EntireFM Brushed Metal Brand Lockup',
+  fullLockupLight: {
+    src: '/logos/tafm-lockup-white.svg',
+    svg: '/logos/tafm-lockup-white.svg',
+    png: '/logos/tafm-lockup-white.svg',
+    alt: 'TAFM — Total Assured Facilities Management',
   },
-  brushedMetalMark: {
-    src: '/logos/04-brushed-metal-mark.webp',
-    svg: '/logos/04-brushed-metal-mark.svg',
-    png: '/logos/04-brushed-metal-mark.png',
-    alt: 'EntireFM Brushed Metal Mark',
+  /**
+   * The lockup with the navy ground painted in. For anywhere the background
+   * is out of our hands — an email client forcing a white backdrop, a
+   * third-party directory listing — where a transparent white lockup would
+   * disappear entirely.
+   */
+  lockupOnNavy: {
+    src: '/logos/tafm-lockup-on-navy.svg',
+    svg: '/logos/tafm-lockup-on-navy.svg',
+    png: '/logos/tafm-lockup-on-navy.svg',
+    alt: 'TAFM — Total Assured Facilities Management',
   },
-  hybridLockup: {
-    src: '/logos/05-hybrid-wireframe-full-lockup.webp',
-    svg: '/logos/05-hybrid-wireframe-full-lockup.svg',
-    png: '/logos/05-hybrid-wireframe-full-lockup.png',
-    alt: 'EntireFM Hybrid Wireframe Lockup',
+  /** TAFM without the strapline, for tight horizontal space. */
+  wordmark: {
+    src: '/logos/tafm-wordmark-navy.svg',
+    svg: '/logos/tafm-wordmark-navy.svg',
+    png: '/logos/tafm-wordmark-navy.svg',
+    alt: 'TAFM',
+  },
+  wordmarkLight: {
+    src: '/logos/tafm-wordmark-white.svg',
+    svg: '/logos/tafm-wordmark-white.svg',
+    png: '/logos/tafm-wordmark-white.svg',
+    alt: 'TAFM',
   },
 } as const;
 
@@ -129,31 +157,31 @@ export const BRAND_ICONS = {
 
 export const BRAND_IMAGERY = {
   headquartersNight: {
-    src: '/images/EntireFM 01.png',
-    alt: 'EntireFM Commercial Headquarters & Operations Facility',
+    src: '/images/tafm/tafm-potable-water-booster-pump.jpg',
+    alt: 'TAFM Commercial Headquarters & Operations Facility',
   },
   receptionInterior: {
-    src: '/images/EntireFM 02.png',
-    alt: 'EntireFM Executive Operations & Client Suite',
+    src: '/images/tafm/tafm-refrigerant-gauges.jpg',
+    alt: 'TAFM Executive Operations & Client Suite',
   },
   officeParkPylon: {
-    src: '/images/b1ed3243-55af-4a22-897d-2f35bdcef069.png',
+    src: '/images/tafm/tafm-facade-detail.jpg',
     alt: 'Commercial Office Park & Multi-Building Campus',
   },
   commercialTowerDusk: {
-    src: '/images/ea125c34-bb9c-4e44-8b43-eec8b198ec98.png',
+    src: '/images/tafm/tafm-hero-building.jpg',
     alt: 'Prime Commercial High-Rise Real Estate Tower',
   },
   engineeringControlRoom: {
-    src: '/images/12ecc6b7-2a40-4046-86d8-ca2f3f51dec6.png',
-    alt: 'EntireFM Technical Engineering Operations Team',
+    src: '/images/tafm/tafm-atrium-corridor.jpg',
+    alt: 'TAFM Technical Engineering Operations Team',
   },
   industrialPlantRoom: {
-    src: '/images/28ca5f7b-4fa5-40c4-9ff7-6ccb008fdb08.png',
+    src: '/images/tafm/tafm-hero-building.jpg',
     alt: 'Heavy Industrial HVAC & Mechanical Infrastructure Plant Room',
   },
   boardroomSuite: {
-    src: '/images/c4f8d6c5-0c3d-4094-90b8-4e2d2247ff16.png',
+    src: '/images/tafm/tafm-atrium-corridor.jpg',
     alt: 'Executive Commercial Boardroom & Estates Management Suite',
   },
 } as const;

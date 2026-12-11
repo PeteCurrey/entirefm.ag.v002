@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/fm-support-n-contact/facilities-management-glossary",
-  "title": "Fm Support N Contact/Facilities Management Glossary | Facilities Management & Engineering | Entire FM",
+  "title": "Fm Support N Contact/Facilities Management Glossary | Facilities Management & Engineering | TAFM",
   "metaDescription": "Specialist commercial fm support n contact/facilities management glossary across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
   "h1": "Fm Support N Contact/Facilities Management Glossary — Facilities Management & Engineering",
   "eyebrow": "Commercial Estate Operations",
-  "heroIntro": "Entire Facilities Management provides single-source fm support n contact/facilities management glossary for commercial property owners, managing agents, and industrial estates nationwide.",
+  "heroIntro": "Total Assured Facilities Management provides single-source fm support n contact/facilities management glossary for commercial property owners, managing agents, and industrial estates nationwide.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-security-access-control.jpg",
   "historicIntent": "Historic commercial search intent for fm support n contact/facilities management glossary",
   "primaryIntent": "fm support n contact/facilities management glossary services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Delivering Excellence in Fm Support N Contact/Facilities Management Glossary",
-      "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+      "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
     }
   ],
   "capabilities": [
@@ -71,7 +71,7 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "How does EntireFM deliver fm support n contact/facilities management glossary contracts?",
+      "question": "How does TAFM deliver fm support n contact/facilities management glossary contracts?",
       "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
     }
   ],

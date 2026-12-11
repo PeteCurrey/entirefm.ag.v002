@@ -33,13 +33,13 @@ export function TradeDocsGrid({ tradeName, docs }: TradeDocsGridProps) {
             <Link
               key={idx}
               href={doc.href}
-              className="bg-[#FAFAF8] border border-slate-200 rounded-sm p-5 space-y-3 shadow-xs hover:-translate-y-1 hover:border-[#EA580C]/50 hover:bg-white transition-all group flex flex-col justify-between"
+              className="bg-[#FBFBFA] border border-slate-200 rounded-sm p-5 space-y-3 shadow-xs hover:-translate-y-1 hover:border-[#FF7A00]/50 hover:bg-white transition-all group flex flex-col justify-between"
             >
               <div className="space-y-2">
-                <span className="text-[9.5px] font-bold uppercase tracking-wider text-[#EA580C]">
+                <span className="text-[9.5px] font-bold uppercase tracking-wider text-[#FF7A00]">
                   {doc.type}
                 </span>
-                <h3 className="text-sm font-semibold text-slate-900 group-hover:text-[#EA580C] transition-colors leading-snug">
+                <h3 className="text-sm font-semibold text-slate-900 group-hover:text-[#FF7A00] transition-colors leading-snug">
                   {doc.title}
                 </h3>
                 <p className="text-xs text-slate-600 font-light leading-relaxed">
@@ -47,7 +47,7 @@ export function TradeDocsGrid({ tradeName, docs }: TradeDocsGridProps) {
                 </p>
               </div>
 
-              <div className="pt-2 flex items-center gap-1 text-[11.5px] font-medium text-[#EA580C]">
+              <div className="pt-2 flex items-center gap-1 text-[11.5px] font-medium text-[#FF7A00]">
                 <span>View Resource</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
               </div>

@@ -1,4 +1,4 @@
-# EntireFM Final Internal Linking Blueprint
+# TAFM Final Internal Linking Blueprint
 
 > **Document:** `/docs/seo-rebuild/FINAL-INTERNAL-LINKING-BLUEPRINT.md`  
 > **Phase:** 02K — Authority Graph & Contextual PageRank Distribution  

@@ -21,7 +21,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = generateRouteMetadata("/contractor-resources/contractor-compliance", {
-  title: "Contractor Compliance UK: FM Standards, Insurance & Vetting | EntireFM",
+  title: "Contractor Compliance UK: FM Standards, Insurance & Vetting | TAFM",
   description:
     "Comprehensive UK contractor compliance guide for facilities management. Insurance thresholds (£5m/£10m), SSIP accreditations, trade certifications, and digital vetting checklist.",
 });
@@ -40,12 +40,12 @@ const COMPLIANCE_FAQS = [
   {
     question: "What happens when a contractor's insurance or accreditation expires?",
     answer:
-      "Under automated compliance systems like the EntireFM Contractor Platform, any expired statutory credential immediately restricts work dispatch eligibility. Automated reminders are sent at 90, 60, and 30 days prior to expiry so contractors can upload renewed certificates without operational disruption.",
+      "Under automated compliance systems like the TAFM Contractor Platform, any expired statutory credential immediately restricts work dispatch eligibility. Automated reminders are sent at 90, 60, and 30 days prior to expiry so contractors can upload renewed certificates without operational disruption.",
   },
   {
-    question: "How does EntireFM evaluate contractor compliance?",
+    question: "How does TAFM evaluate contractor compliance?",
     answer:
-      "EntireFM evaluates contractors across six core compliance pillars: 1) Statutory Insurance; 2) Health & Safety Policies & RAMS; 3) Trade Competency & Certifications (Gas Safe, NICEIC, F-Gas, etc.); 4) Operative Qualifications (CSCS/ECS); 5) Financial Standing & Companies House verification; and 6) Environmental & Quality Standards (ISO 9001/14001 or equivalent).",
+      "TAFM evaluates contractors across six core compliance pillars: 1) Statutory Insurance; 2) Health & Safety Policies & RAMS; 3) Trade Competency & Certifications (Gas Safe, NICEIC, F-Gas, etc.); 4) Operative Qualifications (CSCS/ECS); 5) Financial Standing & Companies House verification; and 6) Environmental & Quality Standards (ISO 9001/14001 or equivalent).",
   },
 ];
 
@@ -72,7 +72,7 @@ export default function ContractorCompliancePage() {
           lastUpdated="2026"
           keyTakeaway="Commercial FM compliance is built on six pillars: statutory insurance, verified trade certifications, operative competency cards, structured RAMS, Companies House good standing, and automated expiry monitoring."
           primaryCta={{ label: "View Compliance Centre in Portal", href: "/suppliers/membership#platform-overview" }}
-          secondaryCta={{ label: "Join EntireFM Contractor Network (£95/yr)", href: "/suppliers/membership" }}
+          secondaryCta={{ label: "Join TAFM Contractor Network (£95/yr)", href: "/suppliers/membership" }}
         />
 
         {/* MAIN BODY ARTICLE */}
@@ -127,7 +127,7 @@ export default function ContractorCompliancePage() {
                     desc: "Companies House registration verification, verified bank remittance details (dual-control fraud prevention), and confirmation of non-insolvency.",
                   },
                 ].map((pillar, idx) => (
-                  <div key={idx} className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
+                  <div key={idx} className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
                     <h3 className="text-sm sm:text-base font-semibold text-slate-900">{pillar.title}</h3>
                     <p className="text-xs text-slate-600 font-light leading-relaxed">{pillar.desc}</p>
                   </div>
@@ -135,14 +135,14 @@ export default function ContractorCompliancePage() {
               </div>
             </section>
 
-            {/* 3. The EntireFM Compliance Engine */}
+            {/* 3. The TAFM Compliance Engine */}
             <section className="space-y-4 pt-8 border-t border-slate-200">
               <span className="eyebrow eyebrow-light">03 // AUTOMATED MONITORING</span>
               <h2 className="text-2xl sm:text-3xl font-extralight text-slate-900 tracking-tight">
-                How EntireFM Maintains Real-Time Supply Chain Compliance
+                How TAFM Maintains Real-Time Supply Chain Compliance
               </h2>
               <p className="text-sm text-slate-600 font-light leading-relaxed">
-                The EntireFM Contractor Platform continuously audits your uploaded documents and alerts you well ahead of renewal deadlines:
+                The TAFM Contractor Platform continuously audits your uploaded documents and alerts you well ahead of renewal deadlines:
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 text-center">
                 <div className="p-4 bg-white border border-slate-200 rounded-sm shadow-xs space-y-1">
@@ -166,7 +166,7 @@ export default function ContractorCompliancePage() {
         <div className="container-wide">
           <ContractorPortalCtaCard
             headline="Manage your entire compliance footprint from one dashboard."
-            description="Join the EntireFM Contractor Platform (£95/yr) and gain access to the digital Compliance Centre, Document Vault, automated expiry alerts, and commercial FM work eligibility."
+            description="Join the TAFM Contractor Platform (£95/yr) and gain access to the digital Compliance Centre, Document Vault, automated expiry alerts, and commercial FM work eligibility."
             bulletPoints={[
               "Single-view Compliance Health score tracking all 6 statutory pillars",
               "Document Vault holding verified insurance, trade cards & company policies",
@@ -175,7 +175,7 @@ export default function ContractorCompliancePage() {
             ]}
             primaryBtnText="Explore Compliance Centre in Portal"
             primaryBtnHref="/suppliers/membership#platform-overview"
-            secondaryBtnText="Join EntireFM Network"
+            secondaryBtnText="Join TAFM Network"
             secondaryBtnHref="/suppliers/membership"
           />
         </div>
@@ -183,7 +183,7 @@ export default function ContractorCompliancePage() {
         {/* FAQS */}
         <ContractorFaqAccordion
           title="Frequently Asked Questions about Contractor Compliance"
-          subtitle="Answers regarding insurance levels, SSIP accreditations, and EntireFM vetting standards."
+          subtitle="Answers regarding insurance levels, SSIP accreditations, and TAFM vetting standards."
           faqs={COMPLIANCE_FAQS}
         />
 

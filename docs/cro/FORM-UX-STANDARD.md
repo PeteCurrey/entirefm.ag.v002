@@ -1,4 +1,4 @@
-# EntireFM Form UX & Progressive Disclosure Standards
+# TAFM Form UX & Progressive Disclosure Standards
 
 ## 1. Minimal Initial Friction
 Initial commercial enquiry forms capture only strictly necessary information:

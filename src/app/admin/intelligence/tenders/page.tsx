@@ -4,8 +4,8 @@ import { getEntireFMTenderRadar } from '@/server/intelligence/intelligence-engin
 import { AdminTenderRadarClient } from '@/components/admin/intelligence/AdminTenderRadarClient';
 
 export const metadata: Metadata = {
-  title: 'EntireFM Tender Radar & Bid Pipeline | EntireFM Admin',
-  description: 'Public sector procurement notices matched to EntireFM core service capabilities.',
+  title: { absolute: 'TAFM Tender Radar & Bid Pipeline | TAFM Admin' },
+  description: 'Public sector procurement notices matched to TAFM core service capabilities.',
 };
 
 export const dynamic = 'force-dynamic';

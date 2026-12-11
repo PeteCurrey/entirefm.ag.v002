@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/airport-facilities-management",
-  "title": "Airport Facilities Management | Terminal & Airside Engineering | Entire FM",
+  "title": "Airport Facilities Management | Terminal & Airside Engineering | TAFM",
   "metaDescription": "Specialist facilities management for airports, train stations, and transport hubs. Security-vetted engineering, passenger flow cleaning, and critical power.",
   "h1": "Airport & Aviation Terminal Facilities Management",
   "eyebrow": "Transport Sector Scope",
   "heroIntro": "High-security facilities management and engineering support designed for airports, train stations, bus interchanges, and multimodal transport hubs. Supporting passenger flow, security compliance, and continuous power uptime.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
   "historicIntent": "Historic commercial search intent for airport facilities management",
   "primaryIntent": "airport facilities management services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "High-Security Operational Discipline for Transport Infrastructure",
-      "body": "Transport hubs must maintain uninterrupted passenger flow and adhere to strict aviation and rail safety regulations. EntireFM provides security-cleared personnel and rapid engineering support to maintain terminal operations."
+      "body": "Transport hubs must maintain uninterrupted passenger flow and adhere to strict aviation and rail safety regulations. TAFM provides security-cleared personnel and rapid engineering support to maintain terminal operations."
     }
   ],
   "capabilities": [
@@ -71,7 +71,7 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "Can EntireFM provide airside-cleared facilities staff for UK airports?",
+      "question": "Can TAFM provide airside-cleared facilities staff for UK airports?",
       "answer": "Yes. We supply fully airside-badged and vetted engineering technicians and cleaning operatives for airport estate operations."
     }
   ],

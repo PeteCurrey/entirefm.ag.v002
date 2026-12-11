@@ -1,14 +1,20 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { acknowledgeVisit } from '@/server/field/operations-store';
+import { requireContractorApi, resolveFieldOperativeId } from '@/server/identity/api-guard';
 
 export async function POST(
   req: NextRequest,
   { params }: { params: Promise<{ id: string }> }
 ) {
+  const guard = await requireContractorApi();
+  if (!guard.ok) return guard.response;
+  const session = guard.session;
   try {
     const { id } = await params;
     const body = await req.json();
-    const { operativeId = 'op-jack-turner', decision, declineReason } = body;
+    const { operativeId: requestedOperativeId, decision, declineReason } = body;
+    // Identity comes from the verified session, never the request body.
+    const operativeId = resolveFieldOperativeId(session, requestedOperativeId);
 
     if (!decision || !['ACCEPT', 'DECLINE'].includes(decision)) {
       return NextResponse.json({ error: 'Valid decision (ACCEPT or DECLINE) required' }, { status: 400 });

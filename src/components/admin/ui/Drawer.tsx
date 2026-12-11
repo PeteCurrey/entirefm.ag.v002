@@ -53,10 +53,10 @@ export function Drawer({
 
       <div className="fixed inset-y-0 right-0 flex max-w-full pl-10">
         <div
-          className={`w-screen ${widthStyles[width]} transform bg-[#FFFFFF] shadow-2xl border-l border-[#E4E4E1] transition-transform duration-250 ease-out flex flex-col`}
+          className={`w-screen ${widthStyles[width]} transform bg-[#FFFFFF] shadow-2xl border-l border-[#E4E7ED] transition-transform duration-250 ease-out flex flex-col`}
         >
           {/* Drawer Header */}
-          <div className="flex items-center justify-between border-b border-[#E4E4E1] px-6 py-4 bg-[#FFFFFF]">
+          <div className="flex items-center justify-between border-b border-[#E4E7ED] px-6 py-4 bg-[#FFFFFF]">
             <div className="min-w-0 flex-1 pr-4">
               <div className="flex items-center gap-2">
                 {title && (
@@ -72,7 +72,7 @@ export function Drawer({
             </div>
             <button
               onClick={onClose}
-              className="rounded-[8px] p-1.5 text-[#9B9B97] hover:bg-[#F0F0EE] hover:text-[#101010] transition-colors"
+              className="rounded-[8px] p-1.5 text-[#8B96A7] hover:bg-[#EFF0F3] hover:text-[#101010] transition-colors"
               title="Close drawer"
             >
               <X className="h-4 w-4" />
@@ -86,7 +86,7 @@ export function Drawer({
 
           {/* Drawer Footer */}
           {footer && (
-            <div className="border-t border-[#E4E4E1] bg-[#F5F5F3] px-6 py-3.5 flex items-center justify-end gap-2">
+            <div className="border-t border-[#E4E7ED] bg-[#F7F7F6] px-6 py-3.5 flex items-center justify-end gap-2">
               {footer}
             </div>
           )}

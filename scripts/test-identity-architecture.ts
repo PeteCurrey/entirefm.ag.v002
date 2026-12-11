@@ -23,12 +23,12 @@ if (fs.existsSync(envLocalPath)) {
 
 async function runTests() {
   console.log('══════════════════════════════════════════════════════');
-  console.log('  ENTIREFM CANONICAL IDENTITY SUITE TEST');
+  console.log('  TAFM CANONICAL IDENTITY SUITE TEST');
   console.log('══════════════════════════════════════════════════════');
 
   // Test 1: Verify Pete Currey profile in PostgreSQL and Supabase Auth
-  console.log('\n[TEST 1] Verifying Pete Currey (pete@entirefm.com)...');
-  const peteMember = await getMemberByEmail('pete@entirefm.com');
+  console.log('\n[TEST 1] Verifying Pete Currey (pete@tafm.co.uk)...');
+  const peteMember = await getMemberByEmail('pete@tafm.co.uk');
   if (!peteMember) throw new Error('FAIL: Pete Currey not found in lobby_members!');
   console.log('✓ Found Lobby Member:', {
     id: peteMember.id,

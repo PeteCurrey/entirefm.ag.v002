@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PROPERTY AUTHORISATION & EFFECTIVE SCOPE ENGINE
+ * TAFM PROPERTY AUTHORISATION & EFFECTIVE SCOPE ENGINE
  * ==============================================================================
  * Single Source of Truth for:
  * 1. Role Authority vs Property Scope Separation
@@ -125,7 +125,7 @@ export function canSearchProperties(session: UserSession | null): boolean {
     return false;
   }
 
-  // Internal EntireFM staff and Client users are permitted
+  // Internal TAFM staff and Client users are permitted
   if (session.orgType === 'ENTIREFM' || session.orgType === 'CLIENT') {
     return true;
   }
@@ -231,7 +231,7 @@ export async function resolvePropertySearchScope(
     };
   }
 
-  // 4. Evaluate Internal EntireFM Operations & Account Managers
+  // 4. Evaluate Internal TAFM Operations & Account Managers
   if (session.orgType === 'ENTIREFM') {
     const isAccountManager = session.role === 'ACCOUNT_MANAGER';
     const siteScopes = session.scopes.filter((s) => s.type === 'SITE').map((s) => s.id);

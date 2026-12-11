@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { memoryStore } from '@/server/blog/store';
 
-export const metadata: Metadata = { title: 'Editorial Calendar | Blog | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Editorial Calendar | Blog | TAFM Admin' };
 
 export default function EditorialCalendarPage() {
   const posts = Array.from(memoryStore.posts.values());

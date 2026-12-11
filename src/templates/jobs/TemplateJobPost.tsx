@@ -126,7 +126,7 @@ export function TemplateJobPost() {
                 <CheckCircle2 className="w-12 h-12 text-emerald-400 mx-auto" />
                 <h2 className="text-xl font-bold text-white">Job Listing Published!</h2>
                 <p className="text-sm text-brand-silver max-w-md mx-auto">
-                  Your listing is now live on The Lobby Jobs Board. If your company is a verified EntireFM contractor, your badge has been automatically applied.
+                  Your listing is now live on The Lobby Jobs Board. If your company is a verified TAFM contractor, your badge has been automatically applied.
                 </p>
                 <div className="pt-4 flex justify-center gap-3">
                   <Link
@@ -180,7 +180,7 @@ export function TemplateJobPost() {
                       className="w-full bg-brand-void border border-white/10 rounded-lg px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-brand-electric transition"
                     />
                     <p className="text-[11px] text-brand-slate mt-1">
-                      If your name matches an approved EntireFM contractor, your badge is added automatically.
+                      If your name matches an approved TAFM contractor, your badge is added automatically.
                     </p>
                   </div>
 

@@ -57,8 +57,8 @@ export function ServiceFireLifeSafety({ route, content }: TemplateProps) {
       name: 'Addressable Fire Alarm Testing & Maintenance',
       description: 'Systematic testing of optical smoke sensors, heat detectors, manual call points, sounder beacon arrays, aspirating systems (VESDA), and cause-and-effect interface relays.',
       tag: 'BS 5839-1 Compliance',
-      imageSrc: '/images/editorial/entirefm-access-control-install-2000w.webp',
-      imageAlt: 'EntireFM engineer testing commercial addressable fire alarm panel',
+      imageSrc: '/images/tafm/tafm-security-access-control.jpg',
+      imageAlt: 'TAFM engineer testing commercial addressable fire alarm panel',
       keyPoints: [
         'Weekly testing rota and quarterly 25% periodic maintenance inspections',
         '100% annual device verification and sound level (dBA) compliance audits',
@@ -72,8 +72,8 @@ export function ServiceFireLifeSafety({ route, content }: TemplateProps) {
       name: 'Statutory 3-Hour Emergency Lighting Discharge Audits',
       description: 'Monthly functional flicker tests and annual 3-hour full duration battery discharge testing across all maintained and non-maintained luminaires, illuminated exit signs, and central battery units.',
       tag: 'BS 5266-1 Life Safety',
-      imageSrc: '/images/editorial/entirefm-distribution-board-testing-2000w.webp',
-      imageAlt: 'EntireFM engineer testing emergency lighting luminaire battery circuits',
+      imageSrc: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
+      imageAlt: 'TAFM engineer testing emergency lighting luminaire battery circuits',
       keyPoints: [
         'Monthly key-switch functional testing across all emergency circuits',
         'Annual statutory 3-hour discharge audit with lux level verification',
@@ -86,8 +86,8 @@ export function ServiceFireLifeSafety({ route, content }: TemplateProps) {
       name: 'Fire Damper Drop Testing & HVAC Smoke Containment',
       description: 'Physical inspection and drop testing of HVAC fusible link and motorized fire dampers in fire barrier walls, clearing debris and testing microswitch feedback to the building management system.',
       tag: 'BS 9999 Passive Fire',
-      imageSrc: '/images/editorial/entirefm-hvac-thermal-survey-2000w.webp',
-      imageAlt: 'EntireFM technician inspecting commercial ventilation ductwork and motorized fire damper',
+      imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+      imageAlt: 'TAFM technician inspecting commercial ventilation ductwork and motorized fire damper',
       keyPoints: [
         'Physical drop testing and thermal fusible link condition assessment',
         'Internal ductwork photographic inspection and access hatch verification',
@@ -99,8 +99,8 @@ export function ServiceFireLifeSafety({ route, content }: TemplateProps) {
       name: 'Dry Riser Testing & Gaseous Suppression Plant',
       description: 'Hydrostatic pressure testing of dry risers to 12 bar, flow rate testing on wet risers, and annual cylinder weight checks for server room gaseous fire suppression systems.',
       tag: 'BS 9990 & BS EN 15004',
-      imageSrc: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
-      imageAlt: 'EntireFM engineers inspecting critical plant suppression and distribution infrastructure',
+      imageSrc: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
+      imageAlt: 'TAFM engineers inspecting critical plant suppression and distribution infrastructure',
       keyPoints: [
         '12-bar hydrostatic pressure testing of dry riser inlet and landing valves',
         'FM-200, Novec 1230 & Inergen gaseous cylinder weight verification',
@@ -158,7 +158,7 @@ export function ServiceFireLifeSafety({ route, content }: TemplateProps) {
     {
       number: '02',
       title: 'Statutory Inspection Matrix Build',
-      description: 'Configuration of weekly bell tests, monthly emergency flicker checks, quarterly alarm services, and annual 3-hr discharge audits in EntireCAFM.',
+      description: 'Configuration of weekly bell tests, monthly emergency flicker checks, quarterly alarm services, and annual 3-hr discharge audits in TAFM CAFM.',
     },
     {
       number: '03',
@@ -183,7 +183,7 @@ export function ServiceFireLifeSafety({ route, content }: TemplateProps) {
     },
     {
       question: 'How do you support Building Safety Act 2022 Golden Thread requirements?',
-      answer: 'All fire safety assets, test dates, engineer signatures, and remediation actions are digitized in EntireCAFM, providing a continuous, tamper-evident Golden Thread compliance record accessible to building safety regulators and insurers.',
+      answer: 'All fire safety assets, test dates, engineer signatures, and remediation actions are digitized in TAFM CAFM, providing a continuous, tamper-evident Golden Thread compliance record accessible to building safety regulators and insurers.',
     },
   ];
 
@@ -222,8 +222,8 @@ export function ServiceFireLifeSafety({ route, content }: TemplateProps) {
           heading="Uncompromising Life-Safety Engineering Protecting Occupants, Assets & Duty Holders"
           subheading="Fire detection and emergency lighting represent statutory non-negotiables. Under the Regulatory Reform (Fire Safety) Order and the Building Safety Act 2022, building owners and managing agents bear strict personal liability for compliant life-safety systems."
           paragraphs={[
-            'EntireFM provides complete life-safety lifecycle care. From weekly bell tests and quarterly addressable loop inspections to annual 3-hour battery discharge audits, fire damper drop tests, and dry riser hydrostatic pressure certification.',
-            'Every test is logged electronically in EntireCAFM, ensuring your statutory compliance dossier is always inspection-ready.',
+            'TAFM provides complete life-safety lifecycle care. From weekly bell tests and quarterly addressable loop inspections to annual 3-hour battery discharge audits, fire damper drop tests, and dry riser hydrostatic pressure certification.',
+            'Every test is logged electronically in TAFM CAFM, ensuring your statutory compliance dossier is always inspection-ready.',
           ]}
           bullets={[
             '100% certified statutory testing timestamped with qualified engineer sign-off',
@@ -231,8 +231,8 @@ export function ServiceFireLifeSafety({ route, content }: TemplateProps) {
             '24/7 emergency dispatch for panel faults, sensor isolations, and resets',
             'Digital Golden Thread compliance register archived directly in CAFM',
           ]}
-          imageSrc="/images/editorial/entirefm-switchroom-survey-2000w.webp"
-          imageAlt="EntireFM fire alarm and emergency systems inspection"
+          imageSrc="/images/tafm/tafm-electrical-engineer-switchboard.jpg"
+          imageAlt="TAFM fire alarm and emergency systems inspection"
           imageCaption="Addressable Fire Alarm & Life Safety Panel Testing"
           sideBadge={{ figure: 'BS 5839 & 5266', label: 'Safety Standards' }}
         />
@@ -291,10 +291,10 @@ export function ServiceFireLifeSafety({ route, content }: TemplateProps) {
           subtitle="Delivering fire and life-safety compliance tailored to high-occupancy corporate offices, retail complexes, residential high-rises, and industrial plants."
         />
 
-        {/* 11. ENTIRECAFM DIGITAL PORTAL SHOWCASE */}
+        {/* 11. TAFM CAFM DIGITAL PORTAL SHOWCASE */}
         <TechnologyCafmSection
           eyebrow="DIGITAL COMPLIANCE DOSSIER"
-          title="Instant Fire Logbooks & Audit Records in EntireCAFM"
+          title="Instant Fire Logbooks & Audit Records in TAFM CAFM"
           subtitle="Never search for a misplaced paper logbook. All test results, certificates, and remedial job sheets are accessible 24/7 in your client portal."
         />
 

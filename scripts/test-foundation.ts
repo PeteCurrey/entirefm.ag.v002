@@ -18,16 +18,16 @@ function assert(condition: boolean, message: string) {
 }
 
 console.log('\n========================================');
-console.log('  ENTIREFM PLATFORM FOUNDATION TESTS');
+console.log('  TAFM PLATFORM FOUNDATION TESTS');
 console.log('========================================\n');
 
 const sampleSession: UserSession = {
   personId: '11111111-1111-1111-1111-111111111111',
-  email: 'ceo@entirefm.com',
+  email: 'ceo@tafm.co.uk',
   name: 'Chief Executive',
   role: 'CEO',
   orgId: '22222222-2222-2222-2222-222222222222',
-  orgName: 'EntireFM Headquarters',
+  orgName: 'TAFM Headquarters',
   orgType: 'ENTIREFM',
   permissions: getRolePermissions('CEO'),
   expiresAt: Date.now() + 1000 * 60 * 60,
@@ -38,7 +38,7 @@ const token = createSessionToken(sampleSession);
 assert(typeof token === 'string' && token.includes('.'), 'HMAC token generated');
 
 const decoded = verifySessionToken(token);
-assert(decoded !== null && decoded.email === 'ceo@entirefm.com', 'HMAC token decoded and verified');
+assert(decoded !== null && decoded.email === 'ceo@tafm.co.uk', 'HMAC token decoded and verified');
 assert(decoded?.role === 'CEO' && decoded?.orgType === 'ENTIREFM', 'Session claims preserved');
 
 // 2. Tamper resistance

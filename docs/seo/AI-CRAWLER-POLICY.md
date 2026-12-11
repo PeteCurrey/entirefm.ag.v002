@@ -1,4 +1,4 @@
-# EntireFM AI Crawler Policy & Access Governance
+# TAFM AI Crawler Policy & Access Governance
 
 ## 1. Allowed Crawlers (Public Educational & Search Indexing)
 - `Googlebot`, `Google-Extended`

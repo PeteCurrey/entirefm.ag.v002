@@ -1,5 +1,5 @@
 # GOOGLE SEARCH CONSOLE LAUNCH & SITEMAP SUBMISSION CHECKLIST
-## EntireFM SEO Rebuild — Phase 08
+## TAFM SEO Rebuild — Phase 08
 **Generated:** 2026-08-22  
 **Authority:** Step-by-step procedure for Search Console activation post-cutover. (Do not execute until production deployment is approved).
 
@@ -7,7 +7,7 @@
 
 ## 1. Pre-Submission Verification (Day 0)
 
-1. Verify Domain DNS property ownership in Google Search Console for `entirefm.com` (Domain level: `sc-domain:entirefm.com`).
+1. Verify Domain DNS property ownership in Google Search Console for `tafm.co.uk` (Domain level: `sc-domain:tafm.co.uk`).
 2. Verify URL-prefix property for `https://entirefm.com/`.
 3. Confirm `https://entirefm.com/robots.txt` is live and returns HTTP 200 with `Allow: /` and `Sitemap: https://entirefm.com/sitemap.xml`.
 4. Confirm `https://entirefm.com/sitemap.xml` returns valid XML index pointing to all 11 sub-sitemaps.

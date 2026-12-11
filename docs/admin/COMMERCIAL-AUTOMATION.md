@@ -1,4 +1,4 @@
-# EntireFM Commercial Automation & Guardrails
+# TAFM Commercial Automation & Guardrails
 
 ## 1. Automation Principles
 - **No Uncontrolled Emailing**: The system creates internal follow-up tasks and draft copy. Human approval is strictly required prior to any external communication.

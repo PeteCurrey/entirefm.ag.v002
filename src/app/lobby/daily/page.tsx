@@ -8,7 +8,7 @@ import { Mail, Calendar, ArrowRight, ShieldCheck, Clock } from 'lucide-react';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'The Lobby Daily — UK Facilities Management Executive Briefing | EntireFM',
+  title: { absolute: 'The Lobby Daily — UK Facilities Management Executive Briefing | TAFM' },
   description:
     'The morning briefing for UK facilities management leaders: statutory compliance, M&E engineering diagnostics, procurement contracts, and building safety updates.',
   robots: {

@@ -1,4 +1,4 @@
-# EntireFM Multi-Domain Contract Health Telemetry
+# TAFM Multi-Domain Contract Health Telemetry
 
 ## 1. Multi-Domain Health Breakdown
 Contracts are never reduced to one single opaque percentage. Health is evaluated independently across 10 domains:

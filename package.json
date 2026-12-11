@@ -22,6 +22,7 @@
     "test:academy-phase2-admin": "tsx scripts/test-academy-phase2-admin.ts",
     "test:academy-phase2-antiabuse": "tsx scripts/test-academy-phase2-antiabuse.ts",
     "test:operations": "tsx scripts/test-operations.ts",
+    "test:work-order-enforcement": "tsx scripts/test-work-order-enforcement.ts",
     "test:operations-hardening": "tsx scripts/test-operations-hardening.ts",
     "test:field-contractor": "tsx scripts/test-field-contractor.ts",
     "test:contractor-geo": "tsx scripts/test-contractor-geo-matching.ts",
@@ -98,7 +99,10 @@
     "test:job-lifecycle": "tsx --env-file=.env.local scripts/test-job-lifecycle-orchestration.ts",
     "test:multimodal-log-a-job": "tsx --env-file=.env.local scripts/test-multimodal-log-a-job.ts",
     "test:pulse-suppression": "tsx scripts/test-pulse-suppression.ts",
-    "test:pulse-pipeline": "tsx --env-file=.env.local scripts/test-pulse-pipeline.ts"
+    "test:pulse-pipeline": "tsx --env-file=.env.local scripts/test-pulse-pipeline.ts",
+    "test:api-authorisation": "tsx scripts/test-api-authorisation.ts",
+    "test:tenant-scoping": "tsx scripts/test-tenant-scoping.ts",
+    "test:postgrest-injection": "tsx scripts/test-postgrest-injection.ts"
   },
   "dependencies": {
     "@mkkellogg/gaussian-splats-3d": "^0.4.7",

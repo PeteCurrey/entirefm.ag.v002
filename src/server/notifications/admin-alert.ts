@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ADMIN REGISTRATION ALERT SERVICE
+ * TAFM ADMIN REGISTRATION ALERT SERVICE
  * ==========================================
  * Dispatches immediate email notifications (via Resend) and creates in-app
  * admin notification records whenever a new signup occurs across any of
@@ -29,10 +29,10 @@ export interface SignupNotificationPayload {
 const ADMIN_ALERT_EMAIL =
   process.env.ADMIN_ALERT_EMAIL ||
   process.env.LEAD_DELIVERY_EMAIL ||
-  'enquiries@entirefm.com';
+  'enquiries@tafm.co.uk';
 
 const FROM_EMAIL =
-  process.env.RESEND_FROM_EMAIL || 'EntireFM Alerts <updates@entirefm.com>';
+  process.env.RESEND_FROM_EMAIL || 'TAFM Alerts <updates@tafm.co.uk>';
 
 export function getAdminAlertEmailAddress(): string {
   return ADMIN_ALERT_EMAIL;
@@ -55,32 +55,32 @@ function getSubjectAndHeader(payload: SignupNotificationPayload): { subject: str
         subject: `[CONTRACTOR APPLICATION SUBMITTED] ${payload.company || payload.name} (${payload.name})`,
         title: 'Contractor Application Submitted for Review',
         badge: 'Ready for Review',
-        badgeColor: '#EA580C',
+        badgeColor: '#FF7A00',
       };
     case 'CLIENT_CREATED':
       return {
         subject: `[NEW CLIENT ACCOUNT CREATED] ${payload.company || payload.name} (${payload.referenceId || 'New Client'})`,
         title: 'Client Account Provisioned',
         badge: 'Client Account',
-        badgeColor: '#2563EB',
+        badgeColor: '#FF7A00',
       };
     case 'LOBBY_MEMBER_JOINED':
       return {
         subject: `[NEW LOBBY MEMBER] ${payload.name} — ${payload.company || 'Independent'}`,
         title: 'New Lobby Community Member Joined',
         badge: 'Lobby Member',
-        badgeColor: '#7C3AED',
+        badgeColor: '#FF8F1F',
       };
   }
 }
 
 /**
- * Sends an email notification to EntireFM Admin via Resend.
+ * Sends an email notification to TAFM Admin via Resend.
  */
 export async function sendAdminSignupAlert(payload: SignupNotificationPayload): Promise<{ success: boolean; messageId?: string; error?: string }> {
   const { subject, title, badge, badgeColor } = getSubjectAndHeader(payload);
   const now = new Date().toUTCString();
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://www.entirefm.com';
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://www.tafm.co.uk';
   const fullActionUrl = payload.actionUrl.startsWith('http') ? payload.actionUrl : `${baseUrl}${payload.actionUrl}`;
 
   // 1. Create In-App Notification Record for the Admin Top-Nav / Notification Center
@@ -134,7 +134,7 @@ export async function sendAdminSignupAlert(payload: SignupNotificationPayload): 
   <div class="card">
     <div class="badge">${badge}</div>
     <h1>${title}</h1>
-    <div class="subtitle">A new signup event was recorded on EntireFM at ${now}.</div>
+    <div class="subtitle">A new signup event was recorded on TAFM at ${now}.</div>
 
     <table class="table">
       <tr>
@@ -143,7 +143,7 @@ export async function sendAdminSignupAlert(payload: SignupNotificationPayload): 
       </tr>
       <tr>
         <td class="label">Email</td>
-        <td class="value"><a href="mailto:${payload.email}" style="color: #2563EB;">${payload.email}</a></td>
+        <td class="value"><a href="mailto:${payload.email}" style="color: #FF7A00;">${payload.email}</a></td>
       </tr>
       ${payload.company ? `
       <tr>
@@ -182,7 +182,7 @@ export async function sendAdminSignupAlert(payload: SignupNotificationPayload): 
     </div>
 
     <div class="footer">
-      <p>EntireFM Internal Automated Notification · Destination: ${ADMIN_ALERT_EMAIL}</p>
+      <p>TAFM Internal Automated Notification · Destination: ${ADMIN_ALERT_EMAIL}</p>
     </div>
   </div>
 </body>
@@ -202,7 +202,7 @@ Review in Admin:
 ${fullActionUrl}
 
 --
-EntireFM Internal Automated Notification · Destination: ${ADMIN_ALERT_EMAIL}
+TAFM Internal Automated Notification · Destination: ${ADMIN_ALERT_EMAIL}
   `.trim();
 
   if (!resendApiKey) {
@@ -251,7 +251,7 @@ export interface OperationalAlertPayload {
 }
 
 /**
- * Dispatches an immediate operational escalation alert to EntireFM operators via email and in-app notification.
+ * Dispatches an immediate operational escalation alert to TAFM operators via email and in-app notification.
  */
 export async function sendAdminOperationalAlert(
   payload: OperationalAlertPayload
@@ -280,7 +280,7 @@ export async function sendAdminOperationalAlert(
   // 2. Dispatch Email via Resend
   const resendApiKey = process.env.RESEND_API_KEY;
   const adminEmail = getAdminAlertEmailAddress();
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://www.entirefm.com';
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://www.tafm.co.uk';
   const fullActionUrl = payload.actionUrl.startsWith('http') ? payload.actionUrl : `${baseUrl}${payload.actionUrl}`;
 
   const subject = `[ESCALATION] ${payload.title}`;
@@ -294,7 +294,7 @@ Review in Admin:
 ${fullActionUrl}
 
 --
-EntireFM Operations Autopilot · Destination: ${adminEmail}
+TAFM Operations Autopilot · Destination: ${adminEmail}
   `.trim();
 
   if (!resendApiKey) {

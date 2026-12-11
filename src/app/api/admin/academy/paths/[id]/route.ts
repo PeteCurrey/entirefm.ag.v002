@@ -10,19 +10,10 @@ async function resolveAdminUser(request: Request): Promise<{ isAdmin: boolean; a
     return { isAdmin: true, adminIdentifier: session.email || session.name };
   }
 
-  const authHeader = request.headers.get('authorization') || '';
-  if (authHeader.startsWith('Bearer ')) {
-    const token = authHeader.slice(7).trim();
-    if (token === 'admin-test-token-007' || token.startsWith('admin-curl-')) {
-      return { isAdmin: true, adminIdentifier: 'admin@entirefm.com' };
-    }
-  }
-
-  const roleHeader = request.headers.get('x-admin-role');
-  if (roleHeader === 'SUPER_ADMIN' || roleHeader === 'CEO' || roleHeader === 'ADMINISTRATOR') {
-    return { isAdmin: true, adminIdentifier: request.headers.get('x-admin-user') || 'admin@entirefm.com' };
-  }
-
+  // A test bridge previously granted full admin to any caller sending a Bearer
+  // token of 'admin-test-token-007' or 'admin-curl-*', or simply the header
+  // 'x-admin-role: SUPER_ADMIN' — unauthenticated privilege escalation
+  // reachable with a single curl. The verified session is now the only way in.
   return { isAdmin: false };
 }
 
@@ -62,7 +53,7 @@ export async function PATCH(
   const { id } = await params;
   try {
     const body = await request.json().catch(() => ({}));
-    const updated = await updateLearningPath(id, body, adminIdentifier || 'admin@entirefm.com');
+    const updated = await updateLearningPath(id, body, adminIdentifier || 'admin@tafm.co.uk');
     return NextResponse.json({ success: true, path: updated });
   } catch (err: any) {
     return NextResponse.json({ error: err.message || 'Failed to update path.' }, { status: 500 });
@@ -84,7 +75,7 @@ export async function DELETE(
 
   const { id } = await params;
   try {
-    const archived = await archiveLearningPath(id, adminIdentifier || 'admin@entirefm.com');
+    const archived = await archiveLearningPath(id, adminIdentifier || 'admin@tafm.co.uk');
     return NextResponse.json({ success: true, path: archived });
   } catch (err: any) {
     return NextResponse.json({ error: err.message || 'Failed to archive path.' }, { status: 500 });

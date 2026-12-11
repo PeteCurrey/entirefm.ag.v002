@@ -10,12 +10,12 @@ import { EstateGoogleMap } from './EstateGoogleMap';
 
 // Preset real photographs mapped to sites or fallback to authentic imagery
 const SITE_HERO_IMAGES: Record<string, string> = {
-  default: '/images/EntireFM 01.png',
-  manchester: '/images/EntireFM 02.png',
-  london: '/images/0c21ecde-cc89-4509-951a-5d9d65a7a8be.png',
-  birmingham: '/images/12ecc6b7-2a40-4046-86d8-ca2f3f51dec6.png',
-  leeds: '/images/28ca5f7b-4fa5-40c4-9ff7-6ccb008fdb08.png',
-  sheffield: '/images/b1ed3243-55af-4a22-897d-2f35bdcef069.png',
+  default: '/images/tafm/tafm-atrium-corridor.jpg',
+  manchester: '/images/tafm/tafm-london-commercial-estates.jpg',
+  london: '/images/tafm/tafm-commercial-reception-cleaning.jpg',
+  birmingham: '/images/tafm/tafm-atrium-corridor.jpg',
+  leeds: '/images/tafm/tafm-hero-building.jpg',
+  sheffield: '/images/tafm/tafm-facade-detail.jpg',
 };
 
 export interface SiteWithTelemetry extends Site {
@@ -105,24 +105,24 @@ export function LiveEstateWorkspace({
   // Empty state — when no sites have live open jobs
   if (displaySites.length === 0) {
     return (
-      <div className="rounded-[10px] border border-[#E8E8E5] bg-[#FFFFFF] overflow-hidden">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-[#E8E8E5] bg-[#FAFAF8] px-4 py-3 gap-3">
+      <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] overflow-hidden">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-[#E4E7ED] bg-[#FBFBFA] px-4 py-3 gap-3">
           <div className="flex items-center gap-2.5">
-            <div className="flex h-5 w-5 items-center justify-center rounded-[4px] bg-[#111111] text-white">
+            <div className="flex h-5 w-5 items-center justify-center rounded-[4px] bg-[#0b132b] text-white">
               <Building2 className="h-3 w-3" />
             </div>
             <div>
-              <h2 className="text-[12px] font-normal text-[#111111] uppercase tracking-wide">
+              <h2 className="text-[12px] font-normal text-[#0b132b] uppercase tracking-wide">
                 Live Estate Workspace
               </h2>
-              <p className="text-[11px] text-[#6D6D68]">
+              <p className="text-[11px] text-[#566378]">
                 0 facilities with live open jobs · {totalSitesCount || 230} registered across estate
               </p>
             </div>
           </div>
           <Link
             href="/admin/estate/sites"
-            className="inline-flex items-center gap-1 text-[11.5px] font-normal text-[#EA580C] hover:underline"
+            className="inline-flex items-center gap-1 text-[11.5px] font-normal text-[#FF7A00] hover:underline"
           >
             <span>View All {totalSitesCount || 230} Sites</span>
             <ArrowUpRight className="h-3.5 w-3.5" />
@@ -133,22 +133,22 @@ export function LiveEstateWorkspace({
             <Building2 className="h-5 w-5" />
           </div>
           <div>
-            <p className="font-normal text-[#111111] text-[14px]">All Estate Facilities Operating Nominally</p>
-            <p className="text-[12px] text-[#6D6D68] mt-1 max-w-md">
+            <p className="font-normal text-[#0b132b] text-[14px]">All Estate Facilities Operating Nominally</p>
+            <p className="text-[12px] text-[#566378] mt-1 max-w-md">
               There are currently zero open work orders across the portfolio. All {totalSitesCount || 230} managed properties are nominal.
             </p>
           </div>
           <div className="flex items-center gap-2 mt-2">
             <Link
               href="/admin/estate/sites"
-              className="rounded-[6px] border border-[#E8E8E5] bg-[#FAFAF8] hover:bg-[#F0F0EE] px-3.5 py-1.5 text-[11.5px] font-normal text-[#111111] transition-colors inline-flex items-center gap-1.5"
+              className="rounded-[6px] border border-[#E4E7ED] bg-[#FBFBFA] hover:bg-[#EFF0F3] px-3.5 py-1.5 text-[11.5px] font-normal text-[#0b132b] transition-colors inline-flex items-center gap-1.5"
             >
               <span>Explore All {totalSitesCount || 230} Sites Map</span>
               <ArrowUpRight className="h-3 w-3" />
             </Link>
             <Link
               href="/admin/operations/work-orders?action=new"
-              className="rounded-[6px] bg-[#111111] hover:bg-[#EA580C] px-3.5 py-1.5 text-[11.5px] font-normal text-white transition-colors"
+              className="rounded-[6px] bg-[#0b132b] hover:bg-[#FF7A00] px-3.5 py-1.5 text-[11.5px] font-normal text-white transition-colors"
             >
               + Log Work Order
             </Link>
@@ -163,27 +163,27 @@ export function LiveEstateWorkspace({
       className={
         isFullscreen
           ? 'fixed inset-0 z-50 bg-[#FFFFFF] flex flex-col h-screen w-screen overflow-hidden'
-          : 'rounded-[10px] border border-[#E8E8E5] bg-[#FFFFFF] overflow-hidden'
+          : 'rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] overflow-hidden'
       }
     >
       {/* Workspace Header & Mode Controls */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-[#E8E8E5] bg-[#FAFAF8] px-4 py-3 gap-3 flex-shrink-0">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-[#E4E7ED] bg-[#FBFBFA] px-4 py-3 gap-3 flex-shrink-0">
         <div className="flex items-center gap-2.5">
-          <div className="flex h-5 w-5 items-center justify-center rounded-[4px] bg-[#111111] text-white">
+          <div className="flex h-5 w-5 items-center justify-center rounded-[4px] bg-[#0b132b] text-white">
             <Building2 className="h-3 w-3" />
           </div>
           <div>
             <div className="flex items-center gap-2">
-              <h2 className="text-[12px] font-normal text-[#111111] uppercase tracking-wide">
+              <h2 className="text-[12px] font-normal text-[#0b132b] uppercase tracking-wide">
                 Live Estate Workspace
               </h2>
               {isFullscreen && (
-                <span className="rounded-[3px] bg-[#EA580C] px-1.5 py-0.5 text-[9px] font-medium text-white uppercase tracking-wider">
+                <span className="rounded-[3px] bg-[#FF7A00] px-1.5 py-0.5 text-[9px] font-medium text-white uppercase tracking-wider">
                   Full Screen
                 </span>
               )}
             </div>
-            <p className="text-[11px] text-[#6D6D68]">
+            <p className="text-[11px] text-[#566378]">
               {filtered.length} facilit{filtered.length === 1 ? 'y' : 'ies'} with live jobs
               {totalSitesCount ? ` · ${totalSitesCount} registered across estate` : ''}
             </p>
@@ -193,24 +193,24 @@ export function LiveEstateWorkspace({
         <div className="flex items-center gap-2 flex-wrap">
           {/* Search Filter */}
           <div className="relative flex items-center">
-            <Search className="absolute left-2 h-3 w-3 text-[#9B9B97] pointer-events-none" />
+            <Search className="absolute left-2 h-3 w-3 text-[#8B96A7] pointer-events-none" />
             <input
               type="text"
               value={filterQuery}
               onChange={(e) => setFilterQuery(e.target.value)}
               placeholder="Filter live sites…"
-              className="h-7 pl-6 pr-2.5 rounded-[4px] border border-[#E8E8E5] bg-[#FFFFFF] text-[11px] text-[#111111] placeholder-[#9B9B97] focus:outline-none focus:border-[#EA580C] transition-colors w-36"
+              className="h-7 pl-6 pr-2.5 rounded-[4px] border border-[#E4E7ED] bg-[#FFFFFF] text-[11px] text-[#0b132b] placeholder-[#8B96A7] focus:outline-none focus:border-[#FF7A00] transition-colors w-36"
             />
           </div>
 
           {/* Mode Switcher */}
-          <div className="flex items-center rounded-[4px] border border-[#E8E8E5] bg-[#FFFFFF] p-0.5">
+          <div className="flex items-center rounded-[4px] border border-[#E4E7ED] bg-[#FFFFFF] p-0.5">
             <button
               onClick={() => setViewMode('CANVAS')}
               className={`rounded-[3px] px-2.5 py-1 text-[11px] font-normal transition-all ${
                 viewMode === 'CANVAS'
-                  ? 'bg-[#111111] text-white'
-                  : 'text-[#6D6D68] hover:text-[#111111]'
+                  ? 'bg-[#0b132b] text-white'
+                  : 'text-[#566378] hover:text-[#0b132b]'
               }`}
             >
               Estate Canvas
@@ -219,8 +219,8 @@ export function LiveEstateWorkspace({
               onClick={() => setViewMode('MAP')}
               className={`rounded-[3px] px-2.5 py-1 text-[11px] font-normal transition-all ${
                 viewMode === 'MAP'
-                  ? 'bg-[#111111] text-white'
-                  : 'text-[#6D6D68] hover:text-[#111111]'
+                  ? 'bg-[#0b132b] text-white'
+                  : 'text-[#566378] hover:text-[#0b132b]'
               }`}
             >
               UK Telemetry Map
@@ -230,7 +230,7 @@ export function LiveEstateWorkspace({
           {/* All Sites Link */}
           <Link
             href="/admin/estate/sites"
-            className="inline-flex items-center gap-1 text-[11.5px] font-normal text-[#EA580C] hover:underline ml-1"
+            className="inline-flex items-center gap-1 text-[11.5px] font-normal text-[#FF7A00] hover:underline ml-1"
             title="View all 230 registered sites on full estate directory map"
           >
             <span>All Sites ({totalSitesCount || 230})</span>
@@ -242,8 +242,8 @@ export function LiveEstateWorkspace({
             onClick={() => setIsFullscreen((prev) => !prev)}
             className={`inline-flex items-center gap-1.5 rounded-[4px] border px-2.5 py-1 text-[11px] font-normal transition-all ml-1 ${
               isFullscreen
-                ? 'bg-[#111111] text-white border-[#111111] hover:bg-[#333333]'
-                : 'bg-[#FFFFFF] text-[#6D6D68] border-[#E8E8E5] hover:text-[#111111] hover:border-[#D4D4D0]'
+                ? 'bg-[#0b132b] text-white border-[#0b132b] hover:bg-[#333333]'
+                : 'bg-[#FFFFFF] text-[#566378] border-[#E4E7ED] hover:text-[#0b132b] hover:border-[#CFD5E0]'
             }`}
             title={isFullscreen ? 'Exit full screen (Esc)' : 'Expand workspace to full screen'}
           >
@@ -272,7 +272,7 @@ export function LiveEstateWorkspace({
                 <p className="text-[13px] text-[#686866]">No sites match &ldquo;{filterQuery}&rdquo;</p>
                 <button
                   onClick={() => setFilterQuery('')}
-                  className="mt-1 text-[11.5px] text-[#EA580C] hover:underline"
+                  className="mt-1 text-[11.5px] text-[#FF7A00] hover:underline"
                 >
                   Clear filter
                 </button>
@@ -289,12 +289,12 @@ export function LiveEstateWorkspace({
                     onClick={() => onSelectSite(site)}
                     className={`group relative rounded-[8px] border bg-[#FFFFFF] overflow-hidden transition-all duration-150 cursor-pointer ${
                       isSelected
-                        ? 'border-[#EA580C] ring-1 ring-[#EA580C]'
-                        : 'border-[#E8E8E5] hover:border-[#D4D4D0]'
+                        ? 'border-[#FF7A00] ring-1 ring-[#FF7A00]'
+                        : 'border-[#E4E7ED] hover:border-[#CFD5E0]'
                     }`}
                   >
                     {/* Site Hero Image */}
-                    <div className="relative h-36 w-full bg-[#FAFAF8] overflow-hidden">
+                    <div className="relative h-36 w-full bg-[#FBFBFA] overflow-hidden">
                       <Image
                         src={site.heroImageUrl || SITE_HERO_IMAGES.default}
                         alt={site.name}
@@ -306,7 +306,7 @@ export function LiveEstateWorkspace({
 
                       {/* Top Overlay Badges */}
                       <div className="absolute top-2 left-2 right-2 flex items-center justify-between">
-                        <span className="rounded-[4px] bg-[#111111]/80 backdrop-blur-md px-1.5 py-0.5 text-[9px] uppercase tracking-wider text-white font-normal">
+                        <span className="rounded-[4px] bg-[#0b132b]/80 backdrop-blur-md px-1.5 py-0.5 text-[9px] uppercase tracking-wider text-white font-normal">
                           {site.site_code}
                         </span>
                         {site.healthStatus === 'CRITICAL' ? (
@@ -337,31 +337,31 @@ export function LiveEstateWorkspace({
                     {/* Site Content Body */}
                     <div className="p-3 space-y-2.5">
                       <div>
-                        <h3 className="font-light text-[13px] text-[#111111] line-clamp-1 group-hover:text-[#EA580C] transition-colors">
+                        <h3 className="font-light text-[13px] text-[#0b132b] line-clamp-1 group-hover:text-[#FF7A00] transition-colors">
                           {site.name}
                         </h3>
-                        <div className="text-[10.5px] text-[#6D6D68] uppercase mt-0.5">
+                        <div className="text-[10.5px] text-[#566378] uppercase mt-0.5">
                           {site.site_type.replace(/_/g, ' ')}
                         </div>
                       </div>
 
                       {/* Telemetry Micro-Indicators */}
-                      <div className="grid grid-cols-3 gap-1 pt-1 border-t border-[#E8E8E5] text-[11px]">
-                        <div className="bg-[#FAFAF8] rounded-[4px] p-1 text-center">
-                          <div className="text-[9px] text-[#6D6D68] uppercase font-normal">Open</div>
-                          <div className={`font-light ${(site.openJobsCount || 0) > 0 ? 'text-[#111111]' : 'text-[#9A9A95]'}`}>
+                      <div className="grid grid-cols-3 gap-1 pt-1 border-t border-[#E4E7ED] text-[11px]">
+                        <div className="bg-[#FBFBFA] rounded-[4px] p-1 text-center">
+                          <div className="text-[9px] text-[#566378] uppercase font-normal">Open</div>
+                          <div className={`font-light ${(site.openJobsCount || 0) > 0 ? 'text-[#0b132b]' : 'text-[#9A9A95]'}`}>
                             {site.openJobsCount ?? '–'}
                           </div>
                         </div>
-                        <div className="bg-[#FAFAF8] rounded-[4px] p-1 text-center">
-                          <div className="text-[9px] text-[#6D6D68] uppercase font-normal">SLA</div>
+                        <div className="bg-[#FBFBFA] rounded-[4px] p-1 text-center">
+                          <div className="text-[9px] text-[#566378] uppercase font-normal">SLA</div>
                           <div className="font-light text-[#15803D]">
                             {site.compliancePercent?.toFixed(0) != null ? `${site.compliancePercent!.toFixed(0)}%` : '–'}
                           </div>
                         </div>
-                        <div className="bg-[#FAFAF8] rounded-[4px] p-1 text-center">
-                          <div className="text-[9px] text-[#6D6D68] uppercase font-normal">Techs</div>
-                          <div className="font-light text-[#EA580C]">
+                        <div className="bg-[#FBFBFA] rounded-[4px] p-1 text-center">
+                          <div className="text-[9px] text-[#566378] uppercase font-normal">Techs</div>
+                          <div className="font-light text-[#FF7A00]">
                             {site.engineersPresent ?? '–'}
                           </div>
                         </div>
@@ -369,13 +369,13 @@ export function LiveEstateWorkspace({
 
                       {/* Bottom CTA bar */}
                       <div className="flex items-center justify-between pt-1">
-                        <span className="text-[11px] text-[#6D6D68] font-medium">
+                        <span className="text-[11px] text-[#566378] font-medium">
                           {isSelected ? 'Inspected' : 'Click to inspect'}
                         </span>
                         <Link
                           href={`/admin/estate/sites/${site.id}`}
                           onClick={(e) => e.stopPropagation()}
-                          className="inline-flex items-center gap-1 rounded-[4px] bg-[#FAFAF8] hover:bg-[#EA580C] hover:text-white px-2 py-1 text-[11px] font-normal text-[#111111] transition-colors border border-[#E8E8E5]"
+                          className="inline-flex items-center gap-1 rounded-[4px] bg-[#FBFBFA] hover:bg-[#FF7A00] hover:text-white px-2 py-1 text-[11px] font-normal text-[#0b132b] transition-colors border border-[#E4E7ED]"
                         >
                           <span>Site 360</span>
                           <ArrowUpRight className="h-3 w-3" />
@@ -401,12 +401,12 @@ export function LiveEstateWorkspace({
             />
           ) : (
             /* Graceful fallback if API key unavailable */
-            <div className="relative h-96 w-full bg-[#FAFAF8] flex flex-col items-center justify-center gap-4 p-6">
+            <div className="relative h-96 w-full bg-[#FBFBFA] flex flex-col items-center justify-center gap-4 p-6">
               <MapPin className="h-8 w-8 text-[#D0D0CD]" />
               <div className="text-center">
                 <p className="text-[13px] text-[#686866]">Google Maps API key not configured</p>
-                <p className="text-[11.5px] text-[#9B9B97] mt-1">
-                  Set <code className="bg-[#F0F0EE] px-1 rounded text-[10.5px]">NEXT_PUBLIC_GOOGLE_MAPS_API_KEY</code> in your environment.
+                <p className="text-[11.5px] text-[#8B96A7] mt-1">
+                  Set <code className="bg-[#EFF0F3] px-1 rounded text-[10.5px]">NEXT_PUBLIC_GOOGLE_MAPS_API_KEY</code> in your environment.
                 </p>
               </div>
             </div>

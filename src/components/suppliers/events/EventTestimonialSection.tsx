@@ -44,20 +44,20 @@ export function EventTestimonialSection() {
   }
 
   return (
-    <section className="py-20 lg:py-28 bg-[#FFFFFF] border-b border-[#E8E8E5]">
+    <section className="py-20 lg:py-28 bg-[#FFFFFF] border-b border-[#E4E7ED]">
       <div className="container-custom">
         <div className="max-w-2xl mb-12 space-y-4">
           <div className="inline-flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C]" />
-            <span className="text-[11px] font-bold uppercase tracking-wider text-[#EA580C]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00]" />
+            <span className="text-[11px] font-bold uppercase tracking-wider text-[#FF7A00]">
               MEMBER PERSPECTIVES
             </span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[#111111]">
+          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[#0b132b]">
             Don&apos;t just take our word for it.
           </h2>
-          <p className="text-sm text-[#6D6D68] font-light leading-relaxed">
-            The following testimonials are from verified EntireFM members, reproduced with their written permission.
+          <p className="text-sm text-[#566378] font-light leading-relaxed">
+            The following testimonials are from verified TAFM members, reproduced with their written permission.
           </p>
         </div>
 
@@ -65,15 +65,15 @@ export function EventTestimonialSection() {
           {approvedTestimonials.map((t) => (
             <div
               key={t.id}
-              className="p-6 rounded-[10px] bg-[#FAFAF8] border border-[#E8E8E5] flex flex-col gap-4"
+              className="p-6 rounded-[10px] bg-[#FBFBFA] border border-[#E4E7ED] flex flex-col gap-4"
             >
-              <Quote className="w-6 h-6 text-[#EA580C] flex-shrink-0" />
+              <Quote className="w-6 h-6 text-[#FF7A00] flex-shrink-0" />
               <blockquote className="text-sm text-[#2D2D2D] font-light leading-relaxed flex-1">
                 &ldquo;{t.quote}&rdquo;
               </blockquote>
-              <div className="pt-3 border-t border-[#E8E8E5]">
-                <p className="text-xs font-semibold text-[#111111]">{t.name}</p>
-                <p className="text-[11px] text-[#6D6D68]">{t.role} &middot; {t.company}</p>
+              <div className="pt-3 border-t border-[#E4E7ED]">
+                <p className="text-xs font-semibold text-[#0b132b]">{t.name}</p>
+                <p className="text-[11px] text-[#566378]">{t.role} &middot; {t.company}</p>
                 <p className="text-[11px] text-[#9A9A95]">{t.discipline} &middot; Member since {t.memberSince}</p>
               </div>
             </div>

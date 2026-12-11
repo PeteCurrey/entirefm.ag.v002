@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { dbQuery } from '@/server/db/client';
 import { getEffectivePolicy, resolveRateHierarchy } from '@/server/commercial';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export async function POST(request: NextRequest) {
   const session = await getCurrentSession();
@@ -9,7 +10,10 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
   }
 
-  try {
+  const permissionDenied = denyWithoutPermission(session, 'commercial:write');
+  if (permissionDenied) return permissionDenied;
+
+    try {
     const body = await request.json();
     const { transcript, visitId, workOrderId } = body;
 

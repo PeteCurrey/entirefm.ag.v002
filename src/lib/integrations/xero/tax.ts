@@ -1,5 +1,5 @@
 /**
- * ENTIREFM XERO TAX INTEGRITY & RESOLUTION SERVICE
+ * TAFM XERO TAX INTEGRITY & RESOLUTION SERVICE
  * ==================================================
  * Provides dynamic tax-rate discovery, stable internal CAFM tax treatment mapping,
  * and strict pre-sync validation gates to prevent incorrect sales tax codes on ACCREC invoices.

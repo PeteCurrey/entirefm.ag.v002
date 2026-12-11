@@ -7,13 +7,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/office-cleaning-london",
-  "title": "Commercial Office Cleaning London | Corporate Workspace Care | EntireFM",
+  "title": "Commercial Office Cleaning London | Corporate Workspace Care | TAFM",
   "metaDescription": "High-standard corporate office cleaning across London: scheduled daily contracts, supervisor KPI scoring, eco-friendly COSHH products, and daytime janitorial support.",
   "h1": "Commercial Office Cleaning in London",
   "eyebrow": "Corporate Workspace Care",
-  "heroIntro": "EntireFM delivers reliable, high-standard commercial office cleaning tailored to headquarters, financial institutions, tech workspaces, and multi-tenant business centres throughout London.",
+  "heroIntro": "TAFM delivers reliable, high-standard commercial office cleaning tailored to headquarters, financial institutions, tech workspaces, and multi-tenant business centres throughout London.",
   "heroDescription": "From daily evening cleans and daytime janitorial presence to carpet extraction, machine floor scrubbing, and touchless washroom care, our vetted and supervised cleaning operatives maintain spotless commercial environments.",
-  "heroImage": "/images/editorial/entirefm-reception-2000w.webp",
+  "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
   "historicIntent": "Commercial search intent for office cleaning in London",
   "primaryIntent": "commercial office cleaning london",
   "secondaryIntents": [
@@ -42,7 +42,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Creating Immaculate Working Environments for London Businesses",
-      "body": "First impressions matter. EntireFM provides dependable, high-specification cleaning contracts structured around your working hours, with dedicated area managers and digital KPI scorecards."
+      "body": "First impressions matter. TAFM provides dependable, high-specification cleaning contracts structured around your working hours, with dedicated area managers and digital KPI scorecards."
     },
     {
       "heading": "Sustainable Cleaning & Full COSHH Compliance",
@@ -67,7 +67,7 @@ const record: ContentRecord = {
     },
     {
       "name": "Supervisor Audits & Client Portal",
-      "description": "Weekly quality inspections scored digitally and available in EntireCAFM.",
+      "description": "Weekly quality inspections scored digitally and available in TAFM CAFM.",
       "tag": "Quality Scoring"
     }
   ],

@@ -38,7 +38,7 @@ const batch1Routes: RouteEntry[] = [
     designStatus: 'COMPLETE',
     historicSources: ['new-growth-directive'],
     h1: 'Planned Preventative Maintenance in London',
-    metaTitle: 'Planned Preventative Maintenance London | Commercial PPM & SFG20 | EntireFM',
+    metaTitle: 'Planned Preventative Maintenance London | Commercial PPM & SFG20 | TAFM',
     metaDescription: 'Planned Preventative Maintenance (PPM) contractor in London. SFG20 compliant asset maintenance, HVAC, electrical testing, and statutory building compliance for London commercial property.',
   },
   {
@@ -57,7 +57,7 @@ const batch1Routes: RouteEntry[] = [
     designStatus: 'COMPLETE',
     historicSources: ['new-growth-directive'],
     h1: 'Planned Preventative Maintenance in Manchester',
-    metaTitle: 'Planned Preventative Maintenance Manchester | Commercial PPM & M&E | EntireFM',
+    metaTitle: 'Planned Preventative Maintenance Manchester | Commercial PPM & M&E | TAFM',
     metaDescription: 'Specialist Planned Preventative Maintenance (PPM) contractor in Manchester. SFG20 asset maintenance, commercial HVAC, electrical compliance, and building engineering across Greater Manchester.',
   },
   {
@@ -76,7 +76,7 @@ const batch1Routes: RouteEntry[] = [
     designStatus: 'COMPLETE',
     historicSources: ['new-growth-directive'],
     h1: 'Commercial HVAC & Air Conditioning in London',
-    metaTitle: 'Commercial HVAC & Air Conditioning London | Servicing & Chillers | EntireFM',
+    metaTitle: 'Commercial HVAC & Air Conditioning London | Servicing & Chillers | TAFM',
     metaDescription: 'Commercial HVAC contractor in London. Chiller maintenance, VRF/VRV air conditioning servicing, F-Gas compliance, and 24/7 emergency breakdown cover across Greater London.',
   },
   {
@@ -95,7 +95,7 @@ const batch1Routes: RouteEntry[] = [
     designStatus: 'COMPLETE',
     historicSources: ['new-growth-directive'],
     h1: 'Mechanical & Electrical Maintenance in London',
-    metaTitle: 'Mechanical & Electrical Maintenance London | Commercial M&E | EntireFM',
+    metaTitle: 'Mechanical & Electrical Maintenance London | Commercial M&E | TAFM',
     metaDescription: 'Commercial Mechanical & Electrical (M&E) engineering contractor in London. Hard FM maintenance, commercial electrical testing, plant room servicing, and 24/7 helpdesk.',
   },
   {
@@ -114,7 +114,7 @@ const batch1Routes: RouteEntry[] = [
     designStatus: 'COMPLETE',
     historicSources: ['new-growth-directive'],
     h1: 'Planned Preventative Maintenance in Birmingham',
-    metaTitle: 'Planned Preventative Maintenance Birmingham | Commercial PPM & SFG20 | EntireFM',
+    metaTitle: 'Planned Preventative Maintenance Birmingham | Commercial PPM & SFG20 | TAFM',
     metaDescription: 'Planned Preventative Maintenance (PPM) contractor in Birmingham. SFG20 asset care, HVAC servicing, electrical compliance, and building engineering across the West Midlands.',
   },
   {
@@ -133,7 +133,7 @@ const batch1Routes: RouteEntry[] = [
     designStatus: 'COMPLETE',
     historicSources: ['new-growth-directive'],
     h1: 'Commercial HVAC & Air Conditioning in Manchester',
-    metaTitle: 'Commercial HVAC & Air Conditioning Manchester | Chillers & Servicing | EntireFM',
+    metaTitle: 'Commercial HVAC & Air Conditioning Manchester | Chillers & Servicing | TAFM',
     metaDescription: 'Commercial HVAC contractor in Manchester. VRF/VRV air conditioning servicing, commercial chiller maintenance, F-Gas compliance, and 24/7 emergency response across Greater Manchester.',
   },
   {
@@ -152,7 +152,7 @@ const batch1Routes: RouteEntry[] = [
     designStatus: 'COMPLETE',
     historicSources: ['new-growth-directive'],
     h1: 'Planned Preventative Maintenance in Leeds',
-    metaTitle: 'Planned Preventative Maintenance Leeds | Commercial PPM & SFG20 | EntireFM',
+    metaTitle: 'Planned Preventative Maintenance Leeds | Commercial PPM & SFG20 | TAFM',
     metaDescription: 'Planned Preventative Maintenance (PPM) contractor in Leeds. SFG20 asset care, HVAC servicing, commercial electrical testing, and building maintenance across West Yorkshire.',
   },
   {
@@ -171,7 +171,7 @@ const batch1Routes: RouteEntry[] = [
     designStatus: 'COMPLETE',
     historicSources: ['new-growth-directive'],
     h1: 'Planned Preventative Maintenance in Sheffield',
-    metaTitle: 'Planned Preventative Maintenance Sheffield | Industrial & Commercial PPM | EntireFM',
+    metaTitle: 'Planned Preventative Maintenance Sheffield | Industrial & Commercial PPM | TAFM',
     metaDescription: 'Planned Preventative Maintenance (PPM) contractor in Sheffield. SFG20 asset care, industrial engineering maintenance, commercial HVAC, and electrical compliance in South Yorkshire.',
   },
   {
@@ -190,7 +190,7 @@ const batch1Routes: RouteEntry[] = [
     designStatus: 'COMPLETE',
     historicSources: ['new-growth-directive'],
     h1: 'Commercial Cleaning Services in Liverpool',
-    metaTitle: 'Commercial Cleaning Liverpool | Office & Contract Cleaning | EntireFM',
+    metaTitle: 'Commercial Cleaning Liverpool | Office & Contract Cleaning | TAFM',
     metaDescription: 'Commercial cleaning contractor in Liverpool. Daily contract office cleaning, corporate janitorial, retail hygiene, and specialist floor care across Liverpool and Merseyside.',
   },
   {
@@ -210,7 +210,7 @@ const batch1Routes: RouteEntry[] = [
     historicSources: ['new-growth-directive'],
     h1: 'Commercial Cleaning Services in Derby',
 
-    metaTitle: 'Commercial Cleaning Derby | Office & Contract Cleaning | EntireFM',
+    metaTitle: 'Commercial Cleaning Derby | Office & Contract Cleaning | TAFM',
     metaDescription: 'Commercial cleaning contractor in Derby. Contract office cleaning, corporate janitorial, business park hygiene, and industrial office cleaning across Pride Park and Derbyshire.',
   },
 ];

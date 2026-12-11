@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
-    title: `${event.title} | The Lobby Events — EntireFM`,
+    title: `${event.title} | The Lobby Events — TAFM`,
     description: event.description.slice(0, 160),
   };
 }

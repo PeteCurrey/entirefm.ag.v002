@@ -5,7 +5,7 @@ import { getPathById, getAdminAssessment } from '@/server/academy/academy-store'
 import { AdminAcademyEditorClient } from './AdminAcademyEditorClient';
 
 export const metadata: Metadata = {
-  title: 'Edit Learning Path & Assessment | EntireFM Admin',
+  title: { absolute: 'Edit Learning Path & Assessment | TAFM Admin' },
   robots: { index: false, follow: false },
 };
 

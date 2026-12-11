@@ -119,7 +119,7 @@ export function TemplateLobbyFind({ initialTab = 'ALL' }: TemplateLobbyFindProps
         <section className="relative bg-neutral-950 text-white overflow-hidden">
           <div
             className="absolute inset-0 bg-cover bg-center opacity-20"
-            style={{ backgroundImage: "url('/images/editorial/entirefm-site-arrival-2000w.webp')" }}
+            style={{ backgroundImage: "url('/images/tafm/tafm-fleet-van.jpg')" }}
             aria-hidden="true"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-neutral-950/60 via-neutral-950/80 to-neutral-950" aria-hidden="true" />
@@ -475,7 +475,7 @@ export function TemplateLobbyFind({ initialTab = 'ALL' }: TemplateLobbyFindProps
                 <p className="text-[10px] font-mono uppercase tracking-widest text-brand-electric mb-1">04 · Employment Market</p>
                 <h2 className="text-2xl sm:text-3xl font-extralight tracking-tight">FM Salary & Market Intelligence</h2>
                 <p className="text-sm font-light text-neutral-500 mt-1 max-w-2xl">
-                  Sourced baseline salary guidelines across UK regions. Sourced from published industry benchmarks (IWFM / CIBSE / BESA market indexes). EntireFM does not fabricate proprietary salary claims.
+                  Sourced baseline salary guidelines across UK regions. Sourced from published industry benchmarks (IWFM / CIBSE / BESA market indexes). TAFM does not fabricate proprietary salary claims.
                 </p>
               </div>
 
@@ -587,7 +587,7 @@ export function TemplateLobbyFind({ initialTab = 'ALL' }: TemplateLobbyFindProps
           {/* ── 10. DISCLAIMER / INTEGRITY CALLOUT ─────────────────────── */}
           <section className="text-[11px] font-light text-neutral-400 leading-relaxed border-t border-neutral-200 pt-6">
             <p>
-              FIND is a professional career intelligence resource provided by The Lobby on EntireFM. EntireFM is not a recruitment agency. Vacancy listings are sourced directly from verified employers or authenticated industry feeds. Salary ranges reflect aggregated industry benchmarks (IWFM/CIBSE) and do not represent contractual offers.
+              FIND is a professional career intelligence resource provided by The Lobby on TAFM. TAFM is not a recruitment agency. Vacancy listings are sourced directly from verified employers or authenticated industry feeds. Salary ranges reflect aggregated industry benchmarks (IWFM/CIBSE) and do not represent contractual offers.
             </p>
           </section>
 

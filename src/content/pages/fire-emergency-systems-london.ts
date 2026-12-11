@@ -7,13 +7,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/fire-emergency-systems-london",
-  "title": "Commercial Fire Alarm & Emergency Lighting London | EntireFM",
+  "title": "Commercial Fire Alarm & Emergency Lighting London | TAFM",
   "metaDescription": "Statutory fire alarm maintenance, emergency lighting discharge testing, and life safety systems servicing across London commercial property to BS 5839 and BS 5266.",
   "h1": "Fire & Emergency Systems Maintenance in London",
   "eyebrow": "Life Safety & Statutory Compliance",
-  "heroIntro": "EntireFM delivers certified maintenance for commercial fire alarms, emergency lighting, smoke ventilation, and life safety systems across Greater London.",
+  "heroIntro": "TAFM delivers certified maintenance for commercial fire alarms, emergency lighting, smoke ventilation, and life safety systems across Greater London.",
   "heroDescription": "Ensuring full compliance with BS 5839 and BS 5266, our qualified fire safety technicians perform scheduled testing, detector calibration, battery discharge audits, and 24/7 reactive repairs to safeguard occupants and property.",
-  "heroImage": "/images/editorial/entirefm-switchgear-inspection-2000w.webp",
+  "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
   "historicIntent": "Commercial search intent for fire and emergency systems in London",
   "primaryIntent": "fire emergency systems maintenance london",
   "secondaryIntents": [
@@ -42,7 +42,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Comprehensive Life Safety Compliance & Risk Reduction",
-      "body": "Under the Regulatory Reform (Fire Safety) Order, commercial dutyholders must ensure fire detection and emergency escape systems are routinely tested and maintained. EntireFM manages all scheduled testing and keeps digital logbooks audit-ready."
+      "body": "Under the Regulatory Reform (Fire Safety) Order, commercial dutyholders must ensure fire detection and emergency escape systems are routinely tested and maintained. TAFM manages all scheduled testing and keeps digital logbooks audit-ready."
     },
     {
       "heading": "Multi-Discipline Fire & Life Safety Systems Servicing",
@@ -66,7 +66,7 @@ const record: ContentRecord = {
       "tag": "Ventilation"
     },
     {
-      "name": "Digital Logbook in EntireCAFM",
+      "name": "Digital Logbook in TAFM CAFM",
       "description": "All test dates, detector locations, and defect remedial certificates held in one digital portal.",
       "tag": "Logbooks"
     }

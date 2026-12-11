@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { getSectorPerformance } from '@/server/growth/store';
 import { Layers } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Sector Commercial Performance | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Sector Commercial Performance | TAFM Admin' };
 
 export default async function SectorPerformancePage() {
   const sectors = await getSectorPerformance();
@@ -12,7 +12,7 @@ export default async function SectorPerformancePage() {
     <main className="p-6 max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
             SECTOR-SPECIFIC DEMAND &amp; PATHWAYS
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Sector Commercial Performance</h1>
@@ -45,7 +45,7 @@ export default async function SectorPerformancePage() {
                   <Layers className="h-3.5 w-3.5 text-blue-400" />
                   {sec.label}
                 </td>
-                <td className="py-3.5 px-4 text-pink-400 font-light">{sec.leadsCount}</td>
+                <td className="py-3.5 px-4 text-brand-electric-bright font-light">{sec.leadsCount}</td>
                 <td className="py-3.5 px-4 text-emerald-400 font-light">{sec.qualifiedLeadsCount}</td>
                 <td className="py-3.5 px-4 font-normal text-zinc-400">{sec.conversionRatePct}%</td>
               </tr>

@@ -94,7 +94,7 @@ const MATRIX_DATA: UseCaseCategory[] = [
   {
     id: 'cafm',
     name: 'CAFM Software & Operational Intelligence',
-    shortName: 'EntireCAFM Layer',
+    shortName: 'TAFM CAFM Layer',
     iconName: 'server',
     headline: 'Vector Search, Invoice Reconciliation & Executive KPI Reporting',
     overview: 'Transforming CAFM from a passive static database into an active operational copilot that assists estate directors and mobile technicians in real time.',
@@ -106,8 +106,8 @@ const MATRIX_DATA: UseCaseCategory[] = [
     ],
     operationalImpact: 'Cuts commercial administrative overhead by over 30% and gives property owners instant clarity on asset health and expenditure.',
     relatedGuideUrl: '/resources/ai-in-facilities-management/ai-cafm',
-    relatedGuideTitle: 'Explore EntireCAFM Technology Guide',
-    systemIntegration: 'EntireCAFM Core / Vector Embeddings / PostgreSQL',
+    relatedGuideTitle: 'Explore TAFM CAFM Technology Guide',
+    systemIntegration: 'TAFM CAFM Core / Vector Embeddings / PostgreSQL',
   },
   {
     id: 'governance',

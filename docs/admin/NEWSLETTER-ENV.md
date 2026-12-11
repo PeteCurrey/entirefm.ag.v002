@@ -1,7 +1,7 @@
-# EntireFM Newsletter & Content Distribution Engine Environment Variables
+# TAFM Newsletter & Content Distribution Engine Environment Variables
 
 > [!NOTE]
-> This document lists the environment variable names used by the EntireFM Newsletter & Content Distribution Engine. Never place secret values in repository documentation.
+> This document lists the environment variable names used by the TAFM Newsletter & Content Distribution Engine. Never place secret values in repository documentation.
 
 ---
 
@@ -21,10 +21,10 @@ Set either `RESEND_API_KEY` (preferred) or `POSTMARK_API_KEY` to connect live SM
 
 | Variable Name | Purpose | Default / Fallback |
 |---|---|---|
-| `NEWSLETTER_FROM_NAME` | Default sender display name | `EntireFM Editorial Team` |
-| `NEWSLETTER_FROM_EMAIL` | Sender address for The FM Briefing | `editorial@entirefm.com` |
-| `NEWSLETTER_REPLY_TO` | Reply-to address | `editorial@entirefm.com` |
-| `NEWSLETTER_DOMAIN` | Production verified sending domain | `entirefm.com` |
+| `NEWSLETTER_FROM_NAME` | Default sender display name | `TAFM Editorial Team` |
+| `NEWSLETTER_FROM_EMAIL` | Sender address for The FM Briefing | `editorial@tafm.co.uk` |
+| `NEWSLETTER_REPLY_TO` | Reply-to address | `editorial@tafm.co.uk` |
+| `NEWSLETTER_DOMAIN` | Production verified sending domain | `tafm.co.uk` |
 
 ---
 
@@ -41,4 +41,4 @@ Set either `RESEND_API_KEY` (preferred) or `POSTMARK_API_KEY` to connect live SM
 
 | Variable Name | Purpose | Default |
 |---|---|---|
-| `NEXT_PUBLIC_SITE_URL` | Canonical website domain for UTM link compilation | `https://www.entirefm.com` |
+| `NEXT_PUBLIC_SITE_URL` | Canonical website domain for UTM link compilation | `https://www.tafm.co.uk` |

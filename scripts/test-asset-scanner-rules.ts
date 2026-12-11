@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ASSET SCANNER — FIRESTORE & STORAGE SECURITY RULES SIMULATION TEST SUITE
+ * TAFM ASSET SCANNER — FIRESTORE & STORAGE SECURITY RULES SIMULATION TEST SUITE
  * =================================================================================
  * Validates:
  *   1. Anonymous write succeeding within limits (valid upload doc, null ownerUid, session token)
@@ -210,7 +210,7 @@ function assert(condition: boolean, title: string, detail?: string) {
 
 async function runRulesSimulatorTests() {
   console.log('================================================================');
-  console.log('  ENTIREFM ASSET SCANNER — FIRESTORE & STORAGE RULES SIMULATOR');
+  console.log('  TAFM ASSET SCANNER — FIRESTORE & STORAGE RULES SIMULATOR');
   console.log('  Target Project: entirefm-ai (Preview & Production Environment)');
   console.log('================================================================\n');
 

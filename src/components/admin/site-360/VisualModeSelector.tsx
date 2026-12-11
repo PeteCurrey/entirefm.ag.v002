@@ -19,7 +19,7 @@ export function VisualModeSelector({ mode, onChange }: VisualModeSelectorProps) 
   ];
 
   return (
-    <div className="inline-flex items-center rounded-[8px] border border-[#E4E4E1] bg-[#FFFFFF] p-0.5 shadow-[0_1px_2px_rgba(0,0,0,0.02)]">
+    <div className="inline-flex items-center rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-0.5 shadow-[0_1px_2px_rgba(0,0,0,0.02)]">
       {modes.map((m) => {
         const Icon = m.icon;
         const isActive = mode === m.id;
@@ -31,7 +31,7 @@ export function VisualModeSelector({ mode, onChange }: VisualModeSelectorProps) 
             className={`inline-flex items-center gap-1.5 rounded-[6px] px-3 py-1.5 text-[12px] font-normal transition-all ${
               isActive
                 ? 'bg-[#101010] text-white shadow-sm'
-                : 'text-[#686866] hover:text-[#101010] hover:bg-[#F5F5F3]'
+                : 'text-[#686866] hover:text-[#101010] hover:bg-[#F7F7F6]'
             }`}
           >
             <Icon className="h-3.5 w-3.5" />

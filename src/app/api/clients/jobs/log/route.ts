@@ -1,5 +1,5 @@
 /**
- * ENTIREFM AI LOG A JOB SUBMISSION API (Phase 01 + 0M AI Triage)
+ * TAFM AI LOG A JOB SUBMISSION API (Phase 01 + 0M AI Triage)
  * ===============================================================
  * Creates canonical ServiceRequest & WorkOrder from the AI Log a Job interface,
  * uploads evidence to Supabase Storage, links completion_evidences records,
@@ -123,7 +123,7 @@ export async function POST(req: NextRequest) {
 
       if (!publicEmail) {
         return NextResponse.json(
-          { error: 'Email address is required so EntireFM operations can confirm your job reference.' },
+          { error: 'Email address is required so TAFM operations can confirm your job reference.' },
           { status: 400 }
         );
       }

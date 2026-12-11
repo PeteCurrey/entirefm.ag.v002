@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import { memoryStore } from '@/server/blog/store';
 
-export const metadata: Metadata = { title: 'Categories | Blog | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Categories | Blog | TAFM Admin' };
 
 export default function CategoriesPage() {
   const categories = memoryStore.categories;

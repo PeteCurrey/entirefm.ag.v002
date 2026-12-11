@@ -29,7 +29,7 @@ export function ContractorTemplateViewer({
 
   const generateDefaultText = () => {
     let output = `============================================================\n`;
-    output += `${templateName.toUpperCase()} — ENTIREFM CONTRACTOR STANDARD\n`;
+    output += `${templateName.toUpperCase()} — TAFM CONTRACTOR STANDARD\n`;
     output += `Version: ${version}\n`;
     output += `============================================================\n\n`;
     output += `${description}\n\n`;
@@ -76,8 +76,8 @@ export function ContractorTemplateViewer({
       <div className="bg-slate-900 text-white p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div className="space-y-1">
           <div className="flex items-center gap-2">
-            <FileText className="w-4 h-4 text-[#EA580C]" />
-            <span className="text-[10px] uppercase font-bold tracking-widest text-[#EA580C]">
+            <FileText className="w-4 h-4 text-[#FF7A00]" />
+            <span className="text-[10px] uppercase font-bold tracking-widest text-[#FF7A00]">
               OFFICIAL TEMPLATE STRUCTURE
             </span>
           </div>
@@ -120,7 +120,7 @@ export function ContractorTemplateViewer({
         {sections.map((section) => (
           <div key={section.number} className="p-5 sm:p-6 bg-white space-y-3">
             <div className="flex items-baseline gap-3">
-              <span className="font-mono text-xs font-bold text-[#EA580C]">
+              <span className="font-mono text-xs font-bold text-[#FF7A00]">
                 SECTION {section.number}
               </span>
               <h4 className="text-sm sm:text-base font-semibold text-slate-900">
@@ -137,7 +137,7 @@ export function ContractorTemplateViewer({
               {section.fields.map((field, idx) => (
                 <div
                   key={idx}
-                  className="p-3 rounded-sm bg-[#FAFAF8] border border-slate-200/80 text-xs space-y-1"
+                  className="p-3 rounded-sm bg-[#FBFBFA] border border-slate-200/80 text-xs space-y-1"
                 >
                   <div className="font-medium text-slate-900">{field.label}</div>
                   <div className="text-slate-600 font-light text-[11.5px] leading-relaxed">

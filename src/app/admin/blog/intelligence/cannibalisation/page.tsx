@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { intelligenceStore } from '@/server/blog/intelligence-store';
 
-export const metadata: Metadata = { title: 'Cannibalisation Monitor | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Cannibalisation Monitor | TAFM Admin' };
 
 export default function CannibalisationPage() {
   const reports = intelligenceStore.getCannibalisationReport();

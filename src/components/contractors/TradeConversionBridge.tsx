@@ -8,7 +8,7 @@ export function TradeConversionBridge({ tradeName }: { tradeName: string }) {
       <div className="rounded-sm border border-slate-200 bg-white shadow-card overflow-hidden">
         <div className="bg-slate-900 text-white p-6 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
           <div className="space-y-3 max-w-2xl">
-            <div className="inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-[#EA580C]">
+            <div className="inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-[#FF7A00]">
               <Building2 className="w-3.5 h-3.5" />
               <span>THE WORK BEHIND THE WORK</span>
             </div>
@@ -16,7 +16,7 @@ export function TradeConversionBridge({ tradeName }: { tradeName: string }) {
               Built for the paperwork, compliance and jobs behind {tradeName}.
             </h3>
             <p className="text-xs sm:text-sm text-slate-300 font-light leading-relaxed">
-              Your trade is only one part of running a professional contracting business. EntireFM gives you one connected platform to manage documentation, compliance, and commercial work orders.
+              Your trade is only one part of running a professional contracting business. TAFM gives you one connected platform to manage documentation, compliance, and commercial work orders.
             </p>
           </div>
 
@@ -30,7 +30,7 @@ export function TradeConversionBridge({ tradeName }: { tradeName: string }) {
           </div>
         </div>
 
-        <div className="p-6 sm:p-8 bg-[#FAFAF8] grid grid-cols-1 md:grid-cols-3 gap-6 text-xs font-light text-slate-700 border-t border-slate-200">
+        <div className="p-6 sm:p-8 bg-[#FBFBFA] grid grid-cols-1 md:grid-cols-3 gap-6 text-xs font-light text-slate-700 border-t border-slate-200">
           <div className="space-y-1.5">
             <div className="flex items-center gap-2 font-semibold text-slate-900">
               <CheckCircle2 className="w-4 h-4 text-emerald-600" />
@@ -43,7 +43,7 @@ export function TradeConversionBridge({ tradeName }: { tradeName: string }) {
 
           <div className="space-y-1.5">
             <div className="flex items-center gap-2 font-semibold text-slate-900">
-              <CheckCircle2 className="w-4 h-4 text-[#EA580C]" />
+              <CheckCircle2 className="w-4 h-4 text-[#FF7A00]" />
               <span>Your Jobs &amp; Evidence</span>
             </div>
             <p className="text-slate-600 text-[11.5px] leading-relaxed">

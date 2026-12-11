@@ -28,7 +28,7 @@ export function CinematicControlSection() {
     {
       title: 'Know what is at risk.',
       subtitle: 'Proactive SLA Risk Triage',
-      desc: 'EntireCAFM alerts contract directors before an SLA attendance window or statutory compliance interval is breached, enabling pre-emptive resource re-allocation.',
+      desc: 'TAFM CAFM alerts contract directors before an SLA attendance window or statutory compliance interval is breached, enabling pre-emptive resource re-allocation.',
       image: '/images/client-portal/entirecafm-ppm-autopilot.png',
       caption: 'PPM Control: 98.4% statutory compliance with automated 60/30-day renewal alerts.',
       icon: AlertTriangle,
@@ -84,7 +84,7 @@ export function CinematicControlSection() {
             Control without chasing the answer.
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-300 font-light leading-relaxed">
-            Estate directors and operations managers spend hours every week chasing updates, missing certificates, and disputed invoices. EntireCAFM delivers total certainty across six vital dimensions:
+            Estate directors and operations managers spend hours every week chasing updates, missing certificates, and disputed invoices. TAFM CAFM delivers total certainty across six vital dimensions:
           </p>
         </div>
 
@@ -153,7 +153,7 @@ export function CinematicControlSection() {
               </div>
 
               <div className="hidden sm:block text-right text-xs text-slate-400 font-light">
-                EntireCAFM Live View
+                TAFM CAFM Live View
               </div>
             </div>
 

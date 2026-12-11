@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LOBBY LIVE ROOMS STORE — DATABASE-BACKED
+ * TAFM LOBBY LIVE ROOMS STORE — DATABASE-BACKED
  * ===================================================
  * Rooms and RoomMessages persisted via PostgREST dbQuery.
  * ROOM_LISTENERS (SSE pub/sub) remains in-process only — same pattern as DMs.

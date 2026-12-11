@@ -39,7 +39,7 @@ export function DroneThermalReveal() {
   return (
     <section 
       aria-label="Multi-Spectrum Thermal Inspection"
-      className="py-24 sm:py-32 bg-[#060A14] text-white overflow-hidden border-b border-brand-edge-dark"
+      className="py-24 sm:py-32 bg-[#050A16] text-white overflow-hidden border-b border-brand-edge-dark"
     >
       <div className="container-custom space-y-16">
         
@@ -75,7 +75,7 @@ export function DroneThermalReveal() {
             {/* Background: Visible RGB Spectrum Layer */}
             <div className="absolute inset-0">
               <Image
-                src="/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp"
+                src="/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
                 alt="Visible RGB high-resolution commercial rooftop and HVAC condenser plant deck"
                 fill
                 className="object-cover object-center filter brightness-[0.9] contrast-[1.05]"
@@ -92,7 +92,7 @@ export function DroneThermalReveal() {
               style={{ clipPath: `polygon(0 0, ${sliderPosition}% 0, ${sliderPosition}% 100%, 0 100%)` }}
             >
               <Image
-                src="/images/editorial/entirefm-hvac-thermal-survey-2000w.webp"
+                src="/images/tafm/tafm-plant-engineering.jpg"
                 alt="Radiometric FLIR thermal heatmap of roof and HVAC plant deck"
                 fill
                 className="object-cover object-center filter brightness-[1.0] contrast-[1.15]"

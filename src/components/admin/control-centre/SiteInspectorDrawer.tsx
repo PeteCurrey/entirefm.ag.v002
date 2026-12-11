@@ -49,7 +49,7 @@ export function SiteInspectorDrawer({
           <div className="flex items-center gap-2">
             <Link
               href={`/admin/estate/sites/${site.id}`}
-              className="inline-flex items-center gap-1.5 rounded-[8px] bg-[#FF6B24] hover:bg-[#E9540F] px-3.5 py-1.5 text-[12.5px] font-normal text-white shadow-sm transition-all"
+              className="inline-flex items-center gap-1.5 rounded-[8px] bg-[#FF9440] hover:bg-[#E9540F] px-3.5 py-1.5 text-[12.5px] font-normal text-white shadow-sm transition-all"
             >
               <span>Launch Site 360 Workspace</span>
               <ExternalLink className="h-3.5 w-3.5" />
@@ -60,9 +60,9 @@ export function SiteInspectorDrawer({
     >
       <div className="space-y-6">
         {/* Site Hero Photo */}
-        <div className="relative h-56 w-full rounded-[12px] overflow-hidden border border-[#E4E4E1] bg-[#F0F0EE]">
+        <div className="relative h-56 w-full rounded-[12px] overflow-hidden border border-[#E4E7ED] bg-[#EFF0F3]">
           <Image
-            src={site.heroImageUrl || '/images/EntireFM 01.png'}
+            src={site.heroImageUrl || '/images/tafm/tafm-security-access-control.jpg'}
             alt={site.name}
             fill
             className="object-cover"
@@ -78,7 +78,7 @@ export function SiteInspectorDrawer({
 
         {/* Live Operational Metrics Matrix */}
         <div className="grid grid-cols-3 gap-2.5 font-normal text-[12px]">
-          <div className="rounded-[10px] border border-[#E4E4E1] bg-[#F5F5F3] p-3 text-center">
+          <div className="rounded-[10px] border border-[#E4E7ED] bg-[#F7F7F6] p-3 text-center">
             <div className="text-[10px] text-[#686866] uppercase">Open Jobs</div>
             <div className="text-2xl font-light text-[#101010] mt-1 tabular-nums">
               {site.openJobsCount || 0}
@@ -88,12 +88,12 @@ export function SiteInspectorDrawer({
             </div>
           </div>
 
-          <div className="rounded-[10px] border border-[#E4E4E1] bg-[#F5F5F3] p-3 text-center">
+          <div className="rounded-[10px] border border-[#E4E7ED] bg-[#F7F7F6] p-3 text-center">
             <div className="text-[10px] text-[#686866] uppercase">Compliance</div>
             <div className={`text-2xl font-light mt-1 tabular-nums ${
               site.compliancePercent !== undefined && site.compliancePercent !== null
                 ? site.compliancePercent >= 95 ? 'text-[#15803D]' : 'text-[#D97706]'
-                : 'text-[#9B9B97]'
+                : 'text-[#8B96A7]'
             }`}>
               {site.compliancePercent !== undefined && site.compliancePercent !== null
                 ? `${site.compliancePercent.toFixed(1)}%`
@@ -102,9 +102,9 @@ export function SiteInspectorDrawer({
             <div className="text-[10px] text-[#686866] mt-0.5">Assured</div>
           </div>
 
-          <div className="rounded-[10px] border border-[#E4E4E1] bg-[#F5F5F3] p-3 text-center">
+          <div className="rounded-[10px] border border-[#E4E7ED] bg-[#F7F7F6] p-3 text-center">
             <div className="text-[10px] text-[#686866] uppercase">Engineers on Site</div>
-            <div className="text-2xl font-light text-[#FF6B24] mt-1 tabular-nums">
+            <div className="text-2xl font-light text-[#FF9440] mt-1 tabular-nums">
               {site.engineersPresent ?? '—'}
             </div>
             <div className="text-[10px] text-[#686866] mt-0.5">Active Passes</div>
@@ -112,25 +112,25 @@ export function SiteInspectorDrawer({
         </div>
 
         {/* Site Profile & Access Rules */}
-        <div className="rounded-[12px] border border-[#E4E4E1] bg-[#FFFFFF] p-4 space-y-3">
+        <div className="rounded-[12px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 space-y-3">
           <h3 className="text-[11px] font-normal uppercase tracking-wider text-[#686866]">
             FACILITY PROFILE &amp; ACCESS PROTOCOLS
           </h3>
           <div className="grid grid-cols-2 gap-3 text-[12.5px]">
             <div>
-              <span className="text-[#9B9B97] text-[11px] block">Client Portfolio</span>
+              <span className="text-[#8B96A7] text-[11px] block">Client Portfolio</span>
               <span className="font-medium text-[#101010]">
                 {(site as any).client_account?.name || '—'}
               </span>
             </div>
             <div>
-              <span className="text-[#9B9B97] text-[11px] block">Security Protocol</span>
+              <span className="text-[#8B96A7] text-[11px] block">Security Protocol</span>
               <span className="font-medium text-[#101010]">
                 {site.security_clearance_required ? 'Escorted / Clearance Req' : 'Standard Contractor ID'}
               </span>
             </div>
             <div>
-              <span className="text-[#9B9B97] text-[11px] block">Coordinates</span>
+              <span className="text-[#8B96A7] text-[11px] block">Coordinates</span>
               <span className="font-normal text-[11.5px] text-[#101010]">
                 {(site as any).latitude
                   ? `${Number((site as any).latitude).toFixed(4)}, ${Number((site as any).longitude).toFixed(4)}`
@@ -138,7 +138,7 @@ export function SiteInspectorDrawer({
               </span>
             </div>
             <div>
-              <span className="text-[#9B9B97] text-[11px] block">Status</span>
+              <span className="text-[#8B96A7] text-[11px] block">Status</span>
               <span className="font-medium text-[#101010]">{site.status}</span>
             </div>
           </div>
@@ -150,17 +150,17 @@ export function SiteInspectorDrawer({
             <h3 className="text-[11px] font-normal uppercase tracking-wider text-[#686866]">
               ACTIVE INCIDENTS &amp; WORK ORDERS
             </h3>
-            <span className="font-normal text-[11px] text-[#9B9B97]">
+            <span className="font-normal text-[11px] text-[#8B96A7]">
               {site.openJobsCount ?? 0} active
             </span>
           </div>
 
           {(site.openJobsCount ?? 0) === 0 ? (
-            <div className="rounded-[10px] border border-[#E4E4E1] bg-[#F9F9F8] p-4 text-center">
-              <p className="text-[12.5px] text-[#9B9B97]">No active work orders at this site.</p>
+            <div className="rounded-[10px] border border-[#E4E7ED] bg-[#F9F9F8] p-4 text-center">
+              <p className="text-[12.5px] text-[#8B96A7]">No active work orders at this site.</p>
               <Link
                 href={`/admin/operations/work-orders?siteId=${site.id}`}
-                className="mt-2 inline-flex items-center gap-1 text-[12px] font-normal text-[#FF6B24] hover:underline"
+                className="mt-2 inline-flex items-center gap-1 text-[12px] font-normal text-[#FF9440] hover:underline"
               >
                 <Plus className="h-3.5 w-3.5" /> Create Work Order
               </Link>
@@ -168,15 +168,15 @@ export function SiteInspectorDrawer({
           ) : (
             <Link
               href={`/admin/operations/work-orders?siteId=${site.id}`}
-              className="flex items-center justify-between rounded-[10px] border border-[#E4E4E1] bg-[#F9F9F8] p-3.5 hover:border-[#D0D0CD] transition-colors"
+              className="flex items-center justify-between rounded-[10px] border border-[#E4E7ED] bg-[#F9F9F8] p-3.5 hover:border-[#D0D0CD] transition-colors"
             >
               <div className="flex items-center gap-2.5">
-                <Wrench className="h-4 w-4 text-[#FF6B24]" />
+                <Wrench className="h-4 w-4 text-[#FF9440]" />
                 <span className="text-[13px] font-normal text-[#101010]">
                   {site.openJobsCount} open work order{site.openJobsCount !== 1 ? 's' : ''}
                 </span>
               </div>
-              <span className="text-[12px] font-normal text-[#FF6B24]">View All →</span>
+              <span className="text-[12px] font-normal text-[#FF9440]">View All →</span>
             </Link>
           )}
         </div>

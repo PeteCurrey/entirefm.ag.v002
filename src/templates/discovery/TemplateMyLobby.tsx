@@ -383,7 +383,7 @@ export function TemplateMyLobby() {
                       Direct Messages &amp; Inquiries
                     </h3>
                     <p className="text-xs sm:text-sm font-light text-neutral-600 leading-relaxed">
-                      Confidential 1:1 professional communication channel with verified UK commercial property peers and EntireFM consultants.
+                      Confidential 1:1 professional communication channel with verified UK commercial property peers and TAFM consultants.
                     </p>
                   </div>
                   <div className="pt-3 border-t border-neutral-100 flex items-center justify-between text-xs font-light text-neutral-900 group-hover:text-brand-electric">
@@ -445,7 +445,7 @@ export function TemplateMyLobby() {
                 <div className="inline-flex items-center gap-2">
                   <span className="h-px w-5 bg-brand-electric" />
                   <span className="text-[10px] uppercase tracking-[0.25em] text-brand-electric font-semibold">
-                    EntireFM Advisory &amp; Operations
+                    TAFM Advisory &amp; Operations
                   </span>
                 </div>
 
@@ -454,7 +454,7 @@ export function TemplateMyLobby() {
                 </h2>
 
                 <p className="text-xs sm:text-sm font-light text-neutral-600 leading-relaxed max-w-2xl">
-                  From statutory compliance gap audits and 52-week PPM mobilisation to multi-site total facilities management, EntireFM delivers grounded, accountable engineering operations across commercial portfolios.
+                  From statutory compliance gap audits and 52-week PPM mobilisation to multi-site total facilities management, TAFM delivers grounded, accountable engineering operations across commercial portfolios.
                 </p>
               </div>
 
@@ -582,7 +582,7 @@ export function TemplateMyLobby() {
                 Direct Professional Messages
               </h3>
               <p className="text-xs font-light text-neutral-600 leading-relaxed">
-                Communicate directly with verified FM practitioners, engineers, and EntireFM account advisors in our secure messaging inbox.
+                Communicate directly with verified FM practitioners, engineers, and TAFM account advisors in our secure messaging inbox.
               </p>
             </div>
 

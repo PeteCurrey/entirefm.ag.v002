@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CP-09R — PERSISTENT INTELLIGENCE ENGINE & LIVE INGESTION
+ * TAFM CP-09R — PERSISTENT INTELLIGENCE ENGINE & LIVE INGESTION
  * =================================================================
  * Fully database-backed intelligence engine with Supabase persistence.
  * Zero in-memory stores in production paths.
@@ -100,7 +100,7 @@ export type TenderBidStage =
   | 'LOST'
   | 'EXPIRED';
 
-// EntireFM core service taxonomy for tender matching
+// TAFM core service taxonomy for tender matching
 export const ENTIREFM_CORE_SERVICES: { id: string; label: string; tradeTags: FMTradeCategory[]; cpvPrefixes: string[] }[] = [
   { id: 'electrical-me', label: 'Electrical & M&E', tradeTags: ['electrical', 'mechanical'], cpvPrefixes: ['50710', '50711', '45310', '45315'] },
   { id: 'hvac', label: 'HVAC & Building Services', tradeTags: ['hvac', 'mechanical'], cpvPrefixes: ['50720', '50730', '45331'] },
@@ -342,7 +342,7 @@ export interface AcknowledgementRecord {
 }
 
 // ─────────────────────────────────────────────────────────────
-// ADMIN TENDER RADAR — EntireFM Internal Only
+// ADMIN TENDER RADAR — TAFM Internal Only
 // ─────────────────────────────────────────────────────────────
 
 export interface TenderOpportunity {
@@ -1141,7 +1141,7 @@ function mapDbItemToNormalised(raw: any): NormalisedIntelligenceItem {
 }
 
 // ─────────────────────────────────────────────────────────────
-// ADMIN TENDER RADAR — EntireFM Internal Business Development
+// ADMIN TENDER RADAR — TAFM Internal Business Development
 // Persisted in `public.admin_tender_opportunities`
 // STRICT PRODUCT BOUNDARY: NEVER exposed to contractors
 // ─────────────────────────────────────────────────────────────
@@ -1184,7 +1184,7 @@ function scoreTenderForEntireFM(opportunity: TenderOpportunity): {
   const lowerRegion = (opportunity.buyerRegion || '').toLowerCase();
   if (lowerRegion.includes('england') || lowerRegion.includes('united kingdom') || lowerRegion === '') {
     score += 10;
-    matchReasons.push('Within EntireFM operational coverage area');
+    matchReasons.push('Within TAFM operational coverage area');
   }
 
   if (opportunity.isSmeAppropriate) {
@@ -1222,7 +1222,7 @@ export async function getEntireFMTenderRadar(filters?: {
   let endpoint = `admin_tender_opportunities?order=match_score.desc&limit=100`;
 
   if (filters?.minScore !== undefined) {
-    endpoint += `&match_score=gte.${filters.minScore}`;
+    endpoint += `&match_score=gte.${encodeURIComponent(filters.minScore)}`;
   }
   if (filters?.bidStage) {
     endpoint += `&bid_stage=eq.${encodeURIComponent(filters.bidStage)}`;
@@ -1355,7 +1355,7 @@ export async function updateTenderPipeline(
           id: `note-${Date.now()}`,
           tenderId,
           note: update.note,
-          createdBy: update.addedBy || 'EntireFM Team',
+          createdBy: update.addedBy || 'TAFM Team',
           createdAt: new Date().toISOString(),
         },
       ]
@@ -1866,7 +1866,7 @@ async function logIngestionRun(
 export async function getAdminIntelligenceSummary() {
   const [itemsPendingRes, newEventsRes, tendersRes, sources, latestRunsRes] = await Promise.all([
     dbQuery<any[]>(`intelligence_items?review_status=in.(PENDING_REVIEW,REQUIRES_COMPLIANCE_REVIEW)&select=id`),
-    dbQuery<any[]>(`intelligence_items?published_at=gte.${new Date(Date.now() - 7 * 86400000).toISOString()}&select=id`),
+    dbQuery<any[]>(`intelligence_items?published_at=gte.${encodeURIComponent(new Date(Date.now() - 7 * 86400000).toISOString())}&select=id`),
     dbQuery<any[]>(`admin_tender_opportunities?bid_stage=eq.NEW&select=id,deadline_urgency`),
     sourceRegistry.getAllSources(),
     dbQuery<any[]>(`intelligence_ingestion_runs?order=started_at.desc&limit=10`),

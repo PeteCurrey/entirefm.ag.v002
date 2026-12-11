@@ -1,8 +1,8 @@
-# EntireFM Conversion Intelligence Architecture
+# TAFM Conversion Intelligence Architecture
 
 ## System Architecture
 
-The EntireFM Conversion Intelligence engine links marketing traffic, content consumption, interactive tools, and inbound lead qualification into a closed commercial loop:
+The TAFM Conversion Intelligence engine links marketing traffic, content consumption, interactive tools, and inbound lead qualification into a closed commercial loop:
 
 ```
   Search Console / Organic Search

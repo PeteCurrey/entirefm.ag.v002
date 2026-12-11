@@ -1,5 +1,5 @@
 /**
- * ENTIREFM AUTHENTICATION & ROLE RESOLUTION TEST SUITE
+ * TAFM AUTHENTICATION & ROLE RESOLUTION TEST SUITE
  * ====================================================
  * Validates:
  * 1. Supplier sign-in & session creation (orgType === 'SUPPLIER')
@@ -36,7 +36,7 @@ import {
 
 async function runAuthTests() {
   console.log('══════════════════════════════════════════════════════');
-  console.log('  ENTIREFM AUTHENTICATION & IDENTITY TEST SUITE       ');
+  console.log('  TAFM AUTHENTICATION & IDENTITY TEST SUITE       ');
   console.log('══════════════════════════════════════════════════════\n');
 
   let passed = 0;
@@ -105,11 +105,11 @@ async function runAuthTests() {
 
   const engineerSession = {
     personId: 'eng-1',
-    email: 'eng@entirefm.com',
+    email: 'eng@tafm.co.uk',
     name: 'Field Engineer',
     role: 'ENGINEER' as RoleCode,
     orgId: 'org-ent-1',
-    orgName: 'EntireFM Field Services',
+    orgName: 'TAFM Field Services',
     orgType: 'CONTRACTOR' as OrgType,
     activeApplication: 'ENGINEER' as const,
     permissions: [],
@@ -119,11 +119,11 @@ async function runAuthTests() {
 
   const adminSession = {
     personId: 'admin-1',
-    email: 'admin@entirefm.com',
+    email: 'admin@tafm.co.uk',
     name: 'Super Administrator',
     role: 'SUPER_ADMIN' as RoleCode,
     orgId: '00000000-0000-0000-0000-000000000000',
-    orgName: 'EntireFM Headquarters',
+    orgName: 'TAFM Headquarters',
     orgType: 'ENTIREFM' as OrgType,
     activeApplication: 'ADMIN' as const,
     permissions: [],

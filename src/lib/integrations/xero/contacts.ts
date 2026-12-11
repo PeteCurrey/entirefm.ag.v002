@@ -1,10 +1,10 @@
 /**
- * ENTIREFM XERO CONTACT SYNCHRONISATION SERVICE
+ * TAFM XERO CONTACT SYNCHRONISATION SERVICE
  * ==============================================
- * Bidirectional, deduplicated mapping between EntireCAFM Clients and Xero Contacts.
+ * Bidirectional, deduplicated mapping between TAFM CAFM Clients and Xero Contacts.
  *
  * Mapping Strategy:
- * EntireCAFM Client Account / Organisation -> Xero Contact
+ * TAFM CAFM Client Account / Organisation -> Xero Contact
  *
  * Deduplication Sequence:
  * 1. Check client_accounts.xero_contact_id (explicit foreign reference)
@@ -30,7 +30,7 @@ export interface SyncContactResult {
 }
 
 /**
- * Synchronises an EntireCAFM client account to a verified Xero contact.
+ * Synchronises a TAFM CAFM client account to a verified Xero contact.
  */
 export async function syncClientToXeroContact(params: {
   clientAccountId: string;
@@ -43,7 +43,7 @@ export async function syncClientToXeroContact(params: {
   );
 
   if (clientErr || !clients || clients.length === 0) {
-    throw new XeroApiError(404, `Client account ${params.clientAccountId} not found in EntireCAFM.`);
+    throw new XeroApiError(404, `Client account ${params.clientAccountId} not found in TAFM CAFM.`);
   }
 
   const ca = clients[0];

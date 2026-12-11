@@ -99,7 +99,7 @@ export function AdminComplianceControlClient({
             <div className="flex items-center gap-2">
               <Clock className="w-4 h-4 text-cyan-600" />
               <h3 className="text-sm font-semibold uppercase tracking-wider text-slate-900">
-                Documents Awaiting EntireFM Verification ({pendingDocs.length})
+                Documents Awaiting TAFM Verification ({pendingDocs.length})
               </h3>
             </div>
             <span className="text-xs font-normal text-slate-500">Review &amp; Verify</span>

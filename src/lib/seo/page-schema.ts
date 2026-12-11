@@ -19,7 +19,7 @@ import {
   generateArticleSchema,
 } from './structured-data';
 
-/** Route types that describe a service EntireFM sells. */
+/** Route types that describe a service TAFM sells. */
 const SERVICE_LIKE = new Set([
   'service',
   'location',

@@ -182,7 +182,7 @@ export function TemplateMemberResearchLibrary() {
                         <span
                           className={`px-2.5 py-0.5 rounded-[4px] text-[10px] font-medium uppercase tracking-wider ${
                             item.mode === 'deep_research'
-                              ? 'bg-purple-100 text-purple-900 border border-purple-200'
+                              ? 'bg-brand-tint-100 text-brand-electric-ink border border-brand-tint-200'
                               : 'bg-neutral-100 text-neutral-800 border border-neutral-200'
                           }`}
                         >

@@ -1,7 +1,7 @@
-# EntireFM Content-Led Conversion & CRO Strategy
+# TAFM Content-Led Conversion & CRO Strategy
 
 ## 1. Executive Summary
-The EntireFM conversion model moves prospective commercial clients naturally through a structured buying journey without aggressive popups, synthetic urgency, or interrupting editorial guidance.
+The TAFM conversion model moves prospective commercial clients naturally through a structured buying journey without aggressive popups, synthetic urgency, or interrupting editorial guidance.
 
 ```
   DISCOVERY ──► LEARNING ──► PLANNING ──► COMPARING ──► BUYING

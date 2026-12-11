@@ -9,7 +9,7 @@ import { Building2, ShieldCheck, MapPin, Wrench } from 'lucide-react';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Company Profile & Partner Record | EntireFM Supplier Portal',
+  title: { absolute: 'Company Profile & Partner Record | TAFM Supplier Portal' },
   description: 'View and maintain your commercial Partner Profile, trade capabilities, and declared operating bases.',
 };
 
@@ -36,7 +36,7 @@ export default async function SupplierCompanyProfilePage() {
           Company Profile &amp; Operational Capabilities
         </h1>
         <p className="text-xs text-slate-500 font-light mt-1">
-          This data forms your active EntireFM Partner Profile used for technical matching and operational allocation.
+          This data forms your active TAFM Partner Profile used for technical matching and operational allocation.
         </p>
       </div>
 

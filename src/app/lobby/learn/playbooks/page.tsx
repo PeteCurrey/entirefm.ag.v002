@@ -3,11 +3,11 @@ import { TemplateLobbyLearnPlaybooks } from '@/templates/lobby/TemplateLobbyLear
 import { PRODUCTION_CANONICAL_HOST } from '@/config/site';
 
 export const metadata: Metadata = {
-  title: 'FM Playbooks | LEARN · EntireFM',
+  title: { absolute: 'FM Playbooks | LEARN · TAFM' },
   description: 'Structured, step-by-step guides for important FM workflows — mobilisation, procurement, contractor management, compliance assurance and more.',
   alternates: { canonical: `${PRODUCTION_CANONICAL_HOST}/lobby/learn/playbooks` },
   openGraph: {
-    title: 'FM Playbooks | LEARN · EntireFM',
+    title: 'FM Playbooks | LEARN · TAFM',
     description: 'Structured FM playbooks for mobilisation, procurement, contractor management and compliance.',
     url: `${PRODUCTION_CANONICAL_HOST}/lobby/learn/playbooks`,
     type: 'website',

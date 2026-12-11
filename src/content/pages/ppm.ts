@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/ppm",
-  "title": "Planned Preventative Maintenance (PPM) | Structured Building Care | Entire FM",
+  "title": "Planned Preventative Maintenance (PPM) | Structured Building Care | TAFM",
   "metaDescription": "Strategic Planned Preventative Maintenance (PPM) contracts. Protect building assets, ensure statutory compliance, and eliminate breakdown costs across UK commercial portfolios.",
   "h1": "Planned Preventative Maintenance (PPM) Contracts",
   "eyebrow": "Strategic Asset Management",
   "heroIntro": "Structured Planned Preventative Maintenance (PPM) engineered to preserve building fabric, extend mechanical plant lifespan, and maintain statutory compliance across your commercial estate.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-security-access-control.jpg",
   "historicIntent": "Historic commercial search intent for ppm",
   "primaryIntent": "ppm services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Preventative Maintenance vs Costly Reactive Failure",
-      "body": "Unplanned plant breakdowns disrupt business operations, alienate tenants, and cost significantly more than structured maintenance. EntireFM builds bespoke PPM schedules tailored to your building usage, equipment age, and statutory obligations."
+      "body": "Unplanned plant breakdowns disrupt business operations, alienate tenants, and cost significantly more than structured maintenance. TAFM builds bespoke PPM schedules tailored to your building usage, equipment age, and statutory obligations."
     }
   ],
   "capabilities": [

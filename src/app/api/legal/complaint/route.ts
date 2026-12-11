@@ -97,7 +97,7 @@ export async function POST(req: NextRequest) {
   } catch (err: any) {
     console.error('Error handling data protection complaint:', err);
     return NextResponse.json(
-      { error: 'An unexpected error occurred while logging your complaint. Please contact privacy@entirefm.com directly.' },
+      { error: 'An unexpected error occurred while logging your complaint. Please contact privacy@tafm.co.uk directly.' },
       { status: 500 }
     );
   }

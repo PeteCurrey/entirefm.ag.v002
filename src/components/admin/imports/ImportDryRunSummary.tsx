@@ -18,12 +18,12 @@ export function ImportDryRunSummary({ preview }: ImportDryRunSummaryProps) {
         {[
           { label: 'Total Rows', value: preview.totalRows, color: 'text-[#101010]' },
           { label: 'Valid → Import', value: preview.validRows, color: 'text-[#15803D]' },
-          { label: 'Errors (Blocked)', value: preview.errorRows, color: preview.errorRows > 0 ? 'text-[#DC2626]' : 'text-[#9B9B97]' },
-          { label: 'Duplicates', value: preview.duplicateRows, color: preview.duplicateRows > 0 ? 'text-[#D97706]' : 'text-[#9B9B97]' },
+          { label: 'Errors (Blocked)', value: preview.errorRows, color: preview.errorRows > 0 ? 'text-[#DC2626]' : 'text-[#8B96A7]' },
+          { label: 'Duplicates', value: preview.duplicateRows, color: preview.duplicateRows > 0 ? 'text-[#D97706]' : 'text-[#8B96A7]' },
         ].map(({ label, value, color }) => (
-          <div key={label} className="rounded-[12px] border border-[#E4E4E1] bg-[#FFFFFF] p-3.5 text-center">
+          <div key={label} className="rounded-[12px] border border-[#E4E7ED] bg-[#FFFFFF] p-3.5 text-center">
             <div className={`text-[24px] font-light tabular-nums ${color}`}>{value}</div>
-            <div className="text-[10.5px] uppercase text-[#9B9B97] mt-0.5">{label}</div>
+            <div className="text-[10.5px] uppercase text-[#8B96A7] mt-0.5">{label}</div>
           </div>
         ))}
       </div>
@@ -46,12 +46,12 @@ export function ImportDryRunSummary({ preview }: ImportDryRunSummaryProps) {
               : 'Import blocked — resolve all errors before proceeding'}
           </p>
           {preview.errorRows > 0 && (
-            <p className="text-[12px] text-[#9B9B97] mt-0.5">
+            <p className="text-[12px] text-[#8B96A7] mt-0.5">
               {preview.errorRows} rows contain critical errors and will be skipped.
             </p>
           )}
           {preview.duplicateRows > 0 && (
-            <p className="text-[12px] text-[#9B9B97] mt-0.5">
+            <p className="text-[12px] text-[#8B96A7] mt-0.5">
               {preview.duplicateRows} rows match existing records (will be skipped by default).
             </p>
           )}
@@ -60,20 +60,20 @@ export function ImportDryRunSummary({ preview }: ImportDryRunSummaryProps) {
 
       {/* Sample Preview Table */}
       {preview.sampleMappedRows.length > 0 && (
-        <div className="rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] overflow-hidden shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
-          <div className="border-b border-[#E4E4E1] bg-[#F0F0EE] px-5 py-3">
+        <div className="rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] overflow-hidden shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+          <div className="border-b border-[#E4E7ED] bg-[#EFF0F3] px-5 py-3">
             <h4 className="text-[11px] font-normal uppercase tracking-wider text-[#101010]">
               IMPORT PREVIEW — FIRST {preview.sampleMappedRows.length} ROWS
             </h4>
           </div>
-          <div className="divide-y divide-[#E4E4E1]">
+          <div className="divide-y divide-[#E4E7ED]">
             {preview.sampleMappedRows.map((row) => (
               <div key={row.rowIndex} className="flex items-start gap-3 px-5 py-3.5">
                 <div className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[11px] font-normal ${
                   row.status === 'VALID' ? 'bg-[#F0FDF4] text-[#15803D]' :
                   row.status === 'INVALID' ? 'bg-[#FEF2F2] text-[#DC2626]' :
                   row.status === 'DUPLICATE' ? 'bg-[#FFFBEB] text-[#D97706]' :
-                  'bg-[#F0F0EE] text-[#686866]'
+                  'bg-[#EFF0F3] text-[#686866]'
                 }`}>
                   {row.rowIndex}
                 </div>
@@ -84,7 +84,7 @@ export function ImportDryRunSummary({ preview }: ImportDryRunSummaryProps) {
                       row.status === 'VALID' ? 'bg-[#F0FDF4] text-[#15803D]' :
                       row.status === 'INVALID' ? 'bg-[#FEF2F2] text-[#DC2626]' :
                       row.status === 'DUPLICATE' ? 'bg-[#FFFBEB] text-[#D97706]' :
-                      'bg-[#F0F0EE] text-[#686866]'
+                      'bg-[#EFF0F3] text-[#686866]'
                     }`}>
                       {row.status}
                     </span>

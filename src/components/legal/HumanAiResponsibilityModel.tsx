@@ -6,7 +6,7 @@ export function HumanAiResponsibilityModel() {
     {
       title: 'Contractor & Trade Allocation',
       aiRole: 'AI evaluates qualifications, SSIP accreditation, geographical proximity, and real-time trade availability to suggest optimal engineers.',
-      humanRole: 'Operations Helpdesk manager confirms work order dispatch. AI cannot bind EntireFM or contractor to unverified jobs.',
+      humanRole: 'Operations Helpdesk manager confirms work order dispatch. AI cannot bind TAFM or contractor to unverified jobs.',
       humanIcon: UserCheck,
       badge: 'Assisted Dispatch',
     },
@@ -27,7 +27,7 @@ export function HumanAiResponsibilityModel() {
     {
       title: 'Helpdesk Triage & Routine Prioritisation',
       aiRole: 'AI scans incoming service requests for urgent health, safety, and security keywords to recommend priority tier (P1 to P4).',
-      humanRole: 'Client site managers and EntireFM duty controllers retain absolute authority to manually re-prioritise or escalate at any time.',
+      humanRole: 'Client site managers and TAFM duty controllers retain absolute authority to manually re-prioritise or escalate at any time.',
       humanIcon: CheckCircle2,
       badge: 'Contestable Triage',
     },
@@ -36,7 +36,7 @@ export function HumanAiResponsibilityModel() {
   return (
     <div className="my-8 rounded-2xl border border-slate-200 bg-slate-50/70 p-6 sm:p-8">
       <div className="flex items-center gap-2.5">
-        <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-white">
+        <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-electric text-white">
           <ShieldCheck className="h-4 w-4" />
         </span>
         <div>
@@ -44,7 +44,7 @@ export function HumanAiResponsibilityModel() {
             Human + AI Co-Responsibility Architecture
           </h3>
           <p className="text-xs text-slate-600">
-            EntireFM operating principle: AI provides analytical assistance; accountable human professionals make binding decisions.
+            TAFM operating principle: AI provides analytical assistance; accountable human professionals make binding decisions.
           </p>
         </div>
       </div>
@@ -60,11 +60,11 @@ export function HumanAiResponsibilityModel() {
               {/* AI Column */}
               <div className="space-y-1">
                 <div className="flex items-center gap-2">
-                  <span className="flex h-6 w-6 items-center justify-center rounded bg-indigo-50 text-indigo-700">
+                  <span className="flex h-6 w-6 items-center justify-center rounded bg-brand-tint-50 text-brand-electric-ink">
                     <Cpu className="h-3.5 w-3.5" />
                   </span>
-                  <span className="text-xs font-normal text-indigo-900">AI Role (Analytics & Drafting)</span>
-                  <span className="rounded bg-indigo-100 px-1.5 py-0.2 text-[10px] font-normal text-indigo-800 ml-auto md:hidden">
+                  <span className="text-xs font-normal text-brand-electric-ink">AI Role (Analytics & Drafting)</span>
+                  <span className="rounded bg-brand-tint-100 px-1.5 py-0.2 text-[10px] font-normal text-brand-electric-ink ml-auto md:hidden">
                     {wf.badge}
                   </span>
                 </div>
@@ -75,7 +75,7 @@ export function HumanAiResponsibilityModel() {
 
               {/* Arrow */}
               <div className="hidden items-center justify-center md:flex text-slate-300">
-                <ArrowRight className="h-5 w-5 text-indigo-400" />
+                <ArrowRight className="h-5 w-5 text-brand-electric-bright" />
               </div>
 
               {/* Human Column */}
@@ -85,7 +85,7 @@ export function HumanAiResponsibilityModel() {
                     <HumanIcon className="h-3.5 w-3.5" />
                   </span>
                   <span className="text-xs font-normal text-emerald-900">Human Governance (Binding Decision)</span>
-                  <span className="hidden md:inline-block rounded bg-indigo-100 px-1.5 py-0.5 text-[10px] font-normal text-indigo-800 ml-auto">
+                  <span className="hidden md:inline-block rounded bg-brand-tint-100 px-1.5 py-0.5 text-[10px] font-normal text-brand-electric-ink ml-auto">
                     {wf.badge}
                   </span>
                 </div>
@@ -100,7 +100,7 @@ export function HumanAiResponsibilityModel() {
 
       <div className="mt-5 rounded-xl border border-slate-200 bg-white p-3.5 text-xs text-slate-600">
         <strong className="text-slate-900">Statutory Safeguard (UK GDPR Article 22 & DUA Act 2025): </strong>
-        EntireFM does not conduct sole automated decision-making producing legal or similarly significant effects without accessible, meaningful human review.
+        TAFM does not conduct sole automated decision-making producing legal or similarly significant effects without accessible, meaningful human review.
       </div>
     </div>
   );

@@ -86,7 +86,7 @@ export function ContractorRamsSection() {
 
                     {/* Content */}
                     <div className="pt-1.5 space-y-1">
-                      <p className="text-[10px] font-bold text-[#EA580C] uppercase tracking-widest">
+                      <p className="text-[10px] font-bold text-[#FF7A00] uppercase tracking-widest">
                         {phase.step}
                       </p>
                       <p className="text-[12.5px] text-slate-600 font-light leading-relaxed">
@@ -114,7 +114,7 @@ export function ContractorRamsSection() {
                     className="flex items-start gap-2.5 text-[12px] text-slate-600 font-light"
                   >
                     <span
-                      className="mt-[5px] w-1.5 h-1.5 rounded-full shrink-0 bg-[#EA580C]"
+                      className="mt-[5px] w-1.5 h-1.5 rounded-full shrink-0 bg-[#FF7A00]"
                       aria-hidden="true"
                     />
                     {doc}
@@ -125,7 +125,7 @@ export function ContractorRamsSection() {
 
             {/* Platform CTA card */}
             <div className="rounded-sm border border-slate-200 bg-[#FAF9FB] p-6 sm:p-7 space-y-4">
-              <p className="text-[10px] font-bold text-[#EA580C] uppercase tracking-widest">
+              <p className="text-[10px] font-bold text-[#FF7A00] uppercase tracking-widest">
                 RAMS & Documentation in the Portal
               </p>
               <h3 className="text-base font-light text-slate-900 leading-snug">
@@ -137,7 +137,7 @@ export function ContractorRamsSection() {
               <div className="flex flex-wrap gap-5 pt-1">
                 <Link
                   href="/contractor/rams"
-                  className="inline-flex items-center gap-1.5 text-[12px] font-medium text-[#EA580C] hover:underline underline-offset-2 group"
+                  className="inline-flex items-center gap-1.5 text-[12px] font-medium text-[#FF7A00] hover:underline underline-offset-2 group"
                 >
                   Explore the RAMS Builder
                   <ArrowRight

@@ -5,15 +5,16 @@ import {
   updateTenderPipeline,
   type TenderBidStage,
 } from '@/server/intelligence/intelligence-engine';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
 /**
- * ADMIN-ONLY — EntireFM Tender Radar
+ * ADMIN-ONLY — TAFM Tender Radar
  * ====================================
  * This endpoint MUST return 403 for any non-admin session.
  * Contractor sessions are NEVER permitted to access this endpoint.
- * Tender data is EntireFM internal business development intelligence only.
+ * Tender data is TAFM internal business development intelligence only.
  */
 export async function GET(request: NextRequest) {
   const session = await getCurrentSession();
@@ -21,9 +22,11 @@ export async function GET(request: NextRequest) {
   // Hard admin-only gate — explicit 403 for any contractor, client, or unauthenticated session
   try {
     requireAdminSession(session);
+    const permissionDenied = denyWithoutPermission(session, 'enterprise_intelligence:view');
+    if (permissionDenied) return permissionDenied;
   } catch {
     return NextResponse.json(
-      { error: 'Forbidden — Tender Radar is an EntireFM internal tool only' },
+      { error: 'Forbidden — Tender Radar is a TAFM internal tool only' },
       { status: 403 }
     );
   }
@@ -53,9 +56,11 @@ export async function POST(request: NextRequest) {
 
   try {
     requireAdminSession(session);
+    const permissionDenied = denyWithoutPermission(session, 'enterprise_intelligence:view');
+    if (permissionDenied) return permissionDenied;
   } catch {
     return NextResponse.json(
-      { error: 'Forbidden — Tender management is an EntireFM internal tool only' },
+      { error: 'Forbidden — Tender management is a TAFM internal tool only' },
       { status: 403 }
     );
   }

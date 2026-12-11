@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PHASE 04 — GAP CLOSURE & BEHAVIOURAL ACCEPTANCE SUITE
+ * TAFM PHASE 04 — GAP CLOSURE & BEHAVIOURAL ACCEPTANCE SUITE
  * ==============================================================
  * Comprehensive reality test verifying all 6 closed gaps:
  *   1. AI Asset Register Builder & Ingestion (Parsing, Duplicate Reconciliation, Commit)
@@ -35,7 +35,7 @@ function assert(condition: boolean, msg: string) {
 
 async function runPhase04Verification() {
   console.log('╔════════════════════════════════════════════════════════════════════════════╗');
-  console.log('║   ENTIREFM PHASE 04 — GAP CLOSURE & BEHAVIOURAL VERIFICATION SUITE         ║');
+  console.log('║   TAFM PHASE 04 — GAP CLOSURE & BEHAVIOURAL VERIFICATION SUITE         ║');
   console.log('╚════════════════════════════════════════════════════════════════════════════╝\n');
 
   const clientSession: UserSession = {

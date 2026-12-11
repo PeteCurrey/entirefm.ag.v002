@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/facilities-management-for/hotels-%26-resort-facilities-management",
-  "title": "Hotels & Resort Facilities Management | Luxury Estate FM | Entire FM",
+  "title": "Hotels & Resort Facilities Management | Luxury Estate FM | TAFM",
   "metaDescription": "Discreet facilities management for hotels, resorts, and hospitality venues. 24/7 guest comfort maintenance, kitchen extraction, HVAC, and front-of-house care.",
   "h1": "Resort & Luxury Hotel Facilities Management",
   "eyebrow": "Hospitality Sector Scope",
   "heroIntro": "Discreet, 24/7 facilities management and engineering maintenance for luxury hotels, boutique resorts, and hospitality venues. Protecting guest comfort, ratings, and operational continuity.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-facade-detail.jpg",
   "historicIntent": "Historic commercial search intent for facilities management for/hotels %26 resort facilities management",
   "primaryIntent": "facilities management for/hotels %26 resort facilities management services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Flawless Guest Experiences Powered by Invisible Engineering",
-      "body": "In hospitality, maintenance issues directly affect online reviews and revenue. EntireFM operates around the clock to ensure plant runs quietly, public spaces look immaculate, and guest rooms remain comfortable."
+      "body": "In hospitality, maintenance issues directly affect online reviews and revenue. TAFM operates around the clock to ensure plant runs quietly, public spaces look immaculate, and guest rooms remain comfortable."
     }
   ],
   "capabilities": [

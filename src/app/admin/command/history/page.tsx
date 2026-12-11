@@ -23,7 +23,7 @@ export default async function CeoCommandHistoryPage() {
       <div className="flex items-center justify-center min-h-[60vh]">
         <div className="rounded-lg border border-red-900/40 bg-red-950/20 p-8 max-w-md text-center">
           <div className="text-sm font-normal text-red-400 mb-2">ACCESS DENIED</div>
-          <div className="text-[#111111] font-light">enterprise_intelligence:history_view permission required.</div>
+          <div className="text-[#0b132b] font-light">enterprise_intelligence:history_view permission required.</div>
         </div>
       </div>
     );
@@ -44,13 +44,13 @@ export default async function CeoCommandHistoryPage() {
       {querySessions.length === 0 ? (
         <EmptyState
           title="No query history"
-          description="CEO Command queries will appear here once you start using Ask EntireFM."
+          description="CEO Command queries will appear here once you start using Ask TAFM."
           action={{ label: 'Go to CEO Command', href: '/admin/command' }}
         />
       ) : (
         <div className="space-y-4">
           {querySessions.map((s: any) => (
-            <div key={s.id} className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-4">
+            <div key={s.id} className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-4">
               <div className="flex items-center justify-between mb-3">
                 <div className="text-[11px] font-normal text-[#9A9A95]">
                   {new Date(s.started_at).toLocaleString('en-GB', { timeZone: 'Europe/London' })}
@@ -65,7 +65,7 @@ export default async function CeoCommandHistoryPage() {
                     <span className={`shrink-0 font-normal text-[10px] pt-0.5${m.role === 'USER' ? 'text-brand-orange' : 'text-emerald-400'}`}>
                       {m.role === 'USER' ? 'YOU' : 'EFM'}
                     </span>
-                    <span className="text-[#6D6D68] line-clamp-2">{m.content}</span>
+                    <span className="text-[#566378] line-clamp-2">{m.content}</span>
                     {m.data_status && m.data_status !== 'LIVE' && (
                       <span className="ml-auto shrink-0 text-[9px] font-normal text-[#9A9A95] self-center">
                         {m.data_status}

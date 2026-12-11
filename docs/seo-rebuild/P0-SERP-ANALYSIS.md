@@ -1,5 +1,5 @@
 # P0 SERP ANALYSIS & COMPETITOR CONTENT GAP AUDIT
-## EntireFM SEO Recovery Rebuild — Phase 05
+## TAFM SEO Recovery Rebuild — Phase 05
 **Generated:** 2026-08-22  
 **Status:** Competitive SERP Baseline for P0 Commercial Routes
 
@@ -31,7 +31,7 @@
 2. **Delayed Enquiry Paths:** Most competitors hide conversion forms on a single generic `/contact` page with high friction.
 3. **No Regional Differentiation:** Regional landing pages often use identical copy with only the city name changed, leading to weak ranking performance.
 
-### How EntireFM Wins in Phase 05:
+### How TAFM Wins in Phase 05:
 1. **Exact Asset Transparency:** Explicitly listing LV switchboards, AHUs, chillers, Gas Safe boilers, emergency lighting central batteries, and industrial floor scrubbers.
 2. **Contextual In-Page Conversion:** Every commercial landing page has an embedded RFQ module and verified direct telephone action.
 3. **Deep Regional & District Authenticity:** Authentic commercial districts, logistics corridors (M60, M62, M25, M1), and building types across London and all 22+ regional hubs.

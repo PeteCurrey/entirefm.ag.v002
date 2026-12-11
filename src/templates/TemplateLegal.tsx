@@ -51,10 +51,10 @@ export function TemplateLegal({ route, content }: TemplateProps) {
         <section className="section-padding py-12 bg-white">
           <div className="container-custom max-w-4xl space-y-8">
             {/* New Centre Notification Card */}
-            <div className="rounded-2xl border border-indigo-200 bg-indigo-50/70 p-6 sm:p-8">
+            <div className="rounded-2xl border border-brand-tint-200 bg-brand-tint-50/70 p-6 sm:p-8">
               <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                 <div className="space-y-1">
-                  <span className="inline-flex items-center gap-1.5 text-xs font-normal text-indigo-700 uppercase tracking-wider">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-normal text-brand-electric-ink uppercase tracking-wider">
                     <ShieldCheck className="h-4 w-4" />
                     Updated Legal & Governance Framework
                   </span>
@@ -96,8 +96,8 @@ export function TemplateLegal({ route, content }: TemplateProps) {
               <h2 className="text-xl font-light text-brand-graphite">3. Central Governance Centre</h2>
               <p>
                 Explore our full suite of 24 corporate, privacy, AI transparency, client, and contractor policies in the{' '}
-                <Link href="/legal" className="text-indigo-600 font-light hover:underline">
-                  EntireFM Legal, Data & Governance Centre
+                <Link href="/legal" className="text-brand-electric-ink font-light hover:underline">
+                  TAFM Legal, Data & Governance Centre
                 </Link>.
               </p>
 

@@ -23,19 +23,19 @@ export default async function AIControlPage() {
 
       {/* Autonomy Level Summary */}
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-        <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-4">
           <div className="font-medium text-[10px] uppercase text-[#9A9A95]">Active Agents</div>
-          <div className="mt-1 text-2xl font-light text-[#111111]">{agents.length}</div>
+          <div className="mt-1 text-2xl font-light text-[#0b132b]">{agents.length}</div>
         </div>
-        <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-4">
           <div className="font-medium text-[10px] uppercase text-[#9A9A95]">Policy Mode</div>
-          <div className="mt-1 text-2xl font-light text-purple-300">ASSIST</div>
+          <div className="mt-1 text-2xl font-light text-brand-electric-bright">ASSIST</div>
         </div>
-        <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-4">
           <div className="font-medium text-[10px] uppercase text-[#9A9A95]">Pending Approvals</div>
           <div className="mt-1 text-2xl font-light text-brand-electric-bright">{pendingActions.length}</div>
         </div>
-        <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-4">
           <div className="font-medium text-[10px] uppercase text-[#9A9A95]">Escalations</div>
           <div className="mt-1 text-2xl font-light text-amber-300">{escalations.length}</div>
         </div>
@@ -43,23 +43,23 @@ export default async function AIControlPage() {
 
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
         {/* Active Agents Card */}
-        <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-5">
-          <div className="flex items-center justify-between border-b border-[#E8E8E5] pb-3">
-            <h2 className="text-[12px] font-normal uppercase tracking-wider text-[#111111]">
+        <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-5">
+          <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
+            <h2 className="text-[12px] font-normal uppercase tracking-wider text-[#0b132b]">
               Agent Registry ({agents.length})
             </h2>
           </div>
           <div className="mt-4 space-y-3">
             {agents.length > 0 ? (
               agents.map((ag) => (
-                <div key={ag.id} className="rounded border border-[#E8E8E5] bg-[#FAFAF8] p-3 text-[12.5px]">
+                <div key={ag.id} className="rounded border border-[#E4E7ED] bg-[#FBFBFA] p-3 text-[12.5px]">
                   <div className="flex items-center justify-between">
-                    <span className="font-light text-[#111111]">{ag.name}</span>
-                    <span className="rounded bg-purple-500/20 px-1.5 py-0.2 font-normal text-[9px] text-purple-300">
+                    <span className="font-light text-[#0b132b]">{ag.name}</span>
+                    <span className="rounded bg-brand-electric/20 px-1.5 py-0.2 font-normal text-[9px] text-brand-electric-bright">
                       {ag.autonomy_level}
                     </span>
                   </div>
-                  <div className="mt-1 text-[11.5px] text-[#6D6D68]">{ag.role_description}</div>
+                  <div className="mt-1 text-[11.5px] text-[#566378]">{ag.role_description}</div>
                   <div className="mt-2 font-normal text-[10px] text-[#9A9A95]">
                     Confidence: &ge; {ag.confidence_threshold} · Budget: £{ag.max_daily_budget_gbp}/day
                   </div>
@@ -74,9 +74,9 @@ export default async function AIControlPage() {
         </div>
 
         {/* Pending Human Approvals & Escalations */}
-        <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-5 lg:col-span-2">
-          <div className="flex items-center justify-between border-b border-[#E8E8E5] pb-3">
-            <h2 className="text-[12px] font-normal uppercase tracking-wider text-[#111111]">
+        <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-5 lg:col-span-2">
+          <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
+            <h2 className="text-[12px] font-normal uppercase tracking-wider text-[#0b132b]">
               Human Override & Escalation Queue
             </h2>
           </div>
@@ -84,9 +84,9 @@ export default async function AIControlPage() {
             {pendingActions.length > 0 || escalations.length > 0 ? (
               <div className="space-y-2">
                 {pendingActions.map((action) => (
-                  <div key={action.id} className="flex items-center justify-between rounded border border-[#E8E8E5] bg-[#FAFAF8] p-3 text-[12.5px]">
+                  <div key={action.id} className="flex items-center justify-between rounded border border-[#E4E7ED] bg-[#FBFBFA] p-3 text-[12.5px]">
                     <div>
-                      <div className="font-normal text-[#111111]">{action.action_type}</div>
+                      <div className="font-normal text-[#0b132b]">{action.action_type}</div>
                       <div className="text-[11.5px] text-[#9A9A95]">Agent: {action.agent?.name}</div>
                     </div>
                     <button className="rounded bg-brand-electric px-3 py-1 text-[11px] font-normal text-white hover:bg-brand-indigo">
@@ -97,7 +97,7 @@ export default async function AIControlPage() {
                 {escalations.map((esc) => (
                   <div key={esc.id} className="flex items-center justify-between rounded border border-amber-500/30 bg-amber-500/5 p-3 text-[12.5px]">
                     <div>
-                      <div className="font-normal text-[#111111]">Escalation: {esc.reason}</div>
+                      <div className="font-normal text-[#0b132b]">Escalation: {esc.reason}</div>
                       <div className="text-[11px] text-amber-300/70">Confidence: {esc.confidence_score} · Risk: {esc.risk_level}</div>
                     </div>
                     <button className="rounded border border-amber-500/40 bg-amber-500/20 px-3 py-1 text-[11px] font-normal text-amber-200">
@@ -107,8 +107,8 @@ export default async function AIControlPage() {
                 ))}
               </div>
             ) : (
-              <div className="rounded border border-dashed border-[#E8E8E5] p-6 text-center text-[12.5px] text-[#9A9A95]">
-                <p className="font-normal text-[#6D6D68]">AI Governance Ledger Clear</p>
+              <div className="rounded border border-dashed border-[#E4E7ED] p-6 text-center text-[12.5px] text-[#9A9A95]">
+                <p className="font-normal text-[#566378]">AI Governance Ledger Clear</p>
                 <p className="mt-1 text-[11.5px]">
                   No AI actions are pending human authorization. Uncontrolled external actions are blocked by policy.
                 </p>

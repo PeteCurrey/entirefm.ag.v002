@@ -42,7 +42,7 @@ const HIERARCHY_STEPS = [
     keyPoints: [
       'Single-click facility drawer revealing site-specific risk posture',
       'Live engineer GPS check-in logs and active permit-to-work statuses',
-      'Direct contact with dedicated EntireFM Regional Operations Manager',
+      'Direct contact with dedicated TAFM Regional Operations Manager',
     ],
     icon: MapPin,
   },

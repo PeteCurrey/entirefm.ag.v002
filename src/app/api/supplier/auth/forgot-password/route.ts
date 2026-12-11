@@ -2,7 +2,7 @@
  * POST /api/supplier/auth/forgot-password
  * ========================================
  * Trigger secure password recovery using Supabase Auth (Canonical Authority).
- * EntireFM does NOT generate reset tokens or email passwords.
+ * TAFM does NOT generate reset tokens or email passwords.
  * Supabase handles secure recovery link delivery.
  *
  * REDIRECT URL:
@@ -36,7 +36,7 @@ export async function POST(request: Request) {
     }
 
     // Derive the canonical site origin.
-    // In production this will be https://www.entirefm.com.
+    // In production this will be https://www.tafm.co.uk.
     // In Vercel preview deployments this will be the preview URL.
     // The SITE_URL env var takes priority if set.
     const host = request.headers.get('host') || 'localhost:3000';

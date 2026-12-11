@@ -120,12 +120,12 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
         action={
           <div className="flex items-center gap-2 flex-wrap">
             {/* View Mode Toggle */}
-            <div className="flex items-center rounded-[6px] border border-[#E8E8E5] bg-white p-0.5">
+            <div className="flex items-center rounded-[6px] border border-[#E4E7ED] bg-white p-0.5">
               <button
                 type="button"
                 onClick={() => setViewMode('SPLIT')}
                 className={`rounded-[4px] px-2.5 py-1 text-[11px] font-normal transition-colors ${
-                  viewMode === 'SPLIT' ? 'bg-[#111111] text-white' : 'text-[#6D6D68] hover:text-[#111111]'
+                  viewMode === 'SPLIT' ? 'bg-[#0b132b] text-white' : 'text-[#566378] hover:text-[#0b132b]'
                 }`}
                 title="View Map and Facilities Grid"
               >
@@ -135,7 +135,7 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
                 type="button"
                 onClick={() => setViewMode('MAP')}
                 className={`flex items-center gap-1 rounded-[4px] px-2.5 py-1 text-[11px] font-normal transition-colors ${
-                  viewMode === 'MAP' ? 'bg-[#111111] text-white' : 'text-[#6D6D68] hover:text-[#111111]'
+                  viewMode === 'MAP' ? 'bg-[#0b132b] text-white' : 'text-[#566378] hover:text-[#0b132b]'
                 }`}
                 title="View Map Only"
               >
@@ -146,7 +146,7 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
                 type="button"
                 onClick={() => setViewMode('GRID')}
                 className={`flex items-center gap-1 rounded-[4px] px-2.5 py-1 text-[11px] font-normal transition-colors ${
-                  viewMode === 'GRID' ? 'bg-[#111111] text-white' : 'text-[#6D6D68] hover:text-[#111111]'
+                  viewMode === 'GRID' ? 'bg-[#0b132b] text-white' : 'text-[#566378] hover:text-[#0b132b]'
                 }`}
                 title="View Grid Only"
               >
@@ -191,7 +191,7 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
       {(viewMode === 'SPLIT' || viewMode === 'GRID') && (
         sites.length === 0 ? (
           <EmptyState
-            icon={<Building2 className="h-10 w-10 text-[#9B9B97]" />}
+            icon={<Building2 className="h-10 w-10 text-[#8B96A7]" />}
             title="No sites registered"
             description="Your estate hierarchy has no registered physical sites or facilities yet. Import your estate via Migration Tools or add your first property."
             actionText="Add Facility"
@@ -203,11 +203,11 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
             <Link
               key={s.id}
               href={`/admin/estate/sites/${s.id}`}
-              className="group rounded-[14px] border border-[#E4E4E1] bg-[#FFFFFF] overflow-hidden shadow-[0_1px_3px_rgba(0,0,0,0.02)] hover:border-[#FF6B24] hover:shadow-[0_8px_20px_rgba(255,107,36,0.08)] transition-all duration-200"
+              className="group rounded-[14px] border border-[#E4E7ED] bg-[#FFFFFF] overflow-hidden shadow-[0_1px_3px_rgba(0,0,0,0.02)] hover:border-[#FF9440] hover:shadow-[0_8px_20px_rgba(255,107,36,0.08)] transition-all duration-200"
             >
-              <div className="relative h-44 w-full bg-[#F0F0EE] overflow-hidden">
+              <div className="relative h-44 w-full bg-[#EFF0F3] overflow-hidden">
                 <Image
-                  src={idx % 2 === 0 ? '/images/EntireFM 01.png' : '/images/EntireFM 02.png'}
+                  src={idx % 2 === 0 ? '/images/tafm/tafm-building-safety-facade.jpg' : '/images/tafm/tafm-three-phase-eicr-testing.jpg'}
                   alt={s.name}
                   fill
                   className="object-cover transition-transform duration-300 group-hover:scale-105"
@@ -229,7 +229,7 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
 
               <div className="p-4 space-y-3">
                 <div>
-                  <h3 className="font-light text-[14px] text-[#101010] line-clamp-1 group-hover:text-[#FF6B24] transition-colors">
+                  <h3 className="font-light text-[14px] text-[#101010] line-clamp-1 group-hover:text-[#FF9440] transition-colors">
                     {s.name}
                   </h3>
                   <div className="font-normal text-[10.5px] text-[#686866] uppercase mt-0.5">
@@ -237,11 +237,11 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between pt-2 border-t border-[#E4E4E1] font-normal text-[11px]">
+                <div className="flex items-center justify-between pt-2 border-t border-[#E4E7ED] font-normal text-[11px]">
                   <Badge variant={s.status === 'ACTIVE' ? 'green' : 'neutral'} size="xs">
                     {s.status}
                   </Badge>
-                  <span className="inline-flex items-center gap-1 text-[#FF6B24] font-light text-[11px] group-hover:underline">
+                  <span className="inline-flex items-center gap-1 text-[#FF9440] font-light text-[11px] group-hover:underline">
                     Launch Site 360
                     <ArrowUpRight className="h-3 w-3" />
                   </span>
@@ -255,15 +255,15 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
       {/* Create Site Modal */}
       {isModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/40 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-[#FFFFFF] rounded-[12px] border border-[#E4E4E1] max-w-lg w-full p-6 space-y-4 shadow-2xl animate-in zoom-in-95 duration-150">
-            <div className="flex items-center justify-between pb-3 border-b border-[#E4E4E1]">
+          <div className="bg-[#FFFFFF] rounded-[12px] border border-[#E4E7ED] max-w-lg w-full p-6 space-y-4 shadow-2xl animate-in zoom-in-95 duration-150">
+            <div className="flex items-center justify-between pb-3 border-b border-[#E4E7ED]">
               <div>
                 <h3 className="text-base font-light text-[#101010]">Register New Facility</h3>
                 <p className="text-xs text-[#686866]">Add a physical site or property to the estate hierarchy.</p>
               </div>
               <button
                 onClick={() => setIsModalOpen(false)}
-                className="text-[#9B9B97] hover:text-[#101010]"
+                className="text-[#8B96A7] hover:text-[#101010]"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -284,7 +284,7 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
                   value={form.name}
                   onChange={(e) => set('name', e.target.value)}
                   placeholder="e.g. Cannon Street Trading Estate"
-                  className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                 />
               </div>
 
@@ -296,7 +296,7 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
                     value={form.site_code}
                     onChange={(e) => set('site_code', e.target.value.toUpperCase())}
                     placeholder="e.g. CAN-01"
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] font-normal focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] font-normal focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
                 <div>
@@ -304,7 +304,7 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
                   <select
                     value={form.site_type}
                     onChange={(e) => set('site_type', e.target.value)}
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   >
                     <option value="COMMERCIAL_OFFICE">Commercial Office</option>
                     <option value="RETAIL_UNIT">Retail Unit</option>
@@ -325,7 +325,7 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
                 <select
                   value={form.client_account_id}
                   onChange={(e) => set('client_account_id', e.target.value)}
-                  className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                 >
                   <option value="">-- No Client Account (Internal / Unassigned) --</option>
                   {clientAccounts.map((ca) => (
@@ -344,7 +344,7 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
                   value={form.address_line1}
                   onChange={(e) => set('address_line1', e.target.value)}
                   placeholder="e.g. 12 Cannon Street"
-                  className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                 />
               </div>
 
@@ -355,7 +355,7 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
                   value={form.address_line2}
                   onChange={(e) => set('address_line2', e.target.value)}
                   placeholder="Building, floor, unit (optional)"
-                  className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                 />
               </div>
 
@@ -368,7 +368,7 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
                     value={form.city}
                     onChange={(e) => set('city', e.target.value)}
                     placeholder="e.g. London"
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
                 <div>
@@ -379,12 +379,12 @@ export function SitesPageClient({ initialSites, clientAccounts = [], googleMapsA
                     value={form.postcode}
                     onChange={(e) => set('postcode', e.target.value.toUpperCase())}
                     placeholder="e.g. EC4N 6AP"
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] font-normal focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] font-normal focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
               </div>
 
-              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4E4E1]">
+              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4E7ED]">
                 <Button variant="secondary" size="sm" onClick={() => setIsModalOpen(false)}>
                   Cancel
                 </Button>

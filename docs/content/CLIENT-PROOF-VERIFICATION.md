@@ -1,5 +1,5 @@
 # CLIENT PROOF & COMMERCIAL LOGO VERIFICATION REGISTER
-## EntireFM SEO Rebuild — Phase 07
+## TAFM SEO Rebuild — Phase 07
 **Generated:** 2026-08-22  
 **Authority:** Legal and contractual verification register for displaying brand names, logos, and case studies.  
 **Rule:** Only production-approved client relationships may appear on live landing pages.

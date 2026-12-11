@@ -6,7 +6,7 @@
  * GET   — Retrieve single client account with joined organisation and account manager
  * PATCH — Update client account fields (name, account_tier, account_status, account_manager_id)
  *
- * Auth: ENTIREFM internal users only.
+ * Auth: TAFM internal users only.
  */
 
 import { NextRequest, NextResponse } from 'next/server';
@@ -14,7 +14,7 @@ import { getCurrentSession } from '@/server/identity';
 import { dbQuery } from '@/server/db/client';
 import { getClientAccount, updateClientAccount } from '@/server/estate';
 import { validateAccountManager } from '@/server/estate/account-managers';
-
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -28,6 +28,9 @@ export async function GET(request: NextRequest, { params }: RouteParams) {
     if (!session || session.orgType !== 'ENTIREFM') {
       return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'estate:read');
+    if (permissionDenied) return permissionDenied;
 
     const { id } = await params;
     const client = await getClientAccount(id);
@@ -48,6 +51,9 @@ export async function PATCH(request: NextRequest, { params }: RouteParams) {
     if (!session || session.orgType !== 'ENTIREFM') {
       return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'estate:write');
+    if (permissionDenied) return permissionDenied;
 
     const { id } = await params;
     const existing = await getClientAccount(id);

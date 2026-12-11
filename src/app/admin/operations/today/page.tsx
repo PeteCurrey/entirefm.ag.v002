@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { listOperationalExceptions, listClientActions } from '@/server/work/live-control';
 import { Clock, AlertTriangle, ShieldAlert, CheckCircle2, ArrowRight } from 'lucide-react';
 
-export const metadata: Metadata = { title: "Today's Operational Exceptions | EntireFM Admin" };
+export const metadata: Metadata = { title: "Today's Operational Exceptions | TAFM Admin" };
 
 export default async function OperationsTodayPage() {
   const exceptions = await listOperationalExceptions({ status: 'ACTIVE' });
@@ -13,7 +13,7 @@ export default async function OperationsTodayPage() {
     <main className="p-6 max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
             DUTY MANAGER DAILY OPERATING SCREEN
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Today&rsquo;s Exceptions &amp; Actions</h1>
@@ -73,7 +73,7 @@ export default async function OperationsTodayPage() {
                   <div className="flex items-center justify-between">
                     <span className="font-light text-white">{act.title}</span>
                     {act.amount_gbp && (
-                      <span className="text-[11px] text-pink-400 font-light">
+                      <span className="text-[11px] text-brand-electric-bright font-light">
                         £{act.amount_gbp.toLocaleString()}
                       </span>
                     )}

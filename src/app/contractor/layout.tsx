@@ -15,7 +15,7 @@ import { ContractorHeader } from '@/components/contractor/ContractorHeader';
 import '../admin/cafm.css';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Contractor Portal — EntireFM' },
+  title: { absolute: 'Contractor Portal — TAFM' },
   robots: { index: false, follow: false, nocache: true },
 };
 
@@ -118,7 +118,7 @@ export default async function ContractorLayout({ children }: { children: React.R
   };
 
   return (
-    <div className="min-h-screen bg-[#FAFAF8] text-[#111111] font-sans selection:bg-[#EA580C] selection:text-white flex flex-col cafm-app">
+    <div className="min-h-screen bg-[#FBFBFA] text-[#0b132b] font-sans selection:bg-[#FF7A00] selection:text-white flex flex-col cafm-app">
       <ContractorHeader
         user={user}
         contractorOrg={contractorOrg}

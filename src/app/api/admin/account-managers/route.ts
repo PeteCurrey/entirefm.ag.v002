@@ -1,15 +1,16 @@
 /**
  * GET /api/admin/account-managers
  * ================================
- * Returns active EntireFM internal team members who are eligible to be
+ * Returns active TAFM internal team members who are eligible to be
  * assigned as Account Managers on Client Accounts.
  *
  * Used by the New Client Account modal dropdown.
- * Auth-gated to ENTIREFM internal staff only.
+ * Auth-gated to TAFM internal staff only.
  */
 import { NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { listEligibleAccountManagers } from '@/server/estate/account-managers';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -19,6 +20,9 @@ export async function GET() {
     if (!session || session.orgType !== 'ENTIREFM') {
       return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'operations:read');
+    if (permissionDenied) return permissionDenied;
 
     const managers = await listEligibleAccountManagers();
     return NextResponse.json({ success: true, managers });

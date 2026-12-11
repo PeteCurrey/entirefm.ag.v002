@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { memoryStore } from '@/server/blog/store';
 import Link from 'next/link';
 
-export const metadata: Metadata = { title: 'Automation Jobs | Blog | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Automation Jobs | Blog | TAFM Admin' };
 
 export default function AutomationJobsPage() {
   const jobs = memoryStore.jobs;

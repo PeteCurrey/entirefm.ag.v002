@@ -17,7 +17,7 @@ import {
 } from 'lucide-react';
 import { listPublishedCaseStudies } from '@/server/trust/case-studies';
 
-export const metadata: Metadata = { title: 'Sector Authority & Content Governance | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Sector Authority & Content Governance | TAFM Admin' };
 
 interface SectorStatus {
   id: string;
@@ -112,7 +112,7 @@ export default function SectorAdminDashboard() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <span className="text-[11px] uppercase tracking-widest text-emerald-400 font-light">
-            ENTIREFM SECTOR AUTHORITY &amp; CONTENT GOVERNANCE
+            TAFM SECTOR AUTHORITY &amp; CONTENT GOVERNANCE
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Sector Content &amp; Buyer Journeys</h1>
           <p className="text-sm text-zinc-400">

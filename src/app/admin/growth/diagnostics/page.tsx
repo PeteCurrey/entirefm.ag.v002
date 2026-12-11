@@ -4,7 +4,7 @@ import { getGrowthOverview } from '@/server/growth/store';
 import { getGscStatus, getGa4Status } from '@/server/blog/intelligence-store';
 import { ShieldCheck, CheckCircle2, AlertTriangle, RefreshCw } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Tracking Diagnostics & Quality Assurance | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Tracking Diagnostics & Quality Assurance | TAFM Admin' };
 
 export default async function DiagnosticsPage() {
   const gsc = getGscStatus();
@@ -48,7 +48,7 @@ export default async function DiagnosticsPage() {
     <main className="p-6 max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
             TRACKING QA · ERROR MONITORING · FRESHNESS
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Tracking Diagnostics &amp; Health</h1>

@@ -51,9 +51,9 @@ export default async function TelemetryPage() {
         <div className="space-y-6">
           {/* Coverage Summary */}
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
-            <div className="rounded-lg border border-[#E8E8E5] bg-brand-surface p-4">
+            <div className="rounded-lg border border-[#E4E7ED] bg-brand-surface p-4">
               <p className="text-[11px] uppercase tracking-wider text-[#9A9A95]">Total Sources</p>
-              <p className="mt-1 text-2xl font-semibold text-[#111111]">{coverage.total_sources}</p>
+              <p className="mt-1 text-2xl font-semibold text-[#0b132b]">{coverage.total_sources}</p>
             </div>
             <div className="rounded-lg border border-green-500/20 bg-green-500/5 p-4">
               <p className="text-[11px] uppercase tracking-wider text-[#9A9A95]">Live</p>
@@ -67,19 +67,19 @@ export default async function TelemetryPage() {
               <p className="text-[11px] uppercase tracking-wider text-[#9A9A95]">Degraded / Failed</p>
               <p className="mt-1 text-2xl font-semibold text-red-400">{coverage.degraded_or_failed_sources}</p>
             </div>
-            <div className="rounded-lg border border-[#E8E8E5] bg-brand-surface p-4">
+            <div className="rounded-lg border border-[#E4E7ED] bg-brand-surface p-4">
               <p className="text-[11px] uppercase tracking-wider text-[#9A9A95]">Assets with Telemetry</p>
-              <p className="mt-1 text-2xl font-semibold text-[#111111]">{coverage.assets_with_any_telemetry}</p>
+              <p className="mt-1 text-2xl font-semibold text-[#0b132b]">{coverage.assets_with_any_telemetry}</p>
             </div>
-            <div className="rounded-lg border border-[#E8E8E5] bg-brand-surface p-4">
+            <div className="rounded-lg border border-[#E4E7ED] bg-brand-surface p-4">
               <p className="text-[11px] uppercase tracking-wider text-[#9A9A95]">Observations (24h)</p>
-              <p className="mt-1 text-2xl font-semibold text-[#111111]">{coverage.total_observations_24h.toLocaleString()}</p>
+              <p className="mt-1 text-2xl font-semibold text-[#0b132b]">{coverage.total_observations_24h.toLocaleString()}</p>
             </div>
-            <div className="rounded-lg border border-[#E8E8E5] bg-brand-surface p-4">
+            <div className="rounded-lg border border-[#E4E7ED] bg-brand-surface p-4">
               <p className="text-[11px] uppercase tracking-wider text-[#9A9A95]">Not Configured</p>
-              <p className="mt-1 text-2xl font-semibold text-[#6D6D68]">{coverage.not_configured_sources}</p>
+              <p className="mt-1 text-2xl font-semibold text-[#566378]">{coverage.not_configured_sources}</p>
             </div>
-            <div className="rounded-lg border border-[#E8E8E5] bg-brand-surface p-4">
+            <div className="rounded-lg border border-[#E4E7ED] bg-brand-surface p-4">
               <p className="text-[11px] uppercase tracking-wider text-[#9A9A95]">Data Status</p>
               <p className={`mt-1 text-sm font-semibold uppercase tracking-wider ${
                 coverage.data_status === 'ACTIVE' ? 'text-green-400' :
@@ -94,9 +94,9 @@ export default async function TelemetryPage() {
             </div>
           )}
 
-          <div className="rounded-lg border border-[#E8E8E5] bg-brand-surface px-4 py-4">
-            <h3 className="text-sm font-medium text-[#111111] mb-2">Governance Note</h3>
-            <p className="text-xs text-[#6D6D68] leading-relaxed">
+          <div className="rounded-lg border border-[#E4E7ED] bg-brand-surface px-4 py-4">
+            <h3 className="text-sm font-medium text-[#0b132b] mb-2">Governance Note</h3>
+            <p className="text-xs text-[#566378] leading-relaxed">
               Telemetry data is used exclusively for deterministic anomaly detection and reliability signal generation.
               No synthetic or fake observations are ever injected at runtime.
               All anomalies include structured evidence — no mystery scores.

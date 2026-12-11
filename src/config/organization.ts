@@ -13,15 +13,15 @@
 
 export const ORGANIZATION_CONFIG = {
   legalName: 'Alkota Group Limited',
-  brandName: 'EntireFM',
-  tradingName: 'EntireFM (trading name of Alkota Group Limited)',
+  brandName: 'TAFM',
+  tradingName: 'TAFM (trading name of Alkota Group Limited)',
   companyNumber: '13535215',
   tagline: 'Total Facilities Management & Specialist Engineering',
   foundingYear: 2009,
-  canonicalDomain: 'https://www.entirefm.com',
-  productionHost: 'www.entirefm.com',
+  canonicalDomain: 'https://www.tafm.co.uk',
+  productionHost: 'www.tafm.co.uk',
   sameAs: [
-    'https://www.linkedin.com/company/entirefm',
+    'https://www.linkedin.com/company/tafm',
     'https://find-and-update.company-information.service.gov.uk/company/13535215',
   ],
 
@@ -34,10 +34,10 @@ export const ORGANIZATION_CONFIG = {
   },
 
   contact: {
-    enquiryEmail: 'enquiries@entirefm.com',
-    helpdeskEmail: 'helpdesk@entirefm.com',
-    portalEmail: 'portal@entirefm.com',
-    // Phone number confirmed in use for EntireFM.
+    enquiryEmail: 'enquiries@tafm.co.uk',
+    helpdeskEmail: 'helpdesk@tafm.co.uk',
+    portalEmail: 'portal@tafm.co.uk',
+    // Phone number confirmed in use for TAFM.
     // See /config/verified-contact.json for verification record.
     mainPhoneDisplay: '020 4617 0228',
     mainPhoneTel: 'tel:02046170228',

@@ -12,15 +12,15 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** Hard Services in FM | EntireFM
-* **Historic Meta Description:** EntireFM provides hard services. Offering hard fm services, mechanical & electrical and technical services to clients throughout. Entire Facilities Management Hard Services.
+* **Historic Title:** Hard Services in FM | TAFM
+* **Historic Meta Description:** TAFM provides hard services. Offering hard fm services, mechanical & electrical and technical services to clients throughout. Total Assured Facilities Management Hard Services.
 * **Historic H1:** FM Hard Services Integrated hard services facilities management Mechanical & Electrical HVAC Building Fabric ​ What are Hard Services in facilities management? ​
 * **Historic Search Intent:** Target primary commercial and local queries around .
 
 ### Generation 2 (Wix Studio)
-* **Historic Title:** EntireFM Facilities Managment Hard Services
-* **Historic Meta Description:** EntireFM provides PPM & hard services. Offering hard fm services, mechanical, electrical & technical services. Entire Facilities Management Hard Services Division.
-* **Historic H1:** EntireFM Hard Services
+* **Historic Title:** TAFM Facilities Managment Hard Services
+* **Historic Meta Description:** TAFM provides PPM & hard services. Offering hard fm services, mechanical, electrical & technical services. Total Assured Facilities Management Hard Services Division.
+* **Historic H1:** TAFM Hard Services
 
 ---
 

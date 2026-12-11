@@ -1,5 +1,5 @@
 /**
- * ENTIREFM UNIFIED OPERATIONS PLATFORM
+ * TAFM UNIFIED OPERATIONS PLATFORM
  * PHASE 0I-PRE IMPORT SAFETY SEAL TEST SUITE
  * ============================================================================
  * Tests:
@@ -9,7 +9,7 @@
  * 4. Fuzzy duplicate detection (POSSIBLE_DUPLICATE, commit blocked)
  * 5. Fuzzy duplicate resolution gate (resolveImportDuplicate unblocks commit)
  * 6. Duplicate decision audit ledger verification
- * 7. Enriched EntireFM data conflict protection (CONFLICT on local edit)
+ * 7. Enriched TAFM data conflict protection (CONFLICT on local edit)
  * 8. Safe rollback of untouched new records (clean reversion)
  * 9. Rollback protection after manual edit (ROLLBACK_BLOCKED)
  * 10. Rollback protection with downstream Work Order (dependency check)
@@ -55,9 +55,9 @@ const adminSession = {
   orgType: 'ENTIREFM' as const,
   permissions: ['data_import:view', 'data_import:create', 'data_import:map', 'data_import:commit', 'data_import:rollback', 'data_import:admin'],
   scopes: [],
-  email: 'admin@entirefm.com',
+  email: 'admin@tafm.co.uk',
   name: 'Admin User',
-  orgName: 'EntireFM',
+  orgName: 'TAFM',
   activeApplication: 'admin' as const,
   expiresAt: Date.now() + 86400000,
 } as any as UserSession;
@@ -119,7 +119,7 @@ function assert(condition: boolean, description: string) {
 
 async function run() {
   console.log('================================================================');
-  console.log('ENTIREFM IMPORT SAFETY FINAL SEAL TEST SUITE');
+  console.log('TAFM IMPORT SAFETY FINAL SEAL TEST SUITE');
   console.log('================================================================\n');
 
   const pgClient = new Client({
@@ -131,12 +131,12 @@ async function run() {
   // Ensure test verification actor exists in database for FK references
   await pgClient.query(`
     INSERT INTO public.organisations (id, code, name, org_type)
-    VALUES ('00000000-0000-0000-0000-000000000001', 'ENTIREFM-INT', 'EntireFM Internal Operations', 'ENTIREFM')
+    VALUES ('00000000-0000-0000-0000-000000000001', 'TAFM-INT', 'TAFM Internal Operations', 'ENTIREFM')
     ON CONFLICT (id) DO NOTHING
   `);
   await pgClient.query(`
     INSERT INTO public.persons (id, first_name, last_name, email, job_title, status)
-    VALUES ('00000000-0000-0000-0000-000000000099', 'Platform Verification', 'Officer', 'admin.verifier@entirefm.internal', 'Super Admin', 'ACTIVE')
+    VALUES ('00000000-0000-0000-0000-000000000099', 'Platform Verification', 'Officer', 'admin.verifier@tafm.internal', 'Super Admin', 'ACTIVE')
     ON CONFLICT (id) DO NOTHING
   `);
 
@@ -299,10 +299,10 @@ SIM-S301,SIM-C201,"Manchester HQ","100 Portland Street",Manchester,M2 2BB`;
     assert(commitFuzzy.importedCount === 0, 'Zero new client organisations created from fuzzy match');
 
     // -------------------------------------------------------------------------
-    // Scenario 5: EntireFM-Enriched Data Conflict Protection
+    // Scenario 5: TAFM-Enriched Data Conflict Protection
     // -------------------------------------------------------------------------
-    console.log('\n--- 5. EntireFM-Enriched Data Conflict Protection ---');
-    // Simulate user editing the site in EntireCAFM
+    console.log('\n--- 5. TAFM-Enriched Data Conflict Protection ---');
+    // Simulate user editing the site in TAFM CAFM
     await pgClient.query(`
       UPDATE public.sites
       SET address_line1 = 'Gate 4 - Security Desk Attendance Required',

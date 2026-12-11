@@ -11,7 +11,7 @@ import { generateRouteMetadata } from "@/lib/metadata/generate-metadata";
 import { ShieldCheck, FileText, CheckCircle2, Download } from "lucide-react";
 
 export const metadata: Metadata = generateRouteMetadata("/contractor-resources/risk-assessment-template", {
-  title: "Free Contractor Risk Assessment Template UK | EntireFM",
+  title: "Free Contractor Risk Assessment Template UK | TAFM",
   description:
     "Downloadable commercial contractor risk assessment template. 5x5 risk rating matrix, hazard categories, hierarchy of controls, and sign-off registers.",
 });
@@ -129,7 +129,7 @@ export default function RiskAssessmentTemplatePage() {
             </div>
 
             <ContractorTemplateViewer
-              templateName="EntireFM Commercial Risk Assessment Template"
+              templateName="TAFM Commercial Risk Assessment Template"
               description="Standard Risk Assessment template for commercial building engineering, trade contractors, and facilities maintenance."
               version="2026.1 UK Standard"
               sections={RA_TEMPLATE_SECTIONS}
@@ -141,11 +141,11 @@ export default function RiskAssessmentTemplatePage() {
         <div className="container-wide">
           <ContractorPortalCtaCard
             headline="Manage risk assessments, RAMS &amp; jobs in one place."
-            description="The EntireFM Contractor Platform gives UK trade contractors an integrated operating platform to build digital risk assessments, store insurance certificates, and manage commercial work orders."
+            description="The TAFM Contractor Platform gives UK trade contractors an integrated operating platform to build digital risk assessments, store insurance certificates, and manage commercial work orders."
             bulletPoints={[
               "Integrated risk matrix scoring with pre-populated trade hazard databases",
               "Automated document vault with 90/60/30-day insurance & qualification tracking",
-              "Direct work dispatch & purchase orders across EntireFM's client network",
+              "Direct work dispatch & purchase orders across TAFM's client network",
               "Supplier membership £95+VAT/year with fair, merit-based work allocation",
             ]}
             primaryBtnText="Explore the Contractor Portal"

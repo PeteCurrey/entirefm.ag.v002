@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ACADEMY CERTIFICATION & BADGES — TYPE DEFINITIONS
+ * TAFM ACADEMY CERTIFICATION & BADGES — TYPE DEFINITIONS
  * ==========================================================
  * Canonical types for structured FM learning paths, server-gated
  * assessments, member credentials, and public verification seals.

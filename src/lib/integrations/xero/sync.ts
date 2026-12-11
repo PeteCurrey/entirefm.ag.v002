@@ -1,5 +1,5 @@
 /**
- * ENTIREFM XERO SYNC ORCHESTRATOR
+ * TAFM XERO SYNC ORCHESTRATOR
  * ================================
  * Coordinates full synchronisation runs: contacts → invoices → payment reconciliation.
  * Provides per-run statistics and writes a master sync log entry.

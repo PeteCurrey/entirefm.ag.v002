@@ -12,7 +12,7 @@ const FRANCHISE_OPTIONS: { label: string; value: Franchise | 'all' }[] = [
   { label: 'The Week That Matters', value: 'week-that-matters' },
   { label: 'Compliance Watch', value: 'compliance-watch' },
   { label: 'The Engineer’s Note', value: 'engineers-note' },
-  { label: 'Ask EntireFM', value: 'ask-entirefm' },
+  { label: 'Ask TAFM', value: 'ask-entirefm' },
   { label: 'From The Field', value: 'from-the-field' },
   { label: 'Worth Attending', value: 'worth-attending' },
   { label: 'One Useful Thing', value: 'useful-thing' },

@@ -37,7 +37,7 @@ const RIGHT_TYPE_OPTIONS: Array<{
     value: 'ACCESS',
     label: 'Right of Access / Subject Access Request (SAR)',
     ukGdprArticle: 'Article 15',
-    desc: 'Request a copy of the personal data EntireFM holds about you and details on how it is processed.',
+    desc: 'Request a copy of the personal data TAFM holds about you and details on how it is processed.',
   },
   {
     value: 'RECTIFICATION',
@@ -55,7 +55,7 @@ const RIGHT_TYPE_OPTIONS: Array<{
     value: 'RESTRICTION',
     label: 'Right to Restrict Processing',
     ukGdprArticle: 'Article 18',
-    desc: 'Request that EntireFM limits the processing of your personal data while accuracy or objections are verified.',
+    desc: 'Request that TAFM limits the processing of your personal data while accuracy or objections are verified.',
   },
   {
     value: 'PORTABILITY',
@@ -126,7 +126,7 @@ export function DataRightsRequestForm() {
 
       setSubmissionResult(data);
     } catch (err: any) {
-      setError(err.message || 'An error occurred. Please contact dpo@entirefm.com.');
+      setError(err.message || 'An error occurred. Please contact dpo@tafm.co.uk.');
     } finally {
       setIsSubmitting(false);
     }
@@ -276,7 +276,7 @@ export function DataRightsRequestForm() {
 
         <div className="space-y-1.5">
           <label className="block text-xs font-normal text-slate-700">
-            Your Relationship to EntireFM *
+            Your Relationship to TAFM *
           </label>
           <select
             value={formData.relationship}
@@ -344,7 +344,7 @@ export function DataRightsRequestForm() {
             className="mt-1 h-4 w-4 rounded border-slate-300 text-teal-600 focus:ring-teal-500"
           />
           <span className="text-xs text-slate-700 leading-relaxed">
-            I confirm that I am the data subject named above or am legally authorised to make this statutory rights request on their behalf. I understand that EntireFM may request photo ID or authority confirmation before disclosing or modifying personal records to protect data security.
+            I confirm that I am the data subject named above or am legally authorised to make this statutory rights request on their behalf. I understand that TAFM may request photo ID or authority confirmation before disclosing or modifying personal records to protect data security.
           </span>
         </label>
       </div>

@@ -93,7 +93,7 @@ export async function saveBlogPost(postData: Partial<BlogPost>, actor = 'admin')
       secondaryKeywords: postData.secondaryKeywords || [],
       seoTitle: postData.seoTitle,
       metaDescription: postData.metaDescription,
-      canonicalUrl: postData.canonicalUrl || `https://www.entirefm.com/post/${slug}`,
+      canonicalUrl: postData.canonicalUrl || `https://www.tafm.co.uk/post/${slug}`,
       robotsIndex: postData.robotsIndex ?? true,
       robotsFollow: postData.robotsFollow ?? true,
       sitemapInclude: postData.sitemapInclude ?? true,

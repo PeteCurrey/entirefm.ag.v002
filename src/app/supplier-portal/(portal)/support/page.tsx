@@ -2,7 +2,7 @@ import React from 'react';
 import { HelpCircle, Mail, Phone, MessageSquare } from 'lucide-react';
 
 export const metadata = {
-  title: 'Supplier Support Desk | EntireFM Partner Network',
+  title: { absolute: 'Supplier Support Desk | TAFM Partner Network' },
   description: 'Get help with supplier onboarding, compliance document reviews, and portal access.',
 };
 
@@ -28,7 +28,7 @@ export default function SupplierSupportPage() {
           <p className="text-slate-600 font-light leading-relaxed">
             For questions regarding required trade accreditations, insurance minimums, or document rejection explanations.
           </p>
-          <span className="text-slate-900 font-bold block pt-2">supplier-support@entirefm.com</span>
+          <span className="text-slate-900 font-bold block pt-2">supplier-support@tafm.co.uk</span>
         </div>
 
         <div className="bg-white border border-slate-200 p-6 rounded-sm shadow-sm space-y-3">
@@ -37,7 +37,7 @@ export default function SupplierSupportPage() {
           <p className="text-slate-600 font-light leading-relaxed">
             For live work order queries, emergency dispatch acknowledgements, and site access coordination.
           </p>
-          <span className="text-slate-900 font-bold block pt-2">operations@entirefm.com</span>
+          <span className="text-slate-900 font-bold block pt-2">operations@tafm.co.uk</span>
         </div>
       </div>
     </div>

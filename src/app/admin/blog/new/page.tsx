@@ -14,7 +14,7 @@ export default function NewPostPage() {
   const [primaryKeyword, setPrimaryKeyword] = useState('');
   const [seoTitle, setSeoTitle] = useState('');
   const [metaDescription, setMetaDescription] = useState('');
-  const [featuredImage, setFeaturedImage] = useState('/images/editorial/entirefm-switchroom-survey-2000w.webp');
+  const [featuredImage, setFeaturedImage] = useState('/images/tafm/tafm-electrical-engineer-switchboard.jpg');
   const [featuredImageAlt, setFeaturedImageAlt] = useState('');
   const [status, setStatus] = useState('DRAFT');
 
@@ -169,7 +169,7 @@ export default function NewPostPage() {
                 type="text"
                 value={seoTitle}
                 onChange={(e) => setSeoTitle(e.target.value)}
-                placeholder={title ? `${title.slice(0, 50)} | EntireFM` : 'Title | EntireFM'}
+                placeholder={title ? `${title.slice(0, 50)} | TAFM` : 'Title | TAFM'}
                 className="w-full bg-zinc-800 border border-zinc-700 rounded-lg px-3 py-1.5 text-xs text-white focus:outline-none focus:border-blue-500"
               />
             </div>
@@ -187,7 +187,7 @@ export default function NewPostPage() {
 
             {/* Google SERP Snippet Preview */}
             <div className="bg-zinc-950 border border-zinc-800 rounded-lg p-3 space-y-1">
-              <div className="text-[11px] text-zinc-400">https://www.entirefm.com › post › {slug || 'article-slug'}</div>
+              <div className="text-[11px] text-zinc-400">https://www.tafm.co.uk › post › {slug || 'article-slug'}</div>
               <div className="text-xs font-normal text-blue-400 truncate">{seoTitle || title || 'Article Title Preview'}</div>
               <div className="text-[11px] text-zinc-400 line-clamp-2 leading-relaxed">
                 {metaDescription || excerpt || 'Search snippet description preview...'}

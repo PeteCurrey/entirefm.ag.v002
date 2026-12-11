@@ -1,5 +1,5 @@
 /**
- * ENTIREFM THE LOBBY — PULSE SURVEY STORE
+ * TAFM THE LOBBY — PULSE SURVEY STORE
  * ========================================
  * Authentic, database-persisted pulse poll engine for The Lobby homepage.
  * 

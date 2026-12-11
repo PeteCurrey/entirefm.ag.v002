@@ -1,7 +1,7 @@
 /**
  * POST /api/lobby/ask/pdf
  * ========================
- * Generates an EntireFM-branded research brief HTML/PDF report stream for download.
+ * Generates a TAFM-branded research brief HTML/PDF report stream for download.
  */
 
 import { NextResponse } from 'next/server';

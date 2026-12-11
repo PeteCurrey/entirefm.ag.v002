@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — COMPANIES HOUSE CONNECTOR
+ * TAFM LIVE INTELLIGENCE PLATFORM — COMPANIES HOUSE CONNECTOR
  * ================================================================
  * Server-only client for the official UK Companies House REST API.
  * Uses COMPANIES_HOUSE_API_KEY (Basic Auth).

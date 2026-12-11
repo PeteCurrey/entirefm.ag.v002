@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PHASE 2 VERIFICATION TEST SUITE
+ * TAFM PHASE 2 VERIFICATION TEST SUITE
  * ========================================
  * 28-Step Comprehensive Lifecycle Acceptance Suite:
  *
@@ -19,7 +19,7 @@
  *
  * SECTION 2: END-TO-END OPERATIONAL CAFM LIFECYCLE (DB-BACKED)
  * 13. Database connectivity via PostgREST / Postgres
- * 14. Query or establish canonical EntireFM internal engineer
+ * 14. Query or establish canonical TAFM internal engineer
  * 15. Query or establish canonical Client Account
  * 16. Query or establish Site linked to Client Account
  * 17. Create Quote direct with site_id, client_account_id, and line items
@@ -98,7 +98,7 @@ function assert(step: number, category: string, name: string, condition: boolean
 
 async function runTests() {
   console.log('\n======================================================================');
-  console.log('ENTIREFM PHASE 2: COMPLETE OPERATIONAL CAFM LIFECYCLE ACCEPTANCE SUITE');
+  console.log('TAFM PHASE 2: COMPLETE OPERATIONAL CAFM LIFECYCLE ACCEPTANCE SUITE');
   console.log('======================================================================\n');
 
   // --------------------------------------------------------------------------
@@ -243,7 +243,7 @@ async function runTests() {
   assert(
     14,
     'PERSONNEL',
-    'Canonical internal engineer validated in EntireFM organisation',
+    'Canonical internal engineer validated in TAFM organisation',
     validEngineer !== null,
     validEngineer ? `${validEngineer.first_name} ${validEngineer.last_name} (${validEngineer.role_code})` : 'Failed to resolve engineer'
   );

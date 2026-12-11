@@ -12,15 +12,15 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** Facilities Management London | Entire FM
-* **Historic Meta Description:** Entire Facilities Management London. A Leading provider of facilities management and building maintenance services in London. EntireFM London
-* **Historic H1:** EntireFM | Complete Facilities Management in London
+* **Historic Title:** Facilities Management London | TAFM
+* **Historic Meta Description:** Total Assured Facilities Management London. A Leading provider of facilities management and building maintenance services in London. TAFM London
+* **Historic H1:** TAFM | Complete Facilities Management in London
 * **Historic Search Intent:** Target primary commercial and local queries around .
 
 ### Generation 2 (Wix Studio)
-* **Historic Title:** Facilities Management Company London | EntireFM
-* **Historic Meta Description:** EntireFM is dedicated to delivering exceptional bespoke facilities management services & FM support services to London based clients across a diverse range of sectors.
-* **Historic H1:** EntireFM London - Your Dedicated Facilities Management Company London's Dedicated Facilities Management Company Providing facilities management in London to industrial, factory & manufacturing clients. Facilities management in London for transport hubs, stations an busy public transport environments. Partnering with a wide range of organisations in London to deliver bespoke facilities management services Facilities management in London for retail stores & shopping centres. Facilities management in London for residential apartment blocks, private estates & managing agents. Facilities management in London for sports & leisure venues. Facilities management in London for warehouse & logistic sites. Facilities management for aviation environments & airport auxiliary sites. Facilities management for construction & property development in London. Facilities management for truck stops & service stations in and around London. Facilities management in London for schools and education sites. Facilities management in London for healthcare clients.
+* **Historic Title:** Facilities Management Company London | TAFM
+* **Historic Meta Description:** TAFM is dedicated to delivering exceptional bespoke facilities management services & FM support services to London based clients across a diverse range of sectors.
+* **Historic H1:** TAFM London - Your Dedicated Facilities Management Company London's Dedicated Facilities Management Company Providing facilities management in London to industrial, factory & manufacturing clients. Facilities management in London for transport hubs, stations an busy public transport environments. Partnering with a wide range of organisations in London to deliver bespoke facilities management services Facilities management in London for retail stores & shopping centres. Facilities management in London for residential apartment blocks, private estates & managing agents. Facilities management in London for sports & leisure venues. Facilities management in London for warehouse & logistic sites. Facilities management for aviation environments & airport auxiliary sites. Facilities management for construction & property development in London. Facilities management for truck stops & service stations in and around London. Facilities management in London for schools and education sites. Facilities management in London for healthcare clients.
 
 ---
 

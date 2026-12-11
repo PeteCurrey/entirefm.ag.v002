@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ACADEMY FULL PIPELINE END-TO-END VERIFICATION
+ * TAFM ACADEMY FULL PIPELINE END-TO-END VERIFICATION
  * =======================================================
  * Production evidence test covering Prompts 1 through 4:
  *   1. Path syllabus discovery & module inspection
@@ -21,7 +21,7 @@ import { GET as verifyRoute } from '../src/app/api/academy/verify/[publicCertId]
 
 async function runFullPipeline() {
   console.log('================================================================');
-  console.log('ENTIREFM ACADEMY: FULL PIPELINE END-TO-END PRODUCTION EVIDENCE');
+  console.log('TAFM ACADEMY: FULL PIPELINE END-TO-END PRODUCTION EVIDENCE');
   console.log('================================================================\n');
 
   const pathSlug = 'compliance-lead';

@@ -14,7 +14,7 @@ import Link from 'next/link';
 import { FileText, Download, FileCheck, Wrench, BookOpen, Camera, ClipboardList } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Documents & Records | Client Portal — EntireFM',
+  title: { absolute: 'Documents & Records | Client Portal — TAFM' },
   description: 'Certificates, O&M manuals, reports, and technical documentation for your managed properties.',
   robots: { index: false, follow: false, nocache: true },
 };
@@ -48,8 +48,8 @@ function docIcon(type: string) {
     return <FileCheck className="w-4 h-4 text-emerald-400 shrink-0" />;
   }
   if (t === 'OM_MANUAL') return <BookOpen className="w-4 h-4 text-brand-electric shrink-0" />;
-  if (t === 'TECHNICAL_DRAWING') return <Wrench className="w-4 h-4 text-[#6D6D68] shrink-0" />;
-  if (t === 'PHOTOGRAPH') return <Camera className="w-4 h-4 text-[#6D6D68] shrink-0" />;
+  if (t === 'TECHNICAL_DRAWING') return <Wrench className="w-4 h-4 text-[#566378] shrink-0" />;
+  if (t === 'PHOTOGRAPH') return <Camera className="w-4 h-4 text-[#566378] shrink-0" />;
   if (t === 'INSPECTION_REPORT' || t === 'SERVICE_RECORD') {
     return <ClipboardList className="w-4 h-4 text-amber-400 shrink-0" />;
   }
@@ -66,27 +66,27 @@ export default async function ClientDocumentsPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-light text-[#111111] tracking-tight">Documents & Records</h1>
-        <p className="mt-1 text-[13px] text-[#6D6D68]">
+        <h1 className="text-2xl font-light text-[#0b132b] tracking-tight">Documents & Records</h1>
+        <p className="mt-1 text-[13px] text-[#566378]">
           Certificates, O&amp;M manuals, inspection reports, technical drawings, and supporting documentation for {session.orgName}.
         </p>
         <p className="mt-1 text-[11.5px] text-[#9A9A95]">
-          Technical drawings and plans stored here have been supplied to EntireFM and are stored against your property records.
+          Technical drawings and plans stored here have been supplied to TAFM and are stored against your property records.
         </p>
       </div>
 
       {docs.length === 0 ? (
-        <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm px-6 py-14 text-center">
+        <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm px-6 py-14 text-center">
           <FileText className="w-8 h-8 text-[#9A9A95] mx-auto mb-3" />
-          <p className="text-sm text-[#6D6D68] font-normal">No documents have been added to your account yet.</p>
+          <p className="text-sm text-[#566378] font-normal">No documents have been added to your account yet.</p>
           <p className="text-xs text-[#9A9A95] mt-1">
-            Documents are added by EntireFM as services are delivered. Contact your account manager for more information.
+            Documents are added by TAFM as services are delivered. Contact your account manager for more information.
           </p>
         </div>
       ) : (
-        <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm overflow-hidden">
+        <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm overflow-hidden">
           <table className="w-full text-left text-[13px]">
-            <thead className="border-b border-[#E8E8E5] bg-[#FAFAF8] text-[#6D6D68] font-medium text-[11px] uppercase">
+            <thead className="border-b border-[#E4E7ED] bg-[#FBFBFA] text-[#566378] font-medium text-[11px] uppercase">
               <tr>
                 <th className="px-6 py-3">Document</th>
                 <th className="px-6 py-3">Type</th>
@@ -95,21 +95,21 @@ export default async function ClientDocumentsPage() {
                 <th className="px-6 py-3 text-right">Download</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E8E8E5] text-[#111111]">
+            <tbody className="divide-y divide-[#E4E7ED] text-[#0b132b]">
               {docs.map((doc) => (
-                <tr key={doc.id} className="hover:bg-[#FAFAF8] transition-colors">
+                <tr key={doc.id} className="hover:bg-[#FBFBFA] transition-colors">
                   <td className="px-6 py-3.5">
                     <div className="flex items-center gap-2.5">
                       {docIcon(doc.document_type)}
                       <div>
-                        <div className="font-normal text-[#111111]">{doc.title}</div>
+                        <div className="font-normal text-[#0b132b]">{doc.title}</div>
                         {doc.file_name && (
                           <div className="text-[11px] text-[#9A9A95] mt-0.5">{doc.file_name}</div>
                         )}
                       </div>
                     </div>
                   </td>
-                  <td className="px-6 py-3.5 text-[#6D6D68]">
+                  <td className="px-6 py-3.5 text-[#566378]">
                     {docTypeLabel(doc.document_type)}
                   </td>
                   <td className="px-6 py-3.5 text-[12px]">
@@ -117,7 +117,7 @@ export default async function ClientDocumentsPage() {
                       <span className={
                         new Date(doc.expiry_date) < new Date()
                           ? 'text-rose-400'
-                          : 'text-[#6D6D68]'
+                          : 'text-[#566378]'
                       }>
                         {new Date(doc.expiry_date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}
                       </span>

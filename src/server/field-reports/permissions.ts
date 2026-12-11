@@ -1,8 +1,8 @@
 /**
- * ENTIREFM FIELD REPORTING ENGINE — PERMISSIONS & ACCESS CONTROL
+ * TAFM FIELD REPORTING ENGINE — PERMISSIONS & ACCESS CONTROL
  * ================================================================
  * Strict server-side security boundaries:
- *   - Internal EntireFM Engineers & Admins
+ *   - Internal TAFM Engineers & Admins
  *   - Contractor / Supplier Engineers (isolated strictly to their own assigned jobs)
  *   - Client Accounts (read-only access strictly to ISSUED/APPROVED reports for their sites)
  */
@@ -21,7 +21,7 @@ export function canUserAccessReport(
     return { allowed: false, reason: 'Unauthenticated' };
   }
 
-  // 1. Internal EntireFM Team (Full Access or Scoped by Role)
+  // 1. Internal TAFM Team (Full Access or Scoped by Role)
   if (session.orgType === 'ENTIREFM') {
     return { allowed: true };
   }

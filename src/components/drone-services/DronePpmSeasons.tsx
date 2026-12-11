@@ -116,7 +116,7 @@ export function DronePpmSeasons() {
 
             <div className="pt-2 flex items-center gap-2 text-xs text-slate-500 font-light">
               <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-              <span>Automatically synchronised with EntireCAFM asset history logbook</span>
+              <span>Automatically synchronised with TAFM CAFM asset history logbook</span>
             </div>
           </div>
 

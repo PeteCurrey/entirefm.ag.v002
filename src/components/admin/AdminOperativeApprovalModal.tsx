@@ -73,7 +73,7 @@ export function AdminOperativeApprovalModal({
         <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50">
           <div>
             <span className="text-[10px] uppercase tracking-widest text-slate-500 font-bold">
-              ENTIREFM OPERATIVE VETTING
+              TAFM OPERATIVE VETTING
             </span>
             <h2 className="text-base font-light text-slate-900">Review Supply Chain Operative</h2>
           </div>
@@ -96,7 +96,7 @@ export function AdminOperativeApprovalModal({
             <div className="text-slate-600 text-[11px]">
               Employer: <strong className="text-slate-900">{contractorName}</strong>
             </div>
-            <div className="text-slate-500 text-[10.5px]">Current EntireFM status: {currentStatus}</div>
+            <div className="text-slate-500 text-[10.5px]">Current TAFM status: {currentStatus}</div>
           </div>
 
           <div className="space-y-1.5">
@@ -177,7 +177,7 @@ export function AdminOperativeApprovalModal({
           <div className="space-y-1.5 pt-2 border-t border-slate-100">
             <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-slate-600 font-bold">
               <Lock className="w-3 h-3 text-amber-600" />
-              <span>Internal EntireFM Audit Notes (Strictly Confidential)</span>
+              <span>Internal TAFM Audit Notes (Strictly Confidential)</span>
             </div>
             <textarea
               rows={2}

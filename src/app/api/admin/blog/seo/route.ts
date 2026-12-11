@@ -1,8 +1,12 @@
 import { NextResponse } from 'next/server';
 import { memoryStore } from '@/server/blog/store';
 import { analyzePostSeo } from '@/server/blog/seo';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export async function GET() {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   const posts = Array.from(memoryStore.posts.values());
   const seoAudit = posts.map((post) => ({
     id: post.id,
@@ -17,6 +21,9 @@ export async function GET() {
 }
 
 export async function POST(req: Request) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   const { postId } = await req.json();
   const posts = Array.from(memoryStore.posts.values());
   const post = posts.find((p) => p.id === postId);

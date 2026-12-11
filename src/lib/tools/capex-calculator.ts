@@ -170,7 +170,7 @@ export function calculateSingleAsset(
     unitCost,
     totalCost,
     urgencyStatus,
-    governanceNote: assetDef ? assetDef.governanceNote : 'EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
+    governanceNote: assetDef ? assetDef.governanceNote : 'TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance.',
   };
 }
 

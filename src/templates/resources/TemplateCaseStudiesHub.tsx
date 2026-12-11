@@ -33,25 +33,25 @@ export function TemplateCaseStudiesHub({ route, content }: TemplateCaseStudiesHu
   ];
 
   return (
-    <div className="bg-[#060A14] text-white min-h-screen flex flex-col font-sans selection:bg-brand-electric selection:text-white">
+    <div className="bg-[#050A16] text-white min-h-screen flex flex-col font-sans selection:bg-brand-electric selection:text-white">
       <Header />
 
       <main id="main" className="flex-grow">
         {/* ========================================================================= */}
         {/* 1. CINEMATIC HERO (85svh)                                                 */}
         {/* ========================================================================= */}
-        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#060A14] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
+        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#050A16] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
           <div className="absolute inset-0 z-0">
             <Image
-              src="/images/editorial/entirefm-client-review-2000w.webp"
-              alt="EntireFM Operational Case Studies and Engineering Reviews"
+              src="/images/tafm/tafm-ppm-asset-survey.jpg"
+              alt="TAFM Operational Case Studies and Engineering Reviews"
               fill
               priority
               className="w-full h-full object-cover object-center filter brightness-[0.32] contrast-[1.1]"
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#060A14] via-[#060A14]/80 to-[#060A14]/40" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#060A14] via-[#060A14]/90 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#050A16] via-[#050A16]/80 to-[#050A16]/40" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#050A16] via-[#050A16]/90 to-transparent" />
           </div>
 
           <div className="container-custom relative z-10 w-full">
@@ -76,7 +76,7 @@ export function TemplateCaseStudiesHub({ route, content }: TemplateCaseStudiesHu
               </h1>
 
               <p className="text-base sm:text-xl text-slate-200 font-light leading-relaxed max-w-3xl">
-                Explore how EntireFM solves complex commercial maintenance, statutory compliance risks, and building services engineering challenges across UK commercial, retail, and industrial portfolios.
+                Explore how TAFM solves complex commercial maintenance, statutory compliance risks, and building services engineering challenges across UK commercial, retail, and industrial portfolios.
               </p>
 
               <div className="flex flex-wrap items-center gap-6 pt-4 text-xs text-slate-300 font-light border-t border-white/15">

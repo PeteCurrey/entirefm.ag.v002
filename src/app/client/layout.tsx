@@ -10,7 +10,7 @@ import type { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Client Portal — EntireFM' },
+  title: { absolute: 'Client Portal — TAFM' },
   robots: { index: false, follow: false, nocache: true },
 };
 

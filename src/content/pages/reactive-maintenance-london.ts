@@ -7,13 +7,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/reactive-maintenance-london",
-  "title": "Reactive Maintenance London | 24/7 Emergency Commercial Repairs | EntireFM",
+  "title": "Reactive Maintenance London | 24/7 Emergency Commercial Repairs | TAFM",
   "metaDescription": "Contracted 24/7 reactive maintenance and emergency repairs across Greater London. Rapid dispatch mobile engineers for electrical, HVAC, and plumbing failures.",
   "h1": "24/7 Reactive Maintenance in London",
   "eyebrow": "24/7 Emergency Operations",
-  "heroIntro": "EntireFM provides contracted 24/7 reactive maintenance and emergency engineering response for commercial property owners and managing agents across London.",
+  "heroIntro": "TAFM provides contracted 24/7 reactive maintenance and emergency engineering response for commercial property owners and managing agents across London.",
   "heroDescription": "When critical building services fail, our central operations desk coordinates immediate engineer dispatch across Greater London and the M25 corridor, managing emergencies with defined SLAs, live tracking, and digital job completion proof.",
-  "heroImage": "/images/editorial/entirefm-site-arrival-2000w.webp",
+  "heroImage": "/images/tafm/tafm-fleet-van.jpg",
   "historicIntent": "Commercial search intent for reactive maintenance in London",
   "primaryIntent": "reactive maintenance london",
   "secondaryIntents": [
@@ -42,10 +42,10 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Structured Emergency Response & Incident Prioritisation",
-      "body": "Not all breakdowns are equal. EntireFM categorises reactive jobs by severity (Emergency, Urgent, Routine), ensuring immediate dispatch for power failures, major water leaks, or safety hazards while keeping operational costs controlled."
+      "body": "Not all breakdowns are equal. TAFM categorises reactive jobs by severity (Emergency, Urgent, Routine), ensuring immediate dispatch for power failures, major water leaks, or safety hazards while keeping operational costs controlled."
     },
     {
-      "heading": "End-to-End Visibility via EntireCAFM Helpdesk",
+      "heading": "End-to-End Visibility via TAFM CAFM Helpdesk",
       "body": "Tenants and property managers can log issues online or via our 24/7 emergency telephone hotline. Every job tracks arrival timestamp, parts used, photographic evidence, and engineer sign-off in real time."
     }
   ],

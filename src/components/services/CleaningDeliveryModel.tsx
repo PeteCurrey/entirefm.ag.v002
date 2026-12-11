@@ -27,7 +27,7 @@ const CLEANING_SHIFTS: CleaningShift[] = [
     tagline: 'Discreet, responsive day presence maintaining continuous workplace hygiene.',
     description: 'Trained, uniformed day janitors maintain spotless public washrooms, restock hygiene consumables, sanitise high-frequency door handles and lift buttons, and respond instantly to accidental spills without disrupting business trading.',
     imageSrc: '/images/locations/sheffield/facilities-management-sheffield-winter-garden-1600w.webp',
-    imageAlt: 'EntireFM commercial cleaning operative maintaining high-specification glass atrium',
+    imageAlt: 'TAFM commercial cleaning operative maintaining high-specification glass atrium',
     deliverables: [
       'Hourly Washroom Inspection & Consumable Replenishment',
       'High-Contact Touchpoint Sanitisation (Lifts, Railings, Handles)',
@@ -45,7 +45,7 @@ const CLEANING_SHIFTS: CleaningShift[] = [
     tagline: 'Complete floor-by-floor sanitisation and workspace reset for day-one presentation.',
     description: 'Post-close commercial cleaning crews perform full floor vacuums with hospital-grade HEPA filters, microfibre workstation sanitisation, bin decanting with zero-to-landfill waste segregation, and secure lock-up protocols.',
     imageSrc: '/images/locations/birmingham/facilities-management-birmingham-city-centre-offices-1600w.webp',
-    imageAlt: 'EntireFM commercial contract cleaning in Grade-A corporate office building',
+    imageAlt: 'TAFM commercial contract cleaning in Grade-A corporate office building',
     deliverables: [
       'HEPA-Filtrated Carpet & Hard Floor Debris Extraction',
       'Anti-Static Workstation & Keyboard Surface Disinfection',
@@ -62,8 +62,8 @@ const CLEANING_SHIFTS: CleaningShift[] = [
     category: 'HARD ASSET RESTORATION',
     tagline: 'High-reach carbon pole window washing, diamond floor polishing & carpet extraction.',
     description: 'Dedicated mobile specialist cleaning teams deploy heavy machinery for hot-water extraction carpet restoration, rotary diamond floor scrubbing, 60ft carbon-fibre reach window washing, and high-pressure steam cleaning of exterior realm.',
-    imageSrc: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
-    imageAlt: 'EntireFM industrial specialist cleaning team with heavy extraction equipment',
+    imageSrc: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
+    imageAlt: 'TAFM industrial specialist cleaning team with heavy extraction equipment',
     deliverables: [
       'Diamond Pad Hard Floor Scrubbing & Protective Seal Application',
       'Industrial Hot-Water Extraction (HWE) Carpet Deep Cleans',
@@ -81,7 +81,7 @@ const CLEANING_SHIFTS: CleaningShift[] = [
     tagline: 'Ultra-low volume (ULV) bio-misting and hospital-grade decontamination.',
     description: 'Strict hospital-grade disinfection protocols tailored for medical centres, laboratory cleanrooms, and food processing facilities. Utilising broad-spectrum virucidal disinfectants and electrostatic aerosol fogging.',
     imageSrc: '/images/locations/liverpool/facilities-management-liverpool-waterfront-plant-room-1600w.webp',
-    imageAlt: 'EntireFM medical and clinical sanitisation operations in specialist facility',
+    imageAlt: 'TAFM medical and clinical sanitisation operations in specialist facility',
     deliverables: [
       'Electrostatic ULV Antimicrobial Fogging & Surface Bonding',
       'Clinical Waste Bagging & Approved Disposal Pathways',
@@ -94,12 +94,12 @@ const CLEANING_SHIFTS: CleaningShift[] = [
   {
     id: 'digital-audit',
     shift: 'PHASE 05',
-    name: 'EntireCAFM Quality Audits & ATP Verification',
+    name: 'TAFM CAFM Quality Audits & ATP Verification',
     category: 'QUALITY GOVERNANCE & PROOF',
     tagline: 'Photographic proof, supervisor scoring, and ATP bioluminescence hygiene logging.',
-    description: 'Supervisors conduct structured digital audits directly inside EntireCAFM using ATP bioluminescence swab tests on critical surfaces. Instant client access to cleaning scorecards, shift sign-offs, and compliance logs.',
-    imageSrc: '/images/editorial/entirefm-client-review-2000w.webp',
-    imageAlt: 'EntireFM operations supervisor presenting digital cleaning quality scores to client',
+    description: 'Supervisors conduct structured digital audits directly inside TAFM CAFM using ATP bioluminescence swab tests on critical surfaces. Instant client access to cleaning scorecards, shift sign-offs, and compliance logs.',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    imageAlt: 'TAFM operations supervisor presenting digital cleaning quality scores to client',
     deliverables: [
       'ATP Bioluminescence Swab Testing on High-Risk Touchpoints',
       'Before & After Photographic Proof Uploaded to Client CAFM',
@@ -130,7 +130,7 @@ export function CleaningDeliveryModel() {
             The Day/Night Commercial Cleaning Delivery Model
           </h2>
           <p className="mt-4 text-sm sm:text-base text-brand-mist/75 font-light leading-relaxed">
-            High-specification corporate workspaces, retail parks, and industrial sites require a structured multi-shift delivery framework. Discover how EntireFM balances daytime responsiveness with out-of-hours deep sanitisation.
+            High-specification corporate workspaces, retail parks, and industrial sites require a structured multi-shift delivery framework. Discover how TAFM balances daytime responsiveness with out-of-hours deep sanitisation.
           </p>
         </div>
 

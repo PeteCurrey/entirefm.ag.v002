@@ -4,7 +4,7 @@ import { sourceRegistry } from '@/server/intelligence/source-registry';
 import { AdminSourceRegistryClient } from '@/components/admin/intelligence/AdminSourceRegistryClient';
 
 export const metadata: Metadata = {
-  title: 'Intelligence Source Registry | EntireFM Admin',
+  title: { absolute: 'Intelligence Source Registry | TAFM Admin' },
   description: 'External data feeds and connectors monitoring status.',
 };
 

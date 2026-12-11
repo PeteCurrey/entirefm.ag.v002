@@ -4,7 +4,7 @@ import { listVisits } from '@/server/work';
 import { SchedulePageClient } from './SchedulePageClient';
 
 export const metadata: Metadata = {
-  title: 'Schedule & Site Visits | EntireFM Operations',
+  title: { absolute: 'Schedule & Site Visits | TAFM Operations' },
   description: 'Daily and weekly engineer attendance calendar, travel coordination, and planned site visits.',
 };
 

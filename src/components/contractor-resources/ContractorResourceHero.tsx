@@ -17,7 +17,7 @@ interface ContractorResourceHeroProps {
 }
 
 export function ContractorResourceHero({
-  eyebrow = "ENTIREFM // CONTRACTOR KNOWLEDGE BASE",
+  eyebrow = "TAFM // CONTRACTOR KNOWLEDGE BASE",
   title,
   subtitle,
   intro,
@@ -49,7 +49,7 @@ export function ContractorResourceHero({
           {/* Main Title & Intro */}
           <div className="lg:col-span-8 space-y-5">
             <div className="inline-flex items-center gap-2.5 rounded-sm border border-slate-700/80 bg-slate-800/80 px-3 py-1 text-[11px] font-mono tracking-wider text-slate-300">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C] animate-pulse" />
+              <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00] animate-pulse" />
               {eyebrow}
             </div>
 
@@ -96,7 +96,7 @@ export function ContractorResourceHero({
           {/* Quick Key Takeaway Card */}
           {keyTakeaway && (
             <div className="lg:col-span-4 bg-slate-800/80 border border-slate-700/80 rounded-sm p-6 space-y-3 backdrop-blur-sm shadow-card">
-              <div className="flex items-center gap-2 text-[#EA580C] text-xs font-bold uppercase tracking-wider">
+              <div className="flex items-center gap-2 text-[#FF7A00] text-xs font-bold uppercase tracking-wider">
                 <FileCheck className="w-4 h-4" />
                 <span>Executive Summary</span>
               </div>

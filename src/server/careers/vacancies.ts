@@ -1,7 +1,7 @@
 /**
  * STRUCTURED VACANCIES REGISTRY
  * ==============================
- * Single source of truth for EntireFM career openings.
+ * Single source of truth for TAFM career openings.
  * Includes automatic expiration logic so closed/expired roles never display as active.
  */
 
@@ -46,7 +46,7 @@ export const VACANCIES_DATA: Vacancy[] = [
     responsibilities: [
       'Execute statutory testing regimes (emergency lighting, water temp, fixed wire remedials)',
       'Respond to contracted out-of-hours reactive emergency engineering callouts on roster',
-      'Upload real-time job evidence, asset condition reports, and parts requests to EntireCAFM',
+      'Upload real-time job evidence, asset condition reports, and parts requests to TAFM CAFM',
       'Maintain vehicle stock, calibrated test meters, and professional presentation on client sites',
     ],
     certificationsRequired: ['City & Guilds 2365 / 2391 Inspection & Testing', '18th Edition BS 7671', 'CSCS / SkillCard'],
@@ -96,7 +96,7 @@ export const VACANCIES_DATA: Vacancy[] = [
     ],
     responsibilities: [
       'Triage incoming reactive jobs by urgency, building criticality, and contract SLA band',
-      'Assign tasks to nearest qualified mobile engineers via EntireCAFM live roster',
+      'Assign tasks to nearest qualified mobile engineers via TAFM CAFM live roster',
       'Communicate proactively with building managers regarding ETA and job progress',
       'Collate completed work orders and audit evidence packs for client approval',
     ],

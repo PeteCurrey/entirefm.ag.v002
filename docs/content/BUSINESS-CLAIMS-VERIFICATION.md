@@ -1,5 +1,5 @@
 # BUSINESS CLAIMS VERIFICATION REGISTER
-## EntireFM SEO Rebuild — Phase 02
+## TAFM SEO Rebuild — Phase 02
 **Generated:** 2026-08-22
 **Rule:** Only `VERIFIED` claims may appear as factual production content.
 

@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { TemplateMemberResetPassword } from '@/templates/member/TemplateMemberResetPassword';
 
 export const metadata: Metadata = {
-  title: 'Choose New Password | The Lobby — EntireFM',
+  title: { absolute: 'Choose New Password | The Lobby — TAFM' },
   description: 'Set a new password for your Lobby Member account.',
   robots: { index: false, follow: false },
 };

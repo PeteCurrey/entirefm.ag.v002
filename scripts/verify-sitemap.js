@@ -5,7 +5,7 @@
  *
  * Usage:
  *   node scripts/verify-sitemap.js [baseUrl]
- *   npm run verify:sitemap -- https://www.entirefm.com
+ *   npm run verify:sitemap -- https://www.tafm.co.uk
  */
 
 const https = require('https');
@@ -15,12 +15,12 @@ const path = require('path');
 
 const repoRoot = path.join(__dirname, '..');
 const args = process.argv.slice(2);
-const targetHost = args.find(a => a.startsWith('http')) || 'https://www.entirefm.com';
+const targetHost = args.find(a => a.startsWith('http')) || 'https://www.tafm.co.uk';
 
 const protectedHistoric = JSON.parse(fs.readFileSync(path.join(repoRoot, 'config', 'protected-historic-routes.json'), 'utf-8'));
 const historicPaths = new Set(protectedHistoric.routes ? protectedHistoric.routes.map(r => r.path) : []);
 
-function fetchUrl(url, userAgent = 'EntireFM-Sitemap-Verifier/1.0') {
+function fetchUrl(url, userAgent = 'TAFM-Sitemap-Verifier/1.0') {
   return new Promise((resolve) => {
     const client = url.startsWith('https') ? https : http;
     const options = {
@@ -107,7 +107,7 @@ async function runPool(items, fn, concurrency = 10) {
 
 async function main() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM PRODUCTION SITEMAP HEALTH AUDIT');
+  console.log('  TAFM PRODUCTION SITEMAP HEALTH AUDIT');
   console.log(`  Target Host: ${targetHost}`);
   console.log('══════════════════════════════════════════════════════════════\n');
 
@@ -199,7 +199,7 @@ async function main() {
       countNoindex++;
     }
 
-    if (!r.url.startsWith('https://www.entirefm.com')) {
+    if (!r.url.startsWith('https://www.tafm.co.uk')) {
       countWrongHost++;
       if (r.url.includes('vercel.app')) countVercelHost++;
       if (r.url.includes('wixsite.com') || r.url.includes('wix.com')) countWixHost++;
@@ -212,7 +212,7 @@ async function main() {
   const missingHistoricList = [];
 
   for (const hPath of historicPaths) {
-    const fullUrl = `https://www.entirefm.com${hPath}`;
+    const fullUrl = `https://www.tafm.co.uk${hPath}`;
     if (allPageUrls.has(fullUrl)) {
       historicInSitemap++;
     } else {
@@ -294,7 +294,7 @@ ${childResults.map(c => `| \`${c.url}\` | ${c.status} | \`${c.contentType}\` | $
 - **Wrong Hostname URLs in Sitemap:** \`${countWrongHost}\`
 - **Vercel Preview URLs in Sitemap:** \`${countVercelHost}\`
 - **Wix URLs in Sitemap:** \`${countWixHost}\`
-- **Canonical Production Host Enforced:** \`https://www.entirefm.com\`
+- **Canonical Production Host Enforced:** \`https://www.tafm.co.uk\`
 
 ---
 
@@ -302,7 +302,7 @@ ${childResults.map(c => `| \`${c.url}\` | ${c.status} | \`${c.contentType}\` | $
 
 - **Robots.txt URL:** \`${targetHost}/robots.txt\`
 - **HTTP Status:** \`${robotsRes.statusCode}\`
-- **Sitemap Declaration:** \`Sitemap: https://www.entirefm.com/sitemap.xml\`
+- **Sitemap Declaration:** \`Sitemap: https://www.tafm.co.uk/sitemap.xml\`
 - **Global Disallow:** \`NO (Allow: / active)\`
 
 ---

@@ -2,7 +2,7 @@
  * POST /api/supplier/auth/register
  * ================================
  * Register a new supplier user via Supabase Auth (Canonical Authority).
- * Passes credentials to Supabase Auth. EntireFM NEVER stores or hashes passwords.
+ * Passes credentials to Supabase Auth. TAFM NEVER stores or hashes passwords.
  * Provisions supplier-domain user record linked to Supabase Auth UUID.
  *
  * REGISTRATION LIFECYCLE:

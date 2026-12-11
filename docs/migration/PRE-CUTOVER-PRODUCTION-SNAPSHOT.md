@@ -1,5 +1,5 @@
 # PRE-CUTOVER PRODUCTION SNAPSHOT
-## EntireFM SEO Rebuild — Phase 09
+## TAFM SEO Rebuild — Phase 09
 **Generated:** 2026-08-22  
 **Authority:** Baseline snapshot of the existing production environment prior to new rebuild cutover.
 
@@ -7,7 +7,7 @@
 
 ## 1. Production Hosting & DNS Baseline
 
-* **Production Hostname:** `entirefm.com` / `www.entirefm.com`
+* **Production Hostname:** `tafm.co.uk` / `www.tafm.co.uk`
 * **Canonical Destination:** `https://entirefm.com`
 * **SSL / TLS Certificate:** Active Let's Encrypt / Vercel Edge Wildcard TLS
 * **DNS Nameservers:** Cloudflare / Managed DNS (A records pointing to hosting edge, CNAME for www)
@@ -25,6 +25,6 @@
 
 ## 3. Operational Destinations
 
-* **Verified Enquiry Routing:** `enquiries@entirefm.com`
-* **Operations Helpdesk Routing:** `helpdesk@entirefm.com`
+* **Verified Enquiry Routing:** `enquiries@tafm.co.uk`
+* **Operations Helpdesk Routing:** `helpdesk@tafm.co.uk`
 * **Analytics Stream ID:** Configured via `NEXT_PUBLIC_GA_ID` in production environment

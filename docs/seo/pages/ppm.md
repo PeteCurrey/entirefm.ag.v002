@@ -12,13 +12,13 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** Planned Preventative Maintenance (SFG20 PPM) | Entire Facilities Management
+* **Historic Title:** Planned Preventative Maintenance (SFG20 PPM) | Total Assured Facilities Management
 * **Historic Meta Description:** Comprehensive ppm delivered nationwide across the UK.
 * **Historic H1:** Planned Preventative Maintenance (SFG20 PPM)
 * **Historic Search Intent:** Target primary commercial and local queries around ppm.
 
 ### Generation 2 (Wix Studio)
-* **Historic Title:** Planned Preventative Maintenance (SFG20 PPM) | EntireFM
+* **Historic Title:** Planned Preventative Maintenance (SFG20 PPM) | TAFM
 * **Historic Meta Description:** Professional ppm solutions. Hard FM, PPM, industrial cleaning and 24/7 support.
 * **Historic H1:** Planned Preventative Maintenance (SFG20 PPM)
 
@@ -43,5 +43,5 @@
 
 ## 3. Future SEO Optimisation (Stage G)
 * Advanced SERP entity enhancement.
-* Live EntireCAFM integration showcase.
+* Live TAFM CAFM integration showcase.
 * High-density localized case study triplets.

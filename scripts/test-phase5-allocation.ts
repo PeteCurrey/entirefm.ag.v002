@@ -26,7 +26,7 @@ import { getSupplierScorecard } from '../src/server/suppliers/performance-store'
 
 async function runPhase5AllocationTestSuite() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER ALLOCATION & DISPATCH (PHASE 5) SUITE     ');
+  console.log('  TAFM SUPPLIER ALLOCATION & DISPATCH (PHASE 5) SUITE     ');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   // Test 1: Work Allocation Requirement Creation

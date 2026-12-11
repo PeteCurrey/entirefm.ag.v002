@@ -121,12 +121,12 @@ export function TemplateEventDetail({ event }: Props) {
                   </div>
                 </div>
 
-                {/* EntireFM Presence Note */}
+                {/* TAFM Presence Note */}
                 {event.entireFmPresenceNote && (
                   <div className="rounded-xl border border-brand-electric/30 bg-brand-electric/10 p-4 space-y-1 text-xs">
                     <div className="flex items-center gap-2 text-brand-electric font-semibold">
                       <Sparkles className="w-4 h-4" />
-                      <span>EntireFM at {event.title}</span>
+                      <span>TAFM at {event.title}</span>
                     </div>
                     <p className="text-brand-mist leading-relaxed">{event.entireFmPresenceNote}</p>
                     {event.standNumber && (

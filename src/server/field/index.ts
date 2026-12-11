@@ -1,5 +1,5 @@
 /**
- * ENTIREFM FIELD DOMAIN MODULE (Phase 0C-R Hardened)
+ * TAFM FIELD DOMAIN MODULE (Phase 0C-R Hardened)
  * ====================================================
  * Comprehensive Field Intelligence:
  * - Journey tracking & arrival verification
@@ -238,7 +238,7 @@ export async function recordJourneyStarted(
 ): Promise<{ success: boolean; error?: string }> {
   if (!session) return { success: false, error: 'Authentication required' };
   const now = new Date().toISOString();
-  const { error } = await dbQuery<any>(`visits?id=eq.${visitId}`, {
+  const { error } = await dbQuery<any>(`visits?id=eq.${encodeURIComponent(visitId)}`, {
     method: 'PATCH',
     body: JSON.stringify({ journey_started_at: now, status: 'EN_ROUTE', updated_at: now }),
   });
@@ -264,7 +264,7 @@ export async function recordArrival(
   const patch: Record<string, any> = { arrived_at: now, arrival_method: method, status: 'ON_SITE', updated_at: now };
   if (coordinates?.lat !== undefined) patch.arrival_lat = coordinates.lat;
   if (coordinates?.lng !== undefined) patch.arrival_lng = coordinates.lng;
-  const { error } = await dbQuery<any>(`visits?id=eq.${visitId}`, { method: 'PATCH', body: JSON.stringify(patch) });
+  const { error } = await dbQuery<any>(`visits?id=eq.${encodeURIComponent(visitId)}`, { method: 'PATCH', body: JSON.stringify(patch) });
   if (error) return { success: false, error: String(error) };
   await recordAuditEvent({
     event_type: 'VISIT_ARRIVED',
@@ -282,7 +282,7 @@ export async function recordWorkStarted(
 ): Promise<{ success: boolean; error?: string }> {
   if (!session) return { success: false, error: 'Authentication required' };
   const now = new Date().toISOString();
-  const { error } = await dbQuery<any>(`visits?id=eq.${visitId}`, {
+  const { error } = await dbQuery<any>(`visits?id=eq.${encodeURIComponent(visitId)}`, {
     method: 'PATCH',
     body: JSON.stringify({ work_started_at: now, status: 'IN_PROGRESS', updated_at: now }),
   });
@@ -315,7 +315,7 @@ export async function recordNoAccess(
     updated_at: now,
   };
   if (photoPath) patch.no_access_photo_path = photoPath;
-  const { error } = await dbQuery<any>(`visits?id=eq.${visitId}`, { method: 'PATCH', body: JSON.stringify(patch) });
+  const { error } = await dbQuery<any>(`visits?id=eq.${encodeURIComponent(visitId)}`, { method: 'PATCH', body: JSON.stringify(patch) });
   if (error) return { success: false, error: String(error) };
   await recordAuditEvent({
     event_type: 'VISIT_NO_ACCESS',
@@ -374,12 +374,12 @@ export async function saveFieldPartUsed(
 }
 
 export async function listReadingsForVisit(visitId: string, _session: UserSession): Promise<FieldReading[]> {
-  const { data } = await dbQuery<FieldReading[]>(`field_readings?visit_id=eq.${visitId}&order=captured_at.asc&select=*`);
+  const { data } = await dbQuery<FieldReading[]>(`field_readings?visit_id=eq.${encodeURIComponent(visitId)}&order=captured_at.asc&select=*`);
   return data || [];
 }
 
 export async function listPartsForVisit(visitId: string, _session: UserSession): Promise<FieldPartUsed[]> {
-  const { data } = await dbQuery<FieldPartUsed[]>(`field_parts_used?visit_id=eq.${visitId}&order=created_at.asc&select=*`);
+  const { data } = await dbQuery<FieldPartUsed[]>(`field_parts_used?visit_id=eq.${encodeURIComponent(visitId)}&order=created_at.asc&select=*`);
   return data || [];
 }
 
@@ -564,7 +564,7 @@ export async function proposeVoiceStructuring(
   const isLowConfidence = confidence < 0.70;
   const processingState: VoiceProcessingState = isLowConfidence ? 'REVIEW_REQUIRED' : 'REVIEW_REQUIRED';
 
-  const { error } = await dbQuery<any>(`field_voice_captures?id=eq.${captureId}`, {
+  const { error } = await dbQuery<any>(`field_voice_captures?id=eq.${encodeURIComponent(captureId)}`, {
     method: 'PATCH',
     body: JSON.stringify({
       transcription,
@@ -596,7 +596,7 @@ export async function confirmVoiceStructuring(
   if (confirmedObservationId) patch.confirmed_observation_id = confirmedObservationId;
   if (confirmedDefectId) patch.confirmed_defect_id = confirmedDefectId;
 
-  const { error } = await dbQuery<any>(`field_voice_captures?id=eq.${captureId}`, {
+  const { error } = await dbQuery<any>(`field_voice_captures?id=eq.${encodeURIComponent(captureId)}`, {
     method: 'PATCH',
     body: JSON.stringify(patch),
   });
@@ -880,8 +880,8 @@ export async function queryFieldCopilot(
 
   if (hasSafetyInquiry && !q.includes('approved document') && !q.includes('manual')) {
     return {
-      answer: 'Safety Restriction: No approved manufacturer isolation procedure is currently verified in the document store for this asset. Follow authorized site safety procedures or contact EntireFM Helpdesk.',
-      citations: ['[Safety Boundary: EntireFM Standard Operational Rule 14]'],
+      answer: 'Safety Restriction: No approved manufacturer isolation procedure is currently verified in the document store for this asset. Follow authorized site safety procedures or contact TAFM Helpdesk.',
+      citations: ['[Safety Boundary: TAFM Standard Operational Rule 14]'],
       safetyRefusal: true,
       authorized: true,
     };
@@ -918,7 +918,7 @@ export async function queryFieldCopilot(
 
   return {
     answer: `Field Copilot has retrieved authorized site and asset context. Please confirm operational details or consult the approved asset register.`,
-    citations: ['[Source: EntireFM Asset Register]'],
+    citations: ['[Source: TAFM Asset Register]'],
     safetyRefusal: false,
     authorized: true,
   };
@@ -949,7 +949,7 @@ export async function rejectEvidence(
   });
 
   // Create notification for engineer
-  const { data: visits } = await dbQuery<any[]>(`visits?id=eq.${visitId}&select=engineer_person_id`);
+  const { data: visits } = await dbQuery<any[]>(`visits?id=eq.${encodeURIComponent(visitId)}&select=engineer_person_id`);
   if (visits && visits.length > 0 && visits[0].engineer_person_id) {
     await dbQuery<any>('notifications', {
       method: 'POST',
@@ -992,9 +992,9 @@ export async function generateDraftServiceReport(
   if (!session) return { report: null, error: 'Authentication required' };
 
   const [readingsRes, partsRes, voicesRes] = await Promise.all([
-    dbQuery<FieldReading[]>(`field_readings?visit_id=eq.${visitId}&select=*`),
-    dbQuery<FieldPartUsed[]>(`field_parts_used?visit_id=eq.${visitId}&select=*`),
-    dbQuery<FieldVoiceCapture[]>(`field_voice_captures?visit_id=eq.${visitId}&engineer_confirmed=eq.true&select=*`),
+    dbQuery<FieldReading[]>(`field_readings?visit_id=eq.${encodeURIComponent(visitId)}&select=*`),
+    dbQuery<FieldPartUsed[]>(`field_parts_used?visit_id=eq.${encodeURIComponent(visitId)}&select=*`),
+    dbQuery<FieldVoiceCapture[]>(`field_voice_captures?visit_id=eq.${encodeURIComponent(visitId)}&engineer_confirmed=eq.true&select=*`),
   ]);
 
   const readings = readingsRes.data || [];
@@ -1059,10 +1059,10 @@ export async function submitServiceReport(
     patch.signature_captured_at = now;
     patch.signature_declaration = 'I confirm this field service report is accurate to the best of my knowledge.';
   }
-  const { error } = await dbQuery<any>(`service_reports?id=eq.${reportId}`, { method: 'PATCH', body: JSON.stringify(patch) });
+  const { error } = await dbQuery<any>(`service_reports?id=eq.${encodeURIComponent(reportId)}`, { method: 'PATCH', body: JSON.stringify(patch) });
   if (error) return { success: false, error: String(error) };
 
-  await dbQuery<any>(`visits?id=eq.${visitId}`, {
+  await dbQuery<any>(`visits?id=eq.${encodeURIComponent(visitId)}`, {
     method: 'PATCH',
     body: JSON.stringify({ status: 'COMPLETED', work_stopped_at: now, updated_at: now }),
   });
@@ -1078,8 +1078,75 @@ export async function submitServiceReport(
   return { success: true };
 }
 
+/**
+ * Records the operations review decision on a submitted field service report.
+ *
+ * Scope note: this writes the review decision to the report and nothing else.
+ * It deliberately does NOT complete the linked work order or release the job for
+ * billing. Work order completion runs through completeWorkOrder, which enforces
+ * assertWorkOrderTransition and validateEvidenceGate; routing an acceptance here
+ * straight into that machine would bypass the decision about who may override a
+ * failed evidence gate. Accepting here means "this report is accepted", not
+ * "this job is closed and billable".
+ */
+export async function reviewServiceReport(
+  reportId: string,
+  decision: 'ACCEPTED' | 'REJECTED',
+  session: UserSession,
+  rejectionReason?: string
+): Promise<{ success: boolean; report?: ServiceReport; error?: string }> {
+  if (!session) return { success: false, error: 'Authentication required' };
+
+  if (decision === 'REJECTED' && !rejectionReason?.trim()) {
+    return { success: false, error: 'A rejection reason is required' };
+  }
+
+  const { data: existingArr } = await dbQuery<ServiceReport[]>(
+    `service_reports?id=eq.${encodeURIComponent(reportId)}&select=*&limit=1`
+  );
+  const existing = existingArr?.[0];
+  if (!existing) return { success: false, error: 'Service report not found' };
+
+  if (existing.status !== 'SUBMITTED') {
+    return {
+      success: false,
+      error: `Only SUBMITTED reports can be reviewed (report is currently ${existing.status})`,
+    };
+  }
+
+  const now = new Date().toISOString();
+  const patch: Record<string, any> =
+    decision === 'ACCEPTED'
+      ? { status: 'ACCEPTED', accepted_at: now, updated_at: now }
+      : {
+          status: 'REJECTED',
+          rejected_at: now,
+          rejection_reason: rejectionReason!.trim(),
+          updated_at: now,
+        };
+
+  const { error } = await dbQuery<any>(`service_reports?id=eq.${encodeURIComponent(reportId)}`, {
+    method: 'PATCH',
+    body: JSON.stringify(patch),
+  });
+  if (error) return { success: false, error: String(error) };
+
+  await recordAuditEvent({
+    event_type: decision === 'ACCEPTED' ? 'SERVICE_REPORT_ACCEPTED' : 'SERVICE_REPORT_REJECTED',
+    object_type: 'service_reports',
+    object_id: reportId,
+    actor_id: session.personId,
+    actor_type: 'HUMAN',
+    before_state: { status: existing.status },
+    after_state: patch,
+    reason: rejectionReason?.trim(),
+  }).catch(() => {});
+
+  return { success: true, report: { ...existing, ...patch } as ServiceReport };
+}
+
 export async function listServiceReportsForVisit(visitId: string, _session: UserSession): Promise<ServiceReport[]> {
-  const { data } = await dbQuery<ServiceReport[]>(`service_reports?visit_id=eq.${visitId}&order=created_at.desc&select=*`);
+  const { data } = await dbQuery<ServiceReport[]>(`service_reports?visit_id=eq.${encodeURIComponent(visitId)}&order=created_at.desc&select=*`);
   return data || [];
 }
 
@@ -1097,11 +1164,11 @@ export async function evaluateWorkOrderPostVisit(
 }> {
   // Check if there are open defects with recommendation = QUOTE
   const { data: defects } = await dbQuery<any[]>(
-    `defects?work_order_id=eq.${workOrderId}&recommended_action=eq.QUOTE&select=id`
+    `defects?work_order_id=eq.${encodeURIComponent(workOrderId)}&recommended_action=eq.QUOTE&select=id`
   );
 
   if (defects && defects.length > 0) {
-    await dbQuery<any>(`work_orders?id=eq.${workOrderId}`, {
+    await dbQuery<any>(`work_orders?id=eq.${encodeURIComponent(workOrderId)}`, {
       method: 'PATCH',
       body: JSON.stringify({ status: 'COMPLETED', disposition_state: 'AWAITING_QUOTE', updated_at: new Date().toISOString() }),
     });
@@ -1122,7 +1189,7 @@ export async function evaluateWorkOrderPostVisit(
   }
 
   // If no blockers, mark Work Order COMPLETED
-  await dbQuery<any>(`work_orders?id=eq.${workOrderId}`, {
+  await dbQuery<any>(`work_orders?id=eq.${encodeURIComponent(workOrderId)}`, {
     method: 'PATCH',
     body: JSON.stringify({ status: 'COMPLETED', updated_at: new Date().toISOString() }),
   });
@@ -1182,7 +1249,7 @@ export async function processOfflineSyncQueue(
 // ─────────────────────────────────────────────────────────────
 
 export async function listNotificationsForUser(personId: string, unreadOnly = false): Promise<any[]> {
-  let endpoint = `notifications?recipient_person_id=eq.${personId}&order=created_at.desc&select=*`;
+  let endpoint = `notifications?recipient_person_id=eq.${encodeURIComponent(personId)}&order=created_at.desc&select=*`;
   if (unreadOnly) endpoint += '&is_read=eq.false';
   const { data } = await dbQuery<any[]>(endpoint);
   return data || [];
@@ -1190,6 +1257,6 @@ export async function listNotificationsForUser(personId: string, unreadOnly = fa
 
 export async function markNotificationRead(notificationId: string, session: UserSession): Promise<{ success: boolean }> {
   if (!session) return { success: false };
-  await dbQuery<any>(`notifications?id=eq.${notificationId}`, { method: 'PATCH', body: JSON.stringify({ is_read: true, read_at: new Date().toISOString() }) });
+  await dbQuery<any>(`notifications?id=eq.${encodeURIComponent(notificationId)}`, { method: 'PATCH', body: JSON.stringify({ is_read: true, read_at: new Date().toISOString() }) });
   return { success: true };
 }

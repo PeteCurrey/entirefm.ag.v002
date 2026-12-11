@@ -11,13 +11,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 export const AI_RESOURCES_CONTENT: Record<string, ContentRecord> = {
   '/resources/ai-in-facilities-management': {
     path: '/resources/ai-in-facilities-management',
-    title: 'AI in Facilities Management: Practical Guide for FM Teams | Entire FM',
+    title: 'AI in Facilities Management: Practical Guide for FM Teams | TAFM',
     metaDescription: 'An authoritative, fluff-free guide to artificial intelligence in commercial facilities management. Predictive maintenance, CAFM automation, energy analytics and governance.',
     h1: 'AI in Facilities Management',
     eyebrow: 'Technical & Operational Guide',
     heroIntro: 'A practical, engineering-led examination of artificial intelligence in commercial estate operations, facilities management software, and building maintenance.',
     heroDescription: 'Cutting through vendor marketing to explain what machine learning, language models, predictive analytics, and autonomous agents actually deliver for property managers, estates directors, and engineering teams today.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     historicIntent: 'Search intent for AI applications in facilities management, commercial estate technology and building automation',
     primaryIntent: 'AI in facilities management',
     secondaryIntents: [
@@ -93,8 +93,8 @@ export const AI_RESOURCES_CONTENT: Record<string, ContentRecord> = {
         answer: 'Data hygiene. Most commercial estates suffer from fragmented asset registers, inconsistent equipment naming, missing serial numbers, and unstandardised failure codes. Without clean, structured baseline data, AI algorithms generate false positives and incorrect routing.'
       },
       {
-        question: 'How is EntireCAFM approaching AI capabilities?',
-        answer: 'EntireCAFM is focused on practical, high-utility automation: automated helpdesk ticket classification, intelligent contractor routing, and automated compliance calendar reminders. We distinguish clearly between live features and long-term industry research.'
+        question: 'How is TAFM CAFM approaching AI capabilities?',
+        answer: 'TAFM CAFM is focused on practical, high-utility automation: automated helpdesk ticket classification, intelligent contractor routing, and automated compliance calendar reminders. We distinguish clearly between live features and long-term industry research.'
       }
     ],
     breadcrumbs: [
@@ -130,13 +130,13 @@ export const AI_RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/resources/ai-in-facilities-management/predictive-maintenance': {
     path: '/resources/ai-in-facilities-management/predictive-maintenance',
-    title: 'AI Predictive Maintenance in Facilities Management | Entire FM',
+    title: 'AI Predictive Maintenance in Facilities Management | TAFM',
     metaDescription: 'How predictive maintenance uses IoT vibration, BMS sensors, and machine learning to detect equipment degradation alongside statutory PPM schedules.',
     h1: 'AI Predictive Maintenance in Facilities Management',
     eyebrow: 'Asset Engineering & Reliability',
     heroIntro: 'An engineering perspective on machine-learning-driven condition monitoring, failure prediction, and its true relationship with Planned Preventative Maintenance (PPM).',
     heroDescription: 'Explore the mechanics of sensor-driven anomaly detection, vibration analysis, BMS trend parsing, and where predictive models succeed (and fail) across commercial plant.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-security-access-control.jpg',
     historicIntent: 'Search intent for predictive maintenance algorithms, condition-based monitoring, and FM asset reliability',
     primaryIntent: 'predictive maintenance facilities management',
     secondaryIntents: [
@@ -205,13 +205,13 @@ export const AI_RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/resources/ai-in-facilities-management/ai-helpdesk-work-orders': {
     path: '/resources/ai-in-facilities-management/ai-helpdesk-work-orders',
-    title: 'AI in the FM Helpdesk: From Request to Work Order | Entire FM',
+    title: 'AI in the FM Helpdesk: From Request to Work Order | TAFM',
     metaDescription: 'How natural language processing and AI triage automate tenant ticket intake, asset identification, priority routing, and human escalation safeguards.',
     h1: 'AI in the FM Helpdesk: From Request to Work Order',
     eyebrow: 'Helpdesk & Service Desk Operations',
     heroIntro: 'Transforming unstructured tenant emails and portal requests into accurate, pre-scoped work orders using natural language processing and intelligent routing.',
     heroDescription: 'An operational breakdown of automated issue classification, location parsing, trade selection, duplicate detection, and the critical human-in-the-loop safeguards required for building safety.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-facade-detail.jpg',
     historicIntent: 'Search intent for automated helpdesk triage, CAFM ticket classification, and FM dispatch workflows',
     primaryIntent: 'AI FM helpdesk work orders',
     secondaryIntents: [
@@ -268,23 +268,23 @@ export const AI_RESOURCES_CONTENT: Record<string, ContentRecord> = {
       '/resources/ai-in-facilities-management',
       '/resources/ai-in-facilities-management/ai-cafm'
     ],
-    conversionGoal: 'Showcase EntireFM 24/7 helpdesk capabilities and technology-driven service desk efficiency.',
+    conversionGoal: 'Showcase TAFM 24/7 helpdesk capabilities and technology-driven service desk efficiency.',
     verificationRequirements: ['Detailed emergency escalation protocols', 'Step-by-step triage diagram'],
     contentStatus: 'COMPLETE'
   },
 
   '/resources/ai-in-facilities-management/ai-cafm': {
     path: '/resources/ai-in-facilities-management/ai-cafm',
-    title: 'AI and CAFM: How Facilities Management Software Is Changing | Entire FM',
-    metaDescription: 'Traditional CAFM vs AI-enhanced CAFM. Natural language asset interrogation, automated scheduling, exception reporting, and EntireCAFM technology.',
+    title: 'AI and CAFM: How Facilities Management Software Is Changing | TAFM',
+    metaDescription: 'Traditional CAFM vs AI-enhanced CAFM. Natural language asset interrogation, automated scheduling, exception reporting, and TAFM CAFM technology.',
     h1: 'AI and CAFM: The Evolution of Facilities Software',
     eyebrow: 'Software & Technology Architecture',
     heroIntro: 'How modern Computer-Aided Facility Management (CAFM) systems are integrating machine learning, vector search, and intelligent workflow automation.',
     heroDescription: 'A technical evaluation of modern CAFM architecture, comparing legacy relational databases with AI-enhanced platforms that parse documents, predict SLA breaches, and automate supplier coordination.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-london-commercial-estates.jpg',
     historicIntent: 'Search intent for AI CAFM software, smart facilities management platforms, and CAFM roadmap',
     primaryIntent: 'AI CAFM software',
-    secondaryIntents: ['smart CAFM platforms', 'next generation CAFM', 'EntireCAFM technology', 'CAFM automation'],
+    secondaryIntents: ['smart CAFM platforms', 'next generation CAFM', 'TAFM CAFM technology', 'CAFM automation'],
     pageType: 'company',
     historicTopics: ['CAFM software', 'Facilities management technology', 'IWMS', 'Asset tracking'],
     requiredSections: ['hero', 'legacy-vs-modern', 'core-capabilities', 'entirecafm-vision', 'faq', 'cta'],
@@ -294,8 +294,8 @@ export const AI_RESOURCES_CONTENT: Record<string, ContentRecord> = {
         body: 'Legacy CAFM systems operate as passive data repositories, requiring users to click through deep menu hierarchies to log tickets, find assets, or run reports. AI-enhanced CAFM transforms this into an active operational engine capable of natural-language querying ("Show all chillers due F-Gas inspection in Q3 with outstanding remedials"), proactive SLA breach warnings, and automatic contractor performance scoring.'
       },
       {
-        heading: 'EntireCAFM: Practical Innovation Rooted in Field Engineering',
-        body: 'At EntireFM, EntireCAFM is built from direct operational contractor experience rather than abstract software design. We focus on high-reliability features that eliminate manual friction: automated compliance certificate attachment, instant asset history lookups for mobile engineers, and transparent client reporting dashboards.'
+        heading: 'TAFM CAFM: Practical Innovation Rooted in Field Engineering',
+        body: 'At TAFM, TAFM CAFM is built from direct operational contractor experience rather than abstract software design. We focus on high-reliability features that eliminate manual friction: automated compliance certificate attachment, instant asset history lookups for mobile engineers, and transparent client reporting dashboards.'
       }
     ],
     capabilities: [
@@ -333,20 +333,20 @@ export const AI_RESOURCES_CONTENT: Record<string, ContentRecord> = {
       '/resources/ai-in-facilities-management/fm-data-readiness',
       '/tools/ppm-schedule-builder'
     ],
-    conversionGoal: 'Demonstrate EntireCAFM software superiority and client transparency.',
-    verificationRequirements: ['Clean separation of industry trends vs EntireCAFM current live features'],
+    conversionGoal: 'Demonstrate TAFM CAFM software superiority and client transparency.',
+    verificationRequirements: ['Clean separation of industry trends vs TAFM CAFM current live features'],
     contentStatus: 'COMPLETE'
   },
 
   '/resources/ai-in-facilities-management/energy-optimisation': {
     path: '/resources/ai-in-facilities-management/energy-optimisation',
-    title: 'AI Energy Optimisation in Commercial Buildings | Entire FM',
+    title: 'AI Energy Optimisation in Commercial Buildings | TAFM',
     metaDescription: 'How machine learning algorithms analyse BMS telemetry, weather forecasts, and occupancy data to eliminate commercial building energy waste.',
     h1: 'AI Energy Optimisation in Commercial Buildings',
     eyebrow: 'Sustainability & Energy Engineering',
     heroIntro: 'Leveraging algorithmic building controls, weather regression, and occupancy tracking to drive down kWh consumption and carbon emissions across commercial estates.',
     heroDescription: 'A balanced engineering assessment of AI energy management systems, HVAC setpoint modulation, peak demand shaving, and the operational constraints of older commercial building fabric.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-london-commercial-estates.jpg',
     historicIntent: 'Search intent for building energy AI, smart HVAC optimisation, and commercial decarbonisation analytics',
     primaryIntent: 'AI commercial building energy optimisation',
     secondaryIntents: [
@@ -410,13 +410,13 @@ export const AI_RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/resources/ai-in-facilities-management/digital-twins': {
     path: '/resources/ai-in-facilities-management/digital-twins',
-    title: 'Digital Twins in Facilities Management: Realities & Value | Entire FM',
+    title: 'Digital Twins in Facilities Management: Realities & Value | TAFM',
     metaDescription: 'A grounded guide to digital twins in building operations. BIM models vs Digital Twins vs CAFM vs BMS vs AI: practical value vs over-engineering.',
     h1: 'Digital Twins in Facilities Management',
     eyebrow: 'Building Information & Operational Models',
     heroIntro: 'De-mystifying 3D digital twins in commercial estate management: where spatial models add genuine operational value and where simpler CAFM data suffices.',
     heroDescription: 'An objective breakdown of 3D spatial geometry, IoT telemetry integration, Building Information Modelling (BIM), and the total cost of ownership required to maintain a digital twin throughout a building lifecycle.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-facade-detail.jpg',
     historicIntent: 'Search intent for digital twin facilities management, BIM to FM handover, and 3D building models',
     primaryIntent: 'digital twins facilities management',
     secondaryIntents: ['BIM to CAFM integration', 'building digital twin reality', 'smart building spatial models', 'digital twin ROI FM'],
@@ -475,13 +475,13 @@ export const AI_RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/resources/ai-in-facilities-management/ai-agents': {
     path: '/resources/ai-in-facilities-management/ai-agents',
-    title: 'AI Agents in Facilities Management: Practical Applications | Entire FM',
+    title: 'AI Agents in Facilities Management: Practical Applications | TAFM',
     metaDescription: 'What autonomous AI agents actually mean for commercial FM. Helpdesk, planning, compliance evidence, contractor coordination, and governance controls.',
     h1: 'AI Agents in Facilities Management',
     eyebrow: 'Autonomous Workflows & Multi-Agent Architecture',
     heroIntro: 'Beyond chatbots: how autonomous AI agents execute multi-step facilities tasks across helpdesk triage, compliance tracking, and contractor coordination.',
     heroDescription: 'An operational guide to agentic workflows in building management, explaining goal-directed execution, API tool usage, permission boundaries, and the human oversight necessary for safe operation.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     historicIntent: 'Search intent for autonomous AI agents in FM, automated property management workflows, and agentic CAFM',
     primaryIntent: 'AI agents facilities management',
     secondaryIntents: [
@@ -538,20 +538,20 @@ export const AI_RESOURCES_CONTENT: Record<string, ContentRecord> = {
       '/resources/ai-in-facilities-management/ai-helpdesk-work-orders',
       '/compliance'
     ],
-    conversionGoal: 'Demonstrate EntireFM operational efficiency and cutting-edge process automation.',
+    conversionGoal: 'Demonstrate TAFM operational efficiency and cutting-edge process automation.',
     verificationRequirements: ['Explicit boundaries and human approval checkpoints documented'],
     contentStatus: 'COMPLETE'
   },
 
   '/resources/ai-in-facilities-management/computer-vision': {
     path: '/resources/ai-in-facilities-management/computer-vision',
-    title: 'Computer Vision in Facilities Management & Inspection | Entire FM',
+    title: 'Computer Vision in Facilities Management & Inspection | TAFM',
     metaDescription: 'How computer vision transforms drone facade inspections, thermal imaging, meter readings, and asset defect detection across commercial estates.',
     h1: 'Computer Vision in Facilities Management',
     eyebrow: 'Visual AI & Condition Inspection',
     heroIntro: 'Automating visual estate condition surveys, drone roof inspections, thermal leak detection, and mechanical wear identification using convolutional neural networks.',
     heroDescription: 'A technical exploration of computer vision in facilities engineering, from high-resolution drone photogrammetry on historic facades to automated gauge digitisation in plantrooms.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-london-commercial-estates.jpg',
     historicIntent: 'Search intent for computer vision building inspection, drone roof analysis AI, and thermal image defect detection',
     primaryIntent: 'computer vision facilities management',
     secondaryIntents: [
@@ -615,13 +615,13 @@ export const AI_RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/resources/ai-in-facilities-management/ai-compliance': {
     path: '/resources/ai-in-facilities-management/ai-compliance',
-    title: 'AI and Statutory Compliance in Facilities Management | Entire FM',
+    title: 'AI and Statutory Compliance in Facilities Management | TAFM',
     metaDescription: 'How document intelligence helps FM teams manage certificates, audit trails, and compliance calendars without compromising legal accountability.',
     h1: 'AI & Statutory Compliance in Facilities Management',
     eyebrow: 'Statutory Governance & Document Intelligence',
     heroIntro: 'Leveraging document AI to search compliance archives, extract remedial actions, and map certificates to assets while maintaining strict legal accountability.',
     heroDescription: 'A compliance-first analysis of natural language document processing, certificate validation, and digital audit trails under UK health and safety legislation.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     historicIntent: 'Search intent for AI statutory compliance FM, compliance certificate OCR, and safety document management',
     primaryIntent: 'AI statutory compliance facilities management',
     secondaryIntents: [
@@ -680,20 +680,20 @@ export const AI_RESOURCES_CONTENT: Record<string, ContentRecord> = {
       '/tools/compliance-calendar',
       '/resources/ai-in-facilities-management'
     ],
-    conversionGoal: 'Position EntireFM as the premier compliance partner backed by robust digital systems.',
+    conversionGoal: 'Position TAFM as the premier compliance partner backed by robust digital systems.',
     verificationRequirements: ['Prominent statutory disclaimer: AI does not replace the Competent Person'],
     contentStatus: 'COMPLETE'
   },
 
   '/resources/ai-in-facilities-management/fm-data-readiness': {
     path: '/resources/ai-in-facilities-management/fm-data-readiness',
-    title: 'Is Your FM Data Ready for AI? Data Quality Guide | Entire FM',
+    title: 'Is Your FM Data Ready for AI? Data Quality Guide | TAFM',
     metaDescription: 'Why asset register quality, hierarchy, and failure coding determine AI success. An operational data audit guide and readiness checklist for FM teams.',
     h1: 'Is Your FM Data Ready for AI?',
     eyebrow: 'Data Architecture & Estate Asset Registers',
     heroIntro: 'Why artificial intelligence fails without clean asset data: a practical guide to auditing asset registers, naming hierarchies, and maintenance histories.',
     heroDescription: 'Step-by-step guidance on transforming fragmented spreadsheets, legacy CAFM databases, and unstructured document silos into a standardised data foundation ready for machine learning.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-fleet-van.jpg',
     historicIntent: 'Search intent for FM asset data quality, AI data readiness checklist, and CAFM data cleaning',
     primaryIntent: 'FM data readiness for AI',
     secondaryIntents: [
@@ -757,13 +757,13 @@ export const AI_RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/resources/ai-in-facilities-management/ai-governance': {
     path: '/resources/ai-in-facilities-management/ai-governance',
-    title: 'AI Governance & Cybersecurity in Facilities Management | Entire FM',
+    title: 'AI Governance & Cybersecurity in Facilities Management | TAFM',
     metaDescription: 'Data privacy, OT cybersecurity, and risk management when adopting AI in FM. Includes 10 critical questions to ask AI software suppliers.',
     h1: 'AI Governance & Cybersecurity in Facilities Management',
     eyebrow: 'Cybersecurity, Privacy & Vendor Risk',
     heroIntro: 'Managing cybersecurity risk, tenant data privacy, and vendor accountability when implementing artificial intelligence across commercial estate systems.',
     heroDescription: 'An executive procurement framework covering operational technology (OT) security, data residency, model training isolation, and a 10-point vendor questionnaire for FM buyers.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
     historicIntent: 'Search intent for FM AI governance, smart building cybersecurity, and AI software procurement questions',
     primaryIntent: 'AI governance facilities management',
     secondaryIntents: [

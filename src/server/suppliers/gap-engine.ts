@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPPLY CHAIN DETERMINISTIC GAP ENGINE
+ * TAFM SUPPLY CHAIN DETERMINISTIC GAP ENGINE
  * ===============================================
  * Analyzes active verified supplier coverage against defined Coverage Targets
  * to detect coverage deficits, single-supplier concentration risks, and 24/7 voids.

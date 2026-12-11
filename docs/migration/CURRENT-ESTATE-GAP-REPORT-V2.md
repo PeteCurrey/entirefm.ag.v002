@@ -1,4 +1,4 @@
-# ENTIREFM — CURRENT-ESTATE GAP REPORT (V2)
+# TAFM — CURRENT-ESTATE GAP REPORT (V2)
 ## Genuine Live Production Crawl & Migration Reconciliation
 
 **Generated:** 2026-08-22 19:18:00 UTC  
@@ -9,7 +9,7 @@
 
 ## 1. Genuine HTTP Live Crawl Findings
 
-In Phase 09R.2, an authentic HTTP discovery crawler (`scripts/crawl-live-production-v2.js`) crawled `https://www.entirefm.com`, parsing `robots.txt`, `sitemap.xml`, the HTML sitemap (`/sitemap`), homepage, mega-menus, footer, and 8 key hubs.
+In Phase 09R.2, an authentic HTTP discovery crawler (`scripts/crawl-live-production-v2.js`) crawled `https://www.tafm.co.uk`, parsing `robots.txt`, `sitemap.xml`, the HTML sitemap (`/sitemap`), homepage, mega-menus, footer, and 8 key hubs.
 
 ```text
 ══════════════════════════════════════════════════════════════
@@ -26,7 +26,7 @@ In Phase 09R.2, an authentic HTTP discovery crawler (`scripts/crawl-live-product
 
 ## 2. Estate Reconciliation Breakdown
 
-Every single one of the 486 discovered URLs has received an authoritative migration decision in [`/docs/migration/FULL-CURRENT-ESTATE-MIGRATION-MAP.csv`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/migration/FULL-CURRENT-ESTATE-MIGRATION-MAP.csv):
+Every single one of the 486 discovered URLs has received an authoritative migration decision in [`/docs/migration/FULL-CURRENT-ESTATE-MIGRATION-MAP.csv`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/migration/FULL-CURRENT-ESTATE-MIGRATION-MAP.csv):
 
 | Migration Strategy | URL Count | Action |
 |---|---|---|
@@ -47,4 +47,4 @@ The old Antigravity site linked to 133 dead programmatic matrix pages (e.g. unbu
 - **Resolution:** All 133 legacy broken links are captured in the redirect manifest and cleanly 301 redirected to relevant parent hubs or the homepage, eliminating dead ends for search engines.
 
 ### C. Hub Route Parity
-The core navigation hubs (`/services`, `/sectors`, `/locations`, `/case-studies`, `/resources`) are registered as active HTTP 200 routes in [`/config/route-registry.json`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/config/route-registry.json) with `CURRENT_LIVE_RETAINED` provenance.
+The core navigation hubs (`/services`, `/sectors`, `/locations`, `/case-studies`, `/resources`) are registered as active HTTP 200 routes in [`/config/route-registry.json`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/config/route-registry.json) with `CURRENT_LIVE_RETAINED` provenance.

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { getSite, updateSite } from '@/server/estate';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -15,8 +16,11 @@ export async function GET(request: NextRequest, { params }: RouteParams) {
       return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
     }
 
+    const permissionDenied = denyWithoutPermission(session, 'estate:read');
+    if (permissionDenied) return permissionDenied;
+
     const { id } = await params;
-    const site = await getSite(id);
+    const site = await getSite(id, session);
     if (!site) {
       return NextResponse.json({ success: false, error: 'Site not found' }, { status: 404 });
     }
@@ -35,8 +39,11 @@ export async function PATCH(request: NextRequest, { params }: RouteParams) {
       return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
     }
 
+    const permissionDenied = denyWithoutPermission(session, 'estate:write');
+    if (permissionDenied) return permissionDenied;
+
     const { id } = await params;
-    const existing = await getSite(id);
+    const existing = await getSite(id, session);
     if (!existing) {
       return NextResponse.json({ success: false, error: 'Site not found' }, { status: 404 });
     }

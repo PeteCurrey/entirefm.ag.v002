@@ -49,7 +49,7 @@ const edges = buildMarkEdges()
   )
   .join('\n');
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${SIZE} ${SIZE}" width="${SIZE}" height="${SIZE}" role="img" aria-label="EntireFM">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${SIZE} ${SIZE}" width="${SIZE}" height="${SIZE}" role="img" aria-label="TAFM">
 ${plates}
   <g stroke="rgba(255,255,255,0.6)" stroke-width="0.5" stroke-linecap="round">
 ${edges}

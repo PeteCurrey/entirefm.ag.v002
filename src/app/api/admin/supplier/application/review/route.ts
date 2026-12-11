@@ -10,10 +10,11 @@ import {
   declineSupplierApplicationAction,
   requestApplicationInformation,
 } from '@/server/suppliers/applications-repo';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export async function POST(req: NextRequest) {
   // ── Authorization guard ──────────────────────────────────────────────────────
-  // Must be a valid, unexpired session issued to an internal EntireFM user.
+  // Must be a valid, unexpired session issued to an internal TAFM user.
   // No granular approval-role check exists elsewhere in this codebase for supplier
   // onboarding actions, so we gate on orgType === 'ENTIREFM' consistent with all
   // other admin API routes (e.g. src/app/api/admin/users/route.ts).
@@ -22,7 +23,10 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
   }
 
-  // Derive the canonical actor identity from the authenticated session.
+  const permissionDenied = denyWithoutPermission(session, 'supply_chain:write');
+  if (permissionDenied) return permissionDenied;
+
+    // Derive the canonical actor identity from the authenticated session.
   // session.email is always present on UserSession; session.name is the display
   // name stored at login time. Both are sourced from the server-verified token —
   // the client cannot supply or override either value.

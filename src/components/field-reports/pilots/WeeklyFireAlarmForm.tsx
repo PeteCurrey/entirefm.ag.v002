@@ -233,7 +233,7 @@ export default function WeeklyFireAlarmForm({
       {/* ── 01 SYSTEM DETAILS ── */}
       <section className="bg-slate-900 border border-slate-800 rounded-xl p-4 sm:p-5 space-y-4">
         <div className="flex items-center gap-2 border-b border-slate-800 pb-3">
-          <span className="w-6 h-6 rounded bg-indigo-950 text-indigo-400 text-xs font-bold flex items-center justify-center">
+          <span className="w-6 h-6 rounded bg-brand-carbon text-brand-electric-bright text-xs font-bold flex items-center justify-center">
             01
           </span>
           <h2 className="text-sm font-bold text-white uppercase tracking-wider flex items-center gap-2">
@@ -250,7 +250,7 @@ export default function WeeklyFireAlarmForm({
               value={panelModel}
               disabled={isReadOnly}
               onChange={(e) => setPanelModel(e.target.value)}
-              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-sm text-white focus:outline-none focus:border-indigo-500 disabled:opacity-60"
+              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-sm text-white focus:outline-none focus:border-brand-electric disabled:opacity-60"
             />
           </div>
           <div>
@@ -260,7 +260,7 @@ export default function WeeklyFireAlarmForm({
               value={category}
               disabled={isReadOnly}
               onChange={(e) => setCategory(e.target.value)}
-              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-sm text-white focus:outline-none focus:border-indigo-500 disabled:opacity-60"
+              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-sm text-white focus:outline-none focus:border-brand-electric disabled:opacity-60"
             />
           </div>
           <div>
@@ -270,7 +270,7 @@ export default function WeeklyFireAlarmForm({
               value={arcStation}
               disabled={isReadOnly}
               onChange={(e) => setArcStation(e.target.value)}
-              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-sm text-white focus:outline-none focus:border-indigo-500 disabled:opacity-60"
+              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-sm text-white focus:outline-none focus:border-brand-electric disabled:opacity-60"
             />
           </div>
         </div>
@@ -279,7 +279,7 @@ export default function WeeklyFireAlarmForm({
       {/* ── 02 PANEL INSPECTION ── */}
       <section className="space-y-3">
         <div className="flex items-center gap-2 px-1">
-          <span className="w-6 h-6 rounded bg-indigo-950 text-indigo-400 text-xs font-bold flex items-center justify-center">
+          <span className="w-6 h-6 rounded bg-brand-carbon text-brand-electric-bright text-xs font-bold flex items-center justify-center">
             02
           </span>
           <h2 className="text-sm font-bold text-white uppercase tracking-wider">
@@ -323,7 +323,7 @@ export default function WeeklyFireAlarmForm({
       <section className="bg-slate-900 border border-slate-800 rounded-xl p-4 sm:p-5 space-y-4">
         <div className="flex items-center justify-between border-b border-slate-800 pb-3">
           <div className="flex items-center gap-2">
-            <span className="w-6 h-6 rounded bg-indigo-950 text-indigo-400 text-xs font-bold flex items-center justify-center">
+            <span className="w-6 h-6 rounded bg-brand-carbon text-brand-electric-bright text-xs font-bold flex items-center justify-center">
               03
             </span>
             <h2 className="text-sm font-bold text-white uppercase tracking-wider">
@@ -334,7 +334,7 @@ export default function WeeklyFireAlarmForm({
             <button
               type="button"
               onClick={handleAddCallPoint}
-              className="text-xs text-indigo-400 hover:text-indigo-300 font-bold flex items-center gap-1"
+              className="text-xs text-brand-electric-bright hover:text-brand-electric-bright font-bold flex items-center gap-1"
             >
               <Plus className="w-3.5 h-3.5" /> Test Another Device
             </button>
@@ -452,7 +452,7 @@ export default function WeeklyFireAlarmForm({
       {/* ── 04 ANCILLARIES ── */}
       <section className="space-y-3">
         <div className="flex items-center gap-2 px-1">
-          <span className="w-6 h-6 rounded bg-indigo-950 text-indigo-400 text-xs font-bold flex items-center justify-center">
+          <span className="w-6 h-6 rounded bg-brand-carbon text-brand-electric-bright text-xs font-bold flex items-center justify-center">
             04
           </span>
           <h2 className="text-sm font-bold text-white uppercase tracking-wider">

@@ -10,7 +10,7 @@ import {
 } from '@/server/suppliers/supplier-auth-store';
 
 export const metadata = {
-  title: 'Supplier Application | EntireFM Partner Network',
+  title: { absolute: 'Supplier Application | TAFM Partner Network' },
   description: 'Complete your supplier qualification, trade accreditation, and company assurance profile.',
 };
 

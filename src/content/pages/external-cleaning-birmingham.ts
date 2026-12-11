@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/external-cleaning-birmingham",
-  "title": "Contract Cleaning Birmingham | Commercial Specialist Services | Entire FM",
+  "title": "Contract Cleaning Birmingham | Commercial Specialist Services | TAFM",
   "metaDescription": "Professional contract cleaning across Birmingham and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
   "h1": "Contract Cleaning in Birmingham & Surrounding Districts",
   "eyebrow": "Birmingham Regional Service Area",
   "heroIntro": "Professional, reliable contract cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Birmingham and surrounding business corridors.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
   "historicIntent": "Historic commercial search intent for external cleaning birmingham",
   "primaryIntent": "external cleaning birmingham services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Reliable Contract Cleaning Solutions Across Birmingham",
-      "body": "Maintaining high workplace presentation and hygiene standards in Birmingham requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+      "body": "Maintaining high workplace presentation and hygiene standards in Birmingham requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
     }
   ],
   "capabilities": [

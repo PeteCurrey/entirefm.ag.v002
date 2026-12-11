@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { listQuotes, createQuoteDirect, createQuoteDraftFromFieldScope } from '@/server/commercial';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -10,7 +11,10 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
   }
 
-  const { searchParams } = new URL(request.url);
+  const permissionDenied = denyWithoutPermission(session, 'commercial:read');
+  if (permissionDenied) return permissionDenied;
+
+    const { searchParams } = new URL(request.url);
   const status = searchParams.get('status') || undefined;
   const clientAccountId = searchParams.get('clientAccountId') || undefined;
   const siteId = searchParams.get('siteId') || undefined;
@@ -25,7 +29,10 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
   }
 
-  try {
+  const permissionDenied = denyWithoutPermission(session, 'quote:create');
+  if (permissionDenied) return permissionDenied;
+
+    try {
     const body = await request.json();
 
     // 1. AI Field Scope creation flow

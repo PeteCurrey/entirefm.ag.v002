@@ -135,7 +135,7 @@ export async function POST(request: Request) {
       // Reject without revealing internal detection specifics
       const genericMsg = risk.flags.includes('TURNSTILE_FAILED')
         ? 'Security verification was not completed. Please refresh and try again.'
-        : 'Registration could not be completed at this time. Please contact community@entirefm.com if you require assistance.';
+        : 'Registration could not be completed at this time. Please contact community@tafm.co.uk if you require assistance.';
 
       return NextResponse.json({ error: genericMsg }, { status: 400 });
     }

@@ -1,7 +1,7 @@
 /**
- * ENTIREFM CENTRAL NOTIFICATIONS SERVICE
+ * TAFM CENTRAL NOTIFICATIONS SERVICE
  * ======================================
- * Central event-driven notification hub for EntireFM Admin.
+ * Central event-driven notification hub for TAFM Admin.
  * Aggregates inbound sales leads, SLA risks, compliance events,
  * and operational workflows with durable persistence and deduplication.
  */
@@ -11,6 +11,7 @@ import { NotificationRecord, NotificationCategory, NotificationSeverity, Notific
 import { listExtendedLeads } from '../growth/store';
 import { listActiveSLARisks, listWorkOrders } from '../work';
 import { listComplianceObligations } from '../compliance';
+import { SYSTEM_SCOPE } from '@/server/identity/scope';
 export { formatRelativeNotificationTime, formatExactNotificationDateTime } from './formatTime';
 
 class MemoryNotificationStore {
@@ -280,7 +281,7 @@ export async function markAllNotificationsRead(category?: NotificationCategory |
     try {
       let endpoint = 'notifications?is_read=eq.false';
       if (category && category !== 'ALL') {
-        endpoint += `&category=eq.${category}`;
+        endpoint += `&category=eq.${encodeURIComponent(category)}`;
       }
       await dbQuery(endpoint, {
         method: 'PATCH',
@@ -366,7 +367,7 @@ export async function syncOperationalNotifications(): Promise<void> {
     }
 
     // 2. Sync Active SLA Risks & Breaches
-    const activeSlaRisks = await listActiveSLARisks().catch(() => []);
+    const activeSlaRisks = await listActiveSLARisks(SYSTEM_SCOPE).catch(() => []);
     const now = Date.now();
 
     for (const wo of activeSlaRisks) {
@@ -444,7 +445,7 @@ export async function syncOperationalNotifications(): Promise<void> {
     }
 
     // 4. Sync Recent Work Orders (New jobs logged within operational window)
-    const recentWorkOrders = await listWorkOrders({ limit: 25 }).catch(() => []);
+    const recentWorkOrders = await listWorkOrders({ scope: SYSTEM_SCOPE, limit: 25 }).catch(() => []);
     for (const wo of recentWorkOrders) {
       const isUrgent = wo.priority === 'P1_CRITICAL';
       const woTimestamp = (wo as any).created_at || (wo as any).updated_at || new Date().toISOString();

@@ -33,17 +33,17 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
 
     const variantStyles = {
       primary:
-        'bg-[#EA580C] text-white hover:bg-[#C2410C] active:bg-[#9A3412] border border-[#EA580C]',
+        'bg-[#FF7A00] text-white hover:bg-[#E86A00] active:bg-[#C25800] border border-[#FF7A00]',
       secondary:
-        'bg-[#FAFAF8] text-[#111111] hover:bg-[#F0F0EE] active:bg-[#E8E8E5] border border-[#E8E8E5]',
+        'bg-[#FBFBFA] text-[#0b132b] hover:bg-[#EFF0F3] active:bg-[#E4E7ED] border border-[#E4E7ED]',
       outline:
-        'bg-[#FFFFFF] text-[#111111] hover:bg-[#FAFAF8] hover:border-[#D4D4D0] active:bg-[#F0F0EE] border border-[#E8E8E5]',
+        'bg-[#FFFFFF] text-[#0b132b] hover:bg-[#FBFBFA] hover:border-[#CFD5E0] active:bg-[#EFF0F3] border border-[#E4E7ED]',
       ghost:
-        'bg-transparent text-[#6D6D68] hover:text-[#111111] hover:bg-[#FAFAF8] active:bg-[#F0F0EE]',
+        'bg-transparent text-[#566378] hover:text-[#0b132b] hover:bg-[#FBFBFA] active:bg-[#EFF0F3]',
       danger:
         'bg-[#FEF2F2] text-[#B91C1C] hover:bg-[#FEE2E2] active:bg-[#FECACA] border border-[#FECACA]',
       icon:
-        'h-8 w-8 p-0 bg-[#FFFFFF] text-[#6D6D68] hover:text-[#111111] hover:bg-[#FAFAF8] border border-[#E8E8E5] rounded-[6px]',
+        'h-8 w-8 p-0 bg-[#FFFFFF] text-[#566378] hover:text-[#0b132b] hover:bg-[#FBFBFA] border border-[#E4E7ED] rounded-[6px]',
     };
 
     return (

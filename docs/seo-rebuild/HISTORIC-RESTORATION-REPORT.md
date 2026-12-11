@@ -1,5 +1,5 @@
 # HISTORIC SEO ESTATE RESTORATION REPORT
-## EntireFM SEO Recovery Rebuild — Phase 04
+## TAFM SEO Recovery Rebuild — Phase 04
 **Generated:** 2026-08-22  
 **Status: COMPLETE — 100% OF HISTORIC ESTATE RESTORED**  
 
@@ -28,17 +28,17 @@ Every protected historic London route has been restored with unique search inten
 
 | URL | Primary Search Intent | H1 | Title | Conversion Focus | Status |
 |---|---|---|---|---|---|
-| `/commercial-cleaning-london` | commercial cleaning London | Commercial Cleaning London | Commercial Cleaning London | Specialist Commercial Services | Entire FM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
-| `/contract-cleaning-london` | contract cleaning London | Contract Cleaning London | Contract Cleaning London | Specialist Commercial Services | Entire FM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
-| `/external-cleaning-london` | external cleaning London | External Cleaning London | External Cleaning London | Specialist Commercial Services | Entire FM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
-| `/facilities-management-london` | Facilities management London planned maintenance | Facilities Management London — Total Estate Maintenance & Compliance | Facilities Management London | Planned Maintenance & Compliance | Entire FM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
-| `/facilities-management-services-lond` | facilities management services lond entire fm | Facilities Management Services Lond | Facilities Management Services Lond | Entire FM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
-| `/fm-london` | 24/7 FM London facilities management | FM London — 24/7 Facilities Management & Emergency Engineering | FM London | 24/7 Facilities Management & Rapid Response | Entire FM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
-| `/industrial-cleaning-london` | industrial cleaning London | Industrial Cleaning London | Industrial Cleaning London | Specialist Commercial Services | Entire FM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
-| `/london-facilities-management` | London facilities management corporate managing agents | London Facilities Management — Strategic Estate Governance & Managing Agent Solutions | London Facilities Management | Managing Agents & Corporate Estates | Entire FM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
-| `/london-facilities-management-areas` | Facilities management London | London Facilities Management & Building Maintenance | London Facilities Management | Commercial Property Maintenance | Entire FM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
-| `/office-cleaning-london` | office cleaning London | Office Cleaning London | Office Cleaning London | Specialist Commercial Services | Entire FM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
-| `/pressure-washing-london` | pressure washing London | Pressure Washing London | Pressure Washing London | Specialist Commercial Services | Entire FM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
+| `/commercial-cleaning-london` | commercial cleaning London | Commercial Cleaning London | Commercial Cleaning London | Specialist Commercial Services | TAFM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
+| `/contract-cleaning-london` | contract cleaning London | Contract Cleaning London | Contract Cleaning London | Specialist Commercial Services | TAFM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
+| `/external-cleaning-london` | external cleaning London | External Cleaning London | External Cleaning London | Specialist Commercial Services | TAFM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
+| `/facilities-management-london` | Facilities management London planned maintenance | Facilities Management London — Total Estate Maintenance & Compliance | Facilities Management London | Planned Maintenance & Compliance | TAFM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
+| `/facilities-management-services-lond` | facilities management services lond TAFM | Facilities Management Services Lond | Facilities Management Services Lond | TAFM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
+| `/fm-london` | 24/7 FM London facilities management | FM London — 24/7 Facilities Management & Emergency Engineering | FM London | 24/7 Facilities Management & Rapid Response | TAFM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
+| `/industrial-cleaning-london` | industrial cleaning London | Industrial Cleaning London | Industrial Cleaning London | Specialist Commercial Services | TAFM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
+| `/london-facilities-management` | London facilities management corporate managing agents | London Facilities Management — Strategic Estate Governance & Managing Agent Solutions | London Facilities Management | Managing Agents & Corporate Estates | TAFM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
+| `/london-facilities-management-areas` | Facilities management London | London Facilities Management & Building Maintenance | London Facilities Management | Commercial Property Maintenance | TAFM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
+| `/office-cleaning-london` | office cleaning London | Office Cleaning London | Office Cleaning London | Specialist Commercial Services | TAFM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
+| `/pressure-washing-london` | pressure washing London | Pressure Washing London | Pressure Washing London | Specialist Commercial Services | TAFM | Embedded RFQ + 24/7 Helpdesk Phone | RESTORED ✓ |
 
 ### Detailed Intent Differentiation for the Three Protected London Pages:
 
@@ -62,51 +62,51 @@ Every protected historic London route has been restored with unique search inten
 ## 3. Historic Service Silos Restored
 
 ### A. Hard FM & Building Services
-* `/aerial-drone-building-inspection` — **Aerial Drone Building Inspection** (aerial drone building inspection entire fm)
-* `/building-inspecting-testing` — **Building Inspecting Testing** (building inspecting testing entire fm)
-* `/building-maintenance` — **Building Maintenance** (building maintenance entire fm)
-* `/fire-emergency-systems` — **Fire Emergency Systems** (fire emergency systems entire fm)
-* `/fm-technical-services` — **Fm Technical Services** (fm technical services entire fm)
-* `/gates-barriers` — **Gates Barriers** (gates barriers entire fm)
-* `/hard-services` — **Hard Services** (hard services entire fm)
+* `/aerial-drone-building-inspection` — **Aerial Drone Building Inspection** (aerial drone building inspection TAFM)
+* `/building-inspecting-testing` — **Building Inspecting Testing** (building inspecting testing TAFM)
+* `/building-maintenance` — **Building Maintenance** (building maintenance TAFM)
+* `/fire-emergency-systems` — **Fire Emergency Systems** (fire emergency systems TAFM)
+* `/fm-technical-services` — **Fm Technical Services** (fm technical services TAFM)
+* `/gates-barriers` — **Gates Barriers** (gates barriers TAFM)
+* `/hard-services` — **Hard Services** (hard services TAFM)
 * `/hvac-contractor` — **Commercial HVAC Contractor — Heating, Ventilation & Air Conditioning** (Commercial HVAC contractor UK)
 * `/mechanical-electrical` — **Mechanical & Electrical (M&E) Services** (Mechanical and electrical contractor UK)
-* `/mechanical-electrical/access-control` — **Mechanical Electrical/Access Control** (mechanical electrical/access control entire fm)
-* `/mechanical-electrical/emergency-light-testing` — **Mechanical Electrical/Emergency Light Testing** (mechanical electrical/emergency light testing entire fm)
-* `/media-digital-displays` — **Media Digital Displays** (media digital displays entire fm)
-* `/plumbing-gas` — **Plumbing Gas** (plumbing gas entire fm)
+* `/mechanical-electrical/access-control` — **Mechanical Electrical/Access Control** (mechanical electrical/access control TAFM)
+* `/mechanical-electrical/emergency-light-testing` — **Mechanical Electrical/Emergency Light Testing** (mechanical electrical/emergency light testing TAFM)
+* `/media-digital-displays` — **Media Digital Displays** (media digital displays TAFM)
+* `/plumbing-gas` — **Plumbing Gas** (plumbing gas TAFM)
 * `/ppm` — **Planned Preventative Maintenance (PPM) Services** (Planned preventative maintenance FM UK)
-* `/safety-critical-emergency-systems` — **Safety Critical Emergency Systems** (safety critical emergency systems entire fm)
-* `/working-at-heights` — **Working At Heights** (working at heights entire fm)
+* `/safety-critical-emergency-systems` — **Safety Critical Emergency Systems** (safety critical emergency systems TAFM)
+* `/working-at-heights` — **Working At Heights** (working at heights TAFM)
 
 ### B. Soft FM & Specialist Cleaning Silo
-* `/bocker-crane-hire` — **Bocker Crane Hire** (bocker crane hire entire fm)
-* `/caretaker` — **Caretaker** (caretaker entire fm)
-* `/carpark-management` — **Carpark Management** (carpark management entire fm)
-* `/cleaning-services` — **Cleaning Services** (cleaning services entire fm)
-* `/concierge-services` — **Concierge Services** (concierge services entire fm)
-* `/contract-cleaning` — **Contract Cleaning** (contract cleaning entire fm)
-* `/education-cleaning` — **Education Cleaning** (education cleaning entire fm)
-* `/grounds-maintenance` — **Grounds Maintenance** (grounds maintenance entire fm)
-* `/hot-tub-relocation` — **Hot Tub Relocation** (hot tub relocation entire fm)
+* `/bocker-crane-hire` — **Bocker Crane Hire** (bocker crane hire TAFM)
+* `/caretaker` — **Caretaker** (caretaker TAFM)
+* `/carpark-management` — **Carpark Management** (carpark management TAFM)
+* `/cleaning-services` — **Cleaning Services** (cleaning services TAFM)
+* `/concierge-services` — **Concierge Services** (concierge services TAFM)
+* `/contract-cleaning` — **Contract Cleaning** (contract cleaning TAFM)
+* `/education-cleaning` — **Education Cleaning** (education cleaning TAFM)
+* `/grounds-maintenance` — **Grounds Maintenance** (grounds maintenance TAFM)
+* `/hot-tub-relocation` — **Hot Tub Relocation** (hot tub relocation TAFM)
 * `/industrial-cleaning` — **Specialist Industrial Cleaning Services** (Industrial cleaning services UK)
-* `/internal-cleaning` — **Internal Cleaning** (internal cleaning entire fm)
-* `/landscaping` — **Landscaping** (landscaping entire fm)
-* `/medical-cleaning` — **Medical Cleaning** (medical cleaning entire fm)
-* `/mobile-crane-hire` — **Mobile Crane Hire** (mobile crane hire entire fm)
-* `/mobile-crane-hire/chesterfield` — **Mobile Crane Hire/Chesterfield** (mobile crane hire/chesterfield entire fm)
-* `/mobile-crane-hire/sheffield` — **Mobile Crane Hire/Sheffield** (mobile crane hire/sheffield entire fm)
-* `/mobile-crane-hire/truck-mount-crane-hire` — **Mobile Crane Hire/Truck Mount Crane Hire** (mobile crane hire/truck mount crane hire entire fm)
-* `/office-cleaning` — **Office Cleaning** (office cleaning entire fm)
-* `/pressure-washing` — **Pressure Washing** (pressure washing entire fm)
-* `/reactive-cleaning-services` — **Reactive Cleaning Services** (reactive cleaning services entire fm)
-* `/residential-cleaning` — **Residential Cleaning** (residential cleaning entire fm)
-* `/retail-cleaning` — **Retail Cleaning** (retail cleaning entire fm)
-* `/security-services` — **Security Services** (security services entire fm)
-* `/soft-services` — **Soft Services** (soft services entire fm)
-* `/vending-supplier` — **Vending Supplier** (vending supplier entire fm)
-* `/washroom-management` — **Washroom Management** (washroom management entire fm)
-* `/window-cleaning` — **Window Cleaning** (window cleaning entire fm)
+* `/internal-cleaning` — **Internal Cleaning** (internal cleaning TAFM)
+* `/landscaping` — **Landscaping** (landscaping TAFM)
+* `/medical-cleaning` — **Medical Cleaning** (medical cleaning TAFM)
+* `/mobile-crane-hire` — **Mobile Crane Hire** (mobile crane hire TAFM)
+* `/mobile-crane-hire/chesterfield` — **Mobile Crane Hire/Chesterfield** (mobile crane hire/chesterfield TAFM)
+* `/mobile-crane-hire/sheffield` — **Mobile Crane Hire/Sheffield** (mobile crane hire/sheffield TAFM)
+* `/mobile-crane-hire/truck-mount-crane-hire` — **Mobile Crane Hire/Truck Mount Crane Hire** (mobile crane hire/truck mount crane hire TAFM)
+* `/office-cleaning` — **Office Cleaning** (office cleaning TAFM)
+* `/pressure-washing` — **Pressure Washing** (pressure washing TAFM)
+* `/reactive-cleaning-services` — **Reactive Cleaning Services** (reactive cleaning services TAFM)
+* `/residential-cleaning` — **Residential Cleaning** (residential cleaning TAFM)
+* `/retail-cleaning` — **Retail Cleaning** (retail cleaning TAFM)
+* `/security-services` — **Security Services** (security services TAFM)
+* `/soft-services` — **Soft Services** (soft services TAFM)
+* `/vending-supplier` — **Vending Supplier** (vending supplier TAFM)
+* `/washroom-management` — **Washroom Management** (washroom management TAFM)
+* `/window-cleaning` — **Window Cleaning** (window cleaning TAFM)
 
 ---
 

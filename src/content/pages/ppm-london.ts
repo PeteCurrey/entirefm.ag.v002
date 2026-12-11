@@ -7,13 +7,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/ppm-london",
-  "title": "Planned Preventative Maintenance London | SFG20 PPM | EntireFM",
-  "metaDescription": "Asset-led planned preventative maintenance across London. SFG20 task specifications, digital asset tagging, 52-week compliance calendars, and EntireCAFM visibility.",
+  "title": "Planned Preventative Maintenance London | SFG20 PPM | TAFM",
+  "metaDescription": "Asset-led planned preventative maintenance across London. SFG20 task specifications, digital asset tagging, 52-week compliance calendars, and TAFM CAFM visibility.",
   "h1": "Planned Preventative Maintenance (PPM) in London",
   "eyebrow": "Asset-Led Maintenance Methodology",
-  "heroIntro": "EntireFM delivers structured Planned Preventative Maintenance (PPM) tailored to commercial property portfolios across Greater London.",
-  "heroDescription": "Moving away from generic checklist maintenance, our asset-led approach barcodes every plant asset, applies SFG20 task specifications, and creates an indisputable 52-week compliance schedule backed by live EntireCAFM portal proof.",
-  "heroImage": "/images/editorial/entirefm-rooftop-plant-night-2000w.webp",
+  "heroIntro": "TAFM delivers structured Planned Preventative Maintenance (PPM) tailored to commercial property portfolios across Greater London.",
+  "heroDescription": "Moving away from generic checklist maintenance, our asset-led approach barcodes every plant asset, applies SFG20 task specifications, and creates an indisputable 52-week compliance schedule backed by live TAFM CAFM portal proof.",
+  "heroImage": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
   "historicIntent": "Commercial search intent for PPM in London",
   "primaryIntent": "planned preventative maintenance london",
   "secondaryIntents": [
@@ -46,8 +46,8 @@ const record: ContentRecord = {
       "body": "In dense London commercial buildings, unexpected plant breakdowns cause immediate tenant disruption and expensive out-of-hours callouts. Proactive maintenance extends asset lifecycles, cuts energy consumption, and prevents statutory non-compliance."
     },
     {
-      "heading": "The 5-Step EntireFM PPM Delivery Model",
-      "body": "Asset Condition Survey → Digital Barcode Tagging → SFG20 Task Assignment → 52-Week Maintenance Calendar → Live EntireCAFM Evidence Logging."
+      "heading": "The 5-Step TAFM PPM Delivery Model",
+      "body": "Asset Condition Survey → Digital Barcode Tagging → SFG20 Task Assignment → 52-Week Maintenance Calendar → Live TAFM CAFM Evidence Logging."
     }
   ],
   "capabilities": [
@@ -76,11 +76,11 @@ const record: ContentRecord = {
   "faqs": [
     {
       "question": "How is a PPM maintenance schedule structured for London buildings?",
-      "answer": "We begin with an on-site asset condition survey, barcoding all mechanical and electrical plant into EntireCAFM, and assigning SFG20 task specifications across a 52-week calendar."
+      "answer": "We begin with an on-site asset condition survey, barcoding all mechanical and electrical plant into TAFM CAFM, and assigning SFG20 task specifications across a 52-week calendar."
     },
     {
       "question": "What tools and digital visibility do clients receive?",
-      "answer": "Clients access the EntireCAFM client portal with real-time job status, planned visit schedules, statutory certificate vaults, and transparent cost tracking."
+      "answer": "Clients access the TAFM CAFM client portal with real-time job status, planned visit schedules, statutory certificate vaults, and transparent cost tracking."
     },
     {
       "question": "How does planned maintenance reduce commercial service charge costs?",

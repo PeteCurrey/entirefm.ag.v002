@@ -1,7 +1,7 @@
 /**
- * ENTIREFM INVITATION CODE TYPES
+ * TAFM INVITATION CODE TYPES
  * ==============================
- * Data structures for controlled EntireFM Invitation Codes waiving contractor
+ * Data structures for controlled TAFM Invitation Codes waiving contractor
  * membership fees to £0, and atomic redemption records.
  */
 

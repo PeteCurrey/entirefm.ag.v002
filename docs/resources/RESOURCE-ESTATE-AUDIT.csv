@@ -9,7 +9,7 @@ URL,Name,Old Build,Current Build,Page Type,Functional,Needs Rebuild,Indexable,Ca
 /tools/tender-brief,FM Tender Brief Generator,Yes,Yes,Procurement Specification,Yes,No,Yes,self,insights,Yes,Yes,Yes,COMPLETE
 /facilities-management-glossary,FM Glossary National A-Z,Yes,Yes,Glossary Directory,Yes,No,Yes,self,glossary,Yes,Yes,Yes,COMPLETE
 /fm-intelligence,FM Intelligence & Market Analysis 2026,Yes,Yes,Market Analysis,Yes,No,Yes,self,insights,Yes,Yes,Yes,COMPLETE
-/academy,EntireFM Academy,Yes,Yes,Training Curriculum,Yes,No,Yes,self,insights,Yes,Yes,Yes,COMPLETE
+/academy,TAFM Academy,Yes,Yes,Training Curriculum,Yes,No,Yes,self,insights,Yes,Yes,Yes,COMPLETE
 /resources/document-vault,FM Document Vault,Yes,Yes,Template Downloads,Yes,No,Yes,self,insights,Yes,Yes,Yes,COMPLETE
 /building-walk,The Building Walk,Yes,Yes,Engineering Walkthroughs,Yes,No,Yes,self,insights,Yes,Yes,Yes,COMPLETE
 /compliance,Compliance Centre Hub,Yes,Yes,Statutory Authority,Yes,No,Yes,self,core,Yes,Yes,Yes,COMPLETE

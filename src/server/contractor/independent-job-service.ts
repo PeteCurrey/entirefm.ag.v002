@@ -1,7 +1,7 @@
 /**
- * ENTIREFM CONTRACTOR INDEPENDENT CUSTOMER & JOB ENGINE
+ * TAFM CONTRACTOR INDEPENDENT CUSTOMER & JOB ENGINE
  * ======================================================
- * Lightweight customer & job management for non-EntireFM independent work.
+ * Lightweight customer & job management for non-TAFM independent work.
  * Complete data isolation per contractor organisation.
  * Supports: Customer -> Sites -> Jobs -> Documents -> History.
  */

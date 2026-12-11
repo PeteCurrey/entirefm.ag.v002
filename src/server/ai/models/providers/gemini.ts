@@ -1,5 +1,5 @@
 /**
- * ENTIREFM GOOGLE GEMINI PROVIDER INTEGRATION
+ * TAFM GOOGLE GEMINI PROVIDER INTEGRATION
  * ===========================================
  * Connects to Google Generative Language API using native fetch.
  * Reads GEMINI_API_KEY from server environment.

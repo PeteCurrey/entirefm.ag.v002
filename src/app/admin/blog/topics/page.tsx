@@ -1,8 +1,9 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { memoryStore } from '@/server/blog/store';
+import { TopicActions } from './TopicActions';
 
-export const metadata: Metadata = { title: 'Topic Opportunities | Blog | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Topic Opportunities | Blog | TAFM Admin' };
 
 export default function TopicsPage() {
   const topics = [...memoryStore.topics].sort((a, b) => b.overallScore - a.overallScore);
@@ -22,7 +23,7 @@ export default function TopicsPage() {
         </div>
         <form action="/api/admin/blog/topics" method="POST">
           <input type="hidden" name="_action" value="DISCOVER" />
-          <button type="submit" className="bg-purple-700 hover:bg-purple-600 text-white px-4 py-2 rounded-lg text-sm font-normal">
+          <button type="submit" className="bg-brand-indigo hover:bg-brand-electric text-white px-4 py-2 rounded-lg text-sm font-normal">
             🔍 Discover New Topics
           </button>
         </form>
@@ -52,7 +53,7 @@ export default function TopicsPage() {
                   {topic.collisionStatus.replace('_', ' ')}
                 </span>
                 <span className={`text-xs px-2 py-0.5 rounded-full ${
-                  topic.status === 'OPPORTUNITY' ? 'bg-purple-900/40 text-purple-300' :
+                  topic.status === 'OPPORTUNITY' ? 'bg-brand-carbon/40 text-brand-electric-bright' :
                   topic.status === 'APPROVED' ? 'bg-emerald-900/40 text-emerald-300' :
                   topic.status === 'GENERATED' ? 'bg-blue-900/40 text-blue-300' :
                   topic.status === 'REJECTED' ? 'bg-red-900/40 text-red-300' :
@@ -70,17 +71,7 @@ export default function TopicsPage() {
               </div>
             )}
             {(topic.status === 'OPPORTUNITY' || topic.status === 'APPROVED') && (
-              <div className="flex gap-2 pt-1">
-                <button className="text-xs bg-emerald-800/40 text-emerald-300 hover:bg-emerald-700/40 px-3 py-1.5 rounded-lg">
-                  ✓ Approve
-                </button>
-                <button className="text-xs bg-blue-800/40 text-blue-300 hover:bg-blue-700/40 px-3 py-1.5 rounded-lg">
-                  ✏️ Generate Draft
-                </button>
-                <button className="text-xs bg-zinc-800 text-zinc-400 hover:bg-zinc-700 px-3 py-1.5 rounded-lg">
-                  ✕ Reject
-                </button>
-              </div>
+              <TopicActions topicId={topic.id} title={topic.title} />
             )}
           </div>
         ))}

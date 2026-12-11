@@ -28,7 +28,7 @@ export function AskEntireFM({ data }: AskEntireFMProps) {
         <div className="relative w-full h-[280px] lg:h-full overflow-hidden">
           <Image
             src={data.imageUrl || "/images/lobby/ask-entirefm-boardroom-advisory.jpg"}
-            alt={data.imageAlt || "EntireFM Technical Advisory"}
+            alt={data.imageAlt || "TAFM Technical Advisory"}
             fill
             className="object-cover object-center transition-all duration-500 ease-in-out brightness-[0.95] group-hover:brightness-100 scale-100 group-hover:scale-[1.02] motion-reduce:transition-none"
           />
@@ -39,7 +39,7 @@ export function AskEntireFM({ data }: AskEntireFMProps) {
         {/* Text Section */}
         <div className="p-6 sm:p-10 lg:p-16 xl:p-20 relative bg-white flex flex-col justify-center">
           <span className="block text-[9px] uppercase tracking-[0.25em] text-brand-electric mb-2 font-medium">
-            ASK ENTIREFM
+            ASK TAFM
           </span>
 
           <div className="relative mt-4 mb-6">
@@ -75,7 +75,7 @@ export function AskEntireFM({ data }: AskEntireFMProps) {
                 EFM
               </div>
               <div className="flex flex-col">
-                <span className="text-[11px] text-brand-graphite font-medium">EntireFM Technical Response</span>
+                <span className="text-[11px] text-brand-graphite font-medium">TAFM Technical Response</span>
               </div>
             </div>
 

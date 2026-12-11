@@ -3,8 +3,8 @@ import { FileText, Download, ShieldCheck, Scale, Wrench } from 'lucide-react';
 import { listSupplierResources } from '@/server/suppliers/store';
 
 export const metadata = {
-  title: 'Supplier Standards & Resources | EntireFM Partner Network',
-  description: 'Download official EntireFM operational standards, RAMS guidance, and Code of Conduct.',
+  title: { absolute: 'Supplier Standards & Resources | TAFM Partner Network' },
+  description: 'Download official TAFM operational standards, RAMS guidance, and Code of Conduct.',
 };
 
 export default async function SupplierResourcesPage() {
@@ -20,7 +20,7 @@ export default async function SupplierResourcesPage() {
           Supplier Standards &amp; Resource Vault
         </h1>
         <p className="text-xs text-slate-500 font-light mt-1">
-          Official EntireFM standards, service report requirements, and health &amp; safety templates.
+          Official TAFM standards, service report requirements, and health &amp; safety templates.
         </p>
       </div>
 

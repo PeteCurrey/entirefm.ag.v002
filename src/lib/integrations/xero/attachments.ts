@@ -1,7 +1,7 @@
 /**
- * ENTIREFM XERO ATTACHMENT SERVICE
+ * TAFM XERO ATTACHMENT SERVICE
  * ==================================
- * Uploads eligible EntireCAFM documents to corresponding Xero invoice attachments.
+ * Uploads eligible TAFM CAFM documents to corresponding Xero invoice attachments.
  *
  * Eligibility rules:
  * - Invoice must already be SYNCED (xero_invoice_id required)

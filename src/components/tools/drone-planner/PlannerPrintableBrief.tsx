@@ -36,9 +36,9 @@ export function PlannerPrintableBrief({
       <div className="flex items-center justify-between border-b-2 border-slate-900 pb-4">
         <div>
           <h1 className="text-xl font-light uppercase tracking-tight text-slate-900">
-            ENTIRE FACILITIES MANAGEMENT
+            TOTAL ASSURED FACILITIES MANAGEMENT
           </h1>
-          <span className="text-xs text-pink-600 font-light uppercase tracking-wider block mt-0.5">
+          <span className="text-xs text-brand-indigo font-light uppercase tracking-wider block mt-0.5">
             DRONE SERVICES DIVISION &bull; COMMERCIAL INSPECTION BRIEF
           </span>
         </div>
@@ -69,8 +69,8 @@ export function PlannerPrintableBrief({
       </div>
 
       {/* Primary Recommended Service & Package */}
-      <div className="p-4 border-2 border-pink-600 rounded space-y-2 bg-pink-50/20">
-        <div className="flex items-center justify-between text-[10px] uppercase font-light text-pink-700">
+      <div className="p-4 border-2 border-brand-indigo rounded space-y-2 bg-brand-tint-50/20">
+        <div className="flex items-center justify-between text-[10px] uppercase font-light text-brand-magenta">
           <span>RECOMMENDED SERVICE</span>
           <span>SCOPE: {recommendation.scopeCategory.toUpperCase()}</span>
         </div>
@@ -82,8 +82,8 @@ export function PlannerPrintableBrief({
         </p>
 
         {recommendation.inspectionPack && (
-          <div className="mt-2 pt-2 border-t border-pink-200">
-            <strong className="text-[10px] font-normal uppercase text-pink-800 block">Recommended Pack:</strong>
+          <div className="mt-2 pt-2 border-t border-brand-tint-200">
+            <strong className="text-[10px] font-normal uppercase text-brand-magenta block">Recommended Pack:</strong>
             <span className="font-light text-slate-900">{recommendation.inspectionPack.title}</span> — {recommendation.inspectionPack.description}
           </div>
         )}
@@ -104,7 +104,7 @@ export function PlannerPrintableBrief({
 
         <div className="space-y-2">
           <h3 className="text-[10px] uppercase font-light text-slate-700 border-b pb-1">
-            EntireFM Remedial Works Alignment
+            TAFM Remedial Works Alignment
           </h3>
           <div className="space-y-1.5 text-slate-700">
             {recommendation.remedialServices.map((rem, idx) => (
@@ -126,8 +126,8 @@ export function PlannerPrintableBrief({
 
       {/* Footer Contact */}
       <div className="flex items-center justify-between border-t border-slate-300 pt-3 text-[10.5px] font-normal text-slate-600">
-        <div>EntireFM &bull; Nationwide UK Delivery</div>
-        <div>Tel: {CONTACT_CONFIG.mainPhone.display} &bull; Web: entirefm.com</div>
+        <div>TAFM &bull; Nationwide UK Delivery</div>
+        <div>Tel: {CONTACT_CONFIG.mainPhone.display} &bull; Web: tafm.co.uk</div>
       </div>
     </div>
   );

@@ -33,7 +33,7 @@ export const STATIC_LOBBY_HOMEPAGE_CURATION: LobbyHomepageCuration = {
   // 5. From The Field photography-led observation
   fromTheFieldSlug: 'rooftop-condenser-vibration-resonance-defect',
 
-  // 6. Ask EntireFM Q&A feature
+  // 6. Ask TAFM Q&A feature
   askEntireFMSlug: 'mobilisation-handover-what-compliance-data-to-demand',
 
   // 7. Worth Attending curated event

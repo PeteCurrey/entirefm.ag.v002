@@ -93,7 +93,7 @@ export function ClientContextSwitcher({
       </button>
 
       {open && (
-        <div className="absolute right-0 mt-2 w-64 rounded-md bg-[#0B1220] border border-white/15 text-white shadow-2xl py-2 z-50 text-xs animate-rise">
+        <div className="absolute right-0 mt-2 w-64 rounded-md bg-[#0B132B] border border-white/15 text-white shadow-2xl py-2 z-50 text-xs animate-rise">
           <div className="px-3 py-1.5 border-b border-white/10">
             <span className="text-[10px] font-semibold uppercase tracking-wider text-neutral-400">
               Active Context

@@ -77,7 +77,7 @@ export function ContractorHeader({
   }, []);
 
   return (
-    <header className="sticky top-0 z-30 border-b border-[#E8E8E5] bg-[#FFFFFF] shadow-xs">
+    <header className="sticky top-0 z-30 border-b border-[#E4E7ED] bg-[#FFFFFF] shadow-xs">
       {/* View-As Banner */}
       {isViewAs && (
         <div className="bg-[#FEF3C7] border-b border-[#FDE68A] px-6 py-2 text-center text-[12px] font-medium text-[#92400E]">
@@ -92,26 +92,26 @@ export function ContractorHeader({
           <Link href="/contractor" className="flex items-center gap-2.5 shrink-0 group">
             <CafmBrandMark size="sm" />
             <div className="flex items-center gap-2">
-              <span className="text-[15px] font-normal tracking-tight text-[#111111]">
-                Entire<span className="text-[#EA580C]">FM</span>
+              <span className="text-[15px] font-normal tracking-tight text-[#0b132b]">
+                T<span className="text-[#FF7A00]">A</span>FM
               </span>
-              <span className="rounded-[4px] border border-[#E8E8E5] bg-[#FAFAF8] px-1.5 py-0.5 text-[9.5px] uppercase font-bold tracking-wider text-[#6D6D68]">
+              <span className="rounded-[4px] border border-[#E4E7ED] bg-[#FBFBFA] px-1.5 py-0.5 text-[9.5px] uppercase font-bold tracking-wider text-[#566378]">
                 Contractor
               </span>
             </div>
           </Link>
 
-          <div className="h-4 w-px bg-[#E8E8E5] hidden sm:block" />
+          <div className="h-4 w-px bg-[#E4E7ED] hidden sm:block" />
 
           {/* Company Selector Dropdown */}
           <div className="relative" ref={dropdownRef}>
             <button
               type="button"
               onClick={() => setIsOrgDropdownOpen(!isOrgDropdownOpen)}
-              className="flex items-center gap-1.5 rounded-[6px] border border-[#E8E8E5] bg-[#FAFAF8] px-2.5 py-1 text-left text-[12px] font-normal text-[#111111] hover:border-[#D4D4D0] hover:bg-[#FFFFFF] transition-all"
+              className="flex items-center gap-1.5 rounded-[6px] border border-[#E4E7ED] bg-[#FBFBFA] px-2.5 py-1 text-left text-[12px] font-normal text-[#0b132b] hover:border-[#CFD5E0] hover:bg-[#FFFFFF] transition-all"
               aria-expanded={isOrgDropdownOpen}
             >
-              <Building2 className="h-3.5 w-3.5 text-[#EA580C] shrink-0" />
+              <Building2 className="h-3.5 w-3.5 text-[#FF7A00] shrink-0" />
               <span className="font-medium truncate max-w-[140px] sm:max-w-[200px]">
                 {contractorOrg.shortDisplayName}
               </span>
@@ -120,17 +120,17 @@ export function ContractorHeader({
 
             {/* Company Info Popover */}
             {isOrgDropdownOpen && (
-              <div className="absolute left-0 top-full mt-1.5 w-80 rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-3.5 shadow-lg z-50 animate-in fade-in slide-in-from-top-1 duration-150">
-                <div className="flex items-start justify-between pb-2.5 border-b border-[#E8E8E5]">
+              <div className="absolute left-0 top-full mt-1.5 w-80 rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-3.5 shadow-lg z-50 animate-in fade-in slide-in-from-top-1 duration-150">
+                <div className="flex items-start justify-between pb-2.5 border-b border-[#E4E7ED]">
                   <div>
                     <span className="text-[10px] uppercase font-bold tracking-wider text-[#9A9A95]">
                       Active Contractor Account
                     </span>
-                    <h4 className="text-[13px] font-semibold text-[#111111] mt-0.5">
+                    <h4 className="text-[13px] font-semibold text-[#0b132b] mt-0.5">
                       {contractorOrg.tradingName || contractorOrg.legalName}
                     </h4>
                     {contractorOrg.tradingName && contractorOrg.tradingName !== contractorOrg.legalName && (
-                      <p className="text-[11px] text-[#6D6D68] mt-0.5">
+                      <p className="text-[11px] text-[#566378] mt-0.5">
                         {contractorOrg.legalName}
                       </p>
                     )}
@@ -141,16 +141,16 @@ export function ContractorHeader({
                   </span>
                 </div>
 
-                <div className="py-2.5 space-y-1.5 text-[11.5px] border-b border-[#E8E8E5]">
-                  <div className="flex items-center justify-between text-[#6D6D68]">
+                <div className="py-2.5 space-y-1.5 text-[11.5px] border-b border-[#E4E7ED]">
+                  <div className="flex items-center justify-between text-[#566378]">
                     <span>Companies House #</span>
-                    <span className="font-medium text-[#111111] font-mono text-[11px]">
+                    <span className="font-medium text-[#0b132b] font-mono text-[11px]">
                       {contractorOrg.companyNumber || '—'}
                     </span>
                   </div>
-                  <div className="flex items-center justify-between text-[#6D6D68]">
+                  <div className="flex items-center justify-between text-[#566378]">
                     <span>Canonical Identity</span>
-                    <span className="font-medium text-[#111111] text-[11px] truncate max-w-[160px]">
+                    <span className="font-medium text-[#0b132b] text-[11px] truncate max-w-[160px]">
                       {contractorOrg.fullDisplayName}
                     </span>
                   </div>
@@ -160,7 +160,7 @@ export function ContractorHeader({
                   <Link
                     href="/contractor/profile"
                     onClick={() => setIsOrgDropdownOpen(false)}
-                    className="text-[11.5px] text-[#EA580C] hover:underline font-medium flex items-center gap-1"
+                    className="text-[11.5px] text-[#FF7A00] hover:underline font-medium flex items-center gap-1"
                   >
                     View Company Profile &rarr;
                   </Link>
@@ -174,21 +174,21 @@ export function ContractorHeader({
         <div className="flex items-center gap-3 sm:gap-4 text-[12.5px]">
           {/* User Name (strictly without raw RBAC code) */}
           <div className="hidden md:flex flex-col text-right">
-            <span className="font-medium text-[#111111] leading-tight">
+            <span className="font-medium text-[#0b132b] leading-tight">
               {user.name}
             </span>
-            <span className="text-[11px] text-[#6D6D68] leading-tight mt-0.5">
+            <span className="text-[11px] text-[#566378] leading-tight mt-0.5">
               {contractorOrg.shortDisplayName}
             </span>
           </div>
 
-          <div className="h-4 w-px bg-[#E8E8E5] hidden md:block" />
+          <div className="h-4 w-px bg-[#E4E7ED] hidden md:block" />
 
           {/* Sign Out Form */}
           <form action="/api/auth/logout" method="post">
             <button
               type="submit"
-              className="flex items-center gap-1.5 rounded-[6px] border border-[#E8E8E5] bg-[#FFFFFF] px-2.5 py-1 text-[12px] font-normal text-[#6D6D68] hover:border-[#D4D4D0] hover:bg-[#FAFAF8] hover:text-[#111111] transition-all"
+              className="flex items-center gap-1.5 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] px-2.5 py-1 text-[12px] font-normal text-[#566378] hover:border-[#CFD5E0] hover:bg-[#FBFBFA] hover:text-[#0b132b] transition-all"
               title="Sign Out"
             >
               <LogOut className="h-3.5 w-3.5 text-[#9A9A95]" />
@@ -200,7 +200,7 @@ export function ContractorHeader({
           <button
             type="button"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="p-1 rounded-[4px] text-[#6D6D68] hover:text-[#111111] lg:hidden"
+            className="p-1 rounded-[4px] text-[#566378] hover:text-[#0b132b] lg:hidden"
             aria-label="Toggle Navigation"
           >
             {isMobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -209,7 +209,7 @@ export function ContractorHeader({
       </div>
 
       {/* Secondary Horizontal Navigation Bar */}
-      <nav aria-label="Contractor Sub-navigation" className="hidden lg:block border-t border-[#E8E8E5] bg-[#FFFFFF]">
+      <nav aria-label="Contractor Sub-navigation" className="hidden lg:block border-t border-[#E4E7ED] bg-[#FFFFFF]">
         <div className="mx-auto flex max-w-7xl items-center gap-1 overflow-x-auto px-4 sm:px-6 lg:px-8 py-0 scrollbar-none">
           {NAV_LINKS.map((item) => {
             const isActive =
@@ -223,13 +223,13 @@ export function ContractorHeader({
                 href={item.href}
                 className={`relative px-3 py-2.5 text-[12px] font-normal transition-colors whitespace-nowrap ${
                   isActive
-                    ? 'text-[#111111] font-medium'
-                    : 'text-[#6D6D68] hover:text-[#111111]'
+                    ? 'text-[#0b132b] font-medium'
+                    : 'text-[#566378] hover:text-[#0b132b]'
                 }`}
               >
                 {item.name}
                 {isActive && (
-                  <span className="absolute bottom-0 left-3 right-3 h-[2px] bg-[#EA580C] rounded-t-full" />
+                  <span className="absolute bottom-0 left-3 right-3 h-[2px] bg-[#FF7A00] rounded-t-full" />
                 )}
               </Link>
             );
@@ -239,9 +239,9 @@ export function ContractorHeader({
 
       {/* Mobile Nav Collapse */}
       {isMobileMenuOpen && (
-        <div className="lg:hidden border-t border-[#E8E8E5] bg-[#FAFAF8] px-4 py-3 space-y-1 max-h-[70vh] overflow-y-auto">
-          <div className="pb-2 mb-2 border-b border-[#E8E8E5] flex items-center justify-between text-xs text-[#6D6D68]">
-            <span>Signed in as <strong className="text-[#111111]">{user.name}</strong></span>
+        <div className="lg:hidden border-t border-[#E4E7ED] bg-[#FBFBFA] px-4 py-3 space-y-1 max-h-[70vh] overflow-y-auto">
+          <div className="pb-2 mb-2 border-b border-[#E4E7ED] flex items-center justify-between text-xs text-[#566378]">
+            <span>Signed in as <strong className="text-[#0b132b]">{user.name}</strong></span>
             <span>{contractorOrg.shortDisplayName}</span>
           </div>
           <div className="grid grid-cols-2 gap-1">
@@ -258,8 +258,8 @@ export function ContractorHeader({
                   onClick={() => setIsMobileMenuOpen(false)}
                   className={`px-3 py-2 rounded-[6px] text-[12px] transition-colors ${
                     isActive
-                      ? 'bg-[#FFFFFF] text-[#EA580C] font-semibold border border-[#E8E8E5] shadow-xs'
-                      : 'text-[#6D6D68] hover:bg-[#FFFFFF] hover:text-[#111111]'
+                      ? 'bg-[#FFFFFF] text-[#FF7A00] font-semibold border border-[#E4E7ED] shadow-xs'
+                      : 'text-[#566378] hover:bg-[#FFFFFF] hover:text-[#0b132b]'
                   }`}
                 >
                   {item.name}

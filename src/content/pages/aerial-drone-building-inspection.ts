@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/aerial-drone-building-inspection",
-  "title": "Aerial Drone Building Inspections | High-Level Surveys | Entire FM",
+  "title": "Aerial Drone Building Inspections | High-Level Surveys | TAFM",
   "metaDescription": "Commercial drone building inspections and roof surveys across the UK. High-resolution imaging, thermal anomaly detection, and safe high-reach assessments.",
   "h1": "Aerial Drone Building Inspections & Roof Surveys",
   "eyebrow": "Specialist High-Reach Surveys",
   "heroIntro": "Safe, rapid, and high-resolution aerial drone inspections for commercial roofs, cladding, chimneys, and high-reach structures without expensive scaffolding or cherry pickers.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp",
+  "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
   "historicIntent": "Historic commercial search intent for aerial drone building inspection",
   "primaryIntent": "aerial drone building inspection services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Safe, Cost-Effective High-Level Building Assessments",
-      "body": "Inspecting commercial roofs traditionally requires expensive access equipment, road permits, and working at height risks. EntireFM uses drone surveys to capture comprehensive structural imagery in hours rather than days, directly integrated with our full Drone Services division and remedial maintenance engineering."
+      "body": "Inspecting commercial roofs traditionally requires expensive access equipment, road permits, and working at height risks. TAFM uses drone surveys to capture comprehensive structural imagery in hours rather than days, directly integrated with our full Drone Services division and remedial maintenance engineering."
     }
   ],
   "capabilities": [

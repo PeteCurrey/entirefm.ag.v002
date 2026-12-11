@@ -82,7 +82,7 @@ function normalizeClientKey(name: string): string {
 
 async function run() {
   console.log('====================================================');
-  console.log('STARTING ENTIREFM ESTATE DATA INGESTION');
+  console.log('STARTING TAFM ESTATE DATA INGESTION');
   console.log('====================================================\n');
 
   if (!isDbConfigured()) {
@@ -145,7 +145,7 @@ async function run() {
 
   console.log(`Identified ${clientMap.size} unique client organisations across both files.\n`);
 
-  // Fetch Default/Fallback EntireFM Org
+  // Fetch Default/Fallback TAFM Org
   const { data: defaultOrgs } = await dbQuery<any[]>('organisations?org_type=eq.ENTIREFM&limit=1');
   const defaultOrgId = defaultOrgs?.[0]?.id || '8df8e98e-49b8-4d57-b087-8df7dca223a2';
 

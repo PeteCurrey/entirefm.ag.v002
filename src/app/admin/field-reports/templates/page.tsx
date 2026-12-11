@@ -19,8 +19,8 @@ export default async function AdminReportTemplatesPage() {
       {/* Header */}
       <div className="flex items-center justify-between">
         <div>
-          <div className="flex items-center gap-2 text-xs font-normal text-indigo-400 mb-1">
-            <span>ENTIREFM CAFM</span>
+          <div className="flex items-center gap-2 text-xs font-normal text-brand-electric-bright mb-1">
+            <span>TAFM CAFM</span>
             <span>/</span>
             <span>CONTROLLED DOCUMENT SYSTEM</span>
           </div>
@@ -32,7 +32,7 @@ export default async function AdminReportTemplatesPage() {
 
         <div className="flex items-center gap-2">
           <span className="px-3 py-1 rounded bg-slate-900 border border-slate-800 text-xs font-normal text-slate-300 flex items-center gap-1.5">
-            <Lock className="w-3.5 h-3.5 text-indigo-400" /> Rev 4.0 Code-Managed
+            <Lock className="w-3.5 h-3.5 text-brand-electric-bright" /> Rev 4.0 Code-Managed
           </span>
         </div>
       </div>
@@ -40,7 +40,7 @@ export default async function AdminReportTemplatesPage() {
       {/* Controlled System Banner */}
       <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 flex items-center justify-between gap-4 text-xs">
         <div className="flex items-center gap-3">
-          <div className="w-9 h-9 rounded-lg bg-indigo-950 border border-indigo-800 text-indigo-400 flex items-center justify-center font-bold">
+          <div className="w-9 h-9 rounded-lg bg-brand-carbon border border-brand-indigo text-brand-electric-bright flex items-center justify-center font-bold">
             4.0
           </div>
           <div>

@@ -1,6 +1,6 @@
 /**
 -- ============================================================================
--- ENTIREFM NEWSLETTER & CONTENT DISTRIBUTION TYPES
+-- TAFM NEWSLETTER & CONTENT DISTRIBUTION TYPES
 -- ============================================================================
 */
 

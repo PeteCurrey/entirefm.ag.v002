@@ -1,5 +1,5 @@
 /**
- * ENTIREFM — END-TO-END CAFM COMMISSIONING TEST SCRIPT
+ * TAFM — END-TO-END CAFM COMMISSIONING TEST SCRIPT
  * =====================================================
  * Validates the complete operational lifecycle from estate creation through
  * client billing against the live Supabase PostgreSQL schema.
@@ -117,7 +117,7 @@ async function testEstateFoundation(pg: Client) {
   try {
     await pg.query(`
       INSERT INTO organisations (id, code, name, legal_name, org_type, status, portal_status, created_at, updated_at)
-      VALUES ($1, 'EFM-COMMISSION', 'EntireFM Commissioning Client Ltd', 'EntireFM Commissioning Client Limited',
+      VALUES ($1, 'EFM-COMMISSION', 'TAFM Commissioning Client Ltd', 'TAFM Commissioning Client Limited',
               'CLIENT', 'ACTIVE', 'ACTIVE', NOW(), NOW())
       ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name
     `, [FX.org]);
@@ -619,7 +619,7 @@ async function testCleanup(pg: Client) {
 
 async function main() {
   console.log('════════════════════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM — END-TO-END CAFM COMMISSIONING TEST');
+  console.log('  TAFM — END-TO-END CAFM COMMISSIONING TEST');
   console.log('  Tests the complete operational lifecycle from estate to billing');
   console.log('════════════════════════════════════════════════════════════════════════════════');
 

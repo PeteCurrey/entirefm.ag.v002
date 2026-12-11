@@ -77,7 +77,7 @@ function topicRecord(slug: string): ContentRecord {
 
 const hubRecord: ContentRecord = {
   path: '/compliance',
-  title: 'Compliance Centre | Statutory Obligations Explained | EntireFM',
+  title: 'Compliance Centre | Statutory Obligations Explained | TAFM',
   metaDescription:
     'What the law actually requires for commercial property compliance across fire, emergency lighting, EICR, Legionella, LOLER and asbestos, with law separated from guidance.',
   h1: 'The Compliance Centre',

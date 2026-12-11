@@ -5,7 +5,7 @@
  * or clarification questions against issued work opportunities.
  *
  * Security:
- *   - Authenticates session and enforces CONTRACTOR or ENTIREFM role
+ *   - Authenticates session and enforces CONTRACTOR or TAFM role
  *   - Derives supplier_id strictly from session.orgId (anti-spoofing)
  *   - Verifies contractor is present in invited_supplier_ids (fail-closed)
  *   - Emits transactional notification to opportunity issuer

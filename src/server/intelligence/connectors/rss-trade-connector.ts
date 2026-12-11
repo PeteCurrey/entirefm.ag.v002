@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — RSS TRADE & OPSS CONNECTOR
+ * TAFM LIVE INTELLIGENCE PLATFORM — RSS TRADE & OPSS CONNECTOR
  * ================================================================
  * Ingests live news, technical standards, events, and product recalls
  * from official trade bodies (CIBSE, BESA, IWFM, FIA, ECA) and OPSS.
@@ -68,7 +68,7 @@ export class RssTradeConnector {
       try {
         const res = await fetch(feed.url, {
           headers: {
-            'User-Agent': 'EntireFM-TradeFeed-Bot/1.0 (+https://entirefm.com/lobby)',
+            'User-Agent': 'TAFM-TradeFeed-Bot/1.0 (+https://tafm.co.uk/lobby)',
             Accept: 'application/rss+xml, application/atom+xml, text/xml;q=0.9, */*;q=0.8',
           },
           signal: AbortSignal.timeout(5000),

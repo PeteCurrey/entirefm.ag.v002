@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ANTHROPIC CLAUDE PROVIDER INTEGRATION
+ * TAFM ANTHROPIC CLAUDE PROVIDER INTEGRATION
  * ===============================================
  * Connects to Anthropic Messages API using native fetch.
  * Reads ANTHROPIC_API_KEY from server environment.

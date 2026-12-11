@@ -207,7 +207,7 @@ export function LobbyDailyEditionEditor({ edition: propEdition, initialEdition }
             type="email"
             value={testEmail}
             onChange={(e) => setTestEmail(e.target.value)}
-            placeholder="editor@entirefm.com"
+            placeholder="editor@tafm.co.uk"
             className="bg-zinc-950 border border-zinc-700 rounded-lg px-3 py-1.5 text-xs text-white placeholder:text-zinc-600 focus:outline-none focus:border-emerald-500 w-56"
           />
           <button
@@ -290,7 +290,7 @@ export function LobbyDailyEditionEditor({ edition: propEdition, initialEdition }
             <h3 className="text-base font-medium text-white">Masthead & Metadata</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-zinc-300 mt-2">
               <div><strong className="text-zinc-400">Publication:</strong> {edition.masthead?.publicationName || 'THE LOBBY DAILY'}</div>
-              <div><strong className="text-zinc-400">Publisher:</strong> {edition.masthead?.publisherName || 'EntireFM'}</div>
+              <div><strong className="text-zinc-400">Publisher:</strong> {edition.masthead?.publisherName || 'TAFM'}</div>
               <div><strong className="text-zinc-400">Preheader:</strong> {edition.preheader}</div>
               <div><strong className="text-zinc-400">Subject:</strong> {edition.subjectLine}</div>
             </div>
@@ -407,7 +407,7 @@ export function LobbyDailyEditionEditor({ edition: propEdition, initialEdition }
               <span className="text-[10px] font-normal text-emerald-400 uppercase">Section 8</span>
               <h3 className="text-base font-medium text-white">On the Horizon: Key FM Milestone</h3>
               <div className="p-3 bg-zinc-950 rounded-lg border border-zinc-800 text-xs space-y-1">
-                <span className="text-[10px] font-normal text-purple-400">{edition.onTheHorizon.dateOrDeadline}</span>
+                <span className="text-[10px] font-normal text-brand-electric-bright">{edition.onTheHorizon.dateOrDeadline}</span>
                 <div className="font-medium text-zinc-200">{edition.onTheHorizon.title}</div>
                 <p className="text-zinc-400">{edition.onTheHorizon.description}</p>
               </div>

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM COMMERCIAL & LEAD SECURITY — DUPLICATE SUBMISSION DETECTOR
+ * TAFM COMMERCIAL & LEAD SECURITY — DUPLICATE SUBMISSION DETECTOR
  * ===================================================================
  * In-memory sliding-window fingerprint store to detect and mitigate rapid
  * automated duplicate enquiry flooding.

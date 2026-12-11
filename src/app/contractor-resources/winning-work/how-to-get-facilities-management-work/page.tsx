@@ -43,25 +43,25 @@ export default function HowToGetFacilitiesManagementWorkPage() {
               '@type': 'Article',
               headline: config.h1,
               description: config.metaDescription,
-              image: `https://www.entirefm.com${config.heroImage.src}`,
+              image: `https://www.tafm.co.uk${config.heroImage.src}`,
               author: {
                 '@type': 'Organization',
-                name: 'EntireFM Commercial Intelligence',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM Commercial Intelligence',
+                url: 'https://www.tafm.co.uk',
               },
               publisher: {
                 '@type': 'Organization',
-                name: 'EntireFM',
+                name: 'TAFM',
                 logo: {
                   '@type': 'ImageObject',
-                  url: 'https://www.entirefm.com/logos/06-crystalline-colour-mark.webp',
+                  url: 'https://www.tafm.co.uk/logos/tafm-lockup-navy.svg',
                 },
               },
               datePublished: '2026-02-20T08:00:00+00:00',
               dateModified: '2026-08-20T10:00:00+00:00',
               mainEntityOfPage: {
                 '@type': 'WebPage',
-                '@id': 'https://www.entirefm.com/contractor-resources/winning-work/how-to-get-facilities-management-work',
+                '@id': 'https://www.tafm.co.uk/contractor-resources/winning-work/how-to-get-facilities-management-work',
               },
             }),
           }}
@@ -77,11 +77,11 @@ export default function HowToGetFacilitiesManagementWorkPage() {
           imageAlt={config.heroImage.alt}
           breadcrumbs={config.breadcrumbs}
           primaryCta={{ label: 'Explore the 6-Step Roadmap', href: '#roadmap' }}
-          secondaryCta={{ label: 'Apply to Join EntireFM', href: '/contractors/join' }}
+          secondaryCta={{ label: 'Apply to Join TAFM', href: '/contractors/join' }}
           facts={[
             { figure: 'SSIP + £5M', label: 'Mandatory Baseline', detail: 'Public liability & accreditation' },
             { figure: '3 Channels', label: 'Procurement Routes', detail: 'Tenders, agents, networks' },
-            { figure: 'Merit-Based', label: 'EntireFM Panel', detail: '£95/yr annual membership' },
+            { figure: 'Merit-Based', label: 'TAFM Panel', detail: '£95/yr annual membership' },
           ]}
         />
 
@@ -129,9 +129,9 @@ export default function HowToGetFacilitiesManagementWorkPage() {
                 What You Must Have in Place Before Pitching FM Clients
               </h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-xs">
-                <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
+                <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
                   <div className="flex items-center gap-2 font-semibold text-slate-900 text-sm">
-                    <ShieldCheck className="w-4 h-4 text-[#EA580C]" />
+                    <ShieldCheck className="w-4 h-4 text-[#FF7A00]" />
                     <span>SSIP Health &amp; Safety Accreditation</span>
                   </div>
                   <p className="text-slate-600 font-light leading-relaxed">
@@ -139,7 +139,7 @@ export default function HowToGetFacilitiesManagementWorkPage() {
                   </p>
                 </div>
 
-                <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
+                <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
                   <div className="flex items-center gap-2 font-semibold text-slate-900 text-sm">
                     <Award className="w-4 h-4 text-blue-600" />
                     <span>Statutory Trade Competency</span>
@@ -149,7 +149,7 @@ export default function HowToGetFacilitiesManagementWorkPage() {
                   </p>
                 </div>
 
-                <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
+                <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
                   <div className="flex items-center gap-2 font-semibold text-slate-900 text-sm">
                     <Building2 className="w-4 h-4 text-emerald-600" />
                     <span>Commercial Insurance Thresholds</span>
@@ -159,9 +159,9 @@ export default function HowToGetFacilitiesManagementWorkPage() {
                   </p>
                 </div>
 
-                <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
+                <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
                   <div className="flex items-center gap-2 font-semibold text-slate-900 text-sm">
-                    <FileCheck className="w-4 h-4 text-purple-600" />
+                    <FileCheck className="w-4 h-4 text-brand-electric-ink" />
                     <span>Site-Specific RAMS Capability</span>
                   </div>
                   <p className="text-slate-600 font-light leading-relaxed">
@@ -189,7 +189,7 @@ export default function HowToGetFacilitiesManagementWorkPage() {
         <div className="container-custom">
           <ContractorConversionBanner
             eyebrow="FAST-TRACK YOUR FM JOURNEY"
-            title="Join the EntireFM Contractor Network"
+            title="Join the TAFM Contractor Network"
             description="Bypass complex public tenders. Join an approved panel of regional trade specialists considered for commercial facilities management contracts across the UK. £95+VAT annual membership payable upon application submission."
             primaryCtaLabel="Apply to Join Network"
             primaryCtaHref="/contractors/join"

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM WORK ORDER EVIDENCE INTELLIGENCE SERVICE
+ * TAFM WORK ORDER EVIDENCE INTELLIGENCE SERVICE
  * =================================================
  * Post-attendance multimodal evidence analysis for completed and in-progress work orders.
  * Inspects engineer photos, completion certificates, service forms, and attachments.
@@ -200,7 +200,7 @@ export async function analyzeWorkOrderEvidence(
   const analysisResult: WorkOrderEvidenceAnalysisResult = {
     workOrderId,
     analyzedAt: new Date().toISOString(),
-    analyzedBy: session.name || 'EntireFM Intelligence Desk',
+    analyzedBy: session.name || 'TAFM Intelligence Desk',
     status: 'ANALYSIS_COMPLETE',
     totalEvidenceItems: totalEvidence,
     observations,

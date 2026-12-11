@@ -156,7 +156,7 @@ for (const line of liveCsv) {
   }
 
   migrationMap.push({
-    currentUrl: `https://www.entirefm.com${p}`,
+    currentUrl: `https://www.tafm.co.uk${p}`,
     path: p,
     migrationDecision: decision,
     targetUrl: target,

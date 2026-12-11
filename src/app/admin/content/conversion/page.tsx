@@ -14,7 +14,7 @@ import {
   HelpCircle,
 } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Content-Led Conversion & CRO | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Content-Led Conversion & CRO | TAFM Admin' };
 
 interface JourneyFunnel {
   id: string;
@@ -81,7 +81,7 @@ export default function ContentConversionOverviewPage() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <span className="text-[11px] uppercase tracking-widest text-emerald-400 font-light">
-            ENTIREFM CONTENT-LED CRO &amp; USER JOURNEY INTELLIGENCE
+            TAFM CONTENT-LED CRO &amp; USER JOURNEY INTELLIGENCE
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Content Conversion &amp; CRO</h1>
           <p className="text-sm text-zinc-400">
@@ -109,7 +109,7 @@ export default function ContentConversionOverviewPage() {
 
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
           <div className="text-zinc-500 text-[10px] uppercase font-medium">DEAD-END RESOURCE ROUTES</div>
-          <div className="mt-1 text-xl font-light text-purple-400">0 Gaps</div>
+          <div className="mt-1 text-xl font-light text-brand-electric-bright">0 Gaps</div>
         </div>
       </div>
 

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM THE LOBBY DAILY — EDITORIAL EDITION BUILDER
+ * TAFM THE LOBBY DAILY — EDITORIAL EDITION BUILDER
  * =====================================================
  * Assembles the full executive morning briefing across the 10 structured sections.
  * Positioning: "What changed. Why it matters. What to do next."
@@ -30,35 +30,35 @@ export const ROTATING_ENTIREFM_RESOURCES: UsefulResource[] = [
     title: 'Statutory PPM Schedule Matrix 2026',
     description: 'Interactive asset register builder mapping SFG20 standard task frequencies against UK statutory inspection intervals.',
     resourceType: 'TOOL',
-    linkUrl: 'https://www.entirefm.com/tools/ppm-schedule-builder',
+    linkUrl: 'https://www.tafm.co.uk/tools/ppm-schedule-builder',
     linkText: 'Open PPM Schedule Matrix →',
   },
   {
     title: 'Commercial Duty Holder Compliance Health Check',
     description: 'A 5-minute diagnostic audit for property owners, managing agents, and facilities leads covering fire, water, electrical, and gas safety regimes.',
     resourceType: 'CHECKLIST',
-    linkUrl: 'https://www.entirefm.com/tools/fm-health-check',
+    linkUrl: 'https://www.tafm.co.uk/tools/fm-health-check',
     linkText: 'Run Free Compliance Diagnostic →',
   },
   {
     title: 'Building Safety Act Duty-Holder Checklist',
     description: 'Step-by-step verification protocol for mandatory occurrence reporting workflows, digital golden thread handovers, and competency validation.',
     resourceType: 'GUIDE',
-    linkUrl: 'https://www.entirefm.com/lobby/compliance',
+    linkUrl: 'https://www.tafm.co.uk/lobby/compliance',
     linkText: 'View Duty-Holder Guidance →',
   },
   {
     title: 'Commercial HVAC & Chiller Efficiency Calculator',
     description: 'Calculate seasonal coefficient of performance (SCOP), energy waste from refrigerant charge loss, and decarbonisation payback.',
     resourceType: 'CALCULATOR',
-    linkUrl: 'https://www.entirefm.com/tools',
+    linkUrl: 'https://www.tafm.co.uk/tools',
     linkText: 'Calculate Chiller Efficiency →',
   },
   {
     title: 'The Lobby Live Technical Roundtable',
     description: 'Ask Senior Building Services Engineers questions on complex M&E diagnostics, BMS tuning, and statutory audit readiness.',
     resourceType: 'LOBBY_ROOM',
-    linkUrl: 'https://www.entirefm.com/lobby/ask',
+    linkUrl: 'https://www.tafm.co.uk/lobby/ask',
     linkText: 'Join Technical Discussion →',
   },
 ];
@@ -69,28 +69,28 @@ export const ROTATING_ENGINEERS_NOTES: EngineersNote[] = [
     observation:
       'During periods of elevated ambient temperatures exceeding 26°C, air-cooled chillers operating near maximum capacity often reveal micro-leaks that remain undetected under lower load profiles. Facilities teams should verify discharge superheat and subcooling values weekly. A 5% refrigerant deficit increases compressor power draw by up to 14% while accelerating winding insulation thermal breakdown.',
     authorName: 'Marcus Vance',
-    authorRole: 'Head of Hard FM & Technical Services, EntireFM',
+    authorRole: 'Head of Hard FM & Technical Services, TAFM',
   },
   {
     title: 'Thermal Imaging Verification on Three-Phase Switchboards',
     observation:
       'Periodic thermographic surveys on main incoming LV switchgear must always be conducted under at least 40% steady-state electrical load. An unloaded breaker will not display resistive terminal overheating. Ensure phase-to-phase delta temperatures exceeding 10°C are logged as immediate priority remedials prior to statutory five-year EICR renewals.',
     authorName: 'David Helliwell',
-    authorRole: 'Principal Electrical Compliance Engineer, EntireFM',
+    authorRole: 'Principal Electrical Compliance Engineer, TAFM',
   },
   {
     title: 'Legionella Sentinel Outlet Temperature Logging Integrity',
     observation:
       'Automated BMS temperature sensors on domestic hot water return loops (DHWR) provide continuous monitoring, but do not replace manual physical monthly testing at representative sentinel points. Where calorifier outlet temperatures drop below 60°C during peak morning usage spikes, recalibrate mixing valve thermal elements immediately.',
     authorName: 'Sarah Thornton',
-    authorRole: 'Water Hygiene & Statutory Compliance Lead, EntireFM',
+    authorRole: 'Water Hygiene & Statutory Compliance Lead, TAFM',
   },
   {
     title: 'Fire Damper Drop Testing and Drop-Down Access Verification',
     observation:
       'During annual BS 9999 fire and smoke damper inspections, up to 18% of units fail compliance solely due to inadequate ceiling access panels preventing physical visual inspection of the fusible link or motorized reset mechanism. Duty holders must ensure builders work hatch remedials are scheduled alongside testing.',
     authorName: 'Marcus Vance',
-    authorRole: 'Head of Hard FM & Technical Services, EntireFM',
+    authorRole: 'Head of Hard FM & Technical Services, TAFM',
   },
 ];
 
@@ -180,9 +180,9 @@ export async function buildDailyEdition(
     editionNumber: options.editionNumber,
     ukDateFormatted,
     estimatedReadingMinutes: 4,
-    browserViewUrl: `https://www.entirefm.com/lobby/daily/${slug}`,
+    browserViewUrl: `https://www.tafm.co.uk/lobby/daily/${slug}`,
     publicationName: 'THE LOBBY DAILY',
-    publisherName: 'EntireFM',
+    publisherName: 'TAFM',
   };
 
   // 4. Assemble Section 2: Lead Story
@@ -207,11 +207,11 @@ export async function buildDailyEdition(
     whyItMatters:
       leadCandidate?.operationalTakeaway ||
       'Statutory compliance cannot be contractually assigned away. Facilities directors must ensure every remedial completion sign-off contains verified accreditation evidence before closing work orders.',
-    sourceName: leadCandidate?.publisherName || 'Building Safety Regulator / EntireFM Intelligence',
-    sourceUrl: leadCandidate?.sourceUrl || 'https://www.entirefm.com/lobby/compliance',
+    sourceName: leadCandidate?.publisherName || 'Building Safety Regulator / TAFM Intelligence',
+    sourceUrl: leadCandidate?.sourceUrl || 'https://www.tafm.co.uk/lobby/compliance',
     image: leadImage,
     ctaText: 'Read Full Briefing →',
-    ctaUrl: leadCandidate?.sourceUrl || `https://www.entirefm.com/lobby/daily/${slug}`,
+    ctaUrl: leadCandidate?.sourceUrl || `https://www.tafm.co.uk/lobby/daily/${slug}`,
   };
 
   // 5. Assemble Section 3: The Morning Brief (3 items)
@@ -231,7 +231,7 @@ export async function buildDailyEdition(
       headline: 'Commercial Energy Audits Accelerate Ahead of Minimum Energy Efficiency Standards Review',
       oneSentenceSummary: 'Estate portfolios are bringing forward sub-metering calibrations to satisfy revised EPC validation benchmarks.',
       sourceName: 'CIBSE Journal',
-      sourceUrl: 'https://www.entirefm.com/lobby/news',
+      sourceUrl: 'https://www.tafm.co.uk/lobby/news',
     });
   }
 
@@ -297,7 +297,7 @@ export async function buildDailyEdition(
     sourceUrl: 'https://www.gov.uk/guidance/the-building-safety-act',
   };
 
-  // 11. Assemble Section 9: One Useful Thing (Rotating EntireFM resource)
+  // 11. Assemble Section 9: One Useful Thing (Rotating TAFM resource)
   const oneUsefulThing =
     ROTATING_ENTIREFM_RESOURCES[(options.editionNumber - 1) % ROTATING_ENTIREFM_RESOURCES.length];
 
@@ -313,15 +313,15 @@ export async function buildDailyEdition(
 
   // 13. Assemble Footer
   const footer: FooterDetails = {
-    unsubscribeUrl: 'https://www.entirefm.com/lobby/unsubscribe',
-    preferencesUrl: 'https://www.entirefm.com/lobby/preferences',
-    privacyNoticeUrl: 'https://www.entirefm.com/legal/privacy-policy',
-    legalEntity: 'EntireFM Ltd. Registered in England and Wales No. 08924719.',
-    registeredAddress: 'EntireFM House, Chesterfield Road, Sheffield S8 0RN',
-    contactEmail: 'editorial@entirefm.com',
+    unsubscribeUrl: 'https://www.tafm.co.uk/lobby/unsubscribe',
+    preferencesUrl: 'https://www.tafm.co.uk/lobby/preferences',
+    privacyNoticeUrl: 'https://www.tafm.co.uk/legal/privacy-policy',
+    legalEntity: 'TAFM Ltd. Registered in England and Wales No. 08924719.',
+    registeredAddress: 'TAFM House, Chesterfield Road, Sheffield S8 0RN',
+    contactEmail: 'editorial@tafm.co.uk',
     recipientEmail: '{{recipient_email}}',
     receiveReason:
-      'You are receiving this executive intelligence briefing because you subscribed to The Lobby Daily by EntireFM.',
+      'You are receiving this executive intelligence briefing because you subscribed to The Lobby Daily by TAFM.',
   };
 
   // 14. Construct Subject Line & Preheader

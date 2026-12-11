@@ -123,7 +123,7 @@ export function AdminPulseClient({
       {/* Masthead */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-5">
         <div>
-          <div className="flex items-center gap-2 text-xs font-semibold text-[#EA580C] uppercase tracking-wider">
+          <div className="flex items-center gap-2 text-xs font-semibold text-[#FF7A00] uppercase tracking-wider">
             <span>The Lobby • Pulse Intelligence</span>
             <span>/</span>
             <span>Survey Cut Governance</span>
@@ -149,7 +149,7 @@ export function AdminPulseClient({
           <button
             onClick={handleRunSnapshot}
             disabled={runningSnapshot}
-            className="text-xs bg-[#EA580C] hover:bg-[#EA580C]/90 text-white font-medium px-4 py-2 rounded-md flex items-center gap-1.5 transition-colors shadow-sm disabled:opacity-50"
+            className="text-xs bg-[#FF7A00] hover:bg-[#FF7A00]/90 text-white font-medium px-4 py-2 rounded-md flex items-center gap-1.5 transition-colors shadow-sm disabled:opacity-50"
           >
             <RotateCw className={`w-3.5 h-3.5 ${runningSnapshot ? 'animate-spin' : ''}`} />
             {runningSnapshot ? 'Compiling Snapshot...' : 'Run Snapshot Now'}
@@ -168,7 +168,7 @@ export function AdminPulseClient({
         <div className="bg-white border border-slate-200 rounded-lg p-4 space-y-1">
           <div className="flex items-center justify-between text-xs text-slate-500">
             <span>Verified Response Rows</span>
-            <Users className="w-4 h-4 text-[#EA580C]" />
+            <Users className="w-4 h-4 text-[#FF7A00]" />
           </div>
           <div className="text-2xl font-semibold text-slate-900">{cutCounts.totalRows}</div>
           <div className="text-[11px] text-slate-400">Year {cutCounts.year} survey cohort</div>
@@ -230,7 +230,7 @@ export function AdminPulseClient({
               <div key={idx} className="bg-white border border-slate-200 rounded-lg p-5 space-y-4 shadow-2xs">
                 <div className="flex items-center justify-between border-b border-slate-100 pb-3">
                   <div className="flex items-center gap-2">
-                    <Icon className="w-4 h-4 text-[#EA580C]" />
+                    <Icon className="w-4 h-4 text-[#FF7A00]" />
                     <h3 className="text-sm font-semibold text-slate-900">{cat.title}</h3>
                   </div>
                   <span className="text-[11px] font-mono text-slate-400">

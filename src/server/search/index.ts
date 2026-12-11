@@ -1,7 +1,7 @@
 /**
- * ENTIREFM GLOBAL COMMAND & SEARCH SERVICE
+ * TAFM GLOBAL COMMAND & SEARCH SERVICE
  * ========================================
- * Powers the Cmd+K Spotlight Command Bar and the future "Ask EntireFM" AI assistant.
+ * Powers the Cmd+K Spotlight Command Bar and the future "Ask TAFM" AI assistant.
  * Queries across canonical database entities.
  */
 

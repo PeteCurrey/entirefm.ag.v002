@@ -35,7 +35,7 @@ function assert(condition: boolean, testName: string, detail?: any) {
 
 async function runTests() {
   console.log('=================================================================');
-  console.log('ENTIREFM PROPERTY AUTHORISATION & SCOPE VERIFICATION SUITE');
+  console.log('TAFM PROPERTY AUTHORISATION & SCOPE VERIFICATION SUITE');
   console.log('=================================================================\n');
 
   // ── TEST 1: Unauthenticated Requests ──
@@ -71,11 +71,11 @@ async function runTests() {
   console.log('\n── Test Group 3: Platform Admin Scope ──');
   const adminSession: UserSession = {
     personId: 'admin-person-id',
-    email: 'admin@entirefm.com',
-    name: 'EntireFM Admin',
+    email: 'admin@tafm.co.uk',
+    name: 'TAFM Admin',
     role: 'SUPER_ADMIN',
     orgId: '00000000-0000-0000-0000-000000000001',
-    orgName: 'EntireFM Internal Operations',
+    orgName: 'TAFM Internal Operations',
     orgType: 'ENTIREFM',
     activeApplication: 'ADMIN',
     permissions: ['platform:admin', 'operations:read', 'operations:write'],
@@ -157,11 +157,11 @@ async function runTests() {
   console.log('\n── Test Group 6: Account Manager Scope Union ──');
   const accountManagerSession: UserSession = {
     personId: '00000000-0000-0000-0000-000000000099',
-    email: 'am@entirefm.com',
-    name: 'EntireFM Account Manager',
+    email: 'am@tafm.co.uk',
+    name: 'TAFM Account Manager',
     role: 'ACCOUNT_MANAGER',
     orgId: '00000000-0000-0000-0000-000000000001',
-    orgName: 'EntireFM Internal Operations',
+    orgName: 'TAFM Internal Operations',
     orgType: 'ENTIREFM',
     activeApplication: 'ADMIN',
     permissions: ['operations:read', 'operations:write'],
@@ -217,7 +217,7 @@ async function runTests() {
     );
 
     // Cross-client mutation attack test:
-    // Client user from org B attempts to create job on site belonging to org A (EntireFM org)
+    // Client user from org B attempts to create job on site belonging to org A (TAFM org)
     const clientIsolatedSession: UserSession = {
       personId: 'foreign-client-user',
       email: 'user@foreign.com',

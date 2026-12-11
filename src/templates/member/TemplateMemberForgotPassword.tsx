@@ -35,7 +35,7 @@ export function TemplateMemberForgotPassword() {
   return (
     <AuthSplitLayout
       activeRoute="forgot-password"
-      imageSrc="/images/editorial/entirefm-distribution-board-testing-1200w.webp"
+      imageSrc="/images/tafm/tafm-three-phase-eicr-testing.jpg"
       imageAlt="Commercial electrical distribution board diagnostic testing"
       badgeText="THE LOBBY · ACCOUNT RECOVERY"
       headline="Secure password recovery for registered Lobby Members."
@@ -143,7 +143,7 @@ export function TemplateMemberForgotPassword() {
               <button
                 type="submit"
                 disabled={isSubmitting || !email}
-                className="w-full bg-[#0B1220] hover:bg-[#1E293B] text-white py-3.5 px-6 rounded-[6px] text-sm font-light tracking-wide flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-sm group"
+                className="w-full bg-[#0B132B] hover:bg-[#1C2541] text-white py-3.5 px-6 rounded-[6px] text-sm font-light tracking-wide flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-sm group"
               >
                 {isSubmitting ? (
                   <>

@@ -3,7 +3,7 @@ import { getJobListings } from '@/server/jobs/jobs-store';
 import { TemplateJobsDirectory } from '@/templates/jobs/TemplateJobsDirectory';
 
 export const metadata: Metadata = {
-  title: 'UK Facilities Management Jobs Board | The Lobby — EntireFM',
+  title: { absolute: 'UK Facilities Management Jobs Board | The Lobby — TAFM' },
   description: 'Verified opportunities across commercial estates, M&E engineering, statutory building safety, and operational FM leadership.',
 };
 

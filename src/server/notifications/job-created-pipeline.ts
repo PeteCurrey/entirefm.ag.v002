@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CAFM — JOB CREATED NOTIFICATION PIPELINE
+ * TAFM CAFM — JOB CREATED NOTIFICATION PIPELINE
  * ===================================================
  * Multi-channel dispatch hub triggered immediately when a new work order
  * / service request is created.
@@ -102,7 +102,7 @@ export async function resolveInternalEmailRecipients(): Promise<string[]> {
       .forEach((e) => recipients.add(e));
   }
 
-  // 2. Query active internal EntireFM personnel from DB
+  // 2. Query active internal TAFM personnel from DB
   if (isDbConfigured()) {
     try {
       const { data: teamMembers } = await dbQuery<any[]>(
@@ -123,7 +123,7 @@ export async function resolveInternalEmailRecipients(): Promise<string[]> {
 
   // 3. Absolute default if no recipients resolved
   if (recipients.size === 0) {
-    recipients.add('enquiries@entirefm.com');
+    recipients.add('enquiries@tafm.co.uk');
   }
 
   return Array.from(recipients);
@@ -145,7 +145,7 @@ export async function resolveEmergencySmsRecipients(): Promise<string[]> {
       .forEach((p) => recipients.add(p));
   }
 
-  // 2. Query active internal EntireFM personnel with phone numbers from DB
+  // 2. Query active internal TAFM personnel with phone numbers from DB
   if (isDbConfigured()) {
     try {
       const { data: teamMembers } = await dbQuery<any[]>(
@@ -173,7 +173,7 @@ export async function resolveEmergencySmsRecipients(): Promise<string[]> {
  */
 function buildJobCreatedEmailContent(event: JobCreatedEvent, isEmergency: boolean, baseUrl: string) {
   const portalUrl = `${baseUrl}/admin/operations/work-orders/${event?.jobId || ''}`;
-  const priorityColor = isEmergency ? '#DC2626' : event?.priority === 'P2_HIGH' ? '#EA580C' : '#2563EB';
+  const priorityColor = isEmergency ? '#DC2626' : event?.priority === 'P2_HIGH' ? '#FF7A00' : '#FF7A00';
 
   const woNum = event?.workOrderNumber || 'N/A';
   const propName = event?.propertyName || 'Property';
@@ -186,7 +186,7 @@ function buildJobCreatedEmailContent(event: JobCreatedEvent, isEmergency: boolea
     : `[NEW WORK ORDER] #${woNum} — ${propName} (${prio})`;
 
   const textBody = `
-ENTIREFM FACILITIES MANAGEMENT — NEW WORK ORDER LOGGED
+TAFM FACILITIES MANAGEMENT — NEW WORK ORDER LOGGED
 =====================================================
 ${isEmergency ? '*** CRITICAL / EMERGENCY DISPATCH REQUIRED ***\n' : ''}
 Work Order Number : #${woNum}
@@ -213,7 +213,7 @@ ${portalUrl}
 <head>
   <meta charset="utf-8">
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f8fafc; margin: 0; padding: 24px; color: #1e293b; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f8fafc; margin: 0; padding: 24px; color: #1c2541; }
     .container { max-width: 600px; margin: 0 auto; background: #ffffff; border-radius: 8px; border: 1px solid #e2e8f0; overflow: hidden; }
     .header { background-color: #0f172a; padding: 24px; text-align: left; }
     .header h1 { color: #ffffff; margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.025em; }
@@ -232,7 +232,7 @@ ${portalUrl}
 <body>
   <div class="container">
     <div class="header">
-      <h1>EntireFM CAFM Platform</h1>
+      <h1>TAFM CAFM Platform</h1>
       <p>Automated Helpdesk & Dispatch Notification</p>
     </div>
     ${
@@ -279,7 +279,7 @@ ${portalUrl}
       </div>
     </div>
     <div class="footer">
-      EntireFM CAFM Central Dispatch Hub &bull; Automatic Notification Engine
+      TAFM CAFM Central Dispatch Hub &bull; Automatic Notification Engine
     </div>
   </div>
 </body>
@@ -375,8 +375,8 @@ async function dispatchEmailNotification(
           id: crypto.randomUUID(),
           thread_id: event.jobId,
           work_order_id: event.jobId,
-          sender_name: 'EntireFM Helpdesk',
-          sender_email: 'operations@entirefm.com',
+          sender_name: 'TAFM Helpdesk',
+          sender_email: 'operations@tafm.co.uk',
           channel: 'EMAIL',
           visibility: 'INTERNAL_ONLY',
           body: textBody,
@@ -398,8 +398,8 @@ async function dispatchEmailNotification(
     const fromAddress =
       process.env.RESEND_FROM_EMAIL ||
       (resendApiKey.startsWith('re_') && !isDomainVerified
-        ? 'EntireFM Operations <onboarding@resend.dev>'
-        : 'EntireFM Operations <updates@entirefm.com>');
+        ? 'TAFM Operations <onboarding@resend.dev>'
+        : 'TAFM Operations <updates@tafm.co.uk>');
 
     const res = await fetch('https://api.resend.com/emails', {
       method: 'POST',
@@ -429,7 +429,7 @@ async function dispatchEmailNotification(
             id: crypto.randomUUID(),
             thread_id: event.jobId,
             work_order_id: event.jobId,
-            sender_name: 'EntireFM Helpdesk',
+            sender_name: 'TAFM Helpdesk',
             sender_email: fromAddress,
             channel: 'EMAIL',
             visibility: 'INTERNAL_ONLY',
@@ -457,7 +457,7 @@ async function dispatchEmailNotification(
           id: crypto.randomUUID(),
           thread_id: event.jobId,
           work_order_id: event.jobId,
-          sender_name: 'EntireFM Helpdesk',
+          sender_name: 'TAFM Helpdesk',
           sender_email: fromAddress,
           channel: 'EMAIL',
           visibility: 'INTERNAL_ONLY',
@@ -514,8 +514,8 @@ async function dispatchEmergencySms(
           id: crypto.randomUUID(),
           thread_id: event.jobId,
           work_order_id: event.jobId,
-          sender_name: 'EntireFM Emergency Dispatch',
-          sender_email: 'operations@entirefm.com',
+          sender_name: 'TAFM Emergency Dispatch',
+          sender_email: 'operations@tafm.co.uk',
           channel: 'SMS',
           visibility: 'INTERNAL_ONLY',
           body: `🚨 EMERGENCY WORK ORDER #${event.workOrderNumber} at ${event.propertyName}. (Credentials unconfigured)`,
@@ -570,7 +570,7 @@ async function dispatchEmergencySms(
   const statusCallback = `${baseUrl}/api/webhooks/twilio/message-status`;
 
   // Concise emergency text
-  const smsBody = `🚨 ENTIREFM EMERGENCY WORK ORDER #${event.workOrderNumber}\nProperty: ${event.propertyName}${event.propertyPostcode ? ` (${event.propertyPostcode})` : ''}\nTitle: ${event.title}\nPriority: P1 CRITICAL\nPortal: ${baseUrl}/admin/operations/work-orders/${event.jobId}`;
+  const smsBody = `🚨 TAFM EMERGENCY WORK ORDER #${event.workOrderNumber}\nProperty: ${event.propertyName}${event.propertyPostcode ? ` (${event.propertyPostcode})` : ''}\nTitle: ${event.title}\nPriority: P1 CRITICAL\nPortal: ${baseUrl}/admin/operations/work-orders/${event.jobId}`;
 
   const messageSids: string[] = [];
   const errors: string[] = [];
@@ -619,8 +619,8 @@ async function dispatchEmergencySms(
             id: crypto.randomUUID(),
             thread_id: event.jobId,
             work_order_id: event.jobId,
-            sender_name: 'EntireFM Emergency Dispatch',
-            sender_email: 'operations@entirefm.com',
+            sender_name: 'TAFM Emergency Dispatch',
+            sender_email: 'operations@tafm.co.uk',
             channel: 'SMS',
             visibility: 'INTERNAL_ONLY',
             body: smsBody,
@@ -644,8 +644,8 @@ async function dispatchEmergencySms(
             id: crypto.randomUUID(),
             thread_id: event.jobId,
             work_order_id: event.jobId,
-            sender_name: 'EntireFM Emergency Dispatch',
-            sender_email: 'operations@entirefm.com',
+            sender_name: 'TAFM Emergency Dispatch',
+            sender_email: 'operations@tafm.co.uk',
             channel: 'SMS',
             visibility: 'INTERNAL_ONLY',
             body: smsBody,
@@ -687,7 +687,7 @@ export async function dispatchJobCreatedNotificationPipeline(
   };
 
   try {
-    const baseUrl = process.env.NEXT_PUBLIC_APP_URL || process.env.NEXT_PUBLIC_SITE_URL || 'https://www.entirefm.com';
+    const baseUrl = process.env.NEXT_PUBLIC_APP_URL || process.env.NEXT_PUBLIC_SITE_URL || 'https://www.tafm.co.uk';
     const isEmergency = Boolean(event?.isEmergency || event?.priority === 'P1_CRITICAL');
 
     // Channel 1: In-App Admin Notification

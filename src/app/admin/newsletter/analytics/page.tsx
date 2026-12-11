@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { listCampaigns } from '@/server/newsletter/store';
 import { BarChart3, TrendingUp, Mail, MousePointerClick, ShieldCheck } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Newsletter Analytics | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Newsletter Analytics | TAFM Admin' };
 
 export default async function NewsletterAnalyticsPage() {
   const campaigns = await listCampaigns();

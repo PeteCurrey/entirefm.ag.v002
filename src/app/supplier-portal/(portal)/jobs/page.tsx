@@ -16,7 +16,7 @@ export default async function SupplierPortalJobsPage() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-200">
         <div>
           <span className="text-[10.5px] font-light uppercase tracking-wider text-slate-400">
-            ENTIRECAFM // OPERATIONAL WORK QUEUE
+            TAFM CAFM // OPERATIONAL WORK QUEUE
           </span>
           <h1 className="text-2xl font-extralight tracking-tight text-slate-900 mt-1">
             Dispatched Work Orders
@@ -59,7 +59,7 @@ export default async function SupplierPortalJobsPage() {
         <div className="p-12 text-center text-xs text-slate-500 bg-white border border-slate-200 rounded-sm space-y-2">
           <Wrench className="h-8 w-8 text-slate-300 mx-auto" />
           <p className="font-bold text-slate-800">No active dispatched work orders</p>
-          <p className="text-slate-500 text-[11.5px]">When EntireFM allocates reactive or planned maintenance jobs to your organisation, they will appear in this queue.</p>
+          <p className="text-slate-500 text-[11.5px]">When TAFM allocates reactive or planned maintenance jobs to your organisation, they will appear in this queue.</p>
         </div>
       )}
     </div>

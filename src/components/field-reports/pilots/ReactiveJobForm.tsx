@@ -225,7 +225,7 @@ export default function ReactiveJobForm({
       {/* ── 01 ISSUE REPORTED ── */}
       <section className="bg-slate-900 border border-slate-800 rounded-xl p-4 sm:p-5 space-y-4">
         <div className="flex items-center gap-2 border-b border-slate-800 pb-3">
-          <span className="w-6 h-6 rounded bg-indigo-950 text-indigo-400 text-xs font-bold flex items-center justify-center">
+          <span className="w-6 h-6 rounded bg-brand-carbon text-brand-electric-bright text-xs font-bold flex items-center justify-center">
             01
           </span>
           <h2 className="text-sm font-bold text-white uppercase tracking-wider">Issue Reported</h2>
@@ -242,7 +242,7 @@ export default function ReactiveJobForm({
               disabled={isReadOnly}
               onChange={(e) => setIssueDesc(e.target.value)}
               placeholder="Fault description from service desk / work order..."
-              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-sm text-white focus:outline-none focus:border-indigo-500 disabled:opacity-60"
+              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-sm text-white focus:outline-none focus:border-brand-electric disabled:opacity-60"
             />
           </div>
 
@@ -256,7 +256,7 @@ export default function ReactiveJobForm({
               disabled={isReadOnly}
               onChange={(e) => setInitialNotes(e.target.value)}
               placeholder="e.g. Arrived on site, plant room access confirmed"
-              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-sm text-white focus:outline-none focus:border-indigo-500 disabled:opacity-60"
+              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-sm text-white focus:outline-none focus:border-brand-electric disabled:opacity-60"
             />
           </div>
         </div>
@@ -266,7 +266,7 @@ export default function ReactiveJobForm({
       <section className="bg-slate-900 border border-slate-800 rounded-xl p-4 sm:p-5 space-y-4">
         <div className="flex items-center justify-between border-b border-slate-800 pb-3">
           <div className="flex items-center gap-2">
-            <span className="w-6 h-6 rounded bg-indigo-950 text-indigo-400 text-xs font-bold flex items-center justify-center">
+            <span className="w-6 h-6 rounded bg-brand-carbon text-brand-electric-bright text-xs font-bold flex items-center justify-center">
               02
             </span>
             <h2 className="text-sm font-bold text-white uppercase tracking-wider">Attendance &amp; Site Access</h2>
@@ -275,7 +275,7 @@ export default function ReactiveJobForm({
             <button
               type="button"
               onClick={handleRecordArrivalNow}
-              className="px-3 py-1 rounded bg-indigo-950 hover:bg-indigo-900 text-indigo-300 text-xs font-bold border border-indigo-800 flex items-center gap-1.5 transition-colors"
+              className="px-3 py-1 rounded bg-brand-carbon hover:bg-brand-carbon text-brand-electric-bright text-xs font-bold border border-brand-indigo flex items-center gap-1.5 transition-colors"
             >
               <Clock className="w-3.5 h-3.5" /> Arrived On Site
             </button>
@@ -290,7 +290,7 @@ export default function ReactiveJobForm({
               value={arrivalTime}
               disabled={isReadOnly}
               onChange={(e) => setArrivalTime(e.target.value)}
-              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-sm text-white focus:outline-none focus:border-indigo-500 disabled:opacity-60"
+              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-sm text-white focus:outline-none focus:border-brand-electric disabled:opacity-60"
             />
           </div>
           <div>
@@ -300,7 +300,7 @@ export default function ReactiveJobForm({
               value={departureTime}
               disabled={isReadOnly}
               onChange={(e) => setDepartureTime(e.target.value)}
-              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-sm text-white focus:outline-none focus:border-indigo-500 disabled:opacity-60"
+              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-sm text-white focus:outline-none focus:border-brand-electric disabled:opacity-60"
             />
           </div>
         </div>
@@ -337,7 +337,7 @@ export default function ReactiveJobForm({
             onClick={() => setOutOfHours(!outOfHours)}
             className={`p-2.5 rounded-lg text-xs font-bold border transition-colors ${
               outOfHours
-                ? 'bg-indigo-950 text-indigo-200 border-indigo-800'
+                ? 'bg-brand-carbon text-brand-purple border-brand-indigo'
                 : 'bg-slate-950 text-slate-400 border-slate-800'
             }`}
           >
@@ -349,7 +349,7 @@ export default function ReactiveJobForm({
       {/* ── 03 DIAGNOSIS / WORKS CARRIED OUT ── */}
       <section className="bg-slate-900 border border-slate-800 rounded-xl p-4 sm:p-5 space-y-4">
         <div className="flex items-center gap-2 border-b border-slate-800 pb-3">
-          <span className="w-6 h-6 rounded bg-indigo-950 text-indigo-400 text-xs font-bold flex items-center justify-center">
+          <span className="w-6 h-6 rounded bg-brand-carbon text-brand-electric-bright text-xs font-bold flex items-center justify-center">
             03
           </span>
           <h2 className="text-sm font-bold text-white uppercase tracking-wider">
@@ -364,7 +364,7 @@ export default function ReactiveJobForm({
             disabled={isReadOnly}
             onChange={(e) => setWorksCarriedOut(e.target.value)}
             placeholder="Detailed description of works executed, test results, adjustments made, and parts replaced..."
-            className="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-sm text-white focus:outline-none focus:border-indigo-500 disabled:opacity-60"
+            className="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-sm text-white focus:outline-none focus:border-brand-electric disabled:opacity-60"
           />
         </div>
       </section>
@@ -373,7 +373,7 @@ export default function ReactiveJobForm({
       <section className="bg-slate-900 border border-slate-800 rounded-xl p-4 sm:p-5 space-y-4">
         <div className="flex items-center justify-between border-b border-slate-800 pb-3">
           <div className="flex items-center gap-2">
-            <span className="w-6 h-6 rounded bg-indigo-950 text-indigo-400 text-xs font-bold flex items-center justify-center">
+            <span className="w-6 h-6 rounded bg-brand-carbon text-brand-electric-bright text-xs font-bold flex items-center justify-center">
               04
             </span>
             <h2 className="text-sm font-bold text-white uppercase tracking-wider">Labour Allocation</h2>
@@ -382,7 +382,7 @@ export default function ReactiveJobForm({
             <button
               type="button"
               onClick={handleAddLabour}
-              className="text-xs text-indigo-400 hover:text-indigo-300 font-bold flex items-center gap-1"
+              className="text-xs text-brand-electric-bright hover:text-brand-electric-bright font-bold flex items-center gap-1"
             >
               <Plus className="w-3.5 h-3.5" /> Add Operative
             </button>
@@ -475,7 +475,7 @@ export default function ReactiveJobForm({
       <section className="bg-slate-900 border border-slate-800 rounded-xl p-4 sm:p-5 space-y-4">
         <div className="flex items-center justify-between border-b border-slate-800 pb-3">
           <div className="flex items-center gap-2">
-            <span className="w-6 h-6 rounded bg-indigo-950 text-indigo-400 text-xs font-bold flex items-center justify-center">
+            <span className="w-6 h-6 rounded bg-brand-carbon text-brand-electric-bright text-xs font-bold flex items-center justify-center">
               05
             </span>
             <h2 className="text-sm font-bold text-white uppercase tracking-wider">Materials &amp; Parts</h2>
@@ -484,7 +484,7 @@ export default function ReactiveJobForm({
             <button
               type="button"
               onClick={handleAddMaterial}
-              className="text-xs text-indigo-400 hover:text-indigo-300 font-bold flex items-center gap-1"
+              className="text-xs text-brand-electric-bright hover:text-brand-electric-bright font-bold flex items-center gap-1"
             >
               <Plus className="w-3.5 h-3.5" /> Add Material
             </button>
@@ -564,7 +564,7 @@ export default function ReactiveJobForm({
                       }}
                       className={`w-full py-1.5 rounded text-[11px] font-bold border ${
                         mat.is_chargeable
-                          ? 'bg-indigo-950 text-indigo-200 border-indigo-800'
+                          ? 'bg-brand-carbon text-brand-purple border-brand-indigo'
                           : 'bg-slate-900 text-slate-400 border-slate-800'
                       }`}
                     >
@@ -581,7 +581,7 @@ export default function ReactiveJobForm({
       {/* ── 06 OUTCOME ── */}
       <section className="bg-slate-900 border border-slate-800 rounded-xl p-4 sm:p-5 space-y-4">
         <div className="flex items-center gap-2 border-b border-slate-800 pb-3">
-          <span className="w-6 h-6 rounded bg-indigo-950 text-indigo-400 text-xs font-bold flex items-center justify-center">
+          <span className="w-6 h-6 rounded bg-brand-carbon text-brand-electric-bright text-xs font-bold flex items-center justify-center">
             06
           </span>
           <h2 className="text-sm font-bold text-white uppercase tracking-wider">Job Outcome *</h2>
@@ -593,8 +593,8 @@ export default function ReactiveJobForm({
               ['COMPLETED', 'Completed', 'bg-emerald-600 border-emerald-500'],
               ['TEMPORARY_REPAIR', 'Temporary Repair', 'bg-amber-600 border-amber-500'],
               ['FOLLOW_ON_REQUIRED', 'Follow-On Required', 'bg-sky-600 border-sky-500'],
-              ['QUOTATION_REQUIRED', 'Quotation Required', 'bg-purple-600 border-purple-500'],
-              ['PARTS_REQUIRED', 'Parts Required', 'bg-indigo-600 border-indigo-500'],
+              ['QUOTATION_REQUIRED', 'Quotation Required', 'bg-brand-electric border-brand-electric'],
+              ['PARTS_REQUIRED', 'Parts Required', 'bg-brand-electric border-brand-electric'],
               ['SPECIALIST_SUBCONTRACTOR_REQUIRED', 'Specialist Required', 'bg-rose-600 border-rose-500'],
             ] as const
           ).map(([val, label, activeClass]) => (
@@ -619,7 +619,7 @@ export default function ReactiveJobForm({
       <section className="bg-slate-900 border border-slate-800 rounded-xl p-4 sm:p-5 space-y-4">
         <div className="flex items-center justify-between border-b border-slate-800 pb-3">
           <div className="flex items-center gap-2">
-            <span className="w-6 h-6 rounded bg-indigo-950 text-indigo-400 text-xs font-bold flex items-center justify-center">
+            <span className="w-6 h-6 rounded bg-brand-carbon text-brand-electric-bright text-xs font-bold flex items-center justify-center">
               07
             </span>
             <h2 className="text-sm font-bold text-white uppercase tracking-wider">
@@ -630,7 +630,7 @@ export default function ReactiveJobForm({
             <button
               type="button"
               onClick={handleAddDefect}
-              className="text-xs text-indigo-400 hover:text-indigo-300 font-bold flex items-center gap-1"
+              className="text-xs text-brand-electric-bright hover:text-brand-electric-bright font-bold flex items-center gap-1"
             >
               <Plus className="w-3.5 h-3.5" /> Log Defect
             </button>
@@ -760,7 +760,7 @@ export default function ReactiveJobForm({
           }
           defaultPosition="Competent Field Engineer"
           existingSignature={signatures.ENGINEER}
-          declarationText="I certify that the above works were completed in accordance with EntireFM SFG20 standard and site safety guidelines."
+          declarationText="I certify that the above works were completed in accordance with TAFM SFG20 standard and site safety guidelines."
           onSaveSignature={onSign}
           disabled={isReadOnly}
         />

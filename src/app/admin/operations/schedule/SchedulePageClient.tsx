@@ -46,7 +46,7 @@ export function SchedulePageClient({ initialVisits }: Props) {
     {
       header: 'Status',
       accessor: (row) => (
-        <span className="rounded-[4px] bg-[#FAFAF8] px-2 py-0.5 font-normal text-[10px] text-[#101010] border border-[#E4E4E1]">
+        <span className="rounded-[4px] bg-[#FBFBFA] px-2 py-0.5 font-normal text-[10px] text-[#101010] border border-[#E4E7ED]">
           {row.status}
         </span>
       ),

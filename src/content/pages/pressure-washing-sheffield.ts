@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/pressure-washing-sheffield",
-  "title": "Pressure Washing & External Surface Care Sheffield | Commercial Specialist Services | Entire FM",
+  "title": "Pressure Washing & External Surface Care Sheffield | Commercial Specialist Services | TAFM",
   "metaDescription": "Professional pressure washing & external surface care across Sheffield and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
   "h1": "Pressure Washing & External Surface Care in Sheffield & Surrounding Districts",
   "eyebrow": "Sheffield Regional Service Area",
   "heroIntro": "Professional, reliable pressure washing & external surface care tailored to corporate offices, commercial facilities, and industrial premises throughout Sheffield and surrounding business corridors.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
   "historicIntent": "Historic commercial search intent for pressure washing sheffield",
   "primaryIntent": "pressure washing sheffield services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Reliable Pressure Washing & External Surface Care Solutions Across Sheffield",
-      "body": "Maintaining high workplace presentation and hygiene standards in Sheffield requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+      "body": "Maintaining high workplace presentation and hygiene standards in Sheffield requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
     }
   ],
   "capabilities": [

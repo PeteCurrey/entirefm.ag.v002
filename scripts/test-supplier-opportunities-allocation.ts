@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPPLIER OPPORTUNITIES MARKETPLACE TEST SUITE (System A)
+ * TAFM SUPPLIER OPPORTUNITIES MARKETPLACE TEST SUITE (System A)
  * ===================================================================
  * Verifies:
  *  1. Multi-Tenant Data Exposure Fix:
@@ -56,7 +56,7 @@ function assert(condition: boolean, label: string, detail?: string): void {
 
 async function runAllTests() {
   console.log('═══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER OPPORTUNITIES TEST SUITE (System A)');
+  console.log('  TAFM SUPPLIER OPPORTUNITIES TEST SUITE (System A)');
   console.log('═══════════════════════════════════════════════════════════════\n');
 
   // Query baseline organisations to use valid IDs
@@ -160,7 +160,7 @@ async function runAllTests() {
       priority: 'P2_URGENT',
       commercial_basis: 'NOT_TO_EXCEED',
       not_to_exceed_gbp: 1200,
-      issued_by: 'ops@entirefm.com',
+      issued_by: 'ops@tafm.co.uk',
     });
 
     // Opportunity B: invited ONLY to Supplier 2
@@ -176,7 +176,7 @@ async function runAllTests() {
       priority: 'P3_STANDARD',
       commercial_basis: 'QUOTED',
       not_to_exceed_gbp: 650,
-      issued_by: 'ops@entirefm.com',
+      issued_by: 'ops@tafm.co.uk',
     });
 
     // Supplier 1 queries opportunities
@@ -220,7 +220,7 @@ async function runAllTests() {
       priority: 'P2_URGENT',
       commercial_basis: 'NOT_TO_EXCEED',
       not_to_exceed_gbp: 900,
-      issued_by: 'ops@entirefm.com',
+      issued_by: 'ops@tafm.co.uk',
     });
 
     // Attempt submission from Supplier 3 (uninvited)
@@ -266,7 +266,7 @@ async function runAllTests() {
       site_city: 'Manchester',
       priority: 'P2_URGENT',
       commercial_basis: 'QUOTED',
-      issued_by: 'ops@entirefm.com',
+      issued_by: 'ops@tafm.co.uk',
     });
 
     // Submit two responses concurrently
@@ -311,7 +311,7 @@ async function runAllTests() {
       priority: 'P3_STANDARD',
       commercial_basis: 'QUOTED',
       not_to_exceed_gbp: 500,
-      issued_by: 'ops@entirefm.com',
+      issued_by: 'ops@tafm.co.uk',
     });
 
     const quoteRes = await submitOpportunityResponse({
@@ -350,7 +350,7 @@ async function runAllTests() {
       site_city: 'Manchester',
       priority: 'P1_EMERGENCY',
       commercial_basis: 'CONTRACT_RATE',
-      issued_by: 'ops@entirefm.com',
+      issued_by: 'ops@tafm.co.uk',
     });
 
     const declineRes = await submitOpportunityResponse({

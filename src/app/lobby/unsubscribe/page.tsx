@@ -55,7 +55,7 @@ function UnsubscribeContent() {
     <div className="max-w-md mx-auto bg-[#111622] border border-white/15 rounded-sm p-6 sm:p-8 space-y-6 text-center">
       <div className="space-y-2">
         <span className="text-[10px] uppercase tracking-widest text-[#00E599] font-semibold block">
-          THE LOBBY BY ENTIREFM
+          THE LOBBY BY TAFM
         </span>
         <h1 className="text-2xl font-light text-white tracking-tight">
           One-Click Unsubscribe

@@ -1,4 +1,4 @@
-# EntireFM 90-Day Search Performance & Organic Growth Roadmap
+# TAFM 90-Day Search Performance & Organic Growth Roadmap
 
 ## Phase 1: Days 1–30 (Technical Consolidation & GSC Indexation Baseline)
 - [x] Unify edge routing & proxy middleware in `src/proxy.ts` (Next.js 16 compliant).

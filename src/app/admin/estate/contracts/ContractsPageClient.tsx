@@ -62,28 +62,28 @@ export function ContractsPageClient({ initialContracts }: Props) {
       />
 
       {/* Filter and Search Bar */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#FFFFFF] p-3 rounded-[10px] border border-[#E4E4E1]">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#FFFFFF] p-3 rounded-[10px] border border-[#E4E7ED]">
         <div className="relative w-full sm:max-w-md">
-          <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-[#9B9B97]" />
+          <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-[#8B96A7]" />
           <input
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search contracts by title, reference, or client..."
-            className="w-full rounded-[6px] border border-[#E4E4E1] bg-[#FAFAF8] pl-9 pr-3 py-1.5 text-[12.5px] text-[#101010] placeholder-[#9B9B97] focus:border-[#EA580C] focus:bg-[#FFFFFF] focus:outline-none"
+            className="w-full rounded-[6px] border border-[#E4E7ED] bg-[#FBFBFA] pl-9 pr-3 py-1.5 text-[12.5px] text-[#101010] placeholder-[#8B96A7] focus:border-[#FF7A00] focus:bg-[#FFFFFF] focus:outline-none"
           />
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          <div className="flex items-center gap-1 bg-[#FAFAF8] p-1 rounded-[6px] border border-[#E4E4E1] text-[11.5px]">
-            <span className="text-[#9B9B97] px-1 text-[11px] uppercase font-medium">Scope:</span>
+          <div className="flex items-center gap-1 bg-[#FBFBFA] p-1 rounded-[6px] border border-[#E4E7ED] text-[11.5px]">
+            <span className="text-[#8B96A7] px-1 text-[11px] uppercase font-medium">Scope:</span>
             {['ALL', 'TOTAL_FM', 'HARD_FM', 'PPM_ONLY'].map((type) => (
               <button
                 key={type}
                 onClick={() => setSelectedType(type)}
                 className={`px-2 py-0.5 rounded-[4px] font-medium transition-all ${
                   selectedType === type
-                    ? 'bg-[#FFFFFF] text-[#101010] shadow-xs border border-[#E4E4E1]'
+                    ? 'bg-[#FFFFFF] text-[#101010] shadow-xs border border-[#E4E7ED]'
                     : 'text-[#686866] hover:text-[#101010]'
                 }`}
               >
@@ -96,18 +96,18 @@ export function ContractsPageClient({ initialContracts }: Props) {
 
       {/* Table */}
       {filteredContracts.length === 0 ? (
-        <div className="rounded-[10px] border border-dashed border-[#E4E4E1] bg-[#FFFFFF] p-12 text-center space-y-3">
-          <FileText className="h-10 w-10 text-[#9B9B97] mx-auto" />
+        <div className="rounded-[10px] border border-dashed border-[#E4E7ED] bg-[#FFFFFF] p-12 text-center space-y-3">
+          <FileText className="h-10 w-10 text-[#8B96A7] mx-auto" />
           <h3 className="text-base font-light text-[#101010]">No contracts found</h3>
           <p className="text-xs text-[#686866] max-w-sm mx-auto">
             No contracts match your search parameters.
           </p>
         </div>
       ) : (
-        <div className="overflow-x-auto rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] shadow-xs">
+        <div className="overflow-x-auto rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-xs">
           <table className="w-full min-w-[55rem] border-collapse text-left text-[12.5px]">
             <thead>
-              <tr className="border-b border-[#E4E4E1] bg-[#FAFAF8] text-[11px] font-normal uppercase tracking-wider text-[#686866]">
+              <tr className="border-b border-[#E4E7ED] bg-[#FBFBFA] text-[11px] font-normal uppercase tracking-wider text-[#686866]">
                 <th className="px-4 py-3">Contract Reference / Scope</th>
                 <th className="px-4 py-3">Client Account</th>
                 <th className="px-4 py-3">Term Dates</th>
@@ -117,15 +117,15 @@ export function ContractsPageClient({ initialContracts }: Props) {
                 <th className="px-4 py-3 text-right">Action</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E4E4E1]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {filteredContracts.map((c) => (
                 <tr
                   key={c.id}
                   onClick={() => setSelectedContract(c)}
-                  className="group hover:bg-[#FAFAF8] transition-colors cursor-pointer"
+                  className="group hover:bg-[#FBFBFA] transition-colors cursor-pointer"
                 >
                   <td className="px-4 py-3.5">
-                    <div className="font-medium text-[#101010] group-hover:text-[#EA580C] transition-colors">
+                    <div className="font-medium text-[#101010] group-hover:text-[#FF7A00] transition-colors">
                       {c.name}
                     </div>
                     <div className="font-normal text-[11px] text-[#686866]">
@@ -171,7 +171,7 @@ export function ContractsPageClient({ initialContracts }: Props) {
                         e.stopPropagation();
                         setSelectedContract(c);
                       }}
-                      className="inline-flex items-center gap-1 text-[11.5px] font-medium text-[#EA580C] hover:underline"
+                      className="inline-flex items-center gap-1 text-[11.5px] font-medium text-[#FF7A00] hover:underline"
                     >
                       <span>View</span>
                       <ChevronRight className="h-3.5 w-3.5" />

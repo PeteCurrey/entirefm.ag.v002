@@ -43,15 +43,15 @@ export default function PropertyManagementContractorPage() {
               serviceType: 'Commercial Property Maintenance & Managing Agent Contractor Supply Chain',
               provider: {
                 '@type': 'Organization',
-                name: 'EntireFM',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM',
+                url: 'https://www.tafm.co.uk',
               },
               offers: {
                 '@type': 'Offer',
                 price: '95',
                 priceCurrency: 'GBP',
                 description: 'Annual Contractor Network Membership (£95+VAT/year)',
-                url: 'https://www.entirefm.com/contractors/join',
+                url: 'https://www.tafm.co.uk/contractors/join',
               },
             }),
           }}
@@ -89,7 +89,7 @@ export default function PropertyManagementContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs">
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold font-mono">
                   01
                 </div>
@@ -99,7 +99,7 @@ export default function PropertyManagementContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold font-mono">
                   02
                 </div>
@@ -109,13 +109,13 @@ export default function PropertyManagementContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
-                <div className="w-8 h-8 rounded-sm bg-[#EA580C] text-white flex items-center justify-center font-bold font-mono">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
+                <div className="w-8 h-8 rounded-sm bg-[#FF7A00] text-white flex items-center justify-center font-bold font-mono">
                   03
                 </div>
-                <h3 className="text-base font-semibold text-slate-900">EntireFM &amp; Approved Contractors</h3>
+                <h3 className="text-base font-semibold text-slate-900">TAFM &amp; Approved Contractors</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
-                  Delivers operational building maintenance. EntireFM provides the centralised helpdesk, CAFM dispatch, and contract governance, while our approved network delivers boots-on-the-ground trade engineering.
+                  Delivers operational building maintenance. TAFM provides the centralised helpdesk, CAFM dispatch, and contract governance, while our approved network delivers boots-on-the-ground trade engineering.
                 </p>
               </div>
             </div>
@@ -138,7 +138,7 @@ export default function PropertyManagementContractorPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 text-xs">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-2.5">
                 <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
-                  <ShieldCheck className="w-4 h-4 text-[#EA580C]" />
+                  <ShieldCheck className="w-4 h-4 text-[#FF7A00]" />
                   <span>Permits to Work &amp; Hot Works Governance</span>
                 </div>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -168,7 +168,7 @@ export default function PropertyManagementContractorPage() {
 
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-2.5">
                 <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
-                  <Clock className="w-4 h-4 text-purple-600" />
+                  <Clock className="w-4 h-4 text-brand-electric-ink" />
                   <span>Punctual Attendance &amp; Emergency Escalation</span>
                 </div>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -185,7 +185,7 @@ export default function PropertyManagementContractorPage() {
             <ContractorFaqAccordion
               eyebrow="PROPERTY MANAGEMENT FAQS"
               title="Common Questions on Property Management Maintenance"
-              subtitle="Everything you need to know about working on commercial estates with EntireFM."
+              subtitle="Everything you need to know about working on commercial estates with TAFM."
               faqs={config.faqs}
             />
           </div>
@@ -195,7 +195,7 @@ export default function PropertyManagementContractorPage() {
         <div className="container-custom">
           <ContractorConversionBanner
             eyebrow="WORK WITH COMMERCIAL ESTATES"
-            title="Join the EntireFM Property Maintenance Network"
+            title="Join the TAFM Property Maintenance Network"
             description="Put your business forward for commercial property maintenance work orders across our managed client portfolios. £95+VAT annual membership payable upon application submission."
             primaryCtaLabel="Apply to Join Network"
             primaryCtaHref="/contractors/join"

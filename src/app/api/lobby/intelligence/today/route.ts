@@ -85,7 +85,7 @@ export async function GET() {
     authority: 'Building Safety Regulator (HSE)',
     jurisdiction: 'England & Wales',
     time: '07:30',
-    heroImage: '/images/editorial/entirefm-rooftop-plant-night-1200w.webp',
+    heroImage: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     heroImageAlt: 'Building Safety Regulator compliance protocols',
     url: '/lobby/compliance',
     sourceUrl: 'https://www.hse.gov.uk/building-safety',
@@ -131,7 +131,7 @@ export async function GET() {
       authority: sortedItems[0].primarySource?.name || 'Statutory Authority',
       jurisdiction: sortedItems[0].jurisdictions?.[0] || 'United Kingdom',
       time: formatTime(sortedItems[0].publishedAt),
-      heroImage: sortedItems[0].provenance?.imageUrl || '/images/editorial/entirefm-rooftop-plant-night-1200w.webp',
+      heroImage: sortedItems[0].provenance?.imageUrl || '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
       heroImageAlt: sortedItems[0].provenance?.altText || sortedItems[0].title,
       url: sortedItems[0].canonicalUrl?.startsWith('http') ? sortedItems[0].canonicalUrl : '/lobby/compliance',
       sourceUrl: sortedItems[0].primarySource?.url || sortedItems[0].canonicalUrl || 'https://www.gov.uk',
@@ -262,7 +262,7 @@ export async function GET() {
       },
       {
         id: 'aw-3',
-        supplier: 'EntireFM Direct Engineering',
+        supplier: 'TAFM Direct Engineering',
         title: 'Commercial HVAC Chiller Replacement & BMS Energy Optimisation Scope',
         buyer: 'City Financial Centre Portfolio',
         term: '2 Years',
@@ -422,7 +422,7 @@ export async function GET() {
     whyItMatters: 'Standardise M&E plant hierarchies and verify mandatory statutory attributes for Golden Thread compliance.',
     format: 'Interactive Tool (.xlsx Export)',
     url: '/tools/asset-scanner',
-    image: '/images/editorial/entirefm-site-arrival-1200w.webp',
+    image: '/images/tafm/tafm-fleet-van.jpg',
   };
 
   return NextResponse.json(

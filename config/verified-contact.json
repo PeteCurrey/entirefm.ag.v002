@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "description": "Authoritative contact verification registry for EntireFM. Only render contact details where status is VERIFIED or CONFIRMED_IN_USE and approvedForProduction is true.",
-  "version": "1.0.0",
-  "updated": "2026-09-02",
+  "description": "Authoritative contact verification registry for TAFM. `approvedForProduction` is the render gate \u2014 src/config/contact.ts filters on it alone \u2014 and `status` records how strong the evidence behind the value is. The email addresses were migrated from the EntireFM domain to tafm.co.uk at the rebrand on 2026-12-11, so they render but carry PENDING_VERIFICATION: the evidence behind them attested to the old addresses and does not transfer. Set approvedForProduction to false on any address that turns out not to receive mail.",
+  "version": "2.0.0",
+  "updated": "2026-12-11",
   "contacts": [
     {
       "id": "PHONE_MAIN",
@@ -16,28 +16,28 @@
     {
       "id": "EMAIL_ENQUIRY",
       "type": "email",
-      "value": "enquiries@entirefm.com",
-      "hrefValue": "mailto:enquiries@entirefm.com",
-      "status": "CONFIRMED_IN_USE",
-      "evidence": "Email address confirmed visible on live production website entirefm.com as of 2026-08-22.",
+      "value": "enquiries@tafm.co.uk",
+      "hrefValue": "mailto:enquiries@tafm.co.uk",
+      "status": "PENDING_VERIFICATION",
+      "evidence": "Rebranded from enquiries@entirefm.com to enquiries@tafm.co.uk on 2026-12-11. The predecessor was CONFIRMED_IN_USE on the live site as of 2026-08-22; this address inherits that role but has NOT been independently verified as receiving mail. Re-verify before the domain goes live.",
       "approvedForProduction": true
     },
     {
       "id": "EMAIL_HELPDESK",
       "type": "email",
-      "value": "helpdesk@entirefm.com",
-      "hrefValue": "mailto:helpdesk@entirefm.com",
-      "status": "CONFIRMED_IN_USE",
-      "evidence": "Email address confirmed visible on live production website entirefm.com as of 2026-08-22.",
+      "value": "helpdesk@tafm.co.uk",
+      "hrefValue": "mailto:helpdesk@tafm.co.uk",
+      "status": "PENDING_VERIFICATION",
+      "evidence": "Rebranded from helpdesk@entirefm.com to helpdesk@tafm.co.uk on 2026-12-11. The predecessor was CONFIRMED_IN_USE on the live site as of 2026-08-22; this address inherits that role but has NOT been independently verified as receiving mail. Re-verify before the domain goes live.",
       "approvedForProduction": true
     },
     {
       "id": "EMAIL_CAREERS",
       "type": "email",
-      "value": "careers@entirefm.com",
-      "hrefValue": "mailto:careers@entirefm.com",
-      "status": "CONFIRMED_IN_USE",
-      "evidence": "Email address visible on live production website entirefm.com as of 2026-08-22.",
+      "value": "careers@tafm.co.uk",
+      "hrefValue": "mailto:careers@tafm.co.uk",
+      "status": "PENDING_VERIFICATION",
+      "evidence": "Rebranded from careers@entirefm.com to careers@tafm.co.uk on 2026-12-11. The predecessor was CONFIRMED_IN_USE on the live site as of 2026-08-22; this address inherits that role but has NOT been independently verified as receiving mail. Re-verify before the domain goes live.",
       "approvedForProduction": true
     }
   ]

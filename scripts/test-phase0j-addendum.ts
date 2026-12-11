@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PHASE 0J ADDENDUM — COMPREHENSIVE VERIFICATION SUITE
+ * TAFM PHASE 0J ADDENDUM — COMPREHENSIVE VERIFICATION SUITE
  * =============================================================
  * Tests aligned exactly to actual function signatures in:
  *   src/server/compliance/index.ts
@@ -102,11 +102,11 @@ async function q(sql: string, params?: unknown[]) {
 function makeSession(overrides: Partial<UserSession>): UserSession {
   return {
     personId:          FX.personCompliance,
-    email:             'test@entirefm.com',
+    email:             'test@tafm.co.uk',
     name:              'Test User',
     role:              'COMPLIANCE_MANAGER',
     orgId:             FX.orgEntireFM,
-    orgName:           'EntireFM',
+    orgName:           'TAFM',
     orgType:           'ENTIREFM',
     activeApplication: 'ADMIN',
     permissions:       getRolePermissions('COMPLIANCE_MANAGER'),
@@ -152,7 +152,7 @@ const sessionContractor = makeSession({
 const sessionEngineer = makeSession({
   personId:          FX.personEngineer,
   orgId:             FX.orgEntireFM,
-  orgName:           'EntireFM',
+  orgName:           'TAFM',
   orgType:           'ENTIREFM',
   role:              'ENGINEER',
   activeApplication: 'ENGINEER',
@@ -1015,7 +1015,7 @@ async function runSecurityIsolation() {
 // ──────────────────────────────────────────────────────────────────────────
 async function main() {
   console.log('\n══════════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM PHASE 0J ADDENDUM — COMPREHENSIVE VERIFICATION SUITE');
+  console.log('  TAFM PHASE 0J ADDENDUM — COMPREHENSIVE VERIFICATION SUITE');
   console.log('══════════════════════════════════════════════════════════════════════\n');
 
   await connectDB();

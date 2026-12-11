@@ -23,7 +23,7 @@ const MATCH_STATUS_COLOURS: Record<string, string> = {
   RATE_VARIANCE: 'bg-amber-50 text-amber-700 border-amber-200',
   QUANTITY_VARIANCE: 'bg-amber-50 text-amber-700 border-amber-200',
   TAX_VARIANCE: 'bg-amber-900/30 text-amber-400 border-amber-800/30',
-  NO_PO: 'bg-purple-900/40 text-purple-300 border-purple-800/40',
+  NO_PO: 'bg-brand-carbon/40 text-brand-electric-bright border-brand-indigo/40',
   WRONG_SUPPLIER: 'bg-red-50 text-red-700 border-red-200',
   DUPLICATE: 'bg-red-50 text-red-700 border-red-200',
   REVIEW_REQUIRED: 'bg-amber-50 text-amber-700 border-amber-200',
@@ -33,8 +33,8 @@ const MATCH_STATUS_COLOURS: Record<string, string> = {
 const PROCESSING_STATUS_BADGE: Record<string, string> = {
   RECEIVED: 'bg-zinc-800 text-zinc-300',
   EXTRACTING: 'bg-blue-900/50 text-blue-300',
-  VALIDATING: 'bg-purple-900/50 text-purple-300',
-  MATCHING: 'bg-indigo-900/50 text-indigo-300',
+  VALIDATING: 'bg-brand-carbon/50 text-brand-electric-bright',
+  MATCHING: 'bg-brand-carbon/50 text-brand-electric-bright',
   REVIEW_REQUIRED: 'bg-amber-900/60 text-amber-200 border border-amber-700/50',
   APPROVED: 'bg-emerald-900/50 text-emerald-300',
   POSTED: 'bg-teal-900/50 text-teal-300',
@@ -71,7 +71,7 @@ export default async function SupplierInvoicesPage({
       />
 
       {/* FILTER TABS */}
-      <div className="flex flex-wrap items-center gap-2 border-b border-[#E8E8E5] pb-3 text-xs font-normal">
+      <div className="flex flex-wrap items-center gap-2 border-b border-[#E4E7ED] pb-3 text-xs font-normal">
         {[
           { label: 'ALL', href: '/admin/finance/supplier-invoices' },
           { label: 'REVIEW REQUIRED', href: '/admin/finance/supplier-invoices?status=REVIEW_REQUIRED' },
@@ -84,7 +84,7 @@ export default async function SupplierInvoicesPage({
           <Link
             key={tab.label}
             href={tab.href}
-            className="rounded px-3 py-1.5 bg-white hover:bg-[#F5F5F3] text-[#111111] hover:text-white border border-[#E8E8E5] transition-colors"
+            className="rounded px-3 py-1.5 bg-white hover:bg-[#F7F7F6] text-[#0b132b] hover:text-[#0b132b] border border-[#E4E7ED] transition-colors"
           >
             {tab.label}
           </Link>
@@ -92,8 +92,8 @@ export default async function SupplierInvoicesPage({
       </div>
 
       {/* SUMMARY STRIP */}
-      <div className="flex items-center justify-between text-xs font-normal text-[#6D6D68] bg-[#FAFAF8] p-3 rounded-lg border border-[#E8E8E5]">
-        <div>Showing <span className="text-[#111111] font-light">{invoices.length}</span> invoices</div>
+      <div className="flex items-center justify-between text-xs font-normal text-[#566378] bg-[#FBFBFA] p-3 rounded-lg border border-[#E4E7ED]">
+        <div>Showing <span className="text-[#0b132b] font-light">{invoices.length}</span> invoices</div>
         <div>Total Value: <span className="text-brand-electric font-light">£{totalValue.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span></div>
       </div>
 
@@ -104,9 +104,9 @@ export default async function SupplierInvoicesPage({
           icon="Receipt"
         />
       ) : (
-        <div className="bg-white border border-[#E8E8E5] rounded-xl overflow-hidden shadow-2xl">
-          <table className="w-full text-left text-xs font-normal text-[#111111]">
-            <thead className="bg-[#FAFAF8] uppercase text-[10.5px] font-normal text-[#6D6D68] border-b border-[#E8E8E5]">
+        <div className="bg-white border border-[#E4E7ED] rounded-xl overflow-hidden shadow-2xl">
+          <table className="w-full text-left text-xs font-normal text-[#0b132b]">
+            <thead className="bg-[#FBFBFA] uppercase text-[10.5px] font-normal text-[#566378] border-b border-[#E4E7ED]">
               <tr>
                 <th className="p-3.5">Invoice Ref</th>
                 <th className="p-3.5">Supplier</th>
@@ -119,9 +119,9 @@ export default async function SupplierInvoicesPage({
                 <th className="p-3.5 text-right">Action</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E8E8E5]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {invoices.map(inv => (
-                <tr key={inv.id} className="hover:bg-[#F5F5F3] transition-colors">
+                <tr key={inv.id} className="hover:bg-[#F7F7F6] transition-colors">
                   <td className="p-3.5 font-light text-white">
                     <Link href={`/admin/finance/supplier-invoices/${inv.id}`} className="hover:text-brand-electric underline underline-offset-2">
                       {inv.invoice_ref}
@@ -130,9 +130,9 @@ export default async function SupplierInvoicesPage({
                   <td className="p-3.5 text-white/90">
                     {inv.supplier_org_id ? inv.supplier_org_id.slice(0, 8) : 'Unknown'}
                   </td>
-                  <td className="p-3.5 text-[#6D6D68]">
+                  <td className="p-3.5 text-[#566378]">
                     {inv.matched_po_id || inv.purchase_order_id ? (
-                      <span className="text-[#111111]">PO: {(inv.matched_po_id || inv.purchase_order_id)?.slice(0, 8)}</span>
+                      <span className="text-[#0b132b]">PO: {(inv.matched_po_id || inv.purchase_order_id)?.slice(0, 8)}</span>
                     ) : inv.work_order_id ? (
                       <span>WO: {inv.work_order_id.slice(0, 8)}</span>
                     ) : (

@@ -17,7 +17,7 @@ import {
   Layers,
 } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Growth & Conversion Intelligence | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Growth & Conversion Intelligence | TAFM Admin' };
 
 export default async function GrowthOverviewPage() {
   const metrics = await getGrowthOverview('28_days');
@@ -29,7 +29,7 @@ export default async function GrowthOverviewPage() {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <span className="text-[11px] uppercase tracking-widest text-pink-400 font-light">
+          <span className="text-[11px] uppercase tracking-widest text-brand-electric-bright font-light">
             COMMERCIAL PERFORMANCE &amp; ATTRIBUTION
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Growth &amp; Conversion Intelligence</h1>
@@ -40,7 +40,7 @@ export default async function GrowthOverviewPage() {
         <div className="flex items-center gap-2">
           <Link
             href="/admin/growth/leads"
-            className="text-xs bg-pink-600 hover:bg-pink-500 text-white font-light px-3.5 py-2 rounded-lg flex items-center gap-1.5 shadow-sm transition-colors"
+            className="text-xs bg-brand-indigo hover:bg-brand-electric text-white font-light px-3.5 py-2 rounded-lg flex items-center gap-1.5 shadow-sm transition-colors"
           >
             <Users className="h-3.5 w-3.5" /> View Inbound Leads
           </Link>
@@ -86,7 +86,7 @@ export default async function GrowthOverviewPage() {
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5">
           <div className="flex items-center justify-between text-zinc-400 text-xs">
             <span>Total Enquiries</span>
-            <Users className="h-4 w-4 text-pink-400" />
+            <Users className="h-4 w-4 text-brand-electric-bright" />
           </div>
           <div className="mt-2 text-2xl font-extralight text-white">{metrics.totalEnquiries}</div>
           <div className="mt-1 text-[11px] text-zinc-500">Inbound website RFQs &amp; contacts</div>
@@ -115,7 +115,7 @@ export default async function GrowthOverviewPage() {
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5">
           <div className="flex items-center justify-between text-zinc-400 text-xs">
             <span>Pipeline Value</span>
-            <Zap className="h-4 w-4 text-purple-400" />
+            <Zap className="h-4 w-4 text-brand-electric-bright" />
           </div>
           <div className="mt-2 text-2xl font-extralight text-white">
             {metrics.hasRealRevenueData ? `£${metrics.pipelineValueGbp.toLocaleString()}` : 'NO DATA YET'}
@@ -130,11 +130,11 @@ export default async function GrowthOverviewPage() {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         <Link
           href="/admin/growth/leads"
-          className="p-5 bg-zinc-900 border border-zinc-800 hover:border-pink-500/40 rounded-xl transition-all group"
+          className="p-5 bg-zinc-900 border border-zinc-800 hover:border-brand-electric/40 rounded-xl transition-all group"
         >
           <div className="flex items-center justify-between">
-            <h3 className="text-sm font-normal text-white group-hover:text-pink-300">Lead Directory</h3>
-            <ArrowRight className="h-4 w-4 text-zinc-500 group-hover:text-pink-400" />
+            <h3 className="text-sm font-normal text-white group-hover:text-brand-purple">Lead Directory</h3>
+            <ArrowRight className="h-4 w-4 text-zinc-500 group-hover:text-brand-electric-bright" />
           </div>
           <p className="text-xs text-zinc-400 mt-2">
             Inspect individual prospect records, exact multi-touch user journeys, touched tools, and referrers.
@@ -169,11 +169,11 @@ export default async function GrowthOverviewPage() {
 
         <Link
           href="/admin/growth/locations"
-          className="p-5 bg-zinc-900 border border-zinc-800 hover:border-purple-500/40 rounded-xl transition-all group"
+          className="p-5 bg-zinc-900 border border-zinc-800 hover:border-brand-electric/40 rounded-xl transition-all group"
         >
           <div className="flex items-center justify-between">
-            <h3 className="text-sm font-normal text-white group-hover:text-purple-300">Location Performance</h3>
-            <ArrowRight className="h-4 w-4 text-zinc-500 group-hover:text-purple-400" />
+            <h3 className="text-sm font-normal text-white group-hover:text-brand-electric-bright">Location Performance</h3>
+            <ArrowRight className="h-4 w-4 text-zinc-500 group-hover:text-brand-electric-bright" />
           </div>
           <p className="text-xs text-zinc-400 mt-2">
             Analyse city cluster demand across Manchester, London, Birmingham, and regional estates.
@@ -195,11 +195,11 @@ export default async function GrowthOverviewPage() {
 
         <Link
           href="/admin/growth/insights"
-          className="p-5 bg-zinc-900 border border-zinc-800 hover:border-pink-500/40 rounded-xl transition-all group"
+          className="p-5 bg-zinc-900 border border-zinc-800 hover:border-brand-electric/40 rounded-xl transition-all group"
         >
           <div className="flex items-center justify-between">
-            <h3 className="text-sm font-normal text-white group-hover:text-pink-300">Commercial Insights</h3>
-            <ArrowRight className="h-4 w-4 text-zinc-500 group-hover:text-pink-400" />
+            <h3 className="text-sm font-normal text-white group-hover:text-brand-purple">Commercial Insights</h3>
+            <ArrowRight className="h-4 w-4 text-zinc-500 group-hover:text-brand-electric-bright" />
           </div>
           <p className="text-xs text-zinc-400 mt-2">
             Actionable optimization recommendations for high traffic/low lead pages and SEO opportunities.

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ASSET LIFECYCLE & PERFORMANCE TEST SUITE — PHASE 0K
+ * TAFM ASSET LIFECYCLE & PERFORMANCE TEST SUITE — PHASE 0K
  * =============================================================
  * Tests:
  * 1. Repair-to-replacement ratio calculation
@@ -42,7 +42,7 @@ function section(title: string) {
 
 async function run() {
   console.log('======================================================================');
-  console.log('  EntireFM — Phase 0K: Asset Lifecycle & Safety Test Suite');
+  console.log('  TAFM — Phase 0K: Asset Lifecycle & Safety Test Suite');
   console.log('======================================================================');
 
   // ─── 1. REPAIR-TO-REPLACEMENT RATIO ──────────────────────────────────────

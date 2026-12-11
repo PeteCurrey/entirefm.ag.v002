@@ -81,7 +81,7 @@ export function ExportToolbar({
             type="button"
             onClick={onDownloadPdf}
             className="inline-flex items-center gap-2 px-4 py-2 bg-brand-graphite hover:bg-slate-800 text-white font-normal text-xs rounded-sm shadow-sm transition-all duration-200 hover:shadow"
-            title="Generate high-resolution printable EntireFM PDF"
+            title="Generate high-resolution printable TAFM PDF"
           >
             <Download className="w-3.5 h-3.5 text-brand-electric-bright" />
             <span>{pdfLabel}</span>

@@ -1,7 +1,7 @@
 import { TemplateNotifications } from '@/templates/discovery/TemplateNotifications';
 
 export const metadata = {
-  title: 'Notifications | The Lobby — EntireFM',
+  title: { absolute: 'Notifications | The Lobby — TAFM' },
   description: 'Your Lobby activity, discussion replies, and compliance alerts.',
   robots: { index: false, follow: false },
 };

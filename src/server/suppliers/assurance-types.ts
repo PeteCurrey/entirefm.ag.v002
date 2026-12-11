@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPPLIER ASSURANCE & COMPLIANCE ENGINE DOMAIN (PHASE 3)
+ * TAFM SUPPLIER ASSURANCE & COMPLIANCE ENGINE DOMAIN (PHASE 3)
  * ================================================================
  * Granular risk classification, dynamic onboarding requirement plans,
  * multi-version document vault, H&S / InfoSec / Bank verification workflows,

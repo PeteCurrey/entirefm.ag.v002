@@ -1,6 +1,6 @@
 #!/usr/bin/env tsx
 /**
- * ENTIREFM CAFM CLAIM VERIFICATION & CONTRACTOR TOOLKIT TEST SUITE
+ * TAFM CAFM CLAIM VERIFICATION & CONTRACTOR TOOLKIT TEST SUITE
  * =================================================================
  * Multi-tiered Quality Standard:
  *   [S] STRUCTURAL PASS: Architecture, routes, components, and schemas exist.
@@ -38,7 +38,7 @@ function fileContains(filePath: string, ...patterns: string[]): boolean {
 }
 
 console.log('\n╔════════════════════════════════════════════════════════════════════════════╗');
-console.log('║  ENTIREFM CAFM CLAIM VERIFICATION & CONTRACTOR TOOLKIT PRODUCTION AUDIT   ║');
+console.log('║  TAFM CAFM CLAIM VERIFICATION & CONTRACTOR TOOLKIT PRODUCTION AUDIT   ║');
 console.log('╚════════════════════════════════════════════════════════════════════════════╝\n');
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -265,10 +265,10 @@ console.log('╚═════════════════════�
 
     const htmlOutput = renderBrandedDocumentHtml(mockDoc, mockTpl, mockBrand);
     const hasContractorName = htmlOutput.includes('Apex Mechanical & Electrical Ltd');
-    const hasZeroEntireFm = !htmlOutput.includes('EntireFM Operations Desk') && !htmlOutput.includes('Partner Network Job');
+    const hasZeroEntireFm = !htmlOutput.includes('TAFM Operations Desk') && !htmlOutput.includes('Partner Network Job');
 
     functional = hasContractorName && hasZeroEntireFm;
-    notes.push(functional ? 'White-label HTML verified: contractor company branding rendered with 100% suppression of EntireFM branding.' : 'Branding leak detected in output HTML.');
+    notes.push(functional ? 'White-label HTML verified: contractor company branding rendered with 100% suppression of TAFM branding.' : 'Branding leak detected in output HTML.');
 
     const hasSettingsEditor = fileContains(settingsPage, 'Company White-Label Branding', 'brand_color_primary', 'vat_number', 'phone');
     production = functional && hasSettingsEditor;
@@ -453,7 +453,7 @@ console.log('╚═════════════════════�
     functional = hasDualMode && hasPerfSegregation;
     notes.push(functional ? 'Dual-mode Job Pack assembly and strict Network vs My Business metric separation verified.' : 'Dual-mode or performance separation missing.');
 
-    const hasPerfTabs = fileContains(perfComp, 'My Business Performance', 'EntireFM Network KPIs', 'activeTab');
+    const hasPerfTabs = fileContains(perfComp, 'My Business Performance', 'TAFM Network KPIs', 'activeTab');
     production = functional && hasPerfTabs;
     notes.push(production ? 'Interactive segregated dashboard tabs and zero cross-contamination confirmed.' : 'Production dashboard tabs incomplete.');
   }
@@ -592,7 +592,7 @@ for (const r of report) {
 console.log('\n────────────────────────────────────────────────────────────────────────────');
 if (allProd) {
   console.log('🎉 ALL 10 DELIVERABLES PASSED STRUCTURAL, FUNCTIONAL & PRODUCTION AUDIT.');
-  console.log('   The EntireFM CAFM operating layer and Contractor Toolkit are genuinely production-ready.\n');
+  console.log('   The TAFM CAFM operating layer and Contractor Toolkit are genuinely production-ready.\n');
 } else {
   console.log('⚠️  One or more items failed production verification. Review logs above.\n');
   process.exit(1);

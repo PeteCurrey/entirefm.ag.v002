@@ -18,7 +18,7 @@ import { saveServiceApproval, saveGeographicApproval, raiseComplianceHold } from
 
 async function runPhase4PerformanceTestSuite() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER PERFORMANCE & ALLOCATION (PHASE 4) SUITE  ');
+  console.log('  TAFM SUPPLIER PERFORMANCE & ALLOCATION (PHASE 4) SUITE  ');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   // Test 1: Deterministic SLA Calculation & Delay Attribution

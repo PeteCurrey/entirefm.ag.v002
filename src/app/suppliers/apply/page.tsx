@@ -11,9 +11,9 @@ import { generateRouteMetadata } from "@/lib/metadata/generate-metadata";
 import { CheckCircle2, ArrowRight, ShieldCheck, Clock, FileText, Building2, Layers, Lock, Award } from "lucide-react";
 
 export const metadata: Metadata = generateRouteMetadata("/suppliers/apply", {
-  title: "Apply to Become an EntireFM Supplier | Contractor Qualification",
+  title: "Apply to Become a TAFM Supplier | Contractor Qualification",
   description:
-    "Complete one supplier application to tell us who you are, what you do, and provide the information required for EntireFM supplier assurance.",
+    "Complete one supplier application to tell us who you are, what you do, and provide the information required for TAFM supplier assurance.",
 });
 
 export default function ApplyPage() {
@@ -28,10 +28,10 @@ export default function ApplyPage() {
     { step: "02", title: "Scope & Territories", desc: "Select technical trades and declared operational territories." },
     { step: "03", title: "Assurance Information", desc: "Insurance policy limits, expiry dates, and scheme details." },
     { step: "04", title: "Document Vault Upload", desc: "Schedules, certificates, and health & safety documentation." },
-    { step: "05", title: "Supplier Membership", desc: "EntireFM Supplier Membership (£95 + VAT/year). Authorised invitation codes accepted." },
+    { step: "05", title: "Supplier Membership", desc: "TAFM Supplier Membership (£95 + VAT/year). Authorised invitation codes accepted." },
     { step: "06", title: "Review & Submit", desc: "Verify all details and complete applicant statements." },
     { step: "07", title: "Technical Desk Review", desc: "Technical due diligence against our Assurance Framework." },
-    { step: "08", title: "Scoped Portal Activation", desc: "Activated on EntireCAFM and eligible for live job dispatch upon approval." },
+    { step: "08", title: "Scoped Portal Activation", desc: "Activated on TAFM CAFM and eligible for live job dispatch upon approval." },
   ];
 
   const beforeYouStartItems = [
@@ -50,12 +50,12 @@ export default function ApplyPage() {
       <main id="main" className="flex-grow">
         {/* 1. HERO */}
         <SupplierHero
-          eyebrow="ENTIREFM PARTNER NETWORK // COMMERCIAL INTAKE"
+          eyebrow="TAFM PARTNER NETWORK // COMMERCIAL INTAKE"
           title="Apply to become"
-          subtitle="an EntireFM supplier."
+          subtitle="a TAFM supplier."
           intro="Complete one streamlined supplier application to tell us who you are, what services you provide, and where you operate. Join our nationwide network of regional SMEs, specialist engineering contractors, OEMs, and technology partners."
-          imageSrc="/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp"
-          imageAlt="EntireFM engineering team on commercial survey"
+          imageSrc="/images/tafm/tafm-building-safety-facade.jpg"
+          imageAlt="TAFM engineering team on commercial survey"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: "Start Supplier Application", href: "#application-start" }}
           secondaryCta={{ label: "Review Vetting Standards", href: "/suppliers/vetting" }}
@@ -99,7 +99,7 @@ export default function ApplyPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs text-slate-700">
                 {beforeYouStartItems.map((item, i) => (
                   <div key={i} className="flex items-start gap-2.5 p-3 rounded-sm bg-[#FAF9FB] border border-slate-200/80">
-                    <CheckCircle2 className="h-4 w-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="h-4 w-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span className="font-light">{item}</span>
                   </div>
                 ))}
@@ -120,7 +120,7 @@ export default function ApplyPage() {
                 {whatHappensNext.map((item) => (
                   <div key={item.step} className="p-5 bg-[#FAF9FB] border border-slate-200 rounded-sm space-y-2 flex flex-col justify-between">
                     <div>
-                      <span className="text-[11px] font-mono text-[#EA580C] block mb-1">
+                      <span className="text-[11px] font-mono text-[#FF7A00] block mb-1">
                         STEP {item.step}
                       </span>
                       <h4 className="text-sm font-semibold text-slate-900">{item.title}</h4>
@@ -136,18 +136,18 @@ export default function ApplyPage() {
         {/* 3. ASSURANCE GUARANTEE */}
         <section className="py-20 bg-brand-graphite text-white border-t border-b border-brand-edge-dark text-center">
           <div className="container-custom max-w-3xl space-y-6">
-            <span className="text-xs font-mono uppercase tracking-wider text-[#EA580C]">
+            <span className="text-xs font-mono uppercase tracking-wider text-[#FF7A00]">
               COMMERCIAL GUARANTEE
             </span>
             <h2 className="text-3xl font-extralight text-white">
               Fair, Transparent &amp; Prompt Relationships
             </h2>
             <p className="text-sm text-slate-300 font-light leading-relaxed max-w-2xl mx-auto">
-              EntireFM is built on mutual respect. We provide clear digital job scopes, pre-authorised budgets, zero hidden deductions, and verified payment terms.
+              TAFM is built on mutual respect. We provide clear digital job scopes, pre-authorised budgets, zero hidden deductions, and verified payment terms.
             </p>
             <div className="pt-2">
               <Link href="/suppliers/partner-with-entirefm" className="btn-ghost-light">
-                Why High-Performing Suppliers Choose EntireFM &rarr;
+                Why High-Performing Suppliers Choose TAFM &rarr;
               </Link>
             </div>
           </div>

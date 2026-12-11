@@ -1,5 +1,5 @@
 /**
- * ENTIREFM VERIFIED CASE STUDIES & TRUST REPOSITORY
+ * TAFM VERIFIED CASE STUDIES & TRUST REPOSITORY
  * =================================================
  * Strictly factual, verified, and anonymised commercial project proof.
  */
@@ -35,10 +35,10 @@ export const VERIFIED_CASE_STUDIES: CaseStudy[] = [
     location: 'UK Nationwide',
     services: ['Planned Preventative Maintenance (PPM)', 'HVAC Maintenance', 'Statutory Compliance'],
     propertyType: 'Multi-Tenant Commercial & Retail Units',
-    heroImage: '/images/editorial/entirefm-client-review-2000w.webp',
+    heroImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
     requirement: 'The client required consolidation of fragmented local maintenance contractors into a single nationwide Planned Preventative Maintenance (PPM) schedule with guaranteed statutory compliance visibility.',
     challenge: 'Previous local contractors operated disconnected schedules with missing periodic testing certificates, leading to recurring HVAC failures during peak summer trading and uncoordinated emergency callouts.',
-    approach: 'EntireFM conducted a comprehensive baseline asset survey across all locations, logging assets to Uniclass 2015 standards, and established an SFG20-aligned annual maintenance programme managed via EntireCAFM.',
+    approach: 'TAFM conducted a comprehensive baseline asset survey across all locations, logging assets to Uniclass 2015 standards, and established an SFG20-aligned annual maintenance programme managed via TAFM CAFM.',
     technicalDetail: 'Integrated 100% of mechanical plant (VRF systems, rooftop package chillers, air curtains) into a structured quarterly inspection cycle, combined with annual 3-hour emergency lighting discharge tests and fixed wire EICRs.',
     outcome: 'Eliminated uncoordinated contractor overlap, restored 100% compliance audit trail across all units, and reduced reactive summer breakdown calls through structured preventative pre-season servicing.',
     verifiedOutcomes: [
@@ -63,10 +63,10 @@ export const VERIFIED_CASE_STUDIES: CaseStudy[] = [
     location: 'London & Home Counties',
     services: ['HVAC & Air Conditioning', 'Mechanical & Electrical', 'Building Maintenance'],
     propertyType: 'Multi-Storey Commercial Office Building',
-    heroImage: '/images/editorial/entirefm-client-review-2000w.webp',
+    heroImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
     requirement: 'Rectify persistent air-handling unit (AHU) airflow deficiencies and heating/cooling fighting across multi-floor tenant zones.',
     challenge: 'A legacy BMS controller had drifted out of calibration, resulting in simultaneous chiller and boiler operation during transition seasons and tenant comfort complaints.',
-    approach: 'EntireFM building engineering specialists audited damper actuators, recalibrated sensor arrays, repaired primary chilled water circulation pumps, and aligned PPM setpoints to CIBSE Guide M guidelines.',
+    approach: 'TAFM building engineering specialists audited damper actuators, recalibrated sensor arrays, repaired primary chilled water circulation pumps, and aligned PPM setpoints to CIBSE Guide M guidelines.',
     technicalDetail: 'Replaced failed actuator linkages on 4 rooftop AHUs, executed closed-system water sampling and dosing, and recalibrated variable air volume (VAV) controllers across 6 floors.',
     outcome: 'Resolved tenant temperature disputes, eliminated simultaneous heating/cooling waste, and stabilized commercial climate performance under a single PPM contract.',
     verifiedOutcomes: [
@@ -91,10 +91,10 @@ export const VERIFIED_CASE_STUDIES: CaseStudy[] = [
     location: 'East Midlands / North West',
     services: ['Statutory Compliance Management', 'M&E Engineering', 'Industrial Building Maintenance'],
     propertyType: 'Continuous Operation High-Bay Warehouse & Transport Hub',
-    heroImage: '/images/editorial/entirefm-client-review-2000w.webp',
+    heroImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
     requirement: 'Establish an accurate baseline asset register and achieve 100% audit readiness for an upcoming insurance and health & safety review.',
     challenge: 'High operational throughput (24/7 vehicle and plant movement) made scheduling shut-down windows for fixed wire testing and dock leveller maintenance operationally complex.',
-    approach: 'EntireFM deployed specialist mobile engineering teams to conduct out-of-hours thermal switchgear imaging, phased EICR testing, and full dock leveller hydraulic safety servicing without disrupting vehicle turnarounds.',
+    approach: 'TAFM deployed specialist mobile engineering teams to conduct out-of-hours thermal switchgear imaging, phased EICR testing, and full dock leveller hydraulic safety servicing without disrupting vehicle turnarounds.',
     technicalDetail: 'Completed comprehensive BS 7671 periodic testing, drop-tested all ducted fire dampers, inspected high-bay emergency lighting luminaires, and compiled a centralized digital compliance file.',
     outcome: 'The estate passed its statutory audit with zero non-conformances and established an ongoing preventative maintenance contract.',
     verifiedOutcomes: [

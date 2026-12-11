@@ -1,5 +1,5 @@
 /**
- * ENTIREFM OPERATIONAL QUEUES DASHBOARD (Phase 0M Addendum)
+ * TAFM OPERATIONAL QUEUES DASHBOARD (Phase 0M Addendum)
  * ==========================================================
  * Operator view across ALL active job queue states.
  * Human Helpdesk manages EXCEPTIONS — not routine orchestration tasks.
@@ -38,7 +38,7 @@ import {
   ArrowRight,
 } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Operational Queues | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Operational Queues | TAFM Admin' };
 export const dynamic = 'force-dynamic';
 
 interface QueueStripProps {
@@ -56,9 +56,9 @@ function QueueStrip({ icon, label, count, items, color, href, priority }: QueueS
     red: 'text-red-400',
     amber: 'text-amber-400',
     blue: 'text-blue-400',
-    violet: 'text-violet-400',
+    violet: 'text-brand-electric-bright',
     emerald: 'text-emerald-400',
-    pink: 'text-pink-400',
+    pink: 'text-brand-electric-bright',
     zinc: 'text-zinc-400',
   }[color];
 
@@ -66,15 +66,15 @@ function QueueStrip({ icon, label, count, items, color, href, priority }: QueueS
     red: 'border-red-900/40',
     amber: 'border-amber-900/40',
     blue: 'border-blue-900/40',
-    violet: 'border-violet-900/40',
+    violet: 'border-brand-carbon/40',
     emerald: 'border-emerald-900/40',
-    pink: 'border-pink-900/40',
+    pink: 'border-brand-magenta/40',
     zinc: 'border-zinc-700/40',
   }[color];
 
   return (
     <div className={`bg-white border ${borderCls} rounded-xl overflow-hidden`}>
-      <div className="flex items-center justify-between px-4 py-3 border-b border-[#E8E8E5]">
+      <div className="flex items-center justify-between px-4 py-3 border-b border-[#E4E7ED]">
         <div className="flex items-center gap-2.5">
           <span className={countCls}>{icon}</span>
           <div>
@@ -93,15 +93,15 @@ function QueueStrip({ icon, label, count, items, color, href, priority }: QueueS
       {count === 0 ? (
         <div className="px-4 py-3 text-[11px] text-zinc-600 italic">Queue empty</div>
       ) : (
-        <div className="divide-y divide-[#E8E8E5]">
+        <div className="divide-y divide-[#E4E7ED]">
           {items.slice(0, 4).map((item: any) => (
             <Link
               key={item.id}
               href={`/admin/operations/work-orders/${item.id}`}
-              className="flex items-center justify-between px-4 py-2.5 hover:bg-[#FAFAF8] transition-colors group"
+              className="flex items-center justify-between px-4 py-2.5 hover:bg-[#FBFBFA] transition-colors group"
             >
               <div className="flex-1 min-w-0">
-                <div className="text-[11.5px] font-light text-[#111111] truncate">
+                <div className="text-[11.5px] font-light text-[#0b132b] truncate">
                   {item.work_order_number || item.id?.slice(0, 8)?.toUpperCase()} — {item.title || item.description || 'Work Order'}
                 </div>
                 <div className="text-[10.5px] text-[#9A9A95] font-normal mt-0.5">

@@ -7,7 +7,7 @@ import { RamsDashboardClient } from '@/components/contractor/RamsDashboardClient
 import { ContractorDocCrossNav } from '@/components/contractor/ContractorDocCrossNav';
 
 export const metadata: Metadata = {
-  title: 'RAMS & Safety Management | EntireFM Contractor Platform',
+  title: { absolute: 'RAMS & Safety Management | TAFM Contractor Platform' },
   description: 'Digital Risk Assessments, Method Statements, and Operative Safety Briefings for Facilities Management.',
 };
 
@@ -32,11 +32,11 @@ export default async function ContractorRamsPage() {
         <span className="text-[10.5px] uppercase tracking-widest text-brand-electric-bright font-bold">
           SAFETY OPERATIONS &bull; CP-05
         </span>
-        <h1 className="text-2xl sm:text-3xl font-light text-[#111111] tracking-tight">
+        <h1 className="text-2xl sm:text-3xl font-light text-[#0b132b] tracking-tight">
           RAMS &amp; Risk Assessment Control Centre
         </h1>
-        <p className="text-xs text-[#6D6D68] font-light max-w-2xl">
-          Create, issue, and manage job-specific Risk Assessments and Method Statements. Pre-populated from EntireFM work orders or built for your independent contracts.
+        <p className="text-xs text-[#566378] font-light max-w-2xl">
+          Create, issue, and manage job-specific Risk Assessments and Method Statements. Pre-populated from TAFM work orders or built for your independent contracts.
         </p>
       </div>
 

@@ -7,7 +7,7 @@
  * 3. At-Risk Equipment Schedule: Prioritised inventory of plant at/past expected service life.
  * 4. Why Lifecycle Planning Matters: Operational engineering commentary (zero fabricated numbers).
  * 5. Methodology & Statutory Governance: Benchmark methodology & mandatory planning disclaimer.
- * 6. About EntireFM & Capital Advisory CTA: Direct conversion trigger for site condition appraisals.
+ * 6. About TAFM & Capital Advisory CTA: Direct conversion trigger for site condition appraisals.
  */
 
 import { PPM_PACK_ABOUT_CONTENT } from '@/lib/tools/ppm-pack-content';
@@ -35,10 +35,10 @@ function buildCoverPage(data: CapexReportData, docRef: string, dateStr: string):
     <div class="page cover-page" style="page-break-after: always; padding: 22mm 16mm 18mm 16mm; display: flex; flex-direction: column; min-height: 250mm; justify-content: space-between; box-sizing: border-box;">
       <div>
         <!-- Top Bar -->
-        <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #0B1220; padding-bottom: 18px; margin-bottom: 32px;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #0B132B; padding-bottom: 18px; margin-bottom: 32px;">
           <div>
-            <div style="font-size: 28px; font-weight: 900; letter-spacing: 0.04em; color: #0B1220; line-height: 1;">
-              Entire<span style="color: #2563EB;">FM</span>
+            <div style="font-size: 28px; font-weight: 900; letter-spacing: 0.04em; color: #0B132B; line-height: 1;">
+              T<span style="color: #FF7A00;">A</span>FM
             </div>
             <div style="font-size: 10px; text-transform: uppercase; letter-spacing: 0.16em; color: #64748B; font-weight: 600; margin-top: 6px;">
               Facilities Management · Asset Lifecycle Intelligence
@@ -56,70 +56,70 @@ function buildCoverPage(data: CapexReportData, docRef: string, dateStr: string):
           Strategic Asset Lifecycle &amp; Capital Replacement Model
         </div>
 
-        <h1 style="font-size: 30px; font-weight: 300; color: #0B1220; line-height: 1.15; margin: 0 0 12px 0; letter-spacing: -0.02em;">
+        <h1 style="font-size: 30px; font-weight: 300; color: #0B132B; line-height: 1.15; margin: 0 0 12px 0; letter-spacing: -0.02em;">
           10-Year Rolling Plant Replacement &amp; CAPEX Forecast
         </h1>
-        <p style="font-size: 13px; color: #475569; line-height: 1.6; max-width: 95%; margin: 0 0 26px 0;">
+        <p style="font-size: 13px; color: #566378; line-height: 1.6; max-width: 95%; margin: 0 0 26px 0;">
           Commercial forward capital appraisal for <strong>${siteLabel}</strong> (${orgLabel}):
           evaluating mechanical, electrical, and fabric plant service life against industry-standard UK commercial maintenance guidance.
         </p>
 
         <!-- Estate Parameter Inputs Grid -->
         <div style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 4px; padding: 16px 18px; margin-bottom: 24px;">
-          <div style="font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #0B1220; margin-bottom: 10px; border-bottom: 1px solid #CBD5E1; padding-bottom: 5px;">
+          <div style="font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #0B132B; margin-bottom: 10px; border-bottom: 1px solid #C4CCD8; padding-bottom: 5px;">
             Estate Assessment Parameters
           </div>
           <table style="width: 100%; border-collapse: collapse; font-size: 11px;">
             <tr>
               <td style="padding: 4px 0; color: #64748B; width: 40%;">Assessed Facility / Estate:</td>
-              <td style="padding: 4px 0; color: #0B1220; font-weight: 600;">${siteLabel}</td>
+              <td style="padding: 4px 0; color: #0B132B; font-weight: 600;">${siteLabel}</td>
             </tr>
             <tr>
               <td style="padding: 4px 0; color: #64748B;">Client Organisation:</td>
-              <td style="padding: 4px 0; color: #0B1220; font-weight: 600;">${orgLabel}</td>
+              <td style="padding: 4px 0; color: #0B132B; font-weight: 600;">${orgLabel}</td>
             </tr>
             <tr>
               <td style="padding: 4px 0; color: #64748B;">Cost Index Region:</td>
-              <td style="padding: 4px 0; color: #0B1220; font-weight: 600;">${summary.regionName} (${summary.regionalMultiplier}x Index)</td>
+              <td style="padding: 4px 0; color: #0B132B; font-weight: 600;">${summary.regionName} (${summary.regionalMultiplier}x Index)</td>
             </tr>
             <tr>
               <td style="padding: 4px 0; color: #64748B;">Assessed Plant Assets:</td>
-              <td style="padding: 4px 0; color: #0B1220; font-weight: 600;">${summary.totalAssetsCount} Equipment Groups (${summary.totalAssetUnits} total units)</td>
+              <td style="padding: 4px 0; color: #0B132B; font-weight: 600;">${summary.totalAssetsCount} Equipment Groups (${summary.totalAssetUnits} total units)</td>
             </tr>
             <tr>
               <td style="padding: 4px 0; color: #64748B;">Average Plant Age:</td>
-              <td style="padding: 4px 0; color: #0B1220; font-weight: 600;">${summary.averageAssetAge} years (Oldest asset: ${summary.oldestAssetAge} years)</td>
+              <td style="padding: 4px 0; color: #0B132B; font-weight: 600;">${summary.averageAssetAge} years (Oldest asset: ${summary.oldestAssetAge} years)</td>
             </tr>
             <tr>
               <td style="padding: 4px 0; color: #64748B;">Forecast Planning Horizon:</td>
-              <td style="padding: 4px 0; color: #0B1220; font-weight: 600;">10 Years (${summary.horizonStartYear} – ${summary.horizonEndYear})</td>
+              <td style="padding: 4px 0; color: #0B132B; font-weight: 600;">10 Years (${summary.horizonStartYear} – ${summary.horizonEndYear})</td>
             </tr>
           </table>
         </div>
 
         <!-- 4 Key Executive Metrics Scorecard -->
         <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 24px;">
-          <div style="background-color: #0B1220; color: #ffffff; border-radius: 4px; padding: 14px 12px;">
+          <div style="background-color: #0B132B; color: #ffffff; border-radius: 4px; padding: 14px 12px;">
             <div style="font-size: 9px; text-transform: uppercase; letter-spacing: 0.08em; color: #94A3B8; font-weight: 600;">Total 10-Yr CAPEX</div>
-            <div style="font-size: 20px; font-weight: 700; color: #38BDF8; margin-top: 4px;">£${summary.totalTenYearCapex.toLocaleString()}</div>
+            <div style="font-size: 20px; font-weight: 700; color: #FF7A00; margin-top: 4px;">£${summary.totalTenYearCapex.toLocaleString()}</div>
             <div style="font-size: 9px; color: #94A3B8; margin-top: 2px;">Forecasted renewal spend</div>
           </div>
 
           <div style="background-color: ${summary.immediateAtRiskCapital > 0 ? '#FEF2F2' : '#F8FAFC'}; border: 1px solid ${summary.immediateAtRiskCapital > 0 ? '#FCA5A5' : '#E2E8F0'}; border-radius: 4px; padding: 14px 12px;">
             <div style="font-size: 9px; text-transform: uppercase; letter-spacing: 0.08em; color: ${summary.immediateAtRiskCapital > 0 ? '#991B1B' : '#64748B'}; font-weight: 600;">At-Risk Capital Now</div>
-            <div style="font-size: 20px; font-weight: 700; color: ${summary.immediateAtRiskCapital > 0 ? '#DC2626' : '#0B1220'}; margin-top: 4px;">£${summary.immediateAtRiskCapital.toLocaleString()}</div>
+            <div style="font-size: 20px; font-weight: 700; color: ${summary.immediateAtRiskCapital > 0 ? '#DC2626' : '#0B132B'}; margin-top: 4px;">£${summary.immediateAtRiskCapital.toLocaleString()}</div>
             <div style="font-size: 9px; color: ${summary.immediateAtRiskCapital > 0 ? '#B91C1C' : '#64748B'}; margin-top: 2px;">${summary.immediateAtRiskCount} items overdue/past life</div>
           </div>
 
           <div style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 4px; padding: 14px 12px;">
             <div style="font-size: 9px; text-transform: uppercase; letter-spacing: 0.08em; color: #64748B; font-weight: 600;">Average Asset Age</div>
-            <div style="font-size: 20px; font-weight: 700; color: #0B1220; margin-top: 4px;">${summary.averageAssetAge} yrs</div>
+            <div style="font-size: 20px; font-weight: 700; color: #0B132B; margin-top: 4px;">${summary.averageAssetAge} yrs</div>
             <div style="font-size: 9px; color: #64748B; margin-top: 2px;">Across all registered items</div>
           </div>
 
           <div style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 4px; padding: 14px 12px;">
             <div style="font-size: 9px; text-transform: uppercase; letter-spacing: 0.08em; color: #64748B; font-weight: 600;">Peak Spend Year</div>
-            <div style="font-size: 20px; font-weight: 700; color: #0B1220; margin-top: 4px;">
+            <div style="font-size: 20px; font-weight: 700; color: #0B132B; margin-top: 4px;">
               ${
                 summary.forecastYears.reduce((max, y) => (y.totalSpend > max.totalSpend ? y : max), summary.forecastYears[0])?.year || summary.horizonStartYear
               }
@@ -131,7 +131,7 @@ function buildCoverPage(data: CapexReportData, docRef: string, dateStr: string):
 
       <!-- Footer -->
       <div style="border-top: 1px solid #E2E8F0; padding-top: 10px; display: flex; justify-content: space-between; font-size: 9px; color: #94A3B8;">
-        <span>EntireFM Commercial Asset Lifecycle Planning Tool</span>
+        <span>TAFM Commercial Asset Lifecycle Planning Tool</span>
         <span>Page 1 of 4 · Commercial in Confidence</span>
       </div>
     </div>
@@ -157,14 +157,14 @@ function buildForecastPage(data: CapexReportData, docRef: string): string {
       const x = idx * (barWidth + gap);
       const yPos = chartHeight - 25 - height;
       const isPeak = y.totalSpend === maxYearSpend && y.totalSpend > 0;
-      const fillColor = idx === 0 && summary.immediateAtRiskCapital > 0 ? '#DC2626' : isPeak ? '#2563EB' : '#3B82F6';
+      const fillColor = idx === 0 && summary.immediateAtRiskCapital > 0 ? '#DC2626' : isPeak ? '#FF7A00' : '#3B82F6';
 
       return `
         <g>
           <!-- Bar -->
           <rect x="${x}" y="${yPos}" width="${barWidth}" height="${Math.max(2, height)}" fill="${fillColor}" rx="2" />
           <!-- Spend Label -->
-          <text x="${x + barWidth / 2}" y="${yPos - 6}" font-size="8.5" font-weight="700" text-anchor="middle" fill="#0B1220">
+          <text x="${x + barWidth / 2}" y="${yPos - 6}" font-size="8.5" font-weight="700" text-anchor="middle" fill="#0B132B">
             ${y.totalSpend > 0 ? `£${Math.round(y.totalSpend / 1000)}k` : '£0'}
           </text>
           <!-- Year Label -->
@@ -193,10 +193,10 @@ function buildForecastPage(data: CapexReportData, docRef: string): string {
       const assetDescriptions = y.assets.map((a) => `${a.displayName} (${a.quantity})`).join(', ') || 'No scheduled renewals';
       return `
         <tr style="border-bottom: 1px solid #F1F5F9;">
-          <td style="padding: 6px 8px; font-weight: 700; color: #0B1220;">${y.year} (Yr ${y.relativeYear})</td>
-          <td style="padding: 6px 8px; text-align: center; color: #475569;">${y.assetCount}</td>
-          <td style="padding: 6px 8px; font-size: 10px; color: #475569;">${assetDescriptions}</td>
-          <td style="padding: 6px 8px; text-align: right; font-weight: 700; color: #0B1220;">£${y.totalSpend.toLocaleString()}</td>
+          <td style="padding: 6px 8px; font-weight: 700; color: #0B132B;">${y.year} (Yr ${y.relativeYear})</td>
+          <td style="padding: 6px 8px; text-align: center; color: #566378;">${y.assetCount}</td>
+          <td style="padding: 6px 8px; font-size: 10px; color: #566378;">${assetDescriptions}</td>
+          <td style="padding: 6px 8px; text-align: right; font-weight: 700; color: #0B132B;">£${y.totalSpend.toLocaleString()}</td>
         </tr>
       `;
     })
@@ -207,23 +207,23 @@ function buildForecastPage(data: CapexReportData, docRef: string): string {
       <div>
         <!-- Header -->
         <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #E2E8F0; padding-bottom: 10px; margin-bottom: 20px;">
-          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #0B1220;">
+          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #0B132B;">
             10-Year Rolling Capital Forecast
           </div>
           <div style="font-size: 9px; color: #64748B;">Ref: ${docRef}</div>
         </div>
 
-        <h2 style="font-size: 18px; font-weight: 400; color: #0B1220; margin: 0 0 6px 0;">
+        <h2 style="font-size: 18px; font-weight: 400; color: #0B132B; margin: 0 0 6px 0;">
           Annual Replacement Spend Trajectory (${summary.horizonStartYear} – ${summary.horizonEndYear})
         </h2>
         <p style="font-size: 11px; color: #64748B; margin: 0 0 16px 0; line-height: 1.5;">
-          Projected capital expenditure profile by calendar year based on equipment age, user condition rating, and EntireFM indicative lifecycle benchmarks.
+          Projected capital expenditure profile by calendar year based on equipment age, user condition rating, and TAFM indicative lifecycle benchmarks.
         </p>
 
         <!-- Chart Container -->
         <div style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 4px; padding: 14px 16px; margin-bottom: 20px;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-            <span style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0B1220;">
+            <span style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0B132B;">
               Projected Capital Outlay (£)
             </span>
             <div style="display: flex; gap: 14px; font-size: 9px; color: #64748B;">
@@ -231,7 +231,7 @@ function buildForecastPage(data: CapexReportData, docRef: string): string {
                 <span style="width: 8px; height: 8px; background: #DC2626; display: inline-block; border-radius: 1px;"></span> Immediate / Overdue
               </span>
               <span style="display: flex; align-items: center; gap: 4px;">
-                <span style="width: 8px; height: 8px; background: #2563EB; display: inline-block; border-radius: 1px;"></span> Peak Horizon
+                <span style="width: 8px; height: 8px; background: #FF7A00; display: inline-block; border-radius: 1px;"></span> Peak Horizon
               </span>
               <span style="display: flex; align-items: center; gap: 4px;">
                 <span style="width: 8px; height: 8px; background: #3B82F6; display: inline-block; border-radius: 1px;"></span> Scheduled Renewal
@@ -245,7 +245,7 @@ function buildForecastPage(data: CapexReportData, docRef: string): string {
         <div style="border: 1px solid #E2E8F0; border-radius: 4px; overflow: hidden;">
           <table style="width: 100%; border-collapse: collapse; font-size: 10.5px;">
             <thead>
-              <tr style="background-color: #0B1220; color: #ffffff;">
+              <tr style="background-color: #0B132B; color: #ffffff;">
                 <th style="padding: 7px 8px; text-align: left; font-weight: 600; width: 18%;">Year</th>
                 <th style="padding: 7px 8px; text-align: center; font-weight: 600; width: 12%;">Units</th>
                 <th style="padding: 7px 8px; text-align: left; font-weight: 600; width: 50%;">Renewed Plant Items</th>
@@ -254,11 +254,11 @@ function buildForecastPage(data: CapexReportData, docRef: string): string {
             </thead>
             <tbody>
               ${tableRows}
-              <tr style="background-color: #F8FAFC; border-top: 2px solid #0B1220; font-weight: 700;">
-                <td style="padding: 8px; color: #0B1220;">Total 10-Year Horizon</td>
-                <td style="padding: 8px; text-align: center; color: #0B1220;">${summary.totalAssetUnits}</td>
+              <tr style="background-color: #F8FAFC; border-top: 2px solid #0B132B; font-weight: 700;">
+                <td style="padding: 8px; color: #0B132B;">Total 10-Year Horizon</td>
+                <td style="padding: 8px; text-align: center; color: #0B132B;">${summary.totalAssetUnits}</td>
                 <td style="padding: 8px; color: #64748B; font-size: 10px;">Full estate forward capital schedule</td>
-                <td style="padding: 8px; text-align: right; color: #2563EB; font-size: 12px;">£${summary.totalTenYearCapex.toLocaleString()}</td>
+                <td style="padding: 8px; text-align: right; color: #FF7A00; font-size: 12px;">£${summary.totalTenYearCapex.toLocaleString()}</td>
               </tr>
             </tbody>
           </table>
@@ -267,7 +267,7 @@ function buildForecastPage(data: CapexReportData, docRef: string): string {
 
       <!-- Footer -->
       <div style="border-top: 1px solid #E2E8F0; padding-top: 10px; display: flex; justify-content: space-between; font-size: 9px; color: #94A3B8;">
-        <span>EntireFM Commercial Asset Lifecycle Planning Tool</span>
+        <span>TAFM Commercial Asset Lifecycle Planning Tool</span>
         <span>Page 2 of 4 · Commercial in Confidence</span>
       </div>
     </div>
@@ -288,13 +288,13 @@ function buildAtRiskPage(data: CapexReportData, docRef: string): string {
           return `
             <tr style="border-bottom: 1px solid #FEE2E2;">
               <td style="padding: 7px 8px; font-weight: 700; color: #991B1B;">${a.displayName}</td>
-              <td style="padding: 7px 8px; color: #475569;">${a.categoryName}</td>
-              <td style="padding: 7px 8px; text-align: center; color: #475569;">${a.installYear} (${a.ageYears} yrs)</td>
-              <td style="padding: 7px 8px; text-align: center; color: #475569;">${a.condition}</td>
+              <td style="padding: 7px 8px; color: #566378;">${a.categoryName}</td>
+              <td style="padding: 7px 8px; text-align: center; color: #566378;">${a.installYear} (${a.ageYears} yrs)</td>
+              <td style="padding: 7px 8px; text-align: center; color: #566378;">${a.condition}</td>
               <td style="padding: 7px 8px; text-align: center; font-weight: 700; color: #DC2626;">
                 ${overdueYears === 0 ? 'Due Now' : `${overdueYears} yr${overdueYears > 1 ? 's' : ''} overdue`}
               </td>
-              <td style="padding: 7px 8px; text-align: right; font-weight: 700; color: #0B1220;">
+              <td style="padding: 7px 8px; text-align: right; font-weight: 700; color: #0B132B;">
                 £${a.totalCost.toLocaleString()}
               </td>
             </tr>
@@ -318,12 +318,12 @@ function buildAtRiskPage(data: CapexReportData, docRef: string): string {
   const remainingRows = remainingAssets
     .map((a) => `
       <tr style="border-bottom: 1px solid #F1F5F9;">
-        <td style="padding: 6px 8px; font-weight: 600; color: #0B1220;">${a.displayName}</td>
+        <td style="padding: 6px 8px; font-weight: 600; color: #0B132B;">${a.displayName}</td>
         <td style="padding: 6px 8px; color: #64748B;">${a.categoryName}</td>
         <td style="padding: 6px 8px; text-align: center; color: #64748B;">${a.installYear}</td>
         <td style="padding: 6px 8px; text-align: center; color: #64748B;">${a.condition}</td>
-        <td style="padding: 6px 8px; text-align: center; font-weight: 600; color: #2563EB;">${a.replacementDueYear} (+${a.remainingUsefulLife} yrs)</td>
-        <td style="padding: 6px 8px; text-align: right; font-weight: 600; color: #0B1220;">£${a.totalCost.toLocaleString()}</td>
+        <td style="padding: 6px 8px; text-align: center; font-weight: 600; color: #FF7A00;">${a.replacementDueYear} (+${a.remainingUsefulLife} yrs)</td>
+        <td style="padding: 6px 8px; text-align: right; font-weight: 600; color: #0B132B;">£${a.totalCost.toLocaleString()}</td>
       </tr>
     `)
     .join('');
@@ -333,13 +333,13 @@ function buildAtRiskPage(data: CapexReportData, docRef: string): string {
       <div>
         <!-- Header -->
         <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #E2E8F0; padding-bottom: 10px; margin-bottom: 20px;">
-          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #0B1220;">
+          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #0B132B;">
             Plant Risk Prioritisation &amp; Asset Register
           </div>
           <div style="font-size: 9px; color: #64748B;">Ref: ${docRef}</div>
         </div>
 
-        <h2 style="font-size: 18px; font-weight: 400; color: #0B1220; margin: 0 0 6px 0;">
+        <h2 style="font-size: 18px; font-weight: 400; color: #0B132B; margin: 0 0 6px 0;">
           Urgent Action: Equipment Past Expected Economic Life
         </h2>
         <p style="font-size: 11px; color: #64748B; margin: 0 0 16px 0; line-height: 1.5;">
@@ -366,13 +366,13 @@ function buildAtRiskPage(data: CapexReportData, docRef: string): string {
         </div>
 
         <!-- Medium-to-Long Horizon Asset Register -->
-        <h3 style="font-size: 13px; font-weight: 600; color: #0B1220; margin: 0 0 8px 0;">
+        <h3 style="font-size: 13px; font-weight: 600; color: #0B132B; margin: 0 0 8px 0;">
           Forward Renewal Pipeline (Next Upcoming Assets)
         </h3>
         <div style="border: 1px solid #E2E8F0; border-radius: 4px; overflow: hidden;">
           <table style="width: 100%; border-collapse: collapse; font-size: 10px;">
             <thead>
-              <tr style="background-color: #F8FAFC; border-bottom: 1px solid #E2E8F0; color: #0B1220;">
+              <tr style="background-color: #F8FAFC; border-bottom: 1px solid #E2E8F0; color: #0B132B;">
                 <th style="padding: 6px 8px; text-align: left; font-weight: 600;">Asset Item</th>
                 <th style="padding: 6px 8px; text-align: left; font-weight: 600;">Discipline</th>
                 <th style="padding: 6px 8px; text-align: center; font-weight: 600;">Install Year</th>
@@ -390,7 +390,7 @@ function buildAtRiskPage(data: CapexReportData, docRef: string): string {
 
       <!-- Footer -->
       <div style="border-top: 1px solid #E2E8F0; padding-top: 10px; display: flex; justify-content: space-between; font-size: 9px; color: #94A3B8;">
-        <span>EntireFM Commercial Asset Lifecycle Planning Tool</span>
+        <span>TAFM Commercial Asset Lifecycle Planning Tool</span>
         <span>Page 3 of 4 · Commercial in Confidence</span>
       </div>
     </div>
@@ -411,16 +411,16 @@ function buildMethodologyAndCtaPage(data: CapexReportData, docRef: string): stri
       <div>
         <!-- Header -->
         <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #E2E8F0; padding-bottom: 10px; margin-bottom: 18px;">
-          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #0B1220;">
+          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #0B132B;">
             Strategic Advisory &amp; Next Steps
           </div>
           <div style="font-size: 9px; color: #64748B;">Ref: ${docRef}</div>
         </div>
 
         <!-- AI Commentary Section -->
-        <div style="background-color: #F8FAFC; border-left: 3px solid #2563EB; border-radius: 0 4px 4px 0; padding: 14px 16px; margin-bottom: 18px;">
+        <div style="background-color: #F8FAFC; border-left: 3px solid #FF7A00; border-radius: 0 4px 4px 0; padding: 14px 16px; margin-bottom: 18px;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
-            <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0B1220;">
+            <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0B132B;">
               Why Strategic Lifecycle Planning Matters
             </div>
             <span style="font-size: 8.5px; background-color: #EFF6FF; color: #1D4ED8; padding: 2px 6px; border-radius: 2px; font-weight: 600;">
@@ -442,13 +442,13 @@ function buildMethodologyAndCtaPage(data: CapexReportData, docRef: string): stri
           </p>
         </div>
 
-        <!-- About EntireFM -->
+        <!-- About TAFM -->
         <div style="margin-bottom: 18px;">
-          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0B1220; margin-bottom: 6px;">
-            About EntireFM
+          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0B132B; margin-bottom: 6px;">
+            About TAFM
           </div>
-          <p style="font-size: 10.5px; line-height: 1.5; color: #475569; margin: 0 0 6px 0;">
-            ${about.sections[0]?.paragraphs[0] || 'Entire Facilities Management provides planned preventative maintenance, statutory compliance, and building engineering across UK commercial portfolios.'}
+          <p style="font-size: 10.5px; line-height: 1.5; color: #566378; margin: 0 0 6px 0;">
+            ${about.sections[0]?.paragraphs[0] || 'Total Assured Facilities Management provides planned preventative maintenance, statutory compliance, and building engineering across UK commercial portfolios.'}
           </p>
           <div style="font-size: 9.5px; color: #64748B;">
             SafeContractor, BESA, Gas Safe, Refcom, and ISO 9001 / 14001 / 45001 Accredited.
@@ -456,20 +456,20 @@ function buildMethodologyAndCtaPage(data: CapexReportData, docRef: string): stri
         </div>
 
         <!-- Conversion CTA Block -->
-        <div style="background-color: #0B1220; color: #ffffff; border-radius: 4px; padding: 16px 18px;">
+        <div style="background-color: #0B132B; color: #ffffff; border-radius: 4px; padding: 16px 18px;">
           <div style="display: flex; justify-content: space-between; align-items: center;">
             <div>
               <div style="font-size: 13px; font-weight: 700; color: #ffffff; margin-bottom: 4px;">
                 Commission an On-Site M&amp;E Plant Condition Appraisal
               </div>
               <div style="font-size: 10px; color: #94A3B8; max-width: 420px; line-height: 1.4;">
-                Transform this indicative desktop model into an engineer-validated, warranty-backed capital plan. EntireFM conducts non-invasive and intrusive asset surveys across commercial portfolios nationwide.
+                Transform this indicative desktop model into an engineer-validated, warranty-backed capital plan. TAFM conducts non-invasive and intrusive asset surveys across commercial portfolios nationwide.
               </div>
             </div>
             <div style="text-align: right; font-size: 10px; line-height: 1.6;">
-              <div style="font-weight: 700; color: #38BDF8;">Call: 0800 689 0422</div>
-              <div style="color: #94A3B8;">info@entirefm.com</div>
-              <div style="color: #94A3B8;">www.entirefm.com</div>
+              <div style="font-weight: 700; color: #FF7A00;">Call: 0800 689 0422</div>
+              <div style="color: #94A3B8;">info@tafm.co.uk</div>
+              <div style="color: #94A3B8;">www.tafm.co.uk</div>
             </div>
           </div>
         </div>
@@ -477,7 +477,7 @@ function buildMethodologyAndCtaPage(data: CapexReportData, docRef: string): stri
 
       <!-- Footer -->
       <div style="border-top: 1px solid #E2E8F0; padding-top: 10px; display: flex; justify-content: space-between; font-size: 9px; color: #94A3B8;">
-        <span>EntireFM Commercial Asset Lifecycle Planning Tool</span>
+        <span>TAFM Commercial Asset Lifecycle Planning Tool</span>
         <span>Page 4 of 4 · Commercial in Confidence</span>
       </div>
     </div>
@@ -505,7 +505,7 @@ export function buildCapexPackHtml(data: CapexReportData): string {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>EntireFM Asset Lifecycle &amp; CAPEX Appraisal - ${data.siteName || 'Commercial Portfolio'}</title>
+  <title>TAFM Asset Lifecycle &amp; CAPEX Appraisal - ${data.siteName || 'Commercial Portfolio'}</title>
   <style>
     * {
       box-sizing: border-box;
@@ -516,7 +516,7 @@ export function buildCapexPackHtml(data: CapexReportData): string {
       margin: 0;
       padding: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      color: #0B1220;
+      color: #0B132B;
       background-color: #ffffff;
       font-size: 11px;
       line-height: 1.5;

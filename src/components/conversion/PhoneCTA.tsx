@@ -84,7 +84,7 @@ export function ProposalSection({
               Direct Engineering Accountability. No Bureaucratic Delays.
             </h2>
             <p className="text-slate-300 text-sm leading-relaxed font-light">
-              Whether you require a comprehensive Hard &amp; Soft FM contract, single-site mechanical &amp; electrical maintenance, or an urgent specialist survey, EntireFM deploys certified engineers and dedicated account managers nationwide.
+              Whether you require a comprehensive Hard &amp; Soft FM contract, single-site mechanical &amp; electrical maintenance, or an urgent specialist survey, TAFM deploys certified engineers and dedicated account managers nationwide.
             </p>
 
             <div className="space-y-3.5 sm:space-y-4 pt-1 sm:pt-2">

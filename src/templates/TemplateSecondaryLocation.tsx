@@ -37,23 +37,23 @@ export function TemplateSecondaryLocation({ route, content }: TemplateProps) {
 
   // Resolve secondary city-specific photography from content record or approved manifest
   const cityImages = (locationImages.cities as Record<string, any>)[citySlug]?.images || [];
-  const heroImage = (content.heroImage && content.heroImage !== '/branding/EntireFM Branding 001.png')
+  const heroImage = (content.heroImage && content.heroImage !== '/images/tafm/tafm-security-access-control.jpg')
     ? content.heroImage
     : cityImages.length > 1
     ? cityImages[1].src
     : cityImages.length > 0
     ? cityImages[0].src
-    : '/images/editorial/entirefm-switchroom-survey-2000w.webp';
+    : '/images/tafm/tafm-electrical-engineer-switchboard.jpg';
   const heroImageAlt = cityImages.length > 1
     ? cityImages[1].alt
-    : `EntireFM planned preventative maintenance and asset surveys in ${city}`;
+    : `TAFM planned preventative maintenance and asset surveys in ${city}`;
 
   const editorialImage = cityImages.length > 0
     ? cityImages[0].src
-    : '/images/editorial/entirefm-rooftop-plant-night-2000w.webp';
+    : '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg';
   const editorialImageAlt = cityImages.length > 0
     ? cityImages[0].alt
-    : `EntireFM mobile engineering units operating across ${city}`;
+    : `TAFM mobile engineering units operating across ${city}`;
 
   const proofPills = [
     { figure: 'SFG20 PPM', label: 'Asset Condition Schedules' },
@@ -66,8 +66,8 @@ export function TemplateSecondaryLocation({ route, content }: TemplateProps) {
     ? content.faqs
     : [
         {
-          question: `How does EntireFM structure planned preventative maintenance in ${city}?`,
-          answer: `Every contract starts with an on-site asset condition survey. We barcode physical plant, register serial numbers in EntireCAFM, and assign SFG20 task definitions to create an indisputable 52-week compliance calendar.`,
+          question: `How does TAFM structure planned preventative maintenance in ${city}?`,
+          answer: `Every contract starts with an on-site asset condition survey. We barcode physical plant, register serial numbers in TAFM CAFM, and assign SFG20 task definitions to create an indisputable 52-week compliance calendar.`,
         },
         {
           question: `What emergency response times apply to commercial estates in ${city}?`,
@@ -75,10 +75,10 @@ export function TemplateSecondaryLocation({ route, content }: TemplateProps) {
         },
         {
           question: `How is statutory testing evidenced for audits?`,
-          answer: `All fixed-wire EICR, gas safety CP12, fire alarm, and water hygiene certificates are filed directly against the physical asset in EntireCAFM with photo logs, accessible 24/7.`,
+          answer: `All fixed-wire EICR, gas safety CP12, fire alarm, and water hygiene certificates are filed directly against the physical asset in TAFM CAFM with photo logs, accessible 24/7.`,
         },
         {
-          question: `Can EntireFM take over facilities from an incumbent contractor in ${city}?`,
+          question: `Can TAFM take over facilities from an incumbent contractor in ${city}?`,
           answer: `Yes. Our structured mobilisation framework reviews existing compliance records, audits physical plant condition, identifies historic gaps, and smoothly transitions operations without certificate lapse.`,
         },
       ];

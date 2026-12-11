@@ -134,7 +134,7 @@ export function QuoteScopeConfirm({
 
       {/* Governance Notice */}
       <p className="text-[11px] text-brand-mist/50 italic">
-        Commercial pricing, rate cards, and client proposals are calculated deterministically by EntireFM CAFM. Pricing is not displayed on mobile field devices.
+        Commercial pricing, rate cards, and client proposals are calculated deterministically by TAFM CAFM. Pricing is not displayed on mobile field devices.
       </p>
 
       {/* Action Buttons */}

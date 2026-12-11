@@ -55,7 +55,7 @@ export const OPERATIONAL_STAGES = [
     step: '07',
     title: 'Technical Validation',
     icon: ClipboardCheck,
-    description: 'EntireFM compliance desk validates technical test sheets, statutory certificates, and evidence quality prior to task sign-off.',
+    description: 'TAFM compliance desk validates technical test sheets, statutory certificates, and evidence quality prior to task sign-off.',
   },
   {
     step: '08',
@@ -87,7 +87,7 @@ export function OperationalJourneySteps() {
             The 10-Stage Operational Delivery Journey
           </h2>
           <p className="mt-3 text-sm sm:text-base text-brand-mist/70 font-light leading-relaxed">
-            From initial opportunity matching to final commercial settlement, EntireFM provides a transparent, digitally structured operating workflow.
+            From initial opportunity matching to final commercial settlement, TAFM provides a transparent, digitally structured operating workflow.
           </p>
         </div>
 

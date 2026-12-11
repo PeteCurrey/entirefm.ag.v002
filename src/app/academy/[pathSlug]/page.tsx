@@ -12,18 +12,18 @@ export async function generateMetadata(
 
   if (!path) {
     return {
-      title: 'Path Not Found | EntireFM Academy',
+      title: 'Path Not Found | TAFM Academy',
     };
   }
 
   return {
-    title: `${path.title} | EntireFM Academy Certification`,
+    title: `${path.title} | TAFM Academy Certification`,
     description: path.description,
     alternates: {
       canonical: `${PRODUCTION_CANONICAL_HOST}/academy/${path.slug}`,
     },
     openGraph: {
-      title: `${path.title} | EntireFM Academy`,
+      title: `${path.title} | TAFM Academy`,
       description: path.description,
       url: `${PRODUCTION_CANONICAL_HOST}/academy/${path.slug}`,
       type: 'website',

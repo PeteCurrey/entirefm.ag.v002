@@ -68,7 +68,7 @@ export function TemplatePulseArchive() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-brand-electric/15 text-brand-electric border border-brand-electric/30 mb-3">
               <BarChart3 className="w-3.5 h-3.5" />
-              EntireFM Proprietary Intelligence
+              TAFM Proprietary Intelligence
             </span>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
               The Pulse & Industry Data
@@ -152,7 +152,7 @@ export function TemplatePulseArchive() {
                 </div>
               ) : (
                 <div className="p-4 rounded-xl bg-white/[0.03] border border-white/5 text-xs text-brand-silver leading-relaxed space-y-1">
-                  <p className="font-bold text-white">EntireFM Editorial Interpretation</p>
+                  <p className="font-bold text-white">TAFM Editorial Interpretation</p>
                   <p>{activePoll.editorialAnalysis}</p>
                 </div>
               )}

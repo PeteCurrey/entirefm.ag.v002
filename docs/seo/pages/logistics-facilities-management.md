@@ -12,8 +12,8 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** Logistics Facilities Management | EntireFM
-* **Historic Meta Description:** Logistics Facilities Management. EntireFM supply facilities management services to logistics and warehouse clients. Bespoke logistics facilities managment from EntireFM
+* **Historic Title:** Logistics Facilities Management | TAFM
+* **Historic Meta Description:** Logistics Facilities Management. TAFM supply facilities management services to logistics and warehouse clients. Bespoke logistics facilities managment from TAFM
 * **Historic H1:** Logistics Facilities Management
 * **Historic Search Intent:** Target primary commercial and local queries around .
 

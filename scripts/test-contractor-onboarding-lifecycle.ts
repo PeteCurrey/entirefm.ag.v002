@@ -40,7 +40,7 @@ function assert(condition: boolean, testName: string, detail?: string) {
 
 async function runContractorOnboardingTests() {
   console.log('\n===============================================================');
-  console.log('ENTIREFM — CONTRACTOR ONBOARDING & LIFECYCLE TEST SUITE');
+  console.log('TAFM — CONTRACTOR ONBOARDING & LIFECYCLE TEST SUITE');
   console.log('===============================================================\n');
 
   console.log('1. LIVE DATABASE CONNECTIVITY & AUDIT');

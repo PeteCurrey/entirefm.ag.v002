@@ -61,7 +61,7 @@ export function Site360Client({
     ...s,
     openJobsCount: 0,
     healthStatus: s.status === 'ACTIVE' ? 'HEALTHY' : 'WARNING',
-    heroImageUrl: idx % 2 === 0 ? '/images/EntireFM 01.png' : '/images/EntireFM 02.png',
+    heroImageUrl: idx % 2 === 0 ? '/images/tafm/tafm-hero-building.jpg' : '/images/tafm/tafm-washroom-hygiene.jpg',
   }));
 
   const handleSelectSiteFromCarousel = (siteId: string) => {
@@ -149,8 +149,8 @@ export function Site360Client({
       )}
 
       {activeTab === 'assets' && (
-        <div className="rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] p-6 shadow-[0_1px_3px_rgba(0,0,0,0.02)] space-y-4">
-          <div className="flex items-center justify-between border-b border-[#E4E4E1] pb-3">
+        <div className="rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] p-6 shadow-[0_1px_3px_rgba(0,0,0,0.02)] space-y-4">
+          <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
             <h3 className="text-[12px] font-normal uppercase tracking-wider text-[#101010]">
               SITE ASSET REGISTER ({assets.length} UNITS)
             </h3>
@@ -169,10 +169,10 @@ export function Site360Client({
                 <div
                   key={a.id}
                   onClick={() => handleSelectAsset(a)}
-                  className="rounded-[10px] border border-[#E4E4E1] bg-[#F9F9F8] p-4 hover:border-[#FF6B24] hover:bg-[#FFFFFF] transition-all cursor-pointer space-y-2"
+                  className="rounded-[10px] border border-[#E4E7ED] bg-[#F9F9F8] p-4 hover:border-[#FF9440] hover:bg-[#FFFFFF] transition-all cursor-pointer space-y-2"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="text-[10.5px] text-[#FF6B24] font-light">
+                    <span className="text-[10.5px] text-[#FF9440] font-light">
                       {a.asset_reference}
                     </span>
                     <span
@@ -195,8 +195,8 @@ export function Site360Client({
       )}
 
       {activeTab === 'compliance' && (
-        <div className="rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] p-6 shadow-[0_1px_3px_rgba(0,0,0,0.02)] space-y-4">
-          <div className="flex items-center justify-between border-b border-[#E4E4E1] pb-3">
+        <div className="rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] p-6 shadow-[0_1px_3px_rgba(0,0,0,0.02)] space-y-4">
+          <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
             <h3 className="text-[12px] font-normal uppercase tracking-wider text-[#101010]">
               STATUTORY COMPLIANCE OBLIGATIONS ({complianceObligations.length})
             </h3>
@@ -211,7 +211,7 @@ export function Site360Client({
               {complianceObligations.map((c) => (
                 <div
                   key={c.id}
-                  className="rounded-[8px] border border-[#E4E4E1] bg-[#F9F9F8] p-3 flex items-center justify-between text-[12.5px]"
+                  className="rounded-[8px] border border-[#E4E7ED] bg-[#F9F9F8] p-3 flex items-center justify-between text-[12.5px]"
                 >
                   <div>
                     <div className="font-normal text-[#101010]">
@@ -227,7 +227,7 @@ export function Site360Client({
                         ? 'bg-[#F0FDF4] text-[#15803D]'
                         : c.status === 'OVERDUE'
                         ? 'bg-[#FEF2F2] text-[#B91C1C]'
-                        : 'bg-[#FFF7ED] text-[#C2410C]'
+                        : 'bg-[#FFF7ED] text-[#E86A00]'
                     }`}
                   >
                     {c.status}

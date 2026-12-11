@@ -46,11 +46,11 @@ export const FACT_CHECK_RULES: FactCheckRule[] = [
     verifiedFact: 'Remove unverified percentage savings guarantees or attribute as estimated savings based on historical case studies.',
   },
   {
-    term: /entirefm is the only.*in the uk/i,
+    term: /tafm is the only.*in the uk/i,
     category: 'CLAIM_VERIFICATION',
     severity: 'BLOCKER',
     ruleDescription: 'Unverified exclusivity claims are not permitted in editorial articles.',
-    verifiedFact: 'State EntireFM specialist capabilities without unsupported absolute exclusivity assertions.',
+    verifiedFact: 'State TAFM specialist capabilities without unsupported absolute exclusivity assertions.',
   },
 ];
 
@@ -78,7 +78,7 @@ export function runFactCheck(text: string): FactCheckResult {
   const BANNED_AI_PHRASES = [
     "in today's rapidly evolving facilities management landscape",
     "facilities management is undergoing a transformation",
-    "at entirefm, we understand",
+    "at tafm, we understand",
     "game-changing",
     "revolutionary breakthrough",
     "unlock the true power of",

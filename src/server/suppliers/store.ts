@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPPLIER STRATEGY & INTELLIGENCE REPOSITORY
+ * TAFM SUPPLIER STRATEGY & INTELLIGENCE REPOSITORY
  * ===================================================
  * Complete single source of truth for supplier strategy, target recruitment,
  * OEM relationships, technology innovators, and coverage targets.
@@ -201,7 +201,7 @@ export async function listSupplierOrganisations(options: {
 export async function getSupplierOrganisation(id: string): Promise<SupplierOrganisationRecord | null> {
   if (!isDbConfigured()) return null;
 
-  const filter = isUuid(id) ? `id=eq.${id}` : `code=eq.${encodeURIComponent(id)}`;
+  const filter = isUuid(id) ? `id=eq.${encodeURIComponent(id)}` : `code=eq.${encodeURIComponent(id)}`;
   const { data: orgs } = await dbQuery<any[]>(`organisations?${filter}&limit=1`);
 
   if (!orgs || orgs.length === 0) {
@@ -238,7 +238,7 @@ export async function getSupplierOrganisation(id: string): Promise<SupplierOrgan
 
   const org = orgs[0];
   const { data: provs } = await dbQuery<any[]>(
-    `provider_organisations?organisation_id=eq.${org.id}&limit=1`
+    `provider_organisations?organisation_id=eq.${encodeURIComponent(org.id)}&limit=1`
   );
   return mapDbOrgToSupplierRecord(org, provs?.[0]);
 }
@@ -259,7 +259,7 @@ export async function saveSupplierOrganisation(
 
   let savedOrgId = id;
   if (id && isUuid(id)) {
-    await dbQuery(`organisations?id=eq.${id}`, {
+    await dbQuery(`organisations?id=eq.${encodeURIComponent(id)}`, {
       method: 'PATCH',
       body: {
         legal_name: supplier.legal_name,
@@ -464,7 +464,7 @@ export async function listSupplierPortalUsers(supplierId: string): Promise<Suppl
   if (!isDbConfigured()) return [];
 
   const filter = isUuid(supplierId)
-    ? `organisation_id=eq.${supplierId}`
+    ? `organisation_id=eq.${encodeURIComponent(supplierId)}`
     : `supplier_org_id=eq.${encodeURIComponent(supplierId)}`;
 
   const { data } = await dbQuery<any[]>(`supplier_portal_user_records?${filter}&order=created_at.desc`);
@@ -541,7 +541,7 @@ export async function submitMaterialProfileChange(
 const canonicalSupplierResources: SupplierResourceItem[] = [
   {
     id: 'res-01',
-    title: 'EntireFM Supplier Code of Conduct',
+    title: 'TAFM Supplier Code of Conduct',
     category: 'STANDARDS',
     version: 'v2026.1',
     effective_date: '2026-01-01',
@@ -735,8 +735,8 @@ export async function getSupplierRelationshipOverview(supplierId: string): Promi
     trading_name: tradingName,
     relationship_tier: isApproved ? 'APPROVED_SUPPLIER' : 'REGISTERED',
     tier_explanation: isApproved
-      ? 'Approved Supplier status is an assurance outcome earned through successful technical vetting, valid statutory certifications, and adherence to EntireFM H&S standards.'
-      : 'Application in progress. Partner tier will be assigned upon successful EntireFM technical assurance vetting.',
+      ? 'Approved Supplier status is an assurance outcome earned through successful technical vetting, valid statutory certifications, and adherence to TAFM H&S standards.'
+      : 'Application in progress. Partner tier will be assigned upon successful TAFM technical assurance vetting.',
     assurance_status: activeHolds.length > 0 ? 'COMPLIANCE_HOLD' : isApproved ? 'APPROVED' : 'PENDING',
     assurance_effective_date: isApproved ? (org?.updatedAt?.slice(0, 10) || new Date().toISOString().slice(0, 10)) : undefined,
     next_formal_review_date: isApproved ? 'Annual Review' : undefined,

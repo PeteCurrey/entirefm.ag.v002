@@ -1,4 +1,4 @@
-# EntireFM Media Target Model & Categorisation
+# TAFM Media Target Model & Categorisation
 
 ## 1. Editorial Categories
 1. **FM Industry Press**: FMJ, Facilitate Magazine, Premises & Facilities Management (PFM), TwinFM.

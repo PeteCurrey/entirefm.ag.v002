@@ -148,7 +148,7 @@ async function runCommissioningTests() {
     const sampleTender = tenders[0];
     const updated = await updateTenderPipeline(sampleTender.id, {
       bidStage: 'REVIEWING',
-      assignedTo: 'bd-lead@entirefm.com',
+      assignedTo: 'bd-lead@tafm.co.uk',
       note: 'Assigned to BD lead during CP-09R commissioning.',
       addedBy: 'admin-tester',
     });

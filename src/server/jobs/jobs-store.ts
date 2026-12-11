@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LOBBY JOBS STORE — DATABASE-BACKED
+ * TAFM LOBBY JOBS STORE — DATABASE-BACKED
  * ==============================================
  * Connects directly to PostgreSQL tables created in Migration 0048.
  * Authentically checks employer verified contractor status against organisations table.
@@ -53,7 +53,7 @@ function mapJobRow(row: any): JobListing {
 }
 
 /**
- * Check if an employer name or org ID belongs to an approved EntireFM contractor organization.
+ * Check if an employer name or org ID belongs to an approved TAFM contractor organization.
  */
 export async function checkEmployerVerification(employerName: string, orgId?: string): Promise<{ isVerified: boolean; orgId?: string }> {
   if (orgId) {
@@ -193,7 +193,7 @@ export async function createJobListing(data: {
   const slug = `${slugify(data.title)}-${slugify(data.employerName)}-${Math.random().toString(36).substring(2, 6)}`;
   const now = new Date().toISOString();
 
-  // Verify against approved EntireFM contractor organisations
+  // Verify against approved TAFM contractor organisations
   const { isVerified, orgId } = await checkEmployerVerification(data.employerName, data.employerOrgId);
 
   const row = {

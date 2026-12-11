@@ -28,7 +28,7 @@ function extractKeywords(text: string): string[] {
 }
 
 /**
- * Check for search intent collision against the entire 291-route EntireFM estate
+ * Check for search intent collision against the entire 291-route TAFM estate
  */
 export function checkSearchIntentCollision(
   title: string,

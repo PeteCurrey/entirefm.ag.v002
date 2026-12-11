@@ -12,7 +12,7 @@
  *
  * Two rules follow from /config/verified-claims.json:
  *
- *  1. GEO_REGIONAL_CENTRES is DO_NOT_USE. EntireFM has no verified physical
+ *  1. GEO_REGIONAL_CENTRES is DO_NOT_USE. TAFM has no verified physical
  *     premises in the cities it serves, so location pages must NOT emit
  *     LocalBusiness. LocalBusiness asserts a visitable place of business, and
  *     Google treats a fabricated one as a spam signal. Location pages instead
@@ -66,13 +66,13 @@ export function generateOrganizationSchema(): Node {
     '@id': SCHEMA_IDS.organization,
     name: ORGANIZATION_CONFIG.brandName,
     legalName: ORGANIZATION_CONFIG.legalName,
-    alternateName: ['EntireFM', 'Entire Facilities Management', 'Alkota Group Limited t/a EntireFM'],
+    alternateName: ['TAFM', 'Total Assured Facilities Management', 'Alkota Group Limited t/a TAFM'],
     url: SITE,
     description: ORGANIZATION_CONFIG.headquarters.description,
     foundingDate: String(ORGANIZATION_CONFIG.foundingYear),
     logo: {
       '@type': 'ImageObject',
-      url: abs('/logos/01-wireframe-full-lockup.png'),
+      url: abs('/logos/tafm-lockup-navy.svg'),
     },
     // Country only. No street address or regional premises are claimed —
     // see GEO_REGIONAL_CENTRES in the claims registry.

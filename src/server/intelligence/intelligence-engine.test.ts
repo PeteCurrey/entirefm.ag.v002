@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CP-09R — INTELLIGENCE ENGINE TEST SUITE
+ * TAFM CP-09R — INTELLIGENCE ENGINE TEST SUITE
  * ================================================
  * Deterministic unit testing for:
  * - Trade & Jurisdiction personalisation
@@ -117,10 +117,10 @@ export function runIntelligenceTests(): IntelligenceTestReport {
     assert(unconfiguredStatus === 'UNVERIFIED', 'Unconfigured API should return UNVERIFIED');
   });
 
-  // 7. EntireFM Tender Match correctly identifies Hard FM tenders in admin radar
-  run(7, 'EntireFM Tender Match correctly identifies Hard FM tenders in admin radar', () => {
+  // 7. TAFM Tender Match correctly identifies Hard FM tenders in admin radar
+  run(7, 'TAFM Tender Match correctly identifies Hard FM tenders in admin radar', () => {
     const hardFmService = ENTIREFM_CORE_SERVICES.find((s) => s.id === 'planned');
-    assert(!!hardFmService, 'EntireFM core services should include planned maintenance');
+    assert(!!hardFmService, 'TAFM core services should include planned maintenance');
     assert(hardFmService!.cpvPrefixes.includes('50700'), 'CPV prefix 50700 should be mapped');
   });
 

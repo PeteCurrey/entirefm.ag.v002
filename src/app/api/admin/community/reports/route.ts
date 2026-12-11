@@ -1,8 +1,12 @@
 import { NextResponse } from 'next/server';
 import { getModerationCases, resolveModerationCase } from '@/server/community/community-store';
 import { getMemberSessionFromRequest } from '@/server/member/member-session';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export async function GET(request: Request) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   const session = getMemberSessionFromRequest(request);
   // Restrict to staff/admin (founder demo ID for now)
   if (!session || session.memberId !== 'mem-00000000-0000-4000-8000-000000000001') {
@@ -16,6 +20,9 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   const session = getMemberSessionFromRequest(request);
   if (!session || session.memberId !== 'mem-00000000-0000-4000-8000-000000000001') {
     return NextResponse.json({ error: 'Unauthorized: Staff access required' }, { status: 403 });

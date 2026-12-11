@@ -39,9 +39,9 @@ export function TemplateServicesOverview({ route, content }: TemplateServicesOve
           eyebrow="COMMERCIAL ESTATE OPERATIONS"
           title="Commercial Facilities Management &"
           highlightedTitle="Engineering Services"
-          intro="Entire Facilities Management delivers single-source Hard & Soft FM for commercial property owners, landlords, and managing agents nationwide. Certified engineering fleets, 52-week planned maintenance calendars, and complete compliance transparency."
-          imageSrc="/images/editorial/entirefm-switchgear-inspection-2000w.webp"
-          imageAlt="EntireFM engineer conducting maintenance inspection on commercial distribution switchgear"
+          intro="Total Assured Facilities Management delivers single-source Hard & Soft FM for commercial property owners, landlords, and managing agents nationwide. Certified engineering fleets, 52-week planned maintenance calendars, and complete compliance transparency."
+          imageSrc="/images/tafm/tafm-commercial-switchgear-compliance.jpg"
+          imageAlt="TAFM engineer conducting maintenance inspection on commercial distribution switchgear"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Explore Service Scope', href: '#service-navigator' }}
           secondaryCta={{ label: 'Request a Proposal', href: '#enquiry' }}

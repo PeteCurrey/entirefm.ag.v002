@@ -1,6 +1,6 @@
 'use client';
 /**
- * ENTIREFM FIELD OFFLINE STORE (Phase 0C)
+ * TAFM FIELD OFFLINE STORE (Phase 0C)
  * =========================================
  * Client-side offline action queue with idempotency keys.
  * Queued actions are persisted in localStorage and synced

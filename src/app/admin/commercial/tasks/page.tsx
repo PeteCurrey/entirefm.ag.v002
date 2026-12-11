@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { listCommercialTasks } from '@/server/commercial/pipeline';
 import { CheckSquare, Clock, AlertTriangle, CheckCircle2, User } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Commercial Follow-Up Tasks | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Commercial Follow-Up Tasks | TAFM Admin' };
 
 export default async function TasksPage() {
   const tasks = await listCommercialTasks();
@@ -13,7 +13,7 @@ export default async function TasksPage() {
     <main className="p-6 max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
             FOLLOW-UP INTEGRITY · NO DEAD-END RECORDS
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Commercial Follow-Up Tasks</h1>

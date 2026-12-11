@@ -1,5 +1,5 @@
 /**
- * ENTIREFM IMMUTABLE AUDIT & EVENT LEDGER (Phase 0A-R Hardened)
+ * TAFM IMMUTABLE AUDIT & EVENT LEDGER (Phase 0A-R Hardened)
  * =============================================================
  * Immutability enforced by PostgreSQL trigger (prevent_audit_mutation).
  * Full forensic tracking with correlation and causation IDs.

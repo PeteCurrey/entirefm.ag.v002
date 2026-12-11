@@ -10,7 +10,7 @@ import { ToolCrossLinks } from '@/components/contractor-tools/ToolCrossLinks';
 import type { ChecklistSection } from '@/components/contractor-tools/ChecklistEngine';
 
 export const metadata: Metadata = generateRouteMetadata('/contractor-tools/coshh-readiness-check', {
-  title: 'COSHH Readiness Check — Preparation Checklist for UK Contractors | EntireFM',
+  title: 'COSHH Readiness Check — Preparation Checklist for UK Contractors | TAFM',
   description:
     'Check whether your preparation covers the key information needed when hazardous substances are involved in your work. A practical COSHH preparation aid for UK contractors.',
 });

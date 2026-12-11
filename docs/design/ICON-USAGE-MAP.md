@@ -1,7 +1,7 @@
 # ICON USAGE MAP & SEMANTIC UI BINDING
-## EntireFM SEO Rebuild — Phase 08
+## TAFM SEO Rebuild — Phase 08
 **Generated:** 2026-08-22  
-**Authority:** Defines exact functional assignments for all 16 official EntireFM brand icons.  
+**Authority:** Defines exact functional assignments for all 16 official TAFM brand icons.  
 **Rule:** Use supplied brand icons for core domain concepts. Do not replace with generic Lucide icons where a branded icon exists. Standard UI controls (chevrons, close, menu) remain generic utility icons.
 
 ---

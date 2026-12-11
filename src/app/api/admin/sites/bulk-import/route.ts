@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { dbQuery } from '@/server/db/client';
 import { createSite, listSites, updateSite, listClientAccounts } from '@/server/estate';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -52,6 +53,9 @@ export async function POST(request: NextRequest) {
     if (!session) {
       return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'estate:write');
+    if (permissionDenied) return permissionDenied;
 
     const body = await request.json();
     let rowsToProcess: Array<{
@@ -119,7 +123,7 @@ export async function POST(request: NextRequest) {
     }
 
     // Preload existing sites to avoid duplicate duplicates
-    const existingSites = await listSites();
+    const existingSites = await listSites({ scope: session });
     const existingKeySet = new Map<string, typeof existingSites[0]>();
     for (const s of existingSites) {
       const key = `${s.name.trim().toLowerCase()}__${(s.postcode || '').trim().toLowerCase()}`;

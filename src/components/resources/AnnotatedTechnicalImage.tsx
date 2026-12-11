@@ -127,7 +127,7 @@ export function AnnotatedTechnicalImage({
           )}
 
           <div className="pt-3 text-[11px] text-slate-400 border-t border-brand-edge-dark font-light">
-            Protocol: BACnet IP Gateway via EntireCAFM Connector
+            Protocol: BACnet IP Gateway via TAFM CAFM Connector
           </div>
         </div>
       </div>

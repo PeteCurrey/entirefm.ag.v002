@@ -105,7 +105,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
     },
     {
       title: 'Planned Maintenance (PPM) at Height',
-      desc: 'Scheduled cyclical high-level servicing seamlessly embedded into wider SFG20 Planned Preventative Maintenance programmes, logged in real time on EntireCAFM.',
+      desc: 'Scheduled cyclical high-level servicing seamlessly embedded into wider SFG20 Planned Preventative Maintenance programmes, logged in real time on TAFM CAFM.',
       badge: 'SFG20 INTEGRATED',
       icon: Calendar,
       points: ['Coordinated with ground FM teams', '52-week statutory & fabric scheduling', 'One unified monthly contractor invoice'],
@@ -183,12 +183,12 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
     {
       question: 'How do you ensure safety and statutory compliance for working at height?',
       answer:
-        'Safety is the foundational principle of all EntireFM high-level operations. All rope access technicians are fully IRATA-certified and operate strictly under the Work at Height Regulations 2005. Every single project begins with a comprehensive, site-specific Risk Assessment and Method Statement (RAMS), rescue plans, exclusion zone demarcation, and equipment load-testing. When operating BMUs or cradles, our technicians verify LOLER certification and execute strict daily pre-use checklists.',
+        'Safety is the foundational principle of all TAFM high-level operations. All rope access technicians are fully IRATA-certified and operate strictly under the Work at Height Regulations 2005. Every single project begins with a comprehensive, site-specific Risk Assessment and Method Statement (RAMS), rescue plans, exclusion zone demarcation, and equipment load-testing. When operating BMUs or cradles, our technicians verify LOLER certification and execute strict daily pre-use checklists.',
     },
     {
       question: 'Can you carry out technical maintenance and repairs at height, or only cleaning?',
       answer:
-        'EntireFM is a Total Facilities Management provider. Our high-level access teams include skilled trade operatives capable of executing mastic sealant repairs, glazing replacement, electrical luminaire maintenance, cladding fixes, bird deterrent installation, leak tracing, and structural surveys. We combine high-level rigging expertise with genuine building maintenance capability.',
+        'TAFM is a Total Facilities Management provider. Our high-level access teams include skilled trade operatives capable of executing mastic sealant repairs, glazing replacement, electrical luminaire maintenance, cladding fixes, bird deterrent installation, leak tracing, and structural surveys. We combine high-level rigging expertise with genuine building maintenance capability.',
     },
     {
       question: 'Do you operate on building maintenance units (BMUs) and permanent cradles?',
@@ -203,7 +203,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
     {
       question: 'How are high-level inspections and completed works reported to building owners?',
       answer:
-        'Every high-level job is documented digitally through EntireCAFM. Our technicians record high-resolution before-and-after photographs, defect coordinate maps, and engineering sign-off sheets. Asset managers and managing agents receive instantaneous digital work order completion reports and audit-ready compliance certificates.',
+        'Every high-level job is documented digitally through TAFM CAFM. Our technicians record high-resolution before-and-after photographs, defect coordinate maps, and engineering sign-off sheets. Asset managers and managing agents receive instantaneous digital work order completion reports and audit-ready compliance certificates.',
     },
   ];
 
@@ -214,27 +214,27 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
         {/* ========================================================================= */}
         {/* 1. CINEMATIC HERO WORKSPACE */}
         {/* ========================================================================= */}
-        <section className="relative min-h-[620px] lg:min-h-[720px] flex items-center bg-[#0B1220] overflow-hidden pt-24 pb-16">
+        <section className="relative min-h-[620px] lg:min-h-[720px] flex items-center bg-[#0B132B] overflow-hidden pt-24 pb-16">
           {/* Real Rope Access Photography with Dusk / Blue-Hour Treatment */}
           <div className="absolute inset-0 z-0">
             <Image
               src="/images/services/working-at-height/hero-rope-access.png"
-              alt="EntireFM specialist rope access technicians operating on commercial building glazed façade"
+              alt="TAFM specialist rope access technicians operating on commercial building glazed façade"
               fill
               priority
               className="object-cover object-center opacity-65 scale-105 transition-transform duration-1000 ease-out"
               sizes="100vw"
             />
             {/* Cinematic Gradient Overlays for High Legibility */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0B1220] via-[#0B1220]/60 to-black/40" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#0B1220] via-[#0B1220]/80 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0B132B] via-[#0B132B]/60 to-black/40" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#0B132B] via-[#0B132B]/80 to-transparent" />
           </div>
 
           <div className="container-custom relative z-10">
             <div className="max-w-3xl space-y-6">
               {/* Eyebrow */}
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/15">
-                <span className="h-2 w-2 rounded-full bg-[#FF3E9D] animate-pulse" />
+                <span className="h-2 w-2 rounded-full bg-[#FF9440] animate-pulse" />
                 <span className="text-[11px] uppercase tracking-widest text-white/90 font-light">
                   SPECIALIST ACCESS & FAÇADE CARE
                 </span>
@@ -257,7 +257,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <Link
                   href="/contact-us#enquiry"
-                  className="inline-flex items-center justify-center gap-2 rounded-[8px] bg-gradient-to-r from-[#FF3E9D] via-[#ED3899] to-[#C026D3] px-6 py-3.5 text-sm font-normal text-white shadow-lg hover:shadow-pink-500/25 transition-all hover:scale-[1.02]"
+                  className="inline-flex items-center justify-center gap-2 rounded-[8px] bg-gradient-to-r from-[#FF9440] via-[#FF7A00] to-[#E05E00] px-6 py-3.5 text-sm font-normal text-white shadow-lg hover:shadow-brand-electric/25 transition-all hover:scale-[1.02]"
                 >
                   <span>Request a Quote</span>
                   <ArrowRight className="h-4 w-4" />
@@ -266,7 +266,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                   href="/contact-us"
                   className="inline-flex items-center justify-center gap-2 rounded-[8px] border border-white/20 bg-white/10 backdrop-blur-md px-6 py-3.5 text-sm font-normal text-white hover:bg-white/20 transition-all"
                 >
-                  <PhoneCall className="h-4 w-4 text-[#FF3E9D]" />
+                  <PhoneCall className="h-4 w-4 text-[#FF9440]" />
                   <span>Talk to Our Team</span>
                 </Link>
               </div>
@@ -304,8 +304,8 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-7 space-y-6">
                 <div className="inline-flex items-center gap-2">
-                  <span className="h-2 w-2 rounded-full bg-[#FF3E9D]" />
-                  <span className="text-xs font-normal uppercase tracking-wider text-[#FF3E9D]">
+                  <span className="h-2 w-2 rounded-full bg-[#FF9440]" />
+                  <span className="text-xs font-normal uppercase tracking-wider text-[#FF9440]">
                     STRATEGIC ACCESS METHODOLOGIES
                   </span>
                 </div>
@@ -313,23 +313,23 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                   Safe access for the work most contractors cannot easily reach
                 </h2>
                 <p className="text-base text-slate-600 leading-relaxed font-light">
-                  High-level building works demand rigorous engineering discipline, technical competence, and uncompromising safety standards. EntireFM provides planned preventative and reactive high-level access services across complex commercial envelopes, deploying the most efficient and safe access methodology for every structure:
+                  High-level building works demand rigorous engineering discipline, technical competence, and uncompromising safety standards. TAFM provides planned preventative and reactive high-level access services across complex commercial envelopes, deploying the most efficient and safe access methodology for every structure:
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 font-normal text-sm text-slate-800">
                   <div className="flex items-center gap-2.5 p-3 rounded-[8px] bg-[#FAF9FB] border border-slate-200/80">
-                    <CheckCircle2 className="h-4 w-4 text-[#FF3E9D] shrink-0" />
+                    <CheckCircle2 className="h-4 w-4 text-[#FF9440] shrink-0" />
                     <span>Industrial Rope Access / Abseiling</span>
                   </div>
                   <div className="flex items-center gap-2.5 p-3 rounded-[8px] bg-[#FAF9FB] border border-slate-200/80">
-                    <CheckCircle2 className="h-4 w-4 text-[#FF3E9D] shrink-0" />
+                    <CheckCircle2 className="h-4 w-4 text-[#FF9440] shrink-0" />
                     <span>BMU &amp; Cradle Integrated Systems</span>
                   </div>
                   <div className="flex items-center gap-2.5 p-3 rounded-[8px] bg-[#FAF9FB] border border-slate-200/80">
-                    <CheckCircle2 className="h-4 w-4 text-[#FF3E9D] shrink-0" />
+                    <CheckCircle2 className="h-4 w-4 text-[#FF9440] shrink-0" />
                     <span>Rooftop Rigging &amp; Safety Lines</span>
                   </div>
                   <div className="flex items-center gap-2.5 p-3 rounded-[8px] bg-[#FAF9FB] border border-slate-200/80">
-                    <CheckCircle2 className="h-4 w-4 text-[#FF3E9D] shrink-0" />
+                    <CheckCircle2 className="h-4 w-4 text-[#FF9440] shrink-0" />
                     <span>Specialist High-Level Maintenance</span>
                   </div>
                 </div>
@@ -342,7 +342,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                 <div className="relative h-[420px] rounded-[16px] overflow-hidden border border-slate-200 shadow-xl group">
                   <Image
                     src="/images/services/working-at-height/rooftop-rigging-access.png"
-                    alt="EntireFM technical rooftop rigging and safety system deployment on high-rise building"
+                    alt="TAFM technical rooftop rigging and safety system deployment on high-rise building"
                     fill
                     className="object-cover transition-transform duration-700 group-hover:scale-105"
                     sizes="(max-width: 1024px) 100vw, 40vw"
@@ -372,8 +372,8 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
           <div className="container-custom space-y-16">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 mb-2.5">
-                <span className="h-2 w-2 rounded-full bg-[#FF3E9D]" />
-                <span className="text-xs font-normal uppercase tracking-wider text-[#FF3E9D]">
+                <span className="h-2 w-2 rounded-full bg-[#FF9440]" />
+                <span className="text-xs font-normal uppercase tracking-wider text-[#FF9440]">
                   COMPREHENSIVE CAPABILITY
                 </span>
               </div>
@@ -391,11 +391,11 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                 return (
                   <div
                     key={idx}
-                    className="p-7 bg-white border border-slate-200 rounded-[14px] shadow-sm hover:border-[#FF3E9D] hover:shadow-md transition-all duration-300 flex flex-col justify-between group"
+                    className="p-7 bg-white border border-slate-200 rounded-[14px] shadow-sm hover:border-[#FF9440] hover:shadow-md transition-all duration-300 flex flex-col justify-between group"
                   >
                     <div className="space-y-4">
                       <div className="flex items-center justify-between">
-                        <div className="h-10 w-10 rounded-[10px] bg-[#FAF9FB] border border-slate-200 flex items-center justify-center text-[#FF3E9D] group-hover:bg-[#FF3E9D] group-hover:text-white transition-colors">
+                        <div className="h-10 w-10 rounded-[10px] bg-[#FAF9FB] border border-slate-200 flex items-center justify-center text-[#FF9440] group-hover:bg-[#FF9440] group-hover:text-white transition-colors">
                           <Icon className="h-5 w-5" />
                         </div>
                         <span className="text-[9.5px] uppercase font-light text-slate-600 bg-slate-100 px-2 py-0.5 rounded-[4px]">
@@ -404,7 +404,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                       </div>
 
                       <div>
-                        <h3 className="text-lg font-light text-slate-900 group-hover:text-[#FF3E9D] transition-colors">
+                        <h3 className="text-lg font-light text-slate-900 group-hover:text-[#FF9440] transition-colors">
                           {srv.title}
                         </h3>
                         <p className="mt-2 text-xs sm:text-[13px] text-slate-600 leading-relaxed">
@@ -415,7 +415,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                       <ul className="pt-3 border-t border-slate-100 space-y-1.5 text-xs text-slate-700">
                         {srv.points.map((pt, pIdx) => (
                           <li key={pIdx} className="flex items-start gap-1.5">
-                            <span className="h-1.5 w-1.5 rounded-full bg-[#FF3E9D] mt-1.5 shrink-0" />
+                            <span className="h-1.5 w-1.5 rounded-full bg-[#FF9440] mt-1.5 shrink-0" />
                             <span>{pt}</span>
                           </li>
                         ))}
@@ -425,7 +425,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                     <div className="mt-6 pt-4 border-t border-slate-100">
                       <Link
                         href="/contact-us#enquiry"
-                        className="inline-flex items-center gap-1 text-xs font-normal text-[#FF3E9D] group-hover:underline"
+                        className="inline-flex items-center gap-1 text-xs font-normal text-[#FF9440] group-hover:underline"
                       >
                         <span>Enquire for this service</span>
                         <ArrowRight className="h-3 w-3" />
@@ -441,12 +441,12 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
         {/* ========================================================================= */}
         {/* 4. "MORE THAN WINDOW CLEANING" COMMERCIAL DIFFERENTIATOR */}
         {/* ========================================================================= */}
-        <section className="py-24 bg-[#0B1220] text-white relative overflow-hidden">
+        <section className="py-24 bg-[#0B132B] text-white relative overflow-hidden">
           <div className="container-custom relative z-10 space-y-16">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-6 space-y-6">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15">
-                  <Sparkles className="h-3.5 w-3.5 text-[#FF3E9D]" />
+                  <Sparkles className="h-3.5 w-3.5 text-[#FF9440]" />
                   <span className="text-[11px] uppercase tracking-widest text-white font-light">
                     COMMERCIAL POSITIONING
                   </span>
@@ -458,20 +458,20 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                 </h2>
 
                 <p className="text-base text-slate-300 leading-relaxed">
-                  High-level access is often associated purely with external window cleaning, but in practice it supports a far wider range of building maintenance needs. EntireFM uses rope access, BMU and other safe access methods to inspect, maintain, repair and support difficult-to-reach areas across commercial buildings and estate portfolios.
+                  High-level access is often associated purely with external window cleaning, but in practice it supports a far wider range of building maintenance needs. TAFM uses rope access, BMU and other safe access methods to inspect, maintain, repair and support difficult-to-reach areas across commercial buildings and estate portfolios.
                 </p>
 
                 <p className="text-sm text-slate-400 leading-relaxed">
-                  When you engage EntireFM, you gain a multi-skilled engineering partner capable of diagnosing building envelope failures, replacing defective components, renewing mastic joints, and maintaining mechanical assets at height—all documented within a unified CAFM asset management framework.
+                  When you engage TAFM, you gain a multi-skilled engineering partner capable of diagnosing building envelope failures, replacing defective components, renewing mastic joints, and maintaining mechanical assets at height—all documented within a unified CAFM asset management framework.
                 </p>
 
                 <div className="pt-2">
                   <Link
                     href="/contact-us"
-                    className="inline-flex items-center gap-2 rounded-[8px] bg-white text-[#0B1220] px-5 py-3 text-xs font-normal hover:bg-slate-100 transition-colors shadow-md"
+                    className="inline-flex items-center gap-2 rounded-[8px] bg-white text-[#0B132B] px-5 py-3 text-xs font-normal hover:bg-slate-100 transition-colors shadow-md"
                   >
                     <span>Discuss Your High-Level Requirements</span>
-                    <ArrowRight className="h-3.5 w-3.5 text-[#FF3E9D]" />
+                    <ArrowRight className="h-3.5 w-3.5 text-[#FF9440]" />
                   </Link>
                 </div>
               </div>
@@ -480,14 +480,14 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                 <div className="relative h-[460px] rounded-[16px] overflow-hidden border border-white/15 shadow-2xl">
                   <Image
                     src="/images/services/working-at-height/facade-inspection-maintenance.png"
-                    alt="EntireFM rope access engineer executing technical mastic repair and façade inspection"
+                    alt="TAFM rope access engineer executing technical mastic repair and façade inspection"
                     fill
                     className="object-cover"
                     sizes="(max-width: 1024px) 100vw, 50vw"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent" />
                   <div className="absolute bottom-6 left-6 right-6 text-white space-y-1">
-                    <span className="text-[10.5px] uppercase tracking-wider text-[#FF3E9D] font-light block">
+                    <span className="text-[10.5px] uppercase tracking-wider text-[#FF9440] font-light block">
                       TECHNICAL BUILDING ENVELOPE CARE
                     </span>
                     <h3 className="text-base font-light text-white">
@@ -506,9 +506,9 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
               {BEYOND_CLEANING_ITEMS.map((item, idx) => (
                 <div
                   key={idx}
-                  className="rounded-[12px] border border-white/10 bg-white/5 p-5 backdrop-blur-sm hover:border-[#FF3E9D]/60 hover:bg-white/10 transition-all space-y-2"
+                  className="rounded-[12px] border border-white/10 bg-white/5 p-5 backdrop-blur-sm hover:border-[#FF9440]/60 hover:bg-white/10 transition-all space-y-2"
                 >
-                  <div className="flex items-center gap-2 text-[#FF3E9D]">
+                  <div className="flex items-center gap-2 text-[#FF9440]">
                     <CheckCircle2 className="h-4 w-4 shrink-0" />
                     <h4 className="text-sm font-normal text-white">{item.title}</h4>
                   </div>
@@ -551,8 +551,8 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
 
               <div className="lg:col-span-7 order-1 lg:order-2 space-y-6">
                 <div className="inline-flex items-center gap-2">
-                  <span className="h-2 w-2 rounded-full bg-[#FF3E9D]" />
-                  <span className="text-xs font-normal uppercase tracking-wider text-[#FF3E9D]">
+                  <span className="h-2 w-2 rounded-full bg-[#FF9440]" />
+                  <span className="text-xs font-normal uppercase tracking-wider text-[#FF9440]">
                     INTEGRATED PLANT &amp; CRADLES
                   </span>
                 </div>
@@ -564,7 +564,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                 </p>
                 <div className="space-y-3.5 pt-1">
                   <div className="flex items-start gap-3">
-                    <div className="h-6 w-6 rounded-full bg-[#FAF9FB] border border-slate-200 flex items-center justify-center text-[#FF3E9D] shrink-0 mt-0.5">
+                    <div className="h-6 w-6 rounded-full bg-[#FAF9FB] border border-slate-200 flex items-center justify-center text-[#FF9440] shrink-0 mt-0.5">
                       <CheckCircle2 className="h-3.5 w-3.5" />
                     </div>
                     <div>
@@ -576,7 +576,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                   </div>
 
                   <div className="flex items-start gap-3">
-                    <div className="h-6 w-6 rounded-full bg-[#FAF9FB] border border-slate-200 flex items-center justify-center text-[#FF3E9D] shrink-0 mt-0.5">
+                    <div className="h-6 w-6 rounded-full bg-[#FAF9FB] border border-slate-200 flex items-center justify-center text-[#FF9440] shrink-0 mt-0.5">
                       <CheckCircle2 className="h-3.5 w-3.5" />
                     </div>
                     <div>
@@ -588,7 +588,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                   </div>
 
                   <div className="flex items-start gap-3">
-                    <div className="h-6 w-6 rounded-full bg-[#FAF9FB] border border-slate-200 flex items-center justify-center text-[#FF3E9D] shrink-0 mt-0.5">
+                    <div className="h-6 w-6 rounded-full bg-[#FAF9FB] border border-slate-200 flex items-center justify-center text-[#FF9440] shrink-0 mt-0.5">
                       <CheckCircle2 className="h-3.5 w-3.5" />
                     </div>
                     <div>
@@ -626,7 +626,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               <div className="p-6 bg-white border border-slate-200 rounded-[12px] space-y-2.5 shadow-sm">
-                <div className="h-9 w-9 rounded-[8px] bg-slate-50 border border-slate-200 flex items-center justify-center text-[#FF3E9D]">
+                <div className="h-9 w-9 rounded-[8px] bg-slate-50 border border-slate-200 flex items-center justify-center text-[#FF9440]">
                   <HardHat className="h-5 w-5" />
                 </div>
                 <h3 className="font-light text-slate-900 text-sm">Trained Operatives</h3>
@@ -636,7 +636,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
               </div>
 
               <div className="p-6 bg-white border border-slate-200 rounded-[12px] space-y-2.5 shadow-sm">
-                <div className="h-9 w-9 rounded-[8px] bg-slate-50 border border-slate-200 flex items-center justify-center text-[#FF3E9D]">
+                <div className="h-9 w-9 rounded-[8px] bg-slate-50 border border-slate-200 flex items-center justify-center text-[#FF9440]">
                   <FileCheck2 className="h-5 w-5" />
                 </div>
                 <h3 className="font-light text-slate-900 text-sm">Site-Specific RAMS</h3>
@@ -646,7 +646,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
               </div>
 
               <div className="p-6 bg-white border border-slate-200 rounded-[12px] space-y-2.5 shadow-sm">
-                <div className="h-9 w-9 rounded-[8px] bg-slate-50 border border-slate-200 flex items-center justify-center text-[#FF3E9D]">
+                <div className="h-9 w-9 rounded-[8px] bg-slate-50 border border-slate-200 flex items-center justify-center text-[#FF9440]">
                   <ShieldAlert className="h-5 w-5" />
                 </div>
                 <h3 className="font-light text-slate-900 text-sm">Controlled Exclusion Zones</h3>
@@ -656,7 +656,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
               </div>
 
               <div className="p-6 bg-white border border-slate-200 rounded-[12px] space-y-2.5 shadow-sm">
-                <div className="h-9 w-9 rounded-[8px] bg-slate-50 border border-slate-200 flex items-center justify-center text-[#FF3E9D]">
+                <div className="h-9 w-9 rounded-[8px] bg-slate-50 border border-slate-200 flex items-center justify-center text-[#FF9440]">
                   <ShieldCheck className="h-5 w-5" />
                 </div>
                 <h3 className="font-light text-slate-900 text-sm">Commercial Coordination</h3>
@@ -673,7 +673,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
         {/* ========================================================================= */}
         <section className="py-14 bg-white border-b border-slate-200">
           <div className="container-custom">
-            <div className="p-8 rounded-[16px] bg-[#0B1220] text-white flex flex-col lg:flex-row items-center justify-between gap-8">
+            <div className="p-8 rounded-[16px] bg-[#0B132B] text-white flex flex-col lg:flex-row items-center justify-between gap-8">
               <div className="space-y-2 max-w-2xl">
                 <div className="inline-flex items-center gap-2">
                   <span className="h-2 w-2 rounded-full bg-brand-pink" />
@@ -685,7 +685,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                   Aerial Drone Surveys Before Physical Access
                 </h3>
                 <p className="text-sm text-slate-300 leading-relaxed">
-                  Reduce work-at-height risk by conducting initial high-level screening with EntireFM Drone Services. We capture ultra-high-resolution aerial imagery to pinpoint exact defect coordinates before deploying rope access technicians or BMU cradles.
+                  Reduce work-at-height risk by conducting initial high-level screening with TAFM Drone Services. We capture ultra-high-resolution aerial imagery to pinpoint exact defect coordinates before deploying rope access technicians or BMU cradles.
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-3 shrink-0">
@@ -714,8 +714,8 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
           <div className="container-custom space-y-12">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 mb-2.5">
-                <span className="h-2 w-2 rounded-full bg-[#FF3E9D]" />
-                <span className="text-xs font-normal uppercase tracking-wider text-[#FF3E9D]">
+                <span className="h-2 w-2 rounded-full bg-[#FF9440]" />
+                <span className="text-xs font-normal uppercase tracking-wider text-[#FF9440]">
                   ESTATE PORTFOLIO RELEVANCE
                 </span>
               </div>
@@ -731,10 +731,10 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
               {SECTORS.map((sec, idx) => (
                 <div
                   key={idx}
-                  className="p-6 bg-[#FAF9FB] border border-slate-200 rounded-[12px] space-y-2 hover:border-[#FF3E9D] transition-colors"
+                  className="p-6 bg-[#FAF9FB] border border-slate-200 rounded-[12px] space-y-2 hover:border-[#FF9440] transition-colors"
                 >
                   <div className="flex items-center gap-2">
-                    <Building2 className="h-4 w-4 text-[#FF3E9D]" />
+                    <Building2 className="h-4 w-4 text-[#FF9440]" />
                     <h3 className="font-light text-slate-900 text-base">{sec.name}</h3>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed font-light">{sec.desc}</p>
@@ -745,20 +745,20 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
         </section>
 
         {/* ========================================================================= */}
-        {/* 8. WHY ENTIREFM SECTION */}
+        {/* 8. WHY TAFM SECTION */}
         {/* ========================================================================= */}
         <section className="py-20 bg-[#FAF9FB] border-b border-slate-200">
           <div className="container-custom">
             <div className="rounded-[18px] border border-slate-200 bg-white p-8 sm:p-12 shadow-sm space-y-8">
               <div className="max-w-3xl">
                 <div className="inline-flex items-center gap-2 mb-2">
-                  <span className="h-2 w-2 rounded-full bg-[#FF3E9D]" />
-                  <span className="text-xs font-normal uppercase tracking-wider text-[#FF3E9D]">
-                    THE ENTIREFM ADVANTAGE
+                  <span className="h-2 w-2 rounded-full bg-[#FF9440]" />
+                  <span className="text-xs font-normal uppercase tracking-wider text-[#FF9440]">
+                    THE TAFM ADVANTAGE
                   </span>
                 </div>
                 <h2 className="text-2xl sm:text-3xl font-light text-slate-900">
-                  Why commercial estate teams choose EntireFM
+                  Why commercial estate teams choose TAFM
                 </h2>
                 <p className="mt-2 text-sm text-slate-600 font-light">
                   We combine specialist high-level access with deep commercial facilities management experience.
@@ -766,21 +766,21 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 font-normal text-xs">
-                <div className="space-y-2 border-l-2 border-[#FF3E9D] pl-4">
+                <div className="space-y-2 border-l-2 border-[#FF9440] pl-4">
                   <h4 className="font-light text-slate-900 uppercase font-sans text-sm">One Integrated Provider</h4>
                   <p className="text-slate-600 font-sans text-xs leading-relaxed font-light">
                     Avoid managing separate cleaning, access, and M&amp;E contractors. We deliver high-level care under your single Total FM contract.
                   </p>
                 </div>
 
-                <div className="space-y-2 border-l-2 border-[#FF3E9D] pl-4">
+                <div className="space-y-2 border-l-2 border-[#FF9440] pl-4">
                   <h4 className="font-light text-slate-900 uppercase font-sans text-sm">Planned &amp; 24/7 Reactive</h4>
                   <p className="text-slate-600 font-sans text-xs leading-relaxed font-light">
                     From 52-week cyclic washdown schedules to emergency storm-damage attendance, our teams are ready when you need them.
                   </p>
                 </div>
 
-                <div className="space-y-2 border-l-2 border-[#FF3E9D] pl-4">
+                <div className="space-y-2 border-l-2 border-[#FF9440] pl-4">
                   <h4 className="font-light text-slate-900 uppercase font-sans text-sm">Digital CAFM Evidence</h4>
                   <p className="text-slate-600 font-sans text-xs leading-relaxed font-light">
                     Every drop, survey point, and mastic repair is logged with photographic provenance on our client portal for audit readiness.
@@ -797,7 +797,7 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
         <section className="py-20 bg-white border-b border-slate-200">
           <div className="container-custom max-w-4xl space-y-10">
             <div className="text-center space-y-3">
-              <span className="text-xs font-normal uppercase tracking-wider text-[#FF3E9D]">
+              <span className="text-xs font-normal uppercase tracking-wider text-[#FF9440]">
                 FREQUENTLY ASKED QUESTIONS
               </span>
               <h2 className="text-3xl font-light text-slate-900">
@@ -818,8 +818,8 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
           <div className="container-custom space-y-10">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 mb-2.5">
-                <span className="h-2 w-2 rounded-full bg-[#FF3E9D]" />
-                <span className="text-xs font-normal uppercase tracking-wider text-[#FF3E9D]">
+                <span className="h-2 w-2 rounded-full bg-[#FF9440]" />
+                <span className="text-xs font-normal uppercase tracking-wider text-[#FF9440]">
                   CONNECTED CAPABILITIES
                 </span>
               </div>
@@ -834,20 +834,20 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               <Link
                 href="/building-maintenance"
-                className="p-6 bg-[#FAF9FB] border border-slate-200 rounded-[14px] hover:border-[#FF3E9D] hover:shadow-md transition-all group flex flex-col justify-between"
+                className="p-6 bg-[#FAF9FB] border border-slate-200 rounded-[14px] hover:border-[#FF9440] hover:shadow-md transition-all group flex flex-col justify-between"
               >
                 <div className="space-y-3">
-                  <span className="text-[10px] uppercase font-light text-[#FF3E9D] bg-pink-50 px-2 py-0.5 rounded-[4px]">
+                  <span className="text-[10px] uppercase font-light text-[#FF9440] bg-brand-tint-50 px-2 py-0.5 rounded-[4px]">
                     FABRIC CARE
                   </span>
-                  <h3 className="font-light text-slate-900 text-base group-hover:text-[#FF3E9D] transition-colors">
+                  <h3 className="font-light text-slate-900 text-base group-hover:text-[#FF9440] transition-colors">
                     Building Fabric &amp; Maintenance
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Structural repairs, roofing maintenance, joinery, and envelope remediation across commercial estates.
                   </p>
                 </div>
-                <div className="mt-6 pt-3 border-t border-slate-200/60 flex items-center justify-between text-xs font-normal text-slate-900 group-hover:text-[#FF3E9D]">
+                <div className="mt-6 pt-3 border-t border-slate-200/60 flex items-center justify-between text-xs font-normal text-slate-900 group-hover:text-[#FF9440]">
                   <span>Explore Fabric Care</span>
                   <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
                 </div>
@@ -855,20 +855,20 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
 
               <Link
                 href="/industrial-cleaning"
-                className="p-6 bg-[#FAF9FB] border border-slate-200 rounded-[14px] hover:border-[#FF3E9D] hover:shadow-md transition-all group flex flex-col justify-between"
+                className="p-6 bg-[#FAF9FB] border border-slate-200 rounded-[14px] hover:border-[#FF9440] hover:shadow-md transition-all group flex flex-col justify-between"
               >
                 <div className="space-y-3">
-                  <span className="text-[10px] uppercase font-light text-[#FF3E9D] bg-pink-50 px-2 py-0.5 rounded-[4px]">
+                  <span className="text-[10px] uppercase font-light text-[#FF9440] bg-brand-tint-50 px-2 py-0.5 rounded-[4px]">
                     SPECIALIST CLEANING
                   </span>
-                  <h3 className="font-light text-slate-900 text-base group-hover:text-[#FF3E9D] transition-colors">
+                  <h3 className="font-light text-slate-900 text-base group-hover:text-[#FF9440] transition-colors">
                     Industrial &amp; High-Level Cleaning
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Process plant hygiene, factory shutdown overhauls, high-bay lighting de-dusting, and ATEX cleans.
                   </p>
                 </div>
-                <div className="mt-6 pt-3 border-t border-slate-200/60 flex items-center justify-between text-xs font-normal text-slate-900 group-hover:text-[#FF3E9D]">
+                <div className="mt-6 pt-3 border-t border-slate-200/60 flex items-center justify-between text-xs font-normal text-slate-900 group-hover:text-[#FF9440]">
                   <span>Explore Industrial Cleaning</span>
                   <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
                 </div>
@@ -876,20 +876,20 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
 
               <Link
                 href="/mechanical-electrical"
-                className="p-6 bg-[#FAF9FB] border border-slate-200 rounded-[14px] hover:border-[#FF3E9D] hover:shadow-md transition-all group flex flex-col justify-between"
+                className="p-6 bg-[#FAF9FB] border border-slate-200 rounded-[14px] hover:border-[#FF9440] hover:shadow-md transition-all group flex flex-col justify-between"
               >
                 <div className="space-y-3">
-                  <span className="text-[10px] uppercase font-light text-[#FF3E9D] bg-pink-50 px-2 py-0.5 rounded-[4px]">
+                  <span className="text-[10px] uppercase font-light text-[#FF9440] bg-brand-tint-50 px-2 py-0.5 rounded-[4px]">
                     HARD FM
                   </span>
-                  <h3 className="font-light text-slate-900 text-base group-hover:text-[#FF3E9D] transition-colors">
+                  <h3 className="font-light text-slate-900 text-base group-hover:text-[#FF9440] transition-colors">
                     Mechanical &amp; Electrical (M&amp;E)
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Switchgear, HV/LV distribution, commercial HVAC plant, fixed-wire testing, and emergency lighting.
                   </p>
                 </div>
-                <div className="mt-6 pt-3 border-t border-slate-200/60 flex items-center justify-between text-xs font-normal text-slate-900 group-hover:text-[#FF3E9D]">
+                <div className="mt-6 pt-3 border-t border-slate-200/60 flex items-center justify-between text-xs font-normal text-slate-900 group-hover:text-[#FF9440]">
                   <span>Explore M&amp;E Engineering</span>
                   <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
                 </div>
@@ -897,20 +897,20 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
 
               <Link
                 href="/ppm"
-                className="p-6 bg-[#FAF9FB] border border-slate-200 rounded-[14px] hover:border-[#FF3E9D] hover:shadow-md transition-all group flex flex-col justify-between"
+                className="p-6 bg-[#FAF9FB] border border-slate-200 rounded-[14px] hover:border-[#FF9440] hover:shadow-md transition-all group flex flex-col justify-between"
               >
                 <div className="space-y-3">
-                  <span className="text-[10px] uppercase font-light text-[#FF3E9D] bg-pink-50 px-2 py-0.5 rounded-[4px]">
+                  <span className="text-[10px] uppercase font-light text-[#FF9440] bg-brand-tint-50 px-2 py-0.5 rounded-[4px]">
                     STATUTORY CARE
                   </span>
-                  <h3 className="font-light text-slate-900 text-base group-hover:text-[#FF3E9D] transition-colors">
+                  <h3 className="font-light text-slate-900 text-base group-hover:text-[#FF9440] transition-colors">
                     Planned Preventative Maintenance (PPM)
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     SFG20 maintenance scheduling, asset registers, compliance calendars, and digital CAFM tracking.
                   </p>
                 </div>
-                <div className="mt-6 pt-3 border-t border-slate-200/60 flex items-center justify-between text-xs font-normal text-slate-900 group-hover:text-[#FF3E9D]">
+                <div className="mt-6 pt-3 border-t border-slate-200/60 flex items-center justify-between text-xs font-normal text-slate-900 group-hover:text-[#FF9440]">
                   <span>Explore PPM Programmes</span>
                   <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
                 </div>
@@ -922,10 +922,10 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
         {/* ========================================================================= */}
         {/* 10. ENQUIRY CTA SECTION */}
         {/* ========================================================================= */}
-        <section id="enquiry" className="py-20 bg-gradient-to-b from-[#0B1220] to-[#101010] text-white">
+        <section id="enquiry" className="py-20 bg-gradient-to-b from-[#0B132B] to-[#101010] text-white">
           <div className="container-custom max-w-4xl text-center space-y-8">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 mx-auto">
-              <span className="h-2 w-2 rounded-full bg-[#FF3E9D] animate-pulse" />
+              <span className="h-2 w-2 rounded-full bg-[#FF9440] animate-pulse" />
               <span className="text-[11px] uppercase tracking-widest text-white/90 font-light">
                 SAFE HIGH-LEVEL ACCESS
               </span>
@@ -937,14 +937,14 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                 <span className="font-light text-hero-pink">high-level building works?</span>
               </h2>
               <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-                Whether the requirement is planned façade maintenance, rope access support, BMU-led works or reactive high-level access, EntireFM can help scope and deliver the right solution.
+                Whether the requirement is planned façade maintenance, rope access support, BMU-led works or reactive high-level access, TAFM can help scope and deliver the right solution.
               </p>
             </div>
 
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <Link
                 href="/contact-us#enquiry"
-                className="inline-flex items-center justify-center gap-2 rounded-[8px] bg-gradient-to-r from-[#FF3E9D] via-[#ED3899] to-[#C026D3] px-8 py-4 text-sm font-normal text-white shadow-xl hover:scale-105 transition-all"
+                className="inline-flex items-center justify-center gap-2 rounded-[8px] bg-gradient-to-r from-[#FF9440] via-[#FF7A00] to-[#E05E00] px-8 py-4 text-sm font-normal text-white shadow-xl hover:scale-105 transition-all"
               >
                 <span>Request a Quote</span>
                 <ArrowRight className="h-4 w-4" />
@@ -953,13 +953,13 @@ export function ServiceWorkingAtHeight({ route, content }: TemplateProps) {
                 href="/contact-us"
                 className="inline-flex items-center justify-center gap-2 rounded-[8px] border border-white/20 bg-white/10 backdrop-blur-md px-8 py-4 text-sm font-normal text-white hover:bg-white/20 transition-all"
               >
-                <PhoneCall className="h-4 w-4 text-[#FF3E9D]" />
-                <span>Speak to EntireFM</span>
+                <PhoneCall className="h-4 w-4 text-[#FF9440]" />
+                <span>Speak to TAFM</span>
               </Link>
             </div>
 
             <div className="pt-6 border-t border-white/15 text-xs text-slate-400 font-normal">
-              Direct technical consultation with EntireFM Operations Directors · National UK Coverage
+              Direct technical consultation with TAFM Operations Directors · National UK Coverage
             </div>
           </div>
         </section>

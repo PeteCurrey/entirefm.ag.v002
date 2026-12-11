@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PREDICTIVE MAINTENANCE — TYPE DEFINITIONS (Phase 0L)
+ * TAFM PREDICTIVE MAINTENANCE — TYPE DEFINITIONS (Phase 0L)
  * ==============================================================
  * Canonical types for predictive model registry, feature definitions,
  * training datasets, predictions, reviews, and drift monitoring.

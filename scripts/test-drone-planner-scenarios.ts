@@ -1,5 +1,5 @@
 /**
- * ENTIREFM DRONE INSPECTION PLANNER SCENARIO VERIFICATION TEST
+ * TAFM DRONE INSPECTION PLANNER SCENARIO VERIFICATION TEST
  * =============================================================
  * Tests the deterministic recommendation engine against all 6 required test scenarios.
  */
@@ -164,7 +164,7 @@ const TEST_CASES: TestCase[] = [
 ];
 
 console.log('======================================================');
-console.log(' ENTIREFM DRONE INSPECTION PLANNER — SCENARIOS TEST');
+console.log(' TAFM DRONE INSPECTION PLANNER — SCENARIOS TEST');
 console.log('======================================================\n');
 
 let passed = 0;

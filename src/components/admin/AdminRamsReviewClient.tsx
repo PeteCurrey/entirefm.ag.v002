@@ -55,7 +55,7 @@ export function AdminRamsReviewClient({ initialRamsList }: Props) {
         </div>
 
         <div className="bg-white border border-slate-200 p-5 rounded-sm shadow-sm space-y-1">
-          <span className="text-[10px] font-normal uppercase text-slate-400">PENDING ENTIREFM VETTING</span>
+          <span className="text-[10px] font-normal uppercase text-slate-400">PENDING TAFM VETTING</span>
           <div className="text-2xl font-light text-cyan-600">{pendingCount}</div>
           <span className="text-[10.5px] font-normal text-slate-500">Requires Review</span>
         </div>
@@ -94,7 +94,7 @@ export function AdminRamsReviewClient({ initialRamsList }: Props) {
             className="p-1.5 rounded border border-slate-200 bg-white"
           >
             <option value="ALL">All Statuses</option>
-            <option value="SUBMITTED_TO_ENTIREFM">Submitted to EntireFM</option>
+            <option value="SUBMITTED_TO_ENTIREFM">Submitted to TAFM</option>
             <option value="ACCEPTED_FOR_WORK">Accepted for Work</option>
             <option value="CHANGES_REQUESTED">Changes Requested</option>
           </select>

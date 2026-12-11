@@ -1,5 +1,5 @@
 /**
- * ENTIREFM MULTIMODAL AI — SERVER-SIDE CLIENT
+ * TAFM MULTIMODAL AI — SERVER-SIDE CLIENT
  * ============================================
  * Calls the Google Generative Language API directly using the GEMINI_API_KEY.
  *

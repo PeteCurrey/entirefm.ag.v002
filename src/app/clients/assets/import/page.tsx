@@ -5,7 +5,7 @@ import { getCurrentSession } from '@/server/identity';
 import { AssetImportClient } from '@/components/assets/AssetImportClient';
 
 export const metadata: Metadata = {
-  title: 'Import & Reconcile Assets — EntireFM CAFM',
+  title: { absolute: 'Import & Reconcile Assets — TAFM CAFM' },
   description: 'AI-assisted asset register import, duplicate detection, and automated QR generation.',
   robots: { index: false, follow: false, nocache: true },
 };

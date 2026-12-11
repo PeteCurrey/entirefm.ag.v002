@@ -1,5 +1,5 @@
 /**
- * ENTIREFM IDENTITY & ACCESS DOMAIN MODULE
+ * TAFM IDENTITY & ACCESS DOMAIN MODULE
  * ==========================================================================
  * Single Source of Truth for:
  * 1. Supabase Auth Token verification & UserIdentity resolution
@@ -22,7 +22,7 @@ export type ApplicationPortal = 'ADMIN' | 'CLIENT' | 'CONTRACTOR' | 'ENGINEER';
 export type OrgType = 'ENTIREFM' | 'CLIENT' | 'CONTRACTOR' | 'SUPPLIER' | 'PARTNER';
 
 export type RoleCode =
-  // Internal EntireFM Roles
+  // Internal TAFM Roles
   | 'SUPER_ADMIN'
   | 'CEO'
   | 'DIRECTOR'
@@ -561,7 +561,7 @@ export async function validateLiveSession(session: UserSession | null): Promise<
   if (!session) return null;
 
   // Bootstrap accounts
-  if (session.email === 'admin@entirefm.com' || session.email === 'ops@entirefm.com') {
+  if (session.email === 'admin@tafm.co.uk' || session.email === 'ops@tafm.co.uk') {
     return session;
   }
 
@@ -631,11 +631,11 @@ export async function getCurrentSession(req?: Request | any): Promise<UserSessio
     if (token === expectedLegacyToken) {
       return {
         personId: '00000000-0000-0000-0000-000000000001',
-        email: 'ops@entirefm.com',
-        name: 'EntireFM Operations',
+        email: 'ops@tafm.co.uk',
+        name: 'TAFM Operations',
         role: 'CEO',
         orgId: '00000000-0000-0000-0000-000000000000',
-        orgName: 'EntireFM Internal Operations',
+        orgName: 'TAFM Internal Operations',
         orgType: 'ENTIREFM',
         activeApplication: 'ADMIN',
         permissions: DEFAULT_ROLE_PERMISSIONS.CEO,
@@ -829,7 +829,7 @@ export function requireAdminSession(session: UserSession | null): UserSession {
     throw new Error('UNAUTHENTICATED: Sign in required');
   }
   if (session.orgType !== 'ENTIREFM' || session.activeApplication !== 'ADMIN') {
-    throw new Error('FORBIDDEN: /admin is restricted to EntireFM internal operations staff');
+    throw new Error('FORBIDDEN: /admin is restricted to TAFM internal operations staff');
   }
   return session;
 }
@@ -931,7 +931,7 @@ export function canAccessWorkOrder(
 ): boolean {
   if (!session) return false;
 
-  // Internal EntireFM staff with operations:read
+  // Internal TAFM staff with operations:read
   if (session.orgType === 'ENTIREFM') {
     return hasPermission(session, 'operations:read');
   }
@@ -1090,7 +1090,7 @@ export async function endViewAs(
     name: session.viewAsContext.operatorName,
     role: operatorRole,
     orgId: '00000000-0000-0000-0000-000000000000',
-    orgName: 'EntireFM Internal Operations',
+    orgName: 'TAFM Internal Operations',
     orgType: 'ENTIREFM',
     activeApplication: 'ADMIN',
     permissions: getRolePermissions(operatorRole),

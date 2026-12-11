@@ -1,11 +1,11 @@
 /**
- * ENTIREFM REAL WEBSITE ANALYTICS SERVICE
+ * TAFM REAL WEBSITE ANALYTICS SERVICE
  * =======================================
  * Server-side unified commercial intelligence and website performance engine.
  * Integrates real data from:
  *   1. Google Analytics 4 Data API (traffic, engagement, devices, geography)
  *   2. Google Search Console API (organic search, keywords, impressions, CTR)
- *   3. EntireFM Database (enquiries, qualified leads, form attribution, tools)
+ *   3. TAFM Database (enquiries, qualified leads, form attribution, tools)
  *
  * NO FAKE/MOCK DATA: If an integration is not connected, it cleanly reports
  * its configuration state rather than substituting fabricated numbers.
@@ -403,7 +403,7 @@ export async function getWebsiteAnalytics(
         enquiries: currentLeads.filter((l) => l.utm_source === source || l.first_touch_referrer?.includes(source)).length,
       };
     })
-    .filter((r) => r.source !== '(direct)' && !r.source.includes('entirefm'))
+    .filter((r) => r.source !== '(direct)' && !r.source.includes('tafm'))
     .sort((a, b) => b.sessions - a.sessions);
 
   // 9. Top Pages & Attribution Join

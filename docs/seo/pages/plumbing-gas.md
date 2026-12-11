@@ -12,15 +12,15 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** Entire FM | Plumbing & Gas | Nationwide
-* **Historic Meta Description:** Facilities Management services and complete support from EntireFM. Electrical, plumbing and building maintenance. Entire Facilities Management
+* **Historic Title:** TAFM | Plumbing & Gas | Nationwide
+* **Historic Meta Description:** Facilities Management services and complete support from TAFM. Electrical, plumbing and building maintenance. Total Assured Facilities Management
 * **Historic H1:** Plumbing & Gas Work
 * **Historic Search Intent:** Target primary commercial and local queries around .
 
 ### Generation 2 (Wix Studio)
-* **Historic Title:** Commercial Plumbing & Gas Services | EntireFM
-* **Historic Meta Description:** EntireFM's offers expert plumbing & gas services including installations, maintenance, inspection & emergency repairs. Trusted solutions for commercial & residential sites.
-* **Historic H1:** EntireFM Plumbing & Gas
+* **Historic Title:** Commercial Plumbing & Gas Services | TAFM
+* **Historic Meta Description:** TAFM's offers expert plumbing & gas services including installations, maintenance, inspection & emergency repairs. Trusted solutions for commercial & residential sites.
+* **Historic H1:** TAFM Plumbing & Gas
 
 ---
 

@@ -71,7 +71,7 @@ export default async function OrgSetupPage() {
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
           <Link href="/" className="flex items-center gap-3">
             <span className="text-[17px] font-light tracking-tight text-slate-900">
-              Entire<span className="font-light text-brand-pink">FM</span>
+              T<span className="font-light text-brand-pink">A</span>FM
             </span>
             <span className="rounded border border-slate-200 bg-slate-100 px-2 py-0.5 font-light text-[10.5px] uppercase tracking-wider text-slate-600">
               Supplier Portal
@@ -105,7 +105,7 @@ export default async function OrgSetupPage() {
       </main>
 
       <footer className="border-t border-slate-200 py-4 text-center text-[11px] text-slate-600">
-        EntireFM Partner Network · Secure Supplier Portal
+        TAFM Partner Network · Secure Supplier Portal
       </footer>
     </div>
   );

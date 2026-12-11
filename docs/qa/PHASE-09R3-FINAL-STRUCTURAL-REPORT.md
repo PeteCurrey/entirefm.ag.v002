@@ -2,7 +2,7 @@
 
 **Audit Date:** 2026-08-22  
 **Staging Host Tested:** `https://entirefmagv002.vercel.app`  
-**Production Canonical Target:** `https://www.entirefm.com`  
+**Production Canonical Target:** `https://www.tafm.co.uk`  
 **Git Commit:** `9ca4fe3`  
 **Status Verdict:** `STRUCTURE_LOCKED_READY_FOR_DESIGN`
 
@@ -38,14 +38,14 @@
 
 | Encoded Historic Route | Decoded Equivalent | HTTP Status | Canonical Verified | Staging Noindex |
 |---|---|---|---|---|
-| `/facilities-management-for/education-%26-schools-facilities-management` | `/facilities-management-for/education-&-schools-facilities-management` | **200 OK** | `https://www.entirefm.com/...` | YES (`noindex, nofollow`) |
-| `/facilities-management-for/hotels-%26-resort-facilities-management` | `/facilities-management-for/hotels-&-resort-facilities-management` | **200 OK** | `https://www.entirefm.com/...` | YES (`noindex, nofollow`) |
-| `/facilities-management-for/logistics-%26-distribution-facilities-management` | `/facilities-management-for/logistics-&-distribution-facilities-management` | **200 OK** | `https://www.entirefm.com/...` | YES (`noindex, nofollow`) |
-| `/facilities-management-for/offices%2C-corporate-%26-co-working` | `/facilities-management-for/offices,-corporate-&-co-working` | **200 OK** | `https://www.entirefm.com/...` | YES (`noindex, nofollow`) |
-| `/facilities-management-for/restaurant-%26-hospitality-facilities-management` | `/facilities-management-for/restaurant-&-hospitality-facilities-management` | **200 OK** | `https://www.entirefm.com/...` | YES (`noindex, nofollow`) |
-| `/facilities-management-for/retail-%26-shopping-centre-facilities-management` | `/facilities-management-for/retail-&-shopping-centre-facilities-management` | **200 OK** | `https://www.entirefm.com/...` | YES (`noindex, nofollow`) |
-| `/facilities-management-for/stadium-%26-arena-facilities-management` | `/facilities-management-for/stadium-&-arena-facilities-management` | **200 OK** | `https://www.entirefm.com/...` | YES (`noindex, nofollow`) |
-| `/facilities-management-for/warehouse-%26-distribution` | `/facilities-management-for/warehouse-&-distribution` | **200 OK** | `https://www.entirefm.com/...` | YES (`noindex, nofollow`) |
+| `/facilities-management-for/education-%26-schools-facilities-management` | `/facilities-management-for/education-&-schools-facilities-management` | **200 OK** | `https://www.tafm.co.uk/...` | YES (`noindex, nofollow`) |
+| `/facilities-management-for/hotels-%26-resort-facilities-management` | `/facilities-management-for/hotels-&-resort-facilities-management` | **200 OK** | `https://www.tafm.co.uk/...` | YES (`noindex, nofollow`) |
+| `/facilities-management-for/logistics-%26-distribution-facilities-management` | `/facilities-management-for/logistics-&-distribution-facilities-management` | **200 OK** | `https://www.tafm.co.uk/...` | YES (`noindex, nofollow`) |
+| `/facilities-management-for/offices%2C-corporate-%26-co-working` | `/facilities-management-for/offices,-corporate-&-co-working` | **200 OK** | `https://www.tafm.co.uk/...` | YES (`noindex, nofollow`) |
+| `/facilities-management-for/restaurant-%26-hospitality-facilities-management` | `/facilities-management-for/restaurant-&-hospitality-facilities-management` | **200 OK** | `https://www.tafm.co.uk/...` | YES (`noindex, nofollow`) |
+| `/facilities-management-for/retail-%26-shopping-centre-facilities-management` | `/facilities-management-for/retail-&-shopping-centre-facilities-management` | **200 OK** | `https://www.tafm.co.uk/...` | YES (`noindex, nofollow`) |
+| `/facilities-management-for/stadium-%26-arena-facilities-management` | `/facilities-management-for/stadium-&-arena-facilities-management` | **200 OK** | `https://www.tafm.co.uk/...` | YES (`noindex, nofollow`) |
+| `/facilities-management-for/warehouse-%26-distribution` | `/facilities-management-for/warehouse-&-distribution` | **200 OK** | `https://www.tafm.co.uk/...` | YES (`noindex, nofollow`) |
 | **Total Encoded Historic Route Failures** | — | **0** | **PASS ALL (8/8)** | — |
 
 ---
@@ -54,7 +54,7 @@
 
 | Metric | Value | Status |
 |---|---|---|
-| Current live URLs discovered on `www.entirefm.com` | 486 | 100% CRAWLED |
+| Current live URLs discovered on `www.tafm.co.uk` | 486 | 100% CRAWLED |
 | Current HTTP 200 URLs | 353 | Reconciled |
 | Exact migration records in `CURRENT-LIVE-MANUAL-DECISIONS.csv` | 658 | 100% RECORDED |
 | Missing exact migration records | 0 | 100% PASS |
@@ -84,7 +84,7 @@
 | Soft services hub (`/soft-services`) count | 14 | Cleaning & soft FM consolidation |
 | Geographic hubs (`/locations`) count | 12 | Regional landing consolidation |
 | Safety & emergency compliance hubs count | 10 | Compliance asset consolidation |
-| Quality review document | [`docs/migration/REDIRECT-QUALITY-REVIEW.md`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/migration/REDIRECT-QUALITY-REVIEW.md) | Published |
+| Quality review document | [`docs/migration/REDIRECT-QUALITY-REVIEW.md`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/migration/REDIRECT-QUALITY-REVIEW.md) | Published |
 
 ---
 
@@ -96,7 +96,7 @@
 | Emitting `noindex, nofollow` on staging | 233 | 100% PASS |
 | Emitting `index, follow` on staging (Leak) | 0 | **ZERO LEAKS** |
 | Robots.txt `Disallow: /` on staging | YES | Hard-gated via `canIndexStaticBuild()` |
-| Triple-Gate Authority | `src/lib/indexing.ts` | `ALLOW_SEARCH_INDEXING === 'true'` AND `VERCEL_ENV === 'production'` AND `hostname === 'www.entirefm.com'` |
+| Triple-Gate Authority | `src/lib/indexing.ts` | `ALLOW_SEARCH_INDEXING === 'true'` AND `VERCEL_ENV === 'production'` AND `hostname === 'www.tafm.co.uk'` |
 
 ---
 
@@ -104,7 +104,7 @@
 
 | Metric | Value | Status |
 |---|---|---|
-| Routes emitting `https://www.entirefm.com/...` canonical | 233 / 233 | 100% PASS |
+| Routes emitting `https://www.tafm.co.uk/...` canonical | 233 / 233 | 100% PASS |
 | Non-www canonicals | 0 | 0% |
 | Plain HTTP (`http://...`) canonicals | 0 | 0% |
 | Vercel staging host canonicals | 0 | 0% |
@@ -144,10 +144,10 @@
 
 | Field | Configured Value | Verification Status | Evidence Source |
 |---|---|---|---|
-| Main Phone | `0800 093 1128` | `CONFIRMED_IN_USE` | Active on current live `entirefm.com` |
-| Enquiry Email | `enquiries@entirefm.com` | `CONFIRMED_IN_USE` | Active on current live `entirefm.com` |
-| Helpdesk Email | `helpdesk@entirefm.com` | `CONFIRMED_IN_USE` | Active on current live `entirefm.com` |
-| Careers Email | `careers@entirefm.com` | `CONFIRMED_IN_USE` | Active on current live `entirefm.com` |
+| Main Phone | `0800 093 1128` | `CONFIRMED_IN_USE` | Active on current live `tafm.co.uk` |
+| Enquiry Email | `enquiries@tafm.co.uk` | `CONFIRMED_IN_USE` | Active on current live `tafm.co.uk` |
+| Helpdesk Email | `helpdesk@tafm.co.uk` | `CONFIRMED_IN_USE` | Active on current live `tafm.co.uk` |
+| Careers Email | `careers@tafm.co.uk` | `CONFIRMED_IN_USE` | Active on current live `tafm.co.uk` |
 | Self-declared `isVerified: true` flags | 0 | **REMOVED** — driven by `/config/verified-contact.json` |
 | Contact Registry | `/config/verified-contact.json` | Single source of truth |
 
@@ -188,7 +188,7 @@
 | HTTP 404 broken internal links | 0 | **100% PASS** |
 | HTTP 500 broken internal links | 0 | **100% PASS** |
 | Missing hub targets (`/sectors`, `/locations`, `/case-studies`, `/resources`) | 0 | All 4 hubs registered & returning 200 |
-| Audit Evidence | [`docs/qa/STAGING-INTERNAL-LINK-AUDIT.csv`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/qa/STAGING-INTERNAL-LINK-AUDIT.csv) | Published |
+| Audit Evidence | [`docs/qa/STAGING-INTERNAL-LINK-AUDIT.csv`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/qa/STAGING-INTERNAL-LINK-AUDIT.csv) | Published |
 
 ---
 

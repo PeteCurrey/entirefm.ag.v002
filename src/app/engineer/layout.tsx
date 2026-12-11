@@ -12,8 +12,8 @@ import EngineerShell from '@/components/engineer/EngineerShell';
 
 export const metadata: Metadata = {
   title: {
-    template: '%s • EntireCAFM Field OS',
-    default: 'Field Engineer • EntireCAFM',
+    template: '%s • TAFM CAFM Field OS',
+    default: 'Field Engineer • TAFM CAFM',
   },
   robots: { index: false, follow: false, nocache: true },
 };

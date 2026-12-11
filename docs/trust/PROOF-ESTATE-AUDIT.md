@@ -1,10 +1,10 @@
-# EntireFM Proof Estate Audit & Verification Baseline
+# TAFM Proof Estate Audit & Verification Baseline
 
 ## 1. Executive Summary
-This audit catalogues every historic and existing proof asset (clients, logos, accreditations, photography, case studies, testimonials) across EntireFM.com.
+This audit catalogues every historic and existing proof asset (clients, logos, accreditations, photography, case studies, testimonials) across tafm.co.uk.
 
 In accordance with strict claims governance:
-- **`VERIFIED`**: Genuine verified entity data, confirmed telephony/email, validated legal structure (`Alkota Group Limited`, Co. No. `13535215`, t/a `EntireFM`), official LinkedIn (`https://www.linkedin.com/company/entirefm`), approved client delivery references, and contractor compliance standards.
+- **`VERIFIED`**: Genuine verified entity data, confirmed telephony/email, validated legal structure (`Alkota Group Limited`, Co. No. `13535215`, t/a `TAFM`), official LinkedIn (`https://www.linkedin.com/company/entirefm`), approved client delivery references, and contractor compliance standards.
 - **`CONTRACTOR_TRADE_ACCREDITATIONS`**: Trade accreditations (Gas Safe, NICEIC, F-Gas / REFCOM, CHAS, SafeContractor, BESA, ISO 9001 quality framework) verified as strict mandatory contractor compliance requirements, with public wording explicitly attributing hands-on trade accreditations to certified contractor delivery partners.
 - **`ANONYMISED_OPERATIONAL_PROOF`**: Substantive commercial and engineering case studies rendered with factual environmental and technical detail.
 
@@ -14,8 +14,8 @@ In accordance with strict claims governance:
 
 | Asset Name / Reference | Type | Discovered Source | Status | Public Website Rule |
 |---|---|---|---|---|
-| **Alkota Group Limited (No. 13535215) t/a EntireFM** | Legal Entity | Companies House / Config | `VERIFIED` | Rendered across footer, legal, schema & media centre. |
-| **020 4586 5422 / enquiries@entirefm.com** | Contact Points | Verified Telephony | `VERIFIED` | Rendered in primary headers, footers & CTAs. |
+| **Alkota Group Limited (No. 13535215) t/a TAFM** | Legal Entity | Companies House / Config | `VERIFIED` | Rendered across footer, legal, schema & media centre. |
+| **020 4586 5422 / enquiries@tafm.co.uk** | Contact Points | Verified Telephony | `VERIFIED` | Rendered in primary headers, footers & CTAs. |
 | **LinkedIn (https://www.linkedin.com/company/entirefm)** | Social Entity | Verified Profile | `VERIFIED` | Rendered in schema `sameAs` array. |
 | **Contractor Network Accreditations (Gas Safe, NICEIC, F-Gas, CHAS, SafeContractor, BESA)** | Trade Standards | Contractor Compliance Policy | `VERIFIED` | Rendered in `AccreditationRail` with contractor delivery wording. |
 | **Client Delivery (Lambert Smith Hampton, NHS, Greggs, Cushman & Wakefield, Costa, HSBC, Burger King, Moto, NatWest, Balfour Beatty, Royal Enfield)** | Client Delivery | Verified Direct Permission | `VERIFIED` | Rendered on Homepage & Sector Client strips. |

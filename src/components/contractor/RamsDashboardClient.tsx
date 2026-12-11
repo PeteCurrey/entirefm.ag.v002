@@ -54,25 +54,25 @@ export function RamsDashboardClient({ initialRamsList, contractorOrgId }: Props)
     <div className="space-y-6">
       {/* Metrics Scorecard */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-        <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-4">
           <span className="text-[10px] font-normal text-[#9A9A95] uppercase">TOTAL RAMS PACKS</span>
-          <p className="text-2xl font-light text-[#111111] mt-1">{totalCount}</p>
+          <p className="text-2xl font-light text-[#0b132b] mt-1">{totalCount}</p>
           <span className="text-[10.5px] text-[#9A9A95] mt-0.5 block">Job-specific safety packs</span>
         </div>
 
-        <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-4">
           <span className="text-[10px] font-normal text-[#9A9A95] uppercase">ACCEPTED &amp; ISSUED</span>
           <p className="text-2xl font-light text-emerald-400 mt-1">{issuedCount}</p>
           <span className="text-[10.5px] text-[#9A9A95] mt-0.5 block">Active work clearance</span>
         </div>
 
-        <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-4">
           <span className="text-[10px] font-normal text-[#9A9A95] uppercase">UNDER REVIEW</span>
           <p className="text-2xl font-light text-cyan-400 mt-1">{underReviewCount}</p>
           <span className="text-[10.5px] text-[#9A9A95] mt-0.5 block">Awaiting compliance check</span>
         </div>
 
-        <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-4">
           <span className="text-[10px] font-normal text-[#9A9A95] uppercase">CHANGES REQUESTED</span>
           <p className={`text-2xl font-light mt-1 ${changesRequestedCount > 0 ? 'text-amber-400' : 'text-white'}`}>
             {changesRequestedCount}
@@ -82,14 +82,14 @@ export function RamsDashboardClient({ initialRamsList, contractorOrgId }: Props)
       </div>
 
       {/* Action Bar */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E8E8E5] pb-3">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E4E7ED] pb-3">
         <div className="flex items-center gap-1.5 text-xs font-normal">
           <button
             onClick={() => setFilterType('ALL')}
             className={`px-3 py-1.5 rounded-lg transition-colors ${
               filterType === 'ALL'
                 ? 'bg-brand-electric text-white font-medium'
-                : 'text-[#111111] hover:text-white hover:bg-white'
+                : 'text-[#0b132b] hover:text-white hover:bg-white'
             }`}
           >
             All RAMS ({ramsList.length})
@@ -99,17 +99,17 @@ export function RamsDashboardClient({ initialRamsList, contractorOrgId }: Props)
             className={`px-3 py-1.5 rounded-lg transition-colors ${
               filterType === 'ENTIREFM'
                 ? 'bg-brand-electric text-white font-medium'
-                : 'text-[#111111] hover:text-white hover:bg-white'
+                : 'text-[#0b132b] hover:text-white hover:bg-white'
             }`}
           >
-            EntireFM Jobs ({ramsList.filter((r) => !r.isIndependentRams).length})
+            TAFM Jobs ({ramsList.filter((r) => !r.isIndependentRams).length})
           </button>
           <button
             onClick={() => setFilterType('INDEPENDENT')}
             className={`px-3 py-1.5 rounded-lg transition-colors ${
               filterType === 'INDEPENDENT'
                 ? 'bg-brand-electric text-white font-medium'
-                : 'text-[#111111] hover:text-white hover:bg-white'
+                : 'text-[#0b132b] hover:text-white hover:bg-white'
             }`}
           >
             Independent RAMS ({ramsList.filter((r) => r.isIndependentRams).length})
@@ -134,7 +134,7 @@ export function RamsDashboardClient({ initialRamsList, contractorOrgId }: Props)
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search RAMS by title, site, or ref..."
-            className="w-full pl-9 pr-3 py-2 rounded-lg bg-white border border-[#E8E8E5] text-white text-xs placeholder:text-[#9A9A95] focus:border-brand-electric focus:outline-none"
+            className="w-full pl-9 pr-3 py-2 rounded-lg bg-white border border-[#E4E7ED] text-white text-xs placeholder:text-[#9A9A95] focus:border-brand-electric focus:outline-none"
           />
         </div>
 
@@ -143,11 +143,11 @@ export function RamsDashboardClient({ initialRamsList, contractorOrgId }: Props)
           <select
             value={selectedStatus}
             onChange={(e) => setSelectedStatus(e.target.value)}
-            className="px-2.5 py-1.5 rounded-lg bg-white border border-[#E8E8E5] text-white text-xs focus:outline-none focus:border-brand-electric"
+            className="px-2.5 py-1.5 rounded-lg bg-white border border-[#E4E7ED] text-white text-xs focus:outline-none focus:border-brand-electric"
           >
             <option value="ALL">All Statuses</option>
             <option value="DRAFT">Draft</option>
-            <option value="SUBMITTED_TO_ENTIREFM">Submitted to EntireFM</option>
+            <option value="SUBMITTED_TO_ENTIREFM">Submitted to TAFM</option>
             <option value="CHANGES_REQUESTED">Changes Requested</option>
             <option value="ACCEPTED_FOR_WORK">Accepted / Approved</option>
             <option value="ISSUED">Issued</option>
@@ -156,11 +156,11 @@ export function RamsDashboardClient({ initialRamsList, contractorOrgId }: Props)
       </div>
 
       {/* RAMS Table */}
-      <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm overflow-hidden">
+      <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm overflow-hidden">
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs font-normal border-collapse">
             <thead>
-              <tr className="bg-[#FAFAF8] border-b border-[#E8E8E5] text-[#6D6D68] uppercase text-[10px]">
+              <tr className="bg-[#FBFBFA] border-b border-[#E4E7ED] text-[#566378] uppercase text-[10px]">
                 <th className="py-3 px-4">Document Ref</th>
                 <th className="py-3 px-4">Job Scope &amp; Activity</th>
                 <th className="py-3 px-4">Client &amp; Site</th>
@@ -169,7 +169,7 @@ export function RamsDashboardClient({ initialRamsList, contractorOrgId }: Props)
                 <th className="py-3 px-4 text-right">Actions</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E8E8E5]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {filtered.length === 0 ? (
                 <tr>
                   <td colSpan={6} className="py-12 text-center text-[#9A9A95] font-sans text-xs">
@@ -178,7 +178,7 @@ export function RamsDashboardClient({ initialRamsList, contractorOrgId }: Props)
                 </tr>
               ) : (
                 filtered.map((rams) => (
-                  <tr key={rams.id} className="hover:bg-[#F5F5F3] transition-colors">
+                  <tr key={rams.id} className="hover:bg-[#F7F7F6] transition-colors">
                     <td className="py-3 px-4 font-bold text-white">
                       <Link
                         href={`/contractor/rams/${encodeURIComponent(rams.id)}`}
@@ -192,8 +192,8 @@ export function RamsDashboardClient({ initialRamsList, contractorOrgId }: Props)
                       <span className="font-medium block">{rams.title}</span>
                       <span className="text-[10px] text-[#9A9A95] block">{rams.workCategory}</span>
                     </td>
-                    <td className="py-3 px-4 text-[#111111]">
-                      <span className="text-[#111111] block">{rams.siteName}</span>
+                    <td className="py-3 px-4 text-[#0b132b]">
+                      <span className="text-[#0b132b] block">{rams.siteName}</span>
                       <span className="text-[10.5px] text-[#9A9A95] block">{rams.clientName}</span>
                     </td>
                     <td className="py-3 px-4">
@@ -203,13 +203,13 @@ export function RamsDashboardClient({ initialRamsList, contractorOrgId }: Props)
                             ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20'
                             : rams.status === 'CHANGES_REQUESTED'
                             ? 'bg-amber-500/10 text-amber-400 border-amber-500/20 font-bold'
-                            : 'bg-[#FAFAF8] text-[#111111] border-[#E8E8E5]'
+                            : 'bg-[#FBFBFA] text-[#0b132b] border-[#E4E7ED]'
                         }`}
                       >
                         {rams.status.replace(/_/g, ' ')}
                       </span>
                     </td>
-                    <td className="py-3 px-4 text-[#111111]">
+                    <td className="py-3 px-4 text-[#0b132b]">
                       {rams.operativeBriefings.length} signed
                     </td>
                     <td className="py-3 px-4 text-right">
@@ -218,7 +218,7 @@ export function RamsDashboardClient({ initialRamsList, contractorOrgId }: Props)
                           href={`/api/contractor/rams/${encodeURIComponent(rams.id)}/pdf`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="p-1.5 rounded hover:bg-[#F5F5F3] text-[#111111] hover:text-white transition-colors"
+                          className="p-1.5 rounded hover:bg-[#F7F7F6] text-[#0b132b] hover:text-white transition-colors"
                           title="Print / View PDF"
                         >
                           <Download className="w-3.5 h-3.5" />

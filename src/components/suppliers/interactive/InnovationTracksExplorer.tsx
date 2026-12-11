@@ -50,7 +50,7 @@ const TRACKS: InnovationTrack[] = [
     name: 'Computer Vision & Autonomous Drone Façade Surveys',
     badge: 'AERIAL INSPECTIONS // THERMAL ENVELOPE',
     tagline: 'High-resolution photogrammetry and thermal imaging for high-rise roofs and building envelopes.',
-    description: 'Eliminating dangerous high-level scaffolding for routine envelope inspections. We work with certified drone survey teams delivering AI-tagged defect orthomosaics directly into EntireCAFM.',
+    description: 'Eliminating dangerous high-level scaffolding for routine envelope inspections. We work with certified drone survey teams delivering AI-tagged defect orthomosaics directly into TAFM CAFM.',
     icon: Eye,
     liveDeployments: [
       'Multi-storey commercial glass and stone facades',

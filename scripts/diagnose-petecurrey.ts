@@ -8,7 +8,7 @@ const EMAIL = 'petecurrey@gmail.com';
 const ORG_NAME = 'Test Company Limited';
 
 async function main() {
-  console.log('\n=== ENTIREFM PRODUCTION DIAGNOSTIC ===');
+  console.log('\n=== TAFM PRODUCTION DIAGNOSTIC ===');
   console.log(`Email: ${EMAIL}`);
   console.log('=====================================\n');
 

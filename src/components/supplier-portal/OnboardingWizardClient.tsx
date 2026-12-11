@@ -105,7 +105,7 @@ export function OnboardingWizardClient({
   const [customDocName, setCustomDocName] = useState('');
   const [customDocCategory, setCustomDocCategory] = useState<'MANDATORY' | 'ACCREDITATION' | 'POLICY' | 'SUPPORTING'>('SUPPORTING');
 
-  // Membership & EntireFM Invitation Code State
+  // Membership & TAFM Invitation Code State
   const [invitationCodeInput, setInvitationCodeInput] = useState('');
   const [invitationVerification, setInvitationVerification] = useState<{
     valid: boolean;
@@ -120,11 +120,11 @@ export function OnboardingWizardClient({
       ? {
           valid: true,
           invitationId: initialDraft.invitationCodeId,
-          code: 'ENTIREFM-INVITATION',
+          code: 'TAFM-INVITATION',
           standardAmountGbp: initialDraft.membershipStandardAmountGbp || SUPPLIER_MEMBERSHIP.annualPriceExVat,
           waivedAmountGbp: initialDraft.membershipWaivedAmountGbp || SUPPLIER_MEMBERSHIP.annualPriceExVat,
           finalAmountGbp: 0,
-          message: 'EntireFM Invitation Applied — 100% Fee Waived (£0.00 Due)',
+          message: 'TAFM Invitation Applied — 100% Fee Waived (£0.00 Due)',
         }
       : null
   );
@@ -347,7 +347,7 @@ export function OnboardingWizardClient({
     accountsPayableEmail: initialDraft?.accountsPayableEmail || '',
     requiresPo: initialDraft?.requiresPo !== false,
 
-    // 14: Membership Tier & EntireFM Invitation
+    // 14: Membership Tier & TAFM Invitation
     selectedMembershipTier: (initialDraft?.selectedMembershipTier || 'TIER_1') as MembershipTierCode,
     invitationCodeId: initialDraft?.invitationCodeId || '',
 
@@ -629,7 +629,7 @@ export function OnboardingWizardClient({
               membershipFinalAmountGbp: 0,
               membershipPaymentStatus: 'WAIVED',
               paymentMethod: 'WAIVER',
-              waiverReason: 'EntireFM Invitation Code',
+              waiverReason: 'TAFM Invitation Code',
             },
           }),
         });
@@ -692,7 +692,7 @@ export function OnboardingWizardClient({
           </h1>
           <p className="text-xs text-slate-600 font-light max-w-md mx-auto leading-relaxed">
             Your application reference is{' '}
-            <strong className="text-slate-900 font-medium">{appRef}</strong>. Your supplier application has been received by EntireFM and will now be reviewed by our supplier management team.
+            <strong className="text-slate-900 font-medium">{appRef}</strong>. Your supplier application has been received by TAFM and will now be reviewed by our supplier management team.
           </p>
         </div>
 
@@ -707,7 +707,7 @@ export function OnboardingWizardClient({
             <ul className="space-y-1.5 text-slate-600 font-sans text-[11.5px]">
               <li className="flex items-start gap-2">
                 <span className="text-emerald-600 font-bold">&bull;</span>
-                <span>1. <strong>Technical Due Diligence:</strong> EntireFM Supplier Management reviews your submitted compliance, insurance, and trade credentials.</span>
+                <span>1. <strong>Technical Due Diligence:</strong> TAFM Supplier Management reviews your submitted compliance, insurance, and trade credentials.</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-emerald-600 font-bold">&bull;</span>
@@ -1106,7 +1106,7 @@ export function OnboardingWizardClient({
                 <div>
                   <span className="font-bold text-slate-900 block text-sm">Select Declared Trades &amp; Disciplines</span>
                   <p className="text-slate-500 font-light text-[11.5px] mt-0.5">
-                    Select your core trades. Declared services are independently reviewed by EntireFM technical assurance desks before scoped approval.
+                    Select your core trades. Declared services are independently reviewed by TAFM technical assurance desks before scoped approval.
                   </p>
                 </div>
                 <span className="text-xs font-bold px-2.5 py-1 bg-emerald-50 text-emerald-800 rounded border border-emerald-200 shrink-0">
@@ -1245,7 +1245,7 @@ export function OnboardingWizardClient({
                 <Info className="h-4 w-4 shrink-0 mt-0.5 text-blue-600" />
                 <span>
                   <strong>Assurance Semantic Note:</strong> Declaring a trade in this wizard indicates your scope of interest.
-                  EntireFM grants formal technical approval for specific services only following verification of valid scheme
+                  TAFM grants formal technical approval for specific services only following verification of valid scheme
                   registrations and engineering qualifications in later steps.
                 </span>
               </div>
@@ -1658,7 +1658,7 @@ export function OnboardingWizardClient({
               <div>
                 <span className="font-bold text-slate-900 block text-sm">Workforce Structure &amp; Subcontractor Controls</span>
                 <p className="text-slate-500 font-light text-[11.5px] mt-0.5">
-                  EntireFM requires strict supply-chain transparency. Declare your direct employment model, operative qualifications, and subcontracting governance.
+                  TAFM requires strict supply-chain transparency. Declare your direct employment model, operative qualifications, and subcontracting governance.
                 </p>
               </div>
 
@@ -1826,7 +1826,7 @@ export function OnboardingWizardClient({
                           { key: 'subChecksHs', label: 'H&S Policy / RAMS Audited' },
                           { key: 'subChecksAccreditation', label: 'Trade Accreditation Verified' },
                           { key: 'subMonitorsPerformance', label: 'Performance Monitored' },
-                          { key: 'subEntirefmCompliance', label: 'EntireFM Standards Enforced' },
+                          { key: 'subEntirefmCompliance', label: 'TAFM Standards Enforced' },
                         ].map((chk) => (
                           <label key={chk.key} className="flex items-center gap-2 text-[11px] text-slate-700">
                             <input
@@ -1851,8 +1851,8 @@ export function OnboardingWizardClient({
                       />
                       <span className="text-[11px] text-amber-950 font-medium leading-relaxed">
                         <strong>Mandatory Confirmation:</strong> We accept full legal, technical, and operational
-                        responsibility for ensuring any subcontractors deployed on EntireFM work meet or exceed the
-                        health, safety, competency, and insurance standards required by EntireFM.
+                        responsibility for ensuring any subcontractors deployed on TAFM work meet or exceed the
+                        health, safety, competency, and insurance standards required by TAFM.
                       </span>
                     </label>
                   </div>
@@ -2159,7 +2159,7 @@ export function OnboardingWizardClient({
               <div>
                 <span className="font-bold text-slate-900 block text-sm">Health &amp; Safety Governance &amp; Risk Controls</span>
                 <p className="text-slate-500 font-light text-[11.5px] mt-0.5">
-                  EntireFM operates uncompromising safety standards on commercial properties. Detail your H&amp;S policy, competent person, RAMS processes, and 3-year incident history.
+                  TAFM operates uncompromising safety standards on commercial properties. Detail your H&amp;S policy, competent person, RAMS processes, and 3-year incident history.
                 </p>
               </div>
 
@@ -2480,7 +2480,7 @@ export function OnboardingWizardClient({
                 <div className="text-[11px] text-slate-700 leading-relaxed">
                   <strong>UK &amp; International Sanctions Confirmation:</strong> We confirm that neither our company,
                   its owners, nor its directors are subject to UK, EU, or international financial sanctions, and we agree
-                  to notify EntireFM immediately in the event of any material change.
+                  to notify TAFM immediately in the event of any material change.
                 </div>
               </label>
             </div>
@@ -2834,7 +2834,7 @@ export function OnboardingWizardClient({
                   <span className="font-bold text-slate-900">BACS Payment Settlement &amp; Bank Security Policy</span>
                 </div>
                 <p className="text-slate-600 text-[11px] leading-relaxed">
-                  In accordance with EntireFM financial fraud prevention and anti-phishing controls, official bank remittance
+                  In accordance with TAFM financial fraud prevention and anti-phishing controls, official bank remittance
                   details are <strong>never collected over unverified web forms</strong> during initial application. Following
                   technical assurance approval, our finance director conducts a verbal telephone confirmation with your designated
                   financial officer before configuring BACS payment schedules against approved purchase orders.
@@ -2843,22 +2843,22 @@ export function OnboardingWizardClient({
             </div>
           )}
 
-          {/* ── STAGE 14: MEMBERSHIP SELECTION & ENTIREFM INVITATION CODES ────── */}
+          {/* ── STAGE 14: MEMBERSHIP SELECTION & TAFM INVITATION CODES ────── */}
           {currentStep === 14 && (
             <div className="space-y-8 text-xs font-sans">
               <div>
-                <span className="font-bold text-slate-900 block text-sm">EntireFM Supplier Membership</span>
+                <span className="font-bold text-slate-900 block text-sm">TAFM Supplier Membership</span>
                 <p className="text-slate-500 font-light text-[11.5px] mt-0.5">
-                  One annual membership fee unlocks full platform access across compliance infrastructure, operational tools, business tools, and the EntireFM Partner Network.
+                  One annual membership fee unlocks full platform access across compliance infrastructure, operational tools, business tools, and the TAFM Partner Network.
                 </p>
               </div>
 
               {/* Single Membership Card */}
               <div className="max-w-xl">
-                <div className="rounded-sm border-2 border-[#0B1220] bg-white p-6 shadow-sm flex flex-col justify-between space-y-4">
+                <div className="rounded-sm border-2 border-[#0B132B] bg-white p-6 shadow-sm flex flex-col justify-between space-y-4">
                   <div className="space-y-3">
                     <div className="flex items-center justify-between">
-                      <span className="text-[10px] uppercase tracking-widest text-[#EA580C] font-bold">
+                      <span className="text-[10px] uppercase tracking-widest text-[#FF7A00] font-bold">
                         {SUPPLIER_MEMBERSHIP.internalId}
                       </span>
                       <span className="text-[10px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-2 py-0.5 rounded-sm">
@@ -2887,21 +2887,21 @@ export function OnboardingWizardClient({
                   </div>
 
                   <div className="pt-2 border-t border-slate-100">
-                    <span className="block text-center py-2 px-3 rounded text-[11px] font-bold bg-[#0B1220] text-white">
+                    <span className="block text-center py-2 px-3 rounded text-[11px] font-bold bg-[#0B132B] text-white">
                       ✓ Canonical Supplier Proposition
                     </span>
                   </div>
                 </div>
               </div>
 
-              {/* EntireFM Invitation Code Box */}
+              {/* TAFM Invitation Code Box */}
               <div className="p-5 bg-slate-50 border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-2">
                   <Ticket className="h-4 w-4 text-brand-pink" />
-                  <span className="font-bold text-slate-900 text-sm">Have an EntireFM Invitation Code?</span>
+                  <span className="font-bold text-slate-900 text-sm">Have a TAFM Invitation Code?</span>
                 </div>
                 <p className="text-slate-600 text-[11.5px] leading-relaxed">
-                  If EntireFM specifically invited your organisation to join our supply chain, enter your non-transferable Invitation Code below to waive your annual membership fee to £0.00.
+                  If TAFM specifically invited your organisation to join our supply chain, enter your non-transferable Invitation Code below to waive your annual membership fee to £0.00.
                 </p>
 
                 {invitationVerification?.valid ? (
@@ -2909,7 +2909,7 @@ export function OnboardingWizardClient({
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-2 font-bold text-xs">
                         <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                        <span>EntireFM Invitation Code Applied: {invitationVerification.code || 'VALID'}</span>
+                        <span>TAFM Invitation Code Applied: {invitationVerification.code || 'VALID'}</span>
                       </div>
                       <button
                         type="button"
@@ -2978,7 +2978,7 @@ export function OnboardingWizardClient({
 
                   {invitationVerification?.valid && (
                     <div className="py-2 flex items-center justify-between text-emerald-700 font-bold">
-                      <span>EntireFM Invitation 100% Fee Waiver</span>
+                      <span>TAFM Invitation 100% Fee Waiver</span>
                       <span>-£{SUPPLIER_MEMBERSHIP.annualPriceExVat.toFixed(2)}</span>
                     </div>
                   )}
@@ -3002,7 +3002,7 @@ export function OnboardingWizardClient({
               <div>
                 <span className="font-bold text-slate-900 block text-sm">Formal Declarations &amp; Supplier Code of Conduct</span>
                 <p className="text-slate-500 font-light text-[11.5px] mt-0.5">
-                  Carefully review the EntireFM Supplier Code of Conduct (v2026.1) and confirm your organization’s agreement to our commercial framework.
+                  Carefully review the TAFM Supplier Code of Conduct (v2026.1) and confirm your organization’s agreement to our commercial framework.
                 </p>
               </div>
 
@@ -3014,7 +3014,7 @@ export function OnboardingWizardClient({
                       MANDATORY GOVERNANCE FRAMEWORK
                     </span>
                     <h3 className="text-base font-bold text-white mt-0.5">
-                      EntireFM Supplier Code of Conduct (v{formData.codeOfConductVersion})
+                      TAFM Supplier Code of Conduct (v{formData.codeOfConductVersion})
                     </h3>
                   </div>
                   <button
@@ -3028,7 +3028,7 @@ export function OnboardingWizardClient({
                 <p className="text-slate-300 text-[11.5px] leading-relaxed">
                   The Supplier Code of Conduct establishes non-negotiable requirements for safe site working, RAMS compliance,
                   workforce qualification verification, zero fraud tolerance, anti-bribery, modern slavery elimination, and digital
-                  worksheet submission via EntireCAFM.
+                  worksheet submission via TAFM CAFM.
                 </p>
               </div>
 
@@ -3043,10 +3043,10 @@ export function OnboardingWizardClient({
                   />
                   <div>
                     <span className="font-bold text-slate-900 block">
-                      1. EntireFM Supplier Code of Conduct (v2026.1) Acceptance *
+                      1. TAFM Supplier Code of Conduct (v2026.1) Acceptance *
                     </span>
                     <span className="text-[11px] text-slate-500">
-                      We have read, understood, and formally agree to adhere to all terms set out in the EntireFM Supplier
+                      We have read, understood, and formally agree to adhere to all terms set out in the TAFM Supplier
                       Code of Conduct across all work orders and client interactions.
                     </span>
                   </div>
@@ -3100,8 +3100,8 @@ export function OnboardingWizardClient({
                       4. Verification Consent &amp; Duty to Notify *
                     </span>
                     <span className="text-[11px] text-slate-500">
-                      We authorise EntireFM to verify submitted certifications with accreditation bodies, and we commit to
-                      notifying EntireFM within 5 business days of any material change in insurance or regulatory status.
+                      We authorise TAFM to verify submitted certifications with accreditation bodies, and we commit to
+                      notifying TAFM within 5 business days of any material change in insurance or regulatory status.
                     </span>
                   </div>
                 </label>
@@ -3361,7 +3361,7 @@ export function OnboardingWizardClient({
                     <span className="font-bold text-slate-900 block">14. Supplier Membership &amp; Commercial Terms</span>
                     <span className="text-slate-500 text-[11px]">
                       {SUPPLIER_MEMBERSHIP.name} ({SUPPLIER_MEMBERSHIP.displayPrice})
-                      {invitationVerification?.valid && ' — EntireFM Invitation 100% Waived (£0.00 Due)'}
+                      {invitationVerification?.valid && ' — TAFM Invitation 100% Waived (£0.00 Due)'}
                     </span>
                   </div>
                   {sectionCompleteness.membership ? (
@@ -3397,7 +3397,7 @@ export function OnboardingWizardClient({
                   <span>Technical Assurance Submission Notice</span>
                 </div>
                 <p className="text-[11.5px] text-slate-600 leading-relaxed">
-                  By clicking <strong>Submit Application for Review</strong>, your application and compliance credentials will be formally submitted to the EntireFM Supplier Management team for independent due diligence, insurance validation, and trade qualification review.
+                  By clicking <strong>Submit Application for Review</strong>, your application and compliance credentials will be formally submitted to the TAFM Supplier Management team for independent due diligence, insurance validation, and trade qualification review.
                 </p>
                 <div className="p-3 bg-emerald-50 border border-emerald-200 rounded text-emerald-950 text-[11px] leading-relaxed">
                   <strong>Independent Due Diligence:</strong> All submissions undergo thorough review against statutory regulations and client requirements. You will be notified in your portal once your technical review is complete.
@@ -3455,7 +3455,7 @@ export function OnboardingWizardClient({
         </div>
       </div>
 
-      {/* ── EntireFM Supplier Code of Conduct (v2026.1) Modal Reader ──────── */}
+      {/* ── TAFM Supplier Code of Conduct (v2026.1) Modal Reader ──────── */}
       {showCodeOfConductModal && (
         <div className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 flex items-center justify-center p-4">
           <div className="bg-white rounded-sm border border-slate-200 max-w-3xl w-full max-h-[85vh] flex flex-col shadow-2xl">
@@ -3464,7 +3464,7 @@ export function OnboardingWizardClient({
                 <span className="text-[10px] uppercase tracking-widest text-brand-pink font-bold">
                   GOVERNANCE STANDARD
                 </span>
-                <h2 className="text-lg font-bold mt-0.5">EntireFM Supplier Code of Conduct (v2026.1)</h2>
+                <h2 className="text-lg font-bold mt-0.5">TAFM Supplier Code of Conduct (v2026.1)</h2>
               </div>
               <button
                 onClick={() => setShowCodeOfConductModal(false)}
@@ -3477,7 +3477,7 @@ export function OnboardingWizardClient({
             <div className="p-6 overflow-y-auto space-y-6 text-xs text-slate-700 leading-relaxed">
               <div className="p-3.5 bg-slate-50 border border-slate-200 rounded text-[11.5px] text-slate-800">
                 This document governs all suppliers, trade contractors, specialist service providers, and technology
-                partners appointed to deliver works on client properties managed by EntireFM.
+                partners appointed to deliver works on client properties managed by TAFM.
               </div>
 
               {SUPPLIER_CODE_OF_CONDUCT_V2026_1.map((sec, idx) => (

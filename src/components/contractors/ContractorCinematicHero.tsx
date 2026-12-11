@@ -27,7 +27,7 @@ export interface ContractorCinematicHeroProps {
 }
 
 export function ContractorCinematicHero({
-  eyebrow = 'ENTIREFM CONTRACTOR NETWORK // COMMERCIAL INTAKE',
+  eyebrow = 'TAFM CONTRACTOR NETWORK // COMMERCIAL INTAKE',
   title,
   subtitle,
   intro,
@@ -70,7 +70,7 @@ export function ContractorCinematicHero({
 
   return (
     <section
-      className={`on-dark relative isolate flex w-full flex-col justify-between overflow-hidden bg-[#0B1220] text-white pt-[calc(var(--header-h,72px)+1rem)] pb-12 sm:pb-16 border-b border-slate-800 ${
+      className={`on-dark relative isolate flex w-full flex-col justify-between overflow-hidden bg-[#0B132B] text-white pt-[calc(var(--header-h,72px)+1rem)] pb-12 sm:pb-16 border-b border-slate-800 ${
         fullScreen
           ? 'min-h-[90vh] lg:min-h-[96vh]'
           : 'min-h-[38rem] lg:min-h-[75vh]'
@@ -96,13 +96,13 @@ export function ContractorCinematicHero({
         className="absolute inset-0 -z-10"
         style={{
           background:
-            'linear-gradient(98deg, rgba(11,18,32,0.96) 0%, rgba(11,18,32,0.88) 42%, rgba(11,18,32,0.60) 75%, rgba(11,18,32,0.40) 100%)',
+            'linear-gradient(98deg, rgba(11,19,43,0.96) 0%, rgba(11,19,43,0.88) 42%, rgba(11,19,43,0.60) 75%, rgba(11,19,43,0.40) 100%)',
         }}
       />
       <div
         aria-hidden="true"
         className="absolute inset-x-0 bottom-0 -z-10 h-40"
-        style={{ background: 'linear-gradient(to top, rgba(11,18,32,0.95), transparent)' }}
+        style={{ background: 'linear-gradient(to top, rgba(11,19,43,0.95), transparent)' }}
       />
       <div aria-hidden="true" className="facet-rule pointer-events-none absolute inset-0 -z-10 opacity-30" />
 
@@ -116,7 +116,7 @@ export function ContractorCinematicHero({
         <div className="max-w-3xl space-y-6">
           {/* Eyebrow / Status Tag */}
           <div className="inline-flex items-center gap-2.5 rounded-sm border border-white/15 bg-white/[0.05] px-3.5 py-1.5 text-[11px] font-mono tracking-wider text-slate-300 backdrop-blur-md">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C] animate-pulse" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00] animate-pulse" />
             <span>{eyebrow}</span>
           </div>
 

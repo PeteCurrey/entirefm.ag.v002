@@ -26,17 +26,17 @@ export function OperativeProfileModal({ operative, onClose }: Props) {
   if (!operative) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#FAFAF8] backdrop-blur-sm animate-in fade-in duration-150">
-      <div className="bg-white border border-[#E8E8E5] rounded-xl w-full max-w-2xl overflow-hidden shadow-2xl animate-in zoom-in-95 duration-150 flex flex-col max-h-[85vh]">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#FBFBFA] backdrop-blur-sm animate-in fade-in duration-150">
+      <div className="bg-white border border-[#E4E7ED] rounded-xl w-full max-w-2xl overflow-hidden shadow-2xl animate-in zoom-in-95 duration-150 flex flex-col max-h-[85vh]">
         {/* Header */}
-        <div className="flex items-start justify-between p-6 border-b border-[#E8E8E5] bg-[#FAFAF8]">
+        <div className="flex items-start justify-between p-6 border-b border-[#E4E7ED] bg-[#FBFBFA]">
           <div className="flex items-center gap-4">
             <div className="w-12 h-12 rounded-full bg-brand-electric/10 text-brand-electric flex items-center justify-center font-light text-xl border border-brand-electric/20">
               {operative.firstName.charAt(0)}{operative.lastName.charAt(0)}
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <h2 className="text-xl font-light text-[#111111]">{operative.fullName}</h2>
+                <h2 className="text-xl font-light text-[#0b132b]">{operative.fullName}</h2>
                 <span
                   className={`text-[10px] font-normal px-2 py-0.5 rounded border ${
                     operative.isEligibleForDispatch
@@ -47,7 +47,7 @@ export function OperativeProfileModal({ operative, onClose }: Props) {
                   {operative.isEligibleForDispatch ? 'ELIGIBLE FOR DISPATCH' : 'ACTION REQUIRED'}
                 </span>
               </div>
-              <p className="text-xs text-[#6D6D68] font-normal mt-0.5">
+              <p className="text-xs text-[#566378] font-normal mt-0.5">
                 {operative.jobTitle} &bull; {operative.employmentStatus}
               </p>
             </div>
@@ -55,7 +55,7 @@ export function OperativeProfileModal({ operative, onClose }: Props) {
 
           <button
             onClick={onClose}
-            className="text-[#6D6D68] hover:text-white p-1 rounded-lg hover:bg-[#F5F5F3]"
+            className="text-[#566378] hover:text-white p-1 rounded-lg hover:bg-[#F7F7F6]"
           >
             <X className="w-5 h-5" />
           </button>
@@ -77,10 +77,10 @@ export function OperativeProfileModal({ operative, onClose }: Props) {
               <XCircle className="w-5 h-5 text-rose-400 shrink-0 mt-0.5" />
             )}
             <div className="text-xs space-y-0.5">
-              <p className="font-semibold text-[#111111]">
-                {operative.isEligibleForDispatch ? 'Authorised for EntireFM Field Attendance' : 'Dispatch Action Required'}
+              <p className="font-semibold text-[#0b132b]">
+                {operative.isEligibleForDispatch ? 'Authorised for TAFM Field Attendance' : 'Dispatch Action Required'}
               </p>
-              <p className="font-light text-[#6D6D68]">
+              <p className="font-light text-[#566378]">
                 {operative.isEligibleForDispatch
                   ? 'All mandatory trade competencies and H&S qualifications are valid and verified.'
                   : operative.ineligibilityReason || 'One or more required qualifications have expired.'}
@@ -90,19 +90,19 @@ export function OperativeProfileModal({ operative, onClose }: Props) {
 
           {/* Contact & Dispatch Metrics */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
-            <div className="p-3 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5]">
+            <div className="p-3 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED]">
               <span className="text-[#9A9A95] text-[10px] uppercase font-medium block">Max Daily Jobs</span>
-              <span className="text-[#111111] font-normal text-sm mt-0.5 block">{operative.maxDailyJobs}</span>
+              <span className="text-[#0b132b] font-normal text-sm mt-0.5 block">{operative.maxDailyJobs}</span>
             </div>
-            <div className="p-3 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5]">
+            <div className="p-3 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED]">
               <span className="text-[#9A9A95] text-[10px] uppercase font-medium block">Completed Jobs</span>
-              <span className="text-[#111111] font-normal text-sm mt-0.5 block">{operative.totalCompletedJobs}</span>
+              <span className="text-[#0b132b] font-normal text-sm mt-0.5 block">{operative.totalCompletedJobs}</span>
             </div>
-            <div className="p-3 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5]">
+            <div className="p-3 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED]">
               <span className="text-[#9A9A95] text-[10px] uppercase font-medium block">Postcode Base</span>
-              <span className="text-[#111111] font-normal text-sm mt-0.5 block">{operative.homePostcode || 'Local Hub'}</span>
+              <span className="text-[#0b132b] font-normal text-sm mt-0.5 block">{operative.homePostcode || 'Local Hub'}</span>
             </div>
-            <div className="p-3 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5]">
+            <div className="p-3 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED]">
               <span className="text-[#9A9A95] text-[10px] uppercase font-medium block">Status</span>
               <span className="text-emerald-400 font-normal text-sm mt-0.5 block">ACTIVE</span>
             </div>
@@ -110,14 +110,14 @@ export function OperativeProfileModal({ operative, onClose }: Props) {
 
           {/* Approved Trades */}
           <div className="space-y-2">
-            <h3 className="text-xs font-normal uppercase tracking-wider text-[#6D6D68]">
+            <h3 className="text-xs font-normal uppercase tracking-wider text-[#566378]">
               Approved Engineering Trades
             </h3>
             <div className="flex flex-wrap gap-1.5">
               {operative.trades.map((t) => (
                 <span
                   key={t}
-                  className="px-2.5 py-1 rounded bg-[#FAFAF8] border border-[#E8E8E5] text-[#111111] text-xs font-light flex items-center gap-1.5"
+                  className="px-2.5 py-1 rounded bg-[#FBFBFA] border border-[#E4E7ED] text-[#0b132b] text-xs font-light flex items-center gap-1.5"
                 >
                   <Wrench className="w-3 h-3 text-brand-electric" />
                   {t}
@@ -128,14 +128,14 @@ export function OperativeProfileModal({ operative, onClose }: Props) {
 
           {/* Qualifications & Accreditations */}
           <div className="space-y-3">
-            <h3 className="text-xs font-normal uppercase tracking-wider text-[#6D6D68]">
+            <h3 className="text-xs font-normal uppercase tracking-wider text-[#566378]">
               Verified Competencies &amp; Certifications
             </h3>
-            <div className="divide-y divide-[#E8E8E5] border border-[#E8E8E5] rounded-xl bg-[#FAFAF8] overflow-hidden">
+            <div className="divide-y divide-[#E4E7ED] border border-[#E4E7ED] rounded-xl bg-[#FBFBFA] overflow-hidden">
               {operative.qualifications.map((q) => (
                 <div key={q.id} className="p-3.5 flex items-center justify-between gap-3 text-xs">
                   <div className="space-y-0.5">
-                    <span className="text-[#111111] font-normal block">{q.name}</span>
+                    <span className="text-[#0b132b] font-normal block">{q.name}</span>
                     <span className="text-[10.5px] font-normal text-[#9A9A95] block">
                       Expires: {q.expiryDate || 'No Expiry'} {q.daysRemaining !== null && `(${q.daysRemaining} days)`}
                     </span>
@@ -156,10 +156,10 @@ export function OperativeProfileModal({ operative, onClose }: Props) {
         </div>
 
         {/* Footer */}
-        <div className="p-4 border-t border-[#E8E8E5] bg-[#FAFAF8] flex justify-end">
+        <div className="p-4 border-t border-[#E4E7ED] bg-[#FBFBFA] flex justify-end">
           <button
             onClick={onClose}
-            className="px-4 py-2 rounded-lg border border-[#E8E8E5] text-xs text-[#111111] hover:text-white transition-colors"
+            className="px-4 py-2 rounded-lg border border-[#E4E7ED] text-xs text-[#0b132b] hover:text-white transition-colors"
           >
             Close Profile
           </button>

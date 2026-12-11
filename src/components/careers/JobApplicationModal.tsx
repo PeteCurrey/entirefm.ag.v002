@@ -287,7 +287,7 @@ export function JobApplicationModal({ vacancy, onClose }: JobApplicationModalPro
                   id="app-statement"
                   name="supportingStatement"
                   rows={3}
-                  placeholder="Outline your relevant qualifications (e.g. C&G 2391, 18th Edition, F-Gas) and why you want to join EntireFM..."
+                  placeholder="Outline your relevant qualifications (e.g. C&G 2391, 18th Edition, F-Gas) and why you want to join TAFM..."
                   className="w-full px-3.5 py-2.5 rounded-sm bg-brand-void border border-brand-edge-dark text-sm font-light text-white placeholder:text-brand-mist/30 focus:outline-none focus:border-brand-electric transition-colors"
                 />
               </div>
@@ -333,7 +333,7 @@ export function JobApplicationModal({ vacancy, onClose }: JobApplicationModalPro
                     className="mt-0.5 rounded border-brand-edge-dark bg-brand-void text-brand-pink focus:ring-brand-pink"
                   />
                   <span>
-                    I confirm my application details are accurate and consent to EntireFM processing my personal data for recruitment purposes under the{' '}
+                    I confirm my application details are accurate and consent to TAFM processing my personal data for recruitment purposes under the{' '}
                     <a href="/legal/privacy" target="_blank" className="text-brand-electric-bright underline">
                       Privacy Policy
                     </a>

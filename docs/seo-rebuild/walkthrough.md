@@ -1,30 +1,30 @@
-# EntireFM SEO Recovery — Phase 01 Complete
+# TAFM SEO Recovery — Phase 01 Complete
 
 ## What Was Done
 
-All three generations of the EntireFM website were crawled and catalogued:
+All three generations of the TAFM website were crawled and catalogued:
 
 | Generation | URL | Pages Discovered | Last Modified |
 |-----------|-----|-----------------|---------------|
 | G1 | `petercurrey.wixsite.com/efm-new` | ~100 static | Dec 2024 |
 | G2 | `petercurrey.wixstudio.com/efmsut17724` | ~55 static + 29 dynamic | Aug 2025 |
-| G3 | `entirefm.com` | ~40+ confirmed live | Aug 2026 |
+| G3 | `tafm.co.uk` | ~40+ confirmed live | Aug 2026 |
 
 ---
 
 ## Deliverables Produced
 
-All files are in [`/docs/seo-rebuild/`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/seo-rebuild/)
+All files are in [`/docs/seo-rebuild/`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/seo-rebuild/)
 
 | File | Description | Rows / Size |
 |------|-------------|-------------|
-| [`URL-MIGRATION-MANIFEST.csv`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/seo-rebuild/URL-MIGRATION-MANIFEST.csv) | Every historic URL with 301 target and priority | **220 rows** |
-| [`seo-routes.json`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/seo-rebuild/seo-routes.json) | Machine-readable version of the manifest | **220 routes** |
-| [`HISTORIC-SITEMAP.md`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/seo-rebuild/HISTORIC-SITEMAP.md) | Full hierarchy of all 3 generations | All 3 gens |
-| [`GEOGRAPHIC-SEO-MAP.md`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/seo-rebuild/GEOGRAPHIC-SEO-MAP.md) | Every city page, uncollapsed, with gap analysis | 22 cities |
-| [`SEARCH-INTENT-MAP.md`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/seo-rebuild/SEARCH-INTENT-MAP.md) | 12 intent clusters → historic URLs → G3 targets | 12 clusters |
-| [`PROPOSED-MASTER-SITEMAP.md`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/seo-rebuild/PROPOSED-MASTER-SITEMAP.md) | Proposed G3 sitemap (~150+ routes, all evidence-based) | ~150 routes |
-| [`CURRENT-SITE-SALVAGE.md`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/seo-rebuild/CURRENT-SITE-SALVAGE.md) | G3 pages classified: REUSE / REFACTOR / REDESIGN / DISCARD | Full G3 audit |
+| [`URL-MIGRATION-MANIFEST.csv`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/seo-rebuild/URL-MIGRATION-MANIFEST.csv) | Every historic URL with 301 target and priority | **220 rows** |
+| [`seo-routes.json`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/seo-rebuild/seo-routes.json) | Machine-readable version of the manifest | **220 routes** |
+| [`HISTORIC-SITEMAP.md`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/seo-rebuild/HISTORIC-SITEMAP.md) | Full hierarchy of all 3 generations | All 3 gens |
+| [`GEOGRAPHIC-SEO-MAP.md`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/seo-rebuild/GEOGRAPHIC-SEO-MAP.md) | Every city page, uncollapsed, with gap analysis | 22 cities |
+| [`SEARCH-INTENT-MAP.md`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/seo-rebuild/SEARCH-INTENT-MAP.md) | 12 intent clusters → historic URLs → G3 targets | 12 clusters |
+| [`PROPOSED-MASTER-SITEMAP.md`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/seo-rebuild/PROPOSED-MASTER-SITEMAP.md) | Proposed G3 sitemap (~150+ routes, all evidence-based) | ~150 routes |
+| [`CURRENT-SITE-SALVAGE.md`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/seo-rebuild/CURRENT-SITE-SALVAGE.md) | G3 pages classified: REUSE / REFACTOR / REDESIGN / DISCARD | Full G3 audit |
 
 ---
 
@@ -43,7 +43,7 @@ All files are in [`/docs/seo-rebuild/`](file:///Users/petercurrey/Desktop/Websit
 - **8 UK cities** have no historic page evidence at all (gap opportunity)
 
 ### 3. Canonical Duplicates on Live G3 Site ⚠️
-Four live duplicate issues exist **right now** on `entirefm.com` that need fixing immediately:
+Four live duplicate issues exist **right now** on `tafm.co.uk` that need fixing immediately:
 
 | Duplicate A | Duplicate B | Recommended Canonical |
 |-------------|-------------|----------------------|

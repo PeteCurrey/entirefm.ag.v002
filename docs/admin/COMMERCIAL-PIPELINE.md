@@ -1,8 +1,8 @@
-# EntireFM Commercial Sales Pipeline Architecture
+# TAFM Commercial Sales Pipeline Architecture
 
 ## 1. Overview & Stage Lifecycle
 
-The EntireFM commercial pipeline manages inbound enquiries from initial web submission through to operational mobilisation:
+The TAFM commercial pipeline manages inbound enquiries from initial web submission through to operational mobilisation:
 
 ```
   Website Inbound Lead
@@ -25,7 +25,7 @@ The EntireFM commercial pipeline manages inbound enquiries from initial web subm
           ├──► [LOST] ──► Loss Reason Categorisation (/admin/commercial/lost)
           │
           ▼  [WON]
-  6. EntireCAFM Mobilisation Handoff (Contracts, Sites, Helpdesk)
+  6. TAFM CAFM Mobilisation Handoff (Contracts, Sites, Helpdesk)
 ```
 
 ---

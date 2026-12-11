@@ -16,7 +16,7 @@
  * CLAIM GOVERNANCE
  * ----------------
  * Two geographic claims, and the difference matters.
- * `GEO_NATIONAL_REGIONAL_OPS` is VERIFIED — EntireFM runs nationally through
+ * `GEO_NATIONAL_REGIONAL_OPS` is VERIFIED — TAFM runs nationally through
  * regional operations, which is a mix of offices, storage bases and
  * engineering teams working to each area. `GEO_REGIONAL_CENTRES` stays
  * DO_NOT_USE — no page may name a facility in a specific city, because the

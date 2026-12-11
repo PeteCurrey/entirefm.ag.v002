@@ -31,7 +31,7 @@ import { assignSupplierMembership } from '../src/server/partner-network/store';
 
 async function runPhase3VerificationSuite() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER ASSURANCE & COMPLIANCE (PHASE 3) SUITE    ');
+  console.log('  TAFM SUPPLIER ASSURANCE & COMPLIANCE (PHASE 3) SUITE    ');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   // Test 1: Dynamic Risk-Based Plan Generation
@@ -262,7 +262,7 @@ async function runPhase3VerificationSuite() {
 
   const verifiedBank = await verifyBankDetails({
     supplier_id: hvacSup.supplier!.id,
-    verified_by: 'Finance Director (EntireFM)',
+    verified_by: 'Finance Director (TAFM)',
     decision: 'VERIFIED',
     audit_note: 'Verified via bank call',
   });

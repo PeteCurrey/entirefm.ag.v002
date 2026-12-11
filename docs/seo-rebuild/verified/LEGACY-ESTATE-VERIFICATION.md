@@ -27,11 +27,11 @@ Fetched directly they parse cleanly.
 | Wix generation 2 — `petercurrey.wixstudio.com/efmsut17724` | 92 |
 | **Union, deduplicated** | **192** |
 | Wix template demo pages excluded (see §5) | 5 |
-| **Real EntireFM legacy URLs** | **187** |
+| **Real TAFM legacy URLs** | **187** |
 
 ## 3. The damage: what production is doing to those 187 URLs today
 
-Every one of the 187 legacy paths was probed against `https://www.entirefm.com`.
+Every one of the 187 legacy paths was probed against `https://www.tafm.co.uk`.
 
 | Production response | Count | Share |
 |---|---|---|
@@ -83,7 +83,7 @@ dynamic collection; and the `/mobile-crane-hire/*` tree).
 ## 5. Deliberate exclusions
 
 Five URLs on the Wix Studio estate are unused Wix template demo content and were never
-EntireFM pages. They carry no search value, no links and no history:
+TAFM pages. They carry no search value, no links and no history:
 
 ```
 /fm/epic-battle-montage

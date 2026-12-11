@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ACADEMY GRADING & ISSUANCE ENGINE TEST (PROMPT 2 EVIDENCE)
+ * TAFM ACADEMY GRADING & ISSUANCE ENGINE TEST (PROMPT 2 EVIDENCE)
  * ====================================================================
  * Demonstrates real server-side grading and credential issuance:
  *   1. Submission below pass mark (< 80%): returns status: "failed", no badge, cooldown set.
@@ -15,7 +15,7 @@ import { notificationMemoryStore } from '../src/server/notifications';
 
 async function runGradingEvidenceSuite() {
   console.log('================================================================');
-  console.log('ENTIREFM ACADEMY: SERVER-SIDE GRADING & ISSUANCE TEST SUITE');
+  console.log('TAFM ACADEMY: SERVER-SIDE GRADING & ISSUANCE TEST SUITE');
   console.log('================================================================\n');
 
   const pathSlug = 'compliance-lead';
@@ -80,7 +80,7 @@ async function runGradingEvidenceSuite() {
   });
 
   console.log(`> POST /api/academy/assessments/grade HTTP/1.1`);
-  console.log(`> Host: entirefm.local`);
+  console.log(`> Host: tafm.local`);
   console.log(`> Authorization: Bearer curl-test-token-7788`);
   console.log(`> Content-Type: application/json`);
   console.log(`> Payload: ${JSON.stringify({ pathSlug, answers: failingAnswers })}\n`);
@@ -168,7 +168,7 @@ async function runGradingEvidenceSuite() {
   });
 
   console.log(`> POST /api/academy/assessments/grade HTTP/1.1`);
-  console.log(`> Host: entirefm.local`);
+  console.log(`> Host: tafm.local`);
   console.log(`> Authorization: Bearer curl-test-token-7788`);
   console.log(`> Content-Type: application/json`);
   console.log(`> Payload: ${JSON.stringify({ pathSlug, answers: passingAnswers })}\n`);

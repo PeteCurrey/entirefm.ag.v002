@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LOBBY — CAREER & PROFESSIONAL OPPORTUNITY DATA
+ * TAFM LOBBY — CAREER & PROFESSIONAL OPPORTUNITY DATA
  * ========================================================
  * Data layer for /lobby/find: career pathways, role profiles, salary benchmarks,
  * and professional opportunities across UK Facilities Management.
@@ -535,7 +535,7 @@ export const PROFESSIONAL_OPPORTUNITIES: ProfessionalOpportunity[] = [
   },
   {
     id: 'opp-02',
-    title: 'EntireFM Advisory Council & Technical Contributors',
+    title: 'TAFM Advisory Council & Technical Contributors',
     type: 'Contributor',
     discipline: 'FM Industry Leadership',
     description: 'Inviting chartered surveyors, building services engineers, and senior FM practitioners to author technical briefings, review Lobby checklists, and participate in editorial roundtables.',

@@ -1,8 +1,8 @@
 /**
- * ENTIREFM ASK THE LOBBY — PDF DOCUMENT DEFINITION BUILDER
+ * TAFM ASK THE LOBBY — PDF DOCUMENT DEFINITION BUILDER
  * ==========================================================
  * Formats structured Ask The Lobby research answers into branded,
- * publication-grade EntireFM PDF document definitions with clickable citations.
+ * publication-grade TAFM PDF document definitions with clickable citations.
  */
 
 import type { StructuredAskAnswer } from '@/server/ask/types';
@@ -25,7 +25,7 @@ export function buildAskLobbyPdfDefinition(answer: StructuredAskAnswer): {
     .replace(/\s+/g, '_')
     .slice(0, 40);
 
-  const filename = `EntireFM_Ask_The_Lobby_${safeTitle}_${isoDate}.pdf`;
+  const filename = `TAFM_Ask_The_Lobby_${safeTitle}_${isoDate}.pdf`;
 
   const sections: PdfSectionDefinition[] = [];
 
@@ -105,7 +105,7 @@ export function buildAskLobbyPdfDefinition(answer: StructuredAskAnswer): {
     documentRef: `EFM-LOBBY-RES-${(answer.id || '').replace(/^ask-/, '').slice(0, 10).toUpperCase()}`,
     date: dateStr,
     badgeText: answer.mode === 'deep_research' ? 'Deep Research' : 'Quick Ask',
-    organisationName: 'Entire Facilities Management Ltd',
+    organisationName: 'Total Assured Facilities Management Ltd',
     author: 'Ask The Lobby Intelligence Engine',
     summaryStats: [
       { label: 'Sources Cited', value: String(answer.citations?.length || 0) },
@@ -114,7 +114,7 @@ export function buildAskLobbyPdfDefinition(answer: StructuredAskAnswer): {
     ],
     sections,
     disclaimerText:
-      'This research brief was produced by Ask The Lobby, EntireFM’s grounded AI-assisted professional intelligence system. It synthesises factual requirements from the cited official and technical authorities and does not replace site-specific competent engineering advice or direct review of primary legislation.',
+      'This research brief was produced by Ask The Lobby, TAFM’s grounded AI-assisted professional intelligence system. It synthesises factual requirements from the cited official and technical authorities and does not replace site-specific competent engineering advice or direct review of primary legislation.',
   };
 
   return { doc, filename };

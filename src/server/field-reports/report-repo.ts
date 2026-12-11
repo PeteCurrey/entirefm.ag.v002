@@ -1,5 +1,5 @@
 /**
- * ENTIREFM FIELD REPORTING ENGINE — REPOSITORY & DATA STORE
+ * TAFM FIELD REPORTING ENGINE — REPOSITORY & DATA STORE
  * ==========================================================
  * Durable persistence for report instances, responses, repeatable rows,
  * signatures, attachments, and controlled exports.
@@ -108,7 +108,7 @@ export async function getReportInstanceById(id: string): Promise<FullReportPack 
   let instance: ReportInstance | null = null;
 
   const { data: dbInstances } = await dbQuery<any[]>(
-    `report_instances?id=eq.${id}&select=*,site:sites(id,name,site_code,address_line1,city,postcode,access_notes),work_order:work_orders(id,work_order_number,title,description,priority,work_type),assigned_engineer:persons(id,first_name,last_name,email,phone)&limit=1`
+    `report_instances?id=eq.${encodeURIComponent(id)}&select=*,site:sites(id,name,site_code,address_line1,city,postcode,access_notes),work_order:work_orders(id,work_order_number,title,description,priority,work_type),assigned_engineer:persons(id,first_name,last_name,email,phone)&limit=1`
   );
 
   if (dbInstances && dbInstances.length > 0) {
@@ -147,7 +147,7 @@ export async function getReportInstanceById(id: string): Promise<FullReportPack 
   // Fetch responses
   const responses: Record<string, Record<string, any>> = {};
   const { data: dbResponses } = await dbQuery<ReportResponse[]>(
-    `report_responses?report_instance_id=eq.${id}`
+    `report_responses?report_instance_id=eq.${encodeURIComponent(id)}`
   );
   const allResponses = dbResponses || Array.from(MEMORY_RESPONSES.get(id)?.values() || []);
   for (const resp of allResponses) {
@@ -158,7 +158,7 @@ export async function getReportInstanceById(id: string): Promise<FullReportPack 
   // Fetch repeatable rows
   const repeatableRows: Record<string, ReportRepeatableRow[]> = {};
   const { data: dbRows } = await dbQuery<ReportRepeatableRow[]>(
-    `report_repeatable_rows?report_instance_id=eq.${id}&order=sequence_order.asc`
+    `report_repeatable_rows?report_instance_id=eq.${encodeURIComponent(id)}&order=sequence_order.asc`
   );
   const allRows = dbRows || (MEMORY_ROWS.get(id) || []);
   for (const r of allRows) {
@@ -168,7 +168,7 @@ export async function getReportInstanceById(id: string): Promise<FullReportPack 
 
   // Fetch attachments
   const { data: dbAttachments } = await dbQuery<ReportAttachment[]>(
-    `report_attachments?report_instance_id=eq.${id}&order=created_at.asc`
+    `report_attachments?report_instance_id=eq.${encodeURIComponent(id)}&order=created_at.asc`
   );
   const attachments = dbAttachments || (MEMORY_ATTACHMENTS.get(id) || []);
 
@@ -179,7 +179,7 @@ export async function getReportInstanceById(id: string): Promise<FullReportPack 
     ENTIREFM_REVIEWER: undefined,
   };
   const { data: dbSigs } = await dbQuery<ReportSignature[]>(
-    `report_signatures?report_instance_id=eq.${id}`
+    `report_signatures?report_instance_id=eq.${encodeURIComponent(id)}`
   );
   const allSigs = dbSigs || Array.from(MEMORY_SIGNATURES.get(id)?.values() || []);
   for (const s of allSigs) {
@@ -188,7 +188,7 @@ export async function getReportInstanceById(id: string): Promise<FullReportPack 
 
   // Fetch latest export
   const { data: dbExports } = await dbQuery<ReportExport[]>(
-    `report_exports?report_instance_id=eq.${id}&is_current=eq.true&limit=1`
+    `report_exports?report_instance_id=eq.${encodeURIComponent(id)}&is_current=eq.true&limit=1`
   );
   const latestExport = dbExports?.[0] || MEMORY_EXPORTS.get(id)?.slice(-1)[0];
 
@@ -241,7 +241,7 @@ export async function saveReportResponses(
 
   // Touch instance updated_at
   const now = new Date().toISOString();
-  await dbQuery(`report_instances?id=eq.${reportInstanceId}`, {
+  await dbQuery(`report_instances?id=eq.${encodeURIComponent(reportInstanceId)}`, {
     method: 'PATCH',
     body: { updated_at: now, status: 'IN_PROGRESS' },
   });
@@ -269,7 +269,7 @@ export async function saveRepeatableRows(
   }>
 ): Promise<{ success: boolean; rowCount: number }> {
   // Delete existing rows for this section
-  await dbQuery(`report_repeatable_rows?report_instance_id=eq.${reportInstanceId}&section_key=eq.${sectionKey}`, {
+  await dbQuery(`report_repeatable_rows?report_instance_id=eq.${encodeURIComponent(reportInstanceId)}&section_key=eq.${encodeURIComponent(sectionKey)}`, {
     method: 'DELETE',
   });
 
@@ -370,7 +370,7 @@ export async function updateReportStatus(
     updates.issued_at = now;
   }
 
-  await dbQuery(`report_instances?id=eq.${reportInstanceId}`, {
+  await dbQuery(`report_instances?id=eq.${encodeURIComponent(reportInstanceId)}`, {
     method: 'PATCH',
     body: updates,
   });

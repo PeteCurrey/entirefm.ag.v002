@@ -1,5 +1,5 @@
 /**
- * ENTIREFM FIRESTORE REST CLIENT
+ * TAFM FIRESTORE REST CLIENT
  * ================================
  * Server-side Firestore operations via the Firebase REST API.
  * Authenticated via Google service account (GOOGLE_APPLICATION_CREDENTIALS_JSON env var).

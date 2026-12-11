@@ -1,7 +1,11 @@
 import { NextResponse } from 'next/server';
 import { generateLinkedInDraft } from '@/server/newsletter/linkedin';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export async function POST(req: Request) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   try {
     const body = await req.json();
     const draft = generateLinkedInDraft(body);

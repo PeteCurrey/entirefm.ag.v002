@@ -58,7 +58,7 @@ export function TemplateRealTimeOperations() {
             </h1>
 
             <p className="text-base sm:text-lg text-slate-600 font-light leading-relaxed">
-              EntireCAFM provides continuous operational visibility: tracking reactive work orders from triage to field completion, monitoring SLA burn rates, and logging engineer presence across every facility.
+              TAFM CAFM provides continuous operational visibility: tracking reactive work orders from triage to field completion, monitoring SLA burn rates, and logging engineer presence across every facility.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-3">
@@ -83,7 +83,7 @@ export function TemplateRealTimeOperations() {
           <section className="my-16">
             <ProductFrame
               src="/images/client-portal/entirecafm-dashboard-live.png"
-              alt="EntireCAFM Real-Time Operations Control Center"
+              alt="TAFM CAFM Real-Time Operations Control Center"
               caption="Live Operations Stream: Today's Operations Timeline, Action Required Queue, and Estate Pulse Telemetry."
               badge="LIVE FIELD DISPATCH"
               badgeType="live"
@@ -96,7 +96,7 @@ export function TemplateRealTimeOperations() {
             <div className="max-w-3xl mb-10">
               <span className="eyebrow eyebrow-light">CONTINUOUS FIELD DISPATCH</span>
               <h2 className="text-2xl sm:text-3xl font-extralight text-slate-900 tracking-tight">
-                How Live Work Orders Flow Through EntireCAFM
+                How Live Work Orders Flow Through TAFM CAFM
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 font-light mt-2 leading-relaxed">
                 Every ticket moves through five audited operational states with time-stamped evidence.
@@ -126,7 +126,7 @@ export function TemplateRealTimeOperations() {
           <ProposalSection
             defaultService="Real-Time Operations Demonstration"
             headline="Experience Real-Time Field Dispatch"
-            subheadline="See how EntireCAFM transforms work order triage, SLA governance, and engineer attendance tracking across your commercial estate."
+            subheadline="See how TAFM CAFM transforms work order triage, SLA governance, and engineer attendance tracking across your commercial estate."
           />
 
           {/* Newsletter Section */}

@@ -28,10 +28,10 @@ const GaussianSplatViewer = dynamic(
   {
     ssr: false,
     loading: () => (
-      <div className="w-full aspect-[16/10] sm:aspect-[16/9] bg-[#060A14] rounded-sm flex flex-col items-center justify-center border border-white/15 p-6 text-center space-y-4">
+      <div className="w-full aspect-[16/10] sm:aspect-[16/9] bg-[#050A16] rounded-sm flex flex-col items-center justify-center border border-white/15 p-6 text-center space-y-4">
         <div className="w-10 h-10 rounded-full border border-brand-pink/30 border-t-brand-pink animate-spin" />
         <span className="text-xs uppercase tracking-widest text-slate-300 font-light">
-          Loading EntireFM 3D Model…
+          Loading TAFM 3D Model…
         </span>
       </div>
     ),
@@ -113,7 +113,7 @@ export function ProofDroneInspections() {
 export function ProofRoofInspections() {
   const [selectedPin, setSelectedPin] = useState<number>(0);
   const pins = [
-    { title: 'Single-Ply Lap Seam', issue: 'Split weld seam with moisture capillary draw', fix: 'EntireFM Roofing patch & heat-weld remediation', priority: 'High Priority' },
+    { title: 'Single-Ply Lap Seam', issue: 'Split weld seam with moisture capillary draw', fix: 'TAFM Roofing patch & heat-weld remediation', priority: 'High Priority' },
     { title: 'Internal Valley Gutter', issue: 'Standing water surcharge and organic silt build-up', fix: 'Gutter vacuum clearance & corrosion inhibitor', priority: 'Urgent' },
     { title: 'HVAC Chiller Plinth', issue: 'Cracked lead penetration flashing around refrigeration risers', fix: 'Lead dressing renewal & polyurethane sealant', priority: 'Advisory' },
     { title: 'Parapet Coping Stone', issue: 'Fractured mortar joint and loose fixing clip on high elevation', fix: 'Masonry repointing & mechanical re-fixing', priority: 'Urgent' },
@@ -232,7 +232,7 @@ export function ProofFacadeEnvelope() {
           </div>
 
           <div className="p-4 rounded-sm bg-brand-void border border-brand-pink/40 space-y-1.5 text-slate-200">
-            <span className="text-emerald-400 uppercase tracking-widest text-[11px] font-medium block">EntireFM Self-Delivery: Rope Access</span>
+            <span className="text-emerald-400 uppercase tracking-widest text-[11px] font-medium block">TAFM Self-Delivery: Rope Access</span>
             <p className="text-xs font-light leading-relaxed">Directly-employed IRATA technicians dispatched to exact elevation coordinates for resealing and panel replacement without scaffolding.</p>
           </div>
         </div>
@@ -263,7 +263,7 @@ export function ProofThermalImaging() {
         {/* RGB Optical Base */}
         <div className="absolute inset-0">
           <Image
-            src="/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp"
+            src="/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
             alt="Visible RGB rooftop condensers"
             fill
             className="object-cover object-center filter brightness-[0.85] contrast-[1.05]"
@@ -280,7 +280,7 @@ export function ProofThermalImaging() {
           style={{ clipPath: `polygon(0 0, ${sliderPos}% 0, ${sliderPos}% 100%, 0 100%)` }}
         >
           <Image
-            src="/images/editorial/entirefm-hvac-thermal-survey-2000w.webp"
+            src="/images/tafm/tafm-plant-engineering.jpg"
             alt="Radiometric thermal rooftop survey"
             fill
             className="object-cover object-center filter brightness-[1.0] contrast-[1.15]"
@@ -472,7 +472,7 @@ export function ProofConstructionTimeline() {
     { phase: 'Month 01: Groundworks & Piling', desc: 'Earthworks cut/fill volumetrics, boundary verification, piling rig positioning.', metric: 'Earthworks Baseline' },
     { phase: 'Month 03: Structural Frame', desc: 'Steel frame erection verification, concrete floor slab curing, crane clearway checks.', metric: 'Steelwork Erected' },
     { phase: 'Month 06: Envelope & Cladding', desc: 'Curtain wall installation, roof membrane sealing, weather-tightness milestone.', metric: 'Building Envelope Sealed' },
-    { phase: 'Month 09: Handover & Snagging', desc: 'External finishes, car park relining, landscaping handover to EntireFM Total FM.', metric: 'FM Mobilisation Ready' },
+    { phase: 'Month 09: Handover & Snagging', desc: 'External finishes, car park relining, landscaping handover to TAFM Total FM.', metric: 'FM Mobilisation Ready' },
   ];
 
   return (
@@ -529,7 +529,7 @@ export function ProofConstructionTimeline() {
 }
 
 /* ─────────────────────────────────────────────────────────────────────────────
-   08. DIGITAL TWIN & 3D CAPTURE: ENTIREFM 3D & SPATIAL REALITY CAPTURE
+   08. DIGITAL TWIN & 3D CAPTURE: TAFM 3D & SPATIAL REALITY CAPTURE
 ───────────────────────────────────────────────────────────────────────────── */
 export function ProofDigitalTwin3D() {
   return (
@@ -537,10 +537,10 @@ export function ProofDigitalTwin3D() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/10 pb-4">
         <div>
           <span className="text-xs text-brand-pink uppercase tracking-widest block font-medium">INTERACTIVE SPATIAL ASSET</span>
-          <h3 className="text-xl sm:text-2xl font-light text-white tracking-tight">EntireFM 3D &amp; Navigable Spatial Digital Twin</h3>
+          <h3 className="text-xl sm:text-2xl font-light text-white tracking-tight">TAFM 3D &amp; Navigable Spatial Digital Twin</h3>
         </div>
         <span className="text-xs text-brand-pink bg-brand-pink/10 px-3 py-1 rounded-sm border border-brand-pink/20 font-medium">
-          EntireFM 3D Spatial Capture
+          TAFM 3D Spatial Capture
         </span>
       </div>
 
@@ -550,9 +550,9 @@ export function ProofDigitalTwin3D() {
           splatUrl="/assets/gaussian-splats/04_05_2026.ksplat"
           posterSrc="/images/drone/gaussian-splat/casa-hotel.jpg"
           splatCount={540274}
-          title="LIVE 3D DIGITAL TWIN · ENTIREFM 3D"
-          subtitle="Directly Navigable Interactive 3D Model · EntireFM 3D Capture"
-          caption="Interactive EntireFM 3D model. Powered by advanced 3D Gaussian splatting and photogrammetric capture technology. Drag to orbit, scroll to zoom, right-click drag to pan."
+          title="LIVE 3D DIGITAL TWIN · TAFM 3D"
+          subtitle="Directly Navigable Interactive 3D Model · TAFM 3D Capture"
+          caption="Interactive TAFM 3D model. Powered by advanced 3D Gaussian splatting and photogrammetric capture technology. Drag to orbit, scroll to zoom, right-click drag to pan."
           initialCameraPosition={[0.2, 1.8, 4.5]}
           initialCameraLookAt={[0, 0.2, 0]}
         />
@@ -666,7 +666,7 @@ export function ProofEmergencyInsurance() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div className="lg:col-span-7 relative aspect-[16/10] rounded-sm overflow-hidden bg-slate-950 border border-white/10">
           <Image
-            src="/images/editorial/entirefm-external-distribution-dusk-2000w.webp"
+            src="/images/tafm/tafm-electrical-engineer-switchboard.jpg"
             alt="Emergency commercial roof storm damage survey"
             fill
             className="object-cover object-center filter brightness-[0.85] contrast-[1.05]"
@@ -687,7 +687,7 @@ export function ProofEmergencyInsurance() {
           </div>
           <div className="p-4 rounded-sm bg-white/5 border border-white/10 space-y-1.5">
             <span className="text-emerald-400 uppercase tracking-widest text-[11px] font-medium block">Step 02</span>
-            <h4 className="font-medium text-white text-sm">EntireFM 24/7 Emergency Make-Safe</h4>
+            <h4 className="font-medium text-white text-sm">TAFM 24/7 Emergency Make-Safe</h4>
             <p className="text-slate-300 font-light leading-relaxed">Direct dispatch of roofing and fabric engineers to secure temporary tarpaulins, remove dangerous cladding, and prepare permanent repair scopes.</p>
           </div>
         </div>

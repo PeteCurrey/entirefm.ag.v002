@@ -3,7 +3,7 @@ import { TemplateLobbyDo } from '@/templates/lobby/TemplateLobbyDo';
 import { PRODUCTION_CANONICAL_HOST } from '@/config/site';
 
 export const metadata: Metadata = {
-  title: 'DO · Practical FM Toolbox & Workbench | The Lobby — EntireFM',
+  title: { absolute: 'DO · Practical FM Toolbox & Workbench | The Lobby — TAFM' },
   description:
     'Practical FM tools, calculators, generators, contractor checklists, and AI utilities designed to make everyday facilities and property management work faster and easier.',
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     canonical: `${PRODUCTION_CANONICAL_HOST}/lobby/do`,
   },
   openGraph: {
-    title: 'DO · Practical FM Toolbox & Workbench | The Lobby — EntireFM',
+    title: 'DO · Practical FM Toolbox & Workbench | The Lobby — TAFM',
     description:
       'Practical FM tools, calculators, generators, contractor checklists, and AI utilities designed to make everyday facilities management work faster.',
     url: `${PRODUCTION_CANONICAL_HOST}/lobby/do`,

@@ -92,12 +92,12 @@ export function GaussianSplatViewer({
   splatSrc,
   splatUrl,
   posterSrc = '/images/drone/gaussian-splat/casa-hotel.jpg',
-  title = 'EntireFM 3D — Live Spatial Site Survey',
-  subtitle = 'Captured by EntireFM Drone Services · EntireFM 3D Spatial Model',
+  title = 'TAFM 3D — Live Spatial Site Survey',
+  subtitle = 'Captured by TAFM Drone Services · TAFM 3D Spatial Model',
   description,
   splatCount = 540274,
   caption,
-  ctaLabel = 'Request EntireFM 3D Capture',
+  ctaLabel = 'Request TAFM 3D Capture',
   ctaHref = '/services/drone-services/digital-twin-3d-capture',
   forceFallback = false,
   className = '',
@@ -190,14 +190,14 @@ export function GaussianSplatViewer({
       ref={wrapperRef}
       className={
         isFullscreen
-          ? 'fixed inset-0 z-[9999] bg-[#060A14] flex flex-col'
+          ? 'fixed inset-0 z-[9999] bg-[#050A16] flex flex-col'
           : `relative w-full ${className}`
       }
       role="region"
-      aria-label={`Interactive EntireFM 3D viewer: ${title}`}
+      aria-label={`Interactive TAFM 3D viewer: ${title}`}
     >
       <div
-        className={`relative bg-[#060A14] border border-white/15 rounded-sm overflow-hidden shadow-2xl ${
+        className={`relative bg-[#050A16] border border-white/15 rounded-sm overflow-hidden shadow-2xl ${
           isFullscreen ? 'flex-1' : 'aspect-[16/10] sm:aspect-[16/9] min-h-[420px]'
         }`}
       >
@@ -220,7 +220,7 @@ export function GaussianSplatViewer({
             <div className="text-center px-8">
               <div className="inline-flex items-center gap-2 text-brand-pink text-xs tracking-[0.25em] uppercase mb-2 font-medium">
                 <span className="w-1.5 h-1.5 rounded-full bg-brand-pink animate-pulse" />
-                EntireFM 3D Spatial Data Ready
+                TAFM 3D Spatial Data Ready
               </div>
               <p className="text-slate-400 text-xs tracking-widest uppercase font-light">
                 Scroll to activate 3D viewer
@@ -231,7 +231,7 @@ export function GaussianSplatViewer({
 
         {/* LOADING — dynamic circular & linear progress bar */}
         {phase === 'loading' && (
-          <div className="absolute inset-0 z-20 flex flex-col items-center justify-center p-8 text-center bg-[#060A14]/75 backdrop-blur-sm">
+          <div className="absolute inset-0 z-20 flex flex-col items-center justify-center p-8 text-center bg-[#050A16]/75 backdrop-blur-sm">
             <div className="w-16 h-16 rounded-full border border-white/10 flex items-center justify-center mb-6 relative" aria-hidden="true">
               <svg className="absolute inset-0 w-full h-full -rotate-90" viewBox="0 0 64 64">
                 <circle cx="32" cy="32" r="30" fill="none" stroke="rgba(255,255,255,0.1)" strokeWidth="1.5" />
@@ -240,7 +240,7 @@ export function GaussianSplatViewer({
                   cy="32"
                   r="30"
                   fill="none"
-                  stroke="#ec4899"
+                  stroke="#FF7A00"
                   strokeWidth="2"
                   strokeDasharray={`${2 * Math.PI * 30}`}
                   strokeDashoffset={`${2 * Math.PI * 30 * (1 - displayProgress / 100)}`}
@@ -285,7 +285,7 @@ export function GaussianSplatViewer({
 
         {/* FALLBACK */}
         {phase === 'fallback' && (
-          <div className="absolute inset-0 z-20 flex flex-col items-center justify-center p-10 text-center bg-[#060A14]/90 backdrop-blur-md">
+          <div className="absolute inset-0 z-20 flex flex-col items-center justify-center p-10 text-center bg-[#050A16]/90 backdrop-blur-md">
             <div className="max-w-md space-y-4">
               <div className="w-12 h-12 rounded-full border border-white/15 flex items-center justify-center mx-auto text-slate-300">
                 <AlertCircle className="w-6 h-6" />
@@ -294,7 +294,7 @@ export function GaussianSplatViewer({
                 3D Viewer Hardware Requirements
               </h3>
               <p className="text-xs text-slate-400 tracking-wider leading-relaxed">
-                The interactive EntireFM 3D viewer is optimised for desktop devices with WebGL 2 hardware graphics support.
+                The interactive TAFM 3D viewer is optimised for desktop devices with WebGL 2 hardware graphics support.
               </p>
             </div>
           </div>
@@ -302,7 +302,7 @@ export function GaussianSplatViewer({
 
         {/* ERROR */}
         {phase === 'error' && (
-          <div className="absolute inset-0 z-30 flex flex-col items-center justify-center p-10 text-center bg-[#060A14]/95 backdrop-blur-md space-y-4">
+          <div className="absolute inset-0 z-30 flex flex-col items-center justify-center p-10 text-center bg-[#050A16]/95 backdrop-blur-md space-y-4">
             <AlertCircle className="w-10 h-10 text-red-400" />
             <h3 className="text-sm tracking-[0.2em] uppercase text-white font-medium">
               3D Model Initialisation Error
@@ -324,7 +324,7 @@ export function GaussianSplatViewer({
           <>
             {/* Top Left Metadata */}
             <div className="absolute top-4 left-4 z-30 pointer-events-none flex flex-col gap-1">
-              <div className="bg-[#060A14]/85 backdrop-blur-md border border-white/15 px-3 py-1.5 rounded-sm flex items-center gap-2.5 shadow-md">
+              <div className="bg-[#050A16]/85 backdrop-blur-md border border-white/15 px-3 py-1.5 rounded-sm flex items-center gap-2.5 shadow-md">
                 <span className="w-2 h-2 rounded-full bg-brand-pink animate-pulse" />
                 <span className="text-xs font-medium uppercase tracking-wider text-white">
                   {title}
@@ -334,7 +334,7 @@ export function GaussianSplatViewer({
                 </span>
               </div>
               {subtitle && (
-                <span className="text-[11px] text-slate-300 font-light bg-[#060A14]/70 backdrop-blur-sm px-2.5 py-0.5 rounded-sm border border-white/10 w-fit">
+                <span className="text-[11px] text-slate-300 font-light bg-[#050A16]/70 backdrop-blur-sm px-2.5 py-0.5 rounded-sm border border-white/10 w-fit">
                   {subtitle}
                 </span>
               )}
@@ -342,7 +342,7 @@ export function GaussianSplatViewer({
 
             {/* Bottom Left Navigation Controls Guide */}
             <div className="absolute bottom-4 left-4 z-30 pointer-events-none">
-              <div className="bg-[#060A14]/85 backdrop-blur-md border border-white/15 px-3.5 py-2 rounded-sm flex items-center gap-4 text-xs text-slate-300 font-light shadow-md">
+              <div className="bg-[#050A16]/85 backdrop-blur-md border border-white/15 px-3.5 py-2 rounded-sm flex items-center gap-4 text-xs text-slate-300 font-light shadow-md">
                 <div className="flex items-center gap-1.5 text-white font-normal">
                   <Move className="w-3.5 h-3.5 text-brand-pink" aria-hidden="true" />
                   <span><strong className="text-brand-pink font-medium">DRAG:</strong> Orbit</span>
@@ -364,7 +364,7 @@ export function GaussianSplatViewer({
               <button
                 onClick={() => setShowHelp((prev) => !prev)}
                 title="Interaction Guide"
-                className="p-2.5 rounded-sm bg-[#060A14]/85 backdrop-blur-md border border-white/15 text-slate-300 hover:text-white hover:border-brand-pink transition-all shadow-md cursor-pointer"
+                className="p-2.5 rounded-sm bg-[#050A16]/85 backdrop-blur-md border border-white/15 text-slate-300 hover:text-white hover:border-brand-pink transition-all shadow-md cursor-pointer"
                 aria-label="Toggle navigation help"
               >
                 <HelpCircle className="h-4 w-4" />
@@ -374,7 +374,7 @@ export function GaussianSplatViewer({
                 onClick={handleReset}
                 title="Reset Camera View"
                 aria-label="Reset camera view"
-                className="p-2.5 rounded-sm bg-[#060A14]/85 backdrop-blur-md border border-white/15 text-slate-300 hover:text-white hover:border-brand-pink transition-all shadow-md cursor-pointer"
+                className="p-2.5 rounded-sm bg-[#050A16]/85 backdrop-blur-md border border-white/15 text-slate-300 hover:text-white hover:border-brand-pink transition-all shadow-md cursor-pointer"
               >
                 <RotateCcw className="h-4 w-4" />
               </button>
@@ -383,7 +383,7 @@ export function GaussianSplatViewer({
                 onClick={() => setIsFS((f) => !f)}
                 title={isFullscreen ? 'Exit fullscreen (Esc)' : 'Fullscreen'}
                 aria-label={isFullscreen ? 'Exit fullscreen' : 'Enter fullscreen'}
-                className="p-2.5 rounded-sm bg-[#060A14]/85 backdrop-blur-md border border-white/15 text-slate-300 hover:text-white hover:border-brand-pink transition-all shadow-md cursor-pointer"
+                className="p-2.5 rounded-sm bg-[#050A16]/85 backdrop-blur-md border border-white/15 text-slate-300 hover:text-white hover:border-brand-pink transition-all shadow-md cursor-pointer"
               >
                 {isFullscreen ? <Minimize2 className="h-4 w-4" /> : <Maximize2 className="h-4 w-4" />}
               </button>
@@ -391,7 +391,7 @@ export function GaussianSplatViewer({
 
             {/* Help Tooltip Modal */}
             {showHelp && (
-              <div className="absolute top-16 right-4 z-40 w-72 p-4 rounded-sm bg-[#060A14]/95 backdrop-blur-lg border border-brand-pink/40 shadow-2xl text-xs space-y-2.5 text-slate-200">
+              <div className="absolute top-16 right-4 z-40 w-72 p-4 rounded-sm bg-[#050A16]/95 backdrop-blur-lg border border-brand-pink/40 shadow-2xl text-xs space-y-2.5 text-slate-200">
                 <div className="flex items-center justify-between text-white border-b border-white/10 pb-1.5">
                   <span className="text-brand-pink font-medium uppercase tracking-wider text-[11px]">
                     3D NAVIGATION GUIDE
@@ -415,7 +415,7 @@ export function GaussianSplatViewer({
       {!isFullscreen && (
         <div className="mt-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
           <div className="text-[11px] tracking-wider uppercase text-slate-400 font-light flex items-center gap-2">
-            <span>EntireFM 3D Visualisation</span>
+            <span>TAFM 3D Visualisation</span>
             <span>·</span>
             <span>Desktop with WebGL 2 recommended</span>
           </div>

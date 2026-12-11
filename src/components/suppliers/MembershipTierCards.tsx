@@ -10,7 +10,7 @@ import { SUPPLIER_MEMBERSHIP } from '@/config/supplier-membership';
  * There is now ONE membership at £95 + VAT / year.
  *
  * NOTE: An applicant is NOT a membership tier. It is a business going
- * through the EntireFM onboarding process. This card represents the
+ * through the TAFM onboarding process. This card represents the
  * membership they unlock upon successful approval.
  */
 export function MembershipTierCards() {
@@ -36,7 +36,7 @@ export function MembershipTierCards() {
               'Company profile & trade registration',
               'Capability & coverage declaration',
               'Statutory compliance evidence upload',
-              'Technical intake review by EntireFM',
+              'Technical intake review by TAFM',
             ].map((f) => (
               <li key={f} className="flex items-start gap-2">
                 <Check className="h-3.5 w-3.5 text-emerald-600 shrink-0 mt-0.5" />
@@ -51,14 +51,14 @@ export function MembershipTierCards() {
         </div>
 
         {/* Step 2 – Membership */}
-        <div className="bg-[#0B1220] border border-slate-800 p-6 rounded-sm shadow-md flex flex-col justify-between space-y-4 relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-32 h-32 bg-[#2563EB]/10 rounded-full -translate-y-8 translate-x-8 pointer-events-none" />
+        <div className="bg-[#0B132B] border border-slate-800 p-6 rounded-sm shadow-md flex flex-col justify-between space-y-4 relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-32 h-32 bg-[#FF7A00]/10 rounded-full -translate-y-8 translate-x-8 pointer-events-none" />
           <div className="relative z-10 space-y-3">
             <div className="flex items-center gap-2">
-              <div className="h-6 w-6 rounded-full bg-[#2563EB]/20 border border-[#2563EB]/30 flex items-center justify-center text-[#2563EB] text-xs font-bold">2</div>
-              <span className="text-[10px] font-bold uppercase tracking-wider text-[#EA580C]">Annual Membership</span>
+              <div className="h-6 w-6 rounded-full bg-[#FF7A00]/20 border border-[#FF7A00]/30 flex items-center justify-center text-[#FF7A00] text-xs font-bold">2</div>
+              <span className="text-[10px] font-bold uppercase tracking-wider text-[#FF7A00]">Annual Membership</span>
             </div>
-            <h3 className="text-lg font-bold text-white">EntireFM Supplier Membership</h3>
+            <h3 className="text-lg font-bold text-white">TAFM Supplier Membership</h3>
             <div className="pt-2 border-t border-slate-700">
               <div className="flex items-baseline gap-1.5">
                 <span className="text-3xl font-light text-white">£95</span>

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { generateServiceReportDocument } from '@/server/field/operations-store';
+import { requireEngineerApi, resolveFieldOperativeId } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -8,21 +9,20 @@ export async function GET(
   req: NextRequest,
   { params }: { params: Promise<{ id: string }> }
 ) {
+  const guard = await requireEngineerApi();
+  if (!guard.ok) return guard.response;
+  const session = guard.session;
   try {
     const { id } = await params;
-    const session = await getCurrentSession();
 
-    // Default session context for testing or authenticated user
-    const effectiveSession = session || {
-      personId: 'op-jack-turner',
-      orgId: 'sup-test-01',
-      role: 'FIELD_ENGINEER',
-    };
-
+    // This previously fell back to a fabricated demo identity
+    // ('op-jack-turner' / 'sup-test-01') whenever no session was present, which
+    // let an unauthenticated caller generate a service report as that operative.
+    // The guard above now supplies a verified session.
     const result = await generateServiceReportDocument(id, {
-      personId: effectiveSession.personId,
-      orgId: effectiveSession.orgId,
-      role: effectiveSession.role,
+      personId: session.personId,
+      orgId: session.orgId,
+      role: session.role,
     });
 
     if (!result.success || !result.document) {

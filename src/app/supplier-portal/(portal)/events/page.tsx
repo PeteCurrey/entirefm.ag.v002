@@ -3,7 +3,7 @@ import { Calendar, MapPin, Users, Ticket } from 'lucide-react';
 import { listPartnerEvents } from '@/server/partner-network/store';
 
 export const metadata = {
-  title: 'Partner Network Events & Forums | EntireFM Supplier Portal',
+  title: { absolute: 'Partner Network Events & Forums | TAFM Supplier Portal' },
   description: 'View upcoming technical roundtables, OEM breakfasts, and register attendee tickets.',
 };
 

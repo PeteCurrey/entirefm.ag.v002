@@ -36,22 +36,22 @@ interface SiteMarkerData extends Site {
 
 function buildMapStyle(): google.maps.MapTypeStyle[] {
   return [
-    { elementType: 'geometry', stylers: [{ color: '#f5f5f3' }] },
+    { elementType: 'geometry', stylers: [{ color: '#f7f7f6' }] },
     { elementType: 'labels.icon', stylers: [{ visibility: 'off' }] },
-    { elementType: 'labels.text.fill', stylers: [{ color: '#6d6d68' }] },
+    { elementType: 'labels.text.fill', stylers: [{ color: '#566378' }] },
     { elementType: 'labels.text.stroke', stylers: [{ color: '#ffffff' }] },
-    { featureType: 'administrative', elementType: 'geometry', stylers: [{ color: '#e8e8e5' }] },
-    { featureType: 'administrative.country', elementType: 'labels.text.fill', stylers: [{ color: '#111111' }] },
-    { featureType: 'administrative.locality', elementType: 'labels.text.fill', stylers: [{ color: '#111111' }] },
+    { featureType: 'administrative', elementType: 'geometry', stylers: [{ color: '#e4e7ed' }] },
+    { featureType: 'administrative.country', elementType: 'labels.text.fill', stylers: [{ color: '#0b132b' }] },
+    { featureType: 'administrative.locality', elementType: 'labels.text.fill', stylers: [{ color: '#0b132b' }] },
     { featureType: 'poi', stylers: [{ visibility: 'off' }] },
-    { featureType: 'road', elementType: 'geometry', stylers: [{ color: '#e8e8e5' }] },
-    { featureType: 'road', elementType: 'geometry.stroke', stylers: [{ color: '#d4d4d0' }] },
-    { featureType: 'road', elementType: 'labels.text.fill', stylers: [{ color: '#9b9b97' }] },
-    { featureType: 'road.highway', elementType: 'geometry', stylers: [{ color: '#d4d4d0' }] },
+    { featureType: 'road', elementType: 'geometry', stylers: [{ color: '#e4e7ed' }] },
+    { featureType: 'road', elementType: 'geometry.stroke', stylers: [{ color: '#cfd5e0' }] },
+    { featureType: 'road', elementType: 'labels.text.fill', stylers: [{ color: '#8b96a7' }] },
+    { featureType: 'road.highway', elementType: 'geometry', stylers: [{ color: '#cfd5e0' }] },
     { featureType: 'road.highway', elementType: 'geometry.stroke', stylers: [{ color: '#c0c0bc' }] },
     { featureType: 'transit', stylers: [{ visibility: 'off' }] },
     { featureType: 'water', elementType: 'geometry', stylers: [{ color: '#dce8f0' }] },
-    { featureType: 'water', elementType: 'labels.text.fill', stylers: [{ color: '#9b9b97' }] },
+    { featureType: 'water', elementType: 'labels.text.fill', stylers: [{ color: '#8b96a7' }] },
   ];
 }
 
@@ -167,7 +167,7 @@ export function EstateDirectoryGoogleMap({
         marker.setIcon({
           path: google.maps.SymbolPath.CIRCLE,
           scale: isSelected ? 9.5 : 6,
-          fillColor: isSelected ? '#EA580C' : '#111111',
+          fillColor: isSelected ? '#FF7A00' : '#0b132b',
           fillOpacity: 0.9,
           strokeColor: isSelected ? '#FFFFFF' : '#FFFFFF',
           strokeWeight: 2,
@@ -180,7 +180,7 @@ export function EstateDirectoryGoogleMap({
           icon: {
             path: google.maps.SymbolPath.CIRCLE,
             scale: isSelected ? 9.5 : 6,
-            fillColor: isSelected ? '#EA580C' : '#111111',
+            fillColor: isSelected ? '#FF7A00' : '#0b132b',
             fillOpacity: 0.9,
             strokeColor: '#FFFFFF',
             strokeWeight: 2,
@@ -202,7 +202,7 @@ export function EstateDirectoryGoogleMap({
             marker.setIcon({
               path: google.maps.SymbolPath.CIRCLE,
               scale: 8,
-              fillColor: '#EA580C',
+              fillColor: '#FF7A00',
               fillOpacity: 1,
               strokeColor: '#FFFFFF',
               strokeWeight: 2,
@@ -215,7 +215,7 @@ export function EstateDirectoryGoogleMap({
             marker.setIcon({
               path: google.maps.SymbolPath.CIRCLE,
               scale: 6,
-              fillColor: '#111111',
+              fillColor: '#0b132b',
               fillOpacity: 0.9,
               strokeColor: '#FFFFFF',
               strokeWeight: 2,
@@ -276,37 +276,37 @@ export function EstateDirectoryGoogleMap({
 
   if (mapError) {
     return (
-      <div className="rounded-[10px] border border-[#E8E8E5] bg-[#FAFAF8] p-12 text-center">
-        <MapPin className="h-8 w-8 text-[#9B9B97] mx-auto mb-2" />
-        <p className="text-[13px] text-[#6D6D68]">{mapError}</p>
+      <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FBFBFA] p-12 text-center">
+        <MapPin className="h-8 w-8 text-[#8B96A7] mx-auto mb-2" />
+        <p className="text-[13px] text-[#566378]">{mapError}</p>
       </div>
     );
   }
 
   return (
     <div
-      className={`rounded-[10px] border border-[#E8E8E5] bg-white overflow-hidden ${
+      className={`rounded-[10px] border border-[#E4E7ED] bg-white overflow-hidden ${
         isFullscreen
           ? 'fixed inset-0 z-50 rounded-none border-none flex flex-col h-screen w-screen'
           : 'relative shadow-xs'
       }`}
     >
       {/* Map Section Header */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-[#E8E8E5] bg-[#FAFAF8] px-4 py-3 gap-3">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-[#E4E7ED] bg-[#FBFBFA] px-4 py-3 gap-3">
         <div className="flex items-center gap-2.5">
-          <div className="flex h-6 w-6 items-center justify-center rounded-[5px] bg-[#111111] text-white">
+          <div className="flex h-6 w-6 items-center justify-center rounded-[5px] bg-[#0b132b] text-white">
             <MapPin className="h-3.5 w-3.5" />
           </div>
           <div>
             <div className="flex items-center gap-2">
-              <h3 className="text-[13px] font-medium text-[#111111]">
+              <h3 className="text-[13px] font-medium text-[#0b132b]">
                 UK Estate Geographic Distribution
               </h3>
-              <span className="rounded-full bg-[#111111] px-2 py-0.5 text-[10px] font-medium text-white">
+              <span className="rounded-full bg-[#0b132b] px-2 py-0.5 text-[10px] font-medium text-white">
                 {displayedSites.length} of {sites.length} pins
               </span>
             </div>
-            <p className="text-[11px] text-[#6D6D68]">
+            <p className="text-[11px] text-[#566378]">
               Interactive geospatial directory covering all managed facilities across Great Britain
             </p>
           </div>
@@ -318,7 +318,7 @@ export function EstateDirectoryGoogleMap({
           <select
             value={selectedCity}
             onChange={(e) => setSelectedCity(e.target.value)}
-            className="h-7 px-2 rounded-[4px] border border-[#E8E8E5] bg-white text-[11px] text-[#111111] focus:outline-none focus:border-[#EA580C]"
+            className="h-7 px-2 rounded-[4px] border border-[#E4E7ED] bg-white text-[11px] text-[#0b132b] focus:outline-none focus:border-[#FF7A00]"
           >
             <option value="ALL">All UK Regions ({cities.length} cities)</option>
             {cities.map((city) => (
@@ -330,22 +330,22 @@ export function EstateDirectoryGoogleMap({
 
           {/* Quick Search */}
           <div className="relative flex items-center">
-            <Search className="absolute left-2 h-3 w-3 text-[#9B9B97] pointer-events-none" />
+            <Search className="absolute left-2 h-3 w-3 text-[#8B96A7] pointer-events-none" />
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search pins…"
-              className="h-7 pl-6 pr-2.5 rounded-[4px] border border-[#E8E8E5] bg-white text-[11px] text-[#111111] placeholder-[#9B9B97] focus:outline-none focus:border-[#EA580C] w-32 sm:w-40"
+              className="h-7 pl-6 pr-2.5 rounded-[4px] border border-[#E4E7ED] bg-white text-[11px] text-[#0b132b] placeholder-[#8B96A7] focus:outline-none focus:border-[#FF7A00] w-32 sm:w-40"
             />
           </div>
 
           {/* Map / Satellite toggle */}
-          <div className="flex items-center rounded-[4px] border border-[#E8E8E5] bg-white p-0.5">
+          <div className="flex items-center rounded-[4px] border border-[#E4E7ED] bg-white p-0.5">
             <button
               onClick={() => setMapMode('roadmap')}
               className={`rounded-[3px] px-2 py-1 text-[10.5px] transition-colors ${
-                mapMode === 'roadmap' ? 'bg-[#111111] text-white' : 'text-[#6D6D68] hover:text-[#111111]'
+                mapMode === 'roadmap' ? 'bg-[#0b132b] text-white' : 'text-[#566378] hover:text-[#0b132b]'
               }`}
             >
               Map
@@ -353,7 +353,7 @@ export function EstateDirectoryGoogleMap({
             <button
               onClick={() => setMapMode('hybrid')}
               className={`rounded-[3px] px-2 py-1 text-[10.5px] transition-colors ${
-                mapMode === 'hybrid' ? 'bg-[#111111] text-white' : 'text-[#6D6D68] hover:text-[#111111]'
+                mapMode === 'hybrid' ? 'bg-[#0b132b] text-white' : 'text-[#566378] hover:text-[#0b132b]'
               }`}
             >
               Satellite
@@ -363,7 +363,7 @@ export function EstateDirectoryGoogleMap({
           {/* Fit Bounds */}
           <button
             onClick={fitAll}
-            className="flex items-center gap-1 rounded-[4px] border border-[#E8E8E5] bg-white hover:bg-[#F5F5F3] px-2 py-1 text-[11px] text-[#6D6D68] hover:text-[#111111] transition-colors"
+            className="flex items-center gap-1 rounded-[4px] border border-[#E4E7ED] bg-white hover:bg-[#F7F7F6] px-2 py-1 text-[11px] text-[#566378] hover:text-[#0b132b] transition-colors"
             title="Fit all sites in view"
           >
             <Navigation className="h-3 w-3" />
@@ -375,8 +375,8 @@ export function EstateDirectoryGoogleMap({
             onClick={() => setIsFullscreen((prev) => !prev)}
             className={`flex items-center gap-1 rounded-[4px] border px-2 py-1 text-[11px] transition-colors ${
               isFullscreen
-                ? 'bg-[#111111] text-white border-[#111111]'
-                : 'bg-white text-[#6D6D68] border-[#E8E8E5] hover:text-[#111111]'
+                ? 'bg-[#0b132b] text-white border-[#0b132b]'
+                : 'bg-white text-[#566378] border-[#E4E7ED] hover:text-[#0b132b]'
             }`}
             title={isFullscreen ? 'Exit full screen (Esc)' : 'Expand map to full screen'}
           >
@@ -388,34 +388,34 @@ export function EstateDirectoryGoogleMap({
 
       {/* Map Canvas & Interactive Popover */}
       <div className={`relative ${isFullscreen ? 'flex-1 h-full' : 'h-[440px] md:h-[480px]'} w-full`}>
-        <div ref={mapDivRef} className="absolute inset-0 bg-[#F5F5F3]" />
+        <div ref={mapDivRef} className="absolute inset-0 bg-[#F7F7F6]" />
 
         {/* Loading overlay */}
         {!mapLoaded && (
-          <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#FAFAF8] gap-3 z-10">
-            <div className="h-6 w-6 rounded-full border-2 border-[#E8E8E5] border-t-[#EA580C] animate-spin" />
-            <span className="text-[12px] text-[#6D6D68]">Loading UK Estate Map ({sites.length} pins)…</span>
+          <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#FBFBFA] gap-3 z-10">
+            <div className="h-6 w-6 rounded-full border-2 border-[#E4E7ED] border-t-[#FF7A00] animate-spin" />
+            <span className="text-[12px] text-[#566378]">Loading UK Estate Map ({sites.length} pins)…</span>
           </div>
         )}
 
         {/* Clicked Site Pop-up Card */}
         {activeSite && (
-          <div className="absolute bottom-4 left-4 right-4 sm:right-auto sm:max-w-sm bg-white rounded-[8px] border border-[#E8E8E5] shadow-xl p-4 z-20 animate-in slide-in-from-bottom-2 duration-150 space-y-3">
+          <div className="absolute bottom-4 left-4 right-4 sm:right-auto sm:max-w-sm bg-white rounded-[8px] border border-[#E4E7ED] shadow-xl p-4 z-20 animate-in slide-in-from-bottom-2 duration-150 space-y-3">
             <div className="flex items-start justify-between gap-2">
               <div className="flex-1 min-w-0">
                 <div className="flex items-center gap-1.5 mb-1">
-                  <span className="rounded-[3px] bg-[#111111] px-1.5 py-0.5 text-[9.5px] font-normal uppercase text-white tracking-wider">
+                  <span className="rounded-[3px] bg-[#0b132b] px-1.5 py-0.5 text-[9.5px] font-normal uppercase text-white tracking-wider">
                     {activeSite.site_code}
                   </span>
-                  <span className="text-[10px] text-[#6D6D68] uppercase">
+                  <span className="text-[10px] text-[#566378] uppercase">
                     {activeSite.site_type?.replace(/_/g, ' ') || 'COMMERCIAL FACILITY'}
                   </span>
                 </div>
-                <h4 className="text-[13.5px] font-medium text-[#111111] leading-snug line-clamp-2">
+                <h4 className="text-[13.5px] font-medium text-[#0b132b] leading-snug line-clamp-2">
                   {activeSite.name}
                 </h4>
-                <div className="flex items-center gap-1 mt-1 text-[11px] text-[#6D6D68]">
-                  <MapPin className="h-3 w-3 text-[#9B9B97] flex-shrink-0" />
+                <div className="flex items-center gap-1 mt-1 text-[11px] text-[#566378]">
+                  <MapPin className="h-3 w-3 text-[#8B96A7] flex-shrink-0" />
                   <span className="truncate">
                     {activeSite.address_line1 ? `${activeSite.address_line1}, ` : ''}
                     {activeSite.city}, {activeSite.postcode}
@@ -424,20 +424,20 @@ export function EstateDirectoryGoogleMap({
               </div>
               <button
                 onClick={() => setActiveSite(null)}
-                className="p-1 rounded-[4px] text-[#9B9B97] hover:text-[#111111] hover:bg-[#F0F0EE] transition-colors"
+                className="p-1 rounded-[4px] text-[#8B96A7] hover:text-[#0b132b] hover:bg-[#EFF0F3] transition-colors"
               >
                 <X className="h-4 w-4" />
               </button>
             </div>
 
-            <div className="flex items-center justify-between pt-2.5 border-t border-[#E8E8E5] text-[11px]">
+            <div className="flex items-center justify-between pt-2.5 border-t border-[#E4E7ED] text-[11px]">
               <span className="inline-flex items-center gap-1 text-[#16A34A] font-medium">
                 <CheckCircle2 className="h-3 w-3" />
                 Active Managed Property
               </span>
               <Link
                 href={`/admin/estate/sites/${activeSite.id}`}
-                className="inline-flex items-center gap-1 rounded-[4px] bg-[#EA580C] hover:bg-[#C2410C] text-white px-2.5 py-1 text-[11px] font-normal transition-colors"
+                className="inline-flex items-center gap-1 rounded-[4px] bg-[#FF7A00] hover:bg-[#E86A00] text-white px-2.5 py-1 text-[11px] font-normal transition-colors"
               >
                 <span>Launch Site 360</span>
                 <ArrowUpRight className="h-3 w-3" />
@@ -448,14 +448,14 @@ export function EstateDirectoryGoogleMap({
       </div>
 
       {/* Map Footer Strip */}
-      <div className="flex items-center justify-between px-4 py-2 border-t border-[#E8E8E5] bg-[#FAFAF8] text-[11px] text-[#6D6D68]">
+      <div className="flex items-center justify-between px-4 py-2 border-t border-[#E4E7ED] bg-[#FBFBFA] text-[11px] text-[#566378]">
         <div className="flex items-center gap-3">
           <span>
-            Pin indicator: <strong className="font-medium text-[#111111]">● Black circle</strong> = Registered facility pin
+            Pin indicator: <strong className="font-medium text-[#0b132b]">● Black circle</strong> = Registered facility pin
           </span>
           <span className="hidden sm:inline text-[#D0D0CD]">·</span>
           <span className="hidden sm:inline">
-            <strong className="font-medium text-[#EA580C]">● Orange circle</strong> = Selected facility
+            <strong className="font-medium text-[#FF7A00]">● Orange circle</strong> = Selected facility
           </span>
         </div>
         <div>

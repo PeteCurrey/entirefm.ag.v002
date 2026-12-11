@@ -77,7 +77,7 @@ export function SupplierRfiActionCentreClient({ initialRfis, supplierId }: Props
         {pendingRfis.length === 0 ? (
           <div className="p-8 bg-white border border-slate-200 rounded-sm text-center text-xs text-slate-500 font-light">
             <CheckCircle2 className="h-6 w-6 text-emerald-600 mx-auto mb-2" />
-            <span>No pending clarification requests. All information is currently with the EntireFM assurance desk.</span>
+            <span>No pending clarification requests. All information is currently with the TAFM assurance desk.</span>
           </div>
         ) : (
           pendingRfis.map((rfi) => {

@@ -12,7 +12,7 @@ const STORY_STATES = [
     label: 'AERIAL DISCOVERY',
     title: 'Defect Isolated at Altitude',
     description: 'During a planned aerial survey, high-resolution optics isolate a torn single-ply membrane lap joint and water pooling around a rooftop chiller plinth.',
-    image: '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
+    image: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     caption: 'High-altitude optical capture isolating roof membrane and chiller plant deck defect without scaffolding.',
     pill: 'High-Res Aerial Scan',
   },
@@ -21,9 +21,9 @@ const STORY_STATES = [
     number: '02',
     label: 'PHYSICAL REMEDIATION',
     title: 'Specialist Trade Mobilised',
-    description: 'EntireFM dispatches our self-delivered commercial roofing and mechanical engineering team directly to the exact spatial coordinate with the correct remedial materials.',
-    image: '/images/editorial/entirefm-hvac-refrigerant-check-2000w.webp',
-    caption: 'Qualified EntireFM engineers executing physical waterproofing and mechanical plinth remediation.',
+    description: 'TAFM dispatches our self-delivered commercial roofing and mechanical engineering team directly to the exact spatial coordinate with the correct remedial materials.',
+    image: '/images/tafm/tafm-refrigerant-gauges.jpg',
+    caption: 'Qualified TAFM engineers executing physical waterproofing and mechanical plinth remediation.',
     pill: 'Physical Trade Intervention',
   },
   {
@@ -31,8 +31,8 @@ const STORY_STATES = [
     number: '03',
     label: 'VERIFIED COMPLETION',
     title: 'Secondary Flight & CAFM Signoff',
-    description: 'A secondary verification flight captures the finished, watertight repair. The before-and-after photographic evidence is signed off and logged in EntireCAFM.',
-    image: '/images/editorial/entirefm-headquarters-exterior-2000w.webp',
+    description: 'A secondary verification flight captures the finished, watertight repair. The before-and-after photographic evidence is signed off and logged in TAFM CAFM.',
+    image: '/images/tafm/tafm-hero-building.jpg',
     caption: 'Completed, verified repair permanently archived against the statutory building record.',
     pill: 'Verified Asset Signoff',
   },
@@ -64,7 +64,7 @@ export function DroneAerialRepairStory() {
           </h2>
 
           <p className="text-base sm:text-lg text-slate-600 font-light leading-relaxed">
-            Data without trade execution is just a report. EntireFM turns aerial findings into physical engineering resolutions without third-party handovers.
+            Data without trade execution is just a report. TAFM turns aerial findings into physical engineering resolutions without third-party handovers.
           </p>
         </div>
 
@@ -116,7 +116,7 @@ export function DroneAerialRepairStory() {
                 <span>Single-Source Accountability</span>
               </div>
               <p className="text-xs text-slate-500 font-light leading-relaxed">
-                From initial flight to physical trade completion, you communicate with one dedicated EntireFM technical account lead.
+                From initial flight to physical trade completion, you communicate with one dedicated TAFM technical account lead.
               </p>
             </div>
           </div>

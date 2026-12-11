@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LOBBY & COMMUNITY MEMBER DATA MODEL
+ * TAFM LOBBY & COMMUNITY MEMBER DATA MODEL
  * ============================================
  * Independent public/community member identity system.
  *

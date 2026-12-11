@@ -33,18 +33,18 @@ export function LeadPipelineWidget({ leads }: LeadPipelineWidgetProps) {
   };
 
   return (
-    <div className="rounded-[10px] border border-[#E8E8E5] bg-[#FFFFFF] overflow-hidden">
+    <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] overflow-hidden">
       {/* Header */}
-      <div className="flex items-center justify-between border-b border-[#E8E8E5] bg-[#FAFAF8] px-4 py-3">
+      <div className="flex items-center justify-between border-b border-[#E4E7ED] bg-[#FBFBFA] px-4 py-3">
         <div className="flex items-center gap-2">
-          <div className="flex h-5 w-5 items-center justify-center rounded-[4px] bg-[#111111] text-white">
+          <div className="flex h-5 w-5 items-center justify-center rounded-[4px] bg-[#0b132b] text-white">
             <Mail className="h-3 w-3" />
           </div>
           <div>
-            <h2 className="text-[12px] font-normal text-[#111111] uppercase tracking-wide">
+            <h2 className="text-[12px] font-normal text-[#0b132b] uppercase tracking-wide">
               Inbound Leads &amp; Pipeline
             </h2>
-            <p className="text-[11px] text-[#6D6D68]">
+            <p className="text-[11px] text-[#566378]">
               {newLeads.length > 0
                 ? `${newLeads.length} new commercial enquir${newLeads.length === 1 ? 'y' : 'ies'} awaiting response`
                 : 'All inbound leads acknowledged'}
@@ -54,7 +54,7 @@ export function LeadPipelineWidget({ leads }: LeadPipelineWidgetProps) {
 
         <Link
           href="/admin/growth/leads"
-          className="text-[11.5px] font-normal text-[#EA580C] hover:underline inline-flex items-center gap-1"
+          className="text-[11.5px] font-normal text-[#FF7A00] hover:underline inline-flex items-center gap-1"
         >
           <span>Leads Hub</span>
           <ArrowRight className="h-3 w-3" />
@@ -62,22 +62,22 @@ export function LeadPipelineWidget({ leads }: LeadPipelineWidgetProps) {
       </div>
 
       {/* Metrics Row */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 border-b border-[#E8E8E5] divide-x divide-[#E8E8E5] bg-[#FAFAF8]">
+      <div className="grid grid-cols-2 sm:grid-cols-4 border-b border-[#E4E7ED] divide-x divide-[#E4E7ED] bg-[#FBFBFA]">
         <div className="p-3 text-center">
-          <span className="text-[10px] uppercase font-medium text-[#6D6D68] block">New Leads</span>
-          <span className="text-xl font-light text-[#111111] mt-0.5 block">{newLeads.length}</span>
+          <span className="text-[10px] uppercase font-medium text-[#566378] block">New Leads</span>
+          <span className="text-xl font-light text-[#0b132b] mt-0.5 block">{newLeads.length}</span>
         </div>
         <div className="p-3 text-center">
-          <span className="text-[10px] uppercase font-medium text-[#6D6D68] block">In Pipeline</span>
-          <span className="text-xl font-light text-[#111111] mt-0.5 block">{leads.length}</span>
+          <span className="text-[10px] uppercase font-medium text-[#566378] block">In Pipeline</span>
+          <span className="text-xl font-light text-[#0b132b] mt-0.5 block">{leads.length}</span>
         </div>
         <div className="p-3 text-center">
-          <span className="text-[10px] uppercase font-medium text-[#6D6D68] block">Qualified</span>
+          <span className="text-[10px] uppercase font-medium text-[#566378] block">Qualified</span>
           <span className="text-xl font-light text-[#15803D] mt-0.5 block">{qualifiedLeads.length}</span>
         </div>
         <div className="p-3 text-center">
-          <span className="text-[10px] uppercase font-medium text-[#6D6D68] block">Target SLA</span>
-          <span className="text-xl font-light text-[#EA580C] mt-0.5 block">{'< 15m'}</span>
+          <span className="text-[10px] uppercase font-medium text-[#566378] block">Target SLA</span>
+          <span className="text-xl font-light text-[#FF7A00] mt-0.5 block">{'< 15m'}</span>
 
         </div>
       </div>
@@ -91,7 +91,7 @@ export function LeadPipelineWidget({ leads }: LeadPipelineWidgetProps) {
           </p>
         </div>
       ) : (
-        <div className="divide-y divide-[#E4E4E1] max-h-[300px] overflow-y-auto">
+        <div className="divide-y divide-[#E4E7ED] max-h-[300px] overflow-y-auto">
           {leads.slice(0, 5).map((l) => {
             const leadId = l.enquiry_id || l.id;
             const isNew = !l.qualification_status || l.qualification_status === 'NEW' || (l as any).status === 'NEW';
@@ -111,7 +111,7 @@ export function LeadPipelineWidget({ leads }: LeadPipelineWidgetProps) {
                       <span className="text-xs text-[#686866]">· {l.company}</span>
                     )}
                     {isNew && (
-                      <span className="px-1.5 py-0.5 rounded text-[9px] font-light uppercase bg-[#FF3E9D] text-white">
+                      <span className="px-1.5 py-0.5 rounded text-[9px] font-light uppercase bg-[#FF9440] text-white">
                         NEW
                       </span>
                     )}
@@ -123,7 +123,7 @@ export function LeadPipelineWidget({ leads }: LeadPipelineWidgetProps) {
                       <MapPin className="h-3 w-3 text-slate-400" />
                       {l.location || 'United Kingdom'}
                     </span>
-                    <span className="flex items-center gap-1 text-[11px] text-pink-600 font-normal">
+                    <span className="flex items-center gap-1 text-[11px] text-brand-indigo font-normal">
                       <Globe className="h-3 w-3" />
                       {l.conversion_page || l.landing_page || 'Website'}
                     </span>
@@ -131,7 +131,7 @@ export function LeadPipelineWidget({ leads }: LeadPipelineWidgetProps) {
                 </div>
 
                 <div className="flex items-center justify-between sm:justify-end gap-3 shrink-0">
-                  <span className="font-normal text-[10px] text-[#9B9B97]">
+                  <span className="font-normal text-[10px] text-[#8B96A7]">
                     {formatTime(l.received_at)}
                   </span>
                   <Link

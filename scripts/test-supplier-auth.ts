@@ -45,7 +45,7 @@ function assert(condition: boolean, testName: string, detail?: string) {
 }
 
 async function runTests() {
-  console.log('\n--- EntireFM Supplier Auth & Onboarding Test Suite ---\n');
+  console.log('\n--- TAFM Supplier Auth & Onboarding Test Suite ---\n');
 
   // Test 1: User Provisioning & Identity Link
   console.log('1. Supplier User Identity & Zero Credential Storage');
@@ -150,7 +150,7 @@ async function runTests() {
   ];
 
   const forbiddenStrings = [
-    'EntireFM Headquarters',
+    'TAFM Headquarters',
     '0800 555 0199',
     'patterson@apexmechanical.co.uk',
     'accounts@midlandshvac.co.uk',

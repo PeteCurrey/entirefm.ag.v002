@@ -7,13 +7,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/commercial-electrical-maintenance-london",
-  "title": "Commercial Electrical Maintenance London | Switchgear & Lighting | EntireFM",
+  "title": "Commercial Electrical Maintenance London | Switchgear & Lighting | TAFM",
   "metaDescription": "Certified commercial electrical maintenance across London: switchgear servicing, distribution board testing, emergency lighting, and electrical compliance.",
   "h1": "Commercial Electrical Maintenance in London",
   "eyebrow": "Electrical Engineering & Compliance",
-  "heroIntro": "EntireFM delivers certified commercial electrical maintenance for offices, multi-tenant developments, data centres, and industrial estates across London.",
+  "heroIntro": "TAFM delivers certified commercial electrical maintenance for offices, multi-tenant developments, data centres, and industrial estates across London.",
   "heroDescription": "From periodic switchgear maintenance and thermal imaging surveys to emergency lighting discharge testing and rapid fault-finding, our qualified electricians ensure safe, energy-efficient, and compliant electrical infrastructure.",
-  "heroImage": "/images/editorial/entirefm-distribution-board-testing-2000w.webp",
+  "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
   "historicIntent": "Commercial search intent for electrical maintenance in London",
   "primaryIntent": "commercial electrical maintenance london",
   "secondaryIntents": [
@@ -42,11 +42,11 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Comprehensive Commercial Electrical Infrastructure Care",
-      "body": "Electrical failures cause severe business disruption. EntireFM schedules proactive electrical PPM, thermographic scanning, and load monitoring to detect loose connections, overloaded circuits, and component fatigue before power loss occurs."
+      "body": "Electrical failures cause severe business disruption. TAFM schedules proactive electrical PPM, thermographic scanning, and load monitoring to detect loose connections, overloaded circuits, and component fatigue before power loss occurs."
     },
     {
       "heading": "BS 7671 Compliance & Statutory Certification",
-      "body": "All electrical testing is executed by certified engineers working to BS 7671 standards. EICRs, remedial action logs, and minor works certificates are digitally archived in EntireCAFM for immediate compliance evidence."
+      "body": "All electrical testing is executed by certified engineers working to BS 7671 standards. EICRs, remedial action logs, and minor works certificates are digitally archived in TAFM CAFM for immediate compliance evidence."
     }
   ],
   "capabilities": [

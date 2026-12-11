@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PREDICTIVE — FEATURE REGISTRY & COMPUTATION (Phase 0L)
+ * TAFM PREDICTIVE — FEATURE REGISTRY & COMPUTATION (Phase 0L)
  * ================================================================
  * Versioned feature definitions. AI may NOT invent production features.
  * Production features require explicit deterministic definitions here.
@@ -44,7 +44,7 @@ async function computeSingleFeature(
     case 'mean_temperature_24h': {
       const from = new Date(windowEnd.getTime() - 86400000).toISOString();
       const { data } = await dbQuery<any[]>(
-        `telemetry_observations?asset_id=eq.${assetId}&metric_code=eq.TEMPERATURE&observed_at=gte.${from}&observed_at=lte.${windowEndIso}&quality=in.(VALID,SUSPECT)&select=normalised_value`
+        `telemetry_observations?asset_id=eq.${encodeURIComponent(assetId)}&metric_code=eq.TEMPERATURE&observed_at=gte.${encodeURIComponent(from)}&observed_at=lte.${encodeURIComponent(windowEndIso)}&quality=in.(VALID,SUSPECT)&select=normalised_value`
       );
       const vals = (data ?? []).map((o: any) => parseFloat(o.normalised_value)).filter((v: number) => !isNaN(v));
       return vals.length > 0 ? parseFloat((vals.reduce((s, v) => s + v, 0) / vals.length).toFixed(3)) : null;
@@ -53,7 +53,7 @@ async function computeSingleFeature(
     case 'vibration_rms_mean_24h': {
       const from = new Date(windowEnd.getTime() - 86400000).toISOString();
       const { data } = await dbQuery<any[]>(
-        `telemetry_observations?asset_id=eq.${assetId}&metric_code=eq.VIBRATION_RMS&observed_at=gte.${from}&observed_at=lte.${windowEndIso}&quality=eq.VALID&select=normalised_value`
+        `telemetry_observations?asset_id=eq.${encodeURIComponent(assetId)}&metric_code=eq.VIBRATION_RMS&observed_at=gte.${encodeURIComponent(from)}&observed_at=lte.${encodeURIComponent(windowEndIso)}&quality=eq.VALID&select=normalised_value`
       );
       const vals = (data ?? []).map((o: any) => parseFloat(o.normalised_value)).filter((v: number) => !isNaN(v));
       return vals.length > 0 ? parseFloat((vals.reduce((s, v) => s + v, 0) / vals.length).toFixed(3)) : null;
@@ -62,7 +62,7 @@ async function computeSingleFeature(
     case 'starts_24h': {
       const from = new Date(windowEnd.getTime() - 86400000).toISOString();
       const { data } = await dbQuery<any[]>(
-        `telemetry_observations?asset_id=eq.${assetId}&metric_code=eq.START_COUNT&observed_at=gte.${from}&observed_at=lte.${windowEndIso}&quality=in.(VALID,SUSPECT)&order=observed_at.asc&select=normalised_value`
+        `telemetry_observations?asset_id=eq.${encodeURIComponent(assetId)}&metric_code=eq.START_COUNT&observed_at=gte.${encodeURIComponent(from)}&observed_at=lte.${encodeURIComponent(windowEndIso)}&quality=in.(VALID,SUSPECT)&order=observed_at.asc&select=normalised_value`
       );
       if (!data || data.length < 2) return null;
       const first = parseFloat(data[0].normalised_value);
@@ -73,21 +73,21 @@ async function computeSingleFeature(
     case 'failure_count_90d': {
       const from = new Date(windowEnd.getTime() - 90 * 86400000).toISOString();
       const { data } = await dbQuery<any[]>(
-        `asset_failure_events?asset_id=eq.${assetId}&failed_at=gte.${from}&failed_at=lte.${windowEndIso}&select=id`
+        `asset_failure_events?asset_id=eq.${encodeURIComponent(assetId)}&failed_at=gte.${encodeURIComponent(from)}&failed_at=lte.${encodeURIComponent(windowEndIso)}&select=id`
       );
       return (data ?? []).length;
     }
 
     case 'condition_state': {
       const { data } = await dbQuery<any[]>(
-        `asset_condition_assessments?asset_id=eq.${assetId}&assessed_at=lte.${windowEndIso}&order=assessed_at.desc&limit=1&select=condition`
+        `asset_condition_assessments?asset_id=eq.${encodeURIComponent(assetId)}&assessed_at=lte.${encodeURIComponent(windowEndIso)}&order=assessed_at.desc&limit=1&select=condition`
       );
       return data?.[0]?.condition ?? null;
     }
 
     case 'asset_age': {
       const { data } = await dbQuery<any[]>(
-        `assets?id=eq.${assetId}&select=commission_date,installation_date`
+        `assets?id=eq.${encodeURIComponent(assetId)}&select=commission_date,installation_date`
       );
       const dateStr = data?.[0]?.commission_date ?? data?.[0]?.installation_date;
       if (!dateStr) return null;
@@ -97,7 +97,7 @@ async function computeSingleFeature(
 
     case 'days_since_last_ppm': {
       const { data } = await dbQuery<any[]>(
-        `maintenance_visits?asset_id=eq.${assetId}&status=eq.COMPLETED&completed_at=lte.${windowEndIso}&order=completed_at.desc&limit=1&select=completed_at`
+        `maintenance_visits?asset_id=eq.${encodeURIComponent(assetId)}&status=eq.COMPLETED&completed_at=lte.${encodeURIComponent(windowEndIso)}&order=completed_at.desc&limit=1&select=completed_at`
       );
       const lastPpm = data?.[0]?.completed_at;
       if (!lastPpm) return null;

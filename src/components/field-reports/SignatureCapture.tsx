@@ -46,7 +46,7 @@ export default function SignatureCapture({
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
-    ctx.strokeStyle = '#38BDF8'; // High-contrast electric blue ink
+    ctx.strokeStyle = '#FF7A00'; // High-contrast electric blue ink
     ctx.lineWidth = 2.5;
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
@@ -138,11 +138,11 @@ export default function SignatureCapture({
       <div className="flex items-center justify-between">
         <div>
           <h4 className="text-sm font-bold text-white flex items-center gap-2">
-            <ShieldCheck className="w-4 h-4 text-indigo-400" />
+            <ShieldCheck className="w-4 h-4 text-brand-electric-bright" />
             {title}
           </h4>
           <p className="text-xs text-slate-400 mt-0.5">
-            {declarationText || 'I confirm the accuracy of this record in accordance with EntireFM Rev 4.0 specifications.'}
+            {declarationText || 'I confirm the accuracy of this record in accordance with TAFM Rev 4.0 specifications.'}
           </p>
         </div>
         {isSaved && (
@@ -164,7 +164,7 @@ export default function SignatureCapture({
             disabled={disabled || isSaved}
             onChange={(e) => setName(e.target.value)}
             placeholder="e.g. Jack Turner"
-            className="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-indigo-500 disabled:opacity-60"
+            className="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-brand-electric disabled:opacity-60"
           />
         </div>
         <div>
@@ -177,7 +177,7 @@ export default function SignatureCapture({
             disabled={disabled || isSaved}
             onChange={(e) => setPosition(e.target.value)}
             placeholder="e.g. Lead M&E Engineer"
-            className="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-indigo-500 disabled:opacity-60"
+            className="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-brand-electric disabled:opacity-60"
           />
         </div>
       </div>
@@ -222,7 +222,7 @@ export default function SignatureCapture({
               type="button"
               onClick={handleSave}
               disabled={!name.trim() || isSaving}
-              className="px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold transition-colors disabled:opacity-50"
+              className="px-4 py-2 rounded-lg bg-brand-electric hover:bg-brand-electric text-white text-xs font-bold transition-colors disabled:opacity-50"
             >
               {isSaving ? 'Recording…' : 'Confirm Signature'}
             </button>
@@ -241,7 +241,7 @@ export default function SignatureCapture({
             <button
               type="button"
               onClick={() => setIsSaved(false)}
-              className="text-[11px] text-indigo-400 hover:underline"
+              className="text-[11px] text-brand-electric-bright hover:underline"
             >
               Change
             </button>

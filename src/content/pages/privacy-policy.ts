@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/privacy-policy",
-  "title": "Privacy Policy | Entire FM",
-  "metaDescription": "Official privacy policy documentation and legal governance for EntireFM.",
+  "title": "Privacy Policy | TAFM",
+  "metaDescription": "Official privacy policy documentation and legal governance for TAFM.",
   "h1": "Privacy Policy",
   "eyebrow": "Legal & Corporate Governance",
-  "heroIntro": "Official statutory and corporate policies governing EntireFM operations, data privacy, and service delivery standards.",
+  "heroIntro": "Official statutory and corporate policies governing TAFM operations, data privacy, and service delivery standards.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
   "historicIntent": "Historic commercial search intent for privacy policy",
   "primaryIntent": "privacy policy services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Corporate Transparency & Governance",
-      "body": "EntireFM operates under rigorous legal compliance frameworks ensuring transparent customer service and high ethical standards."
+      "body": "TAFM operates under rigorous legal compliance frameworks ensuring transparent customer service and high ethical standards."
     }
   ],
   "capabilities": [
@@ -61,8 +61,8 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "Who is the Data Protection Officer for EntireFM?",
-      "answer": "Our Data Protection compliance team can be contacted directly at privacy@entirefm.com for any subject access or data inquiries."
+      "question": "Who is the Data Protection Officer for TAFM?",
+      "answer": "Our Data Protection compliance team can be contacted directly at privacy@tafm.co.uk for any subject access or data inquiries."
     }
   ],
   "breadcrumbs": [

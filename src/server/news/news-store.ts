@@ -35,7 +35,7 @@ export const NEWS_CATEGORIES: NewsCategoryMeta[] = [
     slug: 'technology-cafm',
     name: 'Technology & CAFM',
     description: 'Asset information models, sensor telemetry, predictive maintenance, and operational software.',
-    color: 'border-purple-500 text-purple-400',
+    color: 'border-brand-electric text-brand-electric-bright',
   },
   {
     slug: 'contracts-mobilisations',
@@ -47,7 +47,7 @@ export const NEWS_CATEGORIES: NewsCategoryMeta[] = [
     slug: 'people-appointments',
     name: 'People & Appointments',
     description: 'Senior FM leadership appointments, director moves, board changes, and industry hires.',
-    color: 'border-indigo-500 text-indigo-400',
+    color: 'border-brand-electric text-brand-electric-bright',
   },
   {
     slug: 'suppliers-industry',

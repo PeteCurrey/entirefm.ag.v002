@@ -1,17 +1,18 @@
 /**
  * INTERNAL TEAM MANAGEMENT API — /api/admin/team
  * ================================================
- * Manages EntireFM internal personnel (persons + organisation_memberships).
+ * Manages TAFM internal personnel (persons + organisation_memberships).
  *
  * GET  /api/admin/team  — List all internal team members with role
  * POST /api/admin/team  — Create a new internal team member
  *
- * Auth: ENTIREFM internal users only. Requires 'users:manage' permission for
+ * Auth: TAFM internal users only. Requires 'users:manage' permission for
  * write operations, 'users:view' for reads.
  */
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession, hasPermission } from '@/server/identity';
 import { dbQuery } from '@/server/db/client';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -23,11 +24,15 @@ export async function GET() {
     if (!session || session.orgType !== 'ENTIREFM') {
       return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'users:view');
+    if (permissionDenied) return permissionDenied;
+
     if (!hasPermission(session, 'users:view') && !hasPermission(session, 'users:manage')) {
       return NextResponse.json({ error: 'Insufficient permissions' }, { status: 403 });
     }
 
-    // Fetch all persons with active memberships in ENTIREFM orgs
+    // Fetch all persons with active memberships in TAFM orgs
     const { data, error } = await dbQuery<any[]>(
       `organisation_memberships?select=id,status,joined_at,person:persons(id,first_name,last_name,email,phone,job_title,status,created_at),role:roles(id,code,name),organisation:organisations(id,name,org_type)&organisation.org_type=eq.ENTIREFM&order=person.last_name.asc`
     );
@@ -37,7 +42,7 @@ export async function GET() {
       return NextResponse.json({ success: false, error: 'Failed to retrieve team members' }, { status: 500 });
     }
 
-    // Filter to ENTIREFM org only and include all statuses for management view
+    // Filter to TAFM org only and include all statuses for management view
     const members = (data || [])
       .filter((m: any) => m.organisation?.org_type === 'ENTIREFM' && m.person)
       .map((m: any) => ({
@@ -74,6 +79,10 @@ export async function POST(request: NextRequest) {
     if (!session || session.orgType !== 'ENTIREFM') {
       return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'users:manage');
+    if (permissionDenied) return permissionDenied;
+
     if (!hasPermission(session, 'users:manage')) {
       return NextResponse.json({ error: 'Insufficient permissions — users:manage required' }, { status: 403 });
     }
@@ -112,7 +121,7 @@ export async function POST(request: NextRequest) {
     }
     const role = roles[0];
 
-    // Resolve ENTIREFM organisation (use provided ID or find the primary ENTIREFM org)
+    // Resolve TAFM organisation (use provided ID or find the primary TAFM org)
     let orgId = organisation_id;
     if (!orgId) {
       const { data: orgs } = await dbQuery<any[]>(
@@ -122,7 +131,7 @@ export async function POST(request: NextRequest) {
     }
     if (!orgId) {
       return NextResponse.json(
-        { success: false, error: 'No active ENTIREFM organisation found. Please contact a system administrator.' },
+        { success: false, error: 'No active TAFM organisation found. Please contact a system administrator.' },
         { status: 500 }
       );
     }

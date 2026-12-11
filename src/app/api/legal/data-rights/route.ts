@@ -73,7 +73,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'A valid email address is required.' }, { status: 400 });
     }
     if (!relationship || !VALID_RELATIONSHIPS.includes(relationship)) {
-      return NextResponse.json({ error: 'Please describe your relationship to EntireFM.' }, { status: 400 });
+      return NextResponse.json({ error: 'Please describe your relationship to TAFM.' }, { status: 400 });
     }
     if (!request_details || request_details.trim().length < 20) {
       return NextResponse.json(
@@ -108,7 +108,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json(
       {
         error:
-          'An unexpected error occurred while registering your request. Please email dpo@entirefm.com directly.',
+          'An unexpected error occurred while registering your request. Please email dpo@tafm.co.uk directly.',
       },
       { status: 500 }
     );

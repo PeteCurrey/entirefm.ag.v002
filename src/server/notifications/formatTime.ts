@@ -1,5 +1,5 @@
 /**
- * ENTIRECAFM CANONICAL NOTIFICATION TIME FORMATTER
+ * TAFM CAFM CANONICAL NOTIFICATION TIME FORMATTER
  * ================================================
  * Deterministic, timezone-aware relative and exact timestamp formatting
  * for individual notification records.

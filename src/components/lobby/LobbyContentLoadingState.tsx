@@ -207,7 +207,7 @@ export function LobbyContentLoadingState({
           <div className="w-full">
             <div className="h-[2.5px] w-full bg-neutral-100 rounded-full overflow-hidden relative">
               <div
-                className="absolute inset-y-0 w-1/3 bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 rounded-full"
+                className="absolute inset-y-0 w-1/3 bg-gradient-to-r from-blue-600 via-brand-electric to-brand-electric rounded-full"
                 style={{
                   animation: 'lobbyProgressIndeterminate 1.8s cubic-bezier(0.4, 0, 0.2, 1) infinite',
                 }}

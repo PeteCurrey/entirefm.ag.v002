@@ -1,5 +1,5 @@
 /**
- * ENTIREFM COMPLETE CAFM OPERATIONS INTEGRATION TEST SUITE
+ * TAFM COMPLETE CAFM OPERATIONS INTEGRATION TEST SUITE
  * =========================================================
  * Tests the full operational lifecycle:
  * Client -> Contract -> Estate -> Service Request -> Triage -> Work Order -> Dispatch
@@ -26,7 +26,7 @@ function assert(condition: boolean, message: string) {
 }
 
 console.log('\n=============================================================');
-console.log('  ENTIREFM CAFM OPERATIONS CORE — INTEGRATION TEST SUITE');
+console.log('  TAFM CAFM OPERATIONS CORE — INTEGRATION TEST SUITE');
 console.log('=============================================================\n');
 
 // 1. Reference Number Sequence Generation

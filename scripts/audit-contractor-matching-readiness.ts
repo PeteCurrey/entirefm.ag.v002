@@ -36,7 +36,7 @@ interface AuditItem {
 
 async function runAudit() {
   console.log('\n═══════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM — CONTRACTOR MATCHING READINESS & BLAST RADIUS AUDIT');
+  console.log('  TAFM — CONTRACTOR MATCHING READINESS & BLAST RADIUS AUDIT');
   console.log('═══════════════════════════════════════════════════════════════════\n');
 
   if (!isDbConfigured()) {

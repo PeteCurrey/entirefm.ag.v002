@@ -6,8 +6,8 @@ import { getContractorPerformanceMetrics } from '@/server/contractor/performance
 import { ContractorPerformanceClient } from '@/components/contractor/ContractorPerformanceClient';
 
 export const metadata: Metadata = {
-  title: 'Business & Network Performance | EntireFM Contractor Business Toolkit',
-  description: 'EntireFM Network SLA KPIs and independent My Business revenue analytics for contractor operators.',
+  title: { absolute: 'Business & Network Performance | TAFM Contractor Business Toolkit' },
+  description: 'TAFM Network SLA KPIs and independent My Business revenue analytics for contractor operators.',
   robots: { index: false, follow: false, nocache: true },
 };
 

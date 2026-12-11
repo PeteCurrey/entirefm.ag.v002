@@ -60,7 +60,7 @@ export interface EditorialCandidate {
   id: string;
   discussionSlug: string;
   discussionTitle: string;
-  candidateType: 'Ask EntireFM' | "Engineer's Note" | 'Compliance Watch' | 'Resource Guide';
+  candidateType: 'Ask TAFM' | "Engineer's Note" | 'Compliance Watch' | 'Resource Guide';
   status: 'candidate' | 'reviewing' | 'promoted' | 'declined';
   authorMemberName: string;
   nominatedBy: string;

@@ -62,11 +62,11 @@ async function runApiTests() {
   // Test 3: Short query (<2 chars) -> 200 { data: [] }
   const adminSession: UserSession = {
     personId: 'admin-person-1',
-    email: 'admin@entirefm.com',
-    name: 'EntireFM Admin',
+    email: 'admin@tafm.co.uk',
+    name: 'TAFM Admin',
     role: 'SUPER_ADMIN',
     orgId: '00000000-0000-0000-0000-000000000001',
-    orgName: 'EntireFM Internal Operations',
+    orgName: 'TAFM Internal Operations',
     orgType: 'ENTIREFM',
     activeApplication: 'ADMIN',
     permissions: ['platform:admin', 'operations:read', 'operations:write'],

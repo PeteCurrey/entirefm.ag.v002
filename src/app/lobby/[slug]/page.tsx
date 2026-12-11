@@ -22,13 +22,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   if (!article) {
     return {
-      title: 'Article Not Found | The Lobby | EntireFM',
+      title: 'Article Not Found | The Lobby | TAFM',
       robots: { index: false, follow: false },
     };
   }
 
   const canonicalUrl = `${PRODUCTION_CANONICAL_HOST}/lobby/${article.slug}`;
-  const title = article.seoTitle || `${article.title} | The Lobby | EntireFM`;
+  const title = article.seoTitle || `${article.title} | The Lobby | TAFM`;
   const description = article.seoDescription || article.standfirst;
   const canIndex = canIndexStaticBuild();
 

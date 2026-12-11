@@ -19,7 +19,7 @@ const routes = registry.routes;
 
 const urls = routes.map(r => ({
   path: r.path,
-  url: `https://www.entirefm.com${r.path === '/' ? '' : r.path}`,
+  url: `https://www.tafm.co.uk${r.path === '/' ? '' : r.path}`,
   routeType: r.routeType,
   protected: r.protected,
   indexable: r.indexable,
@@ -34,7 +34,7 @@ const urls = routes.map(r => ({
 
 const manifest = {
   $schema: 'https://json-schema.org/draft/2020-12/schema',
-  description: 'EntireFM Production URL Manifest — generated from route-registry.json. Do not edit manually.',
+  description: 'TAFM Production URL Manifest — generated from route-registry.json. Do not edit manually.',
   version: '3.0.0',
   generated: new Date().toISOString().split('T')[0],
   authority: '/config/route-registry.json',

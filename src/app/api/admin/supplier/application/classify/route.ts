@@ -9,8 +9,12 @@
  */
 import { NextRequest, NextResponse } from 'next/server';
 import { classifyRegistrationAsContractor } from '@/server/suppliers/applications-repo';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export async function POST(req: NextRequest) {
+  const guard = await requireAdminApi('supply_chain:write');
+  if (!guard.ok) return guard.response;
+
   try {
     const body = await req.json().catch(() => ({}));
     const { applicationId, classifyAs, companyNameHint, classifiedBy } = body as {

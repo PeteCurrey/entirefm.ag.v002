@@ -53,8 +53,8 @@ export function LobbyNewsletter() {
       {/* Background Architectural Photography */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/editorial/entirefm-headquarters-exterior-1200w.webp"
-          alt="EntireFM Headquarters exterior"
+          src="/images/tafm/tafm-hero-building.jpg"
+          alt="TAFM Headquarters exterior"
           fill
           className="object-cover opacity-20 brightness-75"
           sizes="100vw"
@@ -125,7 +125,7 @@ export function LobbyNewsletter() {
           <div className="space-y-2">
             <div className="flex items-center gap-2 text-brand-electric">
               <Wrench className="w-4 h-4" />
-              <span className="text-xs font-medium uppercase tracking-wider text-white">Ask EntireFM &amp; Tools</span>
+              <span className="text-xs font-medium uppercase tracking-wider text-white">Ask TAFM &amp; Tools</span>
             </div>
             <p className="text-xs sm:text-sm font-light text-white/60 leading-relaxed">
               Direct technical queries answered by senior building services engineers, plus full access to operational matrices.

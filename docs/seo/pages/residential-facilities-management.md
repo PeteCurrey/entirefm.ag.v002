@@ -12,14 +12,14 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** Residential Facilities Management | EntireFM
-* **Historic Meta Description:** Residential Facilities Management. EntireFM delivers facilities management services to apartments & residential sites, working closely with service charge budgets
+* **Historic Title:** Residential Facilities Management | TAFM
+* **Historic Meta Description:** Residential Facilities Management. TAFM delivers facilities management services to apartments & residential sites, working closely with service charge budgets
 * **Historic H1:** Residential Facilities Management Residential Facilities Management Services
 * **Historic Search Intent:** Target primary commercial and local queries around .
 
 ### Generation 2 (Wix Studio)
-* **Historic Title:** Residential Facilities Management | EntireFM
-* **Historic Meta Description:** EntireFM's provides facilities management services to property managers & residential sites. Bespoke planned preventative maintenance to support safety & compliance.
+* **Historic Title:** Residential Facilities Management | TAFM
+* **Historic Meta Description:** TAFM's provides facilities management services to property managers & residential sites. Bespoke planned preventative maintenance to support safety & compliance.
 * **Historic H1:** Residential Facilities Management Warehouse FM Construction FM Aviation FM
 
 ---

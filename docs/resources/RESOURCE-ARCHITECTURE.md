@@ -1,7 +1,7 @@
-# EntireFM — Resources & Knowledge Ecosystem Architecture
+# TAFM — Resources & Knowledge Ecosystem Architecture
 
 ## 1. Executive Summary & Purpose
-The EntireFM Resources ecosystem serves as the definitive engineering, compliance, and maintenance planning hub for UK facilities managers, property directors, and managing agents.
+The TAFM Resources ecosystem serves as the definitive engineering, compliance, and maintenance planning hub for UK facilities managers, property directors, and managing agents.
 
 This architecture establishes:
 1. **Interactive FM Tools**: Practical calculators, diagnostic assessments, and procurement specification builders.

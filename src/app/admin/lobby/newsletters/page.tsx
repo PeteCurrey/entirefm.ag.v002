@@ -21,7 +21,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'The Lobby Daily Dashboard | EntireFM Admin' };
+export const metadata: Metadata = { title: 'The Lobby Daily Dashboard | TAFM Admin' };
 
 export default async function LobbyDailyAdminPage() {
   const { editions } = await listEditions({ limit: 30 });
@@ -159,7 +159,7 @@ export default async function LobbyDailyAdminPage() {
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5">
           <div className="flex items-center justify-between text-zinc-400 text-xs">
             <span>Approval Gate</span>
-            <ShieldCheck className="h-4 w-4 text-purple-400" />
+            <ShieldCheck className="h-4 w-4 text-brand-electric-bright" />
           </div>
           <div className="mt-2 text-lg font-light text-white">
             {settings.manualApprovalRequired ? 'MANUAL REQUIRED' : 'AUTO-SEND'}

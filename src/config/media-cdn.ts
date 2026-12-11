@@ -15,10 +15,10 @@
  * Set NEXT_PUBLIC_MEDIA_CDN_URL to the public base URL of the bucket that
  * mirrors this project's `public/` layout, e.g.
  *
- *   NEXT_PUBLIC_MEDIA_CDN_URL=https://media.entirefm.com
+ *   NEXT_PUBLIC_MEDIA_CDN_URL=https://media.tafm.co.uk
  *
  * `mediaUrl('/video/drone/hero.mp4')` then resolves to
- * `https://media.entirefm.com/video/drone/hero.mp4`.
+ * `https://media.tafm.co.uk/video/drone/hero.mp4`.
  *
  * Leave the variable UNSET and every path resolves to the local `public/`
  * path exactly as before, so development and any deployment that has not

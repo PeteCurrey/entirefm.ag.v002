@@ -15,7 +15,7 @@ const PROCUREMENT_QUESTIONS = [
   {
     number: '01',
     question: 'How do client teams see live service delivery, open incidents, and contractor dispatch as it happens?',
-    entireAnswer: 'EntireCAFM provides an interactive Estate Workspace and live Today’s Operations Timeline with minute-by-minute status updates.',
+    entireAnswer: 'TAFM CAFM provides an interactive Estate Workspace and live Today’s Operations Timeline with minute-by-minute status updates.',
   },
   {
     number: '02',
@@ -40,7 +40,7 @@ const PROCUREMENT_QUESTIONS = [
   {
     number: '06',
     question: 'Does the client own and have unrestricted real-time access to their estate and asset data?',
-    entireAnswer: 'Yes. EntireFM operates on an open-data philosophy: your asset data, compliance history, and maintenance records remain yours at all times.',
+    entireAnswer: 'Yes. TAFM operates on an open-data philosophy: your asset data, compliance history, and maintenance records remain yours at all times.',
   },
 ];
 
@@ -81,7 +81,7 @@ export function TenderProcurementChallenge() {
               </div>
               <div className="pt-4 border-t border-slate-800">
                 <span className="text-[10px] font-normal uppercase tracking-wider text-emerald-400 block mb-1">
-                  EntireCAFM Operational Delivery:
+                  TAFM CAFM Operational Delivery:
                 </span>
                 <p className="text-xs text-slate-300 font-light leading-relaxed">
                   {q.entireAnswer}

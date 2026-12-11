@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PHASE 0L — RELIABILITY INTELLIGENCE TESTS
+ * TAFM PHASE 0L — RELIABILITY INTELLIGENCE TESTS
  * ====================================================
  * Tests: baseline computation, anomaly schema, signal schema, evidence structure,
  *        sensor vs asset scope separation, determinism assertions.

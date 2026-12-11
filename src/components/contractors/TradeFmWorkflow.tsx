@@ -29,7 +29,7 @@ export function TradeFmWorkflow({ tradeName }: { tradeName: string }) {
           {steps.map((s) => (
             <div key={s.number} className="bg-white p-4 sm:p-5 flex flex-col justify-between space-y-3">
               <div className="space-y-1">
-                <span className="text-xl font-bold font-mono text-[#EA580C]">{s.number}</span>
+                <span className="text-xl font-bold font-mono text-[#FF7A00]">{s.number}</span>
                 <h4 className="text-xs font-bold text-slate-900 uppercase tracking-wide">{s.name}</h4>
               </div>
               <p className="text-[11.5px] text-slate-600 font-light leading-relaxed">{s.desc}</p>

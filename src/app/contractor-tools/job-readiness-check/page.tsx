@@ -10,7 +10,7 @@ import { ToolCrossLinks } from '@/components/contractor-tools/ToolCrossLinks';
 import type { ChecklistSection } from '@/components/contractor-tools/ChecklistEngine';
 
 export const metadata: Metadata = generateRouteMetadata('/contractor-tools/job-readiness-check', {
-  title: 'Job Readiness Check — Pre-Attendance Checklist for FM Contractors | EntireFM',
+  title: 'Job Readiness Check — Pre-Attendance Checklist for FM Contractors | TAFM',
   description:
     'A practical pre-attendance, on-site and completion checklist for UK contractors covering RAMS review, access, evidence capture and sign-off. Aligned with professional FM work standards.',
 });

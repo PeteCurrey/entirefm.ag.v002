@@ -1,5 +1,5 @@
 /**
- * EntireFM CEO Command — Live Query Runner
+ * TAFM CEO Command — Live Query Runner
  * =========================================
  * Fires a real Gemini API call using GEMINI_API_KEY from .env.local.
  * Does NOT require dotenv — parses .env.local manually using Node fs.
@@ -57,9 +57,9 @@ const evidence = [
   { label: 'Finance KPIs',     value: 0, data_status: 'NO_DATA', source_service: 'finance' },
 ];
 
-const question = 'What should I know about EntireFM today?';
+const question = 'What should I know about TAFM today?';
 
-const SYSTEM_PROMPT = `You are CEO Command, the executive intelligence layer of EntireCAFM.
+const SYSTEM_PROMPT = `You are CEO Command, the executive intelligence layer of TAFM CAFM.
 
 ABSOLUTE RULES:
 1. Answer ONLY from the canonical evidence provided.
@@ -92,7 +92,7 @@ async function runLiveQuery() {
   const startMs = Date.now();
 
   console.log('\n' + '='.repeat(68));
-  console.log('  EntireFM CEO Command — LIVE Execution Evidence');
+  console.log('  TAFM CEO Command — LIVE Execution Evidence');
   console.log('='.repeat(68));
   console.log(`  Run ID          : ${runId}`);
   console.log(`  Agent           : CEO_COMMAND_AGENT`);
@@ -108,7 +108,7 @@ async function runLiveQuery() {
     console.log('\n  Model Status    : FALLBACK');
     console.log('  Reason          : GEMINI_API_KEY not configured');
     console.log('\n  Fallback Answer:');
-    console.log('  EntireCAFM has no operational data loaded yet. Please import');
+    console.log('  TAFM CAFM has no operational data loaded yet. Please import');
     console.log('  your data using the Migration Centre.\n');
     console.log('='.repeat(68));
     console.log('  RESULT: FALLBACK\n');

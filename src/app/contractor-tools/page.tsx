@@ -8,7 +8,7 @@ import { ToolHubCard } from '@/components/contractor-tools/ToolHubCard';
 import { ArrowRight, Wrench, Shield, FileCheck2, FlaskConical, Users, ClipboardCheck } from 'lucide-react';
 
 export const metadata: Metadata = generateRouteMetadata('/contractor-tools', {
-  title: 'Contractor Tools — RAMS, Compliance & Job Readiness | EntireFM',
+  title: 'Contractor Tools — RAMS, Compliance & Job Readiness | TAFM',
   description:
     'Free practical tools for UK contractors covering RAMS readiness, compliance documentation, COSHH preparation, job readiness and onboarding. Built around professional FM standards.',
 });
@@ -82,12 +82,12 @@ export default function ContractorToolsHubPage() {
       <Header />
       <main>
         {/* Hero */}
-        <section className="relative bg-[#0B1220] overflow-hidden">
+        <section className="relative bg-[#0B132B] overflow-hidden">
           {/* Hero Photographic Background */}
           <div className="absolute inset-0 -z-10 overflow-hidden pointer-events-none">
             <Image
-              src="/images/editorial/entirefm-hvac-cassette-service-2000w.webp"
-              alt="EntireFM Contractor Tools"
+              src="/images/tafm/tafm-plant-engineering.jpg"
+              alt="TAFM Contractor Tools"
               fill
               priority
               sizes="100vw"
@@ -95,7 +95,7 @@ export default function ContractorToolsHubPage() {
             />
             <div
               aria-hidden="true"
-              className="absolute inset-0 bg-gradient-to-b from-[#0B1220]/60 via-[#0B1220]/80 to-[#0B1220]"
+              className="absolute inset-0 bg-gradient-to-b from-[#0B132B]/60 via-[#0B132B]/80 to-[#0B132B]"
             />
           </div>
 
@@ -142,14 +142,14 @@ export default function ContractorToolsHubPage() {
             <div className="flex flex-wrap gap-3 mt-8">
               <Link
                 href="/supplier-portal/register"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-sm bg-brand-electric hover:bg-blue-700 text-white text-xs font-normal tracking-wider uppercase shadow-sm transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1220]"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-sm bg-brand-electric hover:bg-blue-700 text-white text-xs font-normal tracking-wider uppercase shadow-sm transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B132B]"
               >
                 Join the Contractor Portal
                 <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
               </Link>
               <Link
                 href="/contractor-resources"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-sm bg-white/5 hover:bg-white/10 border border-white/15 text-white text-xs font-normal tracking-wider uppercase transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1220]"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-sm bg-white/5 hover:bg-white/10 border border-white/15 text-white text-xs font-normal tracking-wider uppercase transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B132B]"
               >
                 Explore Contractor Resources
               </Link>
@@ -196,14 +196,14 @@ export default function ContractorToolsHubPage() {
         <section className="bg-slate-50 border-t border-slate-200 py-12">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <p className="text-[11px] font-medium tracking-widest text-slate-500 uppercase mb-8 text-center">
-              The EntireFM Contractor Journey
+              The TAFM Contractor Journey
             </p>
             <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" aria-label="Contractor journey stages">
               {[
                 { step: '01', title: 'Free tools help contractors prepare.', icon: ClipboardCheck },
                 { step: '02', title: 'Contractor Resources help contractors understand.', icon: FileCheck2 },
                 { step: '03', title: 'The Contractor Portal helps contractors operate.', icon: Shield },
-                { step: '04', title: 'Membership connects approved contractors to the EntireFM network.', icon: Users },
+                { step: '04', title: 'Membership connects approved contractors to the TAFM network.', icon: Users },
               ].map(({ step, title, icon: Icon }) => (
                 <li key={step} className="flex flex-col gap-3">
                   <div className="flex items-center gap-3">
@@ -220,7 +220,7 @@ export default function ContractorToolsHubPage() {
 
         {/* Conversion section */}
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-          <div className="rounded-sm border border-slate-200 bg-[#0B1220] p-8 sm:p-10">
+          <div className="rounded-sm border border-slate-200 bg-[#0B132B] p-8 sm:p-10">
             <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
               <div className="max-w-2xl">
                 <p className="text-[11px] font-light tracking-widest text-slate-400 uppercase mb-2">
@@ -230,13 +230,13 @@ export default function ContractorToolsHubPage() {
                   Your documents shouldn&rsquo;t live in isolation.
                 </h2>
                 <p className="text-sm text-slate-300 mt-3 leading-relaxed font-light">
-                  EntireFM gives professional contractors more than a place to upload documents. The Contractor Portal brings together the information, documentation and job processes needed to deliver work for professional FM clients.
+                  TAFM gives professional contractors more than a place to upload documents. The Contractor Portal brings together the information, documentation and job processes needed to deliver work for professional FM clients.
                 </p>
               </div>
               <div className="flex flex-col gap-2.5 shrink-0">
                 <Link
                   href="/supplier-portal/register"
-                  className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-sm bg-brand-electric hover:bg-blue-700 text-white text-xs font-normal tracking-wider uppercase shadow-sm transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1220]"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-sm bg-brand-electric hover:bg-blue-700 text-white text-xs font-normal tracking-wider uppercase shadow-sm transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B132B]"
                 >
                   Explore the Contractor Portal
                   <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -251,7 +251,7 @@ export default function ContractorToolsHubPage() {
                   href="/suppliers/apply"
                   className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-sm bg-white/5 hover:bg-white/10 border border-white/15 text-white text-xs font-normal tracking-wider uppercase transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
                 >
-                  Apply to become an EntireFM supplier
+                  Apply to become a TAFM supplier
                 </Link>
               </div>
             </div>

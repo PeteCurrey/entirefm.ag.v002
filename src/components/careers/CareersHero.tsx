@@ -17,7 +17,7 @@ export function CareersHero() {
       <div className="absolute inset-0 -z-30">
         <Image
           src="/images/locations/london/facilities-management-london-engineers-st-pauls-1600w.webp"
-          alt="EntireFM commercial engineering team surveying rooftop plant across city skyline"
+          alt="TAFM commercial engineering team surveying rooftop plant across city skyline"
           fill
           priority
           sizes="100vw"
@@ -54,7 +54,7 @@ export function CareersHero() {
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-white/10 border border-white/15 backdrop-blur-sm">
             <span className="h-1.5 w-1.5 rounded-full bg-brand-pink animate-pulse" />
             <span className="text-[11px] font-normal uppercase tracking-wider text-brand-pink-light">
-              CAREERS AT ENTIREFM // NATIONWIDE OPERATIONAL &amp; ENGINEERING ROLES
+              CAREERS AT TAFM // NATIONWIDE OPERATIONAL &amp; ENGINEERING ROLES
             </span>
           </div>
 
@@ -63,7 +63,7 @@ export function CareersHero() {
           </h1>
 
           <p className="text-base sm:text-xl text-brand-mist/90 font-light leading-relaxed max-w-2xl">
-            EntireFM is a technology-enabled facilities management business where engineering expertise, operational excellence, commercial precision, and digital innovation come together.
+            TAFM is a technology-enabled facilities management business where engineering expertise, operational excellence, commercial precision, and digital innovation come together.
           </p>
 
           <div className="flex flex-wrap items-center gap-4 pt-4">
@@ -99,7 +99,7 @@ export function CareersHero() {
                 TECHNOLOGY-LED OPERATOR
               </span>
               <span className="text-sm font-light text-white">
-                EntireCAFM Mobile Dispatch &amp; Digital Workflows
+                TAFM CAFM Mobile Dispatch &amp; Digital Workflows
               </span>
             </div>
 

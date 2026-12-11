@@ -1,5 +1,5 @@
 /**
- * ENTIREFM XERO INTEGRATION — PUBLIC API
+ * TAFM XERO INTEGRATION — PUBLIC API
  * ========================================
  * Unified export barrel for all Xero integration modules.
  *

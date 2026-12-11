@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/mobile-crane-hire",
-  "title": "Mobile Crane Hire | Facilities Management & Engineering | Entire FM",
+  "title": "Mobile Crane Hire | Facilities Management & Engineering | TAFM",
   "metaDescription": "Specialist commercial mobile crane hire across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
   "h1": "Mobile Crane Hire — Facilities Management & Engineering",
   "eyebrow": "Commercial Estate Operations",
-  "heroIntro": "Entire Facilities Management provides single-source mobile crane hire for commercial property owners, managing agents, and industrial estates nationwide.",
+  "heroIntro": "Total Assured Facilities Management provides single-source mobile crane hire for commercial property owners, managing agents, and industrial estates nationwide.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
   "historicIntent": "Historic commercial search intent for mobile crane hire",
   "primaryIntent": "mobile crane hire services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Delivering Excellence in Mobile Crane Hire",
-      "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+      "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
     }
   ],
   "capabilities": [
@@ -71,7 +71,7 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "How does EntireFM deliver mobile crane hire contracts?",
+      "question": "How does TAFM deliver mobile crane hire contracts?",
       "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
     }
   ],

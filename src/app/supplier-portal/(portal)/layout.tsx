@@ -167,7 +167,7 @@ export default async function AuthenticatedSupplierPortalLayout({
         <div>
           <div className="p-5 border-b border-cafm-border flex items-center justify-between">
             <Link href="/supplier-portal" className="font-light text-lg tracking-tight text-cafm-text-primary">
-              Entire<span className="font-medium text-cafm-orange">FM</span>{' '}
+              T<span className="font-medium text-cafm-orange">A</span>FM{' '}
               <span className="text-[10.5px] uppercase tracking-wider text-cafm-text-secondary block mt-0.5 font-normal">
                 {isApproved ? 'Partner Network Portal' : 'Supplier Assurance Hub'}
               </span>

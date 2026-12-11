@@ -51,7 +51,7 @@ const ALL_SEARCHABLE_RESOURCES: SearchableResource[] = [
   { title: 'AI in Facilities Management: Practical Guide', href: '/resources/ai-in-facilities-management', category: 'AI & Technology', type: 'Guide', description: 'Comprehensive guide to AI in commercial FM: predictive maintenance, CAFM automation, energy tuning and governance.' },
   { title: 'AI Predictive Maintenance Guide', href: '/resources/ai-in-facilities-management/predictive-maintenance', category: 'AI & Technology', type: 'Guide', description: 'Condition-based monitoring, IoT vibration sensors, BMS telemetry, and PPM optimization.' },
   { title: 'AI in the FM Helpdesk', href: '/resources/ai-in-facilities-management/ai-helpdesk-work-orders', category: 'AI & Technology', type: 'Guide', description: 'Natural language ticket triage, spatial asset mapping, automated dispatch and human safety safeguards.' },
-  { title: 'AI and Next-Gen CAFM Software', href: '/resources/ai-in-facilities-management/ai-cafm', category: 'AI & Technology', type: 'Guide', description: 'Vector asset search, automated scheduling, predictive SLA risk scoring, and EntireCAFM technology.' },
+  { title: 'AI and Next-Gen CAFM Software', href: '/resources/ai-in-facilities-management/ai-cafm', category: 'AI & Technology', type: 'Guide', description: 'Vector asset search, automated scheduling, predictive SLA risk scoring, and TAFM CAFM technology.' },
   { title: 'AI Agents in Facilities Management', href: '/resources/ai-in-facilities-management/ai-agents', category: 'AI & Technology', type: 'Guide', description: 'Goal-directed autonomous agents for triage, planning, compliance verification, and contractor coordination.' },
   { title: 'Is Your FM Data Ready for AI?', href: '/resources/ai-in-facilities-management/fm-data-readiness', category: 'AI & Technology', type: 'Guide', description: 'Asset register quality, spatial hierarchy, failure coding, and the 5-step AI readiness pathway.' },
 ];
@@ -77,25 +77,25 @@ export function TemplateResourcesHub({ route, content }: TemplateProps) {
   }, [searchQuery]);
 
   return (
-    <div className="bg-[#060A14] text-white min-h-screen font-sans selection:bg-brand-pink selection:text-white">
+    <div className="bg-[#050A16] text-white min-h-screen font-sans selection:bg-brand-pink selection:text-white">
       <Header />
 
       <main id="main" className="flex-grow">
         {/* ========================================================================= */}
         {/* 1. CINEMATIC FULL-VIEWPORT HERO (min-h-[85svh])                           */}
         {/* ========================================================================= */}
-        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#060A14] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
+        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#050A16] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
           <div className="absolute inset-0 z-0">
             <Image
-              src="/images/editorial/entirefm-client-review-2000w.webp"
-              alt="EntireFM technical facilities management resources and intelligence"
+              src="/images/tafm/tafm-ppm-asset-survey.jpg"
+              alt="TAFM technical facilities management resources and intelligence"
               fill
               priority
               className="w-full h-full object-cover object-center filter brightness-[0.35] contrast-[1.1]"
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#060A14] via-[#060A14]/80 to-[#060A14]/40" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#060A14] via-[#060A14]/90 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#050A16] via-[#050A16]/80 to-[#050A16]/40" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#050A16] via-[#050A16]/90 to-transparent" />
           </div>
 
           <div className="container-custom relative z-10 w-full">
@@ -147,7 +147,7 @@ export function TemplateResourcesHub({ route, content }: TemplateProps) {
 
                 {/* Instant Search Results Dropdown */}
                 {searchResults.length > 0 && (
-                  <div className="absolute top-full mt-2 inset-x-0 z-50 rounded-sm border border-brand-edge-dark bg-[#0B1220] p-4 shadow-elevated max-h-96 overflow-y-auto">
+                  <div className="absolute top-full mt-2 inset-x-0 z-50 rounded-sm border border-brand-edge-dark bg-[#0B132B] p-4 shadow-elevated max-h-96 overflow-y-auto">
                     <p className="text-[11px] font-medium text-brand-pink uppercase tracking-wider px-3 py-1 mb-2 border-b border-white/10">
                       Search Results ({searchResults.length})
                     </p>
@@ -345,7 +345,7 @@ export function TemplateResourcesHub({ route, content }: TemplateProps) {
         {/* ========================================================================= */}
         {/* 3. FEATURED INTERACTIVE PLANNING SUITE                                    */}
         {/* ========================================================================= */}
-        <section className="py-24 bg-[#0B1220] text-white border-b border-brand-edge-dark">
+        <section className="py-24 bg-[#0B132B] text-white border-b border-brand-edge-dark">
           <div className="container-custom space-y-16">
             <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
               <div className="max-w-2xl space-y-3">

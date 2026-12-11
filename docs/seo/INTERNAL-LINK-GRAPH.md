@@ -1,4 +1,4 @@
-# EntireFM Internal Link Graph & Information Architecture
+# TAFM Internal Link Graph & Information Architecture
 
 ## 1. Information Architecture Hub Hierarchy
 

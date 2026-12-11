@@ -246,8 +246,8 @@ export function ContractorCustomersClient({
               CONTRACTOR BUSINESS TOOLKIT &bull; PRIVATE CLIENTS &amp; JOBS
             </span>
           </div>
-          <h1 className="text-2xl font-light text-[#111111] tracking-tight">Customer Directory &amp; Job Management</h1>
-          <p className="text-xs text-[#6D6D68]">
+          <h1 className="text-2xl font-light text-[#0b132b] tracking-tight">Customer Directory &amp; Job Management</h1>
+          <p className="text-xs text-[#566378]">
             Full private CRM for your independent customer directory, sites, trade jobs, and white-labelled documentation.
           </p>
         </div>
@@ -255,7 +255,7 @@ export function ContractorCustomersClient({
         <div className="flex items-center gap-2.5">
           <button
             onClick={() => setShowNewClientModal(true)}
-            className="px-3.5 py-2 rounded-xl border border-[#E8E8E5] bg-white shadow-sm text-[#111111] text-xs hover:bg-[#FAFAF8] hover:text-white transition-all flex items-center gap-1.5"
+            className="px-3.5 py-2 rounded-xl border border-[#E4E7ED] bg-white shadow-sm text-[#0b132b] text-xs hover:bg-[#FBFBFA] hover:text-white transition-all flex items-center gap-1.5"
           >
             <Plus className="w-3.5 h-3.5" /> Add Customer
           </button>
@@ -272,14 +272,14 @@ export function ContractorCustomersClient({
       </div>
 
       {/* ─── SEARCH & VIEW TABS ─────────────────────────────────────────── */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#E8E8E5] pb-3">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#E4E7ED] pb-3">
         <div className="flex gap-2 text-xs">
           <button
             onClick={() => setActiveTab('jobs')}
             className={`flex items-center gap-1.5 px-4 py-2 rounded-lg transition-colors ${
               activeTab === 'jobs'
                 ? 'border border-brand-electric text-white font-medium bg-white shadow-sm'
-                : 'text-[#6D6D68] hover:text-white bg-white border border-[#E8E8E5]'
+                : 'text-[#566378] hover:text-white bg-white border border-[#E4E7ED]'
             }`}
           >
             <Briefcase className="w-3.5 h-3.5 text-brand-electric" /> Private Jobs ({jobs.length})
@@ -290,7 +290,7 @@ export function ContractorCustomersClient({
             className={`flex items-center gap-1.5 px-4 py-2 rounded-lg transition-colors ${
               activeTab === 'clients'
                 ? 'border border-brand-electric text-white font-medium bg-white shadow-sm'
-                : 'text-[#6D6D68] hover:text-white bg-white border border-[#E8E8E5]'
+                : 'text-[#566378] hover:text-white bg-white border border-[#E4E7ED]'
             }`}
           >
             <Users className="w-3.5 h-3.5 text-brand-electric" /> Customer Directory ({clients.length})
@@ -304,16 +304,16 @@ export function ContractorCustomersClient({
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder={`Search ${activeTab === 'jobs' ? 'jobs' : 'customers'}...`}
-            className="w-full pl-8 pr-3 py-1.5 rounded-lg bg-white border border-[#E8E8E5] text-white text-xs placeholder:text-[#9A9A95] focus:border-brand-electric focus:outline-none"
+            className="w-full pl-8 pr-3 py-1.5 rounded-lg bg-white border border-[#E4E7ED] text-white text-xs placeholder:text-[#9A9A95] focus:border-brand-electric focus:outline-none"
           />
         </div>
       </div>
 
       {/* ─── JOBS LIST VIEW ─────────────────────────────────────────────── */}
       {activeTab === 'jobs' && (
-        <div className="rounded-2xl border border-[#E8E8E5] bg-white overflow-hidden shadow-xl">
+        <div className="rounded-2xl border border-[#E4E7ED] bg-white overflow-hidden shadow-xl">
           <table className="w-full text-left text-xs">
-            <thead className="border-b border-[#E8E8E5] bg-[#FAFAF8] text-[#6D6D68] text-[11px] uppercase">
+            <thead className="border-b border-[#E4E7ED] bg-[#FBFBFA] text-[#566378] text-[11px] uppercase">
               <tr>
                 <th className="px-5 py-3.5">Job Ref</th>
                 <th className="px-5 py-3.5">Title &amp; Trade</th>
@@ -324,7 +324,7 @@ export function ContractorCustomersClient({
                 <th className="px-5 py-3.5 text-right">Actions</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E8E8E5] text-[#111111]">
+            <tbody className="divide-y divide-[#E4E7ED] text-[#0b132b]">
               {filteredJobs.length === 0 ? (
                 <tr>
                   <td colSpan={7} className="px-6 py-12 text-center text-[#9A9A95] space-y-3">
@@ -339,14 +339,14 @@ export function ContractorCustomersClient({
                 </tr>
               ) : (
                 filteredJobs.map((job) => (
-                  <tr key={job.id} className="hover:bg-[#FAFAF8] transition-colors">
+                  <tr key={job.id} className="hover:bg-[#FBFBFA] transition-colors">
                     <td className="px-5 py-3.5 font-mono text-brand-electric-bright font-medium">{job.job_reference}</td>
                     <td className="px-5 py-3.5">
-                      <span className="text-[#111111] font-normal block">{job.title}</span>
+                      <span className="text-[#0b132b] font-normal block">{job.title}</span>
                       <span className="text-[10px] text-[#9A9A95]">{job.trade}</span>
                     </td>
                     <td className="px-5 py-3.5 text-white font-medium">{job.client_name || 'Direct Client'}</td>
-                    <td className="px-5 py-3.5 text-[#6D6D68]">{job.site_address || '—'}</td>
+                    <td className="px-5 py-3.5 text-[#566378]">{job.site_address || '—'}</td>
                     <td className="px-5 py-3.5 font-mono text-emerald-400">£{Number(job.total_price_gbp).toFixed(2)}</td>
                     <td className="px-5 py-3.5">
                       <span
@@ -381,7 +381,7 @@ export function ContractorCustomersClient({
       {activeTab === 'clients' && (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {filteredClients.length === 0 ? (
-            <div className="col-span-3 p-12 text-center text-[#9A9A95] border border-[#E8E8E5] rounded-2xl bg-white space-y-3">
+            <div className="col-span-3 p-12 text-center text-[#9A9A95] border border-[#E4E7ED] rounded-2xl bg-white space-y-3">
               <p>No private customers added yet. Add your clients to build job packs and generate branded documents.</p>
               <button
                 onClick={() => setShowNewClientModal(true)}
@@ -395,18 +395,18 @@ export function ContractorCustomersClient({
               <div
                 key={c.id}
                 onClick={() => openCustomerDetail(c)}
-                className="p-5 rounded-2xl border border-[#E8E8E5] bg-white shadow-sm space-y-3 hover:border-brand-electric/60 hover:bg-white transition-all cursor-pointer group flex flex-col justify-between"
+                className="p-5 rounded-2xl border border-[#E4E7ED] bg-white shadow-sm space-y-3 hover:border-brand-electric/60 hover:bg-white transition-all cursor-pointer group flex flex-col justify-between"
               >
                 <div className="space-y-2">
                   <div className="flex items-start justify-between">
-                    <h3 className="text-sm font-medium text-[#111111] group-hover:text-brand-electric-bright transition-colors">
+                    <h3 className="text-sm font-medium text-[#0b132b] group-hover:text-brand-electric-bright transition-colors">
                       {c.client_name}
                     </h3>
                     <span className="text-[10px] bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2 py-0.5 rounded">
                       Active
                     </span>
                   </div>
-                  <div className="space-y-1.5 text-xs text-[#6D6D68]">
+                  <div className="space-y-1.5 text-xs text-[#566378]">
                     {c.contact_name && (
                       <p className="flex items-center gap-1.5">
                         <Users className="w-3.5 h-3.5 text-brand-electric/70" /> {c.contact_name}
@@ -430,7 +430,7 @@ export function ContractorCustomersClient({
                   </div>
                 </div>
 
-                <div className="pt-3 border-t border-[#E8E8E5] flex items-center justify-between text-xs text-[#6D6D68] group-hover:text-[#111111]">
+                <div className="pt-3 border-t border-[#E4E7ED] flex items-center justify-between text-xs text-[#566378] group-hover:text-[#0b132b]">
                   <span>View Customer Hub &rarr;</span>
                   <ChevronRight className="w-4 h-4 text-[#9A9A95] group-hover:translate-x-0.5 transition-transform" />
                 </div>
@@ -442,16 +442,16 @@ export function ContractorCustomersClient({
 
       {/* ─── CUSTOMER DETAIL DRILL-DOWN MODAL (Customer -> Sites -> Jobs -> Docs -> History) ─── */}
       {selectedClient && (
-        <div className="fixed inset-0 bg-[#FAFAF8] backdrop-blur-md z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto">
-          <div className="max-w-3xl w-full bg-white border border-[#E8E8E5] rounded-2xl shadow-2xl overflow-hidden my-8 space-y-0">
+        <div className="fixed inset-0 bg-[#FBFBFA] backdrop-blur-md z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto">
+          <div className="max-w-3xl w-full bg-white border border-[#E4E7ED] rounded-2xl shadow-2xl overflow-hidden my-8 space-y-0">
             {/* Modal Header */}
-            <div className="p-6 border-b border-[#E8E8E5] bg-[#FAFAF8] flex items-start justify-between">
+            <div className="p-6 border-b border-[#E4E7ED] bg-[#FBFBFA] flex items-start justify-between">
               <div className="space-y-1">
                 <span className="text-[10px] uppercase font-bold text-brand-electric-bright tracking-wider">
                   CUSTOMER HUB &bull; PRIVATE CRM
                 </span>
-                <h2 className="text-xl font-light text-[#111111]">{selectedClient.client_name}</h2>
-                <p className="text-xs text-[#6D6D68]">
+                <h2 className="text-xl font-light text-[#0b132b]">{selectedClient.client_name}</h2>
+                <p className="text-xs text-[#566378]">
                   {selectedClient.contact_name ? `${selectedClient.contact_name} · ` : ''}
                   {selectedClient.email ? `${selectedClient.email} · ` : ''}
                   {selectedClient.phone || ''}
@@ -459,7 +459,7 @@ export function ContractorCustomersClient({
               </div>
               <button
                 onClick={() => setSelectedClient(null)}
-                className="p-1.5 rounded-lg text-[#9A9A95] hover:text-white hover:bg-[#FAFAF8]"
+                className="p-1.5 rounded-lg text-[#9A9A95] hover:text-white hover:bg-[#FBFBFA]"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -480,32 +480,32 @@ export function ContractorCustomersClient({
                 </button>
                 <Link
                   href={`/contractor/templates?client_name=${encodeURIComponent(selectedClient.client_name)}&site_name=${encodeURIComponent(selectedClient.address_line1 || selectedClient.city || '')}&template_id=hs-rams`}
-                  className="px-3.5 py-1.5 rounded-xl border border-[#E8E8E5] bg-[#FAFAF8] text-white text-xs hover:bg-[#FAFAF8] transition-all flex items-center gap-1.5"
+                  className="px-3.5 py-1.5 rounded-xl border border-[#E4E7ED] bg-[#FBFBFA] text-white text-xs hover:bg-[#FBFBFA] transition-all flex items-center gap-1.5"
                 >
                   <FileText className="w-3.5 h-3.5 text-brand-electric" /> New Branded Document
                 </Link>
               </div>
 
               {/* Sites / Address */}
-              <div className="rounded-xl border border-[#E8E8E5] bg-[#FAFAF8] p-4 space-y-2">
-                <h4 className="text-xs font-semibold text-[#111111] uppercase tracking-wider flex items-center gap-1.5">
+              <div className="rounded-xl border border-[#E4E7ED] bg-[#FBFBFA] p-4 space-y-2">
+                <h4 className="text-xs font-semibold text-[#0b132b] uppercase tracking-wider flex items-center gap-1.5">
                   <MapPin className="w-3.5 h-3.5 text-brand-electric" /> Site &amp; Billing Location
                 </h4>
-                <p className="text-xs text-[#6D6D68]">
+                <p className="text-xs text-[#566378]">
                   {selectedClient.address_line1 || 'No specific street address registered.'}
                   {selectedClient.city ? `, ${selectedClient.city}` : ''}
                   {selectedClient.postcode ? ` (${selectedClient.postcode})` : ''}
                 </p>
                 {selectedClient.notes && (
-                  <p className="text-[11px] text-[#6D6D68] pt-1 border-t border-[#E8E8E5]">
+                  <p className="text-[11px] text-[#566378] pt-1 border-t border-[#E4E7ED]">
                     <strong>Notes:</strong> {selectedClient.notes}
                   </p>
                 )}
               </div>
 
               {/* Linked Independent Jobs */}
-              <div className="rounded-xl border border-[#E8E8E5] bg-[#FAFAF8] p-4 space-y-3">
-                <h4 className="text-xs font-semibold text-[#111111] uppercase tracking-wider flex items-center gap-1.5">
+              <div className="rounded-xl border border-[#E4E7ED] bg-[#FBFBFA] p-4 space-y-3">
+                <h4 className="text-xs font-semibold text-[#0b132b] uppercase tracking-wider flex items-center gap-1.5">
                   <Briefcase className="w-3.5 h-3.5 text-brand-electric" /> Linked Private Jobs ({clientDetailJobs.length})
                 </h4>
 
@@ -516,12 +516,12 @@ export function ContractorCustomersClient({
                     {clientDetailJobs.map((j) => (
                       <div
                         key={j.id}
-                        className="p-3 rounded-lg border border-[#E8E8E5] bg-[#FAFAF8] flex items-center justify-between text-xs"
+                        className="p-3 rounded-lg border border-[#E4E7ED] bg-[#FBFBFA] flex items-center justify-between text-xs"
                       >
                         <div>
                           <div className="flex items-center gap-2">
                             <span className="font-mono text-brand-electric-bright font-medium">{j.job_reference}</span>
-                            <span className="text-[#111111] font-medium">{j.title}</span>
+                            <span className="text-[#0b132b] font-medium">{j.title}</span>
                           </div>
                           <span className="text-[10px] text-[#9A9A95] block">
                             {j.trade} · £{Number(j.total_price_gbp).toFixed(2)}
@@ -544,8 +544,8 @@ export function ContractorCustomersClient({
               </div>
 
               {/* Linked Branded Documents */}
-              <div className="rounded-xl border border-[#E8E8E5] bg-[#FAFAF8] p-4 space-y-3">
-                <h4 className="text-xs font-semibold text-[#111111] uppercase tracking-wider flex items-center gap-1.5">
+              <div className="rounded-xl border border-[#E4E7ED] bg-[#FBFBFA] p-4 space-y-3">
+                <h4 className="text-xs font-semibold text-[#0b132b] uppercase tracking-wider flex items-center gap-1.5">
                   <FileText className="w-3.5 h-3.5 text-brand-electric" /> Generated Business Documents ({clientDetailDocs.length})
                 </h4>
 
@@ -556,11 +556,11 @@ export function ContractorCustomersClient({
                     {clientDetailDocs.map((d) => (
                       <div
                         key={d.id}
-                        className="p-3 rounded-lg border border-[#E8E8E5] bg-[#FAFAF8] flex items-center justify-between text-xs"
+                        className="p-3 rounded-lg border border-[#E4E7ED] bg-[#FBFBFA] flex items-center justify-between text-xs"
                       >
                         <div>
                           <span className="font-mono text-brand-electric-bright font-medium">{d.document_number}</span>
-                          <span className="text-[#111111] font-medium block">{d.title}</span>
+                          <span className="text-[#0b132b] font-medium block">{d.title}</span>
                           <span className="text-[10px] text-[#9A9A95]">v{d.version} · {d.category}</span>
                         </div>
                         <a
@@ -579,10 +579,10 @@ export function ContractorCustomersClient({
             </div>
 
             {/* Modal Footer */}
-            <div className="p-4 border-t border-[#E8E8E5] bg-[#FAFAF8] flex justify-end">
+            <div className="p-4 border-t border-[#E4E7ED] bg-[#FBFBFA] flex justify-end">
               <button
                 onClick={() => setSelectedClient(null)}
-                className="px-4 py-2 rounded-xl border border-[#E8E8E5] text-xs text-[#111111] hover:text-white"
+                className="px-4 py-2 rounded-xl border border-[#E4E7ED] text-xs text-[#0b132b] hover:text-white"
               >
                 Close Customer Hub
               </button>
@@ -593,91 +593,91 @@ export function ContractorCustomersClient({
 
       {/* ─── NEW CUSTOMER MODAL ─────────────────────────────────────────── */}
       {showNewClientModal && (
-        <div className="fixed inset-0 bg-[#FAFAF8] backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <form onSubmit={handleCreateClient} className="max-w-md w-full bg-white border border-[#E8E8E5] rounded-2xl p-6 space-y-4 shadow-2xl">
-            <h3 className="text-base font-light text-[#111111]">Add Independent Customer</h3>
+        <div className="fixed inset-0 bg-[#FBFBFA] backdrop-blur-sm z-50 flex items-center justify-center p-4">
+          <form onSubmit={handleCreateClient} className="max-w-md w-full bg-white border border-[#E4E7ED] rounded-2xl p-6 space-y-4 shadow-2xl">
+            <h3 className="text-base font-light text-[#0b132b]">Add Independent Customer</h3>
             <div className="space-y-3 text-xs">
               <div>
-                <label className="text-[#6D6D68] block mb-1">Company / Customer Name *</label>
+                <label className="text-[#566378] block mb-1">Company / Customer Name *</label>
                 <input
                   type="text"
                   required
                   value={clientName}
                   onChange={(e) => setClientName(e.target.value)}
                   placeholder="e.g. Manchester Logistics Hub Ltd"
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                 />
               </div>
               <div>
-                <label className="text-[#6D6D68] block mb-1">Primary Contact Name</label>
+                <label className="text-[#566378] block mb-1">Primary Contact Name</label>
                 <input
                   type="text"
                   value={contactName}
                   onChange={(e) => setContactName(e.target.value)}
                   placeholder="e.g. Sarah Jenkins"
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                 />
               </div>
               <div className="grid grid-cols-2 gap-2">
                 <div>
-                  <label className="text-[#6D6D68] block mb-1">Phone</label>
+                  <label className="text-[#566378] block mb-1">Phone</label>
                   <input
                     type="text"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="0161..."
-                    className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                    className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                   />
                 </div>
                 <div>
-                  <label className="text-[#6D6D68] block mb-1">Email</label>
+                  <label className="text-[#566378] block mb-1">Email</label>
                   <input
                     type="email"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="sarah@hub.co.uk"
-                    className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                    className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                   />
                 </div>
               </div>
               <div>
-                <label className="text-[#6D6D68] block mb-1">Site / Street Address</label>
+                <label className="text-[#566378] block mb-1">Site / Street Address</label>
                 <input
                   type="text"
                   value={addressLine}
                   onChange={(e) => setAddressLine(e.target.value)}
                   placeholder="e.g. Unit 4, Gateway Logistics Park"
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                 />
               </div>
               <div className="grid grid-cols-2 gap-2">
                 <div>
-                  <label className="text-[#6D6D68] block mb-1">City</label>
+                  <label className="text-[#566378] block mb-1">City</label>
                   <input
                     type="text"
                     value={city}
                     onChange={(e) => setCity(e.target.value)}
                     placeholder="e.g. Manchester"
-                    className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                    className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                   />
                 </div>
                 <div>
-                  <label className="text-[#6D6D68] block mb-1">Postcode</label>
+                  <label className="text-[#566378] block mb-1">Postcode</label>
                   <input
                     type="text"
                     value={postcode}
                     onChange={(e) => setPostcode(e.target.value)}
                     placeholder="M17 1AB"
-                    className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                    className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                   />
                 </div>
               </div>
             </div>
-            <div className="flex justify-end gap-2 pt-2 border-t border-[#E8E8E5]">
+            <div className="flex justify-end gap-2 pt-2 border-t border-[#E4E7ED]">
               <button
                 type="button"
                 onClick={() => setShowNewClientModal(false)}
-                className="px-4 py-2 rounded-xl border border-[#E8E8E5] text-xs text-[#111111] hover:text-white"
+                className="px-4 py-2 rounded-xl border border-[#E4E7ED] text-xs text-[#0b132b] hover:text-white"
               >
                 Cancel
               </button>
@@ -695,27 +695,27 @@ export function ContractorCustomersClient({
 
       {/* ─── NEW INDEPENDENT JOB MODAL ──────────────────────────────────── */}
       {showNewJobModal && (
-        <div className="fixed inset-0 bg-[#FAFAF8] backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <form onSubmit={handleCreateJob} className="max-w-md w-full bg-white border border-[#E8E8E5] rounded-2xl p-6 space-y-4 shadow-2xl">
-            <h3 className="text-base font-light text-[#111111]">Create Independent Job</h3>
+        <div className="fixed inset-0 bg-[#FBFBFA] backdrop-blur-sm z-50 flex items-center justify-center p-4">
+          <form onSubmit={handleCreateJob} className="max-w-md w-full bg-white border border-[#E4E7ED] rounded-2xl p-6 space-y-4 shadow-2xl">
+            <h3 className="text-base font-light text-[#0b132b]">Create Independent Job</h3>
             <div className="space-y-3 text-xs">
               <div>
-                <label className="text-[#6D6D68] block mb-1">Job Title *</label>
+                <label className="text-[#566378] block mb-1">Job Title *</label>
                 <input
                   type="text"
                   required
                   value={jobTitle}
                   onChange={(e) => setJobTitle(e.target.value)}
                   placeholder="e.g. Distribution Board Upgrade & DB Testing"
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                 />
               </div>
               <div>
-                <label className="text-[#6D6D68] block mb-1">Customer</label>
+                <label className="text-[#566378] block mb-1">Customer</label>
                 <select
                   value={selectedClientId || (selectedClient ? selectedClient.id : '')}
                   onChange={(e) => setSelectedClientId(e.target.value)}
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                 >
                   <option value="">Select Customer (Optional)...</option>
                   {clients.map((c) => (
@@ -727,11 +727,11 @@ export function ContractorCustomersClient({
               </div>
               <div className="grid grid-cols-2 gap-2">
                 <div>
-                  <label className="text-[#6D6D68] block mb-1">Trade</label>
+                  <label className="text-[#566378] block mb-1">Trade</label>
                   <select
                     value={trade}
                     onChange={(e) => setTrade(e.target.value)}
-                    className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                    className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                   >
                     <option value="ELECTRICAL">Electrical</option>
                     <option value="HVAC">HVAC / Gas</option>
@@ -741,41 +741,41 @@ export function ContractorCustomersClient({
                   </select>
                 </div>
                 <div>
-                  <label className="text-[#6D6D68] block mb-1">Price (£ Net)</label>
+                  <label className="text-[#566378] block mb-1">Price (£ Net)</label>
                   <input
                     type="number"
                     value={totalPrice}
                     onChange={(e) => setTotalPrice(e.target.value)}
                     placeholder="450.00"
-                    className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                    className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                   />
                 </div>
               </div>
               <div>
-                <label className="text-[#6D6D68] block mb-1">Site Address</label>
+                <label className="text-[#566378] block mb-1">Site Address</label>
                 <input
                   type="text"
                   value={siteAddress}
                   onChange={(e) => setSiteAddress(e.target.value)}
                   placeholder="e.g. Unit 4, Trafford Park, M17 1AB"
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                 />
               </div>
               <div>
-                <label className="text-[#6D6D68] block mb-1">Scheduled Date</label>
+                <label className="text-[#566378] block mb-1">Scheduled Date</label>
                 <input
                   type="date"
                   value={scheduledDate}
                   onChange={(e) => setScheduledDate(e.target.value)}
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                 />
               </div>
             </div>
-            <div className="flex justify-end gap-2 pt-2 border-t border-[#E8E8E5]">
+            <div className="flex justify-end gap-2 pt-2 border-t border-[#E4E7ED]">
               <button
                 type="button"
                 onClick={() => setShowNewJobModal(false)}
-                className="px-4 py-2 rounded-xl border border-[#E8E8E5] text-xs text-[#111111] hover:text-white"
+                className="px-4 py-2 rounded-xl border border-[#E4E7ED] text-xs text-[#0b132b] hover:text-white"
               >
                 Cancel
               </button>
@@ -793,28 +793,28 @@ export function ContractorCustomersClient({
 
       {/* ─── QUICK SIGN-OFF MODAL ────────────────────────────────────────── */}
       {signOffJobId && (
-        <div className="fixed inset-0 bg-[#FAFAF8] backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <div className="max-w-sm w-full bg-white border border-[#E8E8E5] rounded-2xl p-6 space-y-4 shadow-2xl">
-            <h3 className="text-base font-light text-[#111111]">Customer Job Sign-Off</h3>
-            <p className="text-xs text-[#6D6D68]">
+        <div className="fixed inset-0 bg-[#FBFBFA] backdrop-blur-sm z-50 flex items-center justify-center p-4">
+          <div className="max-w-sm w-full bg-white border border-[#E4E7ED] rounded-2xl p-6 space-y-4 shadow-2xl">
+            <h3 className="text-base font-light text-[#0b132b]">Customer Job Sign-Off</h3>
+            <p className="text-xs text-[#566378]">
               Register completion and customer satisfaction for this independent job.
             </p>
             <div className="space-y-3 text-xs">
               <div>
-                <label className="text-[#6D6D68] block mb-1">Customer Signatory Name</label>
+                <label className="text-[#566378] block mb-1">Customer Signatory Name</label>
                 <input
                   type="text"
                   value={customerSignerName}
                   onChange={(e) => setCustomerSignerName(e.target.value)}
                   placeholder="e.g. John Doe (Site Manager)"
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                 />
               </div>
             </div>
             <div className="flex justify-end gap-2 pt-2">
               <button
                 onClick={() => setSignOffJobId(null)}
-                className="px-4 py-2 rounded-xl border border-[#E8E8E5] text-xs text-[#111111] hover:text-white"
+                className="px-4 py-2 rounded-xl border border-[#E4E7ED] text-xs text-[#0b132b] hover:text-white"
               >
                 Cancel
               </button>

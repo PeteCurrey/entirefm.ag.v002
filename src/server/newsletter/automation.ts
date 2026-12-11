@@ -1,6 +1,6 @@
 /**
 -- ============================================================================
--- ENTIREFM WEEKLY NEWSLETTER AUTOMATION ENGINE
+-- TAFM WEEKLY NEWSLETTER AUTOMATION ENGINE
 -- ============================================================================
 -- Compiles the weekly edition of "The FM Briefing"
 -- Evaluates recent published articles, AI resources, rotating tools,
@@ -85,7 +85,7 @@ export async function generateWeeklyBriefingDraft(
       type: 'OPENING_NOTE',
       eyebrow: `Issue #${issueNumber.toString().padStart(2, '0')} · Editorial Overview`,
       body: 'Welcome to this edition of The FM Briefing. In this issue, we examine where machine learning delivers tangible maintenance ROI, why statutory safety boundaries prevent algorithms from signing off compliance records, and practical tools to audit your estate asset register.',
-      authorNote: 'EntireFM Technical Desk',
+      authorNote: 'TAFM Technical Desk',
     },
     {
       id: 'block-featured',
@@ -145,8 +145,8 @@ export async function generateWeeklyBriefingDraft(
     name: `The FM Briefing — Issue ${issueNumber.toString().padStart(2, '0')}`,
     subject: `The FM Briefing: ${leadPost.title.slice(0, 50)}...`,
     previewText: 'Practical facilities management intelligence on maintenance, compliance, and building technology.',
-    senderName: 'EntireFM Editorial Team',
-    replyTo: 'editorial@entirefm.com',
+    senderName: 'TAFM Editorial Team',
+    replyTo: 'editorial@tafm.co.uk',
     status: 'DRAFT',
     utmCampaign,
     contentBlocks,

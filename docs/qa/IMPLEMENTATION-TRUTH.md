@@ -1,4 +1,4 @@
-# ENTIREFM — IMPLEMENTATION TRUTH REGISTER
+# TAFM — IMPLEMENTATION TRUTH REGISTER
 ## Rendered-Page vs Configuration Audit
 
 **Phase:** 09R (Mandatory Remediation)  
@@ -24,12 +24,12 @@ Phase 09R was conducted to eliminate all disconnects between documented architec
 
 | Domain | Prior (Phase 09 Audit State) | Remediated (Phase 09R Ground Truth) | Verification |
 |---|---|---|---|
-| **Contact Data** | Unresolved placeholders (`[PHONE TO VERIFY]`, `[OFFICIAL EMAIL TO VERIFY]`) in Footer and Contact templates | Single source of truth in [`/src/config/contact.ts`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/src/config/contact.ts). All UI components wired to verified records. | `npm run verify:contacts` → **PASS (0 violations)** |
+| **Contact Data** | Unresolved placeholders (`[PHONE TO VERIFY]`, `[OFFICIAL EMAIL TO VERIFY]`) in Footer and Contact templates | Single source of truth in [`/src/config/contact.ts`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/src/config/contact.ts). All UI components wired to verified records. | `npm run verify:contacts` → **PASS (0 violations)** |
 | **Content DB** | Zero individual route content records; routes rendered fallback boilerplate | 229 individual bespoke content records in `src/content/pages/*.ts` & master `src/content/registry.ts` | `npm run rendered:audit` → **PASS (229 records)** |
 | **Template Data Flow** | Templates hardcoded route-specific content (e.g. M&E copy on HVAC routes, London copy on secondary locations) | All 18 templates accept dynamic `{ route, content }: TemplateProps` rendering specific H1, capabilities, FAQs, sections | `npm run build` → **PASS (234 static routes compiled)** |
 | **Template Resolver** | Catch-all resolver mapped only archetypes, lacked coverage for specialized routes | `src/templates/index.tsx` explicitly routes all 229 paths with custom archetypes (`TemplateLegal`, `TemplateCareers`, `TemplateHelpdesk`, `TemplateSupplyChain`). Throws `MISSING_PROTECTED_PAGE_CONTENT` if record missing. | `src/templates/index.tsx` audit |
-| **Enquiry Conversion** | Form submitted to non-existent handler or mock state | Real Zod-validated server-side API at [`/src/app/api/enquiry/route.ts`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/src/app/api/enquiry/route.ts). `EnquiryForm.tsx` only shows success on HTTP 200. | API route & schema test |
-| **Canonical Host** | Inconsistent references (`https://entirefm.com` vs `https://www.entirefm.com`) | Standardized throughout code and metadata to `https://www.entirefm.com` | Metadata generator audit |
+| **Enquiry Conversion** | Form submitted to non-existent handler or mock state | Real Zod-validated server-side API at [`/src/app/api/enquiry/route.ts`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/src/app/api/enquiry/route.ts). `EnquiryForm.tsx` only shows success on HTTP 200. | API route & schema test |
+| **Canonical Host** | Inconsistent references (`https://entirefm.com` vs `https://www.tafm.co.uk`) | Standardized throughout code and metadata to `https://www.tafm.co.uk` | Metadata generator audit |
 | **XML Sitemap** | Legacy `sitemap.ts` single file | Standardized `<sitemapindex>` at `/sitemap.xml` referencing 11 child category sitemaps at `/sitemaps/[group]` | `src/app/sitemap.xml/route.ts` |
 
 ---

@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/facilities-management-for/logistics-%26-distribution-facilities-management",
-  "title": "Logistics & Distribution Facilities Management | Supply Hub FM | Entire FM",
+  "title": "Logistics & Distribution Facilities Management | Supply Hub FM | TAFM",
   "metaDescription": "Total facilities management for distribution centres, warehouses, and logistics hubs. Dock levellers, high-bay lighting, slab maintenance, and roller shutters.",
   "h1": "Distribution Hub & Supply Chain Facilities Management",
   "eyebrow": "Distribution & Logistics Scope",
   "heroIntro": "Specialist facilities management built for 24/7 distribution centres, parcel hubs, and high-bay warehouses. Keeping loading bays operational, yards secure, and warehouse lighting bright.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-facade-detail.jpg",
   "historicIntent": "Historic commercial search intent for facilities management for/logistics %26 distribution facilities management",
   "primaryIntent": "facilities management for/logistics %26 distribution facilities management services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Supporting 24/7 Logistics Throughput and Supply Chain Continuity",
-      "body": "Modern distribution networks operate around the clock. When a dock leveller fails or a shutter jams, lorries queue and delivery windows are missed. EntireFM delivers dependable planned maintenance and fast reactive repairs to keep logistics hubs operating."
+      "body": "Modern distribution networks operate around the clock. When a dock leveller fails or a shutter jams, lorries queue and delivery windows are missed. TAFM delivers dependable planned maintenance and fast reactive repairs to keep logistics hubs operating."
     }
   ],
   "capabilities": [

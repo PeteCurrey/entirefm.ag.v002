@@ -57,7 +57,7 @@ export function TemplateComplianceReporting() {
             </h1>
 
             <p className="text-base sm:text-lg text-slate-600 font-light leading-relaxed">
-              From statutory obligation to immutable proof of completion. EntireCAFM connects every physical plantroom asset directly to British Standards, SFG20 task codes, engineer accreditations, and digital evidence vaults.
+              From statutory obligation to immutable proof of completion. TAFM CAFM connects every physical plantroom asset directly to British Standards, SFG20 task codes, engineer accreditations, and digital evidence vaults.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-3">
@@ -82,7 +82,7 @@ export function TemplateComplianceReporting() {
           <section className="my-16">
             <ProductFrame
               src="/images/client-portal/entirecafm-ppm-autopilot.png"
-              alt="EntireCAFM PPM Autopilot Control Desk & Statutory Compliance"
+              alt="TAFM CAFM PPM Autopilot Control Desk & Statutory Compliance"
               caption="PPM Autopilot Control Desk: 99.7% Statutory Compliance score, 1,428 active plan items, SFG20 dynamic frequency leveling, and mobile engineer capacity."
               badge="99.7% COMPLIANT"
               badgeType="live"
@@ -98,7 +98,7 @@ export function TemplateComplianceReporting() {
                 The 6-Step Statutory Assurance Model
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 font-light mt-2 leading-relaxed">
-                How EntireCAFM transforms building regulations into verifiable legal protection.
+                How TAFM CAFM transforms building regulations into verifiable legal protection.
               </p>
             </div>
 
@@ -120,7 +120,7 @@ export function TemplateComplianceReporting() {
           <ProposalSection
             defaultService="Compliance & Reporting Demonstration"
             headline="Inspect the Digital Compliance Vault"
-            subheadline="See how EntireCAFM eliminates regulatory risk, proves SFG20 compliance, and produces instant audit packs for your property portfolio."
+            subheadline="See how TAFM CAFM eliminates regulatory risk, proves SFG20 compliance, and produces instant audit packs for your property portfolio."
           />
 
           {/* Newsletter Section */}

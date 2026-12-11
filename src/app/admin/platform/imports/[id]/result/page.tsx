@@ -65,14 +65,14 @@ export default function ImportResultPage() {
       {/* Outcome Banner */}
       <div className={`rounded-[16px] border p-6 text-center space-y-3 ${
         isRolledBack
-          ? 'border-[#E4E4E1] bg-[#F5F5F3]'
+          ? 'border-[#E4E7ED] bg-[#F7F7F6]'
           : isSuccess
           ? 'border-[#BBF7D0] bg-[#F0FDF4]'
           : 'border-[#FECACA] bg-[#FEF2F2]'
       }`}>
         <div className="flex justify-center">
           {isRolledBack ? (
-            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#E4E4E1] text-[#686866]">
+            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#E4E7ED] text-[#686866]">
               <RotateCcw className="h-6 w-6" />
             </div>
           ) : isSuccess ? (
@@ -98,7 +98,7 @@ export default function ImportResultPage() {
             {isRolledBack
               ? `All ${batch?.rolled_back_rows} records created by this batch have been removed.`
               : isSuccess
-              ? `${batch?.entity_type} records are now live and operational in EntireCAFM.`
+              ? `${batch?.entity_type} records are now live and operational in TAFM CAFM.`
               : 'Please review error logs below.'}
           </p>
         </div>
@@ -109,27 +109,27 @@ export default function ImportResultPage() {
         {[
           { label: 'Total Rows', value: batch?.total_rows, color: 'text-[#101010]' },
           { label: 'Imported', value: batch?.imported_rows, color: 'text-[#15803D]' },
-          { label: 'Errors (Skipped)', value: batch?.error_rows, color: batch?.error_rows > 0 ? 'text-[#DC2626]' : 'text-[#9B9B97]' },
-          { label: 'Duplicates', value: batch?.duplicate_rows, color: 'text-[#9B9B97]' },
+          { label: 'Errors (Skipped)', value: batch?.error_rows, color: batch?.error_rows > 0 ? 'text-[#DC2626]' : 'text-[#8B96A7]' },
+          { label: 'Duplicates', value: batch?.duplicate_rows, color: 'text-[#8B96A7]' },
         ].map(({ label, value, color }) => (
-          <div key={label} className="rounded-[12px] border border-[#E4E4E1] bg-[#FFFFFF] p-3.5 text-center">
+          <div key={label} className="rounded-[12px] border border-[#E4E7ED] bg-[#FFFFFF] p-3.5 text-center">
             <div className={`text-[22px] font-light tabular-nums ${color}`}>{value ?? 0}</div>
-            <div className="text-[10px] uppercase text-[#9B9B97] mt-0.5">{label}</div>
+            <div className="text-[10px] uppercase text-[#8B96A7] mt-0.5">{label}</div>
           </div>
         ))}
       </div>
 
       {/* Navigation to imported entities */}
       {isSuccess && !isRolledBack && (
-        <div className="rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] p-5 shadow-[0_1px_3px_rgba(0,0,0,0.02)] space-y-3">
+        <div className="rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] p-5 shadow-[0_1px_3px_rgba(0,0,0,0.02)] space-y-3">
           <h3 className="text-[11px] font-normal uppercase tracking-wider text-[#686866]">
-            VIEW IMPORTED DATA IN ENTIRECAFM
+            VIEW IMPORTED DATA IN TAFM CAFM
           </h3>
           <div className="flex flex-wrap gap-3">
             {batch?.entity_type === 'CLIENT' && (
               <Link
                 href="/admin/estate/clients"
-                className="inline-flex items-center gap-2 rounded-[10px] bg-[#FF6B24] px-4 py-2 text-[12.5px] font-normal text-white hover:bg-[#E9540F] transition-colors"
+                className="inline-flex items-center gap-2 rounded-[10px] bg-[#FF9440] px-4 py-2 text-[12.5px] font-normal text-white hover:bg-[#E9540F] transition-colors"
               >
                 <Users className="h-4 w-4" /> View Client Accounts <ArrowRight className="h-3.5 w-3.5" />
               </Link>
@@ -137,15 +137,15 @@ export default function ImportResultPage() {
             {batch?.entity_type === 'SITE' && (
               <Link
                 href="/admin/estate/sites"
-                className="inline-flex items-center gap-2 rounded-[10px] bg-[#FF6B24] px-4 py-2 text-[12.5px] font-normal text-white hover:bg-[#E9540F] transition-colors"
+                className="inline-flex items-center gap-2 rounded-[10px] bg-[#FF9440] px-4 py-2 text-[12.5px] font-normal text-white hover:bg-[#E9540F] transition-colors"
               >
                 <Building2 className="h-4 w-4" /> View Sites Register <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             )}
             {batch?.entity_type === 'CONTRACTOR' && (
               <Link
-                href="/admin/estate/contractors"
-                className="inline-flex items-center gap-2 rounded-[10px] bg-[#FF6B24] px-4 py-2 text-[12.5px] font-normal text-white hover:bg-[#E9540F] transition-colors"
+                href="/admin/suppliers/directory"
+                className="inline-flex items-center gap-2 rounded-[10px] bg-[#FF9440] px-4 py-2 text-[12.5px] font-normal text-white hover:bg-[#E9540F] transition-colors"
               >
                 <Wrench className="h-4 w-4" /> View Contractors Register <ArrowRight className="h-3.5 w-3.5" />
               </Link>
@@ -162,7 +162,7 @@ export default function ImportResultPage() {
       )}
 
       {/* Rollback & Exit Actions */}
-      <div className="flex items-center justify-between border-t border-[#E4E4E1] pt-5">
+      <div className="flex items-center justify-between border-t border-[#E4E7ED] pt-5">
         <div>
           {isSuccess && !isRolledBack && (
             <button
@@ -178,7 +178,7 @@ export default function ImportResultPage() {
         <div className="flex gap-2">
           <Link
             href="/admin/platform/imports"
-            className="rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] px-4 py-2 text-[12.5px] font-normal text-[#101010] hover:bg-[#F5F5F3] transition-colors"
+            className="rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] px-4 py-2 text-[12.5px] font-normal text-[#101010] hover:bg-[#F7F7F6] transition-colors"
           >
             Import Centre Home
           </Link>

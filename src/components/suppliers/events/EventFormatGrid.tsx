@@ -27,7 +27,7 @@ const FORMATS: EventFormat[] = [
     number: '01',
     title: 'Meet the Supplier',
     discipline: 'REGIONAL SHOWCASE',
-    description: 'Regional sessions introducing specialist contractors, niche trade experts, EntireFM operations managers, and relevant commercial property professionals.',
+    description: 'Regional sessions introducing specialist contractors, niche trade experts, TAFM operations managers, and relevant commercial property professionals.',
     typicalAudience: 'Contractors, specialists, facilities managers, property directors',
     exampleTopic: 'Specialist high-level access & rope access innovations in commercial FM',
     icon: Users,
@@ -47,7 +47,7 @@ const FORMATS: EventFormat[] = [
     discipline: 'PROCUREMENT CLARITY',
     description: 'Structured commercial briefings on property portfolio requirements, tender evaluation standards, work allocation frameworks, and prompt payment commitments.',
     typicalAudience: 'Approved suppliers, new applicants, trade contractors',
-    exampleTopic: 'EntireFM 2026/2027 regional work packages & RICS compliance benchmarks',
+    exampleTopic: 'TAFM 2026/2027 regional work packages & RICS compliance benchmarks',
     icon: Briefcase,
   },
   {
@@ -73,7 +73,7 @@ const FORMATS: EventFormat[] = [
     title: 'Supplier Forums',
     discipline: 'OPERATIONAL COLLABORATION',
     description: 'Interactive discussions addressing site safety standards, digital worksheet quality, first-time fix rates, and improving the supplier-client feedback loop.',
-    typicalAudience: 'Contract managers, lead technicians, EntireFM contract directors',
+    typicalAudience: 'Contract managers, lead technicians, TAFM contract directors',
     exampleTopic: 'Eliminating job sheet ambiguity & accelerating certificate sign-off in CAFM',
     icon: MessagesSquare,
   },
@@ -81,16 +81,16 @@ const FORMATS: EventFormat[] = [
     number: '07',
     title: 'Supplier Academy',
     discipline: 'DEVELOPMENT & TRAINING',
-    description: 'Hands-on development sessions covering EntireFM RAMS requirements, dynamic risk assessments, EntireCAFM mobile app workflows, and customer service standards.',
+    description: 'Hands-on development sessions covering TAFM RAMS requirements, dynamic risk assessments, TAFM CAFM mobile app workflows, and customer service standards.',
     typicalAudience: 'Front-line engineers, subcontractor supervisors, administrative teams',
-    exampleTopic: 'Mastering the EntireCAFM mobile workflow & digital compliance evidence',
+    exampleTopic: 'Mastering the TAFM CAFM mobile workflow & digital compliance evidence',
     icon: GraduationCap,
   },
   {
     number: '08',
     title: 'Industry Roundtables',
     discipline: 'EXECUTIVE DIALOGUE',
-    description: 'Invitation-led discussions bringing together property owners, asset managers, tier-1 suppliers, and EntireFM executive directors around high-level challenges.',
+    description: 'Invitation-led discussions bringing together property owners, asset managers, tier-1 suppliers, and TAFM executive directors around high-level challenges.',
     typicalAudience: 'Commercial property owners, managing agents, ESG leads, supply chain heads',
     exampleTopic: 'Decarbonising commercial plant & navigating building safety act obligations',
     icon: ShieldCheck,
@@ -99,20 +99,20 @@ const FORMATS: EventFormat[] = [
 
 export function EventFormatGrid() {
   return (
-    <section id="event-formats" className="py-20 lg:py-28 bg-[#FFFFFF] border-b border-[#E8E8E5]">
+    <section id="event-formats" className="py-20 lg:py-28 bg-[#FFFFFF] border-b border-[#E4E7ED]">
       <div className="container-custom">
         {/* Section Header */}
         <div className="max-w-2xl mb-12 space-y-4">
           <div className="inline-flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C]" />
-            <span className="text-[11px] font-bold uppercase tracking-wider text-[#EA580C]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00]" />
+            <span className="text-[11px] font-bold uppercase tracking-wider text-[#FF7A00]">
               PROGRAMME FORMATS
             </span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[#111111]">
+          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[#0b132b]">
             Eight structured ways we bring the supply chain together.
           </h2>
-          <p className="text-sm sm:text-base text-[#6D6D68] font-light leading-relaxed">
+          <p className="text-sm sm:text-base text-[#566378] font-light leading-relaxed">
             Each event format is designed around a specific type of value — technical knowledge, commercial clarity, relationship-building, or professional development. Every session has a defined structure and outcome.
           </p>
         </div>
@@ -124,46 +124,46 @@ export function EventFormatGrid() {
             return (
               <div
                 key={format.number}
-                className="group relative p-6 rounded-[8px] bg-[#FAFAF8] border border-[#E8E8E5] hover:border-[#EA580C]/30 hover:bg-[#FFFFFF] transition-all duration-300 flex flex-col gap-4"
+                className="group relative p-6 rounded-[8px] bg-[#FBFBFA] border border-[#E4E7ED] hover:border-[#FF7A00]/30 hover:bg-[#FFFFFF] transition-all duration-300 flex flex-col gap-4"
               >
                 {/* Header Row */}
                 <div className="flex items-start justify-between">
-                  <div className="p-2.5 rounded-[6px] bg-[#FFFFFF] border border-[#E8E8E5] group-hover:bg-[#EA580C]/10 group-hover:border-[#EA580C]/20 transition-colors">
-                    <Icon className="w-5 h-5 text-[#6D6D68] group-hover:text-[#EA580C] transition-colors" />
+                  <div className="p-2.5 rounded-[6px] bg-[#FFFFFF] border border-[#E4E7ED] group-hover:bg-[#FF7A00]/10 group-hover:border-[#FF7A00]/20 transition-colors">
+                    <Icon className="w-5 h-5 text-[#566378] group-hover:text-[#FF7A00] transition-colors" />
                   </div>
-                  <span className="text-[10px] font-bold tabular-nums tracking-widest text-[#CCCCCC] group-hover:text-[#EA580C] transition-colors">
+                  <span className="text-[10px] font-bold tabular-nums tracking-widest text-[#CCCCCC] group-hover:text-[#FF7A00] transition-colors">
                     {format.number}
                   </span>
                 </div>
 
                 {/* Content */}
                 <div className="flex flex-col gap-1.5 flex-1">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#EA580C]">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#FF7A00]">
                     {format.discipline}
                   </span>
-                  <h3 className="text-sm font-semibold text-[#111111] leading-snug">
+                  <h3 className="text-sm font-semibold text-[#0b132b] leading-snug">
                     {format.title}
                   </h3>
-                  <p className="text-xs text-[#6D6D68] font-light leading-relaxed">
+                  <p className="text-xs text-[#566378] font-light leading-relaxed">
                     {format.description}
                   </p>
                 </div>
 
                 {/* Footer */}
-                <div className="pt-3 border-t border-[#E8E8E5] space-y-2">
+                <div className="pt-3 border-t border-[#E4E7ED] space-y-2">
                   <div>
                     <span className="text-[10px] font-bold uppercase tracking-wider text-[#AAAAAA] block mb-0.5">
                       Audience
                     </span>
-                    <span className="text-[11px] text-[#6D6D68] font-light leading-snug">
+                    <span className="text-[11px] text-[#566378] font-light leading-snug">
                       {format.typicalAudience}
                     </span>
                   </div>
                   <div>
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-[#EA580C]/70 block mb-0.5">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-[#FF7A00]/70 block mb-0.5">
                       Example Topic
                     </span>
-                    <span className="text-[11px] text-[#111111] font-normal italic leading-snug">
+                    <span className="text-[11px] text-[#0b132b] font-normal italic leading-snug">
                       &ldquo;{format.exampleTopic}&rdquo;
                     </span>
                   </div>

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM FINAL OPERATIONAL TRUTH COMMISSIONING TEST
+ * TAFM FINAL OPERATIONAL TRUTH COMMISSIONING TEST
  * ===================================================
  * Verifies the two final operational truth requirements:
  *   1. SLA Target Provenance (Contract hierarchy -> Service -> Configured Fallback -> NOT_CONFIGURED)
@@ -45,7 +45,7 @@ import {
 
 async function runFinalOperationalTruthSuite() {
   console.log('\n═══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM FINAL OPERATIONAL TRUTH VERIFICATION');
+  console.log('  TAFM FINAL OPERATIONAL TRUTH VERIFICATION');
   console.log('═══════════════════════════════════════════════════════════════\n');
 
   // ──────────────────────────────────────────────────────────────

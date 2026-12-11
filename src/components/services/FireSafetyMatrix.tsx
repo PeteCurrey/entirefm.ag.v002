@@ -26,8 +26,8 @@ const FIRE_DISCIPLINES: FireDiscipline[] = [
     category: 'ACTIVE DETECTION & ALERTING',
     headline: 'Multi-sensor detection, manual call points, and networked control panels.',
     description: 'Quarterly and annual inspection of optical smoke sensors, rate-of-rise heat detectors, aspirating smoke detection (VESDA), sounder beacon circuits, and auxiliary cause-and-effect interfaces.',
-    imageSrc: '/images/editorial/entirefm-access-control-install-2000w.webp',
-    imageAlt: 'EntireFM engineer commissioning commercial addressable fire alarm panel and control wiring',
+    imageSrc: '/images/tafm/tafm-security-access-control.jpg',
+    imageAlt: 'TAFM engineer commissioning commercial addressable fire alarm panel and control wiring',
     testedElements: [
       'Addressable Loop Impedance & Voltage Verification',
       'Aspirating Smoke Detection (VESDA) Pipework Transit Time',
@@ -44,8 +44,8 @@ const FIRE_DISCIPLINES: FireDiscipline[] = [
     category: 'EGRESS ILLUMINATION & LIFE SAFETY',
     headline: 'Statutory 3-hour annual battery discharge audits and illuminated exit routes.',
     description: 'Comprehensive monthly functional flick tests and full statutory 3-hour battery discharge audits. Luminaire replacement, lux level verification along designated escape corridors, and digital logbook certification.',
-    imageSrc: '/images/editorial/entirefm-distribution-board-testing-2000w.webp',
-    imageAlt: 'EntireFM engineer testing commercial emergency lighting battery circuits',
+    imageSrc: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
+    imageAlt: 'TAFM engineer testing commercial emergency lighting battery circuits',
     testedElements: [
       '3-Hour Full Duration Battery Discharge Test',
       'Maintained & Non-Maintained LED Luminaire Lux Levels',
@@ -62,8 +62,8 @@ const FIRE_DISCIPLINES: FireDiscipline[] = [
     category: 'PASSIVE FIRE CONTAINMENT',
     headline: 'Fusible link drop tests, motorized dampers, and structural barrier integrity.',
     description: 'Physical inspection and drop testing of HVAC fire and smoke dampers located in compartment walls, verifying spring return actuation, microswitch feedback to BMS, and cleaning of accumulated debris.',
-    imageSrc: '/images/editorial/entirefm-hvac-thermal-survey-2000w.webp',
-    imageAlt: 'EntireFM technician inspecting commercial ventilation ductwork and motorized fire damper',
+    imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+    imageAlt: 'TAFM technician inspecting commercial ventilation ductwork and motorized fire damper',
     testedElements: [
       'Spring-Loaded & Motorized Fire Damper Release Verification',
       'Thermal Fusible Link Condition & Replacement',
@@ -80,8 +80,8 @@ const FIRE_DISCIPLINES: FireDiscipline[] = [
     category: 'FIRE SUPPRESSION & BRIGADE ACCESS',
     headline: 'Hydraulic riser pressurisation, server room gas suppression, and sprinkler valve checks.',
     description: 'Hydrostatic pressure testing of dry risers to 12 bar, flow rate audits on wet riser pumps, and weight verification of gaseous fire suppression cylinders (FM-200, Novec 1230, IG-55) in critical server and archive rooms.',
-    imageSrc: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
-    imageAlt: 'EntireFM engineers inspecting critical plant suppression and distribution infrastructure',
+    imageSrc: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
+    imageAlt: 'TAFM engineers inspecting critical plant suppression and distribution infrastructure',
     testedElements: [
       'Hydrostatic 12-Bar Pressure Testing of Dry Riser Inlets & Landing Valves',
       'Clean Agent Suppression Cylinder Weight & Pressure Checks',
@@ -94,12 +94,12 @@ const FIRE_DISCIPLINES: FireDiscipline[] = [
   {
     id: 'digital-logbook',
     number: '05',
-    name: 'EntireCAFM Fire Safety Register & Golden Thread',
+    name: 'TAFM CAFM Fire Safety Register & Golden Thread',
     category: 'STATUTORY COMPLIANCE ARCHIVE',
     headline: 'Auditable digital fire safety registers aligning with the Building Safety Act.',
-    description: 'Every test result, engineer certificate, defect remedial, and fire risk assessment (FRA) action item is timestamped and archived digitally in EntireCAFM, providing instant proof of duty-holder compliance.',
-    imageSrc: '/images/editorial/entirefm-client-review-2000w.webp',
-    imageAlt: 'EntireFM compliance manager reviewing digital fire safety logbook with commercial client',
+    description: 'Every test result, engineer certificate, defect remedial, and fire risk assessment (FRA) action item is timestamped and archived digitally in TAFM CAFM, providing instant proof of duty-holder compliance.',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    imageAlt: 'TAFM compliance manager reviewing digital fire safety logbook with commercial client',
     testedElements: [
       'Digital Certificate Vault with Timestamped Engineer Sign-Off',
       'Fire Risk Assessment (FRA) Action Plan Tracking',
@@ -133,7 +133,7 @@ export function FireSafetyMatrix() {
             The Fire Safety & Life-Safety Matrix
           </h2>
           <p className="mt-4 text-sm sm:text-base text-brand-mist/75 font-light leading-relaxed">
-            Statutory fire compliance is zero-tolerance. From addressable sensor arrays and 3-hour emergency lighting discharge tests to damper drops and digital golden thread archives, explore how EntireFM protects your estate and duty holders.
+            Statutory fire compliance is zero-tolerance. From addressable sensor arrays and 3-hour emergency lighting discharge tests to damper drops and digital golden thread archives, explore how TAFM protects your estate and duty holders.
           </p>
         </div>
 

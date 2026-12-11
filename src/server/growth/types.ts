@@ -1,5 +1,5 @@
 /**
- * ENTIREFM GROWTH & CONVERSION INTELLIGENCE TYPES
+ * TAFM GROWTH & CONVERSION INTELLIGENCE TYPES
  * ===============================================
  */
 

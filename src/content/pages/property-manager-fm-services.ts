@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/property-manager-fm-services",
-  "title": "Property Manager Facilities Management | Commercial Surveyors FM | Entire FM",
+  "title": "Property Manager Facilities Management | Commercial Surveyors FM | TAFM",
   "metaDescription": "Integrated facilities management tailored for commercial managing agents and institutional landlords. Digital compliance dashboards, service charge control, and tenant liaison.",
   "h1": "Facilities Management for Property Managers & Surveyors",
   "eyebrow": "Managing Agent Scope",
   "heroIntro": "Transparent, multi-disciplinary facilities management built specifically for commercial managing agents, surveyors, and property management companies. Digital compliance, SLA tracking, and service charge efficiency.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
   "historicIntent": "Historic commercial search intent for property manager fm services",
   "primaryIntent": "property manager fm services services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Empowering Managing Agents with Total Compliance Visibility",
-      "body": "Managing agents face constant pressure to protect asset value, reduce service charges, and satisfy tenant demands. EntireFM acts as your reliable delivery partner, taking direct responsibility for statutory compliance across your entire commercial portfolio."
+      "body": "Managing agents face constant pressure to protect asset value, reduce service charges, and satisfy tenant demands. TAFM acts as your reliable delivery partner, taking direct responsibility for statutory compliance across your entire commercial portfolio."
     }
   ],
   "capabilities": [

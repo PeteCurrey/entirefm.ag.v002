@@ -26,7 +26,7 @@ export interface NewsArticle {
   title: string;
   standfirst: string;
   bodyParagraphs?: string[];
-  whyItMatters?: string; // EntireFM Editorial Interpretation
+  whyItMatters?: string; // TAFM Editorial Interpretation
   category: NewsCategory;
   topics: string[];
   publishedAt: string; // ISO 8601 string

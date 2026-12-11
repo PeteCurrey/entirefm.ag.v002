@@ -1,10 +1,10 @@
 /**
- * ENTIREFM XERO INVOICE SYNCHRONISATION SERVICE
+ * TAFM XERO INVOICE SYNCHRONISATION SERVICE
  * ==============================================
- * Idempotent, auditable synchronisation of EntireCAFM client invoices → Xero ACCREC invoices.
+ * Idempotent, auditable synchronisation of TAFM CAFM client invoices → Xero ACCREC invoices.
  *
  * Core guarantees:
- * - EntireCAFM invoice is the authoritative source of truth
+ * - TAFM CAFM invoice is the authoritative source of truth
  * - Duplicate Xero invoices are prevented via xero_invoice_id + InvoiceNumber idempotency check
  * - Sales tax rates are dynamically discovered and verified against connected Xero organisation
  * - Purchase/input tax codes (e.g. CAPEXINPUT) are strictly rejected
@@ -84,7 +84,7 @@ export function getInvoiceSyncStatus(invoice: any): CafmSyncStatus {
 }
 
 /**
- * Idempotently synchronises a single EntireCAFM client invoice to a Xero ACCREC invoice.
+ * Idempotently synchronises a single TAFM CAFM client invoice to a Xero ACCREC invoice.
  */
 export async function syncInvoiceToXero(params: {
   invoiceId: string;
@@ -99,7 +99,7 @@ export async function syncInvoiceToXero(params: {
     `client_invoices?id=eq.${encodeURIComponent(params.invoiceId)}&select=*&limit=1`
   );
   if (invErr || !invoices || invoices.length === 0) {
-    return fail(params.invoiceId, idempotencyKey, 'CLIENT_INVOICE', `Invoice ${params.invoiceId} not found in EntireCAFM.`);
+    return fail(params.invoiceId, idempotencyKey, 'CLIENT_INVOICE', `Invoice ${params.invoiceId} not found in TAFM CAFM.`);
   }
 
   const invoice = invoices[0];
@@ -262,7 +262,7 @@ export async function syncInvoiceToXero(params: {
       );
     }
 
-    // 14. Update EntireCAFM invoice with Xero references
+    // 14. Update TAFM CAFM invoice with Xero references
     await dbQuery(`client_invoices?id=eq.${encodeURIComponent(params.invoiceId)}`, {
       method: 'PATCH',
       body: {

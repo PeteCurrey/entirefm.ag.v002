@@ -16,7 +16,7 @@ import {
   Zap,
 } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Newsletter & Audience Dashboard | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Newsletter & Audience Dashboard | TAFM Admin' };
 
 export default async function NewsletterDashboardPage() {
   const { subscribers } = await listSubscribers({ limit: 500 });
@@ -35,7 +35,7 @@ export default async function NewsletterDashboardPage() {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <span className="text-[11px] uppercase tracking-widest text-pink-400 font-light">
+          <span className="text-[11px] uppercase tracking-widest text-brand-electric-bright font-light">
             AUDIENCE &amp; CONTENT DISTRIBUTION
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">The FM Briefing Dashboard</h1>
@@ -46,7 +46,7 @@ export default async function NewsletterDashboardPage() {
         <div className="flex gap-2">
           <Link
             href="/admin/newsletter/new"
-            className="text-xs bg-pink-600 hover:bg-pink-500 text-white font-light px-3.5 py-2 rounded-lg flex items-center gap-1.5 shadow-sm transition-colors"
+            className="text-xs bg-brand-indigo hover:bg-brand-electric text-white font-light px-3.5 py-2 rounded-lg flex items-center gap-1.5 shadow-sm transition-colors"
           >
             <Mail className="h-3.5 w-3.5" /> Compose Campaign
           </Link>
@@ -77,7 +77,7 @@ export default async function NewsletterDashboardPage() {
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5">
           <div className="flex items-center justify-between text-zinc-400 text-xs">
             <span>Active Subscribers</span>
-            <Users className="h-4 w-4 text-pink-400" />
+            <Users className="h-4 w-4 text-brand-electric-bright" />
           </div>
           <div className="mt-2 text-2xl font-extralight text-white">{activeSubscribers}</div>
           <div className="mt-1 text-[11px] text-zinc-500">
@@ -116,7 +116,7 @@ export default async function NewsletterDashboardPage() {
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5">
           <div className="flex items-center justify-between text-zinc-400 text-xs">
             <span>Domain Auth (SPF/DKIM)</span>
-            <ShieldCheck className="h-4 w-4 text-purple-400" />
+            <ShieldCheck className="h-4 w-4 text-brand-electric-bright" />
           </div>
           <div className="mt-2 text-sm font-normal text-white">
             {domainAuth.canSend ? (
@@ -141,7 +141,7 @@ export default async function NewsletterDashboardPage() {
               </h3>
               <Link
                 href="/admin/newsletter/campaigns"
-                className="text-xs text-pink-400 hover:text-pink-300 font-light"
+                className="text-xs text-brand-electric-bright hover:text-brand-purple font-light"
               >
                 View all campaigns &rarr;
               </Link>
@@ -156,7 +156,7 @@ export default async function NewsletterDashboardPage() {
                 {draftCampaigns.map((camp) => (
                   <div key={camp.id} className="py-4 flex items-center justify-between gap-4">
                     <div>
-                      <span className="text-[10px] font-normal uppercase px-2 py-0.5 rounded bg-pink-950/60 text-pink-300 border border-pink-800/40">
+                      <span className="text-[10px] font-normal uppercase px-2 py-0.5 rounded bg-brand-magenta/60 text-brand-purple border border-brand-magenta/40">
                         {camp.status}
                       </span>
                       <h4 className="text-sm font-normal text-white mt-1.5">{camp.name}</h4>
@@ -180,9 +180,9 @@ export default async function NewsletterDashboardPage() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <Link
               href="/admin/blog/distribution"
-              className="p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:border-pink-500/40 transition-all block group"
+              className="p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:border-brand-electric/40 transition-all block group"
             >
-              <h4 className="text-xs font-normal text-white group-hover:text-pink-300 flex items-center gap-1.5">
+              <h4 className="text-xs font-normal text-white group-hover:text-brand-purple flex items-center gap-1.5">
                 LinkedIn Syndication <ArrowRight className="h-3 w-3" />
               </h4>
               <p className="text-[11px] text-zinc-400 mt-1">Generate authoritative B2B LinkedIn drafts from published articles.</p>
@@ -224,7 +224,7 @@ export default async function NewsletterDashboardPage() {
                 type="submit"
                 className="w-full bg-zinc-800 hover:bg-zinc-700 text-white text-xs font-normal py-2.5 px-4 rounded-lg border border-zinc-700 flex items-center justify-center gap-2"
               >
-                <Zap className="h-3.5 w-3.5 text-pink-400" />
+                <Zap className="h-3.5 w-3.5 text-brand-electric-bright" />
                 Generate Issue 01 Draft Now
               </button>
             </form>

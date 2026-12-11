@@ -4,7 +4,7 @@ import { getCurrentSession } from '@/server/identity';
 import { AdminAccessDeniedClient } from '@/components/admin/auth/AdminAccessDeniedClient';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Access Denied · EntireFM Control Plane' },
+  title: { absolute: 'Access Denied · TAFM Control Plane' },
   robots: { index: false, follow: false, nocache: true },
 };
 

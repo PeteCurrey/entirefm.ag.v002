@@ -1,18 +1,18 @@
-# ENTIRE FACILITIES MANAGEMENT — SEO GLOSSARY ESTATE SPECIFICATION
+# TOTAL ASSURED FACILITIES MANAGEMENT — SEO GLOSSARY ESTATE SPECIFICATION
 
 ## Overview
-The EntireFM Facilities Management Glossary is a high-value technical reference estate providing authoritative, plain-English definitions of facilities management, M&E engineering, SFG20 planned preventative maintenance, and statutory compliance terminology.
+The TAFM Facilities Management Glossary is a high-value technical reference estate providing authoritative, plain-English definitions of facilities management, M&E engineering, SFG20 planned preventative maintenance, and statutory compliance terminology.
 
 The estate consists of:
 1. **National Hub**: `/facilities-management-glossary` (A–Z index of 24 core FM definitions, live search filter, DefinedTermSet structured data, and regional market directory).
-2. **21 Location-Specific Hubs**: `/facilities-management-glossary-[location]` across all 21 approved primary markets in the EntireFM Route Registry.
+2. **21 Location-Specific Hubs**: `/facilities-management-glossary-[location]` across all 21 approved primary markets in the TAFM Route Registry.
 
 ---
 
 ## URL & Routing Governance
 - **Authority**: `config/route-registry.json`
 - **Sitemap Group**: `glossary` (`/sitemaps/glossary.xml` and index at `/sitemap.xml`)
-- **Canonical Strategy**: Self-canonicalizing (`https://www.entirefm.com/facilities-management-glossary...`)
+- **Canonical Strategy**: Self-canonicalizing (`https://www.tafm.co.uk/facilities-management-glossary...`)
 - **Indexing Status**: `index, follow` across all 22 glossary routes.
 - **Main Nav Isolation**: Commercial mega-menu preserved; glossary routes linked from Resources, FAQs, Footer, Location pages, HTML sitemap, and XML sitemaps.
 

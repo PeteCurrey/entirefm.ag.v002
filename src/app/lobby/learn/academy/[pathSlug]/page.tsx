@@ -14,12 +14,12 @@ export async function generateMetadata(
 
   if (!path) {
     return {
-      title: 'Path Not Found | EntireFM Academy',
+      title: 'Path Not Found | TAFM Academy',
     };
   }
 
   return {
-    title: `${path.title} | LEARN · EntireFM Academy`,
+    title: `${path.title} | LEARN · TAFM Academy`,
     description: path.description,
     alternates: {
       canonical: `${PRODUCTION_CANONICAL_HOST}/lobby/learn/academy/${path.slug}`,

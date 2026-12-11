@@ -13,7 +13,7 @@ import { redirect } from 'next/navigation';
 import ClientQuotesClient from './ClientQuotesClient';
 
 export const metadata: Metadata = {
-  title: 'Quotes & Approvals | Client Portal — EntireFM',
+  title: { absolute: 'Quotes & Approvals | Client Portal — TAFM' },
   description: 'Review and approve quotations and extra works scopes.',
 };
 

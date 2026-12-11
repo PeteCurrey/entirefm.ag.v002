@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CANONICAL COMPETENCY & QUALIFICATION FRAMEWORK (CP-04)
+ * TAFM CANONICAL COMPETENCY & QUALIFICATION FRAMEWORK (CP-04)
  * ===============================================================
  * Canonical definition of trades, competencies, qualifications,
  * training modules, and prerequisite rules for supply-chain assurance.
@@ -252,11 +252,11 @@ export const CANONICAL_TRAINING_COURSES: CanonicalTrainingDef[] = [
   },
   {
     code: 'ENTIREFM_INDUCTION',
-    name: 'EntireFM Supply Chain Operative Induction',
+    name: 'TAFM Supply Chain Operative Induction',
     category: 'INDUCTION',
     renewalIntervalMonths: 24,
     mandatoryForTrades: ['ALL'],
-    description: 'EntireFM site operating rules, customer service standards, CAFM mobile workflow, and zero-defect policy.',
+    description: 'TAFM site operating rules, customer service standards, CAFM mobile workflow, and zero-defect policy.',
   },
 ];
 

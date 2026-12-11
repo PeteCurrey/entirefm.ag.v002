@@ -66,7 +66,7 @@ const OEM_DISCIPLINES: OemDiscipline[] = [
     partnershipPillars: [
       'Flue gas analysis calibrated directly to manufacturer stoichiometric curves',
       'Early access to hybrid heat pump replacement specifications',
-      'Manufacturer technical bulletins integrated directly into EntireCAFM asset logs',
+      'Manufacturer technical bulletins integrated directly into TAFM CAFM asset logs',
     ],
     engineerTraining: 'Gas Safe commercial core (COCN1, CIGA1, CDGA1) + manufacturer courses.',
     warrantyProtection: 'Manufacturer commissioning sign-off for extended 5–10 year warranty packages.',
@@ -108,7 +108,7 @@ const OEM_DISCIPLINES: OemDiscipline[] = [
     partnershipPillars: [
       'Official engineering licensing and controller firmware security patches',
       'Standardized open-protocol integration preventing proprietary vendor lock-in',
-      'Direct sensor-to-cloud telemetry pipelines into EntireFM energy analytics',
+      'Direct sensor-to-cloud telemetry pipelines into TAFM energy analytics',
     ],
     engineerTraining: 'Certified Trend / Niagara N4 Advanced Systems Integrator engineers.',
     warrantyProtection: 'Authorised software upgrades protecting controller firmware integrity.',
@@ -130,7 +130,7 @@ export function OemDisciplineGrid() {
             Engineering Partnerships Across Core Plant Disciplines
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-            EntireFM maintains collaborative technical relationships with equipment manufacturers and tier-1 OEMs to guarantee factory-standard maintenance, genuine parts, and warranty integrity.
+            TAFM maintains collaborative technical relationships with equipment manufacturers and tier-1 OEMs to guarantee factory-standard maintenance, genuine parts, and warranty integrity.
           </p>
         </div>
 

@@ -1,7 +1,7 @@
 # Automated FM Editorial Engine
 
 ## Overview
-The EntireFM Automated Editorial Engine discovers, scores, verifies, and drafts 3–5 high-quality FM trade articles every week.
+The TAFM Automated Editorial Engine discovers, scores, verifies, and drafts 3–5 high-quality FM trade articles every week.
 
 ## Quality Gate: `WEEKLY_QUALITY_GATE_NOT_MET`
 If the topic discovery engine cannot find at least 3 genuine, highly relevant, and collision-free industry topics, the cycle logs `WEEKLY_QUALITY_GATE_NOT_MET` and halts execution.

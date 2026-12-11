@@ -17,7 +17,7 @@ interface ToolConversionCTAProps {
 export function ToolConversionCTA({
   toolName,
   heading = 'Require formal on-site asset verification?',
-  subheading = 'EntireFM provides physical asset surveys, statutory logbooks, and verified planned maintenance regimes across UK commercial portfolios.',
+  subheading = 'TAFM provides physical asset surveys, statutory logbooks, and verified planned maintenance regimes across UK commercial portfolios.',
   primaryActionLabel = 'Request Engineering Survey',
   primaryActionHref = '/contact-us#enquiry',
   secondaryActionLabel = 'Speak with Technical Operations',

@@ -32,13 +32,13 @@ const WIX_ESTATES = [
   { id: 'g2', label: 'Wix generation 2', base: 'https://petercurrey.wixstudio.com/efmsut17724', prefix: '/efmsut17724' },
 ];
 
-const PRODUCTION = 'https://www.entirefm.com';
-const UA = 'Mozilla/5.0 (compatible; EntireFM-migration-audit/1.0)';
+const PRODUCTION = 'https://www.tafm.co.uk';
+const UA = 'Mozilla/5.0 (compatible; TAFM-migration-audit/1.0)';
 
 /**
  * Verified non-pages. Every entry was fetched and returned either the Wix 404
  * page or a hard 404 — they are Wix editor templates, uninstalled members-area
- * routes, platform internals, or unused demo content, never EntireFM pages.
+ * routes, platform internals, or unused demo content, never TAFM pages.
  * See scripts/recover-orphan-wix-pages.js for the full record.
  */
 const TEMPLATE_JUNK = new Set([

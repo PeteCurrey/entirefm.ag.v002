@@ -139,7 +139,7 @@ export function ContractorApplicationWizard() {
         <div className="p-6 bg-white border border-slate-200 rounded-sm max-w-lg mx-auto text-left space-y-3 text-xs">
           <div className="flex items-center justify-between border-b border-slate-100 pb-2">
             <span className="text-slate-500">Selected Membership:</span>
-            <span className="font-semibold text-slate-900">EntireFM Supplier Membership (£95+VAT/yr)</span>
+            <span className="font-semibold text-slate-900">TAFM Supplier Membership (£95+VAT/yr)</span>
           </div>
           <div className="flex items-center justify-between border-b border-slate-100 pb-2">
             <span className="text-slate-500">Contact Email:</span>
@@ -177,7 +177,7 @@ export function ContractorApplicationWizard() {
       <div className="bg-slate-900 text-white p-6 sm:p-8 border-b border-slate-800 space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="space-y-1">
-            <span className="text-[10px] font-mono text-[#EA580C] uppercase tracking-wider font-semibold">
+            <span className="text-[10px] font-mono text-[#FF7A00] uppercase tracking-wider font-semibold">
               STEP {step} OF 4 // CONTRACTOR QUALIFICATION
             </span>
             <h3 className="text-xl sm:text-2xl font-light text-white">
@@ -194,7 +194,7 @@ export function ContractorApplicationWizard() {
                 key={s}
                 className={`w-8 h-8 rounded-sm text-xs font-mono flex items-center justify-center transition-colors ${
                   step === s
-                    ? "bg-[#EA580C] text-white font-bold"
+                    ? "bg-[#FF7A00] text-white font-bold"
                     : step > s
                     ? "bg-emerald-600 text-white"
                     : "bg-slate-800 text-slate-400"
@@ -222,7 +222,7 @@ export function ContractorApplicationWizard() {
                   placeholder="e.g. Apex Electrical & Mechanical Ltd"
                   value={formData.companyName}
                   onChange={(e) => updateField("companyName", e.target.value)}
-                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#EA580C] focus:outline-none text-slate-900"
+                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#FF7A00] focus:outline-none text-slate-900"
                 />
               </div>
 
@@ -235,7 +235,7 @@ export function ContractorApplicationWizard() {
                   placeholder="e.g. 12345678"
                   value={formData.companyNumber}
                   onChange={(e) => updateField("companyNumber", e.target.value)}
-                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#EA580C] focus:outline-none text-slate-900"
+                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#FF7A00] focus:outline-none text-slate-900"
                 />
               </div>
 
@@ -246,7 +246,7 @@ export function ContractorApplicationWizard() {
                 <select
                   value={formData.tradingType}
                   onChange={(e) => updateField("tradingType", e.target.value as any)}
-                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#EA580C] focus:outline-none text-slate-900 bg-white"
+                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#FF7A00] focus:outline-none text-slate-900 bg-white"
                 >
                   <option value="Limited Company">Limited Company (Ltd)</option>
                   <option value="Sole Trader / Partnership">Sole Trader / Partnership</option>
@@ -264,7 +264,7 @@ export function ContractorApplicationWizard() {
                   placeholder="e.g. David Walker"
                   value={formData.contactName}
                   onChange={(e) => updateField("contactName", e.target.value)}
-                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#EA580C] focus:outline-none text-slate-900"
+                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#FF7A00] focus:outline-none text-slate-900"
                 />
               </div>
 
@@ -278,7 +278,7 @@ export function ContractorApplicationWizard() {
                   placeholder="e.g. info@apexelectrical.co.uk"
                   value={formData.contactEmail}
                   onChange={(e) => updateField("contactEmail", e.target.value)}
-                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#EA580C] focus:outline-none text-slate-900"
+                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#FF7A00] focus:outline-none text-slate-900"
                 />
               </div>
 
@@ -292,7 +292,7 @@ export function ContractorApplicationWizard() {
                   placeholder="e.g. 0114 200 0000"
                   value={formData.contactPhone}
                   onChange={(e) => updateField("contactPhone", e.target.value)}
-                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#EA580C] focus:outline-none text-slate-900"
+                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#FF7A00] focus:outline-none text-slate-900"
                 />
               </div>
 
@@ -306,7 +306,7 @@ export function ContractorApplicationWizard() {
                   placeholder="e.g. S1 2HE or M1 1AE"
                   value={formData.postcode}
                   onChange={(e) => updateField("postcode", e.target.value.toUpperCase())}
-                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#EA580C] focus:outline-none text-slate-900 font-mono"
+                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#FF7A00] focus:outline-none text-slate-900 font-mono"
                 />
               </div>
             </div>
@@ -329,7 +329,7 @@ export function ContractorApplicationWizard() {
                 <select
                   value={formData.primaryTrade}
                   onChange={(e) => updateField("primaryTrade", e.target.value)}
-                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#EA580C] focus:outline-none text-slate-900 bg-white"
+                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#FF7A00] focus:outline-none text-slate-900 bg-white"
                 >
                   {TRADES_LIST.map((t) => (
                     <option key={t.id} value={t.id}>
@@ -353,14 +353,14 @@ export function ContractorApplicationWizard() {
                         onClick={() => toggleSecondaryTrade(t.id)}
                         className={`p-3 rounded-sm border text-left flex items-center justify-between transition-colors ${
                           isChecked
-                            ? "bg-[#EA580C]/5 border-[#EA580C] text-slate-900 font-medium"
-                            : "bg-[#FAFAF8] border-slate-200 text-slate-600 hover:border-slate-300"
+                            ? "bg-[#FF7A00]/5 border-[#FF7A00] text-slate-900 font-medium"
+                            : "bg-[#FBFBFA] border-slate-200 text-slate-600 hover:border-slate-300"
                         }`}
                       >
                         <span>{t.label}</span>
                         <div
                           className={`w-4 h-4 rounded-xs border flex items-center justify-center ${
-                            isChecked ? "bg-[#EA580C] border-[#EA580C] text-white" : "border-slate-300 bg-white"
+                            isChecked ? "bg-[#FF7A00] border-[#FF7A00] text-white" : "border-slate-300 bg-white"
                           }`}
                         >
                           {isChecked && <Check className="w-3 h-3" />}
@@ -379,7 +379,7 @@ export function ContractorApplicationWizard() {
                   <select
                     value={formData.travelRadius}
                     onChange={(e) => updateField("travelRadius", e.target.value as any)}
-                    className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#EA580C] focus:outline-none text-slate-900 bg-white"
+                    className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#FF7A00] focus:outline-none text-slate-900 bg-white"
                   >
                     <option value="15">Up to 15 miles from base</option>
                     <option value="30">Up to 30 miles from base (Recommended)</option>
@@ -389,12 +389,12 @@ export function ContractorApplicationWizard() {
                 </div>
 
                 <div className="space-y-1.5 flex flex-col justify-end">
-                  <label className="p-3 border border-slate-200 rounded-sm bg-[#FAFAF8] flex items-center gap-3 cursor-pointer">
+                  <label className="p-3 border border-slate-200 rounded-sm bg-[#FBFBFA] flex items-center gap-3 cursor-pointer">
                     <input
                       type="checkbox"
                       checked={formData.has247Emergency}
                       onChange={(e) => updateField("has247Emergency", e.target.checked)}
-                      className="w-4 h-4 text-[#EA580C] rounded-xs"
+                      className="w-4 h-4 text-[#FF7A00] rounded-xs"
                     />
                     <span className="font-semibold text-slate-900">
                       We offer 24/7 reactive emergency call-out
@@ -429,7 +429,7 @@ export function ContractorApplicationWizard() {
                 <select
                   value={formData.publicLiability}
                   onChange={(e) => updateField("publicLiability", e.target.value as any)}
-                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#EA580C] focus:outline-none text-slate-900 bg-white"
+                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#FF7A00] focus:outline-none text-slate-900 bg-white"
                 >
                   <option value="£5,000,000">£5,000,000 (Standard Commercial)</option>
                   <option value="£10,000,000">£10,000,000 (High-Hazard / Corporate)</option>
@@ -444,7 +444,7 @@ export function ContractorApplicationWizard() {
                 <select
                   value={formData.employersLiability ? "yes" : "exempt"}
                   onChange={(e) => updateField("employersLiability", e.target.value === "yes")}
-                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#EA580C] focus:outline-none text-slate-900 bg-white"
+                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#FF7A00] focus:outline-none text-slate-900 bg-white"
                 >
                   <option value="yes">Yes (£10M policy active)</option>
                   <option value="exempt">Exempt (Sole Director, no other employees)</option>
@@ -460,7 +460,7 @@ export function ContractorApplicationWizard() {
                   placeholder="e.g. SafeContractor, CHAS, Constructionline Gold"
                   value={formData.ssipScheme}
                   onChange={(e) => updateField("ssipScheme", e.target.value)}
-                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#EA580C] focus:outline-none text-slate-900"
+                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#FF7A00] focus:outline-none text-slate-900"
                 />
               </div>
 
@@ -473,7 +473,7 @@ export function ContractorApplicationWizard() {
                   placeholder="e.g. NICEIC, Gas Safe, Refcom, BAFE, BICSc"
                   value={formData.tradeAccreditation}
                   onChange={(e) => updateField("tradeAccreditation", e.target.value)}
-                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#EA580C] focus:outline-none text-slate-900"
+                  className="w-full p-3 border border-slate-300 rounded-sm focus:border-[#FF7A00] focus:outline-none text-slate-900"
                 />
               </div>
             </div>
@@ -503,7 +503,7 @@ export function ContractorApplicationWizard() {
         {step === 4 && (
           <form onSubmit={handleSubmit} className="space-y-6">
             <div className="space-y-4 text-xs">
-              <div className="border border-slate-200 rounded-sm p-5 bg-[#FAFAF8] space-y-3">
+              <div className="border border-slate-200 rounded-sm p-5 bg-[#FBFBFA] space-y-3">
                 <h4 className="font-semibold text-slate-900 text-sm border-b border-slate-200 pb-2">
                   Application Summary
                 </h4>
@@ -538,7 +538,7 @@ export function ContractorApplicationWizard() {
                   <div>
                     <span className="text-slate-500 block">Supplier Membership:</span>
                     <span className="font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-sm inline-block">
-                      EntireFM Supplier Membership (£95+VAT/yr)
+                      TAFM Supplier Membership (£95+VAT/yr)
                     </span>
                   </div>
                 </div>
@@ -551,10 +551,10 @@ export function ContractorApplicationWizard() {
                     required
                     checked={formData.agreedToTerms}
                     onChange={(e) => updateField("agreedToTerms", e.target.checked)}
-                    className="w-4 h-4 text-[#EA580C] rounded-xs mt-0.5"
+                    className="w-4 h-4 text-[#FF7A00] rounded-xs mt-0.5"
                   />
                   <span className="text-slate-700 text-xs font-light leading-relaxed">
-                    I confirm that the information provided is accurate, that our business holds the declared insurance and accreditations, and I understand that membership (£95+VAT/yr) provides access to the EntireFM Supplier Platform operating environment with merit-based work order eligibility.
+                    I confirm that the information provided is accurate, that our business holds the declared insurance and accreditations, and I understand that membership (£95+VAT/yr) provides access to the TAFM Supplier Platform operating environment with merit-based work order eligibility.
                   </span>
                 </label>
               </div>

@@ -1,10 +1,10 @@
 # Supabase Authentication — URL Configuration
 
-This document defines the required Supabase Auth URL configuration for the EntireFM platform.
+This document defines the required Supabase Auth URL configuration for the TAFM platform.
 These settings must be applied in the **Supabase Dashboard → Authentication → URL Configuration**.
 
 Incorrect configuration here is the root cause of the password reset email redirecting to the homepage
-instead of the EntireFM password reset interface.
+instead of the TAFM password reset interface.
 
 ---
 
@@ -12,14 +12,14 @@ instead of the EntireFM password reset interface.
 
 | Environment | Value |
 | :--- | :--- |
-| **Production** | `https://www.entirefm.com` |
+| **Production** | `https://www.tafm.co.uk` |
 | **Local Development** | `http://localhost:3000` |
 
 Set the **Site URL** to the **production** value. Supabase uses this as the base for all auth emails
 when no `redirect_to` is provided.
 
-> **Important**: Setting Site URL to `https://www.entirefm.com/` (with trailing slash) instead of
-> `https://www.entirefm.com` can cause redirect mismatches. Use no trailing slash.
+> **Important**: Setting Site URL to `https://www.tafm.co.uk/` (with trailing slash) instead of
+> `https://www.tafm.co.uk` can cause redirect mismatches. Use no trailing slash.
 
 ---
 
@@ -31,11 +31,11 @@ Add **all** of the following:
 ### Production
 
 ```
-https://www.entirefm.com/auth/confirm
-https://www.entirefm.com/supplier-portal/reset-password
-https://www.entirefm.com/supplier-portal/sign-in
-https://www.entirefm.com/supplier-portal/verify-email
-https://www.entirefm.com/supplier-portal/org-setup
+https://www.tafm.co.uk/auth/confirm
+https://www.tafm.co.uk/supplier-portal/reset-password
+https://www.tafm.co.uk/supplier-portal/sign-in
+https://www.tafm.co.uk/supplier-portal/verify-email
+https://www.tafm.co.uk/supplier-portal/org-setup
 ```
 
 ### Vercel Preview Deployments
@@ -130,7 +130,7 @@ Ensure these are set in Vercel (and `.env.local` for development):
 | `NEXT_PUBLIC_SUPABASE_URL` | Supabase project REST/Auth URL | ✅ |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase anon (public) key | ✅ |
 | `SUPABASE_SERVICE_ROLE_KEY` | Supabase service role key (server-side only) | ✅ |
-| `SITE_URL` | Canonical site URL e.g. `https://www.entirefm.com` | ✅ Strongly recommended |
+| `SITE_URL` | Canonical site URL e.g. `https://www.tafm.co.uk` | ✅ Strongly recommended |
 | `AUTH_HMAC_SECRET` | Secret for signing recovery cookies (min 32 chars) | ✅ Strongly recommended |
 
 `AUTH_HMAC_SECRET` should be a random 32+ character string. If not set, the system falls back to
@@ -147,7 +147,7 @@ openssl rand -hex 32
 
 After updating the Supabase Dashboard:
 
-- [ ] Site URL set to `https://www.entirefm.com` (no trailing slash)
+- [ ] Site URL set to `https://www.tafm.co.uk` (no trailing slash)
 - [ ] `/auth/confirm` whitelisted for production
 - [ ] `/auth/confirm` whitelisted for Vercel preview pattern
 - [ ] `/auth/confirm` whitelisted for localhost

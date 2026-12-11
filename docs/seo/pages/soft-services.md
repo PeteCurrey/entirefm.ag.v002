@@ -13,7 +13,7 @@
 
 ### Generation 1 (Wix Classic)
 * **Historic Title:** Soft Services | Facilities Management
-* **Historic Meta Description:** EntireFM is a leading provider of soft services. Offering soft fm services and commercial cleaning services to clients throughout The UK. Entire Facilities Management Soft Services.
+* **Historic Meta Description:** TAFM is a leading provider of soft services. Offering soft fm services and commercial cleaning services to clients throughout The UK. Total Assured Facilities Management Soft Services.
 * **Historic H1:** SOFT SERVICES Cleaning Services Hygiene & Washroom Concierge Security Services Window Cleaning Caretaker Grounds & Estates Landscaping
 * **Historic Search Intent:** Target primary commercial and local queries around .
 

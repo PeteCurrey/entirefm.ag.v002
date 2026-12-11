@@ -1,27 +1,44 @@
 import type { Config } from 'tailwindcss';
 
 /**
- * ENTIREFM DESIGN SYSTEM
- * ======================
- * Palette and typography are taken from the official brand guidelines in
- * /Branding (EntireFM Branding 001–005). Nothing here is invented.
+ * TAFM DESIGN SYSTEM
+ * ==================
+ * Total Assured Facilities Management.
+ * Palette and typography are taken from the TAFM brand board
+ * (/Branding Reference — TAFM Brand Presentation Board). Nothing here is invented.
  *
  * Official palette:
- *   Electric Blue #2563EB · Indigo #4F46E5 · Violet #7C3AED · Purple #A855F7
- *   Graphite #0B1220 · Slate #1E293B · Silver #475569 · Mist #CBD5E1
+ *   Deep Navy #0B132B · TAFM Orange #FF7A00 · Warm White #FFFFFF
+ *   Slate Grey #8B96A7 · Charcoal #1C2541 · Corporate Blue #0052FF
  *
- * Official typeface: Work Sans ("Clean. Architectural. Confident.")
+ * Official typeface: Work Sans, Light / Regular
+ * ("Modern. Confident. Progressive.")
  *
- * The previous system used a gold accent (#C59B27) and a serif display face.
- * Neither appears anywhere in the brand guidelines — the brand is a cool
- * blue-to-purple spectrum on near-black, and a single geometric sans.
+ * ONE ACCENT, USED WITH INTENT
+ * ----------------------------
+ * TAFM orange is the single accent. It carries interaction, primary calls to
+ * action, section rules, arrows and illuminated edges — the orange facet
+ * running across a dark building. Everything that is not deliberately drawing
+ * the eye stays navy, charcoal, slate grey or mist.
  *
- * ONE ACCENT SPECTRUM, USED SPARINGLY
- * -----------------------------------
- * The four accent hues are one continuous spectrum, not four separate
- * colours to distribute around a page. Electric blue carries interaction;
- * violet and purple appear in gradients and illuminated edges. Anything
- * that is not deliberately drawing the eye stays graphite, slate or mist.
+ * Corporate Blue is a supporting colour only: informational states and data,
+ * never a second accent competing with the orange.
+ *
+ * TOKEN NAMES ARE HISTORIC, VALUES ARE TAFM
+ * -----------------------------------------
+ * `electric`, `indigo`, `violet` and `purple` are the inherited names of the
+ * four accent steps. They now hold the TAFM orange ramp rather than the old
+ * blue-to-purple spectrum, so every existing `text-brand-electric` and
+ * `bg-brand-violet` in the codebase resolves to the new brand without a
+ * thousand-file class rewrite. New work should prefer the explicit aliases
+ * (`brand-orange`, `brand-navy`, `brand-charcoal`) declared alongside them.
+ *
+ * CONTRAST
+ * --------
+ * #FF7A00 scores 7.0:1 on Deep Navy but only 2.6:1 on white, so it is never
+ * used for text on a light surface. `electric-ink` (#B35000, 5.2:1 on white)
+ * is the light-surface text and focus-ring equivalent; `electric-bright`
+ * (#FF9440) is the dark-surface equivalent.
  */
 
 const config: Config = {
@@ -35,57 +52,87 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          // ── Official brand colours ──────────────────────────────────────
-          electric: '#2563EB',
-          indigo: '#4F46E5',
-          violet: '#7C3AED',
-          purple: '#A855F7',
-          graphite: '#0B1220',
-          slate: '#1E293B',
-          silver: '#475569',
-          mist: '#CBD5E1',
+          // ── Official TAFM brand colours ─────────────────────────────────
+          navy: '#0B132B',        // Deep Navy — the ground the brand sits on
+          orange: '#FF7A00',      // TAFM Orange — the single accent
+          'warm-white': '#FFFFFF',
+          'slate-grey': '#8B96A7',
+          charcoal: '#1C2541',
+          corporate: '#0052FF',   // Corporate Blue — informational only
+
+          // ── The accent ramp ─────────────────────────────────────────────
+          // Historic names, TAFM values. One orange, four steps, used for
+          // gradients and illuminated edges rather than as four colours.
+          electric: '#FF7A00',    // the accent itself
+          indigo: '#E86A00',      // one step deeper — hover, gradient start
+          violet: '#FF8F1F',      // one step lighter
+          purple: '#FFA347',      // lightest — gradient end, tints
+
+          // ── Structural neutrals ─────────────────────────────────────────
+          // `graphite` and `slate` are the historic names for the two dark
+          // grounds; they now hold Deep Navy and Charcoal.
+          graphite: '#0B132B',    // Deep Navy
+          slate: '#1C2541',       // Charcoal
+          // Slate Grey, darkened to 6.1:1 so it carries body copy on white.
+          silver: '#566378',
+          // Slate Grey, lightened for copy on the navy ground (11.4:1).
+          mist: '#C4CCD8',
 
           // ── Derived tones, interpolated from the official values ────────
-          // Deeper than graphite, for the page ground behind elevated panels.
-          void: '#060A14',
-          // One step up from graphite, for cards sitting on the dark ground.
-          carbon: '#111A2E',
+          // Deeper than navy, for the page ground behind elevated panels.
+          void: '#050A16',
+          // One step up from navy, for cards sitting on the dark ground.
+          carbon: '#131C38',
           // Hairline borders on dark surfaces.
-          'edge-dark': '#1F2A44',
+          'edge-dark': '#273153',
           // Hairline borders on light surfaces.
-          edge: '#E3E8F0',
-          // Light-mode surfaces.
-          surface: '#F6F8FC',
-          'surface-muted': '#EDF1F7',
-          // Brighter electric for small text on dark grounds, where #2563EB
-          // alone does not carry enough contrast.
-          'electric-bright': '#5B8DEF',
+          edge: '#E4E7ED',
+          // Light-mode surfaces — warm white, not a cool blue-grey.
+          surface: '#F7F7F6',
+          'surface-muted': '#EFEFEE',
+          // Brighter orange for small text on the navy ground.
+          'electric-bright': '#FF9440',
+          // Deep orange for text, icons and focus rings on WHITE, where
+          // #FF7A00 scores only 2.6:1. This one scores 5.2:1.
+          'electric-ink': '#B35000',
 
-          // ── Brand Pink / Magenta Accent System (Historic Accent Restoration) ──
-          'pink-light': '#FF3E9D',
-          pink: '#ED3899',
-          magenta: '#C026D3',
+          // Tints of the accent, for pill and badge grounds. The old palette
+          // reached for Tailwind's own pink-50/100/200 here; these are the
+          // same three steps mixed from TAFM orange instead.
+          'tint-50': '#FFF4E8',
+          'tint-100': '#FFE6CC',
+          'tint-200': '#FFD2A6',
+
+          // ── Historic pink/magenta accent tokens ─────────────────────────
+          // Retained as names so the hero accent classes keep resolving;
+          // repointed onto the orange ramp. There is no pink in TAFM.
+          'pink-light': '#FF9440',
+          pink: '#FF7A00',
+          magenta: '#E05E00',
         },
 
         // ══════════════════════════════════════════════════════════════════
-        // ENTIRECAFM OPERATIONAL BACKEND DESIGN SYSTEM
+        // TAFM CAFM OPERATIONAL BACKEND DESIGN SYSTEM
         // ══════════════════════════════════════════════════════════════════
-        // Deliberately distinct from the public marketing site's cool blue/indigo
-        // brand spectrum. The CAFM backend (Admin Control Centre, Contractor
-        // Portal, and Client Portal) uses a warm, high-contrast operational
-        // visual language: clean white/light-grey surfaces, deep charcoal text,
-        // precision hairlines, and an authoritative industrial orange accent for
-        // live operations, active navigation states, and primary CTAs.
+        // The operational counterpart to the public site, not a second brand.
+        // The CAFM backend (Admin Control Centre, Contractor Portal, Client
+        // Portal) runs on clean white/light-grey surfaces, deep charcoal text
+        // and precision hairlines, with TAFM orange for live operations,
+        // active navigation states and primary CTAs.
+        //
+        // The orange here is the brand orange (#FF7A00) and its ramp, not the
+        // separate industrial orange this backend used before the rebrand.
         // ══════════════════════════════════════════════════════════════════
         cafm: {
           // ── Primary Orange Accent Hierarchy ─────────────────────────────
           orange: {
-            DEFAULT: '#EA580C', // Canonical primary action & active indicator
-            hover: '#C2410C',   // Hover state on primary buttons/actions
-            active: '#9A3412',  // Pressed/active state
-            light: '#FFF7ED',   // Tinted pill/badge background
-            border: '#FED7AA',  // Tinted pill/badge border
-            vibrant: '#FF6B24', // High-visibility highlight & telemetry glow
+            DEFAULT: '#FF7A00', // TAFM Orange — primary action & active indicator
+            hover: '#E86A00',   // Hover state on primary buttons/actions
+            active: '#C25800',  // Pressed/active state
+            light: '#FFF4E8',   // Tinted pill/badge background
+            border: '#FFD6AD',  // Tinted pill/badge border
+            vibrant: '#FF9440', // High-visibility highlight & telemetry glow
+            ink: '#B35000',     // Orange TEXT on a white surface (5.2:1)
           },
 
           // ── Operational Neutral / Surface Scale ─────────────────────────
@@ -105,9 +152,9 @@ const config: Config = {
 
           // ── Typographic Contrast Scale ──────────────────────────────────
           text: {
-            primary: '#111111',   // High-contrast titles, metrics, primary copy
-            secondary: '#6D6D68', // Metadata, descriptions, field labels
-            muted: '#9B9B97',     // Placeholders, timestamps, tertiary icons
+            primary: '#0B132B',   // Deep Navy — titles, metrics, primary copy
+            secondary: '#566378', // Metadata, descriptions, field labels
+            muted: '#8B96A7',     // Slate Grey — placeholders, timestamps
           },
 
           // ── Semantic Operational Status Scales ──────────────────────────
@@ -132,10 +179,10 @@ const config: Config = {
             dot: '#DC2626',
           },
           info: {
-            surface: '#EFF6FF',
-            border: '#BFDBFE',
-            text: '#1D4ED8',
-            dot: '#2563EB',
+            surface: '#EEF2FF',
+            border: '#C2CEFF',
+            text: '#0040C4',
+            dot: '#0052FF', // Corporate Blue
           },
         },
       },
@@ -149,7 +196,7 @@ const config: Config = {
       fontSize: {
         // Display scale for hero and section headings.
         //
-        // Set to match entirefm.com: extra-light, set tight, and much smaller
+        // Set to match the TAFM brand board: extra-light, set tight, and much smaller
         // than a conventional display scale. The live site runs its h1 at 48px
         // with -0.05em tracking and a line-height of exactly 1, which is what
         // gives the headings their quiet, architectural feel. Weight is doing
@@ -171,19 +218,19 @@ const config: Config = {
         xl: '16px',
       },
       boxShadow: {
-        subtle: '0 1px 2px 0 rgb(11 18 32 / 0.06)',
-        card: '0 2px 8px -2px rgb(11 18 32 / 0.10), 0 1px 2px rgb(11 18 32 / 0.06)',
-        elevated: '0 12px 32px -8px rgb(11 18 32 / 0.16), 0 4px 8px -4px rgb(11 18 32 / 0.08)',
-        // Illuminated edge, echoing the lit facets of the brand mark.
-        glow: '0 0 0 1px rgb(37 99 235 / 0.35), 0 8px 32px -8px rgb(79 70 229 / 0.45)',
-        'glow-lg': '0 0 0 1px rgb(124 58 237 / 0.40), 0 20px 60px -12px rgb(124 58 237 / 0.50)',
-        'glow-pink': '0 0 0 1px rgb(237 56 153 / 0.40), 0 10px 30px -6px rgb(237 56 153 / 0.45)',
+        subtle: '0 1px 2px 0 rgb(11 19 43 / 0.06)',
+        card: '0 2px 8px -2px rgb(11 19 43 / 0.10), 0 1px 2px rgb(11 19 43 / 0.06)',
+        elevated: '0 12px 32px -8px rgb(11 19 43 / 0.16), 0 4px 8px -4px rgb(11 19 43 / 0.08)',
+        // Illuminated edge — the orange facet catching light on a dark facade.
+        glow: '0 0 0 1px rgb(255 122 0 / 0.35), 0 8px 32px -8px rgb(255 122 0 / 0.45)',
+        'glow-lg': '0 0 0 1px rgb(255 122 0 / 0.40), 0 20px 60px -12px rgb(232 106 0 / 0.50)',
+        'glow-pink': '0 0 0 1px rgb(255 122 0 / 0.40), 0 10px 30px -6px rgb(255 122 0 / 0.45)',
       },
       backgroundImage: {
         // The brand's signature gradient, in its canonical direction.
-        'brand-spectrum': 'linear-gradient(100deg, #2563EB 0%, #4F46E5 38%, #7C3AED 70%, #A855F7 100%)',
-        'brand-spectrum-soft': 'linear-gradient(100deg, rgb(37 99 235 / 0.14) 0%, rgb(124 58 237 / 0.14) 60%, rgb(168 85 247 / 0.14) 100%)',
-        'hero-pink-gradient': 'linear-gradient(100deg, #FF3E9D 0%, #ED3899 50%, #C026D3 100%)',
+        'brand-spectrum': 'linear-gradient(100deg, #E86A00 0%, #FF7A00 38%, #FF8F1F 70%, #FFA347 100%)',
+        'brand-spectrum-soft': 'linear-gradient(100deg, rgb(232 106 0 / 0.14) 0%, rgb(255 122 0 / 0.14) 60%, rgb(255 163 71 / 0.14) 100%)',
+        'hero-pink-gradient': 'linear-gradient(100deg, #FF9440 0%, #FF7A00 50%, #E05E00 100%)',
       },
       maxWidth: {
         '8xl': '88rem',

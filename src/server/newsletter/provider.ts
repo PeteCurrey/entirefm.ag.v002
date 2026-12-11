@@ -1,6 +1,6 @@
 /**
 -- ============================================================================
--- ENTIREFM EMAIL DELIVERY PROVIDER ADAPTER
+-- TAFM EMAIL DELIVERY PROVIDER ADAPTER
 -- ============================================================================
 -- Supports Resend, Postmark, SendGrid, and a safe mock logger.
 -- Verifies domain authentication (SPF, DKIM, DMARC) readiness.
@@ -40,7 +40,7 @@ export interface EmailSendResult {
  * Checks email domain authentication and API key status
  */
 export function getDomainAuthStatus(): DomainAuthStatus {
-  const domain = 'entirefm.com';
+  const domain = 'tafm.co.uk';
   const resendKey = process.env.RESEND_API_KEY;
   const postmarkKey = process.env.POSTMARK_API_KEY;
 
@@ -84,7 +84,7 @@ export function getDomainAuthStatus(): DomainAuthStatus {
  */
 export async function sendEmail(options: EmailSendOptions): Promise<EmailSendResult> {
   const resendKey = process.env.RESEND_API_KEY;
-  const from = `${options.fromName || 'EntireFM Editorial'} <${options.fromEmail || 'editorial@entirefm.com'}>`;
+  const from = `${options.fromName || 'TAFM Editorial'} <${options.fromEmail || 'editorial@tafm.co.uk'}>`;
 
   if (resendKey) {
     try {

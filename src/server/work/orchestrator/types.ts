@@ -1,5 +1,5 @@
 /**
- * ENTIREFM JOB LIFECYCLE ORCHESTRATION TYPES (Phase 0M Addendum)
+ * TAFM JOB LIFECYCLE ORCHESTRATION TYPES (Phase 0M Addendum)
  * ===============================================================
  * Canonical types for post-dispatch lifecycle orchestration,
  * chasing state machines, truthful client projections, completion gates,

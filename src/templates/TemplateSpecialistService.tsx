@@ -72,7 +72,7 @@ export function TemplateSpecialistService({ route, content }: TemplateProps) {
         },
         {
           name: 'Digital Quality & Audit Sign-Off',
-          description: 'Before-and-after photographic proof and audit sign-off archived in the EntireCAFM portal.',
+          description: 'Before-and-after photographic proof and audit sign-off archived in the TAFM CAFM portal.',
           tag: 'Quality Proof',
         },
       ];
@@ -84,7 +84,7 @@ export function TemplateSpecialistService({ route, content }: TemplateProps) {
       description: cap.description,
       tag: cap.tag || 'Specialist Scope',
       imageSrc: assignedCap?.imageSrc || serviceMedia.supporting01 || serviceMedia.card || serviceMedia.hero,
-      imageAlt: assignedCap?.imageAlt || `EntireFM ${cap.name} specialist delivery`,
+      imageAlt: assignedCap?.imageAlt || `TAFM ${cap.name} specialist delivery`,
       isFeatured: idx === 0,
     };
   });
@@ -133,7 +133,7 @@ export function TemplateSpecialistService({ route, content }: TemplateProps) {
     : [
         {
           question: `What safety protocols are enforced for ${content.h1}?`,
-          answer: 'All specialist works are delivered under site-specific RAMS, full COSHH compliance, and certified IPAF/IRATA operative training. Safety documentation is uploaded to EntireCAFM prior to commencement.',
+          answer: 'All specialist works are delivered under site-specific RAMS, full COSHH compliance, and certified IPAF/IRATA operative training. Safety documentation is uploaded to TAFM CAFM prior to commencement.',
         },
         {
           question: 'Can operations be conducted outside normal business hours?',
@@ -145,14 +145,14 @@ export function TemplateSpecialistService({ route, content }: TemplateProps) {
     title: r.replace(/^\//, '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
     path: r,
     category: 'Specialist Service',
-    description: `Explore EntireFM capabilities for ${r.replace(/^\//, '').replace(/-/g, ' ')}.`,
+    description: `Explore TAFM capabilities for ${r.replace(/^\//, '').replace(/-/g, ' ')}.`,
   }));
 
   const firstSection = content.sections && content.sections.length > 0 ? content.sections[0] : null;
   const introParagraphs = firstSection
     ? [firstSection.body]
     : [
-        `EntireFM delivers specialist ${content.h1.toLowerCase()} engineered for high-demand commercial, industrial, and logistics environments across the United Kingdom.`,
+        `TAFM delivers specialist ${content.h1.toLowerCase()} engineered for high-demand commercial, industrial, and logistics environments across the United Kingdom.`,
         'We combine heavy-duty access machinery, certified safety protocols, and rigorous quality assurance to deliver flawless operational results.',
       ];
 
@@ -167,7 +167,7 @@ export function TemplateSpecialistService({ route, content }: TemplateProps) {
           title={content.h1}
           intro={content.heroIntro || content.metaDescription}
           imageSrc={serviceMedia.hero}
-          imageAlt={serviceMedia.heroAlt || `EntireFM ${content.h1} specialist operations`}
+          imageAlt={serviceMedia.heroAlt || `TAFM ${content.h1} specialist operations`}
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Request a Proposal', href: '#enquiry' }}
           serviceFacts={[
@@ -190,10 +190,10 @@ export function TemplateSpecialistService({ route, content }: TemplateProps) {
             'Site-specific RAMS and COSHH compliance dossiers',
             'Heavy-duty specialist plant and access equipment',
             'Direct delivery by trained, certified operatives',
-            'Full digital photographic sign-off in EntireCAFM',
+            'Full digital photographic sign-off in TAFM CAFM',
           ]}
-          imageSrc="/images/editorial/entirefm-rooftop-plant-night-2000w.webp"
-          imageAlt={`EntireFM ${content.h1} operatives on site`}
+          imageSrc="/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
+          imageAlt={`TAFM ${content.h1} operatives on site`}
           imageCaption="Specialist Access & Health & Safety Governance"
           sideBadge={{ figure: 'IPAF & COSHH', label: 'Safety Standard' }}
         />

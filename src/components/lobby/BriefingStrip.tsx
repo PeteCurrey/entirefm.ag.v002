@@ -15,9 +15,9 @@ export async function BriefingStrip({ items }: BriefingStripProps) {
   const leadItem = items[0] ?? null;
   const secondaryItems = items.slice(1);
 
-  const LEAD_DEFAULT = '/images/editorial/entirefm-hvac-refrigerant-check-1200w.webp';
-  const STACK1_DEFAULT = '/images/editorial/entirefm-plumbing-booster-set-1200w.webp';
-  const STACK2_DEFAULT = '/images/editorial/entirefm-switchgear-inspection-1200w.webp';
+  const LEAD_DEFAULT = '/images/tafm/tafm-refrigerant-gauges.jpg';
+  const STACK1_DEFAULT = '/images/tafm/tafm-potable-water-booster-pump.jpg';
+  const STACK2_DEFAULT = '/images/tafm/tafm-commercial-switchgear-compliance.jpg';
 
   return (
     <section className="bg-white py-14 sm:py-18 border-y border-neutral-200/80">

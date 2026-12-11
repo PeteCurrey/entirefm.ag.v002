@@ -39,6 +39,6 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ id:
     invoice: invs[0],
     lines: lines || [],
     evidenceItems,
-    note: 'Supplier costs and EntireFM margin are not included in client evidence packs',
+    note: 'Supplier costs and TAFM margin are not included in client evidence packs',
   });
 }

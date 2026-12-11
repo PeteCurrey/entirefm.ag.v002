@@ -96,8 +96,8 @@ export function VacanciesClient({ initialVacancies, applicantCounts }: Vacancies
               onClick={() => setStatusFilter(st)}
               className={`px-3 py-1.5 text-xs rounded transition-colors ${
                 statusFilter === st
-                  ? 'bg-[#111111] text-white font-normal'
-                  : 'bg-white text-[#6D6D68] hover:text-[#111111] border border-[#E8E8E5]'
+                  ? 'bg-[#0b132b] text-white font-normal'
+                  : 'bg-white text-[#566378] hover:text-[#0b132b] border border-[#E4E7ED]'
               }`}
             >
               {st === 'ALL' ? 'All Roles' : st}
@@ -107,22 +107,22 @@ export function VacanciesClient({ initialVacancies, applicantCounts }: Vacancies
 
         {/* Search */}
         <div className="w-full sm:w-64 relative">
-          <Search className="w-3.5 h-3.5 text-[#6D6D68] absolute left-3 top-1/2 -translate-y-1/2" />
+          <Search className="w-3.5 h-3.5 text-[#566378] absolute left-3 top-1/2 -translate-y-1/2" />
           <input
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search vacancies..."
-            className="w-full pl-9 pr-3 py-1.5 text-xs bg-white border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+            className="w-full pl-9 pr-3 py-1.5 text-xs bg-white border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
           />
         </div>
       </div>
 
       {/* Vacancies Table */}
-      <div className="border border-[#E8E8E5] rounded bg-white overflow-hidden shadow-xs">
+      <div className="border border-[#E4E7ED] rounded bg-white overflow-hidden shadow-xs">
         <table className="w-full text-left border-collapse">
           <thead>
-            <tr className="border-b border-[#E8E8E5] bg-[#F9F9F8] text-[11px] font-medium text-[#6D6D68] uppercase tracking-wider">
+            <tr className="border-b border-[#E4E7ED] bg-[#F9F9F8] text-[11px] font-medium text-[#566378] uppercase tracking-wider">
               <th className="py-3 px-4">Role &amp; Reference</th>
               <th className="py-3 px-4">Department</th>
               <th className="py-3 px-4">Location</th>
@@ -132,10 +132,10 @@ export function VacanciesClient({ initialVacancies, applicantCounts }: Vacancies
               <th className="py-3 px-4 text-right">Actions</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-[#E8E8E5] text-xs">
+          <tbody className="divide-y divide-[#E4E7ED] text-xs">
             {filtered.length === 0 ? (
               <tr>
-                <td colSpan={7} className="py-8 text-center text-[#6D6D68]">
+                <td colSpan={7} className="py-8 text-center text-[#566378]">
                   No vacancies found matching current filters.
                 </td>
               </tr>
@@ -145,7 +145,7 @@ export function VacanciesClient({ initialVacancies, applicantCounts }: Vacancies
                 return (
                   <tr key={v.id} className="hover:bg-[#F9F9F8] transition-colors">
                     <td className="py-3 px-4">
-                      <div className="font-normal text-[#111111]">{v.title}</div>
+                      <div className="font-normal text-[#0b132b]">{v.title}</div>
                       <div className="text-[11px] font-normal text-[#8C8C85]">{v.reference}</div>
                     </td>
                     <td className="py-3 px-4 text-[#555550]">{v.department}</td>
@@ -153,7 +153,7 @@ export function VacanciesClient({ initialVacancies, applicantCounts }: Vacancies
                     <td className="py-3 px-4 text-center">
                       <Link
                         href={`/admin/careers/applications?vacancyId=${v.id}`}
-                        className="inline-flex items-center justify-center px-2 py-0.5 rounded-full bg-[#F4F4F2] text-[#111111] hover:bg-[#EAEAE6] text-xs font-normal"
+                        className="inline-flex items-center justify-center px-2 py-0.5 rounded-full bg-[#F4F4F2] text-[#0b132b] hover:bg-[#EAEAE6] text-xs font-normal"
                       >
                         {count} candidates
                       </Link>
@@ -176,7 +176,7 @@ export function VacanciesClient({ initialVacancies, applicantCounts }: Vacancies
                       <div className="inline-flex items-center gap-1.5">
                         <Link
                           href={`/admin/careers/vacancies/${v.id}/edit`}
-                          className="p-1.5 rounded hover:bg-[#EAEAE6] text-[#111111]"
+                          className="p-1.5 rounded hover:bg-[#EAEAE6] text-[#0b132b]"
                           title="Edit Vacancy"
                         >
                           <Edit className="w-3.5 h-3.5" />
@@ -184,7 +184,7 @@ export function VacanciesClient({ initialVacancies, applicantCounts }: Vacancies
                         <button
                           onClick={() => handleDuplicate(v.id)}
                           disabled={isProcessing === v.id}
-                          className="p-1.5 rounded hover:bg-[#EAEAE6] text-[#6D6D68]"
+                          className="p-1.5 rounded hover:bg-[#EAEAE6] text-[#566378]"
                           title="Duplicate Vacancy"
                         >
                           <Copy className="w-3.5 h-3.5" />
@@ -193,7 +193,7 @@ export function VacanciesClient({ initialVacancies, applicantCounts }: Vacancies
                           <button
                             onClick={() => handleStatusToggle(v.id, 'CLOSED')}
                             disabled={isProcessing === v.id}
-                            className="px-2 py-1 text-[10px] rounded border border-[#E8E8E5] text-[#6D6D68] hover:bg-[#F4F4F2]"
+                            className="px-2 py-1 text-[10px] rounded border border-[#E4E7ED] text-[#566378] hover:bg-[#F4F4F2]"
                           >
                             Close
                           </button>
@@ -201,7 +201,7 @@ export function VacanciesClient({ initialVacancies, applicantCounts }: Vacancies
                           <button
                             onClick={() => handleStatusToggle(v.id, 'ACTIVE')}
                             disabled={isProcessing === v.id}
-                            className="px-2 py-1 text-[10px] rounded bg-[#111111] text-white hover:bg-[#222222]"
+                            className="px-2 py-1 text-[10px] rounded bg-[#0b132b] text-white hover:bg-[#222222]"
                           >
                             Publish
                           </button>
@@ -209,7 +209,7 @@ export function VacanciesClient({ initialVacancies, applicantCounts }: Vacancies
                         <Link
                           href={`/careers/${v.slug}`}
                           target="_blank"
-                          className="p-1.5 rounded hover:bg-[#EAEAE6] text-[#6D6D68]"
+                          className="p-1.5 rounded hover:bg-[#EAEAE6] text-[#566378]"
                           title="View Public Page"
                         >
                           <ExternalLink className="w-3.5 h-3.5" />

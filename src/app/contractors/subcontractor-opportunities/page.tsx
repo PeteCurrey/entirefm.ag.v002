@@ -44,15 +44,15 @@ export default function SubcontractorOpportunitiesPage() {
               serviceType: 'Commercial Subcontracting Framework & Contractor Supply Chain',
               provider: {
                 '@type': 'Organization',
-                name: 'EntireFM',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM',
+                url: 'https://www.tafm.co.uk',
               },
               offers: {
                 '@type': 'Offer',
                 price: '95',
                 priceCurrency: 'GBP',
                 description: 'Annual Subcontractor Network Membership (£95+VAT/year)',
-                url: 'https://www.entirefm.com/contractors/join',
+                url: 'https://www.tafm.co.uk/contractors/join',
               },
             }),
           }}
@@ -93,7 +93,7 @@ export default function SubcontractorOpportunitiesPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs">
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-mono font-bold">
                   01
                 </div>
@@ -103,7 +103,7 @@ export default function SubcontractorOpportunitiesPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-mono font-bold">
                   02
                 </div>
@@ -113,8 +113,8 @@ export default function SubcontractorOpportunitiesPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
-                <div className="w-8 h-8 rounded-sm bg-[#EA580C] text-white flex items-center justify-center font-mono font-bold">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
+                <div className="w-8 h-8 rounded-sm bg-[#FF7A00] text-white flex items-center justify-center font-mono font-bold">
                   03
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">Dependable Commercial Accounting</h3>
@@ -142,7 +142,7 @@ export default function SubcontractorOpportunitiesPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 text-xs">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-2.5">
                 <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
-                  <Clock className="w-4 h-4 text-[#EA580C]" />
+                  <Clock className="w-4 h-4 text-[#FF7A00]" />
                   <span>1. Punctual Arrival &amp; Status Updates</span>
                 </div>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -172,11 +172,11 @@ export default function SubcontractorOpportunitiesPage() {
 
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-2.5">
                 <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
-                  <CreditCard className="w-4 h-4 text-purple-600" />
+                  <CreditCard className="w-4 h-4 text-brand-electric-ink" />
                   <span>4. Transparent &amp; Accurate Invoicing</span>
                 </div>
                 <p className="text-slate-600 font-light leading-relaxed">
-                  Invoices that clearly state the EntireFM Purchase Order number, break down labour and approved materials accurately, and match agreed contract rates without surprises.
+                  Invoices that clearly state the TAFM Purchase Order number, break down labour and approved materials accurately, and match agreed contract rates without surprises.
                 </p>
               </div>
             </div>
@@ -188,7 +188,7 @@ export default function SubcontractorOpportunitiesPage() {
           <div className="container-custom max-w-4xl">
             <ContractorFaqAccordion
               eyebrow="SUBCONTRACTOR FAQS"
-              title="Common Questions on Subcontracting with EntireFM"
+              title="Common Questions on Subcontracting with TAFM"
               subtitle="Clear answers about purchase orders, payment terms, and working on commercial client sites."
               faqs={config.faqs}
             />
@@ -199,7 +199,7 @@ export default function SubcontractorOpportunitiesPage() {
         <div className="container-custom">
           <ContractorConversionBanner
             eyebrow="PUT YOUR BUSINESS FORWARD"
-            title="Join the EntireFM Subcontractor Network"
+            title="Join the TAFM Subcontractor Network"
             description="Access commercial facilities management subcontracting assignments. £95+VAT annual membership payable upon application submission."
             primaryCtaLabel="Apply for Subcontracting"
             primaryCtaHref="/contractors/join"

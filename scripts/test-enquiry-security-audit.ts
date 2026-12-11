@@ -1,5 +1,5 @@
 /**
- * ENTIREFM COMMERCIAL ENQUIRY & LEAD SECURITY AUDIT TEST SUITE
+ * TAFM COMMERCIAL ENQUIRY & LEAD SECURITY AUDIT TEST SUITE
  * ============================================================
  * Automated security test suite verifying all 20 attack and abuse vectors
  * defined in the security audit specification.
@@ -46,7 +46,7 @@ function assert(condition: boolean, title: string, details?: string) {
 }
 
 function createMockRequest(ip: string, headers: Record<string, string> = {}): Request {
-  return new Request('https://www.entirefm.com/api/enquiry', {
+  return new Request('https://www.tafm.co.uk/api/enquiry', {
     method: 'POST',
     headers: {
       'x-forwarded-for': ip,
@@ -58,7 +58,7 @@ function createMockRequest(ip: string, headers: Record<string, string> = {}): Re
 
 async function runAuditTests() {
   console.log('---------------------------------------------------------');
-  console.log('ENTIREFM COMMERCIAL ENQUIRY & LEAD SECURITY AUDIT');
+  console.log('TAFM COMMERCIAL ENQUIRY & LEAD SECURITY AUDIT');
   console.log('---------------------------------------------------------');
 
   // TEST 1: Missing Turnstile Token

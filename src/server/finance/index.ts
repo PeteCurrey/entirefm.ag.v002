@@ -1,5 +1,5 @@
 /**
- * ENTIREFM FINANCE AUTOMATION DOMAIN MODULE (Phase 0H)
+ * TAFM FINANCE AUTOMATION DOMAIN MODULE (Phase 0H)
  * =====================================================
  * Services for the complete finance lifecycle:
  *   Supplier Invoice → Extraction → Matching → Approval → Actual Cost
@@ -367,7 +367,7 @@ export async function detectDuplicateInvoice(params: {
 
   // Supplier + invoice ref + date (commercial duplicate)
   const { data: byRef } = await dbQuery<SupplierInvoice[]>(
-    `supplier_invoices?supplier_org_id=eq.${encodeURIComponent(params.supplierOrgId)}&invoice_ref=eq.${encodeURIComponent(params.invoiceRef)}&issue_date=eq.${params.issueDate}&select=id&limit=1`
+    `supplier_invoices?supplier_org_id=eq.${encodeURIComponent(params.supplierOrgId)}&invoice_ref=eq.${encodeURIComponent(params.invoiceRef)}&issue_date=eq.${encodeURIComponent(params.issueDate)}&select=id&limit=1`
   );
   if (byRef && byRef.length > 0) {
     return { isDuplicate: true, matchedInvoiceId: byRef[0].id, basis: 'SUPPLIER_REF_DATE' };
@@ -1430,11 +1430,11 @@ export async function createInvoiceFromWorkOrder(params: {
 }): Promise<{ invoice: ClientInvoice | null; alreadyInvoiced: boolean; error?: string }> {
   const effectiveSession: UserSession = params.session || {
     personId: '00000000-0000-0000-0000-000000000001',
-    email: 'finance@entirefm.com',
+    email: 'finance@tafm.co.uk',
     name: 'Finance Automation',
     role: 'FINANCE',
     orgId: '00000000-0000-0000-0000-000000000000',
-    orgName: 'EntireFM',
+    orgName: 'TAFM',
     orgType: 'ENTIREFM',
     activeApplication: 'ADMIN',
     permissions: [],
@@ -2040,8 +2040,8 @@ export async function listCreditNotes(params?: {
   status?: string;
 }): Promise<any[]> {
   let q = `credit_notes?select=*&order=created_at.desc&limit=100`;
-  if (params?.type) q += `&credit_note_type=eq.${params.type}`;
-  if (params?.status) q += `&status=eq.${params.status}`;
+  if (params?.type) q += `&credit_note_type=eq.${encodeURIComponent(params.type)}`;
+  if (params?.status) q += `&status=eq.${encodeURIComponent(params.status)}`;
   const { data } = await dbQuery<any[]>(q);
   return data || [];
 }
@@ -2513,7 +2513,7 @@ export async function getAssetFinancialCostAttribution(params: {
   financeAuthorityConfirmed: true;
 }> {
   const { data: wos } = await dbQuery<any[]>(
-    `work_orders?asset_id=eq.${params.assetId}&select=id,work_type&order=created_at.desc`
+    `work_orders?asset_id=eq.${encodeURIComponent(params.assetId)}&select=id,work_type&order=created_at.desc`
   );
 
   if (!wos || wos.length === 0) {
@@ -2533,7 +2533,7 @@ export async function getAssetFinancialCostAttribution(params: {
 
   for (const wo of wos) {
     const { data: lines } = await dbQuery<any[]>(
-      `supplier_invoice_lines?work_order_id=eq.${wo.id}&select=total_amount_gbp`
+      `supplier_invoice_lines?work_order_id=eq.${encodeURIComponent(wo.id)}&select=total_amount_gbp`
     );
     if (lines && lines.length > 0) {
       const woTotal = lines.reduce((s: number, l: any) => s + (Number(l.total_amount_gbp) || 0), 0);

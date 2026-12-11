@@ -15,7 +15,7 @@ import {
   Activity,
 } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Mobilisation Dossier & Plan | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Mobilisation Dossier & Plan | TAFM Admin' };
 
 export default async function MobilisationDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const resolvedParams = await params;
@@ -58,8 +58,8 @@ export default async function MobilisationDetailPage({ params }: { params: Promi
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
-            CONTRACT MOBILISATION DOSSIER · ENTIRECAFM
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
+            CONTRACT MOBILISATION DOSSIER · TAFM CAFM
           </span>
           <h1 className="text-2xl font-extralight text-white mt-0.5">{mob.client_name}</h1>
           <div className="flex items-center gap-3 text-xs text-zinc-400 mt-1 font-normal">
@@ -134,7 +134,7 @@ export default async function MobilisationDetailPage({ params }: { params: Promi
                   <div className="text-[11px] text-zinc-500">{t.phase_name}</div>
                 </td>
                 <td className="py-3.5 px-4 font-normal text-zinc-400">{t.owner}</td>
-                <td className="py-3.5 px-4 font-normal text-pink-400">
+                <td className="py-3.5 px-4 font-normal text-brand-electric-bright">
                   {new Date(t.due_date).toLocaleDateString('en-GB')}
                 </td>
                 <td className="py-3.5 px-4">

@@ -5,6 +5,7 @@ import {
   revokeLobbyClientLink,
 } from '@/server/member/member-store';
 import { dbQuery } from '@/server/db/client';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -13,6 +14,9 @@ export const dynamic = 'force-dynamic';
  * List links for a specific auth user or all active links.
  */
 export async function GET(req: Request) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   try {
     const url = new URL(req.url);
     const authUserId = url.searchParams.get('authUserId');
@@ -43,6 +47,9 @@ export async function GET(req: Request) {
  * Zero automation: must be an explicit admin action.
  */
 export async function POST(req: Request) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   try {
     const body = await req.json().catch(() => ({}));
     const { action = 'link', authUserId, clientAccountId, roleCode = 'CLIENT_USER' } = body;

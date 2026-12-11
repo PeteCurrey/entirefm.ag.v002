@@ -90,30 +90,30 @@ export function TemplateFmBriefing({ route, content }: TemplateProps) {
     {
       num: '04',
       title: 'Practical Tools & Templates',
-      desc: 'Direct access to free EntireFM asset registers, PPM schedule builders, tender specifications, and statutory inspection calendars.',
+      desc: 'Direct access to free TAFM asset registers, PPM schedule builders, tender specifications, and statutory inspection calendars.',
     },
   ];
 
   return (
-    <div className="bg-[#060A14] text-white min-h-screen flex flex-col font-sans selection:bg-brand-pink selection:text-white">
+    <div className="bg-[#050A16] text-white min-h-screen flex flex-col font-sans selection:bg-brand-pink selection:text-white">
       <Header />
 
       <main id="main" className="flex-grow">
         {/* ========================================================================= */}
         {/* 1. CINEMATIC HERO (85svh)                                                 */}
         {/* ========================================================================= */}
-        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#060A14] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
+        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#050A16] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
           <div className="absolute inset-0 z-0">
             <Image
-              src="/images/editorial/entirefm-hero-headquarters-2560w.webp"
+              src="/images/tafm/tafm-hero-building.jpg"
               alt="The FM Briefing — Business Intelligence Publication"
               fill
               priority
               className="w-full h-full object-cover object-center filter brightness-[0.32] contrast-[1.12]"
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#060A14] via-[#060A14]/80 to-[#060A14]/40" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#060A14] via-[#060A14]/90 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#050A16] via-[#050A16]/80 to-[#050A16]/40" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#050A16] via-[#050A16]/90 to-transparent" />
           </div>
 
           <div className="container-custom relative z-10 w-full">
@@ -297,7 +297,7 @@ export function TemplateFmBriefing({ route, content }: TemplateProps) {
         {/* ========================================================================= */}
         {/* 3. SAMPLE BRIEFING PREVIEW                                                */}
         {/* ========================================================================= */}
-        <section className="py-24 bg-[#0B1220] text-white border-b border-brand-edge-dark">
+        <section className="py-24 bg-[#0B132B] text-white border-b border-brand-edge-dark">
           <div className="container-custom max-w-4xl space-y-12">
             <div className="text-center max-w-2xl mx-auto space-y-3">
               <div className="inline-flex items-center gap-2">
@@ -362,7 +362,7 @@ export function TemplateFmBriefing({ route, content }: TemplateProps) {
 
         <ProposalSection
           headline="Looking for Professional Facilities Management for Your Estate?"
-          subheadline="EntireFM delivers proactive planned maintenance, building engineering, and compliance management across the UK."
+          subheadline="TAFM delivers proactive planned maintenance, building engineering, and compliance management across the UK."
         />
       </main>
 

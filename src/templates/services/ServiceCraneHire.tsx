@@ -54,12 +54,12 @@ export function ServiceCraneHire({ route, content }: TemplateProps) {
   const capabilities = [
     {
       name: 'Full CPA Contract Lifting & Turnkey Project Management',
-      description: 'Comprehensive CPA Contract Lifting solutions where EntireFM assumes complete legal and operational responsibility, supplying the Appointed Person (AP), Lift Supervisor, Slinger Signallers, crane, and all specialized rigging tackle.',
+      description: 'Comprehensive CPA Contract Lifting solutions where TAFM assumes complete legal and operational responsibility, supplying the Appointed Person (AP), Lift Supervisor, Slinger Signallers, crane, and all specialized rigging tackle.',
       tag: 'CPA Contract Lifting',
       imageSrc: '/images/locations/sheffield/facilities-management-sheffield-rooftop-plant-checks-1600w.webp',
-      imageAlt: 'EntireFM contract lifting team coordinating rooftop plant crane lift',
+      imageAlt: 'TAFM contract lifting team coordinating rooftop plant crane lift',
       keyPoints: [
-        'EntireFM takes 100% legal responsibility and full insurance liability under CPA terms',
+        'TAFM takes 100% legal responsibility and full insurance liability under CPA terms',
         'CPCS-certified Appointed Person formulating 3D CAD lift plans and method statements (RAMS)',
         'Full road closure applications, council permits, and traffic management coordination',
         'Certified Crane Supervisors, Slinger Signallers, and rigging specialists on site',
@@ -85,8 +85,8 @@ export function ServiceCraneHire({ route, content }: TemplateProps) {
       name: 'Rooftop Plant Replacement & Heavy Mechanical Rigging',
       description: 'Specialist precision lifting of commercial rooftop chillers, air handling units (AHUs), cooling towers, boiler plant, and steelwork over occupied multi-storey buildings.',
       tag: 'Plant Room Rigging',
-      imageSrc: '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
-      imageAlt: 'EntireFM rooftop HVAC plant deck installation and chiller crane rigging',
+      imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
+      imageAlt: 'TAFM rooftop HVAC plant deck installation and chiller crane rigging',
       keyPoints: [
         'Complex dual-crane tandem lifts and blind-lift radio coordination',
         'Certified spreader beams, modular lifting frames, and calibrated load cells',
@@ -168,14 +168,14 @@ export function ServiceCraneHire({ route, content }: TemplateProps) {
     {
       number: '04',
       title: 'Digital Handover & LOLER Archive',
-      description: 'Completion sign-off, photographic evidence, and plant commissioning records published directly to EntireCAFM.',
+      description: 'Completion sign-off, photographic evidence, and plant commissioning records published directly to TAFM CAFM.',
     },
   ];
 
   const faqs = content.faqs && content.faqs.length > 0 ? content.faqs : [
     {
       question: 'What is the difference between CPA Standard Crane Hire and a CPA Contract Lift?',
-      answer: 'Under CPA Standard Hire, the customer must supply their own Appointed Person, formulate the lift plan, provide qualified slinger signallers, and hold full crane and load insurance. Under a CPA Contract Lift, EntireFM supplies everything (Appointed Person, lift plan, supervisor, slingers, crane, tackle, and comprehensive insurance), taking 100% legal responsibility for the entire lifting operation.',
+      answer: 'Under CPA Standard Hire, the customer must supply their own Appointed Person, formulate the lift plan, provide qualified slinger signallers, and hold full crane and load insurance. Under a CPA Contract Lift, TAFM supplies everything (Appointed Person, lift plan, supervisor, slingers, crane, tackle, and comprehensive insurance), taking 100% legal responsibility for the entire lifting operation.',
     },
     {
       question: 'What standards govern crane lifting operations in the UK?',
@@ -183,7 +183,7 @@ export function ServiceCraneHire({ route, content }: TemplateProps) {
     },
     {
       question: 'Can you handle council road closures and traffic management permits?',
-      answer: 'Yes. As part of our turnkey CPA Contract Lift service, EntireFM prepares and submits all Section 50 highway licence applications, arranges bus route diversions, and deploys Chapter 8 compliant traffic management and pedestrian barriers.',
+      answer: 'Yes. As part of our turnkey CPA Contract Lift service, TAFM prepares and submits all Section 50 highway licence applications, arranges bus route diversions, and deploys Chapter 8 compliant traffic management and pedestrian barriers.',
     },
   ];
 
@@ -220,19 +220,19 @@ export function ServiceCraneHire({ route, content }: TemplateProps) {
         <ServiceEditorialIntro
           eyebrow="SAFETY-CRITICAL LIFTING OPERATIONS"
           heading="Flawless Engineering Precision, Complete Legal Compliance & Zero-Risk Execution"
-          subheading="Replacing rooftop chillers, air handling units, or installing structural steelwork over active commercial properties carries immense operational and legal risk. EntireFM eliminates this burden through full-service CPA Contract Lifting."
+          subheading="Replacing rooftop chillers, air handling units, or installing structural steelwork over active commercial properties carries immense operational and legal risk. TAFM eliminates this burden through full-service CPA Contract Lifting."
           paragraphs={[
             'Under our contract lift model, our CPCS-certified Appointed Person takes total legal responsibility for the lifting operation—calculating crane outrigger ground loadings, producing 3D CAD lift plans, managing council road closures, and supplying certified rigging personnel.',
             'Every lift is executed under comprehensive insurance cover, ensuring your estate and stakeholders are completely protected.',
           ]}
           bullets={[
-            '100% turnkey CPA Contract Lift liability assumed by EntireFM',
+            '100% turnkey CPA Contract Lift liability assumed by TAFM',
             'CPCS-certified Appointed Person 3D CAD lift plans and method statements (RAMS)',
             'Section 50 local authority road closures and traffic management managed in-house',
-            'Full LOLER 1998 thorough examination certificates archived in EntireCAFM',
+            'Full LOLER 1998 thorough examination certificates archived in TAFM CAFM',
           ]}
-          imageSrc="/images/editorial/entirefm-hvac-plant-deck-2000w.webp"
-          imageAlt="EntireFM rooftop HVAC plant deck crane lift and rigging"
+          imageSrc="/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
+          imageAlt="TAFM rooftop HVAC plant deck crane lift and rigging"
           imageCaption="CPA Contract Lift Rigging & Rooftop Plant Replacement"
           sideBadge={{ figure: 'BS 7121 & LOLER', label: 'Lifting Standards' }}
         />
@@ -266,7 +266,7 @@ export function ServiceCraneHire({ route, content }: TemplateProps) {
           title="CPA Contract Lift vs Standard Crane Hire"
           subtitle="Understand why 92% of facilities managers choose our turnkey CPA Contract Lift service for complete peace of mind."
           plannedItems={[
-            'Turnkey CPA Contract Lift: EntireFM provides AP, lift plan, supervisor & slingers',
+            'Turnkey CPA Contract Lift: TAFM provides AP, lift plan, supervisor & slingers',
             'Full legal liability and comprehensive insurance cover for goods lifted',
             'Council road closure permits, traffic management & pedestrian diversions handled',
             'All certified rigging tackle, modular spreader beams & outrigger mats supplied',
@@ -287,10 +287,10 @@ export function ServiceCraneHire({ route, content }: TemplateProps) {
           subtitle="Delivering precision contract lifting for commercial office developments, hospital plant rooms, industrial manufacturing sites, and shopping centres."
         />
 
-        {/* 10. ENTIRECAFM DIGITAL PORTAL SHOWCASE */}
+        {/* 10. TAFM CAFM DIGITAL PORTAL SHOWCASE */}
         <TechnologyCafmSection
           eyebrow="DIGITAL LIFTING GOVERNANCE"
-          title="Real-Time Lift Documentation in EntireCAFM"
+          title="Real-Time Lift Documentation in TAFM CAFM"
           subtitle="Access all RAMS, CPCS certifications, LOLER inspection certificates, and road closure permits directly from your client dashboard."
         />
 

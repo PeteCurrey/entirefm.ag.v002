@@ -1,5 +1,5 @@
 # MASTER SITEMAP V3
-## EntireFM — Complete Route Estate
+## TAFM — Complete Route Estate
 
 **Generated from:** `/config/route-registry.json`  
 **Do not hand-maintain this file.** Regenerate using `node scripts/generate-sitemap-v3.js`  

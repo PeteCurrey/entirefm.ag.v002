@@ -1,13 +1,20 @@
 import { NextResponse } from 'next/server';
 import { generateWeeklyBriefingDraft } from '@/server/newsletter/automation';
 import { getAutomationSettings, updateAutomationSettings } from '@/server/newsletter/store';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export async function GET() {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   const settings = await getAutomationSettings();
   return NextResponse.json(settings);
 }
 
 export async function PATCH(req: Request) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   try {
     const body = await req.json();
     const updated = await updateAutomationSettings(body);
@@ -18,6 +25,9 @@ export async function PATCH(req: Request) {
 }
 
 export async function POST(req: Request) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   try {
     const body = await req.json();
     const issueNumber = body.issueNumber || 1;

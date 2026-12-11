@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — UK PARLIAMENT CONNECTOR
+ * TAFM LIVE INTELLIGENCE PLATFORM — UK PARLIAMENT CONNECTOR
  * =============================================================
  * Ingests live parliamentary Bills and legislative stages from
  * the official UK Parliament Bills API (Tier 1 Authority).
@@ -44,7 +44,7 @@ export class ParliamentConnector {
 
       const res = await fetch(url.toString(), {
         headers: {
-          'User-Agent': 'EntireFM-ParliamentWatch-Bot/1.0 (+https://entirefm.com/lobby)',
+          'User-Agent': 'TAFM-ParliamentWatch-Bot/1.0 (+https://tafm.co.uk/lobby)',
           Accept: 'application/json',
         },
         signal: AbortSignal.timeout(6000),

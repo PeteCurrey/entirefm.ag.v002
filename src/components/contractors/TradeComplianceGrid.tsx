@@ -22,7 +22,7 @@ export function TradeComplianceGrid({ tradeName, requirements }: TradeCompliance
             Compliance Requirements for Commercial {tradeName} Work
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 font-light leading-relaxed">
-            Commercial facilities management operators expect verified documentation before issuing work orders. EntireFM centralises this in your digital Document Vault.
+            Commercial facilities management operators expect verified documentation before issuing work orders. TAFM centralises this in your digital Document Vault.
           </p>
         </div>
 
@@ -30,7 +30,7 @@ export function TradeComplianceGrid({ tradeName, requirements }: TradeCompliance
           {requirements.map((req, idx) => (
             <div key={idx} className="bg-white border border-slate-200 rounded-sm p-6 space-y-4 shadow-xs">
               <div className="space-y-1 border-b border-slate-100 pb-3">
-                <span className="text-[10px] font-bold uppercase tracking-wider text-[#EA580C]">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-[#FF7A00]">
                   {req.mandatoryType}
                 </span>
                 <h3 className="text-base font-semibold text-slate-900">{req.category}</h3>

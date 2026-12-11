@@ -25,6 +25,7 @@ import {
   type ViewAsContext,
 } from '@/server/identity';
 import { recordAuditEvent as logAuditEvent } from '@/server/audit';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -36,6 +37,9 @@ export async function POST(request: Request) {
   if (session.orgType !== 'ENTIREFM') {
     return NextResponse.redirect(new URL('/admin/access-denied', request.url), { status: 303 });
   }
+
+  const permissionDenied = denyWithoutPermission(session, 'platform:view_as');
+  if (permissionDenied) return permissionDenied;
 
   // Only operators with VIEW_AS permission can launch support sessions
   const canViewAs =

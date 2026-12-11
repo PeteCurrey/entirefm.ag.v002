@@ -7,7 +7,7 @@ import pg from 'pg';
 const { Client } = pg;
 
 const sql = readFileSync(
-  '/Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/supabase/migrations/0024_import_safety_seal.sql',
+  '/Users/petercurrey/Desktop/Websites/TAFM.AG.V002/supabase/migrations/0024_import_safety_seal.sql',
   'utf8'
 );
 

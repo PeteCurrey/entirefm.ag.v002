@@ -18,14 +18,14 @@ export const LOBBY_ARTICLES: LobbyArticle[] = [
     publishedAt: '2026-08-27',
     updatedAt: '2026-08-27',
     reviewedAt: '2026-08-26',
-    reviewBy: 'EntireFM Head of Statutory Compliance',
+    reviewBy: 'TAFM Head of Statutory Compliance',
     status: 'published',
     contentLifecycle: 'time-sensitive',
     heroImage: '/images/services/working-at-height/commercial-envelope-access.png',
     heroImageAlt: 'Building Safety Golden Thread and commercial envelope inspection',
     readingTimeMinutes: 5,
     featured: true,
-    seoTitle: 'Building Safety Act 2026 Guidance for FM Teams | The Lobby | EntireFM',
+    seoTitle: 'Building Safety Act 2026 Guidance for FM Teams | The Lobby | TAFM',
     seoDescription:
       'Essential Building Safety Act guidance for UK facilities managers: digital occurrence reporting, golden thread registers, and competency validation.',
     bodyBlocks: [
@@ -141,10 +141,10 @@ export const LOBBY_ARTICLES: LobbyArticle[] = [
     publishedAt: '2026-08-20',
     status: 'published',
     contentLifecycle: 'time-sensitive',
-    heroImage: '/images/editorial/entirefm-hvac-cassette-service-1200w.webp',
-    heroImageAlt: 'EntireFM HVAC engineer conducting refrigerant leak detection on commercial VRF system',
+    heroImage: '/images/tafm/tafm-plant-engineering.jpg',
+    heroImageAlt: 'TAFM HVAC engineer conducting refrigerant leak detection on commercial VRF system',
     readingTimeMinutes: 4,
-    seoTitle: 'F-Gas Phase-Down & VRF Refrigerant Costs 2026 | The Lobby | EntireFM',
+    seoTitle: 'F-Gas Phase-Down & VRF Refrigerant Costs 2026 | The Lobby | TAFM',
     seoDescription:
       'Understanding the commercial impact of F-Gas quota reductions on R410A systems and how planned leak testing prevents catastrophic recharge costs.',
     bodyBlocks: [
@@ -203,11 +203,11 @@ export const LOBBY_ARTICLES: LobbyArticle[] = [
     reviewedAt: '2026-08-26',
     status: 'published',
     contentLifecycle: 'time-sensitive',
-    heroImage: '/images/editorial/entirefm-switchroom-survey-1200w.webp',
+    heroImage: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     heroImageAlt: 'Commercial electrical switchroom compliance survey',
     readingTimeMinutes: 3,
     featured: true,
-    seoTitle: 'Digital Occurrence Reporting for FM Duty Holders | Compliance Watch | EntireFM',
+    seoTitle: 'Digital Occurrence Reporting for FM Duty Holders | Compliance Watch | TAFM',
     seoDescription:
       'What changed, who it affects, what to do, and when it matters under mandatory occurrence reporting regulations.',
     complianceData: {
@@ -284,8 +284,8 @@ export const LOBBY_ARTICLES: LobbyArticle[] = [
     publishedAt: '2026-08-15',
     status: 'published',
     contentLifecycle: 'time-sensitive',
-    heroImage: '/images/editorial/entirefm-distribution-board-testing-1200w.webp',
-    heroImageAlt: 'EntireFM electrical testing engineer inspecting low-voltage distribution board',
+    heroImage: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
+    heroImageAlt: 'TAFM electrical testing engineer inspecting low-voltage distribution board',
     readingTimeMinutes: 3,
     complianceData: {
       statute: 'Electricity at Work Regulations 1989 / BS 7671:2018+A3:2024',
@@ -342,7 +342,7 @@ export const LOBBY_ARTICLES: LobbyArticle[] = [
     publishedAt: '2026-08-27',
     status: 'published',
     contentLifecycle: 'evergreen',
-    heroImage: '/images/editorial/entirefm-hvac-rooftop-condensers-1280w.webp',
+    heroImage: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     heroImageAlt: 'Rooftop condenser bank with acoustic enclosure and discharge baffles',
     readingTimeMinutes: 3,
     featured: true,
@@ -403,7 +403,7 @@ export const LOBBY_ARTICLES: LobbyArticle[] = [
     publishedAt: '2026-08-10',
     status: 'published',
     contentLifecycle: 'evergreen',
-    heroImage: '/images/editorial/entirefm-hvac-plantroom-pumps-1200w.webp',
+    heroImage: '/images/tafm/tafm-plant-engineering.jpg',
     heroImageAlt: 'Air handling unit belt drive and motor assembly inspection',
     readingTimeMinutes: 3,
     engineersNoteData: {
@@ -433,7 +433,7 @@ export const LOBBY_ARTICLES: LobbyArticle[] = [
   },
 
   // ─────────────────────────────────────────────────────────────────────────────
-  // 7. ASK ENTIREFM — ITEM 1
+  // 7. ASK TAFM — ITEM 1
   // ─────────────────────────────────────────────────────────────────────────────
   {
     id: 'art-ask-mobilisation-handover',
@@ -448,7 +448,7 @@ export const LOBBY_ARTICLES: LobbyArticle[] = [
     publishedAt: '2026-08-27',
     status: 'published',
     contentLifecycle: 'evergreen',
-    heroImage: '/images/editorial/entirefm-client-review-1200w.webp',
+    heroImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
     heroImageAlt: 'Commercial facilities management handover and mobilisation review meeting',
     readingTimeMinutes: 4,
     featured: true,
@@ -496,7 +496,7 @@ export const LOBBY_ARTICLES: LobbyArticle[] = [
   },
 
   // ─────────────────────────────────────────────────────────────────────────────
-  // 8. ASK ENTIREFM — ITEM 2
+  // 8. ASK TAFM — ITEM 2
   // ─────────────────────────────────────────────────────────────────────────────
   {
     id: 'art-ask-hard-soft-consolidation',
@@ -511,7 +511,7 @@ export const LOBBY_ARTICLES: LobbyArticle[] = [
     publishedAt: '2026-08-05',
     status: 'published',
     contentLifecycle: 'evergreen',
-    heroImage: '/images/editorial/entirefm-site-arrival-1200w.webp',
+    heroImage: '/images/tafm/tafm-fleet-van.jpg',
     heroImageAlt: 'Integrated facilities management engineering team arriving on commercial estate',
     readingTimeMinutes: 4,
     askEntireFMData: {
@@ -564,12 +564,12 @@ export const LOBBY_ARTICLES: LobbyArticle[] = [
     publishedAt: '2026-08-27',
     status: 'published',
     contentLifecycle: 'evergreen',
-    heroImage: '/images/editorial/entirefm-hvac-rooftop-condensers-1280w.webp',
+    heroImage: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     heroImageAlt: 'Commercial rooftop HVAC condenser bank inspection showing vibration isolators',
     readingTimeMinutes: 3,
     featured: true,
     fromTheFieldData: {
-      imageSrc: '/images/editorial/entirefm-hvac-rooftop-condensers-1280w.webp',
+      imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
       imageAlt: 'Commercial rooftop HVAC condenser bank inspection',
       locationDescription: '210,000 sq ft Commercial Headquarters, West Midlands',
       environmentType: 'Rooftop Plant Deck & Chilled Water Infrastructure',
@@ -677,7 +677,7 @@ export const LOBBY_ARTICLES: LobbyArticle[] = [
       {
         type: 'paragraph',
         content:
-          'Designed by practicing EntireFM mobilisation engineers, this matrix standardises the physical inspection and documentation audit process for new estate takeovers.',
+          'Designed by practicing TAFM mobilisation engineers, this matrix standardises the physical inspection and documentation audit process for new estate takeovers.',
       },
     ],
     relatedResources: [

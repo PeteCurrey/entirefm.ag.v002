@@ -156,11 +156,11 @@ export default function EmergencyLightingScheduleForm({
   return (
     <div className="space-y-6">
       {/* ── LIVE SURVEY PROGRESS HERO ── */}
-      <section className="bg-gradient-to-r from-indigo-950/80 via-slate-900 to-slate-900 border border-indigo-800/40 rounded-xl p-5 flex flex-wrap items-center justify-between gap-4">
+      <section className="bg-gradient-to-r from-brand-carbon/80 via-slate-900 to-slate-900 border border-brand-indigo/40 rounded-xl p-5 flex flex-wrap items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <Zap className="w-5 h-5 text-indigo-400" />
-            <span className="text-xs uppercase font-normal tracking-widest text-indigo-300">
+            <Zap className="w-5 h-5 text-brand-electric-bright" />
+            <span className="text-xs uppercase font-normal tracking-widest text-brand-electric-bright">
               EMERGENCY LIGHTING ASSET SURVEY
             </span>
           </div>
@@ -184,7 +184,7 @@ export default function EmergencyLightingScheduleForm({
             <button
               type="button"
               onClick={handleAddNextAsset}
-              className="px-4 py-2.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold flex items-center gap-1.5 shadow-md shadow-indigo-950 transition-colors"
+              className="px-4 py-2.5 rounded-lg bg-brand-electric hover:bg-brand-electric text-white text-xs font-bold flex items-center gap-1.5 shadow-md shadow-brand-carbon transition-colors"
             >
               <Plus className="w-4 h-4" /> + Add Next Asset
             </button>
@@ -195,7 +195,7 @@ export default function EmergencyLightingScheduleForm({
       {/* ── 01 SURVEY HEADER ── */}
       <section className="bg-slate-900 border border-slate-800 rounded-xl p-4 sm:p-5 space-y-4">
         <div className="flex items-center gap-2 border-b border-slate-800 pb-3">
-          <span className="w-6 h-6 rounded bg-indigo-950 text-indigo-400 text-xs font-bold flex items-center justify-center">
+          <span className="w-6 h-6 rounded bg-brand-carbon text-brand-electric-bright text-xs font-bold flex items-center justify-center">
             01
           </span>
           <h3 className="text-sm font-bold text-white uppercase tracking-wider">
@@ -211,7 +211,7 @@ export default function EmergencyLightingScheduleForm({
               value={buildingArea}
               disabled={isReadOnly}
               onChange={(e) => setBuildingArea(e.target.value)}
-              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-sm text-white focus:outline-none focus:border-indigo-500 disabled:opacity-60"
+              className="w-full bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-sm text-white focus:outline-none focus:border-brand-electric disabled:opacity-60"
             />
           </div>
           <div>
@@ -230,7 +230,7 @@ export default function EmergencyLightingScheduleForm({
       <section className="space-y-4">
         <div className="flex items-center justify-between px-1">
           <div className="flex items-center gap-2">
-            <span className="w-6 h-6 rounded bg-indigo-950 text-indigo-400 text-xs font-bold flex items-center justify-center">
+            <span className="w-6 h-6 rounded bg-brand-carbon text-brand-electric-bright text-xs font-bold flex items-center justify-center">
               02
             </span>
             <h3 className="text-sm font-bold text-white uppercase tracking-wider">
@@ -262,7 +262,7 @@ export default function EmergencyLightingScheduleForm({
                       setAssets(copy);
                     }}
                     placeholder="Ref (e.g. EL-001)"
-                    className="bg-slate-950 border border-slate-700 rounded px-2.5 py-1 text-sm font-bold text-sky-400 focus:outline-none focus:border-indigo-500"
+                    className="bg-slate-950 border border-slate-700 rounded px-2.5 py-1 text-sm font-bold text-sky-400 focus:outline-none focus:border-brand-electric"
                   />
                   <span className={`text-[10px] font-bold px-2 py-0.5 rounded ${
                     asset.is_operational
@@ -434,7 +434,7 @@ export default function EmergencyLightingScheduleForm({
       {/* ── 03 OVERALL ASSESSMENT ── */}
       <section className="bg-slate-900 border border-slate-800 rounded-xl p-4 sm:p-5 space-y-4">
         <div className="flex items-center gap-2 border-b border-slate-800 pb-3">
-          <span className="w-6 h-6 rounded bg-indigo-950 text-indigo-400 text-xs font-bold flex items-center justify-center">
+          <span className="w-6 h-6 rounded bg-brand-carbon text-brand-electric-bright text-xs font-bold flex items-center justify-center">
             03
           </span>
           <h3 className="text-sm font-bold text-white uppercase tracking-wider">
@@ -448,7 +448,7 @@ export default function EmergencyLightingScheduleForm({
             value={assessmentSummary}
             disabled={isReadOnly}
             onChange={(e) => setAssessmentSummary(e.target.value)}
-            className="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-sm text-white focus:outline-none focus:border-indigo-500 disabled:opacity-60"
+            className="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-sm text-white focus:outline-none focus:border-brand-electric disabled:opacity-60"
           />
         </div>
       </section>

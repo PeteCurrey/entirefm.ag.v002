@@ -1,5 +1,5 @@
 # PRODUCTION ENVIRONMENT VARIABLES & CONFIGURATION REQUIREMENTS
-## EntireFM SEO Rebuild — Phase 08
+## TAFM SEO Rebuild — Phase 08
 **Generated:** 2026-08-22  
 **Authority:** Defines environment variable names and deployment requirements. (No secret values included).
 
@@ -11,7 +11,7 @@
 |---|---|---|---|---|
 | `NEXT_PUBLIC_SITE_URL` | Staging / Production | **REQUIRED (SEO Switch)** | Controls canonical generation, XML sitemaps, and robots.txt indexation flag. | `https://entirefm.com` |
 | `NODE_ENV` | All | **REQUIRED** | Node runtime mode. | `production` |
-| `FORM_NOTIFICATION_EMAIL` | Production | **REQUIRED (Leads)** | Destination inbox for verified proposal and commercial RFQ notifications. | `enquiries@entirefm.com` |
+| `FORM_NOTIFICATION_EMAIL` | Production | **REQUIRED (Leads)** | Destination inbox for verified proposal and commercial RFQ notifications. | `enquiries@tafm.co.uk` |
 | `NEXT_PUBLIC_GA_ID` | Production Only | **OPTIONAL** | Google Analytics 4 Measurement ID for post-launch event tracking. | Production GA4 Stream ID |
 | `NEXT_PUBLIC_GTM_ID` | Production Only | **OPTIONAL** | Google Tag Manager Container ID if tag management is utilised. | GTM Container ID |
 

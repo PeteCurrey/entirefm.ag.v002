@@ -3,16 +3,16 @@ import type { Author } from './types';
 export const LOBBY_AUTHORS: Record<string, Author> = {
   'entirefm-technical': {
     id: 'entirefm-technical',
-    name: 'EntireFM Technical Directorate',
+    name: 'TAFM Technical Directorate',
     role: 'Building Services Engineering & Operations',
     credentials: 'CEng MCIBSE, MIET, BESA Technical Panel Specialists',
     shortBio:
-      'The engineering leadership team at EntireFM, responsible for hard FM delivery, planned maintenance design, mechanical diagnostics, and statutory compliance oversight across UK estates.',
+      'The engineering leadership team at TAFM, responsible for hard FM delivery, planned maintenance design, mechanical diagnostics, and statutory compliance oversight across UK estates.',
     profileSlug: 'entirefm-technical',
   },
   'entirefm-compliance': {
     id: 'entirefm-compliance',
-    name: 'EntireFM Compliance Directorate',
+    name: 'TAFM Compliance Directorate',
     role: 'Statutory Governance & Regulatory Policy',
     credentials: 'NEBOSH Diploma, TechIOSH, Statutory Duty Analysts',
     shortBio:
@@ -21,7 +21,7 @@ export const LOBBY_AUTHORS: Record<string, Author> = {
   },
   'entirefm-operations': {
     id: 'entirefm-operations',
-    name: 'EntireFM Mobilisation & Operations Desk',
+    name: 'TAFM Mobilisation & Operations Desk',
     role: 'Contract Transition & Estate Governance',
     credentials: 'IWFM Certified Facilities Managers & CAFM Architects',
     shortBio:

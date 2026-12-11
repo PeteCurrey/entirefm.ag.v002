@@ -91,17 +91,17 @@ export default function ContractorComplianceClient({
       {isUploading && (
         <form
           onSubmit={handleUploadSubmit}
-          className="bg-white border border-[#E8E8E5] rounded-xl p-6 space-y-4"
+          className="bg-white border border-[#E4E7ED] rounded-xl p-6 space-y-4"
         >
-          <h2 className="text-lg font-light text-[#111111]">Upload New Compliance Record</h2>
+          <h2 className="text-lg font-light text-[#0b132b]">Upload New Compliance Record</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div>
-              <label className="text-xs font-normal text-[#111111] block mb-1">Document Type *</label>
+              <label className="text-xs font-normal text-[#0b132b] block mb-1">Document Type *</label>
               <select
                 value={docType}
                 onChange={e => setDocType(e.target.value)}
-                className="w-full bg-[#FAFAF8] border border-[#E8E8E5] rounded-lg p-2.5 text-sm text-white"
+                className="w-full bg-[#FBFBFA] border border-[#E4E7ED] rounded-lg p-2.5 text-sm text-white"
               >
                 {docTypes.map(t => (
                   <option key={t.value} value={t.value}>{t.label}</option>
@@ -110,24 +110,24 @@ export default function ContractorComplianceClient({
             </div>
 
             <div>
-              <label className="text-xs font-normal text-[#111111] block mb-1">Title / Policy Number *</label>
+              <label className="text-xs font-normal text-[#0b132b] block mb-1">Title / Policy Number *</label>
               <input
                 type="text"
                 required
                 value={docTitle}
                 onChange={e => setDocTitle(e.target.value)}
                 placeholder="e.g. QBE Policy #984920"
-                className="w-full bg-[#FAFAF8] border border-[#E8E8E5] rounded-lg p-2.5 text-sm text-white"
+                className="w-full bg-[#FBFBFA] border border-[#E4E7ED] rounded-lg p-2.5 text-sm text-white"
               />
             </div>
 
             <div>
-              <label className="text-xs font-normal text-[#111111] block mb-1">Expiry Date</label>
+              <label className="text-xs font-normal text-[#0b132b] block mb-1">Expiry Date</label>
               <input
                 type="date"
                 value={expiryDate}
                 onChange={e => setExpiryDate(e.target.value)}
-                className="w-full bg-[#FAFAF8] border border-[#E8E8E5] rounded-lg p-2.5 text-sm text-white"
+                className="w-full bg-[#FBFBFA] border border-[#E4E7ED] rounded-lg p-2.5 text-sm text-white"
               />
             </div>
           </div>
@@ -136,7 +136,7 @@ export default function ContractorComplianceClient({
             <button
               type="button"
               onClick={() => setIsUploading(false)}
-              className="border border-[#E8E8E5] py-2 px-4 rounded-lg text-sm text-[#111111] hover:text-white"
+              className="border border-[#E4E7ED] py-2 px-4 rounded-lg text-sm text-[#0b132b] hover:text-white"
             >
               Cancel
             </button>
@@ -158,9 +158,9 @@ export default function ContractorComplianceClient({
           icon="ShieldCheck"
         />
       ) : (
-        <div className="bg-white border border-[#E8E8E5] rounded-xl overflow-hidden">
-          <table className="w-full text-left text-sm text-[#111111]">
-            <thead className="bg-[#FAFAF8] text-xs uppercase font-light text-[#111111] border-b border-[#E8E8E5]">
+        <div className="bg-white border border-[#E4E7ED] rounded-xl overflow-hidden">
+          <table className="w-full text-left text-sm text-[#0b132b]">
+            <thead className="bg-[#FBFBFA] text-xs uppercase font-light text-[#0b132b] border-b border-[#E4E7ED]">
               <tr>
                 <th className="p-4">Document Title</th>
                 <th className="p-4">Type</th>
@@ -168,9 +168,9 @@ export default function ContractorComplianceClient({
                 <th className="p-4">Status</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E8E8E5]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {docs.map(doc => (
-                <tr key={doc.id} className="hover:bg-[#F5F5F3] transition-colors">
+                <tr key={doc.id} className="hover:bg-[#F7F7F6] transition-colors">
                   <td className="p-4 font-light text-white">{doc.document_title}</td>
                   <td className="p-4 text-xs font-normal">{doc.document_type}</td>
                   <td className="p-4 text-xs font-normal">{doc.expiry_date || 'No Expiry'}</td>

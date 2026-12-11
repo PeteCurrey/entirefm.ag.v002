@@ -6,7 +6,7 @@
 
 ---
 
-# EntireFM Proposed Master Sitemap — Phase 02
+# TAFM Proposed Master Sitemap — Phase 02
 
 > Based on historic evidence only. Every proposed page is justified by at least one G1 or G2 URL.
 > **This is a proposal for human approval. No pages should be built until approved.**
@@ -180,7 +180,7 @@
 - `/fm-intelligence/glossary` — FM Glossary ✅ (from G2)
 - `/blog` — Blog hub ✅
 - `/blog/[slug]` — Individual blog posts
-- `/academy` — EntireFM Academy ✅
+- `/academy` — TAFM Academy ✅
 - `/resources/document-vault` — Document Vault ✅
 - `/building-walk` — Building Walk Series ✅
 - `/fm-market-report` — Market Report 2025 ✅
@@ -199,14 +199,14 @@
 
 ## Group 8: Platform
 
-- `/entirecafm` — EntireCAFM Platform ✅
+- `/entirecafm` — TAFM CAFM Platform ✅
 - `/marketplace` — Contractor Marketplace ✅
 
 ---
 
 ## Group 9: About
 
-- `/about` — About EntireFM ✅
+- `/about` — About TAFM ✅
 - `/about/team` — Team page
 - `/about/portfolio` — Portfolio / Case Studies
 - `/careers` — Careers / Job Board

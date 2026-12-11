@@ -1,7 +1,7 @@
 import { TemplateCommunityAdmin } from '@/templates/community/TemplateCommunityAdmin';
 
 export const metadata = {
-  title: 'Community Moderation Desk | EntireFM Staff Admin',
+  title: { absolute: 'Community Moderation Desk | TAFM Staff Admin' },
   robots: { index: false, follow: false },
 };
 

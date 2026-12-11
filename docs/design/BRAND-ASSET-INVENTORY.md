@@ -1,7 +1,7 @@
 # BRAND ASSET INVENTORY & PRODUCTION USAGE GUIDE
-## EntireFM SEO Rebuild — Phase 08 Update
+## TAFM SEO Rebuild — Phase 08 Update
 **Generated:** 2026-08-22  
-**Authority:** Single authoritative register for all genuine EntireFM brand marks, lockups, official icon suite, and photographic assets.  
+**Authority:** Single authoritative register for all genuine TAFM brand marks, lockups, official icon suite, and photographic assets.  
 **Rule:** Use only supplied brand assets. Never redraw, distort, or AI-generate replacement logos or cartoon icons.
 
 ---

@@ -1,7 +1,7 @@
 /**
  * CONTENT RECORD: /services/drone-services
  * ========================================
- * Flagship Hub for EntireFM Drone Services Division.
+ * Flagship Hub for TAFM Drone Services Division.
  * Aerial Inspection, Surveying & Asset Intelligence.
  */
 
@@ -9,13 +9,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 export const droneHubRecord: ContentRecord = {
   path: '/services/drone-services',
-  title: 'Commercial Drone Services | Aerial Inspection & Surveying | EntireFM',
-  metaDescription: 'Commercial drone inspection, thermal surveying, 3D mapping and aerial asset intelligence across the UK, fully integrated with EntireFM maintenance, PPM and repair.',
+  title: 'Commercial Drone Services | Aerial Inspection & Surveying | TAFM',
+  metaDescription: 'Commercial drone inspection, thermal surveying, 3D mapping and aerial asset intelligence across the UK, fully integrated with TAFM maintenance, PPM and repair.',
   h1: 'Drone Inspection, Surveying & Aerial Asset Intelligence',
   eyebrow: 'AERIAL ASSET INTELLIGENCE',
-  heroIntro: 'Commercial drone services for buildings, estates, infrastructure and construction, integrated directly with EntireFM maintenance, compliance and project delivery.',
-  heroDescription: 'EntireFM does not simply fly drones and hand over photographs. We inspect assets safely, identify defects, convert findings into actionable maintenance requirements, complete remedial works where required, and maintain an auditable digital record of property condition.',
-  heroImage: '/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp',
+  heroIntro: 'Commercial drone services for buildings, estates, infrastructure and construction, integrated directly with TAFM maintenance, compliance and project delivery.',
+  heroDescription: 'TAFM does not simply fly drones and hand over photographs. We inspect assets safely, identify defects, convert findings into actionable maintenance requirements, complete remedial works where required, and maintain an auditable digital record of property condition.',
+  heroImage: '/images/tafm/tafm-building-safety-facade.jpg',
   historicIntent: 'Commercial aerial drone inspections, thermal roof surveys and building envelope asset intelligence',
   primaryIntent: 'commercial drone services',
   secondaryIntents: [
@@ -33,7 +33,7 @@ export const droneHubRecord: ContentRecord = {
     'Actionable maintenance workflow',
     'Inspection packs',
     'Drone PPM schedules',
-    'EntireCAFM integration',
+    'TAFM CAFM integration',
     'UK CAA operational compliance',
   ],
   requiredSections: [
@@ -83,12 +83,12 @@ export const droneHubRecord: ContentRecord = {
   ],
   faqs: [
     {
-      question: 'How is EntireFM Drone Services different from independent drone survey operators?',
-      answer: 'Standard drone operators deliver raw uncurated photographs or point-cloud files, leaving the building manager to interpret defects and procure separate repair contractors. EntireFM combines advanced aerial data capture with self-delivering hard FM, rope access, roofing, and M&E capabilities. We diagnose the defect, specify the remedial scope, execute the physical repair, and verify completion within EntireCAFM.',
+      question: 'How is TAFM Drone Services different from independent drone survey operators?',
+      answer: 'Standard drone operators deliver raw uncurated photographs or point-cloud files, leaving the building manager to interpret defects and procure separate repair contractors. TAFM combines advanced aerial data capture with self-delivering hard FM, rope access, roofing, and M&E capabilities. We diagnose the defect, specify the remedial scope, execute the physical repair, and verify completion within TAFM CAFM.',
     },
     {
       question: 'Are your commercial drone operations compliant with UK Civil Aviation Authority (CAA) regulations?',
-      answer: 'Yes. All EntireFM flight operations are conducted strictly in accordance with UK aviation law, applicable CAA operational authorisations, and site-specific Risk Assessment & Method Statements (RAMS). Our flight crews hold appropriate commercial flyer and operator competencies, secure required airspace clearances (including FRZs and congested areas), and maintain comprehensive aviation third-party liability insurance.',
+      answer: 'Yes. All TAFM flight operations are conducted strictly in accordance with UK aviation law, applicable CAA operational authorisations, and site-specific Risk Assessment & Method Statements (RAMS). Our flight crews hold appropriate commercial flyer and operator competencies, secure required airspace clearances (including FRZs and congested areas), and maintain comprehensive aviation third-party liability insurance.',
     },
     {
       question: 'Can drone surveys completely eliminate the need for scaffolding, MEWPs, or rope access?',
@@ -96,7 +96,7 @@ export const droneHubRecord: ContentRecord = {
     },
     {
       question: 'How do drone inspections integrate into Planned Preventative Maintenance (PPM)?',
-      answer: 'Drone inspections can be scheduled on quarterly, biannual, or annual cadences as part of your SFG20 maintenance plan. Typical regimes include quarterly gutter and drainage reviews, biannual roof membrane condition audits, and annual thermal envelope and solar PV performance scans. Every flight record is archived against the asset register in EntireCAFM for longitudinal trend analysis.',
+      answer: 'Drone inspections can be scheduled on quarterly, biannual, or annual cadences as part of your SFG20 maintenance plan. Typical regimes include quarterly gutter and drainage reviews, biannual roof membrane condition audits, and annual thermal envelope and solar PV performance scans. Every flight record is archived against the asset register in TAFM CAFM for longitudinal trend analysis.',
     },
     {
       question: 'What weather conditions prevent commercial drone flights?',
@@ -133,7 +133,7 @@ export const droneHubRecord: ContentRecord = {
   verificationRequirements: [
     'Strict alignment with BUSINESS-CLAIMS-VERIFICATION.md',
     'No unverified CAA regulatory claims',
-    'Clear end-to-end EntireCAFM remediation workflow',
+    'Clear end-to-end TAFM CAFM remediation workflow',
   ],
   contentStatus: 'CONTENT_COMPLETE',
 };

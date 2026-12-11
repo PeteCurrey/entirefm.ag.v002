@@ -9,7 +9,7 @@ import { ContractorRelatedGrid } from "@/components/contractor-resources/Contrac
 import { generateRouteMetadata } from "@/lib/metadata/generate-metadata";
 
 export const metadata: Metadata = generateRouteMetadata("/contractor-resources/eicr-visual-checklist", {
-  title: "Commercial EICR Visual Inspection Checklist | BS 7671 Guide | EntireFM",
+  title: "Commercial EICR Visual Inspection Checklist | BS 7671 Guide | TAFM",
   description:
     "Standard commercial Electrical Installation Condition Report (EICR) visual inspection checklist. Covers three-phase switchboards, thermal imaging, RCD testing, and BS 7671 compliance.",
 });
@@ -141,8 +141,8 @@ const EICR_FAQS = [
     answer: "A C1 (Danger Present) observation requires immediate verbal and written notification to the client and site facilities manager. If safe to do so with client authorisation, the dangerous circuit must be safely isolated immediately.",
   },
   {
-    question: "How does EntireFM verify calibrated test instruments?",
-    answer: "Contractors register their multi-function testers (e.g. Fluke 1664FC, Megger MFT1741) in the EntireFM Document Vault, which monitors annual calibration certificate expiry dates automatically.",
+    question: "How does TAFM verify calibrated test instruments?",
+    answer: "Contractors register their multi-function testers (e.g. Fluke 1664FC, Megger MFT1741) in the TAFM Document Vault, which monitors annual calibration certificate expiry dates automatically.",
   },
 ];
 
@@ -191,7 +191,7 @@ export default function EicrChecklistPage() {
         </section>
 
         <ContractorPortalCtaCard
-          headline="Attach EICR certificates directly to EntireFM work orders"
+          headline="Attach EICR certificates directly to TAFM work orders"
           description="Contractor Platform members manage calibrated tester logs, attach digital condition reports, and submit remedial repair quotes directly inside the Contractor Portal."
           primaryBtnText="Explore Contractor Membership (£95/yr)"
           primaryBtnHref="/suppliers/membership"

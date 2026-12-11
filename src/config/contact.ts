@@ -30,9 +30,9 @@ const careersEmailRecord = getContact('EMAIL_CAREERS');
 
 export const CONTACT_CONFIG = {
   // Primary Inboxes (strings for direct template/component rendering)
-  enquiryEmail: enquiryEmailRecord?.value ?? 'enquiries@entirefm.com',
-  helpdeskEmail: helpdeskEmailRecord?.value ?? 'helpdesk@entirefm.com',
-  careersEmail: careersEmailRecord?.value ?? 'careers@entirefm.com',
+  enquiryEmail: enquiryEmailRecord?.value ?? 'enquiries@tafm.co.uk',
+  helpdeskEmail: helpdeskEmailRecord?.value ?? 'helpdesk@tafm.co.uk',
+  careersEmail: careersEmailRecord?.value ?? 'careers@tafm.co.uk',
 
   // Phone numbers with display and href
   mainPhone: {
@@ -51,12 +51,12 @@ export const CONTACT_CONFIG = {
 
   // Headquarters — factual, non-claim
   address: {
-    line1: 'EntireFM (Alkota Group Limited)',
+    line1: 'TAFM (Alkota Group Limited)',
     city: 'United Kingdom',
   },
 
   // Canonical Host — always the production domain
-  canonicalHost: 'https://www.entirefm.com',
+  canonicalHost: 'https://www.tafm.co.uk',
 } as const;
 
 // Convenience accessors for components

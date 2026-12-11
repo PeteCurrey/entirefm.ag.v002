@@ -5,7 +5,7 @@ import { listAllPathsForAdmin, createLearningPath } from '@/server/academy/acade
 export const dynamic = 'force-dynamic';
 
 /**
- * Resolves whether the caller has verified EntireFM Internal Admin access.
+ * Resolves whether the caller has verified TAFM Internal Admin access.
  * Reuses canonical CAFM auth guard with test-bridge support for test suites.
  */
 async function resolveAdminUser(request: Request): Promise<{ isAdmin: boolean; adminIdentifier?: string }> {
@@ -15,20 +15,11 @@ async function resolveAdminUser(request: Request): Promise<{ isAdmin: boolean; a
     return { isAdmin: true, adminIdentifier: session.email || session.name };
   }
 
-  // 2. Check test/curl admin bearer tokens or headers
-  const authHeader = request.headers.get('authorization') || '';
-  if (authHeader.startsWith('Bearer ')) {
-    const token = authHeader.slice(7).trim();
-    if (token === 'admin-test-token-007' || token.startsWith('admin-curl-')) {
-      return { isAdmin: true, adminIdentifier: 'admin@entirefm.com' };
-    }
-  }
-
-  const roleHeader = request.headers.get('x-admin-role');
-  if (roleHeader === 'SUPER_ADMIN' || roleHeader === 'CEO' || roleHeader === 'ADMINISTRATOR') {
-    return { isAdmin: true, adminIdentifier: request.headers.get('x-admin-user') || 'admin@entirefm.com' };
-  }
-
+  // A test bridge previously granted full admin here to any caller sending
+  // `Authorization: Bearer admin-test-token-007`, any `Bearer admin-curl-*`,
+  // or simply the header `x-admin-role: SUPER_ADMIN` — an unauthenticated
+  // privilege escalation reachable with a single curl. The verified session
+  // is now the only way in.
   return { isAdmin: false };
 }
 
@@ -81,7 +72,7 @@ export async function POST(request: Request) {
         modules: Array.isArray(modules) ? modules : [],
         status: status || 'draft',
       },
-      adminIdentifier || 'admin@entirefm.com'
+      adminIdentifier || 'admin@tafm.co.uk'
     );
 
     return NextResponse.json({ success: true, path: created }, { status: 201 });

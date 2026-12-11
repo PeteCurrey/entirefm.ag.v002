@@ -3,11 +3,11 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 export const CLIENT_PORTAL_CONTENT: Record<string, ContentRecord> = {
   '/client-portal': {
     path: '/client-portal',
-    title: 'EntireCAFM Client Portal | Real-Time Estate Intelligence & Transparency',
+    title: 'TAFM CAFM Client Portal | Real-Time Estate Intelligence & Transparency',
     metaDescription:
       'Experience Total FM transparency. Live work orders, engineer tracking, statutory compliance health, and interactive Site 360 workspaces for commercial estates.',
     h1: 'Client Portal & CAFM Operations',
-    eyebrow: 'EntireCAFM · Technology Platform',
+    eyebrow: 'TAFM CAFM · Technology Platform',
     heroIntro:
       'Total operational visibility across your commercial property portfolio. Track jobs in real time, monitor compliance, and inspect building telemetry.',
     heroDescription:
@@ -39,7 +39,7 @@ export const CLIENT_PORTAL_CONTENT: Record<string, ContentRecord> = {
     ],
     conversionGoal: 'Book a live platform tour or access client login',
     verificationRequirements: [
-      'EntireCAFM platform capabilities verified against Phase 0B CAFM specifications',
+      'TAFM CAFM platform capabilities verified against Phase 0B CAFM specifications',
       'Client portal navigation and real-time operations architecture approved',
     ],
     contentStatus: 'CONTENT_COMPLETE',
@@ -47,7 +47,7 @@ export const CLIENT_PORTAL_CONTENT: Record<string, ContentRecord> = {
 
   '/client-portal/real-time-operations': {
     path: '/client-portal/real-time-operations',
-    title: 'Real-Time Operations & Live Ticket Tracking | EntireCAFM',
+    title: 'Real-Time Operations & Live Ticket Tracking | TAFM CAFM',
     metaDescription:
       'Track facilities management work orders from dispatch to completion with live engineer GPS, photographic evidence, and SLA countdowns.',
     h1: 'Real-Time Operations Tracking',
@@ -87,7 +87,7 @@ export const CLIENT_PORTAL_CONTENT: Record<string, ContentRecord> = {
 
   '/client-portal/compliance-reporting': {
     path: '/client-portal/compliance-reporting',
-    title: 'Statutory Compliance & Automated Reporting | EntireCAFM',
+    title: 'Statutory Compliance & Automated Reporting | TAFM CAFM',
     metaDescription:
       'Automated PPM scheduling, statutory compliance monitoring, and one-click audit pack exports for commercial property estates.',
     h1: 'Statutory Compliance & Reporting',
@@ -127,7 +127,7 @@ export const CLIENT_PORTAL_CONTENT: Record<string, ContentRecord> = {
 
   '/client-portal/site-360': {
     path: '/client-portal/site-360',
-    title: 'Site 360 Interactive Building Interface | EntireCAFM',
+    title: 'Site 360 Interactive Building Interface | TAFM CAFM',
     metaDescription:
       'Operate physical buildings with precision. Interactive architectural site models, live telemetry overlays, and deep asset hierarchy inspection.',
     h1: 'Site 360 Building Workspace',

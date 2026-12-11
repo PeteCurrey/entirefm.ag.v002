@@ -146,7 +146,7 @@ export function MonthlyEstateReportPdf({ report, onClose }: MonthlyEstateReportP
 
         {/* Footer */}
         <div className="pt-6 border-t border-slate-200 flex items-center justify-between text-[11px] text-slate-400">
-          <span>EntireFM Facilities Management Platform &bull; www.entirefm.com</span>
+          <span>TAFM Facilities Management Platform &bull; www.tafm.co.uk</span>
           <span>Confidential &bull; Client Commercial Report</span>
         </div>
       </div>

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CONVERSATIONAL CLIENT HELPDESK API (Phase 0M Addendum)
+ * TAFM CONVERSATIONAL CLIENT HELPDESK API (Phase 0M Addendum)
  * ================================================================
  * Natural language conversational triage endpoint for the Client Portal.
  * Progressively extracts structured estate and fault parameters without interrogation.
@@ -91,7 +91,7 @@ export async function POST(req: NextRequest) {
     const fallbackTriage = deterministicKeywordTriage(message, 'CLIENT_PORTAL');
 
     // 4. AI Structured Extraction
-    const systemPrompt = `You are the EntireFM Client Helpdesk Assistant.
+    const systemPrompt = `You are the TAFM Client Helpdesk Assistant.
 You are helping an authorised client report a facilities or maintenance issue in a natural, polite, and efficient conversation.
 Client Name: "${session.orgName}" (already known).
 Authorised Sites: ${JSON.stringify(availableSites.map((s) => ({ id: s.id, name: s.name, city: s.city })))}

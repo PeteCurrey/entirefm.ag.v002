@@ -4,20 +4,20 @@ import React from 'react';
  * CLIENT LOGO SVG COMPONENTS
  * ==========================
  * Authentic vector representations of verified client organisations
- * supported by EntireFM facilities management and engineering operations.
+ * supported by TAFM facilities management and engineering operations.
  */
 
 export function ForgedSolutionsLogo({ className = 'h-7 w-auto' }: { className?: string }) {
   return (
     <svg viewBox="0 0 190 44" fill="none" xmlns="http://www.w3.org/2000/svg" className={className} aria-label="Forged Solutions Group">
       <g>
-        <polygon points="16,6 28,13 28,27 16,34 4,27 4,13" fill="#0B1220" />
-        <polygon points="16,9 24,14 24,24 16,29 8,24 8,14" fill="#2563EB" opacity="0.9" />
+        <polygon points="16,6 28,13 28,27 16,34 4,27 4,13" fill="#0B132B" />
+        <polygon points="16,9 24,14 24,24 16,29 8,24 8,14" fill="#FF7A00" opacity="0.9" />
         <polygon points="16,13 20,16 20,22 16,25 12,22 12,16" fill="#FFFFFF" />
-        <text x="36" y="20" fontFamily="system-ui, -apple-system, sans-serif" fontSize="10.5" fontWeight="800" letterSpacing="0.08em" fill="#0B1220">
+        <text x="36" y="20" fontFamily="system-ui, -apple-system, sans-serif" fontSize="10.5" fontWeight="800" letterSpacing="0.08em" fill="#0B132B">
           FORGED
         </text>
-        <text x="36" y="32" fontFamily="system-ui, -apple-system, sans-serif" fontSize="8" fontWeight="600" letterSpacing="0.12em" fill="#475569">
+        <text x="36" y="32" fontFamily="system-ui, -apple-system, sans-serif" fontSize="8" fontWeight="600" letterSpacing="0.12em" fill="#566378">
           SOLUTIONS GROUP
         </text>
       </g>
@@ -29,7 +29,7 @@ export function DamacLogo({ className = 'h-7 w-auto' }: { className?: string }) 
   return (
     <svg viewBox="0 0 150 44" fill="none" xmlns="http://www.w3.org/2000/svg" className={className} aria-label="DAMAC Properties">
       <g>
-        <text x="6" y="26" fontFamily="system-ui, -apple-system, sans-serif" fontSize="19" fontWeight="900" letterSpacing="0.22em" fill="#0B1220">
+        <text x="6" y="26" fontFamily="system-ui, -apple-system, sans-serif" fontSize="19" fontWeight="900" letterSpacing="0.22em" fill="#0B132B">
           DAMAC
         </text>
         <text x="8" y="37" fontFamily="system-ui, -apple-system, sans-serif" fontSize="6" fontWeight="700" letterSpacing="0.38em" fill="#94713C">
@@ -48,10 +48,10 @@ export function LambertSmithHamptonLogo({ className = 'h-7 w-auto' }: { classNam
         <text x="7" y="27" fontFamily="system-ui, -apple-system, sans-serif" fontSize="13" fontWeight="900" letterSpacing="-0.02em" fill="#FFFFFF">
           LSH
         </text>
-        <text x="40" y="19" fontFamily="system-ui, -apple-system, sans-serif" fontSize="9.5" fontWeight="800" fill="#0B1220">
+        <text x="40" y="19" fontFamily="system-ui, -apple-system, sans-serif" fontSize="9.5" fontWeight="800" fill="#0B132B">
           Lambert Smith
         </text>
-        <text x="40" y="31" fontFamily="system-ui, -apple-system, sans-serif" fontSize="9.5" fontWeight="800" fill="#0B1220">
+        <text x="40" y="31" fontFamily="system-ui, -apple-system, sans-serif" fontSize="9.5" fontWeight="800" fill="#0B132B">
           Hampton
         </text>
       </g>
@@ -67,7 +67,7 @@ export function NhsLogo({ className = 'h-7 w-auto' }: { className?: string }) {
         <text x="11" y="27" fontFamily="Arial Black, Impact, system-ui, sans-serif" fontStyle="italic" fontSize="17" fontWeight="900" letterSpacing="0.04em" fill="#FFFFFF">
           NHS
         </text>
-        <text x="70" y="26" fontFamily="system-ui, -apple-system, sans-serif" fontSize="12" fontWeight="700" fill="#0B1220">
+        <text x="70" y="26" fontFamily="system-ui, -apple-system, sans-serif" fontSize="12" fontWeight="700" fill="#0B132B">
           Estates
         </text>
       </g>
@@ -102,10 +102,10 @@ export function CushmanWakefieldLogo({ className = 'h-7 w-auto' }: { className?:
         <rect x="4" y="20" width="6" height="6" fill="#E31B23" />
         <rect x="12" y="20" width="6" height="6" fill="#E31B23" />
         <rect x="20" y="20" width="6" height="6" fill="#E31B23" />
-        <text x="32" y="19" fontFamily="system-ui, -apple-system, sans-serif" fontSize="9" fontWeight="800" letterSpacing="0.04em" fill="#0B1220">
+        <text x="32" y="19" fontFamily="system-ui, -apple-system, sans-serif" fontSize="9" fontWeight="800" letterSpacing="0.04em" fill="#0B132B">
           CUSHMAN &amp;
         </text>
-        <text x="32" y="30" fontFamily="system-ui, -apple-system, sans-serif" fontSize="9" fontWeight="800" letterSpacing="0.04em" fill="#0B1220">
+        <text x="32" y="30" fontFamily="system-ui, -apple-system, sans-serif" fontSize="9" fontWeight="800" letterSpacing="0.04em" fill="#0B132B">
           WAKEFIELD
         </text>
       </g>
@@ -125,7 +125,7 @@ export function CostaLogo({ className = 'h-7 w-auto' }: { className?: string }) 
         <text x="40" y="23" fontFamily="Georgia, serif" fontSize="14" fontWeight="900" letterSpacing="0.08em" fill="#6E001A">
           COSTA
         </text>
-        <text x="41" y="32" fontFamily="system-ui, -apple-system, sans-serif" fontSize="6.5" fontWeight="700" letterSpacing="0.25em" fill="#475569">
+        <text x="41" y="32" fontFamily="system-ui, -apple-system, sans-serif" fontSize="6.5" fontWeight="700" letterSpacing="0.25em" fill="#566378">
           COFFEE
         </text>
       </g>
@@ -142,7 +142,7 @@ export function HsbcLogo({ className = 'h-7 w-auto' }: { className?: string }) {
         <polygon points="14,12 20,12 17,16" fill="#DB0011" />
         <polygon points="14,32 20,32 17,28" fill="#DB0011" />
         <polygon points="17,16 20,12 20,32 17,28 14,32 14,12" fill="#FFFFFF" />
-        <text x="36" y="28" fontFamily="system-ui, -apple-system, sans-serif" fontSize="17" fontWeight="900" letterSpacing="0.02em" fill="#0B1220">
+        <text x="36" y="28" fontFamily="system-ui, -apple-system, sans-serif" fontSize="17" fontWeight="900" letterSpacing="0.02em" fill="#0B132B">
           HSBC
         </text>
       </g>
@@ -182,7 +182,7 @@ export function MotoLogo({ className = 'h-7 w-auto' }: { className?: string }) {
           moto
         </text>
         <circle cx="60" cy="16" r="3.2" fill="#84BD00" />
-        <text x="4" y="38" fontFamily="system-ui, -apple-system, sans-serif" fontSize="6" fontWeight="700" letterSpacing="0.2em" fill="#475569">
+        <text x="4" y="38" fontFamily="system-ui, -apple-system, sans-serif" fontSize="6" fontWeight="700" letterSpacing="0.2em" fill="#566378">
           HOSPITALITY
         </text>
       </g>
@@ -236,14 +236,14 @@ export function RoyalEnfieldLogo({ className = 'h-7 w-auto' }: { className?: str
     <svg viewBox="0 0 150 44" fill="none" xmlns="http://www.w3.org/2000/svg" className={className} aria-label="Royal Enfield">
       <g>
         <g transform="translate(4, 8)">
-          <path d="M13 2 L22 7 L22 19 L13 24 L4 19 L4 7 Z" fill="#1E293B" stroke="#B45309" strokeWidth="1.2" />
+          <path d="M13 2 L22 7 L22 19 L13 24 L4 19 L4 7 Z" fill="#1C2541" stroke="#B45309" strokeWidth="1.2" />
           <path d="M13 5 L17 9 L13 13 L9 9 Z" fill="#D97706" />
           <circle cx="13" cy="18" r="1.8" fill="#D97706" />
         </g>
-        <text x="32" y="20" fontFamily="Georgia, serif" fontSize="9" fontWeight="800" letterSpacing="0.08em" fill="#1E293B">
+        <text x="32" y="20" fontFamily="Georgia, serif" fontSize="9" fontWeight="800" letterSpacing="0.08em" fill="#1C2541">
           ROYAL
         </text>
-        <text x="32" y="30" fontFamily="Georgia, serif" fontSize="9" fontWeight="800" letterSpacing="0.08em" fill="#1E293B">
+        <text x="32" y="30" fontFamily="Georgia, serif" fontSize="9" fontWeight="800" letterSpacing="0.08em" fill="#1C2541">
           ENFIELD
         </text>
       </g>
@@ -291,7 +291,7 @@ export function BnpParibasLogo({ className = 'h-7 w-auto' }: { className?: strin
         <path d="M14 17 L19 12 L22 15 L18 19 Z" fill="#FFFFFF" />
         <path d="M19 12 L25 8 L27 11 L22 14 Z" fill="#FFFFFF" />
         <circle cx="28" cy="8" r="1.5" fill="#FFFFFF" />
-        <text x="40" y="19" fontFamily="system-ui, -apple-system, sans-serif" fontSize="10" fontWeight="900" letterSpacing="0.02em" fill="#0B1220">
+        <text x="40" y="19" fontFamily="system-ui, -apple-system, sans-serif" fontSize="10" fontWeight="900" letterSpacing="0.02em" fill="#0B132B">
           BNP PARIBAS
         </text>
         <text x="40" y="31" fontFamily="system-ui, -apple-system, sans-serif" fontSize="8" fontWeight="700" letterSpacing="0.1em" fill="#00965E">
@@ -310,10 +310,10 @@ export function KnightFrankLogo({ className = 'h-7 w-auto' }: { className?: stri
         <text x="7.5" y="27" fontFamily="Georgia, 'Times New Roman', serif" fontSize="14" fontWeight="800" letterSpacing="-0.02em" fill="#FFFFFF">
           KF
         </text>
-        <text x="40" y="20" fontFamily="Georgia, 'Times New Roman', serif" fontSize="11" fontWeight="700" letterSpacing="0.04em" fill="#0B1220">
+        <text x="40" y="20" fontFamily="Georgia, 'Times New Roman', serif" fontSize="11" fontWeight="700" letterSpacing="0.04em" fill="#0B132B">
           Knight
         </text>
-        <text x="40" y="32" fontFamily="Georgia, 'Times New Roman', serif" fontSize="11" fontWeight="700" letterSpacing="0.04em" fill="#0B1220">
+        <text x="40" y="32" fontFamily="Georgia, 'Times New Roman', serif" fontSize="11" fontWeight="700" letterSpacing="0.04em" fill="#0B132B">
           Frank
         </text>
       </g>
@@ -355,7 +355,7 @@ export function VolkerRailLogo({ className = 'h-7 w-auto' }: { className?: strin
         <text x="41" y="21" fontFamily="system-ui, -apple-system, sans-serif" fontSize="11.5" fontWeight="900" letterSpacing="0.01em" fill="#002B49">
           Volker<tspan fill="#E35205">Rail</tspan>
         </text>
-        <text x="41" y="32" fontFamily="system-ui, -apple-system, sans-serif" fontSize="7" fontWeight="700" letterSpacing="0.14em" fill="#475569">
+        <text x="41" y="32" fontFamily="system-ui, -apple-system, sans-serif" fontSize="7" fontWeight="700" letterSpacing="0.14em" fill="#566378">
           RAIL &amp; INFRASTRUCTURE
         </text>
       </g>
@@ -369,11 +369,11 @@ export function AlkotaLogo({ className = 'h-7 w-auto' }: { className?: string })
       <g>
         {/* Alkota Architectural Geometric Delta Apex Mark */}
         <g transform="translate(4, 7)">
-          <polygon points="15,0 30,28 22,28 15,13 8,28 0,28" fill="#0B1220" />
-          <polygon points="15,7 23,23 18,23 15,16 12,23 7,23" fill="#2563EB" opacity="0.9" />
+          <polygon points="15,0 30,28 22,28 15,13 8,28 0,28" fill="#0B132B" />
+          <polygon points="15,7 23,23 18,23 15,16 12,23 7,23" fill="#FF7A00" opacity="0.9" />
           <polygon points="15,13 18,20 12,20" fill="#E11D48" />
         </g>
-        <text x="40" y="22" fontFamily="system-ui, -apple-system, sans-serif" fontSize="13" fontWeight="900" letterSpacing="0.14em" fill="#0B1220">
+        <text x="40" y="22" fontFamily="system-ui, -apple-system, sans-serif" fontSize="13" fontWeight="900" letterSpacing="0.14em" fill="#0B132B">
           ALKOTA
         </text>
         <text x="41" y="33" fontFamily="system-ui, -apple-system, sans-serif" fontSize="6.5" fontWeight="700" letterSpacing="0.28em" fill="#64748B">

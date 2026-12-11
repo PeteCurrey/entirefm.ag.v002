@@ -78,13 +78,13 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
     ],
     remediation: {
       heading: 'From Aerial Detection to Physical Engineering Repair',
-      description: 'When an aerial survey identifies high-level fabric defects, loose cladding components, or waterproofing failures, EntireFM directly coordinates physical remediation. We deploy our own IRATA-certified rope access technicians, BMU cradle specialists, or mechanical fabric engineers to carry out repairs and certify completion within EntireCAFM.',
+      description: 'When an aerial survey identifies high-level fabric defects, loose cladding components, or waterproofing failures, TAFM directly coordinates physical remediation. We deploy our own IRATA-certified rope access technicians, BMU cradle specialists, or mechanical fabric engineers to carry out repairs and certify completion within TAFM CAFM.',
       tradeCapabilities: ['IRATA Rope Access Repairs', 'High-Level Mastic Resealing', 'Rooftop Plant Mechanical Maintenance', 'Structural Steel Remediation'],
     },
     deliverables: [
       { title: 'High-Resolution Visual Log', format: '48MP/8K RAW & JPEG', desc: 'Georeferenced optical stills with full zoom detail for structural review.' },
       { title: 'Annotated Defect Schedule', format: 'Surveyor Condition Report', desc: 'Classified defect inventory with coordinates, floor levels, and repair priorities.' },
-      { title: 'CAFM Remedial Scope', format: 'EntireCAFM Direct Import', desc: 'Structured maintenance actions ready for physical contractor dispatch.' },
+      { title: 'CAFM Remedial Scope', format: 'TAFM CAFM Direct Import', desc: 'Structured maintenance actions ready for physical contractor dispatch.' },
     ],
     applications: [
       { title: 'Commercial Office Towers', desc: 'Inaccessible spires, high-level plant decks, and architectural fin structures inspected safely.' },
@@ -108,13 +108,13 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
     ],
     remediation: {
       heading: 'Self-Delivered Commercial Roofing Remediation',
-      description: 'EntireFM operates full in-house commercial roofing and drainage repair divisions. If our drone discovers blocked box gutters, split lead flashings, or membrane tears, our mobile roofing teams can be dispatched immediately to clean, patch, and re-waterproof the building.',
+      description: 'TAFM operates full in-house commercial roofing and drainage repair divisions. If our drone discovers blocked box gutters, split lead flashings, or membrane tears, our mobile roofing teams can be dispatched immediately to clean, patch, and re-waterproof the building.',
       tradeCapabilities: ['Commercial Gutter Vacuum Clearance', 'Single-Ply Membrane Heat-Welding', 'Lead Flashing Dressing Renewal', 'Downpipe Sump Relining'],
     },
     deliverables: [
       { title: 'Full Roof Orthomosaic Map', format: 'High-Res GeoTIFF / PDF', desc: 'Complete high-resolution top-down stitched view of the entire roof deck.' },
       { title: 'Drainage & Gutter Register', format: 'Categorised Photo Matrix', desc: 'Itemised condition appraisal of every outlet, downpipe, and valley.' },
-      { title: 'Roofing Repair Proposal', format: 'Priced Remedial Schedule', desc: 'Itemised quote from EntireFM roofing specialists with post-work warranty.' },
+      { title: 'Roofing Repair Proposal', format: 'Priced Remedial Schedule', desc: 'Itemised quote from TAFM roofing specialists with post-work warranty.' },
     ],
     applications: [
       { title: 'Commercial Flat Roofs', desc: 'Single-ply, bituminous felt, mastic asphalt, and liquid-applied membrane condition surveys.' },
@@ -133,11 +133,11 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
     related: [
       { title: 'Roof & Gutter Inspections', href: '/services/drone-services/roof-inspections', category: 'Waterproofing & Drainage' },
       { title: 'Commercial Drone Inspections', href: '/services/drone-services/drone-inspections', category: 'Asset Inspection' },
-      { title: 'EntireFM 3D & Digital Twin Capture', href: '/services/drone-services/digital-twin-3d-capture', category: '3D Reality Mesh' },
+      { title: 'TAFM 3D & Digital Twin Capture', href: '/services/drone-services/digital-twin-3d-capture', category: '3D Reality Mesh' },
     ],
     remediation: {
       heading: 'Integrated Rope Access & BMU Façade Delivery',
-      description: 'Rather than hiring costly external scaffolding, EntireFM deploys IRATA-qualified rope access technicians and certified BMU cradle operators directly to the defect coordinates identified in the drone survey, performing high-level mastic renewal, panel refixing, and glass replacement.',
+      description: 'Rather than hiring costly external scaffolding, TAFM deploys IRATA-qualified rope access technicians and certified BMU cradle operators directly to the defect coordinates identified in the drone survey, performing high-level mastic renewal, panel refixing, and glass replacement.',
       tradeCapabilities: ['Abseil Mastic Sealant Renewal', 'Cladding Panel Refastening', 'Glazing Gasket Replacement', 'Spalling Concrete Repair'],
     },
     deliverables: [
@@ -167,7 +167,7 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
     ],
     remediation: {
       heading: 'Bridging Thermal Diagnostics to Energy & Fabric Works',
-      description: 'A thermal survey identifies where your building is losing heat or harbouring trapped moisture. EntireFM’s mechanical, electrical, and fabric maintenance teams take those findings and execute the required remediation—from stripping wet roof insulation cores to balancing HVAC distribution.',
+      description: 'A thermal survey identifies where your building is losing heat or harbouring trapped moisture. TAFM’s mechanical, electrical, and fabric maintenance teams take those findings and execute the required remediation—from stripping wet roof insulation cores to balancing HVAC distribution.',
       tradeCapabilities: ['Targeted Wet Insulation Replacement', 'Thermal Cavity Insulation Remedials', 'M&E Thermal Balancing', 'Switchgear Resistance Repair'],
     },
     deliverables: [
@@ -196,13 +196,13 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
     ],
     remediation: {
       heading: 'Commercial Electrical & PV System Rectification',
-      description: 'Defective solar panels degrade overall string generation and present dangerous thermal runaway risks. EntireFM’s commercial electrical engineering division safely isolates arrays, replaces defective bypass diodes and damaged modules, and cleans soiled panels to restore maximum output.',
+      description: 'Defective solar panels degrade overall string generation and present dangerous thermal runaway risks. TAFM’s commercial electrical engineering division safely isolates arrays, replaces defective bypass diodes and damaged modules, and cleans soiled panels to restore maximum output.',
       tradeCapabilities: ['NICEIC Solar PV Electrical Repairs', 'Bypass Diode & Module Replacement', 'Array De-energisation & Isolation', 'Commercial Solar Panel Cleaning'],
     },
     deliverables: [
       { title: 'IEC 62446-3 Thermographic Audit', format: 'Certified Solar PV Report', desc: 'Itemised panel defect catalogue with string IDs and thermographic metrics.' },
       { title: 'Generation Yield Impact Estimate', format: 'Yield Loss Analysis', desc: 'Calculating financial yield recovery achieved by rectifying identified faults.' },
-      { title: 'Electrical Remedial Action Plan', format: 'NICEIC Engineering Scope', desc: 'Direct scope for EntireFM commercial electricians to isolate and replace modules.' },
+      { title: 'Electrical Remedial Action Plan', format: 'NICEIC Engineering Scope', desc: 'Direct scope for TAFM commercial electricians to isolate and replace modules.' },
     ],
     applications: [
       { title: 'Commercial Rooftop PV Arrays', desc: 'High-speed thermographic scanning of rooftop solar systems across logistics and retail parks.' },
@@ -222,11 +222,11 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
     related: [
       { title: 'Volumetric & Earthworks Surveys', href: '/services/drone-services/volumetric-surveys', category: 'Civil Measurement' },
       { title: 'Construction Progress Monitoring', href: '/services/drone-services/construction-monitoring', category: 'Development Tracking' },
-      { title: 'EntireFM 3D & Digital Twin Capture', href: '/services/drone-services/digital-twin-3d-capture', category: '3D Reality Mesh' },
+      { title: 'TAFM 3D & Digital Twin Capture', href: '/services/drone-services/digital-twin-3d-capture', category: '3D Reality Mesh' },
     ],
     remediation: {
       heading: 'From Geospatial Data to Civil & Ground Maintenance',
-      description: 'Surveying data is only as valuable as the estate decisions it enables. EntireFM combines aerial mapping with civil maintenance, estate grounds care, and drainage engineering to rectify surface defects, resolve boundary issues, and maintain civil infrastructure.',
+      description: 'Surveying data is only as valuable as the estate decisions it enables. TAFM combines aerial mapping with civil maintenance, estate grounds care, and drainage engineering to rectify surface defects, resolve boundary issues, and maintain civil infrastructure.',
       tradeCapabilities: ['Civil Drainage Remediation', 'Commercial Pothole & Road Repair', 'Estate Boundary Maintenance', 'CAFM Spatial Asset Tagging'],
     },
     deliverables: [
@@ -255,8 +255,8 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
       { title: 'High-Level Photography & 6K Film', href: '/services/drone-services/aerial-photography-video', category: 'Investor Marketing' },
     ],
     remediation: {
-      heading: 'Integrated with EntireFM Projects & Facilities Handover',
-      description: 'Our construction monitoring services transition seamlessly into EntireFM Projects and facilities mobilisation. As construction completes, our FM team receives the complete digital visual record to populate the asset register and begin ongoing planned maintenance.',
+      heading: 'Integrated with TAFM Projects & Facilities Handover',
+      description: 'Our construction monitoring services transition seamlessly into TAFM Projects and facilities mobilisation. As construction completes, our FM team receives the complete digital visual record to populate the asset register and begin ongoing planned maintenance.',
       tradeCapabilities: ['Post-Construction FM Mobilisation', 'Asset Register Population', 'Initial PPM Matrix Creation', 'Snagging Defect Rectification'],
     },
     deliverables: [
@@ -274,7 +274,7 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
 
   '/services/drone-services/digital-twin-3d-capture': {
     heroPoster: '/images/drone/gaussian-splat/casa-hotel.jpg',
-    heroBadge: 'ENTIREFM 3D DIGITAL TWIN & BIM',
+    heroBadge: 'TAFM 3D DIGITAL TWIN & BIM',
     ctaTitle: 'Build a Navigable 3D Digital Twin of Your Building',
     ctaButtonText: 'Discuss 3D Capture Project',
     proofComponent: ProofDigitalTwin3D,
@@ -285,11 +285,11 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
     ],
     remediation: {
       heading: 'Integrated Spatial Asset Intelligence',
-      description: 'Digital twins link directly into EntireFM’s planned maintenance and project management delivery. By maintaining an accurate 3D model in EntireCAFM, our engineers plan plant replacements, lift operations, and rope access rigging with complete spatial certainty.',
-      tradeCapabilities: ['BIM-Ready As-Built Drafting', 'Virtual Tender Package Creation', 'Plant Replacement Spatial Planning', 'EntireCAFM 3D Asset Tagging'],
+      description: 'Digital twins link directly into TAFM’s planned maintenance and project management delivery. By maintaining an accurate 3D model in TAFM CAFM, our engineers plan plant replacements, lift operations, and rope access rigging with complete spatial certainty.',
+      tradeCapabilities: ['BIM-Ready As-Built Drafting', 'Virtual Tender Package Creation', 'Plant Replacement Spatial Planning', 'TAFM CAFM 3D Asset Tagging'],
     },
     deliverables: [
-      { title: 'EntireFM 3D Spatial Reality Model', format: 'Interactive Web 3D', desc: 'High-detail navigable 3D model accessible in standard web browsers with full orbital controls.' },
+      { title: 'TAFM 3D Spatial Reality Model', format: 'Interactive Web 3D', desc: 'High-detail navigable 3D model accessible in standard web browsers with full orbital controls.' },
       { title: 'Dense Georeferenced Point Cloud', format: 'LAS, LAZ & RCP', desc: 'Millions of spatial points ready for direct import into Autodesk Revit and Navisworks.' },
       { title: 'Virtual Measurement Report', format: 'Area & Volume CAD Sheet', desc: 'Verified deck square meterage, wall heights, and roof slope angles.' },
     ],
@@ -314,7 +314,7 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
     ],
     remediation: {
       heading: 'Accurate Material Logistics & Civil Management',
-      description: 'Volumetric survey findings integrate with EntireFM civil and industrial facilities management, assisting clients in balancing earthwork movements, managing waste disposal compliance, and maintaining material inventory control.',
+      description: 'Volumetric survey findings integrate with TAFM civil and industrial facilities management, assisting clients in balancing earthwork movements, managing waste disposal compliance, and maintaining material inventory control.',
       tradeCapabilities: ['Civil Earthworks Verification', 'Bulk Material Logistics Planning', 'Waste Duty of Care Compliance', 'Financial Stock Audit Signoff'],
     },
     deliverables: [
@@ -338,13 +338,13 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
     ctaButtonText: 'Book Aerial Production',
     proofComponent: ProofAerialPhotography,
     related: [
-      { title: 'EntireFM 3D & Digital Twin Capture', href: '/services/drone-services/digital-twin-3d-capture', category: '3D Reality Mesh' },
+      { title: 'TAFM 3D & Digital Twin Capture', href: '/services/drone-services/digital-twin-3d-capture', category: '3D Reality Mesh' },
       { title: 'Commercial Drone Inspections', href: '/services/drone-services/drone-inspections', category: 'General Envelope' },
       { title: 'Construction Progress Monitoring', href: '/services/drone-services/construction-monitoring', category: 'Milestone Tracking' },
     ],
     remediation: {
-      heading: 'Connected to EntireFM Estate Presentation & Care',
-      description: 'While capturing promotional media, our pilots often identify external presentation snags—such as overgrown landscaping, stained cladding, or damaged signage. EntireFM can immediately coordinate grounds maintenance and specialist cleaning to ensure your estate presents at its absolute best.',
+      heading: 'Connected to TAFM Estate Presentation & Care',
+      description: 'While capturing promotional media, our pilots often identify external presentation snags—such as overgrown landscaping, stained cladding, or damaged signage. TAFM can immediately coordinate grounds maintenance and specialist cleaning to ensure your estate presents at its absolute best.',
       tradeCapabilities: ['Commercial External Cladding Cleaning', 'Estate Grounds & Landscaping Care', 'High-Level Signage Maintenance', 'Car Park Relining & Lighting'],
     },
     deliverables: [
@@ -361,7 +361,7 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
   },
 
   '/services/drone-services/emergency-insurance-surveys': {
-    heroPoster: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
+    heroPoster: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     heroBadge: 'EMERGENCY STORM & INCIDENT TRIAGE',
     ctaTitle: 'Request Rapid Emergency Post-Storm Drone Inspection',
     ctaButtonText: 'Request Emergency Response',
@@ -373,7 +373,7 @@ const SERVICE_CONFIGS: Record<string, ServiceMediaConfig> = {
     ],
     remediation: {
       heading: 'Immediate 24/7 Make-Safe & Permanent Remediation',
-      description: 'Following an incident, EntireFM does not leave you with just damage photographs. Our 24/7 helpdesk dispatches trade teams to execute emergency make-safe works (securing loose cladding, installing temporary weatherproofing, clearing debris), followed by full permanent structural repair.',
+      description: 'Following an incident, TAFM does not leave you with just damage photographs. Our 24/7 helpdesk dispatches trade teams to execute emergency make-safe works (securing loose cladding, installing temporary weatherproofing, clearing debris), followed by full permanent structural repair.',
       tradeCapabilities: ['24/7 Emergency Make-Safe Works', 'Temporary Roof Tarpaulin Securing', 'Loose Cladding & Masonry Removal', 'Permanent Structural Reinstatement'],
     },
     deliverables: [
@@ -412,7 +412,7 @@ export function TemplateDroneSubService({ route, content }: TemplateDroneSubServ
         {/* ========================================================================= */}
         <section 
           aria-label={`${content.h1} Hero`}
-          className="on-dark relative isolate flex min-h-[100svh] min-h-[36rem] sm:min-h-[42rem] lg:min-h-screen w-full flex-col justify-between overflow-hidden bg-[#060A14] lg:[height:100svh]"
+          className="on-dark relative isolate flex min-h-[100svh] min-h-[36rem] sm:min-h-[42rem] lg:min-h-screen w-full flex-col justify-between overflow-hidden bg-[#050A16] lg:[height:100svh]"
         >
           {/* Photographic / Video Background */}
           <div className="absolute inset-0 -z-20 overflow-hidden">
@@ -522,7 +522,7 @@ export function TemplateDroneSubService({ route, content }: TemplateDroneSubServ
                   Direct Trade Remediation
                 </dt>
                 <dd className="mt-1 text-[10px] sm:text-[10.5px] font-normal uppercase tracking-[0.14em] text-brand-mist/65 transition-colors duration-500 group-hover:text-brand-mist/90">
-                  Self-Delivered EntireFM Engineering
+                  Self-Delivered TAFM Engineering
                 </dd>
               </div>
 
@@ -545,7 +545,7 @@ export function TemplateDroneSubService({ route, content }: TemplateDroneSubServ
         {/* ========================================================================= */}
         {/* 2. SUBSTANTIAL INTERACTIVE / TECHNICAL DEMONSTRATION                      */}
         {/* ========================================================================= */}
-        <section className="py-20 sm:py-28 bg-[#0B1220] text-white border-b border-brand-edge-dark">
+        <section className="py-20 sm:py-28 bg-[#0B132B] text-white border-b border-brand-edge-dark">
           <div className="container-custom space-y-10">
             <div className="max-w-3xl space-y-3">
               <div className="inline-flex items-center gap-2">
@@ -703,7 +703,7 @@ export function TemplateDroneSubService({ route, content }: TemplateDroneSubServ
         {/* ========================================================================= */}
         {/* 6. THE REMEDIATION BRIDGE (INSPECT → DIAGNOSE → REPAIR → VERIFY)          */}
         {/* ========================================================================= */}
-        <section className="py-24 sm:py-32 bg-[#060A14] text-white relative overflow-hidden border-b border-brand-edge-dark">
+        <section className="py-24 sm:py-32 bg-[#050A16] text-white relative overflow-hidden border-b border-brand-edge-dark">
           <div className="container-custom relative z-10 space-y-14">
             <div className="max-w-3xl space-y-4">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-white/10 border border-white/15">
@@ -785,7 +785,7 @@ export function TemplateDroneSubService({ route, content }: TemplateDroneSubServ
           <DroneServiceFaq
             eyebrow="SERVICE-SPECIFIC FAQ"
             title="Frequently Asked Questions"
-            intro="Authoritative technical details on flight safety parameters, inspection deliverables, and EntireFM physical remedial execution."
+            intro="Authoritative technical details on flight safety parameters, inspection deliverables, and TAFM physical remedial execution."
             faqs={content.faqs}
           />
         )}
@@ -793,7 +793,7 @@ export function TemplateDroneSubService({ route, content }: TemplateDroneSubServ
         {/* ========================================================================= */}
         {/* 9. BESPOKE SERVICE CONVERSION CTA                                         */}
         {/* ========================================================================= */}
-        <section className="py-24 sm:py-32 bg-[#060A14] text-white border-b border-brand-edge-dark">
+        <section className="py-24 sm:py-32 bg-[#050A16] text-white border-b border-brand-edge-dark">
           <div className="container-custom max-w-4xl text-center space-y-8">
             <div className="space-y-4">
               <span className="text-xs uppercase tracking-widest text-brand-pink block font-medium">

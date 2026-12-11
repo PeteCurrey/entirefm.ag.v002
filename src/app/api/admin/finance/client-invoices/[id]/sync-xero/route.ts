@@ -1,6 +1,6 @@
 /**
  * POST /api/admin/finance/client-invoices/[id]/sync-xero
- * Synchronises a single EntireCAFM client invoice to Xero.
+ * Synchronises a single TAFM CAFM client invoice to Xero.
  * Idempotent, auditable, database-backed.
  */
 

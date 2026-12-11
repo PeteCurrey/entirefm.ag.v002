@@ -6,8 +6,8 @@
  *
  * Supports:
  * 1. Master Security Secret (ADMIN_PASSWORD)
- * 2. Bootstrap Super Admin (admin@entirefm.com / EntireFM2026!)
- * 3. Database-backed Internal EntireFM Staff (user_identities + organisation_memberships with org_type='ENTIREFM')
+ * 2. Bootstrap Super Admin (admin@tafm.co.uk / EntireFM2026!)
+ * 3. Database-backed Internal TAFM Staff (user_identities + organisation_memberships with org_type='ENTIREFM')
  * 4. Supabase Auth internal staff accounts
  * 5. Destination preservation (next=/admin/careers etc.)
  */
@@ -59,11 +59,11 @@ export async function POST(request: Request) {
     if (legacyAdminPass && (emailOrIdentifier === legacyAdminPass || password === legacyAdminPass || passwordMatches(password))) {
       const session = {
         personId: '00000000-0000-0000-0000-000000000001',
-        email: 'ops@entirefm.com',
-        name: 'EntireFM Operations',
+        email: 'ops@tafm.co.uk',
+        name: 'TAFM Operations',
         role: 'CEO' as RoleCode,
         orgId: '00000000-0000-0000-0000-000000000000',
-        orgName: 'EntireFM Internal Operations',
+        orgName: 'TAFM Internal Operations',
         orgType: 'ENTIREFM' as OrgType,
         activeApplication: 'ADMIN' as ApplicationPortal,
         permissions: getRolePermissions('CEO'),
@@ -100,16 +100,16 @@ export async function POST(request: Request) {
     // 2. Default Bootstrap Super Admin Account
     // ─────────────────────────────────────────────────────────────────────────
     if (
-      emailOrIdentifier.toLowerCase() === 'admin@entirefm.com' &&
+      emailOrIdentifier.toLowerCase() === 'admin@tafm.co.uk' &&
       (password === 'EntireAdmin2014!!' || (legacyAdminPass && password === legacyAdminPass))
     ) {
       const session = {
         personId: '00000000-0000-0000-0000-000000000001',
-        email: 'admin@entirefm.com',
-        name: 'EntireFM Administrator',
+        email: 'admin@tafm.co.uk',
+        name: 'TAFM Administrator',
         role: 'SUPER_ADMIN' as RoleCode,
         orgId: '00000000-0000-0000-0000-000000000000',
-        orgName: 'EntireFM Headquarters',
+        orgName: 'TAFM Headquarters',
         orgType: 'ENTIREFM' as OrgType,
         activeApplication: 'ADMIN' as ApplicationPortal,
         permissions: getRolePermissions('SUPER_ADMIN'),
@@ -143,7 +143,7 @@ export async function POST(request: Request) {
     }
 
     // ─────────────────────────────────────────────────────────────────────────
-    // 3. Database EntireFM Internal Staff Lookup
+    // 3. Database TAFM Internal Staff Lookup
     // ─────────────────────────────────────────────────────────────────────────
     const { data: identities } = await dbQuery<any[]>(
       `user_identities?email=eq.${encodeURIComponent(emailOrIdentifier)}&select=*,person:persons(*,memberships:organisation_memberships(*,role:roles(*),organisation:organisations(*),scopes:membership_scopes(*)))`
@@ -158,7 +158,7 @@ export async function POST(request: Request) {
       if (adminMemberships.length > 0) {
         const primary = adminMemberships[0];
         const roleCode = (primary.role?.code || 'ADMINISTRATOR') as RoleCode;
-        const orgName = primary.organisation?.name || 'EntireFM Headquarters';
+        const orgName = primary.organisation?.name || 'TAFM Headquarters';
         const orgId = primary.organisation_id || '00000000-0000-0000-0000-000000000000';
         const scopes = (primary.scopes || []).map((s: any) => ({
           type: s.scope_type,
@@ -216,7 +216,7 @@ export async function POST(request: Request) {
     if (!authError && authSession?.user) {
       const authUser = authSession.user;
       const userMeta = authUser.user_metadata || {};
-      const isInternalStaff = userMeta.org_type === 'ENTIREFM' || userMeta.is_admin === true || emailOrIdentifier.endsWith('@entirefm.com');
+      const isInternalStaff = userMeta.org_type === 'ENTIREFM' || userMeta.is_admin === true || emailOrIdentifier.endsWith('@tafm.co.uk');
 
       if (isInternalStaff) {
         const session = {
@@ -226,7 +226,7 @@ export async function POST(request: Request) {
           name: `${userMeta.first_name || ''} ${userMeta.last_name || ''}`.trim() || authUser.email,
           role: (userMeta.role as RoleCode) || 'OPERATIONS_MANAGER',
           orgId: '00000000-0000-0000-0000-000000000000',
-          orgName: 'EntireFM Headquarters',
+          orgName: 'TAFM Headquarters',
           orgType: 'ENTIREFM' as OrgType,
           activeApplication: 'ADMIN' as ApplicationPortal,
           permissions: getRolePermissions((userMeta.role as RoleCode) || 'OPERATIONS_MANAGER'),

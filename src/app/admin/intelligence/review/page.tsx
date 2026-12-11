@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { AdminIntelligenceReviewClient } from '@/components/admin/AdminIntelligenceReviewClient';
 
 export const metadata: Metadata = {
-  title: 'Editorial Review Queue | EntireFM Admin',
+  title: { absolute: 'Editorial Review Queue | TAFM Admin' },
   description: 'Editorial review queue for statutory and high-impact compliance intelligence items.',
 };
 

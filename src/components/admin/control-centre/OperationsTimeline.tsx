@@ -38,23 +38,23 @@ export function OperationsTimeline({ events }: OperationsTimelineProps) {
   const [timeframe, setTimeframe] = useState<'TODAY' | 'TOMORROW' | 'WEEK'>('TODAY');
 
   return (
-    <div className="rounded-[10px] border border-[#E8E8E5] bg-[#FFFFFF] overflow-hidden">
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-[#E8E8E5] bg-[#FAFAF8] px-4 py-3 gap-2">
+    <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] overflow-hidden">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-[#E4E7ED] bg-[#FBFBFA] px-4 py-3 gap-2">
         <div className="flex items-center gap-2">
-          <div className="flex h-5 w-5 items-center justify-center rounded-[4px] bg-[#111111] text-white">
+          <div className="flex h-5 w-5 items-center justify-center rounded-[4px] bg-[#0b132b] text-white">
             <Calendar className="h-3 w-3" />
           </div>
-          <h2 className="text-[12px] font-normal text-[#111111] uppercase tracking-wide">
+          <h2 className="text-[12px] font-normal text-[#0b132b] uppercase tracking-wide">
             Operations Timeline
           </h2>
         </div>
-        <div className="flex items-center rounded-[4px] border border-[#E8E8E5] bg-[#FFFFFF] p-0.5">
+        <div className="flex items-center rounded-[4px] border border-[#E4E7ED] bg-[#FFFFFF] p-0.5">
           {(['TODAY', 'TOMORROW', 'WEEK'] as const).map((tf) => (
             <button
               key={tf}
               onClick={() => setTimeframe(tf)}
               className={`rounded-[3px] px-2 py-0.5 text-[11px] font-normal transition-all ${
-                timeframe === tf ? 'bg-[#111111] text-white' : 'text-[#6D6D68] hover:text-[#111111]'
+                timeframe === tf ? 'bg-[#0b132b] text-white' : 'text-[#566378] hover:text-[#0b132b]'
               }`}
             >
               {tf.charAt(0) + tf.slice(1).toLowerCase()}
@@ -66,23 +66,23 @@ export function OperationsTimeline({ events }: OperationsTimelineProps) {
       {events.length === 0 ? (
         <div className="flex flex-col items-center justify-center p-6 text-center gap-1.5">
           <Calendar className="h-5 w-5 text-[#9A9A95]" />
-          <p className="font-normal text-[#111111] text-[12.5px]">No scheduled activity for {timeframe.toLowerCase()}</p>
-          <p className="text-[11.5px] text-[#6D6D68]">
+          <p className="font-normal text-[#0b132b] text-[12.5px]">No scheduled activity for {timeframe.toLowerCase()}</p>
+          <p className="text-[11.5px] text-[#566378]">
             PPM occurrences and contractor visits will display automatically.
           </p>
         </div>
       ) : (
-        <div className="divide-y divide-[#E8E8E5]">
+        <div className="divide-y divide-[#E4E7ED]">
           {events.map((event) => {
             const Icon = typeIcon[event.type];
             const badge = statusBadge[event.status];
             return (
-              <div key={event.id} className="flex items-start gap-4 px-4 py-3 hover:bg-[#FAFAF8] transition-colors">
-                <div className="font-normal text-[12px] text-[#6D6D68] w-10 shrink-0 pt-0.5">{event.time}</div>
+              <div key={event.id} className="flex items-start gap-4 px-4 py-3 hover:bg-[#FBFBFA] transition-colors">
+                <div className="font-normal text-[12px] text-[#566378] w-10 shrink-0 pt-0.5">{event.time}</div>
                 <div className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-[4px] ${
                   event.status === 'AT_RISK' ? 'bg-red-50 text-red-600' :
                   event.status === 'IN_PROGRESS' ? 'bg-blue-50 text-blue-600' :
-                  event.status === 'COMPLETED' ? 'bg-green-50 text-green-600' : 'bg-[#FAFAF8] text-[#6D6D68]'
+                  event.status === 'COMPLETED' ? 'bg-green-50 text-green-600' : 'bg-[#FBFBFA] text-[#566378]'
                 }`}>
                   {event.status === 'COMPLETED' ? (
                     <CheckCircle className="h-3.5 w-3.5" />
@@ -92,10 +92,10 @@ export function OperationsTimeline({ events }: OperationsTimelineProps) {
                 </div>
                 <div className="flex-1 min-w-0">
                   <div className="flex items-start justify-between gap-2">
-                    <p className="text-[13px] font-normal text-[#111111] leading-snug">{event.title}</p>
+                    <p className="text-[13px] font-normal text-[#0b132b] leading-snug">{event.title}</p>
                     <Badge variant={badge.variant as any} size="xs">{badge.label}</Badge>
                   </div>
-                  <p className="text-[11.5px] text-[#6D6D68] mt-0.5">{event.location}</p>
+                  <p className="text-[11.5px] text-[#566378] mt-0.5">{event.location}</p>
                 </div>
               </div>
             );

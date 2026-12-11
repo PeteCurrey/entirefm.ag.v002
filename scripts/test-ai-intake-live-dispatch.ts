@@ -1,5 +1,5 @@
 /**
- * ENTIREFM AI INTAKE + LIVE DISPATCH INTEGRATION TEST SUITE
+ * TAFM AI INTAKE + LIVE DISPATCH INTEGRATION TEST SUITE
  * =========================================================
  * Tests the end-to-end AI triage wiring introduced in Phase 0M:
  *

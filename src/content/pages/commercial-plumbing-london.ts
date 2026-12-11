@@ -7,13 +7,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/commercial-plumbing-london",
-  "title": "Commercial Plumbing Maintenance London | Plant & Pipework | EntireFM",
+  "title": "Commercial Plumbing Maintenance London | Plant & Pipework | TAFM",
   "metaDescription": "B2B commercial plumbing maintenance across London: booster sets, plant room pipework, commercial water heaters, drainage, and emergency leak repairs.",
   "h1": "Commercial Plumbing Maintenance in London",
   "eyebrow": "Commercial Public Health Engineering",
-  "heroIntro": "EntireFM delivers commercial plumbing, plant-room pipework servicing, and reactive drainage solutions for business premises throughout London.",
+  "heroIntro": "TAFM delivers commercial plumbing, plant-room pipework servicing, and reactive drainage solutions for business premises throughout London.",
   "heroDescription": "From cold water booster pumps, commercial calorifiers, and RPZ valves to sanitary drainage, leak detection, and scheduled washroom maintenance, our commercial plumbers support offices, hotels, hospitals, and industrial facilities.",
-  "heroImage": "/images/editorial/entirefm-plumbing-pressure-test-2000w.webp",
+  "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
   "historicIntent": "Commercial search intent for commercial plumbing in London",
   "primaryIntent": "commercial plumbing maintenance london",
   "secondaryIntents": [
@@ -74,7 +74,7 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "What commercial plumbing services does EntireFM provide in London?",
+      "question": "What commercial plumbing services does TAFM provide in London?",
       "answer": "We service commercial booster sets, plant room pipework, water storage tanks, commercial calorifiers, RPZ valves, TMVs, commercial sanitaryware, and provide 24/7 emergency leak response."
     },
     {

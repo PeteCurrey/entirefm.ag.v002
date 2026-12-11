@@ -148,13 +148,13 @@ export function NotificationCentreDropdown({ initialUnreadCount = 0 }: Notificat
   const getCategoryIcon = (category: string) => {
     switch (category) {
       case 'LEADS':
-        return <Users className="h-3.5 w-3.5 text-[#EA580C]" />;
+        return <Users className="h-3.5 w-3.5 text-[#FF7A00]" />;
       case 'OPERATIONS':
         return <Clock className="h-3.5 w-3.5 text-amber-600" />;
       case 'COMPLIANCE':
         return <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />;
       case 'FINANCE':
-        return <DollarSign className="h-3.5 w-3.5 text-purple-600" />;
+        return <DollarSign className="h-3.5 w-3.5 text-brand-electric-ink" />;
       default:
         return <Server className="h-3.5 w-3.5 text-blue-600" />;
     }
@@ -197,7 +197,7 @@ export function NotificationCentreDropdown({ initialUnreadCount = 0 }: Notificat
           setIsOpen(!isOpen);
           if (!isOpen) fetchNotifications();
         }}
-        className="relative flex h-8 w-8 items-center justify-center rounded-[8px] border border-[#E4E4E1] bg-[#F5F5F3] text-[#686866] hover:bg-white hover:text-[#101010] hover:border-[#D1D1CD] transition-all shadow-[0_1px_2px_rgba(0,0,0,0.02)]"
+        className="relative flex h-8 w-8 items-center justify-center rounded-[8px] border border-[#E4E7ED] bg-[#F7F7F6] text-[#686866] hover:bg-[#FBFBFA] hover:text-[#101010] hover:border-[#D1D1CD] transition-all shadow-[0_1px_2px_rgba(0,0,0,0.02)]"
         aria-label="Notifications Centre"
         title="Notifications Centre"
       >
@@ -211,9 +211,9 @@ export function NotificationCentreDropdown({ initialUnreadCount = 0 }: Notificat
 
       {/* Notification Dropdown Panel */}
       {isOpen && (
-        <div className="absolute right-0 mt-2 w-[380px] sm:w-[440px] rounded-[14px] border border-[#E4E4E1] bg-white shadow-xl z-50 overflow-hidden animate-in fade-in zoom-in-95 duration-150">
+        <div className="absolute right-0 mt-2 w-[380px] sm:w-[440px] rounded-[14px] border border-[#E4E7ED] bg-white shadow-xl z-50 overflow-hidden animate-in fade-in zoom-in-95 duration-150">
           {/* Panel Header */}
-          <div className="flex items-center justify-between border-b border-[#E4E4E1] bg-[#F9F9F8] px-4 py-3">
+          <div className="flex items-center justify-between border-b border-[#E4E7ED] bg-[#F9F9F8] px-4 py-3">
             <div className="flex items-center gap-2">
               <span className="font-normal text-sm text-[#101010]">Notifications</span>
               {unreadTotal > 0 && (
@@ -236,7 +236,7 @@ export function NotificationCentreDropdown({ initialUnreadCount = 0 }: Notificat
               )}
               <button
                 onClick={() => setIsOpen(false)}
-                className="text-[#9B9B97] hover:text-[#101010] p-1 rounded-sm"
+                className="text-[#8B96A7] hover:text-[#101010] p-1 rounded-sm"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -244,7 +244,7 @@ export function NotificationCentreDropdown({ initialUnreadCount = 0 }: Notificat
           </div>
 
           {/* Category Filter Tabs */}
-          <div className="flex border-b border-[#E4E4E1] bg-[#FFFFFF] px-2 py-1.5 overflow-x-auto gap-1 text-[11px] font-normal text-[#686866]">
+          <div className="flex border-b border-[#E4E7ED] bg-[#FFFFFF] px-2 py-1.5 overflow-x-auto gap-1 text-[11px] font-normal text-[#686866]">
             {(['ALL', 'LEADS', 'OPERATIONS', 'COMPLIANCE', 'FINANCE', 'SYSTEM'] as const).map((cat) => {
               const count = cat === 'ALL' ? unreadTotal : unreadByCat[cat] || 0;
               const isActive = activeCategory === cat;
@@ -255,7 +255,7 @@ export function NotificationCentreDropdown({ initialUnreadCount = 0 }: Notificat
                   className={`flex items-center gap-1 px-2.5 py-1 rounded-[6px] transition-colors whitespace-nowrap ${
                     isActive
                       ? 'bg-[#101010] text-white font-light'
-                      : 'hover:bg-[#F0F0EE] hover:text-[#101010]'
+                      : 'hover:bg-[#EFF0F3] hover:text-[#101010]'
                   }`}
                 >
                   <span>{cat.charAt(0) + cat.slice(1).toLowerCase()}</span>
@@ -274,12 +274,12 @@ export function NotificationCentreDropdown({ initialUnreadCount = 0 }: Notificat
           </div>
 
           {/* Notification List */}
-          <div className="max-h-[380px] overflow-y-auto divide-y divide-[#E4E4E1]">
+          <div className="max-h-[380px] overflow-y-auto divide-y divide-[#E4E7ED]">
             {filteredNotifications.length === 0 ? (
               <div className="flex flex-col items-center justify-center p-8 text-center gap-2 text-[#686866]">
                 <Check className="h-6 w-6 text-[#16A34A]" />
                 <p className="text-xs font-normal text-[#101010]">All caught up</p>
-                <p className="text-[11px] text-[#9B9B97]">No notifications in this category.</p>
+                <p className="text-[11px] text-[#8B96A7]">No notifications in this category.</p>
               </div>
             ) : (
               filteredNotifications.map((n) => {
@@ -296,7 +296,7 @@ export function NotificationCentreDropdown({ initialUnreadCount = 0 }: Notificat
                     }`}
                   >
                     {/* Category Icon Badge */}
-                    <div className="h-7 w-7 rounded-[8px] bg-[#F0F0EE] border border-[#E4E4E1] flex items-center justify-center shrink-0 mt-0.5 group-hover:border-[#D1D1CD]">
+                    <div className="h-7 w-7 rounded-[8px] bg-[#EFF0F3] border border-[#E4E7ED] flex items-center justify-center shrink-0 mt-0.5 group-hover:border-[#D1D1CD]">
                       {getCategoryIcon(n.category)}
                     </div>
 
@@ -320,11 +320,11 @@ export function NotificationCentreDropdown({ initialUnreadCount = 0 }: Notificat
                       <div className="flex items-center justify-between pt-1">
                         <span
                           title={exactTime ? `Exact time: ${exactTime}` : undefined}
-                          className="font-normal text-[10.5px] text-[#9B9B97] hover:text-[#101010] transition-colors"
+                          className="font-normal text-[10.5px] text-[#8B96A7] hover:text-[#101010] transition-colors"
                         >
                           {relativeTime}
                         </span>
-                        <span className="inline-flex items-center gap-0.5 text-[11px] font-normal text-[#EA580C] opacity-0 group-hover:opacity-100 transition-opacity">
+                        <span className="inline-flex items-center gap-0.5 text-[11px] font-normal text-[#FF7A00] opacity-0 group-hover:opacity-100 transition-opacity">
                           <span>View</span>
                           <ArrowRight className="h-3 w-3" />
                         </span>
@@ -333,7 +333,7 @@ export function NotificationCentreDropdown({ initialUnreadCount = 0 }: Notificat
 
                     {/* Unread Indicator Dot */}
                     {!n.is_read && (
-                      <span className="h-2 w-2 rounded-full bg-[#EA580C] shrink-0 mt-1.5" />
+                      <span className="h-2 w-2 rounded-full bg-[#FF7A00] shrink-0 mt-1.5" />
                     )}
                   </div>
                 );
@@ -342,7 +342,7 @@ export function NotificationCentreDropdown({ initialUnreadCount = 0 }: Notificat
           </div>
 
           {/* Panel Footer */}
-          <div className="border-t border-[#E4E4E1] bg-[#F9F9F8] p-2.5 flex items-center justify-between text-[11px]">
+          <div className="border-t border-[#E4E7ED] bg-[#F9F9F8] p-2.5 flex items-center justify-between text-[11px]">
             <Link
               href="/admin/growth/leads"
               onClick={() => setIsOpen(false)}
@@ -350,7 +350,7 @@ export function NotificationCentreDropdown({ initialUnreadCount = 0 }: Notificat
             >
               View Inbound Leads Directory →
             </Link>
-            <span className="font-normal text-[10px] text-[#9B9B97]">Operational Sync Active</span>
+            <span className="font-normal text-[10px] text-[#8B96A7]">Operational Sync Active</span>
           </div>
         </div>
       )}

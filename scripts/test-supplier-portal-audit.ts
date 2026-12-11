@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPPLIER PORTAL LAYOUT & APPLICANT/CONTRACTOR GATING TEST SUITE
+ * TAFM SUPPLIER PORTAL LAYOUT & APPLICANT/CONTRACTOR GATING TEST SUITE
  * =========================================================================
  * Verifies:
  * 1. Application In Progress state
@@ -36,7 +36,7 @@ function runAudit() {
   const results: TestResult[] = [];
 
   console.log('===================================================================');
-  console.log('ENTIREFM SUPPLIER PORTAL & APPLICANT/APPROVED CONTRACTOR AUDIT');
+  console.log('TAFM SUPPLIER PORTAL & APPLICANT/APPROVED CONTRACTOR AUDIT');
   console.log('===================================================================');
 
   // Test State 1: Application In Progress

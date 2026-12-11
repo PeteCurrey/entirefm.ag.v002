@@ -24,7 +24,7 @@ const INVOICE_STATUS_BADGE: Record<string, string> = {
 };
 
 const PAYMENT_STATUS_BADGE: Record<string, string> = {
-  NOT_DUE: 'text-[#6D6D68]',
+  NOT_DUE: 'text-[#566378]',
   DUE: 'text-amber-600 font-medium',
   OVERDUE: 'text-red-600 font-medium',
   PART_PAID: 'text-blue-600 font-medium',
@@ -154,7 +154,7 @@ export function ClientInvoicesPageClient({ initialInvoices, clientAccounts }: Pr
           </Button>
           <Link
             href="/admin/integrations/xero"
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-[#E8E8E5] text-xs text-[#111111] hover:bg-[#F5F5F3] transition"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-[#E4E7ED] text-xs text-[#0b132b] hover:bg-[#F7F7F6] transition"
           >
             <span>Xero Integration</span>
             <ArrowRight className="h-3.5 w-3.5 text-[#9A9A95]" />
@@ -163,12 +163,12 @@ export function ClientInvoicesPageClient({ initialInvoices, clientAccounts }: Pr
       </div>
 
       {/* SUMMARY */}
-      <div className="flex items-center justify-between text-xs font-normal text-[#6D6D68] bg-[#FAFAF8] p-3.5 rounded-xl border border-[#E8E8E5]">
+      <div className="flex items-center justify-between text-xs font-normal text-[#566378] bg-[#FBFBFA] p-3.5 rounded-xl border border-[#E4E7ED]">
         <div>
-          Total Invoices: <span className="text-[#111111] font-semibold">{invoices.length}</span>
+          Total Invoices: <span className="text-[#0b132b] font-semibold">{invoices.length}</span>
         </div>
         <div>
-          Total Invoiced: <span className="text-[#EA580C] font-semibold">£{totalBilled.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span>
+          Total Invoiced: <span className="text-[#FF7A00] font-semibold">£{totalBilled.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span>
         </div>
       </div>
 
@@ -180,10 +180,10 @@ export function ClientInvoicesPageClient({ initialInvoices, clientAccounts }: Pr
           onActionClick={() => setIsModalOpen(true)}
         />
       ) : (
-        <div className="bg-white border border-[#E8E8E5] rounded-xl overflow-hidden shadow-sm">
+        <div className="bg-white border border-[#E4E7ED] rounded-xl overflow-hidden shadow-sm">
           <div className="overflow-x-auto">
-            <table className="w-full text-left text-xs font-normal text-[#111111] min-w-[65rem]">
-              <thead className="bg-[#FAFAF8] uppercase text-[10.5px] font-medium text-[#6D6D68] border-b border-[#E8E8E5]">
+            <table className="w-full text-left text-xs font-normal text-[#0b132b] min-w-[65rem]">
+              <thead className="bg-[#FBFBFA] uppercase text-[10.5px] font-medium text-[#566378] border-b border-[#E4E7ED]">
                 <tr>
                   <th className="p-3.5">Invoice Number</th>
                   <th className="p-3.5">Client Account</th>
@@ -198,32 +198,32 @@ export function ClientInvoicesPageClient({ initialInvoices, clientAccounts }: Pr
                   <th className="p-3.5 text-right">Actions</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#E8E8E5]">
+              <tbody className="divide-y divide-[#E4E7ED]">
                 {invoices.map((inv) => (
-                  <tr key={inv.id} className="hover:bg-[#F5F5F3] transition-colors">
-                    <td className="p-3.5 font-medium text-[#111111]">
+                  <tr key={inv.id} className="hover:bg-[#F7F7F6] transition-colors">
+                    <td className="p-3.5 font-medium text-[#0b132b]">
                       <Link
                         href={`/admin/finance/client-invoices/${inv.id}`}
-                        className="hover:text-[#EA580C] underline underline-offset-2 transition"
+                        className="hover:text-[#FF7A00] underline underline-offset-2 transition"
                       >
                         {inv.invoice_number}
                       </Link>
                     </td>
-                    <td className="p-3.5 text-[#111111]">
+                    <td className="p-3.5 text-[#0b132b]">
                       {clientAccounts.find((c) => c.id === inv.client_account_id)?.name ||
                         (inv.client_account_id ? inv.client_account_id.slice(0, 8) : '—')}
                     </td>
-                    <td className="p-3.5 text-[#6D6D68]">{inv.issue_date || '—'}</td>
-                    <td className="p-3.5 text-[#6D6D68]">{inv.due_date || '—'}</td>
-                    <td className="p-3.5 font-normal text-[#111111]">£{(Number(inv.subtotal_gbp) || 0).toFixed(2)}</td>
-                    <td className="p-3.5 text-[#6D6D68]">£{(Number(inv.tax_amount_gbp) || 0).toFixed(2)}</td>
-                    <td className="p-3.5 font-semibold text-[#111111]">£{(Number(inv.total_amount_gbp) || 0).toFixed(2)}</td>
+                    <td className="p-3.5 text-[#566378]">{inv.issue_date || '—'}</td>
+                    <td className="p-3.5 text-[#566378]">{inv.due_date || '—'}</td>
+                    <td className="p-3.5 font-normal text-[#0b132b]">£{(Number(inv.subtotal_gbp) || 0).toFixed(2)}</td>
+                    <td className="p-3.5 text-[#566378]">£{(Number(inv.tax_amount_gbp) || 0).toFixed(2)}</td>
+                    <td className="p-3.5 font-semibold text-[#0b132b]">£{(Number(inv.total_amount_gbp) || 0).toFixed(2)}</td>
                     <td className="p-3.5">
                       <span className={`px-2 py-0.5 rounded text-[10.5px] font-medium ${INVOICE_STATUS_BADGE[inv.status] || 'bg-zinc-100 text-zinc-600'}`}>
                         {inv.status}
                       </span>
                     </td>
-                    <td className={`p-3.5 text-[11px] ${PAYMENT_STATUS_BADGE[inv.payment_status] || 'text-[#111111]'}`}>
+                    <td className={`p-3.5 text-[11px] ${PAYMENT_STATUS_BADGE[inv.payment_status] || 'text-[#0b132b]'}`}>
                       {inv.payment_status?.replace(/_/g, ' ') || 'NOT DUE'}
                     </td>
                     <td className="p-3.5">
@@ -244,7 +244,7 @@ export function ClientInvoicesPageClient({ initialInvoices, clientAccounts }: Pr
                     <td className="p-3.5 text-right">
                       <Link
                         href={`/admin/finance/client-invoices/${inv.id}`}
-                        className="inline-flex items-center gap-1 text-xs font-medium text-[#EA580C] hover:text-[#C2410C]"
+                        className="inline-flex items-center gap-1 text-xs font-medium text-[#FF7A00] hover:text-[#E86A00]"
                       >
                         View
                         <ArrowRight className="h-3 w-3" />
@@ -261,16 +261,16 @@ export function ClientInvoicesPageClient({ initialInvoices, clientAccounts }: Pr
       {/* CREATE INVOICE MODAL */}
       {isModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white border border-[#E8E8E5] rounded-2xl max-w-lg w-full p-6 space-y-5 shadow-2xl animate-in zoom-in-95 duration-150">
-            <div className="flex items-center justify-between border-b border-[#E8E8E5] pb-3">
+          <div className="bg-white border border-[#E4E7ED] rounded-2xl max-w-lg w-full p-6 space-y-5 shadow-2xl animate-in zoom-in-95 duration-150">
+            <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
               <div className="flex items-center gap-2">
-                <Receipt className="h-5 w-5 text-[#EA580C]" />
-                <h3 className="text-sm font-semibold text-[#111111]">Create Client Invoice</h3>
+                <Receipt className="h-5 w-5 text-[#FF7A00]" />
+                <h3 className="text-sm font-semibold text-[#0b132b]">Create Client Invoice</h3>
               </div>
               <button
                 type="button"
                 onClick={() => setIsModalOpen(false)}
-                className="p-1 rounded-md text-[#9A9A95] hover:text-[#111111] hover:bg-[#F5F5F3]"
+                className="p-1 rounded-md text-[#9A9A95] hover:text-[#0b132b] hover:bg-[#F7F7F6]"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -278,10 +278,10 @@ export function ClientInvoicesPageClient({ initialInvoices, clientAccounts }: Pr
 
             {/* Source Selection Pill Strip */}
             <div>
-              <label className="block text-[11px] font-medium uppercase tracking-wider text-[#6D6D68] mb-1.5">
+              <label className="block text-[11px] font-medium uppercase tracking-wider text-[#566378] mb-1.5">
                 Invoice Source
               </label>
-              <div className="grid grid-cols-4 gap-1.5 bg-[#FAFAF8] p-1 rounded-lg border border-[#E8E8E5] text-[11.5px]">
+              <div className="grid grid-cols-4 gap-1.5 bg-[#FBFBFA] p-1 rounded-lg border border-[#E4E7ED] text-[11.5px]">
                 {[
                   { id: 'STANDALONE', label: 'Standalone' },
                   { id: 'WORK_ORDER', label: 'Work Order' },
@@ -294,8 +294,8 @@ export function ClientInvoicesPageClient({ initialInvoices, clientAccounts }: Pr
                     onClick={() => setSourceType(s.id as any)}
                     className={`py-1 px-1.5 rounded-[5px] font-medium transition-all text-center truncate ${
                       sourceType === s.id
-                        ? 'bg-white text-[#111111] shadow-2xs border border-[#E8E8E5]'
-                        : 'text-[#6D6D68] hover:text-[#111111]'
+                        ? 'bg-white text-[#0b132b] shadow-2xs border border-[#E4E7ED]'
+                        : 'text-[#566378] hover:text-[#0b132b]'
                     }`}
                   >
                     {s.label}
@@ -319,12 +319,12 @@ export function ClientInvoicesPageClient({ initialInvoices, clientAccounts }: Pr
 
             <form onSubmit={handleCreateSubmit} className="space-y-4 text-xs">
               <div>
-                <label className="block text-[11.5px] font-medium text-[#111111] mb-1">Client Account *</label>
+                <label className="block text-[11.5px] font-medium text-[#0b132b] mb-1">Client Account *</label>
                 <select
                   required
                   value={clientId}
                   onChange={(e) => setClientId(e.target.value)}
-                  className="w-full rounded-lg border border-[#E8E8E5] bg-white px-3 py-2 text-xs text-[#111111] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full rounded-lg border border-[#E4E7ED] bg-white px-3 py-2 text-xs text-[#0b132b] focus:border-[#FF7A00] focus:outline-none"
                 >
                   <option value="">Select Billed Client Account...</option>
                   {clientAccounts.map((c) => (
@@ -336,34 +336,34 @@ export function ClientInvoicesPageClient({ initialInvoices, clientAccounts }: Pr
               </div>
 
               <div>
-                <label className="block text-[11.5px] font-medium text-[#111111] mb-1">Invoice Line Description *</label>
+                <label className="block text-[11.5px] font-medium text-[#0b132b] mb-1">Invoice Line Description *</label>
                 <input
                   type="text"
                   required
                   value={description}
                   onChange={(e) => setDescription(e.target.value)}
                   placeholder="e.g. Electrical Compliance Remediation Works"
-                  className="w-full rounded-lg border border-[#E8E8E5] bg-white px-3 py-2 text-xs text-[#111111] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full rounded-lg border border-[#E4E7ED] bg-white px-3 py-2 text-xs text-[#0b132b] focus:border-[#FF7A00] focus:outline-none"
                 />
               </div>
 
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-[11.5px] font-medium text-[#111111] mb-1">Client PO Reference</label>
+                  <label className="block text-[11.5px] font-medium text-[#0b132b] mb-1">Client PO Reference</label>
                   <input
                     type="text"
                     value={clientPoRef}
                     onChange={(e) => setClientPoRef(e.target.value)}
                     placeholder="e.g. PO-89214"
-                    className="w-full rounded-lg border border-[#E8E8E5] bg-white px-3 py-2 text-xs text-[#111111] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full rounded-lg border border-[#E4E7ED] bg-white px-3 py-2 text-xs text-[#0b132b] focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
                 <div>
-                  <label className="block text-[11.5px] font-medium text-[#111111] mb-1">Payment Terms (Days)</label>
+                  <label className="block text-[11.5px] font-medium text-[#0b132b] mb-1">Payment Terms (Days)</label>
                   <select
                     value={daysTerms}
                     onChange={(e) => setDaysTerms(e.target.value)}
-                    className="w-full rounded-lg border border-[#E8E8E5] bg-white px-3 py-2 text-xs text-[#111111] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full rounded-lg border border-[#E4E7ED] bg-white px-3 py-2 text-xs text-[#0b132b] focus:border-[#FF7A00] focus:outline-none"
                   >
                     <option value="14">14 Days</option>
                     <option value="30">30 Days (Standard)</option>
@@ -374,9 +374,9 @@ export function ClientInvoicesPageClient({ initialInvoices, clientAccounts }: Pr
               </div>
 
               {/* Arithmetic Breakdown */}
-              <div className="grid grid-cols-3 gap-3 bg-[#FAFAF8] p-3 rounded-xl border border-[#E8E8E5]">
+              <div className="grid grid-cols-3 gap-3 bg-[#FBFBFA] p-3 rounded-xl border border-[#E4E7ED]">
                 <div>
-                  <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">Net Amount (£)</label>
+                  <label className="block text-[11px] font-medium text-[#566378] mb-1">Net Amount (£)</label>
                   <input
                     type="number"
                     step="0.01"
@@ -384,36 +384,36 @@ export function ClientInvoicesPageClient({ initialInvoices, clientAccounts }: Pr
                     required
                     value={amountNet}
                     onChange={(e) => setAmountNet(e.target.value)}
-                    className="w-full rounded-lg border border-[#E8E8E5] bg-white px-2.5 py-1.5 text-xs text-[#111111] font-medium focus:border-[#EA580C] focus:outline-none"
+                    className="w-full rounded-lg border border-[#E4E7ED] bg-white px-2.5 py-1.5 text-xs text-[#0b132b] font-medium focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
                 <div>
-                  <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">VAT (20%)</label>
-                  <div className="w-full rounded-lg border border-[#E8E8E5] bg-[#F5F5F3] px-2.5 py-1.5 text-xs text-[#6D6D68] font-medium">
+                  <label className="block text-[11px] font-medium text-[#566378] mb-1">VAT (20%)</label>
+                  <div className="w-full rounded-lg border border-[#E4E7ED] bg-[#F7F7F6] px-2.5 py-1.5 text-xs text-[#566378] font-medium">
                     £{taxNum.toFixed(2)}
                   </div>
                 </div>
                 <div>
-                  <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">Total Gross (£)</label>
-                  <div className="w-full rounded-lg border border-[#E8E8E5] bg-white px-2.5 py-1.5 text-xs text-[#EA580C] font-semibold">
+                  <label className="block text-[11px] font-medium text-[#566378] mb-1">Total Gross (£)</label>
+                  <div className="w-full rounded-lg border border-[#E4E7ED] bg-white px-2.5 py-1.5 text-xs text-[#FF7A00] font-semibold">
                     £{grossNum.toFixed(2)}
                   </div>
                 </div>
               </div>
 
-              <div className="flex justify-end gap-2 pt-3 border-t border-[#E8E8E5]">
+              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4E7ED]">
                 <button
                   type="button"
                   disabled={isSubmitting}
                   onClick={() => setIsModalOpen(false)}
-                  className="px-3.5 py-2 rounded-lg text-xs font-normal text-[#6D6D68] hover:bg-[#F5F5F3]"
+                  className="px-3.5 py-2 rounded-lg text-xs font-normal text-[#566378] hover:bg-[#F7F7F6]"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-medium text-white bg-[#EA580C] hover:bg-[#C2410C] shadow-2xs disabled:opacity-50"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-medium text-white bg-[#FF7A00] hover:bg-[#E86A00] shadow-2xs disabled:opacity-50"
                 >
                   {isSubmitting ? (
                     <>

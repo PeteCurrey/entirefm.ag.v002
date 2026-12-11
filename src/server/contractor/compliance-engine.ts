@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CONTRACTOR COMPLIANCE INTELLIGENCE ENGINE (CP-03)
+ * TAFM CONTRACTOR COMPLIANCE INTELLIGENCE ENGINE (CP-03)
  * ==========================================================
  * Canonical Source of Truth for:
  * 1. Data-driven compliance requirements catalogue across 9 categories
@@ -325,7 +325,7 @@ export const CANONICAL_REQUIREMENTS_CATALOGUE: ComplianceRequirementDefinition[]
   {
     id: 'req-gov-code-of-conduct',
     code: 'GOV_CODE_OF_CONDUCT',
-    title: 'EntireFM Supplier Code of Conduct & Ethical Compliance Commitment',
+    title: 'TAFM Supplier Code of Conduct & Ethical Compliance Commitment',
     description: 'Binding digital acceptance of fair wage standards, anti-slavery protocols, anti-bribery, and whistleblowing.',
     category: 'GOVERNANCE_AND_ETHICS',
     criticality: 'CRITICAL',
@@ -668,7 +668,7 @@ export async function evaluateContractorCompliance(
           title: `${req.title} Rejected`,
           category: req.category,
           priority: req.criticality === 'CRITICAL' ? 'CRITICAL' : 'HIGH',
-          reason: matchedDoc.notes || 'Uploaded document does not meet EntireFM compliance standards.',
+          reason: matchedDoc.notes || 'Uploaded document does not meet TAFM compliance standards.',
           resolutionCta: 'Upload Replacement Document',
           documentId: matchedDoc.id,
         });

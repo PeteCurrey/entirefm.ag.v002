@@ -197,7 +197,7 @@ export function CookieConsentBanner() {
       }`}
     >
       <div
-        className={`w-full bg-white text-slate-800 border border-slate-200/90 rounded-sm shadow-[0_10px_35px_-5px_rgba(11,18,32,0.14),0_2px_8px_-1px_rgba(11,18,32,0.06)] overflow-hidden transition-all duration-250 ease-out font-sans ${
+        className={`w-full bg-white text-slate-800 border border-slate-200/90 rounded-sm shadow-[0_10px_35px_-5px_rgba(11,19,43,0.14),0_2px_8px_-1px_rgba(11,19,43,0.06)] overflow-hidden transition-all duration-250 ease-out font-sans ${
           isExpanded
             ? 'sm:w-[450px] max-w-[calc(100vw-32px)] max-h-[85vh] overflow-y-auto'
             : 'sm:w-[370px] max-w-[calc(100vw-32px)]'
@@ -213,7 +213,7 @@ export function CookieConsentBanner() {
                 Cookie Settings
               </h2>
               <p className="text-[12.5px] leading-relaxed text-slate-600 font-light">
-                We use cookies to keep EntireFM working properly and, with your
+                We use cookies to keep TAFM working properly and, with your
                 permission, to understand how the website is used and improve
                 your experience.
               </p>
@@ -224,7 +224,7 @@ export function CookieConsentBanner() {
               <button
                 type="button"
                 onClick={handleAcceptAll}
-                className="flex-1 inline-flex items-center justify-center rounded-sm bg-[#ED3899] px-3.5 py-2 text-xs font-medium text-white shadow-xs transition-colors hover:bg-[#D92584] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ED3899] cursor-pointer"
+                className="flex-1 inline-flex items-center justify-center rounded-sm bg-[#FF7A00] px-3.5 py-2 text-xs font-medium text-white shadow-xs transition-colors hover:bg-[#D92584] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF7A00] cursor-pointer"
               >
                 Accept all
               </button>
@@ -310,8 +310,8 @@ export function CookieConsentBanner() {
                     role="switch"
                     aria-checked={analyticsAllowed}
                     onClick={() => setAnalyticsAllowed((prev) => !prev)}
-                    className={`relative inline-flex h-5 w-9 shrink-0 cursor-pointer items-center rounded-full transition-colors duration-200 ease-in-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ED3899] ${
-                      analyticsAllowed ? 'bg-[#ED3899]' : 'bg-slate-200'
+                    className={`relative inline-flex h-5 w-9 shrink-0 cursor-pointer items-center rounded-full transition-colors duration-200 ease-in-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF7A00] ${
+                      analyticsAllowed ? 'bg-[#FF7A00]' : 'bg-slate-200'
                     }`}
                   >
                     <span
@@ -323,7 +323,7 @@ export function CookieConsentBanner() {
                 </div>
                 {showDetails && (
                   <p className="text-[11.5px] leading-relaxed text-slate-500 font-light pt-0.5 animate-fade-in">
-                    Helps us understand how visitors use EntireFM so we can
+                    Helps us understand how visitors use TAFM so we can
                     improve website performance, navigation and content.
                   </p>
                 )}
@@ -344,8 +344,8 @@ export function CookieConsentBanner() {
                     role="switch"
                     aria-checked={marketingAllowed}
                     onClick={() => setMarketingAllowed((prev) => !prev)}
-                    className={`relative inline-flex h-5 w-9 shrink-0 cursor-pointer items-center rounded-full transition-colors duration-200 ease-in-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ED3899] ${
-                      marketingAllowed ? 'bg-[#ED3899]' : 'bg-slate-200'
+                    className={`relative inline-flex h-5 w-9 shrink-0 cursor-pointer items-center rounded-full transition-colors duration-200 ease-in-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF7A00] ${
+                      marketingAllowed ? 'bg-[#FF7A00]' : 'bg-slate-200'
                     }`}
                   >
                     <span

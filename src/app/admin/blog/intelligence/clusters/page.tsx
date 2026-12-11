@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { intelligenceStore } from '@/server/blog/intelligence-store';
 
-export const metadata: Metadata = { title: 'Topic Cluster Performance | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Topic Cluster Performance | TAFM Admin' };
 
 export default function TopicClustersPage() {
   const clusters = intelligenceStore.clusters;

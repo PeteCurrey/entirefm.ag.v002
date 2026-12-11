@@ -1,5 +1,5 @@
 /**
- * ENTIREFM COMMERCIAL & LEAD SECURITY — SPAM CONTENT DETECTOR
+ * TAFM COMMERCIAL & LEAD SECURITY — SPAM CONTENT DETECTOR
  * ==========================================================
  * High-precision, deterministic rules engine to identify automated spam,
  * promotional abuse, malicious payloads, and link abuse in enquiries.

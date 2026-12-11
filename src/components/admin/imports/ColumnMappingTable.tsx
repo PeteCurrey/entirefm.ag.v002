@@ -73,10 +73,10 @@ export function ColumnMappingTable({
   const availableFields = FIELD_DEFINITIONS[entityType] || [];
 
   return (
-    <div className="rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] shadow-[0_1px_3px_rgba(0,0,0,0.02)] overflow-hidden">
-      <div className="border-b border-[#E4E4E1] bg-[#F0F0EE] px-5 py-3 flex items-center justify-between">
+    <div className="rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-[0_1px_3px_rgba(0,0,0,0.02)] overflow-hidden">
+      <div className="border-b border-[#E4E7ED] bg-[#EFF0F3] px-5 py-3 flex items-center justify-between">
         <h3 className="text-[11px] font-normal uppercase tracking-wider text-[#101010]">
-          CSV COLUMN TO ENTIRECAFM FIELD MAPPING
+          CSV COLUMN TO TAFM CAFM FIELD MAPPING
         </h3>
         <span className="text-[11.5px] text-[#686866]">
           {headers.length} columns detected
@@ -85,15 +85,15 @@ export function ColumnMappingTable({
 
       <div className="overflow-x-auto">
         <table className="w-full text-left text-[12.5px]">
-          <thead className="border-b border-[#E4E4E1] bg-[#F9F9F8] font-normal text-[10.5px] uppercase text-[#686866]">
+          <thead className="border-b border-[#E4E7ED] bg-[#F9F9F8] font-normal text-[10.5px] uppercase text-[#686866]">
             <tr>
               <th className="px-5 py-3">Source Column (CSV)</th>
               <th className="px-5 py-3">Sample Value</th>
               <th className="px-3 py-3 w-8 text-center"></th>
-              <th className="px-5 py-3">EntireCAFM Target Field</th>
+              <th className="px-5 py-3">TAFM CAFM Target Field</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-[#E4E4E1]">
+          <tbody className="divide-y divide-[#E4E7ED]">
             {headers.map((col) => {
               const currentTarget = mapping[col] || '';
               const sampleVal = sampleRows[0]?.[col] || sampleRows[1]?.[col] || '—';
@@ -105,11 +105,11 @@ export function ColumnMappingTable({
                     {col}
                   </td>
                   <td className="px-5 py-3.5 text-[#686866] max-w-[220px] truncate">
-                    <span className="rounded-[4px] bg-[#F0F0EE] px-2 py-0.5 font-normal text-[11.5px] text-[#444]">
+                    <span className="rounded-[4px] bg-[#EFF0F3] px-2 py-0.5 font-normal text-[11.5px] text-[#444]">
                       {sampleVal}
                     </span>
                   </td>
-                  <td className="px-3 py-3.5 text-center text-[#9B9B97]">
+                  <td className="px-3 py-3.5 text-center text-[#8B96A7]">
                     <ArrowRight className="h-4 w-4 inline" />
                   </td>
                   <td className="px-5 py-3.5">
@@ -120,7 +120,7 @@ export function ColumnMappingTable({
                         className={`rounded-[8px] border px-3 py-1.5 text-[12.5px] font-normal focus:outline-none transition-all ${
                           currentTarget
                             ? 'border-[#15803D] bg-[#F0FDF4] text-[#15803D]'
-                            : 'border-[#E4E4E1] bg-[#FFFFFF] text-[#686866]'
+                            : 'border-[#E4E7ED] bg-[#FFFFFF] text-[#686866]'
                         }`}
                       >
                         <option value="">— Do Not Import (Skip) —</option>
@@ -137,7 +137,7 @@ export function ColumnMappingTable({
                       )}
                     </div>
                     {targetDef && (
-                      <p className="text-[11px] text-[#9B9B97] mt-1">{targetDef.description}</p>
+                      <p className="text-[11px] text-[#8B96A7] mt-1">{targetDef.description}</p>
                     )}
                   </td>
                 </tr>

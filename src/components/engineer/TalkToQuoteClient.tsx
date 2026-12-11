@@ -359,7 +359,7 @@ export function TalkToQuoteClient({ initialContext = {}, engineerName }: Props) 
           <div>
             {stage === 'IDLE' && (
               <>
-                <h2 className="text-lg font-light text-white">Tell EntireCAFM what you found</h2>
+                <h2 className="text-lg font-light text-white">Tell TAFM CAFM what you found</h2>
                 <p className="text-xs text-brand-mist/70 mt-1">
                   Describe the site, asset, fault and work required. You can speak naturally.
                 </p>
@@ -735,7 +735,7 @@ export function TalkToQuoteClient({ initialContext = {}, engineerName }: Props) 
             </span>
             <h2 className="text-xl font-bold text-white">{createdQuoteNumber}</h2>
             <p className="text-xs text-brand-mist/80 mt-1 max-w-sm mx-auto">
-              Genuine commercial quotation record created in EntireCAFM. Line items, rate cards, and audit snapshot saved.
+              Genuine commercial quotation record created in TAFM CAFM. Line items, rate cards, and audit snapshot saved.
             </p>
           </div>
 

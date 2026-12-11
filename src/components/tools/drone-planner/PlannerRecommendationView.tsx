@@ -464,10 +464,10 @@ export function PlannerRecommendationView({
             </div>
           </div>
 
-          {/* EntireFM Remedial Capabilities */}
+          {/* TAFM Remedial Capabilities */}
           <div className="space-y-3">
             <span className="text-xs font-light uppercase tracking-wider text-slate-300 block">
-              EntireFM Remedial Works Alignment
+              TAFM Remedial Works Alignment
             </span>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
               {recommendation.remedialServices.map((rem, idx) => (
@@ -519,7 +519,7 @@ export function PlannerRecommendationView({
             </span>
           </div>
           <h3 className="text-xl sm:text-2xl font-extralight text-white">
-            Send This Brief to EntireFM Aviation Desk
+            Send This Brief to TAFM Aviation Desk
           </h3>
           <p className="text-xs sm:text-sm text-slate-300">
             Provide your contact details below to receive a formal proposal, airspace review, and flight schedule from our commercial operations team.
@@ -653,7 +653,7 @@ export function PlannerRecommendationView({
             <button
               type="submit"
               disabled={isSubmitting}
-              className="inline-flex items-center justify-center gap-2 rounded-sm bg-gradient-to-r from-brand-pink via-brand-pink-mid to-brand-magenta px-8 py-3.5 text-sm font-normal text-white shadow-elevated hover:shadow-pink-500/25 transition-all hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed w-full sm:w-auto"
+              className="inline-flex items-center justify-center gap-2 rounded-sm bg-gradient-to-r from-brand-pink via-brand-pink-mid to-brand-magenta px-8 py-3.5 text-sm font-normal text-white shadow-elevated hover:shadow-brand-electric/25 transition-all hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed w-full sm:w-auto"
             >
               {isSubmitting ? (
                 <>
@@ -662,7 +662,7 @@ export function PlannerRecommendationView({
                 </>
               ) : (
                 <>
-                  <span>Send This Brief to EntireFM</span>
+                  <span>Send This Brief to TAFM</span>
                   <ArrowRight className="w-4 h-4" />
                 </>
               )}

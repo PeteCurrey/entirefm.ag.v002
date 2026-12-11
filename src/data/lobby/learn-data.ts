@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LOBBY — LEARN DATA
+ * TAFM LOBBY — LEARN DATA
  * ===========================
  * Learning pathways, resource catalogue, FM glossary, scenarios, and task discovery.
  * Zero fabricated experts, case study clients, qualifications, or CPD claims.

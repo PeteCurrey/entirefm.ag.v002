@@ -85,19 +85,19 @@ export function AdminTenderRadarClient({ initialTenders }: AdminTenderRadarClien
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
             <div className="flex items-center gap-2 mb-1">
-              <span className="text-xs font-bold uppercase tracking-wider text-indigo-400 bg-indigo-950 px-2.5 py-1 rounded border border-indigo-800">
-                EntireFM Internal BD
+              <span className="text-xs font-bold uppercase tracking-wider text-brand-electric-bright bg-brand-carbon px-2.5 py-1 rounded border border-brand-indigo">
+                TAFM Internal BD
               </span>
               <span className="text-xs text-slate-400">Strictly confidential • Not shared with contractors</span>
             </div>
             <h1 className="text-2xl font-bold tracking-tight">Public Sector Tender Radar & Bid Pipeline</h1>
             <p className="text-slate-300 text-sm mt-1">
-              Live algorithmic matching of Contracts Finder & Find a Tender notices against EntireFM core service capabilities.
+              Live algorithmic matching of Contracts Finder & Find a Tender notices against TAFM core service capabilities.
             </p>
           </div>
           <div className="flex gap-4">
             <div className="bg-white/10 rounded-xl px-4 py-2 text-center">
-              <span className="block text-2xl font-bold text-indigo-300">{tenders.length}</span>
+              <span className="block text-2xl font-bold text-brand-electric-bright">{tenders.length}</span>
               <span className="text-[10px] text-slate-300 uppercase">Tracked</span>
             </div>
             <div className="bg-white/10 rounded-xl px-4 py-2 text-center">
@@ -120,7 +120,7 @@ export function AdminTenderRadarClient({ initialTenders }: AdminTenderRadarClien
               onClick={() => setSelectedStage(s.id)}
               className={`px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition-all ${
                 selectedStage === s.id
-                  ? 'bg-indigo-600 text-white'
+                  ? 'bg-brand-electric text-white'
                   : 'bg-white border border-gray-200 text-gray-700 hover:bg-gray-50'
               }`}
             >
@@ -136,7 +136,7 @@ export function AdminTenderRadarClient({ initialTenders }: AdminTenderRadarClien
             onChange={(e) => setSelectedService(e.target.value)}
             className="text-xs bg-white border border-gray-200 rounded-lg px-3 py-2 outline-none"
           >
-            <option value="ALL">All EntireFM Services</option>
+            <option value="ALL">All TAFM Services</option>
             {ENTIREFM_CORE_SERVICES.map((s) => (
               <option key={s.id} value={s.id}>{s.label}</option>
             ))}
@@ -171,7 +171,7 @@ export function AdminTenderRadarClient({ initialTenders }: AdminTenderRadarClien
                     <div className="flex flex-wrap items-center gap-2 mb-2">
                       <span className={`text-xs font-bold px-2 py-0.5 rounded ${
                         matchStrength === 'STRONG' ? 'bg-emerald-100 text-emerald-800' :
-                        matchStrength === 'MODERATE' ? 'bg-indigo-100 text-indigo-800' : 'bg-gray-100 text-gray-700'
+                        matchStrength === 'MODERATE' ? 'bg-brand-tint-100 text-brand-electric-ink' : 'bg-gray-100 text-gray-700'
                       }`}>
                         Match: {matchScore}% ({matchStrength})
                       </span>
@@ -190,7 +190,7 @@ export function AdminTenderRadarClient({ initialTenders }: AdminTenderRadarClien
                     {/* Match Reasons */}
                     <div className="mt-3 flex flex-wrap gap-1.5">
                       {matchReasons.map((r, idx) => (
-                        <span key={idx} className="text-[10px] bg-indigo-50 text-indigo-700 font-medium px-2 py-0.5 rounded">
+                        <span key={idx} className="text-[10px] bg-brand-tint-50 text-brand-electric-ink font-medium px-2 py-0.5 rounded">
                           ✓ {r}
                         </span>
                       ))}
@@ -221,7 +221,7 @@ export function AdminTenderRadarClient({ initialTenders }: AdminTenderRadarClien
                           setTargetStage(record.bidStage);
                           setAssignedTo(record.assignedTo || '');
                         }}
-                        className="flex-1 md:flex-initial px-3.5 py-2 text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg transition-colors whitespace-nowrap"
+                        className="flex-1 md:flex-initial px-3.5 py-2 text-xs font-bold bg-brand-electric hover:bg-brand-indigo text-white rounded-lg transition-colors whitespace-nowrap"
                       >
                         Manage Bid & Pipeline
                       </button>
@@ -260,8 +260,8 @@ export function AdminTenderRadarClient({ initialTenders }: AdminTenderRadarClien
           <div className="bg-white rounded-2xl shadow-2xl max-w-xl w-full max-h-[90vh] overflow-y-auto p-6 space-y-5">
             <div className="flex items-start justify-between">
               <div>
-                <span className="text-xs font-bold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded">
-                  EntireFM Bid Pipeline
+                <span className="text-xs font-bold text-brand-electric-ink bg-brand-tint-50 px-2.5 py-1 rounded">
+                  TAFM Bid Pipeline
                 </span>
                 <h2 className="text-lg font-bold text-gray-900 mt-2">{activeTender.opportunity.title}</h2>
               </div>
@@ -279,7 +279,7 @@ export function AdminTenderRadarClient({ initialTenders }: AdminTenderRadarClien
                 <select
                   value={targetStage}
                   onChange={(e) => setTargetStage(e.target.value as TenderBidStage)}
-                  className="w-full text-sm border border-gray-200 rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-600"
+                  className="w-full text-sm border border-gray-200 rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-brand-electric"
                 >
                   {STAGES.filter((s) => s.id !== 'ALL').map((s) => (
                     <option key={s.id} value={s.id}>{s.label}</option>
@@ -291,10 +291,10 @@ export function AdminTenderRadarClient({ initialTenders }: AdminTenderRadarClien
                 <label className="block text-xs font-bold text-gray-700 uppercase mb-1">Assigned Bid Lead</label>
                 <input
                   type="text"
-                  placeholder="EntireFM team member name/email"
+                  placeholder="TAFM team member name/email"
                   value={assignedTo}
                   onChange={(e) => setAssignedTo(e.target.value)}
-                  className="w-full text-sm border border-gray-200 rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-600"
+                  className="w-full text-sm border border-gray-200 rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-brand-electric"
                 />
               </div>
 
@@ -305,7 +305,7 @@ export function AdminTenderRadarClient({ initialTenders }: AdminTenderRadarClien
                   placeholder="Bid decision rationale, margin targets, partnering strategy…"
                   value={noteText}
                   onChange={(e) => setNoteText(e.target.value)}
-                  className="w-full text-sm border border-gray-200 rounded-lg p-2.5 outline-none focus:ring-2 focus:ring-indigo-600 resize-none"
+                  className="w-full text-sm border border-gray-200 rounded-lg p-2.5 outline-none focus:ring-2 focus:ring-brand-electric resize-none"
                 />
               </div>
 
@@ -313,7 +313,7 @@ export function AdminTenderRadarClient({ initialTenders }: AdminTenderRadarClien
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="flex-1 py-2.5 bg-indigo-600 hover:bg-indigo-700 disabled:opacity-60 text-white font-bold text-xs rounded-lg transition-colors"
+                  className="flex-1 py-2.5 bg-brand-electric hover:bg-brand-indigo disabled:opacity-60 text-white font-bold text-xs rounded-lg transition-colors"
                 >
                   {submitting ? 'Updating…' : 'Save Pipeline Changes'}
                 </button>

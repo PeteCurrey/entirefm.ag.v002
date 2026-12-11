@@ -1,4 +1,4 @@
-# EntireFM Geo SEO Search Intent & Cannibalisation Map (Phase 2A)
+# TAFM Geo SEO Search Intent & Cannibalisation Map (Phase 2A)
 
 ## 1. Core Architectural Intent Differentiation
 
@@ -30,7 +30,7 @@ To eliminate internal search competition across co-existing geographical URLs in
      - `/fm-london`: `Facilities Management London // Strategic Estate Operations`
      - `/facilities-management-london`: `Commercial Facilities Management & Engineering in London`
      - `/london-facilities-management`: `London Commercial Facilities Management for Managing Agents`
-     - `/locations/london`: `EntireFM London Regional Hub // Operational Engineering Desk`
+     - `/locations/london`: `TAFM London Regional Hub // Operational Engineering Desk`
   3. **Distinct Content Angles**:
      - `/fm-london` leads with integrated Hard/Soft FM contract structure.
      - `/facilities-management-london` leads with SFG20 PPM and statutory testing.

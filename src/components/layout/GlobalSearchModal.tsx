@@ -53,8 +53,8 @@ const KEYWORD_ALIASES: Record<string, string[]> = {
   '/suppliers/partner-network': ['partner network', 'approved contractor', 'subcontractor network', 'supplier network', 'join supplier list'],
   '/suppliers': ['contractor centre', 'supplier centre', 'contractor portal', 'supply chain', 'trade partner'],
   '/client-portal': ['client portal', 'entirecafm', 'cafm login', 'work order tracker', 'helpdesk portal', 'live dashboard'],
-  '/contact-us': ['contact entirefm', 'get in touch', 'request proposal', 'quote request', 'enquiry', 'speak to an engineer', 'phone number', 'email'],
-  '/about-entire-facilities-management': ['about entirefm', 'company history', 'management team', 'who we are', 'entire fm'],
+  '/contact-us': ['contact tafm', 'get in touch', 'request proposal', 'quote request', 'enquiry', 'speak to an engineer', 'phone number', 'email'],
+  '/about-entire-facilities-management': ['about tafm', 'company history', 'management team', 'who we are', 'TAFM'],
   '/careers': ['careers', 'jobs', 'join our team', 'engineering vacancies', 'recruitment', 'work with us'],
   '/lobby': ['the lobby', 'fm intelligence', 'daily briefing', 'the week that matters', 'compliance watch', 'engineers note', 'fm news'],
 };
@@ -196,7 +196,7 @@ function getPublicSearchCorpus(): SearchResultItem[] {
 
   add({
     id: '/client-portal',
-    title: 'Client Portal (EntireCAFM)',
+    title: 'Client Portal (TAFM CAFM)',
     href: '/client-portal',
     category: 'Company & Portals',
     breadcrumb: 'Portals → CAFM Console',
@@ -250,7 +250,7 @@ function getPublicSearchCorpus(): SearchResultItem[] {
       breadcrumb = 'Governance & Legal';
     } else if (r.routeType === 'company') {
       cat = 'Company & Portals';
-      breadcrumb = 'EntireFM Company';
+      breadcrumb = 'TAFM Company';
     } else if (r.routeType === 'glossary') {
       cat = 'Intelligence & Guides';
       breadcrumb = 'FM Glossary & Definitions';
@@ -489,7 +489,7 @@ export function GlobalSearchModal({
     <div
       role="dialog"
       aria-modal="true"
-      aria-label="Search EntireFM"
+      aria-label="Search TAFM"
       className="fixed inset-0 z-50 flex items-start justify-center pt-[10vh] sm:pt-[14vh] px-4 sm:px-6 animate-in fade-in duration-200"
       style={{
         backgroundColor: 'rgba(11, 21, 40, 0.85)',
@@ -510,7 +510,7 @@ export function GlobalSearchModal({
           <div className="space-y-1">
             <div className="flex items-center gap-2">
               <span className="text-[10.5px] font-medium tracking-[0.2em] uppercase text-brand-pink-light">
-                SEARCH ENTIREFM
+                SEARCH TAFM
               </span>
             </div>
             <h2 className="text-base sm:text-lg font-normal text-white tracking-tight">
@@ -734,7 +734,7 @@ export function GlobalSearchModal({
                     { label: 'View All Services', href: '/services' },
                     { label: 'Browse Locations', href: '/locations' },
                     { label: 'Explore Resources & Tools', href: '/resources' },
-                    { label: 'Contact EntireFM', href: '/contact-us' },
+                    { label: 'Contact TAFM', href: '/contact-us' },
                   ].map((link) => (
                     <Link
                       key={link.href}
@@ -838,7 +838,7 @@ export function GlobalSearchModal({
           </div>
 
           <span className="hidden sm:inline-block text-brand-mist/30">
-            EntireFM Search
+            TAFM Search
           </span>
         </div>
       </div>

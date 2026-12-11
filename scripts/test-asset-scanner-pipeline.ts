@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ASSET SCANNER — END-TO-END EXTRACTION & PIPELINE TEST SUITE
+ * TAFM ASSET SCANNER — END-TO-END EXTRACTION & PIPELINE TEST SUITE
  * ====================================================================
  * Demonstrates:
  *   1. Clean nameplate photo extraction (Daikin VRV IV -> SFG20 regime)
@@ -29,7 +29,7 @@ function assert(condition: boolean, title: string, detail?: string) {
 
 async function runPipelineTests() {
   console.log('================================================================');
-  console.log('  ENTIREFM ASSET SCANNER — PRODUCTION EXTRACTION TEST SUITE');
+  console.log('  TAFM ASSET SCANNER — PRODUCTION EXTRACTION TEST SUITE');
   console.log('================================================================\n');
 
   // ───────────────────────────────────────────────────────────────────────────

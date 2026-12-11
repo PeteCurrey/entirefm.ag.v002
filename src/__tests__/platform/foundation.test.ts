@@ -9,14 +9,14 @@ import {
 import { mapLegacyAssetToCanonical } from '../../server/migration';
 import { isDbConfigured } from '../../server/db/client';
 
-describe('EntireFM Unified Platform — Phase 0A Foundation Tests', () => {
+describe('TAFM Unified Platform — Phase 0A Foundation Tests', () => {
   const sampleSession: UserSession = {
     personId: '11111111-1111-1111-1111-111111111111',
-    email: 'ceo@entirefm.com',
+    email: 'ceo@tafm.co.uk',
     name: 'Chief Executive',
     role: 'CEO',
     orgId: '22222222-2222-2222-2222-222222222222',
-    orgName: 'EntireFM Headquarters',
+    orgName: 'TAFM Headquarters',
     orgType: 'ENTIREFM',
     activeApplication: 'ADMIN',
     permissions: getRolePermissions('CEO'),
@@ -31,7 +31,7 @@ describe('EntireFM Unified Platform — Phase 0A Foundation Tests', () => {
 
     const decoded = verifySessionToken(token);
     expect(decoded).not.toBeNull();
-    expect(decoded?.email).toBe('ceo@entirefm.com');
+    expect(decoded?.email).toBe('ceo@tafm.co.uk');
     expect(decoded?.role).toBe('CEO');
     expect(decoded?.orgType).toBe('ENTIREFM');
   });

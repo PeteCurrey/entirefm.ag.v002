@@ -1,5 +1,5 @@
 /**
- * ENTIREFM REACTIVE AUTO-DISPATCH ORCHESTRATOR (Phase 0M)
+ * TAFM REACTIVE AUTO-DISPATCH ORCHESTRATOR (Phase 0M)
  * ========================================================
  * Governs the complete end-to-end dispatch lifecycle:
  * Intake -> Triage -> Eligibility -> Ranking -> Policy -> Dispatch -> Accept/Decline Loop.
@@ -524,7 +524,7 @@ export async function orchestrateReactiveDispatch(
         declinedIds.size > 0
           ? 'All eligible contractors have declined this work order'
           : 'No approved contractor matches required trade, geographic coverage, or compliance criteria',
-      client_update_message: `Work Order ${params.work_order_number} has been logged and is undergoing manual specialist scheduling with EntireFM Helpdesk.`,
+      client_update_message: `Work Order ${params.work_order_number} has been logged and is undergoing manual specialist scheduling with TAFM Helpdesk.`,
     };
   }
 

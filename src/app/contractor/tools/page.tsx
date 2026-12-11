@@ -5,7 +5,7 @@ import { redirect } from 'next/navigation';
 import { BusinessToolsHub } from '@/components/contractor/BusinessToolsHub';
 
 export const metadata: Metadata = {
-  title: 'Business Toolkit | EntireFM Contractor Platform',
+  title: { absolute: 'Business Toolkit | TAFM Contractor Platform' },
   description: 'Labour rate calculators, job margin analysis, quote builder, PPM planner, and commercial productivity tools for FM contractors.',
 };
 
@@ -27,10 +27,10 @@ export default async function ContractorToolsPage() {
         <span className="text-[10.5px] uppercase tracking-widest text-brand-electric-bright font-bold">
           CONTRACTOR BUSINESS TOOLKIT &bull; CP-08
         </span>
-        <h1 className="text-2xl sm:text-3xl font-light text-[#111111] tracking-tight">
+        <h1 className="text-2xl sm:text-3xl font-light text-[#0b132b] tracking-tight">
           Business Tools &amp; Calculators
         </h1>
-        <p className="text-xs text-[#6D6D68] font-light max-w-2xl">
+        <p className="text-xs text-[#566378] font-light max-w-2xl">
           Practical tools to help you price work accurately, protect margin, plan your workforce, and build professional quotes.
           All calculations are private to your organisation.
         </p>

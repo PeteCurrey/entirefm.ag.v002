@@ -1,5 +1,5 @@
 /**
- * ENTIREFM REGISTRATION SECURITY — DISPOSABLE EMAIL DOMAIN CHECK
+ * TAFM REGISTRATION SECURITY — DISPOSABLE EMAIL DOMAIN CHECK
  * ================================================================
  * Checks whether an email address uses a known disposable/temporary
  * email service. Does NOT block legitimate free providers (Gmail, Outlook,

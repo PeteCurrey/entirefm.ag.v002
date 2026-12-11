@@ -1,7 +1,7 @@
 /**
  * CONTRACTOR OPERATIONS CONTROL CENTRE — /contractor (CP-01/02/03)
  * ================================================================
- * Operational command environment for EntireFM supply chain partners.
+ * Operational command environment for TAFM supply chain partners.
  * Integrates real work assignments, compliance scoring, expiry alerts,
  * engineer roster, and purchase orders.
  */
@@ -33,7 +33,7 @@ import {
 } from '@/server/intelligence/intelligence-engine';
 
 export const metadata: Metadata = {
-  title: 'Contractor Operations Control Centre | EntireFM',
+  title: { absolute: 'Contractor Operations Control Centre | TAFM' },
   description: 'Supply chain operations command for work order dispatch, operative assignment, compliance tracking, and document vault.',
 };
 
@@ -124,11 +124,11 @@ export default async function ContractorDashboardPage() {
   return (
     <div className="space-y-6">
       {/* 1. Contractor Control Centre (Executive Header Panel) */}
-      <div className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-6 sm:p-7 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-xs">
+      <div className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-6 sm:p-7 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-xs">
         <div className="space-y-1.5">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="text-[10px] uppercase tracking-wider text-[#EA580C] font-bold">
-              ENTIREFM NETWORK &bull; {orgDisplayName}
+            <span className="text-[10px] uppercase tracking-wider text-[#FF7A00] font-bold">
+              TAFM NETWORK &bull; {orgDisplayName}
             </span>
             <span
               className={`text-[10.5px] font-semibold px-2 py-0.5 rounded-[4px] border ${
@@ -143,10 +143,10 @@ export default async function ContractorDashboardPage() {
             </span>
           </div>
 
-          <h1 className="text-2xl font-semibold text-[#111111] tracking-tight">
+          <h1 className="text-2xl font-semibold text-[#0b132b] tracking-tight">
             Contractor Control Centre
           </h1>
-          <p className="text-xs text-[#6D6D68] max-w-2xl font-normal leading-relaxed">
+          <p className="text-xs text-[#566378] max-w-2xl font-normal leading-relaxed">
             Live dispatch pipeline, operative allocations, proactive compliance monitoring, and commercial purchase orders.
           </p>
         </div>
@@ -154,15 +154,15 @@ export default async function ContractorDashboardPage() {
         <div className="flex items-center gap-3 shrink-0">
           <Link
             href="/contractor/compliance"
-            className="px-3.5 py-2 rounded-[6px] border border-[#E8E8E5] bg-[#FFFFFF] hover:bg-[#FAFAF8] text-[#111111] text-xs font-medium transition-all flex items-center gap-2 shadow-xs"
+            className="px-3.5 py-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] hover:bg-[#FBFBFA] text-[#0b132b] text-xs font-medium transition-all flex items-center gap-2 shadow-xs"
           >
-            <ShieldCheck className="w-4 h-4 text-[#EA580C]" />
+            <ShieldCheck className="w-4 h-4 text-[#FF7A00]" />
             <span>Compliance ({complianceSummary.complianceScorePct}%)</span>
           </Link>
 
           <Link
             href="/contractor/work"
-            className="px-4 py-2 rounded-[6px] bg-[#EA580C] hover:bg-[#C2410C] text-white text-xs font-medium transition-all flex items-center gap-2 shadow-xs"
+            className="px-4 py-2 rounded-[6px] bg-[#FF7A00] hover:bg-[#E86A00] text-white text-xs font-medium transition-all flex items-center gap-2 shadow-xs"
           >
             <Briefcase className="w-4 h-4" />
             <span>Work Queue ({newOffers.length + activeJobs.length})</span>
@@ -172,16 +172,16 @@ export default async function ContractorDashboardPage() {
 
       {/* 2. Partner Onboarding Essentials (Clean 4-Stage Horizontal Milestone Process) */}
       {operatives.length === 0 && (
-        <div className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-6 space-y-4 shadow-xs">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-[#E8E8E5]">
+        <div className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-6 space-y-4 shadow-xs">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-[#E4E7ED]">
             <div className="space-y-0.5">
-              <span className="text-[10px] uppercase tracking-wider text-[#EA580C] font-bold">
+              <span className="text-[10px] uppercase tracking-wider text-[#FF7A00] font-bold">
                 PARTNER ONBOARDING ESSENTIALS
               </span>
-              <h3 className="text-[14px] font-semibold text-[#111111]">
-                Welcome to the EntireFM Contractor Network
+              <h3 className="text-[14px] font-semibold text-[#0b132b]">
+                Welcome to the TAFM Contractor Network
               </h3>
-              <p className="text-xs text-[#6D6D68]">
+              <p className="text-xs text-[#566378]">
                 Your supplier application is approved. Complete these initial setup milestones to enable automated work dispatch.
               </p>
             </div>
@@ -193,64 +193,64 @@ export default async function ContractorDashboardPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-1">
             <Link
               href="/contractor/workforce"
-              className="p-3.5 rounded-[6px] border border-[#E8E8E5] bg-[#FAFAF8] hover:border-[#EA580C] hover:bg-[#FFFFFF] transition-all space-y-1 block group"
+              className="p-3.5 rounded-[6px] border border-[#E4E7ED] bg-[#FBFBFA] hover:border-[#FF7A00] hover:bg-[#FFFFFF] transition-all space-y-1 block group"
             >
-              <div className="flex items-center justify-between text-xs text-[#111111] font-medium">
+              <div className="flex items-center justify-between text-xs text-[#0b132b] font-medium">
                 <span className="flex items-center gap-1.5">
                   <span className="text-[10px] font-mono text-[#9A9A95] font-bold">01</span>
                   Add Workforce
                 </span>
-                <ArrowRight className="w-3.5 h-3.5 text-[#9A9A95] group-hover:text-[#EA580C] transition-colors" />
+                <ArrowRight className="w-3.5 h-3.5 text-[#9A9A95] group-hover:text-[#FF7A00] transition-colors" />
               </div>
-              <p className="text-[11px] text-[#6D6D68]">
+              <p className="text-[11px] text-[#566378]">
                 Register engineers and assign trade qualifications.
               </p>
             </Link>
 
             <Link
               href="/contractor/compliance"
-              className="p-3.5 rounded-[6px] border border-[#E8E8E5] bg-[#FAFAF8] hover:border-[#EA580C] hover:bg-[#FFFFFF] transition-all space-y-1 block group"
+              className="p-3.5 rounded-[6px] border border-[#E4E7ED] bg-[#FBFBFA] hover:border-[#FF7A00] hover:bg-[#FFFFFF] transition-all space-y-1 block group"
             >
-              <div className="flex items-center justify-between text-xs text-[#111111] font-medium">
+              <div className="flex items-center justify-between text-xs text-[#0b132b] font-medium">
                 <span className="flex items-center gap-1.5">
                   <span className="text-[10px] font-mono text-[#9A9A95] font-bold">02</span>
                   Review Compliance
                 </span>
-                <ArrowRight className="w-3.5 h-3.5 text-[#9A9A95] group-hover:text-[#EA580C] transition-colors" />
+                <ArrowRight className="w-3.5 h-3.5 text-[#9A9A95] group-hover:text-[#FF7A00] transition-colors" />
               </div>
-              <p className="text-[11px] text-[#6D6D68]">
+              <p className="text-[11px] text-[#566378]">
                 Verify insurance policies and statutory certifications.
               </p>
             </Link>
 
             <Link
               href="/contractor/rams"
-              className="p-3.5 rounded-[6px] border border-[#E8E8E5] bg-[#FAFAF8] hover:border-[#EA580C] hover:bg-[#FFFFFF] transition-all space-y-1 block group"
+              className="p-3.5 rounded-[6px] border border-[#E4E7ED] bg-[#FBFBFA] hover:border-[#FF7A00] hover:bg-[#FFFFFF] transition-all space-y-1 block group"
             >
-              <div className="flex items-center justify-between text-xs text-[#111111] font-medium">
+              <div className="flex items-center justify-between text-xs text-[#0b132b] font-medium">
                 <span className="flex items-center gap-1.5">
                   <span className="text-[10px] font-mono text-[#9A9A95] font-bold">03</span>
                   RAMS &amp; Job Packs
                 </span>
-                <ArrowRight className="w-3.5 h-3.5 text-[#9A9A95] group-hover:text-[#EA580C] transition-colors" />
+                <ArrowRight className="w-3.5 h-3.5 text-[#9A9A95] group-hover:text-[#FF7A00] transition-colors" />
               </div>
-              <p className="text-[11px] text-[#6D6D68]">
+              <p className="text-[11px] text-[#566378]">
                 Review safety templates and automated job packs.
               </p>
             </Link>
 
             <Link
               href="/contractor/intelligence"
-              className="p-3.5 rounded-[6px] border border-[#E8E8E5] bg-[#FAFAF8] hover:border-[#EA580C] hover:bg-[#FFFFFF] transition-all space-y-1 block group"
+              className="p-3.5 rounded-[6px] border border-[#E4E7ED] bg-[#FBFBFA] hover:border-[#FF7A00] hover:bg-[#FFFFFF] transition-all space-y-1 block group"
             >
-              <div className="flex items-center justify-between text-xs text-[#111111] font-medium">
+              <div className="flex items-center justify-between text-xs text-[#0b132b] font-medium">
                 <span className="flex items-center gap-1.5">
                   <span className="text-[10px] font-mono text-[#9A9A95] font-bold">04</span>
                   Intelligence &amp; Watch
                 </span>
-                <ArrowRight className="w-3.5 h-3.5 text-[#9A9A95] group-hover:text-[#EA580C] transition-colors" />
+                <ArrowRight className="w-3.5 h-3.5 text-[#9A9A95] group-hover:text-[#FF7A00] transition-colors" />
               </div>
-              <p className="text-[11px] text-[#6D6D68]">
+              <p className="text-[11px] text-[#566378]">
                 Personalised regulatory updates and trade surveillance.
               </p>
             </Link>
@@ -279,22 +279,22 @@ export default async function ContractorDashboardPage() {
 
       {/* 4. Action-Oriented Metric Cards (KPIs) */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-        <div className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-4 sm:p-5 shadow-xs">
-          <span className="text-[10.5px] font-semibold text-[#6D6D68] uppercase tracking-wider">New Job Offers</span>
-          <p className={`text-2xl font-semibold mt-1 ${newOffers.length > 0 ? 'text-[#D97706]' : 'text-[#111111]'}`}>
+        <div className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 sm:p-5 shadow-xs">
+          <span className="text-[10.5px] font-semibold text-[#566378] uppercase tracking-wider">New Job Offers</span>
+          <p className={`text-2xl font-semibold mt-1 ${newOffers.length > 0 ? 'text-[#D97706]' : 'text-[#0b132b]'}`}>
             {newOffers.length}
           </p>
           <span className="text-[11px] text-[#9A9A95] mt-0.5 block">Requires accept/decline</span>
         </div>
 
-        <div className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-4 sm:p-5 shadow-xs">
-          <span className="text-[10.5px] font-semibold text-[#6D6D68] uppercase tracking-wider">Active / In Field</span>
-          <p className="text-2xl font-semibold text-[#EA580C] mt-1">{activeJobs.length}</p>
+        <div className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 sm:p-5 shadow-xs">
+          <span className="text-[10.5px] font-semibold text-[#566378] uppercase tracking-wider">Active / In Field</span>
+          <p className="text-2xl font-semibold text-[#FF7A00] mt-1">{activeJobs.length}</p>
           <span className="text-[11px] text-[#9A9A95] mt-0.5 block">Attending operations</span>
         </div>
 
-        <div className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-4 sm:p-5 shadow-xs">
-          <span className="text-[10.5px] font-semibold text-[#6D6D68] uppercase tracking-wider">Compliance Score</span>
+        <div className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 sm:p-5 shadow-xs">
+          <span className="text-[10.5px] font-semibold text-[#566378] uppercase tracking-wider">Compliance Score</span>
           <p
             className={`text-2xl font-semibold mt-1 ${
               complianceSummary.complianceScorePct >= 90
@@ -311,29 +311,29 @@ export default async function ContractorDashboardPage() {
           </span>
         </div>
 
-        <div className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-4 sm:p-5 shadow-xs">
-          <span className="text-[10.5px] font-semibold text-[#6D6D68] uppercase tracking-wider">Field Engineers</span>
-          <p className="text-2xl font-semibold text-[#111111] mt-1">{operatives.length}</p>
+        <div className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 sm:p-5 shadow-xs">
+          <span className="text-[10.5px] font-semibold text-[#566378] uppercase tracking-wider">Field Engineers</span>
+          <p className="text-2xl font-semibold text-[#0b132b] mt-1">{operatives.length}</p>
           <span className="text-[11px] text-[#9A9A95] mt-0.5 block">Registered operatives</span>
         </div>
       </div>
 
       {/* 5. Compliance Actions Required Section */}
       {complianceSummary.actions.length > 0 && (
-        <div className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-6 space-y-4 shadow-xs">
-          <div className="flex items-center justify-between border-b border-[#E8E8E5] pb-3">
+        <div className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-6 space-y-4 shadow-xs">
+          <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
             <div className="flex items-center gap-2">
               <AlertTriangle className="w-4 h-4 text-[#D97706]" />
-              <h2 className="text-xs font-bold uppercase tracking-wider text-[#111111]">
+              <h2 className="text-xs font-bold uppercase tracking-wider text-[#0b132b]">
                 Compliance Actions Required ({complianceSummary.actions.length})
               </h2>
             </div>
-            <Link href="/contractor/compliance" className="text-xs text-[#EA580C] hover:underline font-medium">
+            <Link href="/contractor/compliance" className="text-xs text-[#FF7A00] hover:underline font-medium">
               View Compliance Centre →
             </Link>
           </div>
 
-          <div className="divide-y divide-[#E8E8E5]">
+          <div className="divide-y divide-[#E4E7ED]">
             {complianceSummary.actions.slice(0, 3).map((act) => (
               <div key={act.id} className="py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div>
@@ -347,13 +347,13 @@ export default async function ContractorDashboardPage() {
                     >
                       {act.priority}
                     </span>
-                    <span className="text-xs font-medium text-[#111111]">{act.title}</span>
+                    <span className="text-xs font-medium text-[#0b132b]">{act.title}</span>
                   </div>
-                  <p className="text-[11.5px] text-[#6D6D68] mt-0.5">{act.reason}</p>
+                  <p className="text-[11.5px] text-[#566378] mt-0.5">{act.reason}</p>
                 </div>
                 <Link
                   href="/contractor/compliance"
-                  className="px-3 py-1.5 rounded-[6px] bg-[#FAFAF8] border border-[#E8E8E5] text-xs text-[#111111] hover:bg-[#FFFFFF] hover:border-[#EA580C] transition-colors shrink-0 self-start sm:self-auto font-medium"
+                  className="px-3 py-1.5 rounded-[6px] bg-[#FBFBFA] border border-[#E4E7ED] text-xs text-[#0b132b] hover:bg-[#FFFFFF] hover:border-[#FF7A00] transition-colors shrink-0 self-start sm:self-auto font-medium"
                 >
                   {act.resolutionCta} &rarr;
                 </Link>
@@ -364,51 +364,51 @@ export default async function ContractorDashboardPage() {
       )}
 
       {/* 6. CP-09 Intelligence & Compliance Watch Widget */}
-      <div className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-6 space-y-4 shadow-xs">
-        <div className="flex items-center justify-between border-b border-[#E8E8E5] pb-3">
+      <div className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-6 space-y-4 shadow-xs">
+        <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
           <div className="flex items-center gap-2.5">
-            <Compass className="w-4 h-4 text-[#EA580C]" />
+            <Compass className="w-4 h-4 text-[#FF7A00]" />
             <div>
-              <h2 className="text-xs font-bold uppercase tracking-wider text-[#111111]">
+              <h2 className="text-xs font-bold uppercase tracking-wider text-[#0b132b]">
                 Intelligence &amp; Live Compliance Watch
               </h2>
-              <span className="text-[11px] text-[#6D6D68]">Personalised statutory and trade intelligence</span>
+              <span className="text-[11px] text-[#566378]">Personalised statutory and trade intelligence</span>
             </div>
           </div>
-          <Link href="/contractor/intelligence" className="text-xs text-[#EA580C] hover:underline font-medium">
+          <Link href="/contractor/intelligence" className="text-xs text-[#FF7A00] hover:underline font-medium">
             Open Intelligence Centre →
           </Link>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-          <div className="bg-[#FAFAF8] border border-[#E8E8E5] rounded-[6px] p-3.5">
-            <span className="text-[10px] font-semibold text-[#6D6D68] uppercase tracking-wider">Pending Updates</span>
-            <p className="text-xl font-normal text-[#111111] mt-1">{intelligenceFeed.pendingActionCount}</p>
-            <span className="text-[11px] text-[#6D6D68] mt-0.5 block">
+          <div className="bg-[#FBFBFA] border border-[#E4E7ED] rounded-[6px] p-3.5">
+            <span className="text-[10px] font-semibold text-[#566378] uppercase tracking-wider">Pending Updates</span>
+            <p className="text-xl font-normal text-[#0b132b] mt-1">{intelligenceFeed.pendingActionCount}</p>
+            <span className="text-[11px] text-[#566378] mt-0.5 block">
               {intelligenceFeed.unacknowledgedCriticalCount > 0
                 ? `${intelligenceFeed.unacknowledgedCriticalCount} high priority`
                 : 'No critical items'}
             </span>
           </div>
 
-          <div className="bg-[#FAFAF8] border border-[#E8E8E5] rounded-[6px] p-3.5">
-            <span className="text-[10px] font-semibold text-[#6D6D68] uppercase tracking-wider">Company Status</span>
+          <div className="bg-[#FBFBFA] border border-[#E4E7ED] rounded-[6px] p-3.5">
+            <span className="text-[10px] font-semibold text-[#566378] uppercase tracking-wider">Company Status</span>
             <p className={`text-xl font-normal mt-1 ${companyWatch.companyStatus === 'ACTIVE' ? 'text-[#15803D]' : 'text-[#D97706]'}`}>
               {companyWatch.companyStatus}
             </p>
-            <span className="text-[11px] text-[#6D6D68] mt-0.5 block">
+            <span className="text-[11px] text-[#566378] mt-0.5 block">
               {companyWatch.accounts.overdue || companyWatch.confirmationStatement.overdue
                 ? '⚠️ Filing overdue'
                 : 'Companies House Good Standing'}
             </span>
           </div>
 
-          <div className="bg-[#FAFAF8] border border-[#E8E8E5] rounded-[6px] p-3.5">
-            <span className="text-[10px] font-semibold text-[#6D6D68] uppercase tracking-wider">Credential Surveillance</span>
+          <div className="bg-[#FBFBFA] border border-[#E4E7ED] rounded-[6px] p-3.5">
+            <span className="text-[10px] font-semibold text-[#566378] uppercase tracking-wider">Credential Surveillance</span>
             <p className={`text-xl font-normal mt-1 ${credentialWatch.expiringWithin90DaysCount > 0 ? 'text-[#D97706]' : 'text-[#15803D]'}`}>
               {credentialWatch.expiringWithin90DaysCount > 0 ? `${credentialWatch.expiringWithin90DaysCount} Expiring` : 'All Current'}
             </p>
-            <span className="text-[11px] text-[#6D6D68] mt-0.5 block">
+            <span className="text-[11px] text-[#566378] mt-0.5 block">
               {credentialWatch.organisationCredentials.length} credentials tracked
             </span>
           </div>
@@ -434,14 +434,14 @@ export default async function ContractorDashboardPage() {
             {newOffers.map((offer) => (
               <div key={offer.id} className="py-3 flex items-center justify-between">
                 <div>
-                  <div className="text-xs font-medium text-[#111111]">{offer.work_order?.title || 'Maintenance Request'}</div>
-                  <div className="text-[11px] text-[#6D6D68] mt-0.5">
+                  <div className="text-xs font-medium text-[#0b132b]">{offer.work_order?.title || 'Maintenance Request'}</div>
+                  <div className="text-[11px] text-[#566378] mt-0.5">
                     {offer.work_order?.work_order_number || offer.id} &bull; Priority {offer.work_order?.priority || 'P3_MEDIUM'}
                   </div>
                 </div>
                 <Link
                   href="/contractor/work"
-                  className="px-3 py-1.5 rounded-[6px] bg-[#EA580C] text-white text-xs font-medium hover:bg-[#C2410C] transition-colors"
+                  className="px-3 py-1.5 rounded-[6px] bg-[#FF7A00] text-white text-xs font-medium hover:bg-[#E86A00] transition-colors"
                 >
                   Review Offer
                 </Link>
@@ -453,18 +453,18 @@ export default async function ContractorDashboardPage() {
 
       {/* 8. Active Jobs & Registered Engineers Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-6 shadow-xs">
-          <div className="flex items-center justify-between border-b border-[#E8E8E5] pb-3">
+        <div className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-6 shadow-xs">
+          <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
             <div>
-              <h2 className="text-xs font-bold uppercase tracking-wider text-[#111111]">Accepted &amp; In Progress</h2>
-              <p className="text-[11px] text-[#6D6D68] mt-0.5">Active fieldwork assignments</p>
+              <h2 className="text-xs font-bold uppercase tracking-wider text-[#0b132b]">Accepted &amp; In Progress</h2>
+              <p className="text-[11px] text-[#566378] mt-0.5">Active fieldwork assignments</p>
             </div>
-            <Link href="/contractor/work" className="text-xs text-[#EA580C] hover:underline font-medium">
+            <Link href="/contractor/work" className="text-xs text-[#FF7A00] hover:underline font-medium">
               View All →
             </Link>
           </div>
 
-          <div className="mt-3 divide-y divide-[#E8E8E5]">
+          <div className="mt-3 divide-y divide-[#E4E7ED]">
             {activeJobs.length === 0 ? (
               <div className="py-8 text-center text-xs text-[#9A9A95]">
                 No active jobs currently in progress.
@@ -473,12 +473,12 @@ export default async function ContractorDashboardPage() {
               activeJobs.slice(0, 5).map((job) => (
                 <div key={job.id} className="py-2.5 flex items-center justify-between">
                   <div>
-                    <div className="text-xs font-medium text-[#111111]">{job.work_order?.title || 'Work Order'}</div>
-                    <div className="text-[11px] text-[#6D6D68] mt-0.5">
+                    <div className="text-xs font-medium text-[#0b132b]">{job.work_order?.title || 'Work Order'}</div>
+                    <div className="text-[11px] text-[#566378] mt-0.5">
                       {job.work_order?.work_order_number} &bull; {job.status}
                     </div>
                   </div>
-                  <span className="rounded-[4px] bg-[#FFF7ED] border border-[#FFEDD5] px-2 py-0.5 font-medium text-[10px] text-[#EA580C]">
+                  <span className="rounded-[4px] bg-[#FFF7ED] border border-[#FFF4E8] px-2 py-0.5 font-medium text-[10px] text-[#FF7A00]">
                     ACTIVE
                   </span>
                 </div>
@@ -488,18 +488,18 @@ export default async function ContractorDashboardPage() {
         </div>
 
         {/* Registered Engineers */}
-        <div className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-6 shadow-xs">
-          <div className="flex items-center justify-between border-b border-[#E8E8E5] pb-3">
+        <div className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-6 shadow-xs">
+          <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
             <div>
-              <h2 className="text-xs font-bold uppercase tracking-wider text-[#111111]">Engineer Roster</h2>
-              <p className="text-[11px] text-[#6D6D68] mt-0.5">Operatives &amp; competencies</p>
+              <h2 className="text-xs font-bold uppercase tracking-wider text-[#0b132b]">Engineer Roster</h2>
+              <p className="text-[11px] text-[#566378] mt-0.5">Operatives &amp; competencies</p>
             </div>
-            <Link href="/contractor/engineers" className="text-xs text-[#EA580C] hover:underline font-medium">
+            <Link href="/contractor/engineers" className="text-xs text-[#FF7A00] hover:underline font-medium">
               Manage Team →
             </Link>
           </div>
 
-          <div className="mt-3 divide-y divide-[#E8E8E5]">
+          <div className="mt-3 divide-y divide-[#E4E7ED]">
             {operatives.length === 0 ? (
               <div className="py-8 text-center text-xs text-[#9A9A95]">
                 No engineers currently registered.
@@ -508,8 +508,8 @@ export default async function ContractorDashboardPage() {
               operatives.slice(0, 5).map((op) => (
                 <div key={op.id} className="py-2.5 flex items-center justify-between">
                   <div>
-                    <div className="text-xs font-medium text-[#111111]">{op.first_name} {op.last_name}</div>
-                    <div className="text-[11px] text-[#6D6D68] mt-0.5">{op.job_title || 'Field Engineer'}</div>
+                    <div className="text-xs font-medium text-[#0b132b]">{op.first_name} {op.last_name}</div>
+                    <div className="text-[11px] text-[#566378] mt-0.5">{op.job_title || 'Field Engineer'}</div>
                   </div>
                   <span className="rounded-[4px] bg-[#F0FDF4] border border-[#BBF7D0] px-2 py-0.5 font-medium text-[10px] text-[#15803D]">
                     AUTHORISED

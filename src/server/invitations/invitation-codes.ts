@@ -1,8 +1,8 @@
 /**
- * ENTIREFM INVITATION CODE REPOSITORY & ATOMIC REDEMPTION ENGINE
+ * TAFM INVITATION CODE REPOSITORY & ATOMIC REDEMPTION ENGINE
  * =============================================================
  * Authority for:
- * 1. Secure generation of non-guessable EntireFM Invitation Codes (EFM-XXXX-XXXX).
+ * 1. Secure generation of non-guessable TAFM Invitation Codes (EFM-XXXX-XXXX).
  * 2. Strict server-side verification and policy validation.
  * 3. Atomic, race-condition-free server-side redemption and fee waiver.
  * 4. Immutable audit ledger recording standard price, waiver amount, and actor.
@@ -55,7 +55,7 @@ const store = globalScope[GLOBAL_INVITATION_KEY]!;
 // ── Code Generation ──────────────────────────────────────────────────────────
 
 /**
- * Generates an EntireFM invitation code in standard format: EFM-XXXX-XXXX
+ * Generates a TAFM invitation code in standard format: EFM-XXXX-XXXX
  * Uses cryptographic randomness (non-sequential, high-entropy, uppercase alphanumeric).
  */
 export function generateInvitationCode(): string {
@@ -223,7 +223,7 @@ export async function validateInvitationCode(
     return {
       valid: false,
       reason: 'REVOKED',
-      message: 'This invitation code has been revoked by EntireFM Administrator.',
+      message: 'This invitation code has been revoked by TAFM Administrator.',
     };
   }
 
@@ -322,7 +322,7 @@ export interface RedemptionResult {
 }
 
 /**
- * Atomically redeems an EntireFM Invitation Code.
+ * Atomically redeems a TAFM Invitation Code.
  * Ensures strict concurrency safety via conditional update (redemptions_count < max_redemptions).
  * Writes an immutable redemption record into entirefm_invitation_redemptions.
  */
@@ -394,7 +394,7 @@ export async function atomicRedeemInvitationCode(
     try {
       // Conditional PATCH enforcing redemptions_count < max_redemptions
       const patchRes = await dbQuery<any[]>(
-        `entirefm_invitation_codes?id=eq.${encodeURIComponent(invitationId)}&redemptions_count=lt.${codeRecord.maxRedemptions}&is_revoked=eq.false`,
+        `entirefm_invitation_codes?id=eq.${encodeURIComponent(invitationId)}&redemptions_count=lt.${encodeURIComponent(codeRecord.maxRedemptions)}&is_revoked=eq.false`,
         {
           method: 'PATCH',
           headers: { Prefer: 'return=representation' },

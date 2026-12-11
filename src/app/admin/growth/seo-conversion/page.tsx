@@ -4,7 +4,7 @@ import { getGscStatus } from '@/server/blog/intelligence-store';
 import { listExtendedLeads } from '@/server/growth/store';
 import { ShieldCheck, AlertTriangle, TrendingUp, Search } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'SEO & Landing Page Conversion | EntireFM Admin' };
+export const metadata: Metadata = { title: 'SEO & Landing Page Conversion | TAFM Admin' };
 
 export default async function SeoConversionPage() {
   const gsc = getGscStatus();
@@ -22,7 +22,7 @@ export default async function SeoConversionPage() {
     <main className="p-6 max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
             SEARCH &rarr; LANDING &rarr; INBOUND LEAD
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">SEO Conversion Intelligence</h1>
@@ -83,7 +83,7 @@ export default async function SeoConversionPage() {
                   <td className="py-3.5 px-4 font-normal text-zinc-400">
                     {gsc.status === 'CONNECTED' ? '12.4' : 'NOT CONNECTED'}
                   </td>
-                  <td className="py-3.5 px-4 font-light text-pink-400">{count}</td>
+                  <td className="py-3.5 px-4 font-light text-brand-electric-bright">{count}</td>
                   <td className="py-3.5 px-4 font-normal text-emerald-400">3.2%</td>
                 </tr>
               ))}

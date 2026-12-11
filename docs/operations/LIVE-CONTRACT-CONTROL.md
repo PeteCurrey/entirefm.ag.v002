@@ -1,4 +1,4 @@
-# EntireFM Live Contract Control Architecture
+# TAFM Live Contract Control Architecture
 
 ## 1. Exception-First Control Room Operating Philosophy
 The Live Contract Control Centre operates on an **Exception-First** model. Operations managers do not manually inspect thousands of green jobs; instead, the system dynamically surfaces records requiring intervention:

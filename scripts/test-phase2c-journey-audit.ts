@@ -21,7 +21,7 @@ import { listPartnerEvents, listCommercialProducts } from '../src/server/partner
 
 async function runPhase2cJourneyAuditTestSuite() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER FRONT-END PHASE 2C — JOURNEY AUDIT        ');
+  console.log('  TAFM SUPPLIER FRONT-END PHASE 2C — JOURNEY AUDIT        ');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   // =========================================================================

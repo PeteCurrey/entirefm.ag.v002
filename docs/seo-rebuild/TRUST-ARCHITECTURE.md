@@ -1,4 +1,4 @@
-# EntireFM Trust Architecture
+# TAFM Trust Architecture
 
 > **Document:** `/docs/seo-rebuild/TRUST-ARCHITECTURE.md`  
 > **Phase:** 02G — Credibility, E-E-A-T & Operational Tangibility
@@ -7,16 +7,16 @@
 
 ## 1. Core Trust Pillars & E-E-A-T Strategy
 
-To recover the organic authority and tangible credibility of the historic website, EntireFM must present verifiable operational proof across every commercial page:
+To recover the organic authority and tangible credibility of the historic website, TAFM must present verifiable operational proof across every commercial page:
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐
-│                        ENTIREFM TRUST ECOSYSTEM                        │
+│                        TAFM TRUST ECOSYSTEM                        │
 ├───────────────────┬───────────────────┬────────────────────────────────┤
 │ 1. ACCREDITATIONS │ 2. INFRASTRUCTURE │ 3. OPERATIONAL PROOF           │
 │ • SafeContractor  │ • Est. 2009 (15y) │ • Verified Case Studies        │
 │ • CHAS Elite      │ • National Help-  │ • 2-Hour Emergency Response SLA│
-│ • Gas Safe Reg.   │   desk (24/7/365) │ • EntireCAFM Live Dashboards   │
+│ • Gas Safe Reg.   │   desk (24/7/365) │ • TAFM CAFM Live Dashboards   │
 │ • NICEIC Approved │ • UK Regional Hubs│ • Real Engineering Fleets      │
 │ • BESA Member     │ • Fully Insured   │ • Named Management Team        │
 │ • ISO 9001/14001  │   (£10M Public)   │ • Transparent Contract Scopes  │

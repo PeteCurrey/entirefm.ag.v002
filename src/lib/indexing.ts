@@ -3,7 +3,7 @@
  * ==========================
  * Governs whether search crawlers may index pages.
  *
- * Production canonical site is www.entirefm.com.
+ * Production canonical site is www.tafm.co.uk.
  * Public marketing, SEO, and contractor acquisition pages are fully indexable.
  *
  * Staging / preview environments (e.g. *.vercel.app) or explicit DISALLOW_SEARCH_INDEXING
@@ -14,7 +14,7 @@ import { PRODUCTION_HOSTNAME } from '@/config/site';
 
 /**
  * Determine whether search indexing is permitted for a given hostname.
- * Allows www.entirefm.com, entirefm.com, and local development.
+ * Allows www.tafm.co.uk, tafm.co.uk, and local development.
  * Blocks non-production preview hostnames (e.g. *.vercel.app) unless explicitly overridden.
  */
 export function canIndexRequest(hostname?: string): boolean {
@@ -27,7 +27,7 @@ export function canIndexRequest(hostname?: string): boolean {
   const cleanHost = hostname.split(':')[0].toLowerCase();
   if (
     cleanHost === PRODUCTION_HOSTNAME ||
-    cleanHost === 'entirefm.com' ||
+    cleanHost === 'tafm.co.uk' ||
     cleanHost === 'localhost' ||
     cleanHost === '127.0.0.1'
   ) {

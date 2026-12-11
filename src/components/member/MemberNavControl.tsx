@@ -109,7 +109,7 @@ export function MemberNavControl({ theme = 'dark' }: MemberNavControlProps) {
           </button>
 
           {dropdownOpen && (
-            <div className="absolute right-0 mt-2 w-56 rounded-[6px] bg-[#0B1220] border border-white/10 text-white shadow-2xl py-2 z-50 animate-rise">
+            <div className="absolute right-0 mt-2 w-56 rounded-[6px] bg-[#0B132B] border border-white/10 text-white shadow-2xl py-2 z-50 animate-rise">
               <div className="px-4 py-2.5 border-b border-white/10 flex items-center gap-3">
                 <MemberAvatar
                   name={state.member.displayName}
@@ -160,7 +160,7 @@ export function MemberNavControl({ theme = 'dark' }: MemberNavControlProps) {
                 onClick={() => setDropdownOpen(false)}
                 className="flex items-center gap-2 px-4 py-2 text-xs font-light text-neutral-300 hover:text-white hover:bg-white/5 transition-colors"
               >
-                <Sparkles className="w-3.5 h-3.5 text-purple-400" />
+                <Sparkles className="w-3.5 h-3.5 text-brand-electric-bright" />
                 <span>My Research Library</span>
               </Link>
               <Link

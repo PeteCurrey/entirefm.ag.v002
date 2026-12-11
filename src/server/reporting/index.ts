@@ -1,5 +1,5 @@
 /**
- * ENTIREFM REPORTING & METRICS MODULE
+ * TAFM REPORTING & METRICS MODULE
  * ===================================
  * Aggregated operational, SLA, compliance, PPM, and financial KPIs.
  * Pulls from real database tables.

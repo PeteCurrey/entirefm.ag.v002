@@ -6,7 +6,7 @@
 
 ---
 
-# EntireFM Final Sector Architecture
+# TAFM Final Sector Architecture
 
 > **Document:** `/docs/seo-rebuild/FINAL-SECTOR-ARCHITECTURE.md`  
 > **Phase:** 02E — Commercial Vertical Specialisation & Authority  
@@ -18,7 +18,7 @@
 
 ```mermaid
 graph TD
-    Sectors[EntireFM Commercial Sector Portfolio]
+    Sectors[TAFM Commercial Sector Portfolio]
     
     subgraph Heavy & Industrial
         Ind["/industrial-facilities-management (Manufacturing & Heavy Plants)"]

@@ -359,7 +359,7 @@ export function TemplateCommunityDiscussion({ slug }: { slug: string }) {
                                 <span className="text-sm font-semibold text-white">{reply.authorName}</span>
                                 {reply.isEntireFMOfficial && (
                                   <span className="px-1.5 py-0.2 rounded bg-brand-electric/20 text-brand-electric text-[10px] font-bold border border-brand-electric/40">
-                                    EntireFM Official
+                                    TAFM Official
                                   </span>
                                 )}
                               </div>
@@ -493,7 +493,7 @@ export function TemplateCommunityDiscussion({ slug }: { slug: string }) {
                   <Wrench className="w-4 h-4" />
                   Put This Into Practice
                 </div>
-                <h4 className="text-sm font-semibold text-white">Related EntireFM Tools & Checklists</h4>
+                <h4 className="text-sm font-semibold text-white">Related TAFM Tools & Checklists</h4>
                 <p className="text-xs text-brand-silver leading-relaxed">
                   Apply statutory engineering standards directly to your commercial portfolio:
                 </p>
@@ -544,7 +544,7 @@ export function TemplateCommunityDiscussion({ slug }: { slug: string }) {
               {/* Legal / UGC Notice */}
               <div className="p-4 rounded-lg bg-white/[0.02] border border-white/5 text-[11px] text-brand-silver leading-relaxed">
                 <p className="font-semibold text-brand-mist mb-1">Community Knowledge Architecture</p>
-                Valuable practitioner solutions may be nominated for editorial review into an official EntireFM Guide or Engineer’s Note.
+                Valuable practitioner solutions may be nominated for editorial review into an official TAFM Guide or Engineer’s Note.
               </div>
             </aside>
           </div>

@@ -22,14 +22,14 @@ interface LocationHeroProps {
 export function LocationHero({
   locationName,
   region,
-  eyebrow = "ENTIREFM CONTRACTOR NETWORK",
+  eyebrow = "TAFM CONTRACTOR NETWORK",
   title,
   subtitle,
   intro,
   imageSrc,
   imageAlt,
   breadcrumbs,
-  primaryCta = { label: "Apply to Join EntireFM", href: "/suppliers/apply" },
+  primaryCta = { label: "Apply to Join TAFM", href: "/suppliers/apply" },
   secondaryCta = { label: "Explore Contractor Portal", href: "/suppliers/membership#platform-overview" },
   statusBadge = "Active Regional Network",
 }: LocationHeroProps) {
@@ -50,7 +50,7 @@ export function LocationHero({
         className="absolute inset-0 -z-10"
         style={{
           background:
-            "linear-gradient(98deg, rgba(11,18,32,0.96) 0%, rgba(11,18,32,0.90) 45%, rgba(11,18,32,0.65) 100%)",
+            "linear-gradient(98deg, rgba(11,19,43,0.96) 0%, rgba(11,19,43,0.90) 45%, rgba(11,19,43,0.65) 100%)",
         }}
       />
       <div aria-hidden="true" className="facet-rule pointer-events-none absolute inset-0 -z-10 opacity-25" />
@@ -60,7 +60,7 @@ export function LocationHero({
 
         <div className="max-w-3xl space-y-6">
           <div className="inline-flex items-center gap-2 rounded-sm border border-white/10 bg-white/[0.04] px-3 py-1 text-[11px] font-mono tracking-wider text-brand-mist/90 backdrop-blur-sm">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C] animate-pulse" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00] animate-pulse" />
             {eyebrow} // {locationName.toUpperCase()} &bull; {region.toUpperCase()}
           </div>
 

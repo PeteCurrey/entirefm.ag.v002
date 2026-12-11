@@ -53,7 +53,7 @@ export async function POST(req: NextRequest) {
       draft.membershipFinalAmountGbp = 0;
       draft.membershipPaymentStatus = 'WAIVED';
       draft.paymentMethod = 'WAIVER';
-      draft.waiverReason = 'EntireFM Invitation Code';
+      draft.waiverReason = 'TAFM Invitation Code';
       draft.updatedAt = new Date().toISOString();
       await saveApplicationDraft(orgId, draft);
     }

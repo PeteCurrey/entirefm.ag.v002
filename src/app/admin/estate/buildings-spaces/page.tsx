@@ -4,7 +4,7 @@ import { listBuildings, listSpaces } from '@/server/estate';
 import { BuildingsSpacesPageClient } from './BuildingsSpacesPageClient';
 
 export const metadata: Metadata = {
-  title: 'Buildings & Spaces | EntireFM Estate CAFM',
+  title: { absolute: 'Buildings & Spaces | TAFM Estate CAFM' },
   description: 'Physical facilities structure, floor zones, plant rooms, and rentable spaces.',
 };
 

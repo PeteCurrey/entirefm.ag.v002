@@ -31,18 +31,18 @@ export function WebsiteAnalyticsMiniWidget({ analytics }: WebsiteAnalyticsMiniWi
   };
 
   return (
-    <div className="rounded-[10px] border border-[#E8E8E5] bg-[#FFFFFF] overflow-hidden">
+    <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] overflow-hidden">
       {/* Header */}
-      <div className="flex items-center justify-between border-b border-[#E8E8E5] bg-[#FAFAF8] px-4 py-3">
+      <div className="flex items-center justify-between border-b border-[#E4E7ED] bg-[#FBFBFA] px-4 py-3">
         <div className="flex items-center gap-2">
-          <div className="flex h-5 w-5 items-center justify-center rounded-[4px] bg-[#111111] text-white">
+          <div className="flex h-5 w-5 items-center justify-center rounded-[4px] bg-[#0b132b] text-white">
             <BarChart3 className="h-3 w-3" />
           </div>
           <div>
-            <h2 className="text-[12px] font-normal text-[#111111] uppercase tracking-wide">
+            <h2 className="text-[12px] font-normal text-[#0b132b] uppercase tracking-wide">
               Website &amp; Conversion Analytics
             </h2>
-            <p className="text-[11px] text-[#6D6D68]">
+            <p className="text-[11px] text-[#566378]">
               Real-time inbound digital telemetry (30 Days)
             </p>
           </div>
@@ -50,7 +50,7 @@ export function WebsiteAnalyticsMiniWidget({ analytics }: WebsiteAnalyticsMiniWi
 
         <Link
           href="/admin/analytics"
-          className="text-[11.5px] font-normal text-[#EA580C] hover:underline inline-flex items-center gap-1 transition-colors"
+          className="text-[11.5px] font-normal text-[#FF7A00] hover:underline inline-flex items-center gap-1 transition-colors"
         >
           <span>Analytics Hub</span>
           <ArrowRight className="h-3 w-3" />
@@ -74,7 +74,7 @@ export function WebsiteAnalyticsMiniWidget({ analytics }: WebsiteAnalyticsMiniWi
       )}
 
       {/* Metric Grid */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 divide-x divide-[#E4E4E1] bg-[#FBFBFA]">
+      <div className="grid grid-cols-2 sm:grid-cols-4 divide-x divide-[#E4E7ED] bg-[#FBFBFA]">
         {/* Users */}
         <div className="p-4 space-y-1">
           <span className="text-[10px] uppercase font-light text-[#686866] block">
@@ -86,7 +86,7 @@ export function WebsiteAnalyticsMiniWidget({ analytics }: WebsiteAnalyticsMiniWi
             </span>
             {integrations.ga4.connected && renderTrend(kpis.users.changePct, kpis.users.trend)}
           </div>
-          <span className="text-[10px] text-[#9B9B97] block font-normal">
+          <span className="text-[10px] text-[#8B96A7] block font-normal">
             {integrations.ga4.connected ? 'GA4 verified' : 'Requires GA4'}
           </span>
         </div>
@@ -97,13 +97,13 @@ export function WebsiteAnalyticsMiniWidget({ analytics }: WebsiteAnalyticsMiniWi
             Inbound Enquiries
           </span>
           <div className="flex items-baseline gap-2">
-            <span className="text-2xl font-extralight text-[#FF3E9D]">
+            <span className="text-2xl font-extralight text-[#FF9440]">
               {kpis.enquiries.current.toLocaleString()}
             </span>
             {renderTrend(kpis.enquiries.changePct, kpis.enquiries.trend)}
           </div>
-          <span className="text-[10px] text-[#9B9B97] block font-normal">
-            EntireFM DB Verified
+          <span className="text-[10px] text-[#8B96A7] block font-normal">
+            TAFM DB Verified
           </span>
         </div>
 
@@ -118,7 +118,7 @@ export function WebsiteAnalyticsMiniWidget({ analytics }: WebsiteAnalyticsMiniWi
             </span>
             {renderTrend(kpis.conversionRate.changePct, kpis.conversionRate.trend)}
           </div>
-          <span className="text-[10px] text-[#9B9B97] block font-normal">
+          <span className="text-[10px] text-[#8B96A7] block font-normal">
             Enquiries ÷ Sessions
           </span>
         </div>
@@ -134,7 +134,7 @@ export function WebsiteAnalyticsMiniWidget({ analytics }: WebsiteAnalyticsMiniWi
             </span>
             {integrations.searchConsole.connected && renderTrend(kpis.organicClicks.changePct, kpis.organicClicks.trend)}
           </div>
-          <span className="text-[10px] text-[#9B9B97] block font-normal">
+          <span className="text-[10px] text-[#8B96A7] block font-normal">
             {integrations.searchConsole.connected ? 'Search Console' : 'Requires GSC'}
           </span>
         </div>

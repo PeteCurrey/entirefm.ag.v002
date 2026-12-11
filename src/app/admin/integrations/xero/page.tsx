@@ -1,5 +1,5 @@
 /**
- * EntireCAFM — Xero Accounting Integration Management Page
+ * TAFM CAFM — Xero Accounting Integration Management Page
  * Production-ready OAuth 2.0 connection, status monitoring, and sync orchestrator.
  */
 

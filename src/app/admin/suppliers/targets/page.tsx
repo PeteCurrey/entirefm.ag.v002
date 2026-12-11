@@ -20,7 +20,7 @@ export default async function TargetPartnersPage() {
             Target Partners Board
           </h1>
           <p className="text-xs text-slate-600 font-light mt-1">
-            Track high-calibre specialist contractors, regional SMEs, and OEMs EntireFM is actively recruiting into the network.
+            Track high-calibre specialist contractors, regional SMEs, and OEMs TAFM is actively recruiting into the network.
           </p>
         </div>
 

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM FINAL FINANCE SEMANTIC & TAX BASIS PATCH VERIFICATION SUITE
+ * TAFM FINAL FINANCE SEMANTIC & TAX BASIS PATCH VERIFICATION SUITE
  * ======================================================================
  * Tests all semantic, revenue identity, tax basis, and cash principles:
  *   1. Economic Revenue Identity & Source Precedence (Quote -> Billing Record -> Invoice)
@@ -60,7 +60,7 @@ async function test(section: string, name: string, fn: () => void | Promise<void
 
 async function runSuite() {
   console.log('\n══════════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM FINAL FINANCE SEMANTIC & TAX BASIS VERIFICATION');
+  console.log('  TAFM FINAL FINANCE SEMANTIC & TAX BASIS VERIFICATION');
   console.log('══════════════════════════════════════════════════════════════════════\n');
 
   // ─── 1. REVENUE ECONOMIC IDENTITY & LIFECYCLE PRECEDENCE ────────────

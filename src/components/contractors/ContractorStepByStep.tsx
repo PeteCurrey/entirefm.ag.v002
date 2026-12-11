@@ -47,11 +47,11 @@ export function ContractorStepByStep({
           return (
             <div
               key={idx}
-              className="p-5 sm:p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm hover:border-[#EA580C]/40 hover:bg-white hover:shadow-xs transition-all flex flex-col justify-between space-y-3"
+              className="p-5 sm:p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm hover:border-[#FF7A00]/40 hover:bg-white hover:shadow-xs transition-all flex flex-col justify-between space-y-3"
             >
               <div className="space-y-2">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="text-[11px] font-mono font-bold text-[#EA580C] bg-orange-50 border border-orange-200 px-2 py-0.5 rounded-sm">
+                  <span className="text-[11px] font-mono font-bold text-[#FF7A00] bg-orange-50 border border-orange-200 px-2 py-0.5 rounded-sm">
                     STEP {stepNumber}
                   </span>
                   {item.badge && (

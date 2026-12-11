@@ -18,17 +18,17 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const resource = LEARN_RESOURCES.find(r => r.slug === slug);
-  if (!resource) return { title: 'Resource Not Found | LEARN — EntireFM' };
+  if (!resource) return { title: 'Resource Not Found | LEARN — TAFM' };
 
   return {
-    title: `${resource.title} | LEARN · EntireFM`,
+    title: `${resource.title} | LEARN · TAFM`,
     description: resource.summary.slice(0, 160),
     keywords: [resource.topic, resource.contentType, 'FM professional development', 'facilities management'],
     alternates: {
       canonical: `${PRODUCTION_CANONICAL_HOST}/lobby/learn/${resource.slug}`,
     },
     openGraph: {
-      title: `${resource.title} | LEARN · EntireFM`,
+      title: `${resource.title} | LEARN · TAFM`,
       description: resource.summary.slice(0, 160),
       url: `${PRODUCTION_CANONICAL_HOST}/lobby/learn/${resource.slug}`,
       type: 'article',
@@ -39,14 +39,14 @@ export async function generateMetadata({
 const LEVEL_LABELS: Record<string, string> = {
   Foundation: 'bg-sky-50 text-sky-700',
   Practitioner: 'bg-teal-50 text-teal-700',
-  Senior: 'bg-indigo-50 text-indigo-700',
-  Leadership: 'bg-purple-50 text-purple-700',
+  Senior: 'bg-brand-tint-50 text-brand-electric-ink',
+  Leadership: 'bg-brand-tint-50 text-brand-electric-ink',
   Specialist: 'bg-orange-50 text-orange-700',
 };
 
 const CONTENT_TYPE_LABELS: Record<string, string> = {
   Guide: 'bg-blue-50 text-blue-700 border-blue-200',
-  Playbook: 'bg-violet-50 text-violet-700 border-violet-200',
+  Playbook: 'bg-brand-tint-50 text-brand-electric-ink border-brand-tint-200',
   'Technical Briefing': 'bg-amber-50 text-amber-700 border-amber-200',
   Checklist: 'bg-emerald-50 text-emerald-700 border-emerald-200',
   Explainer: 'bg-neutral-100 text-neutral-700 border-neutral-200',
@@ -121,7 +121,7 @@ export default async function LearnResourcePage({
           <div className="bg-white border border-neutral-200 rounded-[4px] p-8 text-center space-y-3">
             <BookOpen className="w-8 h-8 text-neutral-300 mx-auto" />
             <p className="text-sm font-light text-neutral-500">
-              Full resource content for <strong className="font-medium text-neutral-900">&ldquo;{resource.title}&rdquo;</strong> is being prepared by the EntireFM editorial team.
+              Full resource content for <strong className="font-medium text-neutral-900">&ldquo;{resource.title}&rdquo;</strong> is being prepared by the TAFM editorial team.
             </p>
             <p className="text-xs font-light text-neutral-400">
               Pathway: {resource.pathway.replace(/-/g, ' ')} · Level: {resource.level}

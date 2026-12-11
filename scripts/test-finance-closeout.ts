@@ -1,5 +1,5 @@
 /**
- * EntireFM Phase 0H-R: Closeout Verification Suite
+ * TAFM Phase 0H-R: Closeout Verification Suite
  * ===================================================
  * 1. REMOTE SUPABASE MIGRATION & SCHEMA STATE
  * 2. MULTI-MODEL EXPECTED REVENUE & ZERO DOUBLE-COUNTING
@@ -59,7 +59,7 @@ async function test(section: string, name: string, fn: () => void | Promise<void
 
 async function runCloseout() {
   console.log('\n══════════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM PHASE 0H-R: CLOSEOUT VERIFICATION SUITE');
+  console.log('  TAFM PHASE 0H-R: CLOSEOUT VERIFICATION SUITE');
   console.log('══════════════════════════════════════════════════════════════════════\n');
 
   // 1. REVENUE MODEL & DEDUPLICATION

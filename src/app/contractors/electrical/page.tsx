@@ -67,7 +67,7 @@ const ELECTRICAL_STEPS = [
     step: 5,
     title: 'Technical Desk Review',
     description:
-      'EntireFM conducts due diligence on your electrical qualifications, tester calibration records, and health & safety documentation.',
+      'TAFM conducts due diligence on your electrical qualifications, tester calibration records, and health & safety documentation.',
     badge: 'Step 5',
   },
   {
@@ -96,8 +96,8 @@ export default function ElectricalContractorPage() {
               serviceType: 'Facilities Management Commercial Electrical Contractor Onboarding & Work Allocation',
               provider: {
                 '@type': 'Organization',
-                name: 'EntireFM',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM',
+                url: 'https://www.tafm.co.uk',
               },
               areaServed: {
                 '@type': 'Country',
@@ -108,7 +108,7 @@ export default function ElectricalContractorPage() {
                 price: '95',
                 priceCurrency: 'GBP',
                 description: 'Annual Contractor Network Membership (£95+VAT/year)',
-                url: 'https://www.entirefm.com/contractors/join',
+                url: 'https://www.tafm.co.uk/contractors/join',
               },
             }),
           }}
@@ -134,7 +134,7 @@ export default function ElectricalContractorPage() {
 
         {/* 2. QUICK ANSWER */}
         {config.quickSummary && (
-          <section className="py-12 bg-[#FAFAF8] border-b border-slate-200">
+          <section className="py-12 bg-[#FBFBFA] border-b border-slate-200">
             <div className="container-custom">
               <ContractorQuickAnswer
                 question={config.quickSummary.question}
@@ -160,9 +160,9 @@ export default function ElectricalContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-xs">
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <ClipboardCheck className="w-5 h-5 text-[#EA580C]" />
+                  <ClipboardCheck className="w-5 h-5 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">Periodic Inspection &amp; Testing (EICR)</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -170,7 +170,7 @@ export default function ElectricalContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Activity className="w-5 h-5 text-amber-500" />
                 </div>
@@ -180,7 +180,7 @@ export default function ElectricalContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Zap className="w-5 h-5 text-blue-500" />
                 </div>
@@ -190,7 +190,7 @@ export default function ElectricalContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Wrench className="w-5 h-5 text-emerald-500" />
                 </div>
@@ -200,9 +200,9 @@ export default function ElectricalContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Sparkles className="w-5 h-5 text-purple-500" />
+                  <Sparkles className="w-5 h-5 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">Commercial Lighting &amp; Controls</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -210,7 +210,7 @@ export default function ElectricalContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Flame className="w-5 h-5 text-rose-500" />
                 </div>
@@ -232,14 +232,14 @@ export default function ElectricalContractorPage() {
                 Where Commercial Electrical Contractors Operate
               </h2>
               <p className="text-sm font-light text-slate-600 leading-relaxed">
-                EntireFM manages facilities across diverse commercial sectors. Electrical contractors encounter varied infrastructure, access constraints, and client operational protocols:
+                TAFM manages facilities across diverse commercial sectors. Electrical contractors encounter varied infrastructure, access constraints, and client operational protocols:
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-xs">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Building2 className="w-4 h-4 text-[#EA580C]" />
+                  <Building2 className="w-4 h-4 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Corporate Offices</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -269,7 +269,7 @@ export default function ElectricalContractorPage() {
 
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <ShieldCheck className="w-4 h-4 text-purple-500" />
+                  <ShieldCheck className="w-4 h-4 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Retail &amp; Leisure Parks</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -294,7 +294,7 @@ export default function ElectricalContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs font-light">
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
                     <ClipboardCheck className="w-5 h-5 text-emerald-400" />
@@ -305,7 +305,7 @@ export default function ElectricalContractorPage() {
                   </div>
                 </div>
                 <p className="text-slate-700 leading-relaxed">
-                  PPM packages are scheduled weeks in advance according to <Link href="/contractor-resources/facilities-management/what-is-ppm" className="text-[#EA580C] underline font-medium">SFG20 maintenance standards</Link> and statutory duty-holder obligations under the Electricity at Work Regulations 1989.
+                  PPM packages are scheduled weeks in advance according to <Link href="/contractor-resources/facilities-management/what-is-ppm" className="text-[#FF7A00] underline font-medium">SFG20 maintenance standards</Link> and statutory duty-holder obligations under the Electricity at Work Regulations 1989.
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-2">
@@ -323,10 +323,10 @@ export default function ElectricalContractorPage() {
                 </ul>
               </div>
 
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
-                    <Flame className="w-5 h-5 text-[#EA580C]" />
+                    <Flame className="w-5 h-5 text-[#FF7A00]" />
                   </span>
                   <div>
                     <h3 className="text-lg font-semibold text-slate-900">Reactive &amp; Corrective Call-Outs</h3>
@@ -338,15 +338,15 @@ export default function ElectricalContractorPage() {
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Priority 1 (Emergency): 2 to 4-hour on-site attendance to make safe and restore essential power.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Dynamic on-site fault diagnosis and immediate communication with the facilities helpdesk.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Clear first-time fix focus or documented temporary make-safe with priced rectification scope.</span>
                   </li>
                 </ul>
@@ -385,7 +385,7 @@ export default function ElectricalContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs font-light">
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold">
                   01
                 </div>
@@ -395,17 +395,17 @@ export default function ElectricalContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold">
                   02
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">Site-Specific RAMS Packages</h3>
                 <p className="text-slate-600 leading-relaxed">
-                  Submitting robust, task-specific <Link href="/contractor-resources/rams/what-are-rams" className="text-[#EA580C] underline font-medium">RAMS documentation</Link> in advance. Generic templates are rejected. Review desks verify that building hazards, tenant access routes, and working at height controls are addressed.
+                  Submitting robust, task-specific <Link href="/contractor-resources/rams/what-are-rams" className="text-[#FF7A00] underline font-medium">RAMS documentation</Link> in advance. Generic templates are rejected. Review desks verify that building hazards, tenant access routes, and working at height controls are addressed.
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold">
                   03
                 </div>
@@ -415,7 +415,7 @@ export default function ElectricalContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold">
                   04
                 </div>
@@ -425,7 +425,7 @@ export default function ElectricalContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold">
                   05
                 </div>
@@ -435,7 +435,7 @@ export default function ElectricalContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold">
                   06
                 </div>
@@ -457,27 +457,27 @@ export default function ElectricalContractorPage() {
                 Electrical Compliance &amp; Competence Framework
               </h2>
               <p className="text-sm font-light text-slate-600 leading-relaxed">
-                Requirements reflect the specific electrical scope and site risk. Below are the standard credentials evaluated during EntireFM technical desk reviews:
+                Requirements reflect the specific electrical scope and site risk. Below are the standard credentials evaluated during TAFM technical desk reviews:
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs font-light">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
-                <div className="flex items-center gap-2 text-[#EA580C] font-semibold text-sm">
+                <div className="flex items-center gap-2 text-[#FF7A00] font-semibold text-sm">
                   <ShieldCheck className="w-5 h-5" />
                   <span>Statutory Insurance</span>
                 </div>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Public Liability:</strong> Minimum £5,000,000 (£10,000,000 preferred for corporate/industrial estates).</span>
                   </li>
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Employers Liability:</strong> £10,000,000 statutory minimum for all employers.</span>
                   </li>
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Professional Indemnity:</strong> £2,000,000 where electrical design or certification applies.</span>
                   </li>
                 </ul>
@@ -533,19 +533,19 @@ export default function ElectricalContractorPage() {
           <div className="container-custom space-y-12">
             <ContractorStepByStep
               eyebrow="ONBOARDING ROADMAP"
-              title="How EntireFM's Contractor Network Works"
+              title="How TAFM's Contractor Network Works"
               subtitle="A clear, structured, and transparent process for putting your electrical contracting business forward."
               steps={ELECTRICAL_STEPS}
               columns={2}
             />
 
             {/* Disclaimer Box */}
-            <div className="rounded-sm border border-slate-200 bg-[#FAFAF8] p-6 text-xs text-slate-600 font-light leading-relaxed max-w-4xl mx-auto text-center space-y-2">
+            <div className="rounded-sm border border-slate-200 bg-[#FBFBFA] p-6 text-xs text-slate-600 font-light leading-relaxed max-w-4xl mx-auto text-center space-y-2">
               <p className="font-semibold text-slate-900 uppercase tracking-wider text-[11px]">
                 Transparent Operating Proposition
               </p>
               <p>
-                Membership provides access to EntireFM's approved supplier framework, compliance management tools, and consideration for relevant commercial work orders. Membership does not guarantee contract awards or minimum work volumes.
+                Membership provides access to TAFM's approved supplier framework, compliance management tools, and consideration for relevant commercial work orders. Membership does not guarantee contract awards or minimum work volumes.
               </p>
             </div>
           </div>
@@ -557,17 +557,17 @@ export default function ElectricalContractorPage() {
             <div className="max-w-3xl space-y-3">
               <span className="eyebrow eyebrow-light">BUSINESS VALUE</span>
               <h2 className="text-3xl sm:text-4xl font-extralight text-slate-900 tracking-tight leading-tight">
-                Why Electrical Contractors Join EntireFM
+                Why Electrical Contractors Join TAFM
               </h2>
               <p className="text-sm font-light text-slate-600 leading-relaxed">
-                Joining the EntireFM Contractor Network positions your business as a verified provider for UK facilities management requirements:
+                Joining the TAFM Contractor Network positions your business as a verified provider for UK facilities management requirements:
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-xs font-light">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Building2 className="w-4 h-4 text-[#EA580C]" />
+                  <Building2 className="w-4 h-4 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Commercial Positioning</h3>
                 <p className="text-slate-600 leading-relaxed">
@@ -597,7 +597,7 @@ export default function ElectricalContractorPage() {
 
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <FileCheck className="w-4 h-4 text-purple-500" />
+                  <FileCheck className="w-4 h-4 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Streamlined Admin</h3>
                 <p className="text-slate-600 leading-relaxed">
@@ -637,7 +637,7 @@ export default function ElectricalContractorPage() {
           <ContractorConversionBanner
             eyebrow="APPLY TO JOIN"
             title="Put Your Electrical Business Forward for Commercial FM Work"
-            description="Join the EntireFM Contractor Network. Complete the online intake, submit your compliance details, and access commercial facilities management opportunities across the UK. £95+VAT annual membership payable upon application submission."
+            description="Join the TAFM Contractor Network. Complete the online intake, submit your compliance details, and access commercial facilities management opportunities across the UK. £95+VAT annual membership payable upon application submission."
             primaryCtaLabel="Join Contractor Network (£95/yr)"
             primaryCtaHref="/contractors/join"
             secondaryCtaLabel="Find Out How FM Work Works"

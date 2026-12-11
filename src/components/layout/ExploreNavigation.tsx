@@ -24,7 +24,7 @@ const LOCATION_LINKS = [
 ];
 
 const COMPANY_LINKS = [
-  { label: 'About EntireFM', href: '/about-entire-facilities-management', detail: 'Our story, values and leadership' },
+  { label: 'About TAFM', href: '/about-entire-facilities-management', detail: 'Our story, values and leadership' },
   { label: 'Careers', href: '/careers', detail: 'Join our operational, engineering and technical team' },
   { label: 'Contact', href: '/contact-us', detail: 'Get in touch with our team' },
   { label: 'Log a Job', href: '/log-a-job', detail: 'Multimodal AI-assisted job logging & triage' },
@@ -50,7 +50,7 @@ const CATEGORIES: PrimaryCategory[] = [
     feature: {
       eyebrow: 'National Reach',
       title: 'Consistent standards. Local knowledge.',
-      body: 'EntireFM provides national facilities management coverage delivered through regional engineering teams across London, the North West, Yorkshire, and the Midlands.',
+      body: 'TAFM provides national facilities management coverage delivered through regional engineering teams across London, the North West, Yorkshire, and the Midlands.',
       href: '/locations',
       cta: 'View all locations',
       imageKey: 'headquarters-exterior',
@@ -62,8 +62,8 @@ const CATEGORIES: PrimaryCategory[] = [
     href: '/about-entire-facilities-management',
     columns: [{ heading: 'About & Contact', links: COMPANY_LINKS }],
     feature: {
-      eyebrow: 'EntireFM',
-      title: 'Facilities Management. Evolved.',
+      eyebrow: 'TAFM',
+      title: 'Better Managed. Better Delivered.',
       body: 'A technology-enabled FM operator committed to transparency, operational excellence and long-term client relationships.',
       href: '/about-entire-facilities-management',
       cta: 'About us',
@@ -159,7 +159,7 @@ export function ExploreNavigation({ open, onClose }: ExploreNavigationProps) {
           className="text-[19px] font-extralight tracking-[0.08em] text-white focus-visible:ring-1 focus-visible:ring-brand-pink"
           tabIndex={open ? 0 : -1}
         >
-          Entire<span className="font-bold text-hero-pink">FM</span>
+          T<span className="font-bold text-hero-pink">A</span>FM
         </Link>
 
         <button
@@ -227,7 +227,7 @@ export function ExploreNavigation({ open, onClose }: ExploreNavigationProps) {
                           tabIndex={open ? 0 : -1}
                           className="inline-flex items-center gap-2 text-sm font-medium text-brand-pink-light hover:text-white py-1.5 transition-colors"
                         >
-                          <span>{cat.label === 'Locations' ? 'View National Map & Locations' : cat.label === 'Company' ? 'About EntireFM Overview' : `All ${cat.label} Overview`}</span>
+                          <span>{cat.label === 'Locations' ? 'View National Map & Locations' : cat.label === 'Company' ? 'About TAFM Overview' : `All ${cat.label} Overview`}</span>
                           <ArrowRight className="h-3.5 w-3.5" />
                         </Link>
                       </div>
@@ -282,7 +282,7 @@ export function ExploreNavigation({ open, onClose }: ExploreNavigationProps) {
               >
                 <div className="flex flex-col">
                   <span className="text-xs uppercase tracking-wider text-brand-pink-light font-normal">Client Portal</span>
-                  <span className="text-sm font-normal text-white">EntireCAFM Console</span>
+                  <span className="text-sm font-normal text-white">TAFM CAFM Console</span>
                 </div>
                 <ArrowUpRight className="h-4 w-4 text-brand-electric-bright group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
               </Link>
@@ -452,7 +452,7 @@ export function ExploreNavigation({ open, onClose }: ExploreNavigationProps) {
                         className="group inline-flex items-center gap-2 text-2xl xl:text-3xl font-normal tracking-tight text-white hover:text-brand-pink-light transition-colors"
                       >
                         {cat.label === 'Locations' ? 'Our Locations' :
-                         cat.label === 'Company' ? 'About EntireFM' :
+                         cat.label === 'Company' ? 'About TAFM' :
                          `All ${cat.label}`}
                         <ArrowRight className="w-5 h-5 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
                       </Link>

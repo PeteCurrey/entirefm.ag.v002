@@ -42,7 +42,7 @@ export function StepIntro({ onStart, hasSavedState, onResume, onClearState }: St
         </h1>
 
         <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl font-normal">
-          Tell us about the building, asset or site you need inspected. EntireFM will use your answers to recommend an appropriate inspection approach and create a structured survey brief for our operations team.
+          Tell us about the building, asset or site you need inspected. TAFM will use your answers to recommend an appropriate inspection approach and create a structured survey brief for our operations team.
         </p>
       </div>
 
@@ -104,7 +104,7 @@ export function StepIntro({ onStart, hasSavedState, onResume, onClearState }: St
         <button
           type="button"
           onClick={onStart}
-          className="inline-flex items-center justify-center gap-2 rounded-sm bg-gradient-to-r from-brand-pink via-brand-pink-mid to-brand-magenta px-8 py-4 text-sm font-normal text-white shadow-elevated hover:shadow-pink-500/25 transition-all hover:scale-[1.02]"
+          className="inline-flex items-center justify-center gap-2 rounded-sm bg-gradient-to-r from-brand-pink via-brand-pink-mid to-brand-magenta px-8 py-4 text-sm font-normal text-white shadow-elevated hover:shadow-brand-electric/25 transition-all hover:scale-[1.02]"
         >
           <span>Start Inspection Planner</span>
           <ArrowRight className="h-4 w-4" />

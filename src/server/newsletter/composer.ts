@@ -1,10 +1,10 @@
 /**
 -- ============================================================================
--- ENTIREFM NEWSLETTER COMPOSER & EMAIL HTML GENERATOR
+-- TAFM NEWSLETTER COMPOSER & EMAIL HTML GENERATOR
 -- ============================================================================
 -- Generates bulletproof, responsive table-based HTML compatible with:
 -- Outlook, Gmail, Apple Mail, Yahoo, iOS and Android mail clients.
--- Strictly applies EntireFM brand guidelines (White/Graphite, Pink accents).
+-- Strictly applies TAFM brand guidelines (White/Graphite, Pink accents).
 -- Performs comprehensive pre-send link and QA verification checks.
 -- ============================================================================
 */
@@ -52,7 +52,7 @@ export async function validateCampaignPreSend(
   }
 
   if (rawJson.includes('.vercel.app')) {
-    warnings.push('Campaign contains staging vercel.app URLs instead of production entirefm.com.');
+    warnings.push('Campaign contains staging vercel.app URLs instead of production tafm.co.uk.');
   }
 
   if (rawJson.includes('[INSERT_') || rawJson.includes('TODO:') || rawJson.includes('LOREM IPSUM')) {
@@ -69,8 +69,8 @@ export async function validateCampaignPreSend(
     if (url.startsWith('/')) {
       // Relative internal URL
       linkChecks.push({ url, status: 200, valid: true, message: 'Valid internal route' });
-    } else if (url.startsWith('https://www.entirefm.com') || url.startsWith('https://entirefm.com')) {
-      linkChecks.push({ url, status: 200, valid: true, message: 'Production EntireFM URL' });
+    } else if (url.startsWith('https://www.tafm.co.uk') || url.startsWith('https://tafm.co.uk')) {
+      linkChecks.push({ url, status: 200, valid: true, message: 'Production TAFM URL' });
     } else if (url.startsWith('http://')) {
       warnings.push(`Insecure HTTP link detected: ${url}`);
       linkChecks.push({ url, status: 200, valid: true, message: 'Non-HTTPS URL' });
@@ -98,7 +98,7 @@ export function appendUtm(
   if (!url) return '';
   if (url.startsWith('#') || url.startsWith('mailto:')) return url;
 
-  const base = url.startsWith('/') ? `https://www.entirefm.com${url}` : url;
+  const base = url.startsWith('/') ? `https://www.tafm.co.uk${url}` : url;
   try {
     const parsed = new URL(base);
     parsed.searchParams.set('utm_source', 'entirefm_briefing');
@@ -170,11 +170,11 @@ export function renderCampaignHtml(
           
           <!-- BRAND HEADER -->
           <tr>
-            <td align="center" style="background-color: #12151a; padding: 28px 24px; border-bottom: 3px solid #ec4899;">
+            <td align="center" style="background-color: #12151a; padding: 28px 24px; border-bottom: 3px solid #FF7A00;">
               <table border="0" cellpadding="0" cellspacing="0" width="100%">
                 <tr>
                   <td>
-                    <span style="font-size: 10px; font-weight: 700; color: #ec4899; text-transform: uppercase; letter-spacing: 2px; font-family: monospace;">ENTIREFM PUBLICATION</span>
+                    <span style="font-size: 10px; font-weight: 700; color: #FF7A00; text-transform: uppercase; letter-spacing: 2px; font-family: monospace;">TAFM PUBLICATION</span>
                     <h1 style="margin: 4px 0 0 0; font-size: 22px; font-weight: 800; color: #ffffff; letter-spacing: -0.5px;">THE FM BRIEFING</h1>
                     <p style="margin: 4px 0 0 0; font-size: 12px; color: #a1a1aa;">Practical intelligence for people responsible for buildings.</p>
                   </td>
@@ -196,18 +196,18 @@ export function renderCampaignHtml(
               <table border="0" cellpadding="0" cellspacing="0" width="100%">
                 <tr>
                   <td align="center">
-                    <p style="margin: 0 0 8px 0; color: #a1a1aa; font-weight: 600; font-size: 12px;">Entire Facilities Management</p>
+                    <p style="margin: 0 0 8px 0; color: #a1a1aa; font-weight: 600; font-size: 12px;">Total Assured Facilities Management</p>
                     <p style="margin: 0 0 16px 0;">Commercial facilities management, planned maintenance, M&amp;E engineering, and statutory compliance across the UK.</p>
                     <p style="margin: 0 0 16px 0;">
-                      <a href="${preferencesUrl}" style="color: #ec4899; text-decoration: underline;">Update Preferences</a>
+                      <a href="${preferencesUrl}" style="color: #FF9440; text-decoration: underline;">Update Preferences</a>
                       &nbsp;&middot;&nbsp;
-                      <a href="${unsubscribeUrl}" style="color: #ec4899; text-decoration: underline;">Unsubscribe</a>
+                      <a href="${unsubscribeUrl}" style="color: #FF9440; text-decoration: underline;">Unsubscribe</a>
                       &nbsp;&middot;&nbsp;
-                      <a href="https://www.entirefm.com/privacy-policy" style="color: #a1a1aa; text-decoration: none;">Privacy Policy</a>
+                      <a href="https://www.tafm.co.uk/privacy-policy" style="color: #a1a1aa; text-decoration: none;">Privacy Policy</a>
                     </p>
                     <p style="margin: 0; font-size: 10px; color: #52525b;">
-                      You received this email because you subscribed to The FM Briefing on entirefm.com.<br/>
-                      EntireFM &copy; 2026. All rights reserved.
+                      You received this email because you subscribed to The FM Briefing on tafm.co.uk.<br/>
+                      TAFM &copy; 2026. All rights reserved.
                     </p>
                   </td>
                 </tr>
@@ -248,7 +248,7 @@ function renderBlockHtml(block: ContentBlock, utmCampaign: string): string {
         <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 32px; border: 1px solid #e4e4e7; border-radius: 4px; overflow: hidden;">
           <tr>
             <td style="padding: 24px;">
-              ${block.eyebrow ? `<span style="font-size: 10px; font-weight: 700; color: #ec4899; text-transform: uppercase; letter-spacing: 1px; font-family: monospace;">${escapeHtml(block.eyebrow)}</span>` : ''}
+              ${block.eyebrow ? `<span style="font-size: 10px; font-weight: 700; color: #B35000; text-transform: uppercase; letter-spacing: 1px; font-family: monospace;">${escapeHtml(block.eyebrow)}</span>` : ''}
               <h2 style="margin: 6px 0 10px 0; font-size: 18px; font-weight: 700; color: #18181b; line-height: 1.35;">
                 <a href="${trackedUrl}" style="color: #18181b; text-decoration: none;">${escapeHtml(block.heading || '')}</a>
               </h2>
@@ -274,12 +274,12 @@ function renderBlockHtml(block: ContentBlock, utmCampaign: string): string {
 
     case 'RESOURCE_TOOL':
       return `
-        <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 28px; background-color: #f8fafc; border: 1px solid #cbd5e1; border-radius: 4px;">
+        <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 28px; background-color: #f8fafc; border: 1px solid #c4ccd8; border-radius: 4px;">
           <tr>
             <td style="padding: 20px;">
               <span style="font-size: 10px; font-weight: 700; color: #0284c7; text-transform: uppercase; letter-spacing: 1px; font-family: monospace;">PRACTICAL FM TOOL</span>
               <h3 style="margin: 4px 0 8px 0; font-size: 16px; font-weight: 700; color: #0f172a;">${escapeHtml(block.heading || '')}</h3>
-              ${block.body ? `<p style="margin: 0 0 14px 0; font-size: 13.5px; line-height: 1.55; color: #475569;">${escapeHtml(block.body)}</p>` : ''}
+              ${block.body ? `<p style="margin: 0 0 14px 0; font-size: 13.5px; line-height: 1.55; color: #566378;">${escapeHtml(block.body)}</p>` : ''}
               ${trackedUrl ? `<a href="${trackedUrl}" style="font-size: 13px; font-weight: 700; color: #0284c7; text-decoration: none;">${escapeHtml(block.linkText || 'Launch interactive tool &rarr;')}</a>` : ''}
             </td>
           </tr>
@@ -288,13 +288,13 @@ function renderBlockHtml(block: ContentBlock, utmCampaign: string): string {
 
     case 'AI_TECHNOLOGY':
       return `
-        <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 28px; background-color: #fdf2f8; border-left: 3px solid #ec4899; padding: 18px;">
+        <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 28px; background-color: #FFF4E8; border-left: 3px solid #FF7A00; padding: 18px;">
           <tr>
             <td>
-              <span style="font-size: 10px; font-weight: 700; color: #db2777; text-transform: uppercase; letter-spacing: 1px; font-family: monospace;">AI &amp; TECHNOLOGY WATCH</span>
-              <h3 style="margin: 4px 0 6px 0; font-size: 15px; font-weight: 700; color: #831843;">${escapeHtml(block.heading || '')}</h3>
-              ${block.body ? `<p style="margin: 0 0 10px 0; font-size: 13.5px; line-height: 1.55; color: #701a75;">${escapeHtml(block.body)}</p>` : ''}
-              ${trackedUrl ? `<a href="${trackedUrl}" style="font-size: 12.5px; font-weight: 700; color: #db2777; text-decoration: none;">${escapeHtml(block.linkText || 'Read guide &rarr;')}</a>` : ''}
+              <span style="font-size: 10px; font-weight: 700; color: #B35000; text-transform: uppercase; letter-spacing: 1px; font-family: monospace;">AI &amp; TECHNOLOGY WATCH</span>
+              <h3 style="margin: 4px 0 6px 0; font-size: 15px; font-weight: 700; color: #1C2541;">${escapeHtml(block.heading || '')}</h3>
+              ${block.body ? `<p style="margin: 0 0 10px 0; font-size: 13.5px; line-height: 1.55; color: #566378;">${escapeHtml(block.body)}</p>` : ''}
+              ${trackedUrl ? `<a href="${trackedUrl}" style="font-size: 12.5px; font-weight: 700; color: #B35000; text-decoration: none;">${escapeHtml(block.linkText || 'Read guide &rarr;')}</a>` : ''}
             </td>
           </tr>
         </table>
@@ -302,7 +302,7 @@ function renderBlockHtml(block: ContentBlock, utmCampaign: string): string {
 
     case 'COMPLIANCE_UPDATE':
       return `
-        <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 28px; background-color: #eff6ff; border-left: 3px solid #2563eb; padding: 18px;">
+        <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 28px; background-color: #eff6ff; border-left: 3px solid #ff7a00; padding: 18px;">
           <tr>
             <td>
               <span style="font-size: 10px; font-weight: 700; color: #1d4ed8; text-transform: uppercase; letter-spacing: 1px; font-family: monospace;">COMPLIANCE OBLIGATION</span>
@@ -319,7 +319,7 @@ function renderBlockHtml(block: ContentBlock, utmCampaign: string): string {
         <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 28px; background-color: #18181b; border-radius: 4px; padding: 20px; color: #ffffff;">
           <tr>
             <td>
-              <span style="font-size: 10px; font-weight: 700; color: #ec4899; text-transform: uppercase; letter-spacing: 1.5px; font-family: monospace;">ONE THING TO THINK ABOUT</span>
+              <span style="font-size: 10px; font-weight: 700; color: #FF7A00; text-transform: uppercase; letter-spacing: 1.5px; font-family: monospace;">ONE THING TO THINK ABOUT</span>
               <p style="margin: 8px 0 0 0; font-size: 14px; line-height: 1.6; color: #e4e4e7; font-style: italic;">&ldquo;${escapeHtml(block.body || block.takeaway || '')}&rdquo;</p>
             </td>
           </tr>
@@ -332,8 +332,8 @@ function renderBlockHtml(block: ContentBlock, utmCampaign: string): string {
           <tr>
             <td>
               <h4 style="margin: 0 0 6px 0; font-size: 15px; font-weight: 700; color: #18181b;">${escapeHtml(block.heading || 'Need to review how your estate is maintained?')}</h4>
-              <p style="margin: 0 0 14px 0; font-size: 13px; color: #71717a;">EntireFM provides single-source planned maintenance, statutory compliance and 24/7 helpdesk cover across the UK.</p>
-              <a href="${trackedUrl || 'https://www.entirefm.com/contact-us'}" style="display: inline-block; padding: 8px 18px; background-color: #18181b; color: #ffffff; font-size: 12.5px; font-weight: 600; text-decoration: none; border-radius: 3px;">${escapeHtml(block.linkText || 'Discuss your FM requirement &rarr;')}</a>
+              <p style="margin: 0 0 14px 0; font-size: 13px; color: #71717a;">TAFM provides single-source planned maintenance, statutory compliance and 24/7 helpdesk cover across the UK.</p>
+              <a href="${trackedUrl || 'https://www.tafm.co.uk/contact-us'}" style="display: inline-block; padding: 8px 18px; background-color: #18181b; color: #ffffff; font-size: 12.5px; font-weight: 600; text-decoration: none; border-radius: 3px;">${escapeHtml(block.linkText || 'Discuss your FM requirement &rarr;')}</a>
             </td>
           </tr>
         </table>
@@ -360,7 +360,7 @@ export function renderCampaignPlainText(
   campaign: NewsletterCampaign,
   unsubscribeUrl: string = '{{UNSUBSCRIBE_URL}}'
 ): string {
-  let text = `THE FM BRIEFING — EntireFM\nPractical intelligence for people responsible for buildings.\n${'='.repeat(60)}\n\n`;
+  let text = `THE FM BRIEFING — TAFM\nPractical intelligence for people responsible for buildings.\n${'='.repeat(60)}\n\n`;
 
   for (const block of campaign.contentBlocks) {
     if (block.eyebrow) text += `[ ${block.eyebrow.toUpperCase()} ]\n`;
@@ -375,7 +375,7 @@ export function renderCampaignPlainText(
     text += `\n${'-'.repeat(40)}\n\n`;
   }
 
-  text += `Entire Facilities Management &copy; 2026\nTo unsubscribe from this briefing: ${unsubscribeUrl}\n`;
+  text += `Total Assured Facilities Management &copy; 2026\nTo unsubscribe from this briefing: ${unsubscribeUrl}\n`;
   return text;
 }
 

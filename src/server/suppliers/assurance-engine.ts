@@ -262,7 +262,7 @@ export const CANONICAL_REQUIREMENT_CATALOGUE: AssuranceRequirementDefinition[] =
   {
     id: 'req-eth-01',
     internal_code: 'ETH_CODE_OF_CONDUCT',
-    title: 'EntireFM Supplier Code of Conduct & Ethical Compliance Commitment',
+    title: 'TAFM Supplier Code of Conduct & Ethical Compliance Commitment',
     description: 'Binding digital acceptance of fair wage standards, anti-slavery protocols, anti-bribery, and whistleblower protections.',
     category: 'ETHICAL',
     is_mandatory_by_default: true,

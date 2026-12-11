@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { listSubscribers } from '@/server/newsletter/store';
 import { TrendingUp, Users, MapPin, Globe, ArrowRight } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Audience & Growth | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Audience & Growth | TAFM Admin' };
 
 export default async function AudienceGrowthPage() {
   const { subscribers } = await listSubscribers({ limit: 500 });
@@ -56,7 +56,7 @@ export default async function AudienceGrowthPage() {
                   className="flex items-center justify-between p-3 bg-zinc-950 border border-zinc-800 rounded-lg text-xs"
                 >
                   <span className="font-normal text-zinc-300">{src}</span>
-                  <span className="font-light text-pink-400">{count} subscribers</span>
+                  <span className="font-light text-brand-electric-bright">{count} subscribers</span>
                 </div>
               ))}
             </div>
@@ -72,7 +72,7 @@ export default async function AudienceGrowthPage() {
             <div className="p-3 bg-zinc-950 border border-zinc-800 rounded-lg">
               <h4 className="font-light text-white mb-1">Strict Consent Separation</h4>
               <p className="text-zinc-400">
-                Contact and quote enquiries submitted via EntireFM RFQ forms are never automatically subscribed to marketing broadcasts.
+                Contact and quote enquiries submitted via TAFM RFQ forms are never automatically subscribed to marketing broadcasts.
               </p>
             </div>
             <div className="p-3 bg-zinc-950 border border-zinc-800 rounded-lg">

@@ -12,7 +12,7 @@ import { getNotificationCounts } from '@/server/notifications';
 import './cafm.css';
 
 export const metadata: Metadata = {
-  title: { absolute: 'EntireFM Operations Control Centre' },
+  title: { absolute: 'TAFM Operations Control Centre' },
   robots: { index: false, follow: false, nocache: true },
 };
 
@@ -55,7 +55,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
   const newMembersCount = notifCounts?.unreadByCat?.GROWTH ?? 0;
 
   return (
-    <div className="min-h-screen bg-[#FFFFFF] text-[#111111] selection:bg-[#EA580C]/20 selection:text-[#111111] cafm-app font-sans">
+    <div className="min-h-screen bg-[#FFFFFF] text-[#0b132b] selection:bg-[#FF7A00]/20 selection:text-[#0b132b] cafm-app font-sans">
       {/* Precision Navigation Rail */}
       <Suspense fallback={null}>
         <AdminSidebar

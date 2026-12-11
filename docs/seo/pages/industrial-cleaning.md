@@ -12,13 +12,13 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** Industrial & Specialist Cleaning Services UK | Entire Facilities Management
+* **Historic Title:** Industrial & Specialist Cleaning Services UK | Total Assured Facilities Management
 * **Historic Meta Description:** Comprehensive industrial cleaning delivered nationwide across the UK.
 * **Historic H1:** Industrial & Specialist Cleaning Services UK
 * **Historic Search Intent:** Target primary commercial and local queries around industrial cleaning.
 
 ### Generation 2 (Wix Studio)
-* **Historic Title:** Industrial & Specialist Cleaning Services UK | EntireFM
+* **Historic Title:** Industrial & Specialist Cleaning Services UK | TAFM
 * **Historic Meta Description:** Professional industrial cleaning solutions. Hard FM, PPM, industrial cleaning and 24/7 support.
 * **Historic H1:** Industrial & Specialist Cleaning Services UK
 
@@ -43,5 +43,5 @@
 
 ## 3. Future SEO Optimisation (Stage G)
 * Advanced SERP entity enhancement.
-* Live EntireCAFM integration showcase.
+* Live TAFM CAFM integration showcase.
 * High-density localized case study triplets.

@@ -58,7 +58,7 @@ export function ServiceCleaningSuite({ route, content }: TemplateProps) {
       description: 'Daily office cleaning programmes delivering spotless reception areas, meeting suites, open-plan workspaces, and washroom facilities aligned to active business occupancy schedules.',
       tag: 'Contract Cleaning',
       imageSrc: '/images/locations/birmingham/facilities-management-birmingham-city-centre-offices-1600w.webp',
-      imageAlt: 'EntireFM professional contract cleaning in Grade-A corporate office',
+      imageAlt: 'TAFM professional contract cleaning in Grade-A corporate office',
       keyPoints: [
         'Microfibre cloth and HEPA-vacuum workstation sanitisation routines',
         'Colour-coded BICSc cross-contamination prevention protocols',
@@ -73,7 +73,7 @@ export function ServiceCleaningSuite({ route, content }: TemplateProps) {
       description: 'High-performance Pure Water Fed Pole systems (60ft+), commercial reach and wash units, and cherry picker window cleaning across multi-storey commercial developments.',
       tag: 'Window Cleaning',
       imageSrc: '/images/locations/london/facilities-management-london-engineers-st-pauls-1600w.webp',
-      imageAlt: 'EntireFM commercial high-reach window cleaning overlooking city skyline',
+      imageAlt: 'TAFM commercial high-reach window cleaning overlooking city skyline',
       keyPoints: [
         'Pure DI/RO water fed carbon fibre pole washing (residue-free)',
         'IPAF cherry picker and scissor lift elevating work platform access',
@@ -85,8 +85,8 @@ export function ServiceCleaningSuite({ route, content }: TemplateProps) {
       name: 'Industrial & Specialist Cleaning Operations',
       description: 'Heavy-duty industrial cleaning for logistics, manufacturing, and food production facilities using purpose-built ride-on scrubber dryers, hot water pressure washers, and high-reach vacuums.',
       tag: 'Industrial Cleaning',
-      imageSrc: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
-      imageAlt: 'EntireFM industrial cleaning operations at commercial distribution facility',
+      imageSrc: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
+      imageAlt: 'TAFM industrial cleaning operations at commercial distribution facility',
       keyPoints: [
         'Ride-on scrubber dryers on high-bay warehouse concrete floors',
         'Hot water pressure washing of racking systems, dock levellers, and bays',
@@ -98,8 +98,8 @@ export function ServiceCleaningSuite({ route, content }: TemplateProps) {
       name: 'Clinical & Medical Environment Sanitisation',
       description: 'Hospital-grade cleaning and infection control for medical centres, GP practices, laboratory cleanrooms, and pharmaceutical manufacturing, using virucidal agents and electrostatic fogging.',
       tag: 'Medical Cleaning',
-      imageSrc: '/images/editorial/entirefm-engineers-office-testing-2000w.webp',
-      imageAlt: 'EntireFM specialist clinical cleaning and infection control operations',
+      imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+      imageAlt: 'TAFM specialist clinical cleaning and infection control operations',
       keyPoints: [
         'EN14476 virucidal broad-spectrum disinfectants on all clinical surfaces',
         'ULV electrostatic aerosol fogging for air-borne pathogen reduction',
@@ -141,7 +141,7 @@ export function ServiceCleaningSuite({ route, content }: TemplateProps) {
       assets: [
         'ATP Bioluminescence Swab Testing Kits',
         'Digital Supervisor QA Scoring Tablets',
-        'EntireCAFM Shift Sign-Off Mobile App',
+        'TAFM CAFM Shift Sign-Off Mobile App',
         'Before & After Photo Documentation',
         'COSHH Data Sheet Safety Vault Access',
       ],
@@ -167,22 +167,22 @@ export function ServiceCleaningSuite({ route, content }: TemplateProps) {
     {
       number: '04',
       title: 'Digital ATP Audit & Client Reporting',
-      description: 'Monthly ATP bioluminescence swab scoring, photographic KPI reports, and SLA compliance certificates published to EntireCAFM.',
+      description: 'Monthly ATP bioluminescence swab scoring, photographic KPI reports, and SLA compliance certificates published to TAFM CAFM.',
     },
   ];
 
   const faqs = content.faqs && content.faqs.length > 0 ? content.faqs : [
     {
       question: 'Are your cleaning operatives DBS checked and employed directly?',
-      answer: 'Yes. All client-facing cleaning operatives are directly employed by EntireFM, fully DBS checked, uniformed, COSHH trained, and supported by dedicated site supervisors and regional quality managers.',
+      answer: 'Yes. All client-facing cleaning operatives are directly employed by TAFM, fully DBS checked, uniformed, COSHH trained, and supported by dedicated site supervisors and regional quality managers.',
     },
     {
       question: 'Can you accommodate out-of-hours or weekend cleaning to avoid disruption?',
-      answer: 'EntireFM offers flexible cleaning scheduling including early morning pre-open starts, evening post-close deep cleans, and weekend specialist cleaning to minimise operational disruption.',
+      answer: 'TAFM offers flexible cleaning scheduling including early morning pre-open starts, evening post-close deep cleans, and weekend specialist cleaning to minimise operational disruption.',
     },
     {
       question: 'How do you measure and evidence quality against the agreed SLA?',
-      answer: 'Monthly ATP bioluminescence surface hygiene audits are conducted by supervisors, with photographic and scored reports published instantly to the client\'s EntireCAFM portal for full transparency.',
+      answer: 'Monthly ATP bioluminescence surface hygiene audits are conducted by supervisors, with photographic and scored reports published instantly to the client\'s TAFM CAFM portal for full transparency.',
     },
   ];
 
@@ -224,11 +224,11 @@ export function ServiceCleaningSuite({ route, content }: TemplateProps) {
           bullets={[
             '100% directly employed, uniformed, and DBS-checked cleaning operatives',
             'Strict BICSc colour-coded microfibre cross-contamination prevention',
-            'Monthly ATP bioluminescence surface swab audit scoring in EntireCAFM',
+            'Monthly ATP bioluminescence surface swab audit scoring in TAFM CAFM',
             'Flexible scheduling: early morning, daytime janitorial, evening deep cleans',
           ]}
           imageSrc="/images/locations/birmingham/facilities-management-birmingham-city-centre-offices-1600w.webp"
-          imageAlt="EntireFM commercial office contract cleaning team"
+          imageAlt="TAFM commercial office contract cleaning team"
           imageCaption="Multi-Shift Commercial Cleaning & Hygiene Delivery"
           sideBadge={{ figure: 'BICSc & ISO 14001', label: 'Hygiene Standards' }}
         />
@@ -237,7 +237,7 @@ export function ServiceCleaningSuite({ route, content }: TemplateProps) {
         <VisualCapabilityExperience
           eyebrow="CLEANING SERVICE DISCIPLINES"
           title="A Comprehensive Suite of Commercial Cleaning Services"
-          subtitle="From daily office maintenance and retail hygiene to industrial deep cleans and clinical infection control, EntireFM covers the full spectrum."
+          subtitle="From daily office maintenance and retail hygiene to industrial deep cleans and clinical infection control, TAFM covers the full spectrum."
           capabilities={capabilities}
         />
 
@@ -286,10 +286,10 @@ export function ServiceCleaningSuite({ route, content }: TemplateProps) {
           subtitle="From Grade-A offices and retail parks to NHS facilities and distribution centres, our cleaning teams are trained for sector-specific requirements."
         />
 
-        {/* 11. ENTIRECAFM DIGITAL PORTAL SHOWCASE */}
+        {/* 11. TAFM CAFM DIGITAL PORTAL SHOWCASE */}
         <TechnologyCafmSection
           eyebrow="DIGITAL QUALITY MANAGEMENT"
-          title="Real-Time Cleaning Compliance in EntireCAFM"
+          title="Real-Time Cleaning Compliance in TAFM CAFM"
           subtitle="Replace paper shift sheets with live digital supervisor reports, ATP scores, and photographic evidence all accessible from your portal."
         />
 

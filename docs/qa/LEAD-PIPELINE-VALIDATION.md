@@ -1,4 +1,4 @@
-# ENTIREFM — LEAD PIPELINE VALIDATION REPORT
+# TAFM — LEAD PIPELINE VALIDATION REPORT
 ## Durable Commercial Ingestion Architecture
 
 **Generated:** 2026-08-22 19:15:00 UTC  
@@ -58,7 +58,7 @@ sequenceDiagram
 | Variable | Description | Required | Example |
 |---|---|---|---|
 | `RESEND_API_KEY` | API token for Resend transactional email | Recommended | `re_123456789...` |
-| `LEAD_DELIVERY_EMAIL` | Target inbox for new enquiries | Optional (defaults to `enquiries@entirefm.com`) | `commercial@entirefm.com` |
+| `LEAD_DELIVERY_EMAIL` | Target inbox for new enquiries | Optional (defaults to `enquiries@tafm.co.uk`) | `commercial@tafm.co.uk` |
 | `LEAD_WEBHOOK_URL` | Webhook URL for CRM / CAFM system ingestion | Optional | `https://api.entirecafm.com/v1/leads` |
 
 ---

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LOBBY COMPLIANCE DATA
+ * TAFM LOBBY COMPLIANCE DATA
  * ==============================
  * Sourced statutory compliance taxonomy, testing frequencies, documentary evidence,
  * and authoritative UK legislative references. Zero fabricated statutes or frequencies.
@@ -222,7 +222,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
         lastUpdated: 'December 2016',
       },
     ],
-    entireFmGuidance: 'EntireFM recommends fitting all high-traffic communal fire doors with mechanical push-plates and certified magnetic hold-open devices linked directly to the fire alarm system, eliminating wedging and closer arm damage.',
+    entireFmGuidance: 'TAFM recommends fitting all high-traffic communal fire doors with mechanical push-plates and certified magnetic hold-open devices linked directly to the fire alarm system, eliminating wedging and closer arm damage.',
     relatedKnowSlug: 'building-safety-act-what-fm-teams-need-to-know-now',
     relatedDoToolUrl: '/contractor-resources/fire-door-inspection-checklist',
     relatedDoToolName: 'Fire Door Inspection Checklist',
@@ -269,7 +269,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
         lastUpdated: '2024',
       },
     ],
-    entireFmGuidance: 'EntireFM recommends installing wireless LoRaWAN pipe temperature sensors on sentinel incoming mains and return loops. Continuous 15-minute telemetry eliminates manual logging labour and flags hot/cold crossover heating immediately.',
+    entireFmGuidance: 'TAFM recommends installing wireless LoRaWAN pipe temperature sensors on sentinel incoming mains and return loops. Continuous 15-minute telemetry eliminates manual logging labour and flags hot/cold crossover heating immediately.',
     relatedKnowSlug: 'mandatory-digital-occurrence-reporting-duty-holder-rules',
     relatedDoToolUrl: '/tools/compliance-checker',
     relatedDoToolName: 'Statutory Compliance Checker',
@@ -313,7 +313,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
         lastUpdated: 'July 2024',
       },
     ],
-    entireFmGuidance: 'EntireFM recommends conducting infrared thermal imaging surveys of main switchboards annually under normal operational electrical load. Thermography detects loose connections and phase imbalances before they escalate to catastrophic arcing.',
+    entireFmGuidance: 'TAFM recommends conducting infrared thermal imaging surveys of main switchboards annually under normal operational electrical load. Thermography detects loose connections and phase imbalances before they escalate to catastrophic arcing.',
     relatedDoToolUrl: '/tools/compliance-checker',
     relatedDoToolName: 'Statutory Compliance Checker',
     relatedFindCategory: 'CONTRACTORS',
@@ -349,7 +349,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
         lastUpdated: '2016',
       },
     ],
-    entireFmGuidance: 'EntireFM recommends transitioning to DALI-compatible self-testing emergency luminaires during refurbishment. Automated addressable self-test systems record monthly and annual discharge results directly to a digital log, preventing human error.',
+    entireFmGuidance: 'TAFM recommends transitioning to DALI-compatible self-testing emergency luminaires during refurbishment. Automated addressable self-test systems record monthly and annual discharge results directly to a digital log, preventing human error.',
     relatedDoToolUrl: '/contractor-resources/eicr-visual-checklist',
     relatedDoToolName: 'Visual Electrical Checklist',
     relatedFindCategory: 'CONTRACTORS',
@@ -385,7 +385,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
         lastUpdated: '2024',
       },
     ],
-    entireFmGuidance: 'EntireFM emphasizes that a lift maintenance contract does NOT constitute a statutory Thorough Examination. Always ensure independent insurer engineering surveyors conduct the LOLER examination separately from your servicing contractor.',
+    entireFmGuidance: 'TAFM emphasizes that a lift maintenance contract does NOT constitute a statutory Thorough Examination. Always ensure independent insurer engineering surveyors conduct the LOLER examination separately from your servicing contractor.',
     relatedDoToolUrl: '/tools/compliance-checker',
     relatedDoToolName: 'Statutory Compliance Checker',
     relatedFindCategory: 'CONTRACTORS',
@@ -421,7 +421,7 @@ export const COMPLIANCE_TOPICS: ComplianceTopic[] = [
         lastUpdated: 'April 2024',
       },
     ],
-    entireFmGuidance: 'EntireFM notes that under the latest refrigerant phase-down schedules, legacy high-GWP refrigerants (R404A, R410A) face supply constraints and sharp price escalation. Factor R32 or ultra-low GWP R290/R1234ze retrofit planning into your 5-year capital replacement plan.',
+    entireFmGuidance: 'TAFM notes that under the latest refrigerant phase-down schedules, legacy high-GWP refrigerants (R404A, R410A) face supply constraints and sharp price escalation. Factor R32 or ultra-low GWP R290/R1234ze retrofit planning into your 5-year capital replacement plan.',
     relatedDoToolUrl: '/contractor-resources/fgas-inspection-checklist',
     relatedDoToolName: 'F-Gas Inspection Checklist',
     relatedFindCategory: 'CONTRACTORS',

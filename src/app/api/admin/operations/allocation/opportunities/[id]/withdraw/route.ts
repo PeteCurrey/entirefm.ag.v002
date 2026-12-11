@@ -1,11 +1,11 @@
 /**
  * ADMIN OPPORTUNITY WITHDRAWAL API (System A -> System B Handoff)
  * ==============================================================
- * Allows EntireFM operations managers to withdraw an active opportunity
+ * Allows TAFM operations managers to withdraw an active opportunity
  * from the contractor marketplace so it can be escalated or auto-dispatched.
  *
  * Security:
- *   - Authenticates session and enforces ENTIREFM organization role
+ *   - Authenticates session and enforces TAFM organization role
  *   - Updates opportunity status to WITHDRAWN
  *   - Notifies all contractors who previously submitted quotes/responses
  */
@@ -13,6 +13,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { withdrawSupplierOpportunity } from '@/server/allocation/allocation-store';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export async function POST(
   request: NextRequest,
@@ -25,10 +26,13 @@ export async function POST(
 
   if (session.orgType !== 'ENTIREFM') {
     return NextResponse.json(
-      { error: 'Forbidden: Only EntireFM operations personnel can withdraw marketplace opportunities' },
+      { error: 'Forbidden: Only TAFM operations personnel can withdraw marketplace opportunities' },
       { status: 403 }
     );
   }
+
+  const permissionDenied = denyWithoutPermission(session, 'operations:dispatch');
+  if (permissionDenied) return permissionDenied;
 
   const resolvedParams = await context.params;
   const opportunityId = resolvedParams.id;
@@ -39,7 +43,7 @@ export async function POST(
   try {
     const body = await request.json().catch(() => ({}));
     const reason = typeof body.reason === 'string' ? body.reason.trim() : undefined;
-    const withdrawnBy = session.email || session.name || 'EntireFM Operations Admin';
+    const withdrawnBy = session.email || session.name || 'TAFM Operations Admin';
 
     const result = await withdrawSupplierOpportunity({
       opportunity_id: opportunityId,

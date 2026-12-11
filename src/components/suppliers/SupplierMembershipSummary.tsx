@@ -15,7 +15,7 @@ interface SupplierMembershipSummaryProps {
  * Canonical Supplier Membership Summary Component
  *
  * Single source of truth display component for the £95 + VAT / year
- * EntireFM Supplier Membership.
+ * TAFM Supplier Membership.
  */
 export function SupplierMembershipSummary({
   showCta = true,
@@ -27,10 +27,10 @@ export function SupplierMembershipSummary({
   return (
     <div className={`bg-white border border-slate-200 rounded-sm shadow-sm overflow-hidden ${className}`}>
       {/* Header Banner */}
-      <div className="bg-[#0B1220] p-6 text-white relative">
+      <div className="bg-[#0B132B] p-6 text-white relative">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
-            <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-sm bg-[#2563EB]/20 text-[#60A5FA] text-[10px] font-bold uppercase tracking-wider mb-2 border border-[#2563EB]/30">
+            <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-sm bg-[#FF7A00]/20 text-[#60A5FA] text-[10px] font-bold uppercase tracking-wider mb-2 border border-[#FF7A00]/30">
               <ShieldCheck className="w-3 h-3" />
               Annual Commercial Membership
             </div>
@@ -53,7 +53,7 @@ export function SupplierMembershipSummary({
         {/* Invitation Code Callout */}
         <div className="mt-4 pt-3 border-t border-slate-800 flex items-center gap-2 text-xs text-emerald-400 font-medium">
           <Zap className="w-3.5 h-3.5 shrink-0" />
-          <span>EntireFM Invitation Codes accepted — fee waived for qualifying applicants</span>
+          <span>TAFM Invitation Codes accepted — fee waived for qualifying applicants</span>
         </div>
       </div>
 

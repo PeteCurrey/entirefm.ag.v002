@@ -1,4 +1,4 @@
-# ENTIREFM — FINAL STRUCTURAL SITEMAP
+# TAFM — FINAL STRUCTURAL SITEMAP
 ## Complete Unified Estate Architecture (233 Retained 200 Routes + 428 Approved 301 Redirects)
 
 **Generated:** 2026-08-22 19:18:00 UTC  
@@ -371,4 +371,4 @@
 | `/case-studies/pbsa-estate-manchester` | `/case-studies` | `301` | Consolidation to case studies portfolio hub |
 | `/case-studies/residential-estate-management` | `/case-studies` | `301` | Consolidation to case studies portfolio hub |
 
-*Full manifest containing all 428 redirects recorded in [`/config/production-redirects.json`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/config/production-redirects.json).*
+*Full manifest containing all 428 redirects recorded in [`/config/production-redirects.json`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/config/production-redirects.json).*

@@ -36,7 +36,7 @@ interface LiveWorkOrderTriageClientProps {
 const BUCKET_DEFINITIONS: Array<{ key: CanonicalTriageBucket; label: string; color: string }> = [
   { key: 'NEW', label: 'Reported', color: 'border-blue-500/30 bg-blue-500/5 text-blue-400' },
   { key: 'NEEDS_TRIAGE', label: 'Under Review', color: 'border-amber-500/30 bg-amber-500/5 text-amber-400' },
-  { key: 'ASSIGNED', label: 'Allocated to Engineer', color: 'border-purple-500/30 bg-purple-500/5 text-purple-400' },
+  { key: 'ASSIGNED', label: 'Allocated to Engineer', color: 'border-brand-electric/30 bg-brand-electric/5 text-brand-electric-bright' },
   { key: 'SCHEDULED', label: 'Visit Scheduled', color: 'border-cyan-500/30 bg-cyan-500/5 text-cyan-400' },
   { key: 'IN_PROGRESS', label: 'Work in Progress', color: 'border-brand-electric/40 bg-brand-electric/10 text-brand-electric-bright' },
   { key: 'AWAITING', label: 'Awaiting Decision / Parts', color: 'border-orange-500/30 bg-orange-500/5 text-orange-400' },
@@ -210,12 +210,12 @@ export function LiveWorkOrderTriageClient({
           <AlertCircle className="w-5 h-5 text-rose-400/60" />
         </div>
 
-        <div className="rounded-xl border border-purple-500/20 bg-purple-500/5 p-3.5 flex items-center justify-between">
+        <div className="rounded-xl border border-brand-electric/20 bg-brand-electric/5 p-3.5 flex items-center justify-between">
           <div>
-            <span className="text-[10.5px] text-purple-400 uppercase">Awaiting Your Input</span>
-            <p className="text-xl font-light text-purple-300 mt-0.5">{awaitingClientCount}</p>
+            <span className="text-[10.5px] text-brand-electric-bright uppercase">Awaiting Your Input</span>
+            <p className="text-xl font-light text-brand-electric-bright mt-0.5">{awaitingClientCount}</p>
           </div>
-          <Coins className="w-5 h-5 text-purple-400/60" />
+          <Coins className="w-5 h-5 text-brand-electric-bright/60" />
         </div>
       </div>
 
@@ -363,7 +363,7 @@ export function LiveWorkOrderTriageClient({
                             )}
 
                             {wo.is_awaiting_quote && (
-                              <span className="text-[9.5px] px-1.5 py-0.2 rounded bg-purple-500/20 text-purple-300 font-medium">
+                              <span className="text-[9.5px] px-1.5 py-0.2 rounded bg-brand-electric/20 text-brand-electric-bright font-medium">
                                 Quote Req
                               </span>
                             )}

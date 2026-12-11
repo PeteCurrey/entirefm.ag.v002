@@ -15,9 +15,9 @@ export default async function ContractorWorkPage() {
 
   return (
     <div className="space-y-6 font-sans">
-      <div className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-6 shadow-xs">
-        <h1 className="text-2xl font-semibold text-[#111111] tracking-tight">Work Orders &amp; Assignments</h1>
-        <p className="text-[#6D6D68] text-xs mt-1 leading-relaxed">
+      <div className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-6 shadow-xs">
+        <h1 className="text-2xl font-semibold text-[#0b132b] tracking-tight">Work Orders &amp; Assignments</h1>
+        <p className="text-[#566378] text-xs mt-1 leading-relaxed">
           Review offers, accept or decline dispatches, and track job lifecycle.
         </p>
       </div>

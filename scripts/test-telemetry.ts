@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PHASE 0L — TELEMETRY INGESTION & QUALITY TESTS
+ * TAFM PHASE 0L — TELEMETRY INGESTION & QUALITY TESTS
  * =========================================================
  * Tests: idempotency key, unit conversion, validation, quarantine, metric registry,
  *        duplicate detection, batch ingestion, coverage summary.

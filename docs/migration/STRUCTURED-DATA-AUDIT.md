@@ -1,5 +1,5 @@
 # STRUCTURED DATA & SCHEMA.ORG AUDIT
-## EntireFM SEO Rebuild — Phase 08
+## TAFM SEO Rebuild — Phase 08
 **Generated:** 2026-08-22  
 **Authority:** Technical audit of JSON-LD Schema implementation across all page archetypes.  
 **Rule:** No fake reviews, no fabricated ratings, no fake office addresses.

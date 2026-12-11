@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CONTRACTOR ORCHESTRATION & DISPATCH TYPES (Phase 0M)
+ * TAFM CONTRACTOR ORCHESTRATION & DISPATCH TYPES (Phase 0M)
  * =============================================================
  * Canonical types for deterministic eligibility, explainable ranking,
  * reactive auto-dispatch, and the contractor accept/decline loop.

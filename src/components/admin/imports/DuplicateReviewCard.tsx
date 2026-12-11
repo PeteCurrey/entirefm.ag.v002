@@ -58,7 +58,7 @@ export function DuplicateReviewCard({
         <div className="flex items-center gap-2 pt-1">
           <button
             onClick={() => onAction('SKIP')}
-            className="rounded-[6px] bg-[#FFFFFF] border border-[#E4E4E1] px-3 py-1 text-[11.5px] font-normal text-[#686866] hover:text-[#101010]"
+            className="rounded-[6px] bg-[#FFFFFF] border border-[#E4E7ED] px-3 py-1 text-[11.5px] font-normal text-[#686866] hover:text-[#101010]"
           >
             Keep Skipped
           </button>

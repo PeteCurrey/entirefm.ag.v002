@@ -33,7 +33,7 @@ export function ResourceHero({
   technicalTier = 'Strategic & Operational Intelligence',
   audience = 'Estates Directors, FM Leads & Operations Teams',
   standard = 'UK Statutory & SFG20 Standards',
-  imageSrc = '/images/editorial/entirefm-client-review-2000w.webp',
+  imageSrc = '/images/tafm/tafm-ppm-asset-survey.jpg',
   imageAlt,
   systemMetrics = [
     { label: 'Asset Integration', value: 'BMS Telemetry & CAFM Bus' },
@@ -43,7 +43,7 @@ export function ResourceHero({
   className = '',
 }: ResourceHeroProps) {
   return (
-    <section className={`relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#060A14] text-white overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark font-sans ${className}`}>
+    <section className={`relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#050A16] text-white overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark font-sans ${className}`}>
       {/* Background Architectural Canvas with Subtle Contrast Overlay */}
       <div className="absolute inset-0 z-0">
         <Image
@@ -54,8 +54,8 @@ export function ResourceHero({
           sizes="100vw"
           className="w-full h-full object-cover object-center filter brightness-[0.38] contrast-[1.08]"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#060A14] via-[#060A14]/80 to-[#060A14]/40" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#060A14] via-[#060A14]/90 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#050A16] via-[#050A16]/80 to-[#050A16]/40" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#050A16] via-[#050A16]/90 to-transparent" />
       </div>
 
       <div className="container-custom relative z-10 w-full">

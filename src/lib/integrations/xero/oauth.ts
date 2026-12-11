@@ -1,5 +1,5 @@
 /**
- * ENTIREFM XERO OAUTH 2.0 SERVICE
+ * TAFM XERO OAUTH 2.0 SERVICE
  * ================================
  * Production implementation of Xero OAuth 2.0 lifecycle:
  * - Granular scope configuration
@@ -31,7 +31,7 @@ export const XERO_TOKEN_URL = 'https://identity.xero.com/connect/token';
 export const XERO_CONNECTIONS_URL = 'https://api.xero.com/connections';
 
 /**
- * Granular Scopes required for EntireCAFM Phase 1 accounting synchronisation.
+ * Granular Scopes required for TAFM CAFM Phase 1 accounting synchronisation.
  * Exactly matches requirements without unnecessary scopes.
  */
 export const REQUIRED_XERO_SCOPES = [
@@ -64,7 +64,7 @@ export function getXeroConfig(): XeroOAuthConfig {
     process.env.XERO_REDIRECT_URI ||
     (process.env.NEXT_PUBLIC_SITE_URL
       ? `${process.env.NEXT_PUBLIC_SITE_URL.replace(/\/$/, '')}/api/integrations/xero/callback`
-      : 'https://www.entirefm.com/api/integrations/xero/callback');
+      : 'https://www.tafm.co.uk/api/integrations/xero/callback');
 
   if (!clientId || !clientSecret) {
     throw new XeroAuthError(
@@ -255,7 +255,7 @@ export async function handleAuthorizationCallback(params: {
   const encryptedAccess = encryptToken(accessToken);
   const encryptedRefresh = encryptToken(refreshToken);
 
-  // 5. Upsert connection record in EntireCAFM database
+  // 5. Upsert connection record in TAFM CAFM database
   const connectionPayload = {
     organisation_id: oauthState.organisation_id,
     xero_tenant_id: primaryTenant.tenantId,
@@ -393,7 +393,7 @@ export async function refreshConnectionTokens(
 
     throw new XeroAuthError(
       `Xero token refresh rejected: ${redactSecrets(errText)}`,
-      'Your Xero session has expired. Please reconnect EntireCAFM to Xero.'
+      'Your Xero session has expired. Please reconnect TAFM CAFM to Xero.'
     );
   }
 

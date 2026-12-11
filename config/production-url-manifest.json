@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "description": "EntireFM Production URL Manifest — generated from route-registry.json. Do not edit manually.",
+  "description": "TAFM Production URL Manifest — generated from route-registry.json. Do not edit manually.",
   "version": "3.0.0",
   "generated": "2026-09-07",
   "authority": "/config/route-registry.json",
@@ -17,7 +17,7 @@
   "urls": [
     {
       "path": "/",
-      "url": "https://www.entirefm.com",
+      "url": "https://www.tafm.co.uk",
       "routeType": "home",
       "protected": true,
       "indexable": true,
@@ -30,7 +30,7 @@
     },
     {
       "path": "/24-7-fm-support",
-      "url": "https://www.entirefm.com/24-7-fm-support",
+      "url": "https://www.tafm.co.uk/24-7-fm-support",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -43,7 +43,7 @@
     },
     {
       "path": "/about-entire-facilities-management",
-      "url": "https://www.entirefm.com/about-entire-facilities-management",
+      "url": "https://www.tafm.co.uk/about-entire-facilities-management",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -56,7 +56,7 @@
     },
     {
       "path": "/academy",
-      "url": "https://www.entirefm.com/academy",
+      "url": "https://www.tafm.co.uk/academy",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -69,7 +69,7 @@
     },
     {
       "path": "/access-control",
-      "url": "https://www.entirefm.com/access-control",
+      "url": "https://www.tafm.co.uk/access-control",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -82,7 +82,7 @@
     },
     {
       "path": "/accessibility-statement",
-      "url": "https://www.entirefm.com/accessibility-statement",
+      "url": "https://www.tafm.co.uk/accessibility-statement",
       "routeType": "legal",
       "protected": true,
       "indexable": true,
@@ -95,7 +95,7 @@
     },
     {
       "path": "/account-registration",
-      "url": "https://www.entirefm.com/account-registration",
+      "url": "https://www.tafm.co.uk/account-registration",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -108,7 +108,7 @@
     },
     {
       "path": "/aerial-drone-building-inspection",
-      "url": "https://www.entirefm.com/aerial-drone-building-inspection",
+      "url": "https://www.tafm.co.uk/aerial-drone-building-inspection",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -121,7 +121,7 @@
     },
     {
       "path": "/airport-facilities-management",
-      "url": "https://www.entirefm.com/airport-facilities-management",
+      "url": "https://www.tafm.co.uk/airport-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -134,7 +134,7 @@
     },
     {
       "path": "/arena-facilities-management",
-      "url": "https://www.entirefm.com/arena-facilities-management",
+      "url": "https://www.tafm.co.uk/arena-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -147,7 +147,7 @@
     },
     {
       "path": "/arena-facilities-management-1",
-      "url": "https://www.entirefm.com/arena-facilities-management-1",
+      "url": "https://www.tafm.co.uk/arena-facilities-management-1",
       "routeType": "sector",
       "protected": false,
       "indexable": false,
@@ -160,7 +160,7 @@
     },
     {
       "path": "/best-facilities-management-company",
-      "url": "https://www.entirefm.com/best-facilities-management-company",
+      "url": "https://www.tafm.co.uk/best-facilities-management-company",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -173,7 +173,7 @@
     },
     {
       "path": "/birmingham-facilities-management",
-      "url": "https://www.entirefm.com/birmingham-facilities-management",
+      "url": "https://www.tafm.co.uk/birmingham-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -186,7 +186,7 @@
     },
     {
       "path": "/blog",
-      "url": "https://www.entirefm.com/blog",
+      "url": "https://www.tafm.co.uk/blog",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -199,7 +199,7 @@
     },
     {
       "path": "/bms-maintenance-london",
-      "url": "https://www.entirefm.com/bms-maintenance-london",
+      "url": "https://www.tafm.co.uk/bms-maintenance-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -212,7 +212,7 @@
     },
     {
       "path": "/bocker-crane-hire",
-      "url": "https://www.entirefm.com/bocker-crane-hire",
+      "url": "https://www.tafm.co.uk/bocker-crane-hire",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -225,7 +225,7 @@
     },
     {
       "path": "/bolton-facilities-management",
-      "url": "https://www.entirefm.com/bolton-facilities-management",
+      "url": "https://www.tafm.co.uk/bolton-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -238,7 +238,7 @@
     },
     {
       "path": "/bradford-facilities-management",
-      "url": "https://www.entirefm.com/bradford-facilities-management",
+      "url": "https://www.tafm.co.uk/bradford-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -251,7 +251,7 @@
     },
     {
       "path": "/building-inspecting-testing",
-      "url": "https://www.entirefm.com/building-inspecting-testing",
+      "url": "https://www.tafm.co.uk/building-inspecting-testing",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -264,7 +264,7 @@
     },
     {
       "path": "/building-maintenance",
-      "url": "https://www.entirefm.com/building-maintenance",
+      "url": "https://www.tafm.co.uk/building-maintenance",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -277,7 +277,7 @@
     },
     {
       "path": "/building-walk",
-      "url": "https://www.entirefm.com/building-walk",
+      "url": "https://www.tafm.co.uk/building-walk",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -290,7 +290,7 @@
     },
     {
       "path": "/bury-facilities-management",
-      "url": "https://www.entirefm.com/bury-facilities-management",
+      "url": "https://www.tafm.co.uk/bury-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -303,7 +303,7 @@
     },
     {
       "path": "/careers",
-      "url": "https://www.entirefm.com/careers",
+      "url": "https://www.tafm.co.uk/careers",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -316,7 +316,7 @@
     },
     {
       "path": "/caretaker",
-      "url": "https://www.entirefm.com/caretaker",
+      "url": "https://www.tafm.co.uk/caretaker",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -329,7 +329,7 @@
     },
     {
       "path": "/carpark-management",
-      "url": "https://www.entirefm.com/carpark-management",
+      "url": "https://www.tafm.co.uk/carpark-management",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -342,7 +342,7 @@
     },
     {
       "path": "/case-studies",
-      "url": "https://www.entirefm.com/case-studies",
+      "url": "https://www.tafm.co.uk/case-studies",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -355,7 +355,7 @@
     },
     {
       "path": "/chesterfield",
-      "url": "https://www.entirefm.com/chesterfield",
+      "url": "https://www.tafm.co.uk/chesterfield",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -368,7 +368,7 @@
     },
     {
       "path": "/chesterfield-facilities-management",
-      "url": "https://www.entirefm.com/chesterfield-facilities-management",
+      "url": "https://www.tafm.co.uk/chesterfield-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -381,7 +381,7 @@
     },
     {
       "path": "/cleaning-services",
-      "url": "https://www.entirefm.com/cleaning-services",
+      "url": "https://www.tafm.co.uk/cleaning-services",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -394,7 +394,7 @@
     },
     {
       "path": "/client-login",
-      "url": "https://www.entirefm.com/client-login",
+      "url": "https://www.tafm.co.uk/client-login",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -407,7 +407,7 @@
     },
     {
       "path": "/client-login/account-registration",
-      "url": "https://www.entirefm.com/client-login/account-registration",
+      "url": "https://www.tafm.co.uk/client-login/account-registration",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -420,7 +420,7 @@
     },
     {
       "path": "/client-portal",
-      "url": "https://www.entirefm.com/client-portal",
+      "url": "https://www.tafm.co.uk/client-portal",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -433,7 +433,7 @@
     },
     {
       "path": "/client-portal/compliance-reporting",
-      "url": "https://www.entirefm.com/client-portal/compliance-reporting",
+      "url": "https://www.tafm.co.uk/client-portal/compliance-reporting",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -446,7 +446,7 @@
     },
     {
       "path": "/client-portal/real-time-operations",
-      "url": "https://www.entirefm.com/client-portal/real-time-operations",
+      "url": "https://www.tafm.co.uk/client-portal/real-time-operations",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -459,7 +459,7 @@
     },
     {
       "path": "/client-portal/site-360",
-      "url": "https://www.entirefm.com/client-portal/site-360",
+      "url": "https://www.tafm.co.uk/client-portal/site-360",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -472,7 +472,7 @@
     },
     {
       "path": "/commercial-building-maintenance-london",
-      "url": "https://www.entirefm.com/commercial-building-maintenance-london",
+      "url": "https://www.tafm.co.uk/commercial-building-maintenance-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -485,7 +485,7 @@
     },
     {
       "path": "/commercial-cleaning-birmingham",
-      "url": "https://www.entirefm.com/commercial-cleaning-birmingham",
+      "url": "https://www.tafm.co.uk/commercial-cleaning-birmingham",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -498,7 +498,7 @@
     },
     {
       "path": "/commercial-cleaning-chesterfield",
-      "url": "https://www.entirefm.com/commercial-cleaning-chesterfield",
+      "url": "https://www.tafm.co.uk/commercial-cleaning-chesterfield",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -511,7 +511,7 @@
     },
     {
       "path": "/commercial-cleaning-derby",
-      "url": "https://www.entirefm.com/commercial-cleaning-derby",
+      "url": "https://www.tafm.co.uk/commercial-cleaning-derby",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -524,7 +524,7 @@
     },
     {
       "path": "/commercial-cleaning-leeds",
-      "url": "https://www.entirefm.com/commercial-cleaning-leeds",
+      "url": "https://www.tafm.co.uk/commercial-cleaning-leeds",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -537,7 +537,7 @@
     },
     {
       "path": "/commercial-cleaning-lincoln",
-      "url": "https://www.entirefm.com/commercial-cleaning-lincoln",
+      "url": "https://www.tafm.co.uk/commercial-cleaning-lincoln",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -550,7 +550,7 @@
     },
     {
       "path": "/commercial-cleaning-liverpool",
-      "url": "https://www.entirefm.com/commercial-cleaning-liverpool",
+      "url": "https://www.tafm.co.uk/commercial-cleaning-liverpool",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -563,7 +563,7 @@
     },
     {
       "path": "/commercial-cleaning-london",
-      "url": "https://www.entirefm.com/commercial-cleaning-london",
+      "url": "https://www.tafm.co.uk/commercial-cleaning-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -576,7 +576,7 @@
     },
     {
       "path": "/commercial-cleaning-manchester",
-      "url": "https://www.entirefm.com/commercial-cleaning-manchester",
+      "url": "https://www.tafm.co.uk/commercial-cleaning-manchester",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -589,7 +589,7 @@
     },
     {
       "path": "/commercial-cleaning-nottingham",
-      "url": "https://www.entirefm.com/commercial-cleaning-nottingham",
+      "url": "https://www.tafm.co.uk/commercial-cleaning-nottingham",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -602,7 +602,7 @@
     },
     {
       "path": "/commercial-cleaning-sheffield",
-      "url": "https://www.entirefm.com/commercial-cleaning-sheffield",
+      "url": "https://www.tafm.co.uk/commercial-cleaning-sheffield",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -615,7 +615,7 @@
     },
     {
       "path": "/commercial-eicr-testing-london",
-      "url": "https://www.entirefm.com/commercial-eicr-testing-london",
+      "url": "https://www.tafm.co.uk/commercial-eicr-testing-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -628,7 +628,7 @@
     },
     {
       "path": "/commercial-electrical-maintenance-london",
-      "url": "https://www.entirefm.com/commercial-electrical-maintenance-london",
+      "url": "https://www.tafm.co.uk/commercial-electrical-maintenance-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -641,7 +641,7 @@
     },
     {
       "path": "/commercial-facilities-management",
-      "url": "https://www.entirefm.com/commercial-facilities-management",
+      "url": "https://www.tafm.co.uk/commercial-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -654,7 +654,7 @@
     },
     {
       "path": "/commercial-fm-lincoln",
-      "url": "https://www.entirefm.com/commercial-fm-lincoln",
+      "url": "https://www.tafm.co.uk/commercial-fm-lincoln",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -667,7 +667,7 @@
     },
     {
       "path": "/commercial-plumbing-london",
-      "url": "https://www.entirefm.com/commercial-plumbing-london",
+      "url": "https://www.tafm.co.uk/commercial-plumbing-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -680,7 +680,7 @@
     },
     {
       "path": "/commercial-water-hygiene-london",
-      "url": "https://www.entirefm.com/commercial-water-hygiene-london",
+      "url": "https://www.tafm.co.uk/commercial-water-hygiene-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -693,7 +693,7 @@
     },
     {
       "path": "/compliance",
-      "url": "https://www.entirefm.com/compliance",
+      "url": "https://www.tafm.co.uk/compliance",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -706,7 +706,7 @@
     },
     {
       "path": "/compliance/asbestos-management",
-      "url": "https://www.entirefm.com/compliance/asbestos-management",
+      "url": "https://www.tafm.co.uk/compliance/asbestos-management",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -719,7 +719,7 @@
     },
     {
       "path": "/compliance/commercial-gas-safety",
-      "url": "https://www.entirefm.com/compliance/commercial-gas-safety",
+      "url": "https://www.tafm.co.uk/compliance/commercial-gas-safety",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -732,7 +732,7 @@
     },
     {
       "path": "/compliance/emergency-lighting-testing",
-      "url": "https://www.entirefm.com/compliance/emergency-lighting-testing",
+      "url": "https://www.tafm.co.uk/compliance/emergency-lighting-testing",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -745,7 +745,7 @@
     },
     {
       "path": "/compliance/f-gas-regulations",
-      "url": "https://www.entirefm.com/compliance/f-gas-regulations",
+      "url": "https://www.tafm.co.uk/compliance/f-gas-regulations",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -758,7 +758,7 @@
     },
     {
       "path": "/compliance/fire-risk-assessment",
-      "url": "https://www.entirefm.com/compliance/fire-risk-assessment",
+      "url": "https://www.tafm.co.uk/compliance/fire-risk-assessment",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -771,7 +771,7 @@
     },
     {
       "path": "/compliance/fixed-wire-testing-eicr",
-      "url": "https://www.entirefm.com/compliance/fixed-wire-testing-eicr",
+      "url": "https://www.tafm.co.uk/compliance/fixed-wire-testing-eicr",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -784,7 +784,7 @@
     },
     {
       "path": "/compliance/legionella-water-hygiene",
-      "url": "https://www.entirefm.com/compliance/legionella-water-hygiene",
+      "url": "https://www.tafm.co.uk/compliance/legionella-water-hygiene",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -797,7 +797,7 @@
     },
     {
       "path": "/compliance/lifting-equipment-loler",
-      "url": "https://www.entirefm.com/compliance/lifting-equipment-loler",
+      "url": "https://www.tafm.co.uk/compliance/lifting-equipment-loler",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -810,7 +810,7 @@
     },
     {
       "path": "/compliance/pat-testing",
-      "url": "https://www.entirefm.com/compliance/pat-testing",
+      "url": "https://www.tafm.co.uk/compliance/pat-testing",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -823,7 +823,7 @@
     },
     {
       "path": "/compliance/work-at-height",
-      "url": "https://www.entirefm.com/compliance/work-at-height",
+      "url": "https://www.tafm.co.uk/compliance/work-at-height",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -836,7 +836,7 @@
     },
     {
       "path": "/concierge-services",
-      "url": "https://www.entirefm.com/concierge-services",
+      "url": "https://www.tafm.co.uk/concierge-services",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -849,7 +849,7 @@
     },
     {
       "path": "/construction-facilities-management",
-      "url": "https://www.entirefm.com/construction-facilities-management",
+      "url": "https://www.tafm.co.uk/construction-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -862,7 +862,7 @@
     },
     {
       "path": "/contact-us",
-      "url": "https://www.entirefm.com/contact-us",
+      "url": "https://www.tafm.co.uk/contact-us",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -875,7 +875,7 @@
     },
     {
       "path": "/contract-cleaning",
-      "url": "https://www.entirefm.com/contract-cleaning",
+      "url": "https://www.tafm.co.uk/contract-cleaning",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -888,7 +888,7 @@
     },
     {
       "path": "/contract-cleaning-chesterfield",
-      "url": "https://www.entirefm.com/contract-cleaning-chesterfield",
+      "url": "https://www.tafm.co.uk/contract-cleaning-chesterfield",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -901,7 +901,7 @@
     },
     {
       "path": "/contract-cleaning-leeds",
-      "url": "https://www.entirefm.com/contract-cleaning-leeds",
+      "url": "https://www.tafm.co.uk/contract-cleaning-leeds",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -914,7 +914,7 @@
     },
     {
       "path": "/contract-cleaning-lincoln",
-      "url": "https://www.entirefm.com/contract-cleaning-lincoln",
+      "url": "https://www.tafm.co.uk/contract-cleaning-lincoln",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -927,7 +927,7 @@
     },
     {
       "path": "/contract-cleaning-london",
-      "url": "https://www.entirefm.com/contract-cleaning-london",
+      "url": "https://www.tafm.co.uk/contract-cleaning-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -940,7 +940,7 @@
     },
     {
       "path": "/contract-cleaning-manchester",
-      "url": "https://www.entirefm.com/contract-cleaning-manchester",
+      "url": "https://www.tafm.co.uk/contract-cleaning-manchester",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -953,7 +953,7 @@
     },
     {
       "path": "/contract-cleaning-sheffield",
-      "url": "https://www.entirefm.com/contract-cleaning-sheffield",
+      "url": "https://www.tafm.co.uk/contract-cleaning-sheffield",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -966,7 +966,7 @@
     },
     {
       "path": "/copy-of-helpdesk-registration",
-      "url": "https://www.entirefm.com/copy-of-helpdesk-registration",
+      "url": "https://www.tafm.co.uk/copy-of-helpdesk-registration",
       "routeType": "company",
       "protected": false,
       "indexable": false,
@@ -979,7 +979,7 @@
     },
     {
       "path": "/copy-of-industrial-cleaning",
-      "url": "https://www.entirefm.com/copy-of-industrial-cleaning",
+      "url": "https://www.tafm.co.uk/copy-of-industrial-cleaning",
       "routeType": "service",
       "protected": false,
       "indexable": false,
@@ -992,7 +992,7 @@
     },
     {
       "path": "/copy-of-what-is-facilities-manageme",
-      "url": "https://www.entirefm.com/copy-of-what-is-facilities-manageme",
+      "url": "https://www.tafm.co.uk/copy-of-what-is-facilities-manageme",
       "routeType": "service",
       "protected": false,
       "indexable": false,
@@ -1005,7 +1005,7 @@
     },
     {
       "path": "/derby-facilities-management",
-      "url": "https://www.entirefm.com/derby-facilities-management",
+      "url": "https://www.tafm.co.uk/derby-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1018,7 +1018,7 @@
     },
     {
       "path": "/doncaster-facilities-management",
-      "url": "https://www.entirefm.com/doncaster-facilities-management",
+      "url": "https://www.tafm.co.uk/doncaster-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1031,7 +1031,7 @@
     },
     {
       "path": "/education-cleaning",
-      "url": "https://www.entirefm.com/education-cleaning",
+      "url": "https://www.tafm.co.uk/education-cleaning",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -1044,7 +1044,7 @@
     },
     {
       "path": "/education-facilities-management",
-      "url": "https://www.entirefm.com/education-facilities-management",
+      "url": "https://www.tafm.co.uk/education-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1057,7 +1057,7 @@
     },
     {
       "path": "/emergency-light-testing",
-      "url": "https://www.entirefm.com/emergency-light-testing",
+      "url": "https://www.tafm.co.uk/emergency-light-testing",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -1070,7 +1070,7 @@
     },
     {
       "path": "/employment-portal",
-      "url": "https://www.entirefm.com/employment-portal",
+      "url": "https://www.tafm.co.uk/employment-portal",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -1083,7 +1083,7 @@
     },
     {
       "path": "/external-cleaning-birmingham",
-      "url": "https://www.entirefm.com/external-cleaning-birmingham",
+      "url": "https://www.tafm.co.uk/external-cleaning-birmingham",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -1096,7 +1096,7 @@
     },
     {
       "path": "/external-cleaning-lincoln",
-      "url": "https://www.entirefm.com/external-cleaning-lincoln",
+      "url": "https://www.tafm.co.uk/external-cleaning-lincoln",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -1109,7 +1109,7 @@
     },
     {
       "path": "/external-cleaning-london",
-      "url": "https://www.entirefm.com/external-cleaning-london",
+      "url": "https://www.tafm.co.uk/external-cleaning-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -1122,7 +1122,7 @@
     },
     {
       "path": "/external-cleaning-manchester",
-      "url": "https://www.entirefm.com/external-cleaning-manchester",
+      "url": "https://www.tafm.co.uk/external-cleaning-manchester",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -1135,7 +1135,7 @@
     },
     {
       "path": "/facilities-management-birmingham",
-      "url": "https://www.entirefm.com/facilities-management-birmingham",
+      "url": "https://www.tafm.co.uk/facilities-management-birmingham",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1148,7 +1148,7 @@
     },
     {
       "path": "/facilities-management-blog",
-      "url": "https://www.entirefm.com/facilities-management-blog",
+      "url": "https://www.tafm.co.uk/facilities-management-blog",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -1161,7 +1161,7 @@
     },
     {
       "path": "/facilities-management-bolton",
-      "url": "https://www.entirefm.com/facilities-management-bolton",
+      "url": "https://www.tafm.co.uk/facilities-management-bolton",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1174,7 +1174,7 @@
     },
     {
       "path": "/facilities-management-bradford",
-      "url": "https://www.entirefm.com/facilities-management-bradford",
+      "url": "https://www.tafm.co.uk/facilities-management-bradford",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1187,7 +1187,7 @@
     },
     {
       "path": "/facilities-management-bury",
-      "url": "https://www.entirefm.com/facilities-management-bury",
+      "url": "https://www.tafm.co.uk/facilities-management-bury",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1200,7 +1200,7 @@
     },
     {
       "path": "/facilities-management-chesterfield",
-      "url": "https://www.entirefm.com/facilities-management-chesterfield",
+      "url": "https://www.tafm.co.uk/facilities-management-chesterfield",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1213,7 +1213,7 @@
     },
     {
       "path": "/facilities-management-derby",
-      "url": "https://www.entirefm.com/facilities-management-derby",
+      "url": "https://www.tafm.co.uk/facilities-management-derby",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1226,7 +1226,7 @@
     },
     {
       "path": "/facilities-management-doncaster",
-      "url": "https://www.entirefm.com/facilities-management-doncaster",
+      "url": "https://www.tafm.co.uk/facilities-management-doncaster",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1239,7 +1239,7 @@
     },
     {
       "path": "/facilities-management-for/construction-facilities-management",
-      "url": "https://www.entirefm.com/facilities-management-for/construction-facilities-management",
+      "url": "https://www.tafm.co.uk/facilities-management-for/construction-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1252,7 +1252,7 @@
     },
     {
       "path": "/facilities-management-for/education-%26-schools-facilities-management",
-      "url": "https://www.entirefm.com/facilities-management-for/education-%26-schools-facilities-management",
+      "url": "https://www.tafm.co.uk/facilities-management-for/education-%26-schools-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1265,7 +1265,7 @@
     },
     {
       "path": "/facilities-management-for/healthcare-facilities-management",
-      "url": "https://www.entirefm.com/facilities-management-for/healthcare-facilities-management",
+      "url": "https://www.tafm.co.uk/facilities-management-for/healthcare-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1278,7 +1278,7 @@
     },
     {
       "path": "/facilities-management-for/hotels-%26-resort-facilities-management",
-      "url": "https://www.entirefm.com/facilities-management-for/hotels-%26-resort-facilities-management",
+      "url": "https://www.tafm.co.uk/facilities-management-for/hotels-%26-resort-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1291,7 +1291,7 @@
     },
     {
       "path": "/facilities-management-for/industrial-facilities-management",
-      "url": "https://www.entirefm.com/facilities-management-for/industrial-facilities-management",
+      "url": "https://www.tafm.co.uk/facilities-management-for/industrial-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1304,7 +1304,7 @@
     },
     {
       "path": "/facilities-management-for/leisure-centre-facilities-management",
-      "url": "https://www.entirefm.com/facilities-management-for/leisure-centre-facilities-management",
+      "url": "https://www.tafm.co.uk/facilities-management-for/leisure-centre-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1317,7 +1317,7 @@
     },
     {
       "path": "/facilities-management-for/logistics-%26-distribution-facilities-management",
-      "url": "https://www.entirefm.com/facilities-management-for/logistics-%26-distribution-facilities-management",
+      "url": "https://www.tafm.co.uk/facilities-management-for/logistics-%26-distribution-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1330,7 +1330,7 @@
     },
     {
       "path": "/facilities-management-for/managing-agent-facilities-management",
-      "url": "https://www.entirefm.com/facilities-management-for/managing-agent-facilities-management",
+      "url": "https://www.tafm.co.uk/facilities-management-for/managing-agent-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1343,7 +1343,7 @@
     },
     {
       "path": "/facilities-management-for/offices%2C-corporate-%26-co-working",
-      "url": "https://www.entirefm.com/facilities-management-for/offices%2C-corporate-%26-co-working",
+      "url": "https://www.tafm.co.uk/facilities-management-for/offices%2C-corporate-%26-co-working",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1356,7 +1356,7 @@
     },
     {
       "path": "/facilities-management-for/residential-facilities-management",
-      "url": "https://www.entirefm.com/facilities-management-for/residential-facilities-management",
+      "url": "https://www.tafm.co.uk/facilities-management-for/residential-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1369,7 +1369,7 @@
     },
     {
       "path": "/facilities-management-for/restaurant-%26-hospitality-facilities-management",
-      "url": "https://www.entirefm.com/facilities-management-for/restaurant-%26-hospitality-facilities-management",
+      "url": "https://www.tafm.co.uk/facilities-management-for/restaurant-%26-hospitality-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1382,7 +1382,7 @@
     },
     {
       "path": "/facilities-management-for/retail-%26-shopping-centre-facilities-management",
-      "url": "https://www.entirefm.com/facilities-management-for/retail-%26-shopping-centre-facilities-management",
+      "url": "https://www.tafm.co.uk/facilities-management-for/retail-%26-shopping-centre-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1395,7 +1395,7 @@
     },
     {
       "path": "/facilities-management-for/sports-venue-facilities-management",
-      "url": "https://www.entirefm.com/facilities-management-for/sports-venue-facilities-management",
+      "url": "https://www.tafm.co.uk/facilities-management-for/sports-venue-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1408,7 +1408,7 @@
     },
     {
       "path": "/facilities-management-for/stadium-%26-arena-facilities-management",
-      "url": "https://www.entirefm.com/facilities-management-for/stadium-%26-arena-facilities-management",
+      "url": "https://www.tafm.co.uk/facilities-management-for/stadium-%26-arena-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1421,7 +1421,7 @@
     },
     {
       "path": "/facilities-management-for/warehouse-%26-distribution",
-      "url": "https://www.entirefm.com/facilities-management-for/warehouse-%26-distribution",
+      "url": "https://www.tafm.co.uk/facilities-management-for/warehouse-%26-distribution",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1434,7 +1434,7 @@
     },
     {
       "path": "/facilities-management-glossary",
-      "url": "https://www.entirefm.com/facilities-management-glossary",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1447,7 +1447,7 @@
     },
     {
       "path": "/facilities-management-glossary-birmingham",
-      "url": "https://www.entirefm.com/facilities-management-glossary-birmingham",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-birmingham",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1460,7 +1460,7 @@
     },
     {
       "path": "/facilities-management-glossary-bolton",
-      "url": "https://www.entirefm.com/facilities-management-glossary-bolton",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-bolton",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1473,7 +1473,7 @@
     },
     {
       "path": "/facilities-management-glossary-bradford",
-      "url": "https://www.entirefm.com/facilities-management-glossary-bradford",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-bradford",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1486,7 +1486,7 @@
     },
     {
       "path": "/facilities-management-glossary-bury",
-      "url": "https://www.entirefm.com/facilities-management-glossary-bury",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-bury",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1499,7 +1499,7 @@
     },
     {
       "path": "/facilities-management-glossary-chesterfield",
-      "url": "https://www.entirefm.com/facilities-management-glossary-chesterfield",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-chesterfield",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1512,7 +1512,7 @@
     },
     {
       "path": "/facilities-management-glossary-derby",
-      "url": "https://www.entirefm.com/facilities-management-glossary-derby",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-derby",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1525,7 +1525,7 @@
     },
     {
       "path": "/facilities-management-glossary-doncaster",
-      "url": "https://www.entirefm.com/facilities-management-glossary-doncaster",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-doncaster",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1538,7 +1538,7 @@
     },
     {
       "path": "/facilities-management-glossary-grimsby",
-      "url": "https://www.entirefm.com/facilities-management-glossary-grimsby",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-grimsby",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1551,7 +1551,7 @@
     },
     {
       "path": "/facilities-management-glossary-leeds",
-      "url": "https://www.entirefm.com/facilities-management-glossary-leeds",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-leeds",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1564,7 +1564,7 @@
     },
     {
       "path": "/facilities-management-glossary-lincoln",
-      "url": "https://www.entirefm.com/facilities-management-glossary-lincoln",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-lincoln",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1577,7 +1577,7 @@
     },
     {
       "path": "/facilities-management-glossary-liverpool",
-      "url": "https://www.entirefm.com/facilities-management-glossary-liverpool",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-liverpool",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1590,7 +1590,7 @@
     },
     {
       "path": "/facilities-management-glossary-london",
-      "url": "https://www.entirefm.com/facilities-management-glossary-london",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-london",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1603,7 +1603,7 @@
     },
     {
       "path": "/facilities-management-glossary-manchester",
-      "url": "https://www.entirefm.com/facilities-management-glossary-manchester",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-manchester",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1616,7 +1616,7 @@
     },
     {
       "path": "/facilities-management-glossary-matlock",
-      "url": "https://www.entirefm.com/facilities-management-glossary-matlock",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-matlock",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1629,7 +1629,7 @@
     },
     {
       "path": "/facilities-management-glossary-nottingham",
-      "url": "https://www.entirefm.com/facilities-management-glossary-nottingham",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-nottingham",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1642,7 +1642,7 @@
     },
     {
       "path": "/facilities-management-glossary-oxford",
-      "url": "https://www.entirefm.com/facilities-management-glossary-oxford",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-oxford",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1655,7 +1655,7 @@
     },
     {
       "path": "/facilities-management-glossary-preston",
-      "url": "https://www.entirefm.com/facilities-management-glossary-preston",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-preston",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1668,7 +1668,7 @@
     },
     {
       "path": "/facilities-management-glossary-rotherham",
-      "url": "https://www.entirefm.com/facilities-management-glossary-rotherham",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-rotherham",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1681,7 +1681,7 @@
     },
     {
       "path": "/facilities-management-glossary-sheffield",
-      "url": "https://www.entirefm.com/facilities-management-glossary-sheffield",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-sheffield",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1694,7 +1694,7 @@
     },
     {
       "path": "/facilities-management-glossary-telford",
-      "url": "https://www.entirefm.com/facilities-management-glossary-telford",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-telford",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1707,7 +1707,7 @@
     },
     {
       "path": "/facilities-management-glossary-wigan",
-      "url": "https://www.entirefm.com/facilities-management-glossary-wigan",
+      "url": "https://www.tafm.co.uk/facilities-management-glossary-wigan",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -1720,7 +1720,7 @@
     },
     {
       "path": "/facilities-management-grimsby",
-      "url": "https://www.entirefm.com/facilities-management-grimsby",
+      "url": "https://www.tafm.co.uk/facilities-management-grimsby",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1733,7 +1733,7 @@
     },
     {
       "path": "/facilities-management-in-telford",
-      "url": "https://www.entirefm.com/facilities-management-in-telford",
+      "url": "https://www.tafm.co.uk/facilities-management-in-telford",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1746,7 +1746,7 @@
     },
     {
       "path": "/facilities-management-in-the-midlands",
-      "url": "https://www.entirefm.com/facilities-management-in-the-midlands",
+      "url": "https://www.tafm.co.uk/facilities-management-in-the-midlands",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1759,7 +1759,7 @@
     },
     {
       "path": "/facilities-management-industries",
-      "url": "https://www.entirefm.com/facilities-management-industries",
+      "url": "https://www.tafm.co.uk/facilities-management-industries",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1772,7 +1772,7 @@
     },
     {
       "path": "/facilities-management-leeds",
-      "url": "https://www.entirefm.com/facilities-management-leeds",
+      "url": "https://www.tafm.co.uk/facilities-management-leeds",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1785,7 +1785,7 @@
     },
     {
       "path": "/facilities-management-lincoln",
-      "url": "https://www.entirefm.com/facilities-management-lincoln",
+      "url": "https://www.tafm.co.uk/facilities-management-lincoln",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1798,7 +1798,7 @@
     },
     {
       "path": "/facilities-management-liverpool",
-      "url": "https://www.entirefm.com/facilities-management-liverpool",
+      "url": "https://www.tafm.co.uk/facilities-management-liverpool",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1811,7 +1811,7 @@
     },
     {
       "path": "/facilities-management-london",
-      "url": "https://www.entirefm.com/facilities-management-london",
+      "url": "https://www.tafm.co.uk/facilities-management-london",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1824,7 +1824,7 @@
     },
     {
       "path": "/facilities-management-manchester",
-      "url": "https://www.entirefm.com/facilities-management-manchester",
+      "url": "https://www.tafm.co.uk/facilities-management-manchester",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1837,7 +1837,7 @@
     },
     {
       "path": "/facilities-management-midlands",
-      "url": "https://www.entirefm.com/facilities-management-midlands",
+      "url": "https://www.tafm.co.uk/facilities-management-midlands",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1850,7 +1850,7 @@
     },
     {
       "path": "/facilities-management-nottingham",
-      "url": "https://www.entirefm.com/facilities-management-nottingham",
+      "url": "https://www.tafm.co.uk/facilities-management-nottingham",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1863,7 +1863,7 @@
     },
     {
       "path": "/facilities-management-offices",
-      "url": "https://www.entirefm.com/facilities-management-offices",
+      "url": "https://www.tafm.co.uk/facilities-management-offices",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -1876,7 +1876,7 @@
     },
     {
       "path": "/facilities-management-oxford",
-      "url": "https://www.entirefm.com/facilities-management-oxford",
+      "url": "https://www.tafm.co.uk/facilities-management-oxford",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1889,7 +1889,7 @@
     },
     {
       "path": "/facilities-management-preston",
-      "url": "https://www.entirefm.com/facilities-management-preston",
+      "url": "https://www.tafm.co.uk/facilities-management-preston",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1902,7 +1902,7 @@
     },
     {
       "path": "/facilities-management-rotherham",
-      "url": "https://www.entirefm.com/facilities-management-rotherham",
+      "url": "https://www.tafm.co.uk/facilities-management-rotherham",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1915,7 +1915,7 @@
     },
     {
       "path": "/facilities-management-services",
-      "url": "https://www.entirefm.com/facilities-management-services",
+      "url": "https://www.tafm.co.uk/facilities-management-services",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -1928,7 +1928,7 @@
     },
     {
       "path": "/facilities-management-services-london",
-      "url": "https://www.entirefm.com/facilities-management-services-london",
+      "url": "https://www.tafm.co.uk/facilities-management-services-london",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -1941,7 +1941,7 @@
     },
     {
       "path": "/facilities-management-sheffield",
-      "url": "https://www.entirefm.com/facilities-management-sheffield",
+      "url": "https://www.tafm.co.uk/facilities-management-sheffield",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1954,7 +1954,7 @@
     },
     {
       "path": "/facilities-management-team",
-      "url": "https://www.entirefm.com/facilities-management-team",
+      "url": "https://www.tafm.co.uk/facilities-management-team",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -1967,7 +1967,7 @@
     },
     {
       "path": "/facilities-management-telford",
-      "url": "https://www.entirefm.com/facilities-management-telford",
+      "url": "https://www.tafm.co.uk/facilities-management-telford",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1980,7 +1980,7 @@
     },
     {
       "path": "/facilities-management-wigan",
-      "url": "https://www.entirefm.com/facilities-management-wigan",
+      "url": "https://www.tafm.co.uk/facilities-management-wigan",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -1993,7 +1993,7 @@
     },
     {
       "path": "/fire-emergency-systems",
-      "url": "https://www.entirefm.com/fire-emergency-systems",
+      "url": "https://www.tafm.co.uk/fire-emergency-systems",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -2006,7 +2006,7 @@
     },
     {
       "path": "/fire-emergency-systems-london",
-      "url": "https://www.entirefm.com/fire-emergency-systems-london",
+      "url": "https://www.tafm.co.uk/fire-emergency-systems-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -2019,7 +2019,7 @@
     },
     {
       "path": "/fm-birmingham",
-      "url": "https://www.entirefm.com/fm-birmingham",
+      "url": "https://www.tafm.co.uk/fm-birmingham",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2032,7 +2032,7 @@
     },
     {
       "path": "/fm-bolton",
-      "url": "https://www.entirefm.com/fm-bolton",
+      "url": "https://www.tafm.co.uk/fm-bolton",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2045,7 +2045,7 @@
     },
     {
       "path": "/fm-bradford",
-      "url": "https://www.entirefm.com/fm-bradford",
+      "url": "https://www.tafm.co.uk/fm-bradford",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2058,7 +2058,7 @@
     },
     {
       "path": "/fm-briefing",
-      "url": "https://www.entirefm.com/fm-briefing",
+      "url": "https://www.tafm.co.uk/fm-briefing",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -2071,7 +2071,7 @@
     },
     {
       "path": "/fm-briefing/unsubscribe",
-      "url": "https://www.entirefm.com/fm-briefing/unsubscribe",
+      "url": "https://www.tafm.co.uk/fm-briefing/unsubscribe",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -2084,7 +2084,7 @@
     },
     {
       "path": "/fm-bury",
-      "url": "https://www.entirefm.com/fm-bury",
+      "url": "https://www.tafm.co.uk/fm-bury",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2097,7 +2097,7 @@
     },
     {
       "path": "/fm-chesterfield",
-      "url": "https://www.entirefm.com/fm-chesterfield",
+      "url": "https://www.tafm.co.uk/fm-chesterfield",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2110,7 +2110,7 @@
     },
     {
       "path": "/fm-client-info",
-      "url": "https://www.entirefm.com/fm-client-info",
+      "url": "https://www.tafm.co.uk/fm-client-info",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -2123,7 +2123,7 @@
     },
     {
       "path": "/fm-derby",
-      "url": "https://www.entirefm.com/fm-derby",
+      "url": "https://www.tafm.co.uk/fm-derby",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2136,7 +2136,7 @@
     },
     {
       "path": "/fm-doncaster",
-      "url": "https://www.entirefm.com/fm-doncaster",
+      "url": "https://www.tafm.co.uk/fm-doncaster",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2149,7 +2149,7 @@
     },
     {
       "path": "/fm-grimsby",
-      "url": "https://www.entirefm.com/fm-grimsby",
+      "url": "https://www.tafm.co.uk/fm-grimsby",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2162,7 +2162,7 @@
     },
     {
       "path": "/fm-intelligence",
-      "url": "https://www.entirefm.com/fm-intelligence",
+      "url": "https://www.tafm.co.uk/fm-intelligence",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -2175,7 +2175,7 @@
     },
     {
       "path": "/fm-leeds",
-      "url": "https://www.entirefm.com/fm-leeds",
+      "url": "https://www.tafm.co.uk/fm-leeds",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2188,7 +2188,7 @@
     },
     {
       "path": "/fm-lincoln",
-      "url": "https://www.entirefm.com/fm-lincoln",
+      "url": "https://www.tafm.co.uk/fm-lincoln",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2201,7 +2201,7 @@
     },
     {
       "path": "/fm-liverpool",
-      "url": "https://www.entirefm.com/fm-liverpool",
+      "url": "https://www.tafm.co.uk/fm-liverpool",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2214,7 +2214,7 @@
     },
     {
       "path": "/fm-london",
-      "url": "https://www.entirefm.com/fm-london",
+      "url": "https://www.tafm.co.uk/fm-london",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2227,7 +2227,7 @@
     },
     {
       "path": "/fm-manchester",
-      "url": "https://www.entirefm.com/fm-manchester",
+      "url": "https://www.tafm.co.uk/fm-manchester",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2240,7 +2240,7 @@
     },
     {
       "path": "/fm-matlock",
-      "url": "https://www.entirefm.com/fm-matlock",
+      "url": "https://www.tafm.co.uk/fm-matlock",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2253,7 +2253,7 @@
     },
     {
       "path": "/fm-nottingham",
-      "url": "https://www.entirefm.com/fm-nottingham",
+      "url": "https://www.tafm.co.uk/fm-nottingham",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2266,7 +2266,7 @@
     },
     {
       "path": "/fm-oxford",
-      "url": "https://www.entirefm.com/fm-oxford",
+      "url": "https://www.tafm.co.uk/fm-oxford",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2279,7 +2279,7 @@
     },
     {
       "path": "/fm-preston",
-      "url": "https://www.entirefm.com/fm-preston",
+      "url": "https://www.tafm.co.uk/fm-preston",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2292,7 +2292,7 @@
     },
     {
       "path": "/fm-rotherham",
-      "url": "https://www.entirefm.com/fm-rotherham",
+      "url": "https://www.tafm.co.uk/fm-rotherham",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2305,7 +2305,7 @@
     },
     {
       "path": "/fm-services-sheffield",
-      "url": "https://www.entirefm.com/fm-services-sheffield",
+      "url": "https://www.tafm.co.uk/fm-services-sheffield",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2318,7 +2318,7 @@
     },
     {
       "path": "/fm-sheffield",
-      "url": "https://www.entirefm.com/fm-sheffield",
+      "url": "https://www.tafm.co.uk/fm-sheffield",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2331,7 +2331,7 @@
     },
     {
       "path": "/fm-supply-chain",
-      "url": "https://www.entirefm.com/fm-supply-chain",
+      "url": "https://www.tafm.co.uk/fm-supply-chain",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -2344,7 +2344,7 @@
     },
     {
       "path": "/fm-supply-form",
-      "url": "https://www.entirefm.com/fm-supply-form",
+      "url": "https://www.tafm.co.uk/fm-supply-form",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -2357,7 +2357,7 @@
     },
     {
       "path": "/fm-support-n-contact",
-      "url": "https://www.entirefm.com/fm-support-n-contact",
+      "url": "https://www.tafm.co.uk/fm-support-n-contact",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -2370,7 +2370,7 @@
     },
     {
       "path": "/fm-support-n-contact/facilities-management-glossary",
-      "url": "https://www.entirefm.com/fm-support-n-contact/facilities-management-glossary",
+      "url": "https://www.tafm.co.uk/fm-support-n-contact/facilities-management-glossary",
       "routeType": "glossary",
       "protected": true,
       "indexable": true,
@@ -2383,7 +2383,7 @@
     },
     {
       "path": "/fm-technical-services",
-      "url": "https://www.entirefm.com/fm-technical-services",
+      "url": "https://www.tafm.co.uk/fm-technical-services",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -2396,7 +2396,7 @@
     },
     {
       "path": "/fm-telford",
-      "url": "https://www.entirefm.com/fm-telford",
+      "url": "https://www.tafm.co.uk/fm-telford",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2409,7 +2409,7 @@
     },
     {
       "path": "/fm-wigan",
-      "url": "https://www.entirefm.com/fm-wigan",
+      "url": "https://www.tafm.co.uk/fm-wigan",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2422,7 +2422,7 @@
     },
     {
       "path": "/gates-barriers",
-      "url": "https://www.entirefm.com/gates-barriers",
+      "url": "https://www.tafm.co.uk/gates-barriers",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -2435,7 +2435,7 @@
     },
     {
       "path": "/grimsby-facilities-management",
-      "url": "https://www.entirefm.com/grimsby-facilities-management",
+      "url": "https://www.tafm.co.uk/grimsby-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2448,7 +2448,7 @@
     },
     {
       "path": "/grounds-maintenance",
-      "url": "https://www.entirefm.com/grounds-maintenance",
+      "url": "https://www.tafm.co.uk/grounds-maintenance",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -2461,7 +2461,7 @@
     },
     {
       "path": "/hard-facilities-management-london",
-      "url": "https://www.entirefm.com/hard-facilities-management-london",
+      "url": "https://www.tafm.co.uk/hard-facilities-management-london",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -2474,7 +2474,7 @@
     },
     {
       "path": "/hard-services",
-      "url": "https://www.entirefm.com/hard-services",
+      "url": "https://www.tafm.co.uk/hard-services",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -2487,7 +2487,7 @@
     },
     {
       "path": "/healthcare-facilities-management",
-      "url": "https://www.entirefm.com/healthcare-facilities-management",
+      "url": "https://www.tafm.co.uk/healthcare-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -2500,7 +2500,7 @@
     },
     {
       "path": "/helpdesk",
-      "url": "https://www.entirefm.com/helpdesk",
+      "url": "https://www.tafm.co.uk/helpdesk",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -2513,7 +2513,7 @@
     },
     {
       "path": "/helpdesk-registration",
-      "url": "https://www.entirefm.com/helpdesk-registration",
+      "url": "https://www.tafm.co.uk/helpdesk-registration",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -2526,7 +2526,7 @@
     },
     {
       "path": "/home",
-      "url": "https://www.entirefm.com/home",
+      "url": "https://www.tafm.co.uk/home",
       "routeType": "home",
       "protected": false,
       "indexable": false,
@@ -2539,7 +2539,7 @@
     },
     {
       "path": "/home-1-1",
-      "url": "https://www.entirefm.com/home-1-1",
+      "url": "https://www.tafm.co.uk/home-1-1",
       "routeType": "home",
       "protected": false,
       "indexable": false,
@@ -2552,7 +2552,7 @@
     },
     {
       "path": "/home-1-1-1",
-      "url": "https://www.entirefm.com/home-1-1-1",
+      "url": "https://www.tafm.co.uk/home-1-1-1",
       "routeType": "home",
       "protected": false,
       "indexable": false,
@@ -2565,7 +2565,7 @@
     },
     {
       "path": "/homeab",
-      "url": "https://www.entirefm.com/homeab",
+      "url": "https://www.tafm.co.uk/homeab",
       "routeType": "home",
       "protected": false,
       "indexable": false,
@@ -2578,7 +2578,7 @@
     },
     {
       "path": "/hot-tub-relocation",
-      "url": "https://www.entirefm.com/hot-tub-relocation",
+      "url": "https://www.tafm.co.uk/hot-tub-relocation",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -2591,7 +2591,7 @@
     },
     {
       "path": "/hotel-facilities-management",
-      "url": "https://www.entirefm.com/hotel-facilities-management",
+      "url": "https://www.tafm.co.uk/hotel-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -2604,7 +2604,7 @@
     },
     {
       "path": "/html-sitemap",
-      "url": "https://www.entirefm.com/html-sitemap",
+      "url": "https://www.tafm.co.uk/html-sitemap",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -2617,7 +2617,7 @@
     },
     {
       "path": "/hvac-contractor",
-      "url": "https://www.entirefm.com/hvac-contractor",
+      "url": "https://www.tafm.co.uk/hvac-contractor",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -2630,7 +2630,7 @@
     },
     {
       "path": "/hvac-london",
-      "url": "https://www.entirefm.com/hvac-london",
+      "url": "https://www.tafm.co.uk/hvac-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -2643,7 +2643,7 @@
     },
     {
       "path": "/hvac-manchester",
-      "url": "https://www.entirefm.com/hvac-manchester",
+      "url": "https://www.tafm.co.uk/hvac-manchester",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -2656,7 +2656,7 @@
     },
     {
       "path": "/industrial-cleaning",
-      "url": "https://www.entirefm.com/industrial-cleaning",
+      "url": "https://www.tafm.co.uk/industrial-cleaning",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -2669,7 +2669,7 @@
     },
     {
       "path": "/industrial-cleaning-birmingham",
-      "url": "https://www.entirefm.com/industrial-cleaning-birmingham",
+      "url": "https://www.tafm.co.uk/industrial-cleaning-birmingham",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -2682,7 +2682,7 @@
     },
     {
       "path": "/industrial-cleaning-chesterfield",
-      "url": "https://www.entirefm.com/industrial-cleaning-chesterfield",
+      "url": "https://www.tafm.co.uk/industrial-cleaning-chesterfield",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -2695,7 +2695,7 @@
     },
     {
       "path": "/industrial-cleaning-derby",
-      "url": "https://www.entirefm.com/industrial-cleaning-derby",
+      "url": "https://www.tafm.co.uk/industrial-cleaning-derby",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -2708,7 +2708,7 @@
     },
     {
       "path": "/industrial-cleaning-leeds",
-      "url": "https://www.entirefm.com/industrial-cleaning-leeds",
+      "url": "https://www.tafm.co.uk/industrial-cleaning-leeds",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -2721,7 +2721,7 @@
     },
     {
       "path": "/industrial-cleaning-lincoln",
-      "url": "https://www.entirefm.com/industrial-cleaning-lincoln",
+      "url": "https://www.tafm.co.uk/industrial-cleaning-lincoln",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -2734,7 +2734,7 @@
     },
     {
       "path": "/industrial-cleaning-london",
-      "url": "https://www.entirefm.com/industrial-cleaning-london",
+      "url": "https://www.tafm.co.uk/industrial-cleaning-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -2747,7 +2747,7 @@
     },
     {
       "path": "/industrial-cleaning-manchester",
-      "url": "https://www.entirefm.com/industrial-cleaning-manchester",
+      "url": "https://www.tafm.co.uk/industrial-cleaning-manchester",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -2760,7 +2760,7 @@
     },
     {
       "path": "/industrial-cleaning-nottingham",
-      "url": "https://www.entirefm.com/industrial-cleaning-nottingham",
+      "url": "https://www.tafm.co.uk/industrial-cleaning-nottingham",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -2773,7 +2773,7 @@
     },
     {
       "path": "/industrial-cleaning-sheffield",
-      "url": "https://www.entirefm.com/industrial-cleaning-sheffield",
+      "url": "https://www.tafm.co.uk/industrial-cleaning-sheffield",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -2786,7 +2786,7 @@
     },
     {
       "path": "/industrial-facilities-management",
-      "url": "https://www.entirefm.com/industrial-facilities-management",
+      "url": "https://www.tafm.co.uk/industrial-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -2799,7 +2799,7 @@
     },
     {
       "path": "/industrial-fm-lincoln",
-      "url": "https://www.entirefm.com/industrial-fm-lincoln",
+      "url": "https://www.tafm.co.uk/industrial-fm-lincoln",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2812,7 +2812,7 @@
     },
     {
       "path": "/internal-cleaning",
-      "url": "https://www.entirefm.com/internal-cleaning",
+      "url": "https://www.tafm.co.uk/internal-cleaning",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -2825,7 +2825,7 @@
     },
     {
       "path": "/items",
-      "url": "https://www.entirefm.com/items",
+      "url": "https://www.tafm.co.uk/items",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -2838,7 +2838,7 @@
     },
     {
       "path": "/job-board",
-      "url": "https://www.entirefm.com/job-board",
+      "url": "https://www.tafm.co.uk/job-board",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -2851,7 +2851,7 @@
     },
     {
       "path": "/landmark-facilities-management",
-      "url": "https://www.entirefm.com/landmark-facilities-management",
+      "url": "https://www.tafm.co.uk/landmark-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -2864,7 +2864,7 @@
     },
     {
       "path": "/landscaping",
-      "url": "https://www.entirefm.com/landscaping",
+      "url": "https://www.tafm.co.uk/landscaping",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -2877,7 +2877,7 @@
     },
     {
       "path": "/leeds-facilities-management",
-      "url": "https://www.entirefm.com/leeds-facilities-management",
+      "url": "https://www.tafm.co.uk/leeds-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2890,7 +2890,7 @@
     },
     {
       "path": "/lincoln-facilities-management",
-      "url": "https://www.entirefm.com/lincoln-facilities-management",
+      "url": "https://www.tafm.co.uk/lincoln-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2903,7 +2903,7 @@
     },
     {
       "path": "/lincoln-facilities-management-areas",
-      "url": "https://www.entirefm.com/lincoln-facilities-management-areas",
+      "url": "https://www.tafm.co.uk/lincoln-facilities-management-areas",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2916,7 +2916,7 @@
     },
     {
       "path": "/liverpool-facilities-management",
-      "url": "https://www.entirefm.com/liverpool-facilities-management",
+      "url": "https://www.tafm.co.uk/liverpool-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2929,7 +2929,7 @@
     },
     {
       "path": "/locations",
-      "url": "https://www.entirefm.com/locations",
+      "url": "https://www.tafm.co.uk/locations",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2942,7 +2942,7 @@
     },
     {
       "path": "/locations/birmingham",
-      "url": "https://www.entirefm.com/locations/birmingham",
+      "url": "https://www.tafm.co.uk/locations/birmingham",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2955,7 +2955,7 @@
     },
     {
       "path": "/locations/birmingham/services",
-      "url": "https://www.entirefm.com/locations/birmingham/services",
+      "url": "https://www.tafm.co.uk/locations/birmingham/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -2968,7 +2968,7 @@
     },
     {
       "path": "/locations/bolton",
-      "url": "https://www.entirefm.com/locations/bolton",
+      "url": "https://www.tafm.co.uk/locations/bolton",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -2981,7 +2981,7 @@
     },
     {
       "path": "/locations/bolton/services",
-      "url": "https://www.entirefm.com/locations/bolton/services",
+      "url": "https://www.tafm.co.uk/locations/bolton/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -2994,7 +2994,7 @@
     },
     {
       "path": "/locations/bradford",
-      "url": "https://www.entirefm.com/locations/bradford",
+      "url": "https://www.tafm.co.uk/locations/bradford",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3007,7 +3007,7 @@
     },
     {
       "path": "/locations/bradford/services",
-      "url": "https://www.entirefm.com/locations/bradford/services",
+      "url": "https://www.tafm.co.uk/locations/bradford/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3020,7 +3020,7 @@
     },
     {
       "path": "/locations/bury",
-      "url": "https://www.entirefm.com/locations/bury",
+      "url": "https://www.tafm.co.uk/locations/bury",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3033,7 +3033,7 @@
     },
     {
       "path": "/locations/bury/services",
-      "url": "https://www.entirefm.com/locations/bury/services",
+      "url": "https://www.tafm.co.uk/locations/bury/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3046,7 +3046,7 @@
     },
     {
       "path": "/locations/chesterfield",
-      "url": "https://www.entirefm.com/locations/chesterfield",
+      "url": "https://www.tafm.co.uk/locations/chesterfield",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3059,7 +3059,7 @@
     },
     {
       "path": "/locations/chesterfield/services",
-      "url": "https://www.entirefm.com/locations/chesterfield/services",
+      "url": "https://www.tafm.co.uk/locations/chesterfield/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3072,7 +3072,7 @@
     },
     {
       "path": "/locations/derby",
-      "url": "https://www.entirefm.com/locations/derby",
+      "url": "https://www.tafm.co.uk/locations/derby",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3085,7 +3085,7 @@
     },
     {
       "path": "/locations/derby/services",
-      "url": "https://www.entirefm.com/locations/derby/services",
+      "url": "https://www.tafm.co.uk/locations/derby/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3098,7 +3098,7 @@
     },
     {
       "path": "/locations/doncaster",
-      "url": "https://www.entirefm.com/locations/doncaster",
+      "url": "https://www.tafm.co.uk/locations/doncaster",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3111,7 +3111,7 @@
     },
     {
       "path": "/locations/doncaster/services",
-      "url": "https://www.entirefm.com/locations/doncaster/services",
+      "url": "https://www.tafm.co.uk/locations/doncaster/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3124,7 +3124,7 @@
     },
     {
       "path": "/locations/grimsby",
-      "url": "https://www.entirefm.com/locations/grimsby",
+      "url": "https://www.tafm.co.uk/locations/grimsby",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3137,7 +3137,7 @@
     },
     {
       "path": "/locations/grimsby/services",
-      "url": "https://www.entirefm.com/locations/grimsby/services",
+      "url": "https://www.tafm.co.uk/locations/grimsby/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3150,7 +3150,7 @@
     },
     {
       "path": "/locations/leeds",
-      "url": "https://www.entirefm.com/locations/leeds",
+      "url": "https://www.tafm.co.uk/locations/leeds",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3163,7 +3163,7 @@
     },
     {
       "path": "/locations/leeds/services",
-      "url": "https://www.entirefm.com/locations/leeds/services",
+      "url": "https://www.tafm.co.uk/locations/leeds/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3176,7 +3176,7 @@
     },
     {
       "path": "/locations/lincoln",
-      "url": "https://www.entirefm.com/locations/lincoln",
+      "url": "https://www.tafm.co.uk/locations/lincoln",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3189,7 +3189,7 @@
     },
     {
       "path": "/locations/lincoln/services",
-      "url": "https://www.entirefm.com/locations/lincoln/services",
+      "url": "https://www.tafm.co.uk/locations/lincoln/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3202,7 +3202,7 @@
     },
     {
       "path": "/locations/liverpool",
-      "url": "https://www.entirefm.com/locations/liverpool",
+      "url": "https://www.tafm.co.uk/locations/liverpool",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3215,7 +3215,7 @@
     },
     {
       "path": "/locations/liverpool/services",
-      "url": "https://www.entirefm.com/locations/liverpool/services",
+      "url": "https://www.tafm.co.uk/locations/liverpool/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3228,7 +3228,7 @@
     },
     {
       "path": "/locations/london",
-      "url": "https://www.entirefm.com/locations/london",
+      "url": "https://www.tafm.co.uk/locations/london",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3241,7 +3241,7 @@
     },
     {
       "path": "/locations/london/services",
-      "url": "https://www.entirefm.com/locations/london/services",
+      "url": "https://www.tafm.co.uk/locations/london/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3254,7 +3254,7 @@
     },
     {
       "path": "/locations/manchester",
-      "url": "https://www.entirefm.com/locations/manchester",
+      "url": "https://www.tafm.co.uk/locations/manchester",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3267,7 +3267,7 @@
     },
     {
       "path": "/locations/manchester/services",
-      "url": "https://www.entirefm.com/locations/manchester/services",
+      "url": "https://www.tafm.co.uk/locations/manchester/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3280,7 +3280,7 @@
     },
     {
       "path": "/locations/matlock",
-      "url": "https://www.entirefm.com/locations/matlock",
+      "url": "https://www.tafm.co.uk/locations/matlock",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3293,7 +3293,7 @@
     },
     {
       "path": "/locations/matlock/services",
-      "url": "https://www.entirefm.com/locations/matlock/services",
+      "url": "https://www.tafm.co.uk/locations/matlock/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3306,7 +3306,7 @@
     },
     {
       "path": "/locations/nottingham",
-      "url": "https://www.entirefm.com/locations/nottingham",
+      "url": "https://www.tafm.co.uk/locations/nottingham",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3319,7 +3319,7 @@
     },
     {
       "path": "/locations/nottingham/services",
-      "url": "https://www.entirefm.com/locations/nottingham/services",
+      "url": "https://www.tafm.co.uk/locations/nottingham/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3332,7 +3332,7 @@
     },
     {
       "path": "/locations/oxford",
-      "url": "https://www.entirefm.com/locations/oxford",
+      "url": "https://www.tafm.co.uk/locations/oxford",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3345,7 +3345,7 @@
     },
     {
       "path": "/locations/oxford/services",
-      "url": "https://www.entirefm.com/locations/oxford/services",
+      "url": "https://www.tafm.co.uk/locations/oxford/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3358,7 +3358,7 @@
     },
     {
       "path": "/locations/preston",
-      "url": "https://www.entirefm.com/locations/preston",
+      "url": "https://www.tafm.co.uk/locations/preston",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3371,7 +3371,7 @@
     },
     {
       "path": "/locations/preston/services",
-      "url": "https://www.entirefm.com/locations/preston/services",
+      "url": "https://www.tafm.co.uk/locations/preston/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3384,7 +3384,7 @@
     },
     {
       "path": "/locations/rotherham",
-      "url": "https://www.entirefm.com/locations/rotherham",
+      "url": "https://www.tafm.co.uk/locations/rotherham",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3397,7 +3397,7 @@
     },
     {
       "path": "/locations/rotherham/services",
-      "url": "https://www.entirefm.com/locations/rotherham/services",
+      "url": "https://www.tafm.co.uk/locations/rotherham/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3410,7 +3410,7 @@
     },
     {
       "path": "/locations/sheffield",
-      "url": "https://www.entirefm.com/locations/sheffield",
+      "url": "https://www.tafm.co.uk/locations/sheffield",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3423,7 +3423,7 @@
     },
     {
       "path": "/locations/sheffield/services",
-      "url": "https://www.entirefm.com/locations/sheffield/services",
+      "url": "https://www.tafm.co.uk/locations/sheffield/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3436,7 +3436,7 @@
     },
     {
       "path": "/locations/telford",
-      "url": "https://www.entirefm.com/locations/telford",
+      "url": "https://www.tafm.co.uk/locations/telford",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3449,7 +3449,7 @@
     },
     {
       "path": "/locations/telford/services",
-      "url": "https://www.entirefm.com/locations/telford/services",
+      "url": "https://www.tafm.co.uk/locations/telford/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3462,7 +3462,7 @@
     },
     {
       "path": "/locations/wigan",
-      "url": "https://www.entirefm.com/locations/wigan",
+      "url": "https://www.tafm.co.uk/locations/wigan",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3475,7 +3475,7 @@
     },
     {
       "path": "/locations/wigan/services",
-      "url": "https://www.entirefm.com/locations/wigan/services",
+      "url": "https://www.tafm.co.uk/locations/wigan/services",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3488,7 +3488,7 @@
     },
     {
       "path": "/logistics-facilities-management",
-      "url": "https://www.entirefm.com/logistics-facilities-management",
+      "url": "https://www.tafm.co.uk/logistics-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -3501,7 +3501,7 @@
     },
     {
       "path": "/london-facilities-management",
-      "url": "https://www.entirefm.com/london-facilities-management",
+      "url": "https://www.tafm.co.uk/london-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3514,7 +3514,7 @@
     },
     {
       "path": "/london-facilities-management-areas",
-      "url": "https://www.entirefm.com/london-facilities-management-areas",
+      "url": "https://www.tafm.co.uk/london-facilities-management-areas",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3527,7 +3527,7 @@
     },
     {
       "path": "/manchester-facilities-management",
-      "url": "https://www.entirefm.com/manchester-facilities-management",
+      "url": "https://www.tafm.co.uk/manchester-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3540,7 +3540,7 @@
     },
     {
       "path": "/manchester-facilities-managment",
-      "url": "https://www.entirefm.com/manchester-facilities-managment",
+      "url": "https://www.tafm.co.uk/manchester-facilities-managment",
       "routeType": "service",
       "protected": false,
       "indexable": false,
@@ -3553,7 +3553,7 @@
     },
     {
       "path": "/manchester-office-cleaning",
-      "url": "https://www.entirefm.com/manchester-office-cleaning",
+      "url": "https://www.tafm.co.uk/manchester-office-cleaning",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3566,7 +3566,7 @@
     },
     {
       "path": "/mechanical-electrical",
-      "url": "https://www.entirefm.com/mechanical-electrical",
+      "url": "https://www.tafm.co.uk/mechanical-electrical",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -3579,7 +3579,7 @@
     },
     {
       "path": "/mechanical-electrical-london",
-      "url": "https://www.entirefm.com/mechanical-electrical-london",
+      "url": "https://www.tafm.co.uk/mechanical-electrical-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3592,7 +3592,7 @@
     },
     {
       "path": "/mechanical-electrical/access-control",
-      "url": "https://www.entirefm.com/mechanical-electrical/access-control",
+      "url": "https://www.tafm.co.uk/mechanical-electrical/access-control",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -3605,7 +3605,7 @@
     },
     {
       "path": "/mechanical-electrical/emergency-light-testing",
-      "url": "https://www.entirefm.com/mechanical-electrical/emergency-light-testing",
+      "url": "https://www.tafm.co.uk/mechanical-electrical/emergency-light-testing",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -3618,7 +3618,7 @@
     },
     {
       "path": "/media",
-      "url": "https://www.entirefm.com/media",
+      "url": "https://www.tafm.co.uk/media",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -3631,7 +3631,7 @@
     },
     {
       "path": "/media-digital-displays",
-      "url": "https://www.entirefm.com/media-digital-displays",
+      "url": "https://www.tafm.co.uk/media-digital-displays",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -3644,7 +3644,7 @@
     },
     {
       "path": "/medical-cleaning",
-      "url": "https://www.entirefm.com/medical-cleaning",
+      "url": "https://www.tafm.co.uk/medical-cleaning",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -3657,7 +3657,7 @@
     },
     {
       "path": "/mobile-crane-hire",
-      "url": "https://www.entirefm.com/mobile-crane-hire",
+      "url": "https://www.tafm.co.uk/mobile-crane-hire",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -3670,7 +3670,7 @@
     },
     {
       "path": "/mobile-crane-hire/chesterfield",
-      "url": "https://www.entirefm.com/mobile-crane-hire/chesterfield",
+      "url": "https://www.tafm.co.uk/mobile-crane-hire/chesterfield",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -3683,7 +3683,7 @@
     },
     {
       "path": "/mobile-crane-hire/sheffield",
-      "url": "https://www.entirefm.com/mobile-crane-hire/sheffield",
+      "url": "https://www.tafm.co.uk/mobile-crane-hire/sheffield",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -3696,7 +3696,7 @@
     },
     {
       "path": "/mobile-crane-hire/truck-mount-crane-hire",
-      "url": "https://www.entirefm.com/mobile-crane-hire/truck-mount-crane-hire",
+      "url": "https://www.tafm.co.uk/mobile-crane-hire/truck-mount-crane-hire",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -3709,7 +3709,7 @@
     },
     {
       "path": "/nottingham-facilities-management",
-      "url": "https://www.entirefm.com/nottingham-facilities-management",
+      "url": "https://www.tafm.co.uk/nottingham-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3722,7 +3722,7 @@
     },
     {
       "path": "/office-cleaning",
-      "url": "https://www.entirefm.com/office-cleaning",
+      "url": "https://www.tafm.co.uk/office-cleaning",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -3735,7 +3735,7 @@
     },
     {
       "path": "/office-cleaning-lincoln",
-      "url": "https://www.entirefm.com/office-cleaning-lincoln",
+      "url": "https://www.tafm.co.uk/office-cleaning-lincoln",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3748,7 +3748,7 @@
     },
     {
       "path": "/office-cleaning-london",
-      "url": "https://www.entirefm.com/office-cleaning-london",
+      "url": "https://www.tafm.co.uk/office-cleaning-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -3761,7 +3761,7 @@
     },
     {
       "path": "/oxford-facilities-management",
-      "url": "https://www.entirefm.com/oxford-facilities-management",
+      "url": "https://www.tafm.co.uk/oxford-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -3774,7 +3774,7 @@
     },
     {
       "path": "/plumbing-gas",
-      "url": "https://www.entirefm.com/plumbing-gas",
+      "url": "https://www.tafm.co.uk/plumbing-gas",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -3787,7 +3787,7 @@
     },
     {
       "path": "/portal",
-      "url": "https://www.entirefm.com/portal",
+      "url": "https://www.tafm.co.uk/portal",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -3800,7 +3800,7 @@
     },
     {
       "path": "/portfolio",
-      "url": "https://www.entirefm.com/portfolio",
+      "url": "https://www.tafm.co.uk/portfolio",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -3813,7 +3813,7 @@
     },
     {
       "path": "/post/10-questions-to-ask-ai-fm-software-suppliers",
-      "url": "https://www.entirefm.com/post/10-questions-to-ask-ai-fm-software-suppliers",
+      "url": "https://www.tafm.co.uk/post/10-questions-to-ask-ai-fm-software-suppliers",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -3826,7 +3826,7 @@
     },
     {
       "path": "/post/ai-agents-in-facilities-management",
-      "url": "https://www.entirefm.com/post/ai-agents-in-facilities-management",
+      "url": "https://www.tafm.co.uk/post/ai-agents-in-facilities-management",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -3839,7 +3839,7 @@
     },
     {
       "path": "/post/ai-and-the-future-of-cafm",
-      "url": "https://www.entirefm.com/post/ai-and-the-future-of-cafm",
+      "url": "https://www.tafm.co.uk/post/ai-and-the-future-of-cafm",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -3852,7 +3852,7 @@
     },
     {
       "path": "/post/ai-in-facilities-management-2026",
-      "url": "https://www.entirefm.com/post/ai-in-facilities-management-2026",
+      "url": "https://www.tafm.co.uk/post/ai-in-facilities-management-2026",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -3865,7 +3865,7 @@
     },
     {
       "path": "/post/asset-data-quality-for-fm-ai",
-      "url": "https://www.entirefm.com/post/asset-data-quality-for-fm-ai",
+      "url": "https://www.tafm.co.uk/post/asset-data-quality-for-fm-ai",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -3878,7 +3878,7 @@
     },
     {
       "path": "/post/can-ai-run-an-fm-helpdesk",
-      "url": "https://www.entirefm.com/post/can-ai-run-an-fm-helpdesk",
+      "url": "https://www.tafm.co.uk/post/can-ai-run-an-fm-helpdesk",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -3891,7 +3891,7 @@
     },
     {
       "path": "/post/digital-twins-in-facilities-management",
-      "url": "https://www.entirefm.com/post/digital-twins-in-facilities-management",
+      "url": "https://www.tafm.co.uk/post/digital-twins-in-facilities-management",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -3904,7 +3904,7 @@
     },
     {
       "path": "/post/facilities-management-in-different-sectors-similarities-differences-and-the-need-for-agility",
-      "url": "https://www.entirefm.com/post/facilities-management-in-different-sectors-similarities-differences-and-the-need-for-agility",
+      "url": "https://www.tafm.co.uk/post/facilities-management-in-different-sectors-similarities-differences-and-the-need-for-agility",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -3917,7 +3917,7 @@
     },
     {
       "path": "/post/facilities-management-services-in-lincoln",
-      "url": "https://www.entirefm.com/post/facilities-management-services-in-lincoln",
+      "url": "https://www.tafm.co.uk/post/facilities-management-services-in-lincoln",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -3930,7 +3930,7 @@
     },
     {
       "path": "/post/facilities-management-to-birmingham",
-      "url": "https://www.entirefm.com/post/facilities-management-to-birmingham",
+      "url": "https://www.tafm.co.uk/post/facilities-management-to-birmingham",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -3943,7 +3943,7 @@
     },
     {
       "path": "/post/fm-contract-mobilisation-checklist",
-      "url": "https://www.entirefm.com/post/fm-contract-mobilisation-checklist",
+      "url": "https://www.tafm.co.uk/post/fm-contract-mobilisation-checklist",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -3956,7 +3956,7 @@
     },
     {
       "path": "/post/hard-fm-vs-soft-fm-scope-boundaries",
-      "url": "https://www.entirefm.com/post/hard-fm-vs-soft-fm-scope-boundaries",
+      "url": "https://www.tafm.co.uk/post/hard-fm-vs-soft-fm-scope-boundaries",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -3969,7 +3969,7 @@
     },
     {
       "path": "/post/how-to-change-facilities-management-provider",
-      "url": "https://www.entirefm.com/post/how-to-change-facilities-management-provider",
+      "url": "https://www.tafm.co.uk/post/how-to-change-facilities-management-provider",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -3982,7 +3982,7 @@
     },
     {
       "path": "/post/predictive-maintenance-vs-ppm",
-      "url": "https://www.entirefm.com/post/predictive-maintenance-vs-ppm",
+      "url": "https://www.tafm.co.uk/post/predictive-maintenance-vs-ppm",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -3995,7 +3995,7 @@
     },
     {
       "path": "/post/reactive-maintenance-vs-over-servicing-ppm",
-      "url": "https://www.entirefm.com/post/reactive-maintenance-vs-over-servicing-ppm",
+      "url": "https://www.tafm.co.uk/post/reactive-maintenance-vs-over-servicing-ppm",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -4008,7 +4008,7 @@
     },
     {
       "path": "/post/the-importance-of-regular-maintenance-and-inspections",
-      "url": "https://www.entirefm.com/post/the-importance-of-regular-maintenance-and-inspections",
+      "url": "https://www.tafm.co.uk/post/the-importance-of-regular-maintenance-and-inspections",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -4021,7 +4021,7 @@
     },
     {
       "path": "/post/the-importance-of-regular-maintenance-and-inspections-1",
-      "url": "https://www.entirefm.com/post/the-importance-of-regular-maintenance-and-inspections-1",
+      "url": "https://www.tafm.co.uk/post/the-importance-of-regular-maintenance-and-inspections-1",
       "routeType": "post",
       "protected": false,
       "indexable": false,
@@ -4034,7 +4034,7 @@
     },
     {
       "path": "/post/what-are-hard-services",
-      "url": "https://www.entirefm.com/post/what-are-hard-services",
+      "url": "https://www.tafm.co.uk/post/what-are-hard-services",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -4047,7 +4047,7 @@
     },
     {
       "path": "/post/what-are-hard-services-in-facilities-management",
-      "url": "https://www.entirefm.com/post/what-are-hard-services-in-facilities-management",
+      "url": "https://www.tafm.co.uk/post/what-are-hard-services-in-facilities-management",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -4060,7 +4060,7 @@
     },
     {
       "path": "/post/what-are-hard-services-in-facilities-management-1",
-      "url": "https://www.entirefm.com/post/what-are-hard-services-in-facilities-management-1",
+      "url": "https://www.tafm.co.uk/post/what-are-hard-services-in-facilities-management-1",
       "routeType": "post",
       "protected": false,
       "indexable": false,
@@ -4073,7 +4073,7 @@
     },
     {
       "path": "/post/what-is-an-asset-register-in-fm",
-      "url": "https://www.entirefm.com/post/what-is-an-asset-register-in-fm",
+      "url": "https://www.tafm.co.uk/post/what-is-an-asset-register-in-fm",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -4086,7 +4086,7 @@
     },
     {
       "path": "/post/what-is-facilities-management",
-      "url": "https://www.entirefm.com/post/what-is-facilities-management",
+      "url": "https://www.tafm.co.uk/post/what-is-facilities-management",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -4099,7 +4099,7 @@
     },
     {
       "path": "/post/what-is-facilities-management-1",
-      "url": "https://www.entirefm.com/post/what-is-facilities-management-1",
+      "url": "https://www.tafm.co.uk/post/what-is-facilities-management-1",
       "routeType": "post",
       "protected": false,
       "indexable": false,
@@ -4112,7 +4112,7 @@
     },
     {
       "path": "/post/what-is-facilities-management-1-1",
-      "url": "https://www.entirefm.com/post/what-is-facilities-management-1-1",
+      "url": "https://www.tafm.co.uk/post/what-is-facilities-management-1-1",
       "routeType": "post",
       "protected": false,
       "indexable": false,
@@ -4125,7 +4125,7 @@
     },
     {
       "path": "/post/what-should-be-included-in-a-commercial-ppm-schedule",
-      "url": "https://www.entirefm.com/post/what-should-be-included-in-a-commercial-ppm-schedule",
+      "url": "https://www.tafm.co.uk/post/what-should-be-included-in-a-commercial-ppm-schedule",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -4138,7 +4138,7 @@
     },
     {
       "path": "/post/what-to-include-in-a-monthly-fm-report",
-      "url": "https://www.entirefm.com/post/what-to-include-in-a-monthly-fm-report",
+      "url": "https://www.tafm.co.uk/post/what-to-include-in-a-monthly-fm-report",
       "routeType": "post",
       "protected": true,
       "indexable": true,
@@ -4151,7 +4151,7 @@
     },
     {
       "path": "/ppm",
-      "url": "https://www.entirefm.com/ppm",
+      "url": "https://www.tafm.co.uk/ppm",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4164,7 +4164,7 @@
     },
     {
       "path": "/ppm-birmingham",
-      "url": "https://www.entirefm.com/ppm-birmingham",
+      "url": "https://www.tafm.co.uk/ppm-birmingham",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -4177,7 +4177,7 @@
     },
     {
       "path": "/ppm-leeds",
-      "url": "https://www.entirefm.com/ppm-leeds",
+      "url": "https://www.tafm.co.uk/ppm-leeds",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -4190,7 +4190,7 @@
     },
     {
       "path": "/ppm-london",
-      "url": "https://www.entirefm.com/ppm-london",
+      "url": "https://www.tafm.co.uk/ppm-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -4203,7 +4203,7 @@
     },
     {
       "path": "/ppm-manchester",
-      "url": "https://www.entirefm.com/ppm-manchester",
+      "url": "https://www.tafm.co.uk/ppm-manchester",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -4216,7 +4216,7 @@
     },
     {
       "path": "/ppm-sheffield",
-      "url": "https://www.entirefm.com/ppm-sheffield",
+      "url": "https://www.tafm.co.uk/ppm-sheffield",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -4229,7 +4229,7 @@
     },
     {
       "path": "/pressure-washing",
-      "url": "https://www.entirefm.com/pressure-washing",
+      "url": "https://www.tafm.co.uk/pressure-washing",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4242,7 +4242,7 @@
     },
     {
       "path": "/pressure-washing-birmingham",
-      "url": "https://www.entirefm.com/pressure-washing-birmingham",
+      "url": "https://www.tafm.co.uk/pressure-washing-birmingham",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -4255,7 +4255,7 @@
     },
     {
       "path": "/pressure-washing-lincoln",
-      "url": "https://www.entirefm.com/pressure-washing-lincoln",
+      "url": "https://www.tafm.co.uk/pressure-washing-lincoln",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -4268,7 +4268,7 @@
     },
     {
       "path": "/pressure-washing-london",
-      "url": "https://www.entirefm.com/pressure-washing-london",
+      "url": "https://www.tafm.co.uk/pressure-washing-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -4281,7 +4281,7 @@
     },
     {
       "path": "/pressure-washing-manchester",
-      "url": "https://www.entirefm.com/pressure-washing-manchester",
+      "url": "https://www.tafm.co.uk/pressure-washing-manchester",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -4294,7 +4294,7 @@
     },
     {
       "path": "/pressure-washing-sheffield",
-      "url": "https://www.entirefm.com/pressure-washing-sheffield",
+      "url": "https://www.tafm.co.uk/pressure-washing-sheffield",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -4307,7 +4307,7 @@
     },
     {
       "path": "/preston-facilities-management",
-      "url": "https://www.entirefm.com/preston-facilities-management",
+      "url": "https://www.tafm.co.uk/preston-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -4320,7 +4320,7 @@
     },
     {
       "path": "/privacy-policy",
-      "url": "https://www.entirefm.com/privacy-policy",
+      "url": "https://www.tafm.co.uk/privacy-policy",
       "routeType": "legal",
       "protected": true,
       "indexable": true,
@@ -4333,7 +4333,7 @@
     },
     {
       "path": "/property-manager-fm-services",
-      "url": "https://www.entirefm.com/property-manager-fm-services",
+      "url": "https://www.tafm.co.uk/property-manager-fm-services",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -4346,7 +4346,7 @@
     },
     {
       "path": "/public-sector-facilities-management",
-      "url": "https://www.entirefm.com/public-sector-facilities-management",
+      "url": "https://www.tafm.co.uk/public-sector-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -4359,7 +4359,7 @@
     },
     {
       "path": "/reactive-cleaning-services",
-      "url": "https://www.entirefm.com/reactive-cleaning-services",
+      "url": "https://www.tafm.co.uk/reactive-cleaning-services",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4372,7 +4372,7 @@
     },
     {
       "path": "/reactive-maintenance-london",
-      "url": "https://www.entirefm.com/reactive-maintenance-london",
+      "url": "https://www.tafm.co.uk/reactive-maintenance-london",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -4385,7 +4385,7 @@
     },
     {
       "path": "/residential-cleaning",
-      "url": "https://www.entirefm.com/residential-cleaning",
+      "url": "https://www.tafm.co.uk/residential-cleaning",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4398,7 +4398,7 @@
     },
     {
       "path": "/residential-facilities-management",
-      "url": "https://www.entirefm.com/residential-facilities-management",
+      "url": "https://www.tafm.co.uk/residential-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -4411,7 +4411,7 @@
     },
     {
       "path": "/residential-fm-lincoln",
-      "url": "https://www.entirefm.com/residential-fm-lincoln",
+      "url": "https://www.tafm.co.uk/residential-fm-lincoln",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -4424,7 +4424,7 @@
     },
     {
       "path": "/lobby",
-      "url": "https://www.entirefm.com/lobby",
+      "url": "https://www.tafm.co.uk/lobby",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4437,7 +4437,7 @@
     },
     {
       "path": "/resources",
-      "url": "https://www.entirefm.com/resources",
+      "url": "https://www.tafm.co.uk/resources",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4450,7 +4450,7 @@
     },
     {
       "path": "/resources/ai-in-facilities-management",
-      "url": "https://www.entirefm.com/resources/ai-in-facilities-management",
+      "url": "https://www.tafm.co.uk/resources/ai-in-facilities-management",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4463,7 +4463,7 @@
     },
     {
       "path": "/resources/ai-in-facilities-management/ai-agents",
-      "url": "https://www.entirefm.com/resources/ai-in-facilities-management/ai-agents",
+      "url": "https://www.tafm.co.uk/resources/ai-in-facilities-management/ai-agents",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4476,7 +4476,7 @@
     },
     {
       "path": "/resources/ai-in-facilities-management/ai-cafm",
-      "url": "https://www.entirefm.com/resources/ai-in-facilities-management/ai-cafm",
+      "url": "https://www.tafm.co.uk/resources/ai-in-facilities-management/ai-cafm",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4489,7 +4489,7 @@
     },
     {
       "path": "/resources/ai-in-facilities-management/ai-compliance",
-      "url": "https://www.entirefm.com/resources/ai-in-facilities-management/ai-compliance",
+      "url": "https://www.tafm.co.uk/resources/ai-in-facilities-management/ai-compliance",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4502,7 +4502,7 @@
     },
     {
       "path": "/resources/ai-in-facilities-management/ai-governance",
-      "url": "https://www.entirefm.com/resources/ai-in-facilities-management/ai-governance",
+      "url": "https://www.tafm.co.uk/resources/ai-in-facilities-management/ai-governance",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4515,7 +4515,7 @@
     },
     {
       "path": "/resources/ai-in-facilities-management/ai-helpdesk-work-orders",
-      "url": "https://www.entirefm.com/resources/ai-in-facilities-management/ai-helpdesk-work-orders",
+      "url": "https://www.tafm.co.uk/resources/ai-in-facilities-management/ai-helpdesk-work-orders",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4528,7 +4528,7 @@
     },
     {
       "path": "/resources/ai-in-facilities-management/computer-vision",
-      "url": "https://www.entirefm.com/resources/ai-in-facilities-management/computer-vision",
+      "url": "https://www.tafm.co.uk/resources/ai-in-facilities-management/computer-vision",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4541,7 +4541,7 @@
     },
     {
       "path": "/resources/ai-in-facilities-management/digital-twins",
-      "url": "https://www.entirefm.com/resources/ai-in-facilities-management/digital-twins",
+      "url": "https://www.tafm.co.uk/resources/ai-in-facilities-management/digital-twins",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4554,7 +4554,7 @@
     },
     {
       "path": "/resources/ai-in-facilities-management/energy-optimisation",
-      "url": "https://www.entirefm.com/resources/ai-in-facilities-management/energy-optimisation",
+      "url": "https://www.tafm.co.uk/resources/ai-in-facilities-management/energy-optimisation",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4567,7 +4567,7 @@
     },
     {
       "path": "/resources/ai-in-facilities-management/fm-data-readiness",
-      "url": "https://www.entirefm.com/resources/ai-in-facilities-management/fm-data-readiness",
+      "url": "https://www.tafm.co.uk/resources/ai-in-facilities-management/fm-data-readiness",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4580,7 +4580,7 @@
     },
     {
       "path": "/resources/ai-in-facilities-management/predictive-maintenance",
-      "url": "https://www.entirefm.com/resources/ai-in-facilities-management/predictive-maintenance",
+      "url": "https://www.tafm.co.uk/resources/ai-in-facilities-management/predictive-maintenance",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4593,7 +4593,7 @@
     },
     {
       "path": "/resources/document-vault",
-      "url": "https://www.entirefm.com/resources/document-vault",
+      "url": "https://www.tafm.co.uk/resources/document-vault",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4606,7 +4606,7 @@
     },
     {
       "path": "/resources/guides",
-      "url": "https://www.entirefm.com/resources/guides",
+      "url": "https://www.tafm.co.uk/resources/guides",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4619,7 +4619,7 @@
     },
     {
       "path": "/resources/guides/asset-register-guide",
-      "url": "https://www.entirefm.com/resources/guides/asset-register-guide",
+      "url": "https://www.tafm.co.uk/resources/guides/asset-register-guide",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4632,7 +4632,7 @@
     },
     {
       "path": "/resources/guides/facilities-management-guide",
-      "url": "https://www.entirefm.com/resources/guides/facilities-management-guide",
+      "url": "https://www.tafm.co.uk/resources/guides/facilities-management-guide",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4645,7 +4645,7 @@
     },
     {
       "path": "/resources/guides/fm-tender-guide",
-      "url": "https://www.entirefm.com/resources/guides/fm-tender-guide",
+      "url": "https://www.tafm.co.uk/resources/guides/fm-tender-guide",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4658,7 +4658,7 @@
     },
     {
       "path": "/resources/guides/ppm-guide",
-      "url": "https://www.entirefm.com/resources/guides/ppm-guide",
+      "url": "https://www.tafm.co.uk/resources/guides/ppm-guide",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4671,7 +4671,7 @@
     },
     {
       "path": "/restaurant-facilities-management",
-      "url": "https://www.entirefm.com/restaurant-facilities-management",
+      "url": "https://www.tafm.co.uk/restaurant-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -4684,7 +4684,7 @@
     },
     {
       "path": "/retail-cleaning",
-      "url": "https://www.entirefm.com/retail-cleaning",
+      "url": "https://www.tafm.co.uk/retail-cleaning",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4697,7 +4697,7 @@
     },
     {
       "path": "/retail-facilities-management",
-      "url": "https://www.entirefm.com/retail-facilities-management",
+      "url": "https://www.tafm.co.uk/retail-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -4710,7 +4710,7 @@
     },
     {
       "path": "/retail-fm-lincoln",
-      "url": "https://www.entirefm.com/retail-fm-lincoln",
+      "url": "https://www.tafm.co.uk/retail-fm-lincoln",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -4723,7 +4723,7 @@
     },
     {
       "path": "/rotherham-facilities-management",
-      "url": "https://www.entirefm.com/rotherham-facilities-management",
+      "url": "https://www.tafm.co.uk/rotherham-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -4736,7 +4736,7 @@
     },
     {
       "path": "/safety-critical-emergency-systems",
-      "url": "https://www.entirefm.com/safety-critical-emergency-systems",
+      "url": "https://www.tafm.co.uk/safety-critical-emergency-systems",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4749,7 +4749,7 @@
     },
     {
       "path": "/search",
-      "url": "https://www.entirefm.com/search",
+      "url": "https://www.tafm.co.uk/search",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4762,7 +4762,7 @@
     },
     {
       "path": "/sectors",
-      "url": "https://www.entirefm.com/sectors",
+      "url": "https://www.tafm.co.uk/sectors",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -4775,7 +4775,7 @@
     },
     {
       "path": "/security-services",
-      "url": "https://www.entirefm.com/security-services",
+      "url": "https://www.tafm.co.uk/security-services",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4788,7 +4788,7 @@
     },
     {
       "path": "/service-station-fm",
-      "url": "https://www.entirefm.com/service-station-fm",
+      "url": "https://www.tafm.co.uk/service-station-fm",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -4801,7 +4801,7 @@
     },
     {
       "path": "/services",
-      "url": "https://www.entirefm.com/services",
+      "url": "https://www.tafm.co.uk/services",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -4814,7 +4814,7 @@
     },
     {
       "path": "/services/drone-services",
-      "url": "https://www.entirefm.com/services/drone-services",
+      "url": "https://www.tafm.co.uk/services/drone-services",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4827,7 +4827,7 @@
     },
     {
       "path": "/services/drone-services/aerial-photography-video",
-      "url": "https://www.entirefm.com/services/drone-services/aerial-photography-video",
+      "url": "https://www.tafm.co.uk/services/drone-services/aerial-photography-video",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4840,7 +4840,7 @@
     },
     {
       "path": "/services/drone-services/building-envelope-inspections",
-      "url": "https://www.entirefm.com/services/drone-services/building-envelope-inspections",
+      "url": "https://www.tafm.co.uk/services/drone-services/building-envelope-inspections",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4853,7 +4853,7 @@
     },
     {
       "path": "/services/drone-services/construction-monitoring",
-      "url": "https://www.entirefm.com/services/drone-services/construction-monitoring",
+      "url": "https://www.tafm.co.uk/services/drone-services/construction-monitoring",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4866,7 +4866,7 @@
     },
     {
       "path": "/services/drone-services/digital-twin-3d-capture",
-      "url": "https://www.entirefm.com/services/drone-services/digital-twin-3d-capture",
+      "url": "https://www.tafm.co.uk/services/drone-services/digital-twin-3d-capture",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4879,7 +4879,7 @@
     },
     {
       "path": "/services/drone-services/drone-inspections",
-      "url": "https://www.entirefm.com/services/drone-services/drone-inspections",
+      "url": "https://www.tafm.co.uk/services/drone-services/drone-inspections",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4892,7 +4892,7 @@
     },
     {
       "path": "/services/drone-services/emergency-insurance-surveys",
-      "url": "https://www.entirefm.com/services/drone-services/emergency-insurance-surveys",
+      "url": "https://www.tafm.co.uk/services/drone-services/emergency-insurance-surveys",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4905,7 +4905,7 @@
     },
     {
       "path": "/services/drone-services/roof-inspections",
-      "url": "https://www.entirefm.com/services/drone-services/roof-inspections",
+      "url": "https://www.tafm.co.uk/services/drone-services/roof-inspections",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4918,7 +4918,7 @@
     },
     {
       "path": "/services/drone-services/solar-pv-inspections",
-      "url": "https://www.entirefm.com/services/drone-services/solar-pv-inspections",
+      "url": "https://www.tafm.co.uk/services/drone-services/solar-pv-inspections",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4931,7 +4931,7 @@
     },
     {
       "path": "/services/drone-services/surveying-mapping",
-      "url": "https://www.entirefm.com/services/drone-services/surveying-mapping",
+      "url": "https://www.tafm.co.uk/services/drone-services/surveying-mapping",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4944,7 +4944,7 @@
     },
     {
       "path": "/services/drone-services/thermal-imaging",
-      "url": "https://www.entirefm.com/services/drone-services/thermal-imaging",
+      "url": "https://www.tafm.co.uk/services/drone-services/thermal-imaging",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4957,7 +4957,7 @@
     },
     {
       "path": "/services/drone-services/volumetric-surveys",
-      "url": "https://www.entirefm.com/services/drone-services/volumetric-surveys",
+      "url": "https://www.tafm.co.uk/services/drone-services/volumetric-surveys",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -4970,7 +4970,7 @@
     },
     {
       "path": "/sheffield",
-      "url": "https://www.entirefm.com/sheffield",
+      "url": "https://www.tafm.co.uk/sheffield",
       "routeType": "geographic-service",
       "protected": true,
       "indexable": true,
@@ -4983,7 +4983,7 @@
     },
     {
       "path": "/sheffield-facilities-management",
-      "url": "https://www.entirefm.com/sheffield-facilities-management",
+      "url": "https://www.tafm.co.uk/sheffield-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -4996,7 +4996,7 @@
     },
     {
       "path": "/soft-facilities-management-london",
-      "url": "https://www.entirefm.com/soft-facilities-management-london",
+      "url": "https://www.tafm.co.uk/soft-facilities-management-london",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -5009,7 +5009,7 @@
     },
     {
       "path": "/soft-services",
-      "url": "https://www.entirefm.com/soft-services",
+      "url": "https://www.tafm.co.uk/soft-services",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -5022,7 +5022,7 @@
     },
     {
       "path": "/sport-centre-facilities-management",
-      "url": "https://www.entirefm.com/sport-centre-facilities-management",
+      "url": "https://www.tafm.co.uk/sport-centre-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -5035,7 +5035,7 @@
     },
     {
       "path": "/suppliers",
-      "url": "https://www.entirefm.com/suppliers",
+      "url": "https://www.tafm.co.uk/suppliers",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5048,7 +5048,7 @@
     },
     {
       "path": "/suppliers/apply",
-      "url": "https://www.entirefm.com/suppliers/apply",
+      "url": "https://www.tafm.co.uk/suppliers/apply",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5061,7 +5061,7 @@
     },
     {
       "path": "/suppliers/compliance",
-      "url": "https://www.entirefm.com/suppliers/compliance",
+      "url": "https://www.tafm.co.uk/suppliers/compliance",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5074,7 +5074,7 @@
     },
     {
       "path": "/suppliers/events",
-      "url": "https://www.entirefm.com/suppliers/events",
+      "url": "https://www.tafm.co.uk/suppliers/events",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5087,7 +5087,7 @@
     },
     {
       "path": "/suppliers/faq",
-      "url": "https://www.entirefm.com/suppliers/faq",
+      "url": "https://www.tafm.co.uk/suppliers/faq",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5100,7 +5100,7 @@
     },
     {
       "path": "/suppliers/how-we-work",
-      "url": "https://www.entirefm.com/suppliers/how-we-work",
+      "url": "https://www.tafm.co.uk/suppliers/how-we-work",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5113,7 +5113,7 @@
     },
     {
       "path": "/suppliers/industry-partners",
-      "url": "https://www.entirefm.com/suppliers/industry-partners",
+      "url": "https://www.tafm.co.uk/suppliers/industry-partners",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5126,7 +5126,7 @@
     },
     {
       "path": "/suppliers/innovation",
-      "url": "https://www.entirefm.com/suppliers/innovation",
+      "url": "https://www.tafm.co.uk/suppliers/innovation",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5139,7 +5139,7 @@
     },
     {
       "path": "/suppliers/membership",
-      "url": "https://www.entirefm.com/suppliers/membership",
+      "url": "https://www.tafm.co.uk/suppliers/membership",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5152,7 +5152,7 @@
     },
     {
       "path": "/suppliers/onboarding",
-      "url": "https://www.entirefm.com/suppliers/onboarding",
+      "url": "https://www.tafm.co.uk/suppliers/onboarding",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5165,7 +5165,7 @@
     },
     {
       "path": "/suppliers/partner-network",
-      "url": "https://www.entirefm.com/suppliers/partner-network",
+      "url": "https://www.tafm.co.uk/suppliers/partner-network",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5178,7 +5178,7 @@
     },
     {
       "path": "/suppliers/partner-with-entirefm",
-      "url": "https://www.entirefm.com/suppliers/partner-with-entirefm",
+      "url": "https://www.tafm.co.uk/suppliers/partner-with-entirefm",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5191,7 +5191,7 @@
     },
     {
       "path": "/suppliers/standards",
-      "url": "https://www.entirefm.com/suppliers/standards",
+      "url": "https://www.tafm.co.uk/suppliers/standards",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5204,7 +5204,7 @@
     },
     {
       "path": "/suppliers/sustainability",
-      "url": "https://www.entirefm.com/suppliers/sustainability",
+      "url": "https://www.tafm.co.uk/suppliers/sustainability",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5217,7 +5217,7 @@
     },
     {
       "path": "/suppliers/vetting",
-      "url": "https://www.entirefm.com/suppliers/vetting",
+      "url": "https://www.tafm.co.uk/suppliers/vetting",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5230,7 +5230,7 @@
     },
     {
       "path": "/telford-facilities-management",
-      "url": "https://www.entirefm.com/telford-facilities-management",
+      "url": "https://www.tafm.co.uk/telford-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -5243,7 +5243,7 @@
     },
     {
       "path": "/terms-and-conditions",
-      "url": "https://www.entirefm.com/terms-and-conditions",
+      "url": "https://www.tafm.co.uk/terms-and-conditions",
       "routeType": "legal",
       "protected": true,
       "indexable": true,
@@ -5256,7 +5256,7 @@
     },
     {
       "path": "/tier-one-facilities-management",
-      "url": "https://www.entirefm.com/tier-one-facilities-management",
+      "url": "https://www.tafm.co.uk/tier-one-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -5269,7 +5269,7 @@
     },
     {
       "path": "/tierone-facilities-managment",
-      "url": "https://www.entirefm.com/tierone-facilities-managment",
+      "url": "https://www.tafm.co.uk/tierone-facilities-managment",
       "routeType": "sector",
       "protected": false,
       "indexable": false,
@@ -5282,7 +5282,7 @@
     },
     {
       "path": "/tools",
-      "url": "https://www.entirefm.com/tools",
+      "url": "https://www.tafm.co.uk/tools",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5295,7 +5295,7 @@
     },
     {
       "path": "/tools/compliance-calendar",
-      "url": "https://www.entirefm.com/tools/compliance-calendar",
+      "url": "https://www.tafm.co.uk/tools/compliance-calendar",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5308,7 +5308,7 @@
     },
     {
       "path": "/tools/compliance-checker",
-      "url": "https://www.entirefm.com/tools/compliance-checker",
+      "url": "https://www.tafm.co.uk/tools/compliance-checker",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5321,7 +5321,7 @@
     },
     {
       "path": "/tools/drone-inspection-planner",
-      "url": "https://www.entirefm.com/tools/drone-inspection-planner",
+      "url": "https://www.tafm.co.uk/tools/drone-inspection-planner",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -5334,7 +5334,7 @@
     },
     {
       "path": "/tools/fm-health-check",
-      "url": "https://www.entirefm.com/tools/fm-health-check",
+      "url": "https://www.tafm.co.uk/tools/fm-health-check",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5347,7 +5347,7 @@
     },
     {
       "path": "/tools/contractor-audit",
-      "url": "https://www.entirefm.com/tools/contractor-audit",
+      "url": "https://www.tafm.co.uk/tools/contractor-audit",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5360,7 +5360,7 @@
     },
     {
       "path": "/tools/sla-benchmark",
-      "url": "https://www.entirefm.com/tools/sla-benchmark",
+      "url": "https://www.tafm.co.uk/tools/sla-benchmark",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5373,7 +5373,7 @@
     },
     {
       "path": "/tools/fm-roi-calculator",
-      "url": "https://www.entirefm.com/tools/fm-roi-calculator",
+      "url": "https://www.tafm.co.uk/tools/fm-roi-calculator",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5386,7 +5386,7 @@
     },
     {
       "path": "/tools/capex-planner",
-      "url": "https://www.entirefm.com/tools/capex-planner",
+      "url": "https://www.tafm.co.uk/tools/capex-planner",
       "routeType": "company",
       "protected": false,
       "indexable": true,
@@ -5399,7 +5399,7 @@
     },
     {
       "path": "/tools/ppm-estimator",
-      "url": "https://www.entirefm.com/tools/ppm-estimator",
+      "url": "https://www.tafm.co.uk/tools/ppm-estimator",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5412,7 +5412,7 @@
     },
     {
       "path": "/tools/asset-scanner",
-      "url": "https://www.entirefm.com/tools/asset-scanner",
+      "url": "https://www.tafm.co.uk/tools/asset-scanner",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5425,7 +5425,7 @@
     },
     {
       "path": "/tools/ppm-schedule-builder",
-      "url": "https://www.entirefm.com/tools/ppm-schedule-builder",
+      "url": "https://www.tafm.co.uk/tools/ppm-schedule-builder",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5438,7 +5438,7 @@
     },
     {
       "path": "/transport-facilities-management",
-      "url": "https://www.entirefm.com/transport-facilities-management",
+      "url": "https://www.tafm.co.uk/transport-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -5451,7 +5451,7 @@
     },
     {
       "path": "/truck-mount-crane-hire",
-      "url": "https://www.entirefm.com/truck-mount-crane-hire",
+      "url": "https://www.tafm.co.uk/truck-mount-crane-hire",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -5464,7 +5464,7 @@
     },
     {
       "path": "/vending-supplier",
-      "url": "https://www.entirefm.com/vending-supplier",
+      "url": "https://www.tafm.co.uk/vending-supplier",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -5477,7 +5477,7 @@
     },
     {
       "path": "/warehouse-facilities-management",
-      "url": "https://www.entirefm.com/warehouse-facilities-management",
+      "url": "https://www.tafm.co.uk/warehouse-facilities-management",
       "routeType": "sector",
       "protected": true,
       "indexable": true,
@@ -5490,7 +5490,7 @@
     },
     {
       "path": "/washroom-management",
-      "url": "https://www.entirefm.com/washroom-management",
+      "url": "https://www.tafm.co.uk/washroom-management",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -5503,7 +5503,7 @@
     },
     {
       "path": "/what-is-facilities-management",
-      "url": "https://www.entirefm.com/what-is-facilities-management",
+      "url": "https://www.tafm.co.uk/what-is-facilities-management",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -5516,7 +5516,7 @@
     },
     {
       "path": "/wigan-facilities-management",
-      "url": "https://www.entirefm.com/wigan-facilities-management",
+      "url": "https://www.tafm.co.uk/wigan-facilities-management",
       "routeType": "location",
       "protected": true,
       "indexable": true,
@@ -5529,7 +5529,7 @@
     },
     {
       "path": "/window-cleaning",
-      "url": "https://www.entirefm.com/window-cleaning",
+      "url": "https://www.tafm.co.uk/window-cleaning",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -5542,7 +5542,7 @@
     },
     {
       "path": "/working-at-height-rope-access-bmu",
-      "url": "https://www.entirefm.com/working-at-height-rope-access-bmu",
+      "url": "https://www.tafm.co.uk/working-at-height-rope-access-bmu",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -5555,7 +5555,7 @@
     },
     {
       "path": "/working-at-heights",
-      "url": "https://www.entirefm.com/working-at-heights",
+      "url": "https://www.tafm.co.uk/working-at-heights",
       "routeType": "service",
       "protected": true,
       "indexable": true,
@@ -5568,7 +5568,7 @@
     },
     {
       "path": "/join",
-      "url": "https://www.entirefm.com/join",
+      "url": "https://www.tafm.co.uk/join",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5581,7 +5581,7 @@
     },
     {
       "path": "/sign-in",
-      "url": "https://www.entirefm.com/sign-in",
+      "url": "https://www.tafm.co.uk/sign-in",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5594,7 +5594,7 @@
     },
     {
       "path": "/forgot-password",
-      "url": "https://www.entirefm.com/forgot-password",
+      "url": "https://www.tafm.co.uk/forgot-password",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5607,7 +5607,7 @@
     },
     {
       "path": "/reset-password",
-      "url": "https://www.entirefm.com/reset-password",
+      "url": "https://www.tafm.co.uk/reset-password",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5620,7 +5620,7 @@
     },
     {
       "path": "/verify-email",
-      "url": "https://www.entirefm.com/verify-email",
+      "url": "https://www.tafm.co.uk/verify-email",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5633,7 +5633,7 @@
     },
     {
       "path": "/member/profile",
-      "url": "https://www.entirefm.com/member/profile",
+      "url": "https://www.tafm.co.uk/member/profile",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5646,7 +5646,7 @@
     },
     {
       "path": "/member/settings",
-      "url": "https://www.entirefm.com/member/settings",
+      "url": "https://www.tafm.co.uk/member/settings",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5659,7 +5659,7 @@
     },
     {
       "path": "/legal/community-guidelines",
-      "url": "https://www.entirefm.com/legal/community-guidelines",
+      "url": "https://www.tafm.co.uk/legal/community-guidelines",
       "routeType": "legal",
       "protected": true,
       "indexable": true,
@@ -5672,7 +5672,7 @@
     },
     {
       "path": "/lobby/community",
-      "url": "https://www.entirefm.com/lobby/community",
+      "url": "https://www.tafm.co.uk/lobby/community",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5685,7 +5685,7 @@
     },
     {
       "path": "/lobby/rooms",
-      "url": "https://www.entirefm.com/lobby/rooms",
+      "url": "https://www.tafm.co.uk/lobby/rooms",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5698,7 +5698,7 @@
     },
     {
       "path": "/lobby/search",
-      "url": "https://www.entirefm.com/lobby/search",
+      "url": "https://www.tafm.co.uk/lobby/search",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5711,7 +5711,7 @@
     },
     {
       "path": "/lobby/compliance",
-      "url": "https://www.entirefm.com/lobby/compliance",
+      "url": "https://www.tafm.co.uk/lobby/compliance",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5724,7 +5724,7 @@
     },
     {
       "path": "/lobby/pulse",
-      "url": "https://www.entirefm.com/lobby/pulse",
+      "url": "https://www.tafm.co.uk/lobby/pulse",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5737,7 +5737,7 @@
     },
     {
       "path": "/lobby/events",
-      "url": "https://www.entirefm.com/lobby/events",
+      "url": "https://www.tafm.co.uk/lobby/events",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5750,7 +5750,7 @@
     },
     {
       "path": "/lobby/news",
-      "url": "https://www.entirefm.com/lobby/news",
+      "url": "https://www.tafm.co.uk/lobby/news",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5763,7 +5763,7 @@
     },
     {
       "path": "/lobby/awards",
-      "url": "https://www.entirefm.com/lobby/awards",
+      "url": "https://www.tafm.co.uk/lobby/awards",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5776,7 +5776,7 @@
     },
     {
       "path": "/lobby/members",
-      "url": "https://www.entirefm.com/lobby/members",
+      "url": "https://www.tafm.co.uk/lobby/members",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5789,7 +5789,7 @@
     },
     {
       "path": "/lobby/community/general-fm",
-      "url": "https://www.entirefm.com/lobby/community/general-fm",
+      "url": "https://www.tafm.co.uk/lobby/community/general-fm",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5802,7 +5802,7 @@
     },
     {
       "path": "/lobby/community/compliance-health-safety",
-      "url": "https://www.entirefm.com/lobby/community/compliance-health-safety",
+      "url": "https://www.tafm.co.uk/lobby/community/compliance-health-safety",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5815,7 +5815,7 @@
     },
     {
       "path": "/lobby/community/engineering-me",
-      "url": "https://www.entirefm.com/lobby/community/engineering-me",
+      "url": "https://www.tafm.co.uk/lobby/community/engineering-me",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5828,7 +5828,7 @@
     },
     {
       "path": "/lobby/community/fire-building-safety",
-      "url": "https://www.entirefm.com/lobby/community/fire-building-safety",
+      "url": "https://www.tafm.co.uk/lobby/community/fire-building-safety",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5841,7 +5841,7 @@
     },
     {
       "path": "/lobby/community/water-hygiene",
-      "url": "https://www.entirefm.com/lobby/community/water-hygiene",
+      "url": "https://www.tafm.co.uk/lobby/community/water-hygiene",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5854,7 +5854,7 @@
     },
     {
       "path": "/lobby/community/ppm-asset-management",
-      "url": "https://www.entirefm.com/lobby/community/ppm-asset-management",
+      "url": "https://www.tafm.co.uk/lobby/community/ppm-asset-management",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5867,7 +5867,7 @@
     },
     {
       "path": "/lobby/community/energy-sustainability",
-      "url": "https://www.entirefm.com/lobby/community/energy-sustainability",
+      "url": "https://www.tafm.co.uk/lobby/community/energy-sustainability",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5880,7 +5880,7 @@
     },
     {
       "path": "/lobby/community/cafm-data-technology",
-      "url": "https://www.entirefm.com/lobby/community/cafm-data-technology",
+      "url": "https://www.tafm.co.uk/lobby/community/cafm-data-technology",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5893,7 +5893,7 @@
     },
     {
       "path": "/lobby/community/procurement-contracts",
-      "url": "https://www.entirefm.com/lobby/community/procurement-contracts",
+      "url": "https://www.tafm.co.uk/lobby/community/procurement-contracts",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5906,7 +5906,7 @@
     },
     {
       "path": "/lobby/community/mobilisation",
-      "url": "https://www.entirefm.com/lobby/community/mobilisation",
+      "url": "https://www.tafm.co.uk/lobby/community/mobilisation",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5919,7 +5919,7 @@
     },
     {
       "path": "/lobby/community/workplace-soft-services",
-      "url": "https://www.entirefm.com/lobby/community/workplace-soft-services",
+      "url": "https://www.tafm.co.uk/lobby/community/workplace-soft-services",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5932,7 +5932,7 @@
     },
     {
       "path": "/lobby/community/careers-development",
-      "url": "https://www.entirefm.com/lobby/community/careers-development",
+      "url": "https://www.tafm.co.uk/lobby/community/careers-development",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5945,7 +5945,7 @@
     },
     {
       "path": "/lobby/community/contractor-desk",
-      "url": "https://www.entirefm.com/lobby/community/contractor-desk",
+      "url": "https://www.tafm.co.uk/lobby/community/contractor-desk",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5958,7 +5958,7 @@
     },
     {
       "path": "/lobby/rooms/fm-general",
-      "url": "https://www.entirefm.com/lobby/rooms/fm-general",
+      "url": "https://www.tafm.co.uk/lobby/rooms/fm-general",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5971,7 +5971,7 @@
     },
     {
       "path": "/lobby/rooms/building-safety",
-      "url": "https://www.entirefm.com/lobby/rooms/building-safety",
+      "url": "https://www.tafm.co.uk/lobby/rooms/building-safety",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5984,7 +5984,7 @@
     },
     {
       "path": "/lobby/rooms/engineering-me",
-      "url": "https://www.entirefm.com/lobby/rooms/engineering-me",
+      "url": "https://www.tafm.co.uk/lobby/rooms/engineering-me",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -5997,7 +5997,7 @@
     },
     {
       "path": "/lobby/rooms/fm-technology-ai",
-      "url": "https://www.entirefm.com/lobby/rooms/fm-technology-ai",
+      "url": "https://www.tafm.co.uk/lobby/rooms/fm-technology-ai",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -6010,7 +6010,7 @@
     },
     {
       "path": "/lobby/rooms/contractor-desk",
-      "url": "https://www.entirefm.com/lobby/rooms/contractor-desk",
+      "url": "https://www.tafm.co.uk/lobby/rooms/contractor-desk",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -6023,7 +6023,7 @@
     },
     {
       "path": "/lobby/rooms/careers-mentoring",
-      "url": "https://www.entirefm.com/lobby/rooms/careers-mentoring",
+      "url": "https://www.tafm.co.uk/lobby/rooms/careers-mentoring",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -6036,7 +6036,7 @@
     },
     {
       "path": "/lobby/community/new",
-      "url": "https://www.entirefm.com/lobby/community/new",
+      "url": "https://www.tafm.co.uk/lobby/community/new",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -6049,7 +6049,7 @@
     },
     {
       "path": "/lobby/messages",
-      "url": "https://www.entirefm.com/lobby/messages",
+      "url": "https://www.tafm.co.uk/lobby/messages",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -6062,7 +6062,7 @@
     },
     {
       "path": "/lobby/me",
-      "url": "https://www.entirefm.com/lobby/me",
+      "url": "https://www.tafm.co.uk/lobby/me",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -6075,7 +6075,7 @@
     },
     {
       "path": "/lobby/notifications",
-      "url": "https://www.entirefm.com/lobby/notifications",
+      "url": "https://www.tafm.co.uk/lobby/notifications",
       "routeType": "company",
       "protected": true,
       "indexable": true,
@@ -6088,7 +6088,7 @@
     },
     {
       "path": "/contractor-resources",
-      "url": "https://www.entirefm.com/contractor-resources",
+      "url": "https://www.tafm.co.uk/contractor-resources",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6101,7 +6101,7 @@
     },
     {
       "path": "/contractor-resources/rams",
-      "url": "https://www.entirefm.com/contractor-resources/rams",
+      "url": "https://www.tafm.co.uk/contractor-resources/rams",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6114,7 +6114,7 @@
     },
     {
       "path": "/contractor-resources/rams-template",
-      "url": "https://www.entirefm.com/contractor-resources/rams-template",
+      "url": "https://www.tafm.co.uk/contractor-resources/rams-template",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6127,7 +6127,7 @@
     },
     {
       "path": "/contractor-resources/risk-assessment",
-      "url": "https://www.entirefm.com/contractor-resources/risk-assessment",
+      "url": "https://www.tafm.co.uk/contractor-resources/risk-assessment",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6140,7 +6140,7 @@
     },
     {
       "path": "/contractor-resources/risk-assessment-template",
-      "url": "https://www.entirefm.com/contractor-resources/risk-assessment-template",
+      "url": "https://www.tafm.co.uk/contractor-resources/risk-assessment-template",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6153,7 +6153,7 @@
     },
     {
       "path": "/contractor-resources/method-statement",
-      "url": "https://www.entirefm.com/contractor-resources/method-statement",
+      "url": "https://www.tafm.co.uk/contractor-resources/method-statement",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6166,7 +6166,7 @@
     },
     {
       "path": "/contractor-resources/method-statement-template",
-      "url": "https://www.entirefm.com/contractor-resources/method-statement-template",
+      "url": "https://www.tafm.co.uk/contractor-resources/method-statement-template",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6179,7 +6179,7 @@
     },
     {
       "path": "/contractor-resources/coshh-assessment",
-      "url": "https://www.entirefm.com/contractor-resources/coshh-assessment",
+      "url": "https://www.tafm.co.uk/contractor-resources/coshh-assessment",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6192,7 +6192,7 @@
     },
     {
       "path": "/contractor-resources/contractor-compliance",
-      "url": "https://www.entirefm.com/contractor-resources/contractor-compliance",
+      "url": "https://www.tafm.co.uk/contractor-resources/contractor-compliance",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6205,7 +6205,7 @@
     },
     {
       "path": "/contractors",
-      "url": "https://www.entirefm.com/contractors",
+      "url": "https://www.tafm.co.uk/contractors",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6218,7 +6218,7 @@
     },
     {
       "path": "/contractors/electrical",
-      "url": "https://www.entirefm.com/contractors/electrical",
+      "url": "https://www.tafm.co.uk/contractors/electrical",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6231,7 +6231,7 @@
     },
     {
       "path": "/contractors/mechanical",
-      "url": "https://www.entirefm.com/contractors/mechanical",
+      "url": "https://www.tafm.co.uk/contractors/mechanical",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6244,7 +6244,7 @@
     },
     {
       "path": "/contractors/hvac",
-      "url": "https://www.entirefm.com/contractors/hvac",
+      "url": "https://www.tafm.co.uk/contractors/hvac",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6257,7 +6257,7 @@
     },
     {
       "path": "/contractors/plumbing",
-      "url": "https://www.entirefm.com/contractors/plumbing",
+      "url": "https://www.tafm.co.uk/contractors/plumbing",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6270,7 +6270,7 @@
     },
     {
       "path": "/contractors/roofing",
-      "url": "https://www.entirefm.com/contractors/roofing",
+      "url": "https://www.tafm.co.uk/contractors/roofing",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6283,7 +6283,7 @@
     },
     {
       "path": "/contractors/cleaning",
-      "url": "https://www.entirefm.com/contractors/cleaning",
+      "url": "https://www.tafm.co.uk/contractors/cleaning",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6296,7 +6296,7 @@
     },
     {
       "path": "/contractors/fire-security",
-      "url": "https://www.entirefm.com/contractors/fire-security",
+      "url": "https://www.tafm.co.uk/contractors/fire-security",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6309,7 +6309,7 @@
     },
     {
       "path": "/contractors/grounds-maintenance",
-      "url": "https://www.entirefm.com/contractors/grounds-maintenance",
+      "url": "https://www.tafm.co.uk/contractors/grounds-maintenance",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6322,7 +6322,7 @@
     },
     {
       "path": "/contractors/fabric-maintenance",
-      "url": "https://www.entirefm.com/contractors/fabric-maintenance",
+      "url": "https://www.tafm.co.uk/contractors/fabric-maintenance",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6335,7 +6335,7 @@
     },
     {
       "path": "/contractors/drainage",
-      "url": "https://www.entirefm.com/contractors/drainage",
+      "url": "https://www.tafm.co.uk/contractors/drainage",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6348,7 +6348,7 @@
     },
     {
       "path": "/contractors/locations",
-      "url": "https://www.entirefm.com/contractors/locations",
+      "url": "https://www.tafm.co.uk/contractors/locations",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6361,7 +6361,7 @@
     },
     {
       "path": "/contractors/locations/sheffield",
-      "url": "https://www.entirefm.com/contractors/locations/sheffield",
+      "url": "https://www.tafm.co.uk/contractors/locations/sheffield",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6374,7 +6374,7 @@
     },
     {
       "path": "/contractors/locations/manchester",
-      "url": "https://www.entirefm.com/contractors/locations/manchester",
+      "url": "https://www.tafm.co.uk/contractors/locations/manchester",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6387,7 +6387,7 @@
     },
     {
       "path": "/contractors/locations/leeds",
-      "url": "https://www.entirefm.com/contractors/locations/leeds",
+      "url": "https://www.tafm.co.uk/contractors/locations/leeds",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6400,7 +6400,7 @@
     },
     {
       "path": "/contractors/locations/nottingham",
-      "url": "https://www.entirefm.com/contractors/locations/nottingham",
+      "url": "https://www.tafm.co.uk/contractors/locations/nottingham",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6413,7 +6413,7 @@
     },
     {
       "path": "/contractors/locations/sheffield/electrical",
-      "url": "https://www.entirefm.com/contractors/locations/sheffield/electrical",
+      "url": "https://www.tafm.co.uk/contractors/locations/sheffield/electrical",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6426,7 +6426,7 @@
     },
     {
       "path": "/contractors/locations/sheffield/hvac",
-      "url": "https://www.entirefm.com/contractors/locations/sheffield/hvac",
+      "url": "https://www.tafm.co.uk/contractors/locations/sheffield/hvac",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6439,7 +6439,7 @@
     },
     {
       "path": "/contractors/locations/manchester/mechanical",
-      "url": "https://www.entirefm.com/contractors/locations/manchester/mechanical",
+      "url": "https://www.tafm.co.uk/contractors/locations/manchester/mechanical",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6452,7 +6452,7 @@
     },
     {
       "path": "/contractors/locations/leeds/plumbing",
-      "url": "https://www.entirefm.com/contractors/locations/leeds/plumbing",
+      "url": "https://www.tafm.co.uk/contractors/locations/leeds/plumbing",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6465,7 +6465,7 @@
     },
     {
       "path": "/contractors/locations/nottingham/cleaning",
-      "url": "https://www.entirefm.com/contractors/locations/nottingham/cleaning",
+      "url": "https://www.tafm.co.uk/contractors/locations/nottingham/cleaning",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6478,7 +6478,7 @@
     },
     {
       "path": "/contractor-resources/inspection-checklists",
-      "url": "https://www.entirefm.com/contractor-resources/inspection-checklists",
+      "url": "https://www.tafm.co.uk/contractor-resources/inspection-checklists",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6491,7 +6491,7 @@
     },
     {
       "path": "/contractor-resources/eicr-visual-checklist",
-      "url": "https://www.entirefm.com/contractor-resources/eicr-visual-checklist",
+      "url": "https://www.tafm.co.uk/contractor-resources/eicr-visual-checklist",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6504,7 +6504,7 @@
     },
     {
       "path": "/contractor-resources/fgas-inspection-checklist",
-      "url": "https://www.entirefm.com/contractor-resources/fgas-inspection-checklist",
+      "url": "https://www.tafm.co.uk/contractor-resources/fgas-inspection-checklist",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6517,7 +6517,7 @@
     },
     {
       "path": "/contractor-resources/plantroom-pre-work-checklist",
-      "url": "https://www.entirefm.com/contractor-resources/plantroom-pre-work-checklist",
+      "url": "https://www.tafm.co.uk/contractor-resources/plantroom-pre-work-checklist",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6530,7 +6530,7 @@
     },
     {
       "path": "/contractor-resources/fire-door-inspection-checklist",
-      "url": "https://www.entirefm.com/contractor-resources/fire-door-inspection-checklist",
+      "url": "https://www.tafm.co.uk/contractor-resources/fire-door-inspection-checklist",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6543,7 +6543,7 @@
     },
     {
       "path": "/contractor-tools",
-      "url": "https://www.entirefm.com/contractor-tools",
+      "url": "https://www.tafm.co.uk/contractor-tools",
       "routeType": "resources",
       "protected": false,
       "indexable": true,
@@ -6556,7 +6556,7 @@
     },
     {
       "path": "/contractor-tools/rams-readiness-check",
-      "url": "https://www.entirefm.com/contractor-tools/rams-readiness-check",
+      "url": "https://www.tafm.co.uk/contractor-tools/rams-readiness-check",
       "routeType": "resources",
       "protected": false,
       "indexable": true,
@@ -6569,7 +6569,7 @@
     },
     {
       "path": "/contractor-tools/contractor-compliance-check",
-      "url": "https://www.entirefm.com/contractor-tools/contractor-compliance-check",
+      "url": "https://www.tafm.co.uk/contractor-tools/contractor-compliance-check",
       "routeType": "resources",
       "protected": false,
       "indexable": true,
@@ -6582,7 +6582,7 @@
     },
     {
       "path": "/contractor-tools/contractor-document-checklist",
-      "url": "https://www.entirefm.com/contractor-tools/contractor-document-checklist",
+      "url": "https://www.tafm.co.uk/contractor-tools/contractor-document-checklist",
       "routeType": "resources",
       "protected": false,
       "indexable": true,
@@ -6595,7 +6595,7 @@
     },
     {
       "path": "/contractor-tools/coshh-readiness-check",
-      "url": "https://www.entirefm.com/contractor-tools/coshh-readiness-check",
+      "url": "https://www.tafm.co.uk/contractor-tools/coshh-readiness-check",
       "routeType": "resources",
       "protected": false,
       "indexable": true,
@@ -6608,7 +6608,7 @@
     },
     {
       "path": "/contractor-tools/contractor-onboarding-checklist",
-      "url": "https://www.entirefm.com/contractor-tools/contractor-onboarding-checklist",
+      "url": "https://www.tafm.co.uk/contractor-tools/contractor-onboarding-checklist",
       "routeType": "resources",
       "protected": false,
       "indexable": true,
@@ -6621,7 +6621,7 @@
     },
     {
       "path": "/contractor-tools/job-readiness-check",
-      "url": "https://www.entirefm.com/contractor-tools/job-readiness-check",
+      "url": "https://www.tafm.co.uk/contractor-tools/job-readiness-check",
       "routeType": "resources",
       "protected": false,
       "indexable": true,
@@ -6634,7 +6634,7 @@
     },
     {
       "path": "/contractors/join",
-      "url": "https://www.entirefm.com/contractors/join",
+      "url": "https://www.tafm.co.uk/contractors/join",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6647,7 +6647,7 @@
     },
     {
       "path": "/contractors/find-work",
-      "url": "https://www.entirefm.com/contractors/find-work",
+      "url": "https://www.tafm.co.uk/contractors/find-work",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6660,7 +6660,7 @@
     },
     {
       "path": "/contractors/approved-contractor-network",
-      "url": "https://www.entirefm.com/contractors/approved-contractor-network",
+      "url": "https://www.tafm.co.uk/contractors/approved-contractor-network",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6673,7 +6673,7 @@
     },
     {
       "path": "/contractors/property-management",
-      "url": "https://www.entirefm.com/contractors/property-management",
+      "url": "https://www.tafm.co.uk/contractors/property-management",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6686,7 +6686,7 @@
     },
     {
       "path": "/contractors/commercial-maintenance",
-      "url": "https://www.entirefm.com/contractors/commercial-maintenance",
+      "url": "https://www.tafm.co.uk/contractors/commercial-maintenance",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6699,7 +6699,7 @@
     },
     {
       "path": "/contractors/subcontractor-opportunities",
-      "url": "https://www.entirefm.com/contractors/subcontractor-opportunities",
+      "url": "https://www.tafm.co.uk/contractors/subcontractor-opportunities",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6712,7 +6712,7 @@
     },
     {
       "path": "/contractor-resources/rams/what-are-rams",
-      "url": "https://www.entirefm.com/contractor-resources/rams/what-are-rams",
+      "url": "https://www.tafm.co.uk/contractor-resources/rams/what-are-rams",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6725,7 +6725,7 @@
     },
     {
       "path": "/contractor-resources/rams/how-to-write-rams",
-      "url": "https://www.entirefm.com/contractor-resources/rams/how-to-write-rams",
+      "url": "https://www.tafm.co.uk/contractor-resources/rams/how-to-write-rams",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6738,7 +6738,7 @@
     },
     {
       "path": "/contractor-resources/rams/what-is-a-method-statement",
-      "url": "https://www.entirefm.com/contractor-resources/rams/what-is-a-method-statement",
+      "url": "https://www.tafm.co.uk/contractor-resources/rams/what-is-a-method-statement",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6751,7 +6751,7 @@
     },
     {
       "path": "/contractor-resources/risk-assessments/what-is-a-risk-assessment",
-      "url": "https://www.entirefm.com/contractor-resources/risk-assessments/what-is-a-risk-assessment",
+      "url": "https://www.tafm.co.uk/contractor-resources/risk-assessments/what-is-a-risk-assessment",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6764,7 +6764,7 @@
     },
     {
       "path": "/contractor-resources/risk-assessments/how-to-write-a-risk-assessment",
-      "url": "https://www.entirefm.com/contractor-resources/risk-assessments/how-to-write-a-risk-assessment",
+      "url": "https://www.tafm.co.uk/contractor-resources/risk-assessments/how-to-write-a-risk-assessment",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6777,7 +6777,7 @@
     },
     {
       "path": "/contractor-resources/facilities-management/what-is-facilities-management",
-      "url": "https://www.entirefm.com/contractor-resources/facilities-management/what-is-facilities-management",
+      "url": "https://www.tafm.co.uk/contractor-resources/facilities-management/what-is-facilities-management",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6790,7 +6790,7 @@
     },
     {
       "path": "/contractor-resources/facilities-management/what-is-ppm",
-      "url": "https://www.entirefm.com/contractor-resources/facilities-management/what-is-ppm",
+      "url": "https://www.tafm.co.uk/contractor-resources/facilities-management/what-is-ppm",
       "routeType": "resources",
       "protected": true,
       "indexable": true,
@@ -6803,7 +6803,7 @@
     },
     {
       "path": "/contractor-resources/winning-work/how-to-get-facilities-management-work",
-      "url": "https://www.entirefm.com/contractor-resources/winning-work/how-to-get-facilities-management-work",
+      "url": "https://www.tafm.co.uk/contractor-resources/winning-work/how-to-get-facilities-management-work",
       "routeType": "resources",
       "protected": true,
       "indexable": true,

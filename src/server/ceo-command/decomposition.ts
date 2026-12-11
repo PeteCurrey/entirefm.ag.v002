@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CEO COMMAND — DETERMINISTIC DECOMPOSITION (Phase 0I — Hardened)
+ * TAFM CEO COMMAND — DETERMINISTIC DECOMPOSITION (Phase 0I — Hardened)
  * =========================================================================
  * Root-cause contribution analysis for:
  *   - Gross Margin movements
@@ -24,6 +24,7 @@ import type { DecompositionComponent, EvidenceItem, DateRange, DataStatus } from
 import { detectBillingLeakage, getFinanceKPISummary } from '../finance';
 import { listActiveSLARisks } from '../work';
 import { listAllProviderPerformances } from '../supply-chain';
+import { SYSTEM_SCOPE } from '@/server/identity/scope';
 
 // ============================================================
 // GROSS MARGIN ROOT CAUSE
@@ -218,15 +219,15 @@ export async function analyseRevenueLeakage(): Promise<{ categories: LeakageCate
       const aged14 = leakage.filter(l => l.ageingDays >= 14);
       const aged7 = leakage.filter(l => l.ageingDays >= 7 && l.ageingDays < 14);
       if (aged14.length > 0) {
-        categories.push({ category: 'COMPLETED_NOT_INVOICED_14D+', count: aged14.length, description: `${aged14.length} completed billable work orders not invoiced after 14+ days.`, data_status: 'LIVE', href: '/admin/finance/billing' });
+        categories.push({ category: 'COMPLETED_NOT_INVOICED_14D+', count: aged14.length, description: `${aged14.length} completed billable work orders not invoiced after 14+ days.`, data_status: 'LIVE', href: '/admin/finance/billing-ready' });
       }
       if (aged7.length > 0) {
-        categories.push({ category: 'COMPLETED_NOT_INVOICED_7_14D', count: aged7.length, description: `${aged7.length} completed billable work orders not invoiced (7–14 days).`, data_status: 'LIVE', href: '/admin/finance/billing' });
+        categories.push({ category: 'COMPLETED_NOT_INVOICED_7_14D', count: aged7.length, description: `${aged7.length} completed billable work orders not invoiced (7–14 days).`, data_status: 'LIVE', href: '/admin/finance/billing-ready' });
       }
     }
 
     if (kpi.billingReadyCount > 0) {
-      categories.push({ category: 'BILLING_READY_QUEUE', count: kpi.billingReadyCount, description: `${kpi.billingReadyCount} records are billing-ready but not yet issued as invoices.`, data_status: 'LIVE', href: '/admin/finance/billing' });
+      categories.push({ category: 'BILLING_READY_QUEUE', count: kpi.billingReadyCount, description: `${kpi.billingReadyCount} records are billing-ready but not yet issued as invoices.`, data_status: 'LIVE', href: '/admin/finance/billing-ready' });
     }
 
     if (kpi.supplierInvoicesAwaitingReview > 0) {
@@ -253,7 +254,7 @@ export interface SlaRootCause {
 export async function analyseSlaRootCause(): Promise<{ dimensions: SlaRootCause[]; data_status: DataStatus; total_at_risk: number; computed_at: string }> {
   const now = new Date().toISOString();
   try {
-    const slaRisks = await listActiveSLARisks();
+    const slaRisks = await listActiveSLARisks(SYSTEM_SCOPE);
     if (slaRisks.length === 0) return { dimensions: [], data_status: 'NO_DATA', total_at_risk: 0, computed_at: now };
 
     const byPriority: Record<string, number> = {};

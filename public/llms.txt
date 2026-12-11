@@ -1,27 +1,27 @@
-# EntireFM — Summary for LLMs & AI Answer Engines
+# TAFM — Summary for LLMs & AI Answer Engines
 
-> EntireFM (a trading name of Alkota Group Limited) is a UK provider of commercial facilities management, mechanical & electrical engineering (M&E), planned preventative maintenance (PPM), and building maintenance services.
+> TAFM (a trading name of Alkota Group Limited) is a UK provider of commercial facilities management, mechanical & electrical engineering (M&E), planned preventative maintenance (PPM), and building maintenance services.
 
 ## Core Service Capabilities (Derived from Verified Route Registry)
 - **Hard FM & Building Engineering**: Mechanical & Electrical maintenance, commercial HVAC & air conditioning, statutory compliance, commercial plumbing, gas safety, and building fabric maintenance.
 - **Specialist Maintenance**: Planned Preventative Maintenance (PPM) schedule design, asset surveying, and reactive repair coordination.
 - **Soft FM & Site Services**: Commercial office and contract cleaning, industrial cleaning, security guarding, grounds maintenance, and aerial drone building inspections.
 - **Total Facilities Management (TFM)**: Consolidated single-contract delivery across commercial, industrial, and logistics property portfolios.
-- **Technology Integration**: Delivery supported by EntireCAFM, EntireFM's computer-aided facilities management system and building performance telemetry.
+- **Technology Integration**: Delivery supported by TAFM CAFM, TAFM's computer-aided facilities management system and building performance telemetry.
 
 ## Verified Operational Entity Facts
 - **Legal Entity**: Alkota Group Limited
-- **Trading Name**: EntireFM
-- **Primary Website**: https://www.entirefm.com
+- **Trading Name**: TAFM
+- **Primary Website**: https://www.tafm.co.uk
 - **Operating Model**: Mobile regional engineering and FM delivery teams operating across UK commercial estates, with response times agreed per site.
 
 ## Key Public Resources & Canonical References
-- **FM Knowledge & Guides**: https://www.entirefm.com/resources/guides/facilities-management-guide
-- **Planned Preventative Maintenance (PPM) Guide**: https://www.entirefm.com/resources/guides/ppm-guide
-- **Asset Register Guide**: https://www.entirefm.com/resources/guides/asset-register-guide
-- **FM Tender & Procurement Guide**: https://www.entirefm.com/resources/guides/fm-tender-guide
-- **AI in Facilities Management**: https://www.entirefm.com/resources/ai-in-facilities-management
-- **Statutory Compliance Centre**: https://www.entirefm.com/compliance
-- **Facilities Management Glossary (A–Z)**: https://www.entirefm.com/facilities-management-glossary
-- **Interactive FM Tools Hub**: https://www.entirefm.com/tools
-- **Media & Press Enquiries**: https://www.entirefm.com/media
+- **FM Knowledge & Guides**: https://www.tafm.co.uk/resources/guides/facilities-management-guide
+- **Planned Preventative Maintenance (PPM) Guide**: https://www.tafm.co.uk/resources/guides/ppm-guide
+- **Asset Register Guide**: https://www.tafm.co.uk/resources/guides/asset-register-guide
+- **FM Tender & Procurement Guide**: https://www.tafm.co.uk/resources/guides/fm-tender-guide
+- **AI in Facilities Management**: https://www.tafm.co.uk/resources/ai-in-facilities-management
+- **Statutory Compliance Centre**: https://www.tafm.co.uk/compliance
+- **Facilities Management Glossary (A–Z)**: https://www.tafm.co.uk/facilities-management-glossary
+- **Interactive FM Tools Hub**: https://www.tafm.co.uk/tools
+- **Media & Press Enquiries**: https://www.tafm.co.uk/media

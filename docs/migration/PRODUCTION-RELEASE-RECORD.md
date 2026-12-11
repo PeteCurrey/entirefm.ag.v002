@@ -1,5 +1,5 @@
 # PRODUCTION RELEASE RECORD
-## EntireFM SEO Rebuild — Phase 09
+## TAFM SEO Rebuild — Phase 09
 **Release Identifier:** `entirefm-production-rebuild-2026-08`  
 **Generated:** 2026-08-22  
 **Authority:** Single release seal locking production assets, manifests, and route registries.

@@ -331,7 +331,7 @@ export function TemplatePpmBuilder({ route, content }: TemplateProps) {
       { header: 'Competency Required', accessor: (d) => d.task.recommendedCompetency },
       { header: 'Expected Evidence', accessor: (d) => d.task.evidenceExpected },
     ]);
-    const filename = `EntireFM_PPM_Programme_${(buildingName || 'Estate').replace(/[^a-zA-Z0-9]/g, '_')}.csv`;
+    const filename = `TAFM_PPM_Programme_${(buildingName || 'Estate').replace(/[^a-zA-Z0-9]/g, '_')}.csv`;
     downloadCsvFile(csvContent, filename);
   };
 
@@ -390,7 +390,7 @@ export function TemplatePpmBuilder({ route, content }: TemplateProps) {
           ],
           rows: programmeTasks.map(({ asset, task, quantity }) => [
             `<strong>${asset.name}</strong><br><span style="color:#64748B;font-size:9px;">${quantity > 1 ? `${quantity}x ` : ''}${asset.categoryName}</span>`,
-            `${task.activity}<br><span style="color:#2563EB;font-size:9px;font-family:monospace;">${task.governingBasis}</span>`,
+            `${task.activity}<br><span style="color:#FF7A00;font-size:9px;font-family:monospace;">${task.governingBasis}</span>`,
             task.frequency,
             `<span style="font-weight:700;font-size:9px;">${task.classification.replace(/_/g, ' ')}</span><br><span style="color:#64748B;font-size:8.5px;">${task.statutoryReference}</span>`,
           ]),
@@ -607,8 +607,8 @@ export function TemplatePpmBuilder({ route, content }: TemplateProps) {
               <aside className="lg:col-span-4 border border-slate-200 bg-white p-6 rounded-sm space-y-6 shadow-sm">
                 <div className="relative h-44 w-full rounded-sm overflow-hidden border border-slate-200 shadow-inner">
                   <Image
-                    src="/images/editorial/entirefm-distribution-board-testing-800w.webp"
-                    alt="EntireFM technical engineer inspecting commercial building plant"
+                    src="/images/tafm/tafm-three-phase-eicr-testing.jpg"
+                    alt="TAFM technical engineer inspecting commercial building plant"
                     fill
                     className="object-cover object-center"
                   />
@@ -752,8 +752,8 @@ export function TemplatePpmBuilder({ route, content }: TemplateProps) {
               <aside className="lg:col-span-4 border border-slate-200 bg-white p-6 rounded-sm space-y-6 shadow-sm text-xs">
                 <div className="relative h-36 w-full rounded-sm overflow-hidden border border-slate-200 shadow-inner">
                   <Image
-                    src="/images/editorial/entirefm-access-control-install-800w.webp"
-                    alt="EntireFM technical engineering installations"
+                    src="/images/tafm/tafm-security-access-control.jpg"
+                    alt="TAFM technical engineering installations"
                     fill
                     className="object-cover object-center"
                   />
@@ -1435,7 +1435,7 @@ export function TemplatePpmBuilder({ route, content }: TemplateProps) {
               <ToolConversionCTA
                 toolName="PPM Schedule Builder"
                 heading="Require on-site engineering verification?"
-                subheading="EntireFM mobilises certified engineering teams to survey physical assets, verify condition, and execute planned preventative maintenance under fixed SLAs."
+                subheading="TAFM mobilises certified engineering teams to survey physical assets, verify condition, and execute planned preventative maintenance under fixed SLAs."
                 primaryActionLabel="Request Engineering Survey"
                 primaryActionHref="/contact-us#enquiry"
               />

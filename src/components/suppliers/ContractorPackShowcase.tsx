@@ -24,7 +24,7 @@ interface ContractorPackShowcaseProps {
 
 export function ContractorPackShowcase({
   eyebrow = 'PHYSICAL CREDENTIALS & ONBOARDING PACK',
-  title = 'Official EntireFM Contractor Pack & Verified ID',
+  title = 'Official TAFM Contractor Pack & Verified ID',
   subtitle = 'Every approved network member receives a physical onboarding pack containing their verified operative ID badge, site PPE, contractor handbook, and trade discount card.',
   ctaText = 'Apply to Join the Network',
   ctaHref = '/suppliers/apply',
@@ -49,7 +49,7 @@ export function ContractorPackShowcase({
           <div className="lg:col-span-7 bg-[#FAF9FB] border border-slate-200 rounded-sm p-6 sm:p-8 flex flex-col justify-between shadow-xs">
             <div className="space-y-4">
               <div className="flex items-center justify-between">
-                <span className="text-[10px] font-bold uppercase tracking-widest text-[#EA580C] flex items-center gap-1.5">
+                <span className="text-[10px] font-bold uppercase tracking-widest text-[#FF7A00] flex items-center gap-1.5">
                   <Package className="w-3.5 h-3.5" />
                   PHYSICAL WELCOME PACK
                 </span>
@@ -61,7 +61,7 @@ export function ContractorPackShowcase({
               <div className="relative w-full aspect-[4/3] rounded-sm overflow-hidden border border-slate-200 bg-slate-900">
                 <Image
                   src="/images/contractor-pack/entirefm-contractor-welcome-box.png"
-                  alt="EntireFM Approved Supplier Welcome Pack Box containing handbook, ID card, PPE and partner card"
+                  alt="TAFM Approved Supplier Welcome Pack Box containing handbook, ID card, PPE and partner card"
                   fill
                   sizes="(max-width: 1024px) 100vw, 58vw"
                   className="object-cover object-center"
@@ -73,7 +73,7 @@ export function ContractorPackShowcase({
                   Premium Contractor Welcome Box
                 </h3>
                 <p className="text-xs text-slate-600 font-light leading-relaxed">
-                  Presented in a bespoke EntireFM magnetic-close presentation box. Equips your engineers with official physical credentials and documentation for on-site client attendance.
+                  Presented in a bespoke TAFM magnetic-close presentation box. Equips your engineers with official physical credentials and documentation for on-site client attendance.
                 </p>
               </div>
             </div>
@@ -85,7 +85,7 @@ export function ContractorPackShowcase({
               </div>
               <div className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>Branded EntireFM High-Vis PPE</span>
+                <span>Branded TAFM High-Vis PPE</span>
               </div>
               <div className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
@@ -102,7 +102,7 @@ export function ContractorPackShowcase({
           <div className="lg:col-span-5 bg-[#FAF9FB] border border-slate-200 rounded-sm p-6 sm:p-8 flex flex-col justify-between shadow-xs">
             <div className="space-y-4">
               <div className="flex items-center justify-between">
-                <span className="text-[10px] font-bold uppercase tracking-widest text-[#EA580C] flex items-center gap-1.5">
+                <span className="text-[10px] font-bold uppercase tracking-widest text-[#FF7A00] flex items-center gap-1.5">
                   <ShieldCheck className="w-3.5 h-3.5" />
                   SITE SECURITY CREDENTIAL
                 </span>
@@ -114,7 +114,7 @@ export function ContractorPackShowcase({
               <div className="relative w-full aspect-[4/3] rounded-sm overflow-hidden border border-slate-200 bg-white">
                 <Image
                   src="/images/contractor-pack/entirefm-contractor-id-card-dual.png"
-                  alt="EntireFM Approved Supplier ID Card and Lanyard front and back with QR verification code"
+                  alt="TAFM Approved Supplier ID Card and Lanyard front and back with QR verification code"
                   fill
                   sizes="(max-width: 1024px) 100vw, 42vw"
                   className="object-cover object-center"
@@ -126,14 +126,14 @@ export function ContractorPackShowcase({
                   Approved Supplier ID &amp; Lanyard
                 </h3>
                 <p className="text-xs text-slate-600 font-light leading-relaxed">
-                  High-durability credit-card format ID badge with bespoke EntireFM lanyard. Features photo ID, verified trade discipline, unique supplier ID number, and dynamic QR code.
+                  High-durability credit-card format ID badge with bespoke TAFM lanyard. Features photo ID, verified trade discipline, unique supplier ID number, and dynamic QR code.
                 </p>
               </div>
             </div>
 
             <div className="space-y-2.5 pt-6 border-t border-slate-200/80 mt-6 text-xs text-slate-600 font-light">
               <div className="p-3 bg-white rounded border border-slate-200 flex items-start gap-2.5">
-                <QrCode className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                <QrCode className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                 <div>
                   <strong className="text-slate-900 font-medium">Instant QR Site Validation:</strong> Facility managers and security staff can scan the badge QR code to verify live operative eligibility and insurance standing.
                 </div>
@@ -153,7 +153,7 @@ export function ContractorPackShowcase({
         <div className="p-6 sm:p-8 rounded-sm bg-white border-2 border-slate-900 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-xs">
           <div className="space-y-1">
             <div className="flex items-center gap-2">
-              <Sparkles className="w-4 h-4 text-[#EA580C]" />
+              <Sparkles className="w-4 h-4 text-[#FF7A00]" />
               <span className="text-xs font-bold uppercase tracking-wider text-slate-900">
                 COMPLETE ONBOARDING EXPERIENCE
               </span>

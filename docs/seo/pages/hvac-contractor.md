@@ -12,13 +12,13 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** Commercial HVAC & Air Conditioning Contractor | Entire Facilities Management
+* **Historic Title:** Commercial HVAC & Air Conditioning Contractor | Total Assured Facilities Management
 * **Historic Meta Description:** Comprehensive hvac contractor delivered nationwide across the UK.
 * **Historic H1:** Commercial HVAC & Air Conditioning Contractor
 * **Historic Search Intent:** Target primary commercial and local queries around hvac contractor.
 
 ### Generation 2 (Wix Studio)
-* **Historic Title:** Commercial HVAC & Air Conditioning Contractor | EntireFM
+* **Historic Title:** Commercial HVAC & Air Conditioning Contractor | TAFM
 * **Historic Meta Description:** Professional hvac contractor solutions. Hard FM, PPM, industrial cleaning and 24/7 support.
 * **Historic H1:** Commercial HVAC & Air Conditioning Contractor
 
@@ -43,5 +43,5 @@
 
 ## 3. Future SEO Optimisation (Stage G)
 * Advanced SERP entity enhancement.
-* Live EntireCAFM integration showcase.
+* Live TAFM CAFM integration showcase.
 * High-density localized case study triplets.

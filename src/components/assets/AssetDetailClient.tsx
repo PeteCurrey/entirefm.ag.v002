@@ -212,7 +212,7 @@ export function AssetDetailClient({
             href={`/clients/log-a-job?asset_id=${asset.id}`}
             className="p-3 rounded-xl border border-brand-edge-dark bg-brand-carbon/60 hover:bg-brand-void text-left transition-all group block"
           >
-            <PlusCircle className="w-4 h-4 text-purple-400 group-hover:scale-110 transition-transform mb-1.5" />
+            <PlusCircle className="w-4 h-4 text-brand-electric-bright group-hover:scale-110 transition-transform mb-1.5" />
             <span className="text-xs font-normal text-white block">Raise Work Order</span>
             <span className="text-[10.5px] text-brand-mist/50">Reactive ticket</span>
           </a>

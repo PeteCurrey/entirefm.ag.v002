@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPPLIER APPLICATIONS CANONICAL REPOSITORY
+ * TAFM SUPPLIER APPLICATIONS CANONICAL REPOSITORY
  * =====================================================
  * Single Source of Truth for:
  * 1. Supplier Application Queue & Filtering (Supabase-backed + memory-fallback)
@@ -412,7 +412,7 @@ export async function approveSupplierApplicationAndActivateProvider(params: {
 
       if (existingOrg) {
         canonicalOrgId = existingOrg.id;
-        await dbQuery(`organisations?id=eq.${canonicalOrgId}`, {
+        await dbQuery(`organisations?id=eq.${encodeURIComponent(canonicalOrgId)}`, {
           method: 'PATCH',
           body: {
             org_type: 'CONTRACTOR',
@@ -446,14 +446,14 @@ export async function approveSupplierApplicationAndActivateProvider(params: {
       // 4. Create / Update provider_organisations record
       if (canonicalOrgId) {
         const { data: existingProv } = await dbQuery<any[]>(
-          `provider_organisations?organisation_id=eq.${canonicalOrgId}&limit=1`
+          `provider_organisations?organisation_id=eq.${encodeURIComponent(canonicalOrgId)}&limit=1`
         );
 
         const primaryTrade = params.approvedServices[0]?.service_name || params.approvedServices[0]?.service_slug || 'General Maintenance';
 
         if (existingProv && existingProv.length > 0) {
           providerOrgId = existingProv[0].id;
-          await dbQuery(`provider_organisations?id=eq.${providerOrgId}`, {
+          await dbQuery(`provider_organisations?id=eq.${encodeURIComponent(providerOrgId)}`, {
             method: 'PATCH',
             body: {
               tier: 'APPROVED',
@@ -492,7 +492,7 @@ export async function approveSupplierApplicationAndActivateProvider(params: {
         // 4.2 Create / Ensure provider_locations HQ depot with geocoding
         try {
           const { data: existingLocs } = await dbQuery<any[]>(
-            `provider_locations?provider_org_id=eq.${canonicalOrgId}&limit=1`
+            `provider_locations?provider_org_id=eq.${encodeURIComponent(canonicalOrgId)}&limit=1`
           );
           if (!existingLocs || existingLocs.length === 0) {
             const addr = existingOrg?.address_json || {};

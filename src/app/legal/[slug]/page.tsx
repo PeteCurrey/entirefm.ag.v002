@@ -25,22 +25,22 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   if (!policy) {
     return {
-      title: 'Policy Not Found | EntireFM',
+      title: 'Policy Not Found | TAFM',
       robots: { index: false, follow: false },
     };
   }
 
   return {
-    title: `${policy.title} | EntireFM Legal & Governance`,
+    title: `${policy.title} | TAFM Legal & Governance`,
     description: policy.metaDescription,
     alternates: {
-      canonical: `https://www.entirefm.com/legal/${slug}`,
+      canonical: `https://www.tafm.co.uk/legal/${slug}`,
     },
     openGraph: {
-      title: `${policy.title} | EntireFM Legal & Governance`,
+      title: `${policy.title} | TAFM Legal & Governance`,
       description: policy.metaDescription,
       type: 'article',
-      url: `https://www.entirefm.com/legal/${slug}`,
+      url: `https://www.tafm.co.uk/legal/${slug}`,
     },
   };
 }

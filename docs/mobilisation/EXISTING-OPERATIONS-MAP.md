@@ -1,7 +1,7 @@
 # EntireOperations Operational Mapping & Mobilisation Preflight Reconciliation
 
 ## Executive Summary
-This document reconciles all existing operational primitives in EntireCAFM and maps them to the Won Contract &rarr; Mobilisation Engine to ensure **zero duplicate schemas**.
+This document reconciles all existing operational primitives in TAFM CAFM and maps them to the Won Contract &rarr; Mobilisation Engine to ensure **zero duplicate schemas**.
 
 ---
 

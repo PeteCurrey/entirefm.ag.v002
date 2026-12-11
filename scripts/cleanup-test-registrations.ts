@@ -6,7 +6,7 @@
  *
  * Test accounts confirmed by:
  *   - Synthetic email: contractor-1787771544651@example.co.uk (machine-generated)
- *   - Owner email: petecurrey@gmail.com (EntireFM operator account)
+ *   - Owner email: petecurrey@gmail.com (TAFM operator account)
  *   - Created: 2026-08-26 (day before genuine contractor signups)
  *   - Org names: "Apex Mechanical Services 1787771545644 Ltd", "Test Company Limited"
  *
@@ -141,7 +141,7 @@ async function resetFireJet() {
 
 async function main() {
   console.log('\n================================================================');
-  console.log('ENTIREFM — PRODUCTION DATA CLEANUP');
+  console.log('TAFM — PRODUCTION DATA CLEANUP');
   console.log(`Mode: ${DRY_RUN ? 'DRY RUN (no changes)' : 'LIVE — WRITING TO PRODUCTION DB'}`);
   console.log('================================================================');
 

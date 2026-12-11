@@ -20,10 +20,10 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Data Subject Rights Centre (UK GDPR) | EntireFM',
+  title: { absolute: 'Data Subject Rights Centre (UK GDPR) | TAFM' },
   description: 'Exercise your statutory data protection rights under UK GDPR and the Data Protection Act 2018: Subject Access Requests (SAR), rectification, erasure, and objection.',
   alternates: {
-    canonical: 'https://www.entirefm.com/legal/data-rights',
+    canonical: 'https://www.tafm.co.uk/legal/data-rights',
   },
 };
 
@@ -86,7 +86,7 @@ export default function DataSubjectRightsPage() {
           2. Your Rights Under UK GDPR & Data Protection Act 2018
         </h2>
         <p className="text-slate-700 leading-relaxed text-sm">
-          Under UK data protection law, you have specific enforceable rights regarding how EntireFM collects, stores, and processes your personal data:
+          Under UK data protection law, you have specific enforceable rights regarding how TAFM collects, stores, and processes your personal data:
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -106,7 +106,7 @@ export default function DataSubjectRightsPage() {
               Right to Rectification (Article 16)
             </div>
             <p className="text-xs text-slate-600 leading-relaxed">
-              Require EntireFM to correct inaccurate personal data without undue delay or complete incomplete records across CAFM, contractor, and client portals.
+              Require TAFM to correct inaccurate personal data without undue delay or complete incomplete records across CAFM, contractor, and client portals.
             </p>
           </div>
 
@@ -156,7 +156,7 @@ export default function DataSubjectRightsPage() {
               Automated Decision-Making & AI Profiling Rights (Article 22)
             </div>
             <p className="text-xs text-slate-600 leading-relaxed">
-              EntireFM does not conduct fully automated decision-making that produces legal or similarly significant effects. All AI-assisted triage, contractor recommendation, and predictive maintenance schedules remain subject to human operational review. Data subjects retain the right to obtain human intervention and contest any algorithmic recommendation.
+              TAFM does not conduct fully automated decision-making that produces legal or similarly significant effects. All AI-assisted triage, contractor recommendation, and predictive maintenance schedules remain subject to human operational review. Data subjects retain the right to obtain human intervention and contest any algorithmic recommendation.
             </p>
           </div>
         </div>
@@ -170,7 +170,7 @@ export default function DataSubjectRightsPage() {
         
         <LegalCallout type="statutory" title="Statutory 1-Month Timeframe">
           <p className="text-xs text-slate-700 leading-relaxed">
-            In accordance with UK GDPR Article 12(3), EntireFM provides information on action taken on your request without undue delay and at the latest within <strong>one calendar month</strong> of receipt. Where requests are complex or numerous, this period may be extended by up to two further months with formal written notice explaining reasons within the initial month.
+            In accordance with UK GDPR Article 12(3), TAFM provides information on action taken on your request without undue delay and at the latest within <strong>one calendar month</strong> of receipt. Where requests are complex or numerous, this period may be extended by up to two further months with formal written notice explaining reasons within the initial month.
           </p>
         </LegalCallout>
 
@@ -180,7 +180,7 @@ export default function DataSubjectRightsPage() {
             Security & Identity Verification
           </h3>
           <p className="text-xs text-slate-600 leading-relaxed">
-            To safeguard personal data against unlawful disclosure, EntireFM may request reasonable evidence to confirm your identity (such as proof of address or government-issued photo identification) before releasing records. The statutory 1-month clock begins once satisfactory identity verification has been received.
+            To safeguard personal data against unlawful disclosure, TAFM may request reasonable evidence to confirm your identity (such as proof of address or government-issued photo identification) before releasing records. The statutory 1-month clock begins once satisfactory identity verification has been received.
           </p>
         </div>
       </section>
@@ -191,13 +191,13 @@ export default function DataSubjectRightsPage() {
           4. Direct Marketing & B2B Prospecting Objection
         </h2>
         <p className="text-slate-700 leading-relaxed text-sm">
-          EntireFM conducts targeted B2B business outreach in accordance with UK GDPR legitimate interests and Privacy and Electronic Communications Regulations (PECR). If you do not wish to receive communications regarding our facilities management services:
+          TAFM conducts targeted B2B business outreach in accordance with UK GDPR legitimate interests and Privacy and Electronic Communications Regulations (PECR). If you do not wish to receive communications regarding our facilities management services:
         </p>
 
         <ul className="list-disc pl-5 space-y-2 text-sm text-slate-600">
           <li>Select <strong>Right to Object (Article 21)</strong> in the portal form above;</li>
           <li>Click the unsubscribe link present in every marketing email; or</li>
-          <li>Email <code className="text-xs bg-slate-100 px-1 py-0.5 rounded font-normal">opt-out@entirefm.com</code> with your domain/email.</li>
+          <li>Email <code className="text-xs bg-slate-100 px-1 py-0.5 rounded font-normal">opt-out@tafm.co.uk</code> with your domain/email.</li>
         </ul>
         <p className="text-xs text-slate-600 bg-slate-50 p-3 rounded-lg border border-slate-200">
           Your email address will be placed on our permanent suppression list within 24 business hours to ensure no future prospecting contacts are initiated.
@@ -212,7 +212,7 @@ export default function DataSubjectRightsPage() {
 
         <LegalCallout type="statutory" title="Information Commissioner’s Office (ICO)">
           <p className="text-xs text-slate-700 leading-relaxed">
-            If you are not satisfied with how EntireFM has responded to your data subject rights request or believe our data processing fails to comply with data protection legislation, you have the right to lodge a complaint directly with the UK supervisory authority:
+            If you are not satisfied with how TAFM has responded to your data subject rights request or believe our data processing fails to comply with data protection legislation, you have the right to lodge a complaint directly with the UK supervisory authority:
           </p>
           <ul className="list-disc pl-4 mt-2 space-y-1 text-xs text-slate-700">
             <li><strong>Authority:</strong> Information Commissioner’s Office (ICO)</li>

@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/external-cleaning-london",
-  "title": "External Cleaning London | Facade & Cladding Jet Washing | Entire FM",
+  "title": "External Cleaning London | Facade & Cladding Jet Washing | TAFM",
   "metaDescription": "Professional contract cleaning across London and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
   "h1": "External Facade, Cladding & Grounds Cleaning in London",
   "eyebrow": "London Regional Service Area",
   "heroIntro": "Professional, reliable contract cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout London and surrounding business corridors.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-building-safety-facade.jpg",
   "historicIntent": "Historic commercial search intent for external cleaning london",
   "primaryIntent": "external cleaning london services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Reliable Contract Cleaning Solutions Across London",
-      "body": "Maintaining high workplace presentation and hygiene standards in London requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+      "body": "Maintaining high workplace presentation and hygiene standards in London requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
     }
   ],
   "capabilities": [

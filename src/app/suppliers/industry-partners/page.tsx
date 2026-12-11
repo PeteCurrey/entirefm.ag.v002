@@ -21,9 +21,9 @@ import {
 import { generateRouteMetadata } from '@/lib/metadata/generate-metadata';
 
 export const metadata: Metadata = generateRouteMetadata('/suppliers/industry-partners', {
-  title: 'Industry & OEM Technology Alliances | Equipment Manufacturers | EntireFM',
+  title: 'Industry & OEM Technology Alliances | Equipment Manufacturers | TAFM',
   description:
-    'Partner with EntireFM as an equipment manufacturer, OEM, or building technology provider. Direct factory warranty preservation, genuine spare parts, and pilot trials across live UK estates.',
+    'Partner with TAFM as an equipment manufacturer, OEM, or building technology provider. Direct factory warranty preservation, genuine spare parts, and pilot trials across live UK estates.',
 });
 
 export default function IndustryPartnersPublicPage() {
@@ -44,8 +44,8 @@ export default function IndustryPartnersPublicPage() {
           title="Bring better ideas"
           subtitle="into real buildings."
           intro="We collaborate directly with equipment manufacturers, controls vendors, IoT sensor developers, and smart FM innovators to optimize asset lifecycles, preserve warranties, and maximize energy efficiency across live UK estates."
-          imageSrc="/images/editorial/entirefm-hvac-refrigerant-check-2000w.webp"
-          imageAlt="EntireFM engineering directors collaborating with OEM chiller manufacturer technicians"
+          imageSrc="/images/tafm/tafm-refrigerant-gauges.jpg"
+          imageAlt="TAFM engineering directors collaborating with OEM chiller manufacturer technicians"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Explore OEM Collaboration', href: '/suppliers/apply' }}
           secondaryCta={{ label: 'View Supplier Events', href: '/suppliers/events' }}
@@ -73,7 +73,7 @@ export default function IndustryPartnersPublicPage() {
                   Protecting Manufacturer Warranties on Critical Commercial Assets
                 </h2>
                 <p className="text-sm sm:text-base text-slate-300 font-light leading-relaxed">
-                  Too often, non-certified third-party contractors void manufacturer warranties by using unapproved pattern parts or skipping factory commissioning steps. EntireFM builds direct reciprocal partnerships with OEMs to safeguard plant longevity.
+                  Too often, non-certified third-party contractors void manufacturer warranties by using unapproved pattern parts or skipping factory commissioning steps. TAFM builds direct reciprocal partnerships with OEMs to safeguard plant longevity.
                 </p>
 
                 <div className="space-y-3 pt-2">
@@ -88,7 +88,7 @@ export default function IndustryPartnersPublicPage() {
                   <div className="flex items-start gap-3 p-4 bg-slate-900/80 border border-slate-800 rounded-sm">
                     <Award className="h-5 w-5 text-brand-pink shrink-0 mt-0.5" />
                     <div>
-                      <h4 className="text-xs font-medium text-white">Factory Training for EntireFM Technicians</h4>
+                      <h4 className="text-xs font-medium text-white">Factory Training for TAFM Technicians</h4>
                       <p className="text-[11.5px] text-slate-400 font-light mt-0.5">Annual hands-on training courses at manufacturer technical centres across Daikin, Trane, Ideal, and Trend.</p>
                     </div>
                   </div>
@@ -103,7 +103,7 @@ export default function IndustryPartnersPublicPage() {
                   Technical Roundtables &amp; Product Demo Days
                 </h3>
                 <p className="text-xs text-slate-300 font-light leading-relaxed">
-                  Join EntireFM’s Partner Network Technical Forums. Deliver direct engineering briefings to regional contractors, property managers, and building asset directors.
+                  Join TAFM’s Partner Network Technical Forums. Deliver direct engineering briefings to regional contractors, property managers, and building asset directors.
                 </p>
                 <div className="pt-4 border-t border-slate-800 flex items-center justify-between">
                   <span className="text-xs text-slate-400 font-light">Explore upcoming sessions</span>

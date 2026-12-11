@@ -129,7 +129,7 @@ export default function EngineerShell({ children, session }: EngineerShellProps)
         <div className="bg-brand-electric text-white px-4 py-2 text-xs font-semibold flex items-center justify-between z-50 shadow-md">
           <div className="flex items-center gap-1.5">
             <ArrowDownCircle className="w-4 h-4 shrink-0" />
-            <span>EntireFM Field app update available</span>
+            <span>TAFM Field app update available</span>
           </div>
           <button
             type="button"
@@ -149,7 +149,7 @@ export default function EngineerShell({ children, session }: EngineerShellProps)
         >
           <Link href="/engineer" className="flex items-center gap-2 group">
             <span className="text-[15px] font-bold tracking-tight text-white group-hover:text-brand-electric-bright transition-colors">
-              Entire<span className="text-brand-electric-bright">FM</span>
+              T<span className="text-brand-electric-bright">A</span>FM
             </span>
             <span className="bg-brand-electric/15 text-brand-electric-bright border border-brand-electric/30 text-[9.5px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded">
               FIELD OS

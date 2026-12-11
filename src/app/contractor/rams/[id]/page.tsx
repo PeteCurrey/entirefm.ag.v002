@@ -6,7 +6,7 @@ import { getRamsRecordById } from '@/server/contractor/rams-service';
 import { RamsDetailClient } from '@/components/contractor/RamsDetailClient';
 
 export const metadata: Metadata = {
-  title: 'RAMS Pack Detail | EntireFM Contractor Platform',
+  title: { absolute: 'RAMS Pack Detail | TAFM Contractor Platform' },
   description: 'Digital Risk Assessment, Method Statement, and Operative Safety Register.',
 };
 

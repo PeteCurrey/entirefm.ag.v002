@@ -1,4 +1,4 @@
-# EntireFM Trust Architecture & Proof Governance
+# TAFM Trust Architecture & Proof Governance
 
 ## 1. Principles of Commercial Credibility
 1. **Zero Synthetic Proof**: No fabricated savings percentages, invented client names, fake star reviews, or stock-photo "engineers" presented as real staff.

@@ -3,7 +3,7 @@
  * ==============================================================
  * Generates an authoritative, 2-page printable executive benchmark document:
  * - Page 1: Cover Bar, Estate Performance Scorecard Table (Discipline, User Input, UK Commercial Band, Status, Why It Matters).
- * - Page 2: Commercial Contract Pitfalls Guide, About EntireFM, Soft Commercial CTA.
+ * - Page 2: Commercial Contract Pitfalls Guide, About TAFM, Soft Commercial CTA.
  *
  * FACTUAL INTEGRITY:
  * Explicitly separates "Typical UK Commercial Response Bands" (industry practice) from
@@ -81,7 +81,7 @@ export function buildSlaBenchmarkHtml(data: SlaBenchmarkReportData): string {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>EntireFM SLA & Response Benchmark Appraisal — ${docRef}</title>
+  <title>TAFM SLA & Response Benchmark Appraisal — ${docRef}</title>
   <style>
     @page {
       size: A4 portrait;
@@ -94,7 +94,7 @@ export function buildSlaBenchmarkHtml(data: SlaBenchmarkReportData): string {
     }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      color: #0B1220;
+      color: #0B132B;
       background: #FFFFFF;
       margin: 0;
       padding: 0;
@@ -115,7 +115,7 @@ export function buildSlaBenchmarkHtml(data: SlaBenchmarkReportData): string {
       font-size: 10px;
     }
     th {
-      background-color: #0B1220;
+      background-color: #0B132B;
       color: #FFFFFF;
       text-transform: uppercase;
       font-size: 8.5px;
@@ -142,10 +142,10 @@ export function buildSlaBenchmarkHtml(data: SlaBenchmarkReportData): string {
   <div class="page">
     <div>
       <!-- Top Header Bar -->
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #0B1220; padding-bottom: 12px; margin-bottom: 18px;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #0B132B; padding-bottom: 12px; margin-bottom: 18px;">
         <div>
-          <div style="font-size: 24px; font-weight: 900; letter-spacing: 0.02em; color: #0B1220; line-height: 1;">
-            Entire<span style="color: #2563EB;">FM</span>
+          <div style="font-size: 24px; font-weight: 900; letter-spacing: 0.02em; color: #0B132B; line-height: 1;">
+            T<span style="color: #FF7A00;">A</span>FM
           </div>
           <div style="font-size: 9px; text-transform: uppercase; letter-spacing: 0.14em; color: #64748B; font-weight: 600; margin-top: 4px;">
             Facilities Management · Commercial Helpdesk Intelligence
@@ -163,20 +163,20 @@ export function buildSlaBenchmarkHtml(data: SlaBenchmarkReportData): string {
         <span style="display: inline-block; background-color: #EFF6FF; border: 1px solid #BFDBFE; color: #1D4ED8; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; padding: 2px 8px; border-radius: 2px; margin-bottom: 6px;">
           Commercial Service Level Appraisal
         </span>
-        <h1 style="font-size: 20px; font-weight: 300; color: #0B1220; margin: 0 0 6px 0; letter-spacing: -0.01em;">
+        <h1 style="font-size: 20px; font-weight: 300; color: #0B132B; margin: 0 0 6px 0; letter-spacing: -0.01em;">
           UK Commercial FM SLA &amp; Response Benchmark
         </h1>
-        <p style="font-size: 11px; color: #475569; margin: 0; line-height: 1.5;">
+        <p style="font-size: 11px; color: #566378; margin: 0; line-height: 1.5;">
           Independent comparison of estate response times across 7 critical hard FM disciplines against standard UK commercial Helpdesk practice.
         </p>
       </div>
 
       <!-- Estate Alignment KPI Strip -->
       <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 16px;">
-        <div style="background: #0B1220; color: #FFFFFF; border-radius: 4px; padding: 10px 12px;">
+        <div style="background: #0B132B; color: #FFFFFF; border-radius: 4px; padding: 10px 12px;">
           <div style="font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.08em; color: #94A3B8; font-weight: 600;">SLA Market Alignment</div>
           <div style="font-size: 20px; font-weight: 300; color: #60A5FA; margin-top: 2px;">${alignmentPercent}%</div>
-          <div style="font-size: 8.5px; color: #CBD5E1; margin-top: 1px;">Market standard or upper quartile</div>
+          <div style="font-size: 8.5px; color: #C4CCD8; margin-top: 1px;">Market standard or upper quartile</div>
         </div>
 
         <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 4px; padding: 10px 12px;">
@@ -187,7 +187,7 @@ export function buildSlaBenchmarkHtml(data: SlaBenchmarkReportData): string {
 
         <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 4px; padding: 10px 12px;">
           <div style="font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.08em; color: #64748B; font-weight: 600;">Commercial Band (Typical)</div>
-          <div style="font-size: 20px; font-weight: 700; color: #2563EB; margin-top: 2px;">${withinCount} <span style="font-size: 11px; font-weight: 400; color: #64748B;">/ ${totalDisciplines}</span></div>
+          <div style="font-size: 20px; font-weight: 700; color: #FF7A00; margin-top: 2px;">${withinCount} <span style="font-size: 11px; font-weight: 400; color: #64748B;">/ ${totalDisciplines}</span></div>
           <div style="font-size: 8.5px; color: #64748B; margin-top: 1px;">Standard commercial SLA</div>
         </div>
 
@@ -215,13 +215,13 @@ export function buildSlaBenchmarkHtml(data: SlaBenchmarkReportData): string {
               (r, idx) => `
             <tr class="${idx % 2 === 1 ? 'alt-row' : ''}">
               <td>
-                <strong style="color: #0B1220;">${r.disc.name}</strong>
+                <strong style="color: #0B132B;">${r.disc.name}</strong>
                 <div style="font-size: 8.5px; color: #64748B; margin-top: 1px;">${r.disc.metricLabel}</div>
               </td>
-              <td style="font-weight: 600; color: #0B1220;">
+              <td style="font-weight: 600; color: #0B132B;">
                 ${formatHours(r.userHours)}
               </td>
-              <td style="color: #475569;">
+              <td style="color: #566378;">
                 <strong>${r.disc.benchmark.bandDisplay}</strong>
               </td>
               <td>
@@ -238,7 +238,7 @@ export function buildSlaBenchmarkHtml(data: SlaBenchmarkReportData): string {
       </table>
 
       <!-- Factual Integrity Callout -->
-      <div style="background-color: #F8FAFC; border-left: 3px solid #2563EB; padding: 8px 12px; margin-top: 8px; font-size: 9px; color: #475569; line-height: 1.4;">
+      <div style="background-color: #F8FAFC; border-left: 3px solid #FF7A00; padding: 8px 12px; margin-top: 8px; font-size: 9px; color: #566378; line-height: 1.4;">
         <strong>Methodology &amp; Regulatory Note:</strong>
         Typical commercial bands (e.g. 2–4 hours) represent established UK facilities management Helpdesk practice, not statutory arrival mandates. Specific regulatory time triggers are explicitly cited where they genuinely exist (such as BS 5839-1 recommendations requiring physical fire watches after 4 hours of alarm fault, and BS EN 81-28 entrapment rescue protocols).
       </div>
@@ -246,20 +246,20 @@ export function buildSlaBenchmarkHtml(data: SlaBenchmarkReportData): string {
 
     <!-- Page 1 Footer -->
     <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #E2E8F0; padding-top: 8px; font-size: 8.5px; color: #94A3B8;">
-      <span>Entire Facilities Management · www.entirefm.com · 020 4617 0228</span>
+      <span>Total Assured Facilities Management · www.tafm.co.uk · 020 4617 0228</span>
       <span>Page 1 of 2</span>
     </div>
   </div>
 
   <!-- ======================================================== -->
-  <!-- PAGE 2: CONTRACT PITFALLS, ABOUT ENTIREFM & SOFT CTA     -->
+  <!-- PAGE 2: CONTRACT PITFALLS, ABOUT TAFM & SOFT CTA     -->
   <!-- ======================================================== -->
   <div class="page page-break" style="padding-top: 4mm;">
     <div>
       <!-- Top Header Bar (Subtle) -->
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #E2E8F0; padding-bottom: 8px; margin-bottom: 16px;">
-        <div style="font-size: 14px; font-weight: 900; color: #0B1220;">
-          Entire<span style="color: #2563EB;">FM</span>
+        <div style="font-size: 14px; font-weight: 900; color: #0B132B;">
+          T<span style="color: #FF7A00;">A</span>FM
           <span style="font-size: 9px; font-weight: 400; color: #64748B; margin-left: 8px;">Commercial Contract Guidance</span>
         </div>
         <div style="font-size: 8.5px; color: #64748B;">Doc Ref: ${docRef} · Page 2 of 2</div>
@@ -267,10 +267,10 @@ export function buildSlaBenchmarkHtml(data: SlaBenchmarkReportData): string {
 
       <!-- Commercial Contract Pitfalls Guide -->
       <div style="margin-bottom: 18px;">
-        <div style="font-size: 9px; text-transform: uppercase; letter-spacing: 0.1em; color: #2563EB; font-weight: 700; margin-bottom: 4px;">
+        <div style="font-size: 9px; text-transform: uppercase; letter-spacing: 0.1em; color: #FF7A00; font-weight: 700; margin-bottom: 4px;">
           Procurement Advisory
         </div>
-        <h2 style="font-size: 15px; font-weight: 600; color: #0B1220; margin: 0 0 10px 0;">
+        <h2 style="font-size: 15px; font-weight: 600; color: #0B132B; margin: 0 0 10px 0;">
           Commercial FM Contract Pitfalls: Behind the SLA Numbers
         </h2>
 
@@ -279,12 +279,12 @@ export function buildSlaBenchmarkHtml(data: SlaBenchmarkReportData): string {
             (p) => `
             <div style="border: 1px solid #E2E8F0; border-radius: 4px; padding: 8px 12px; background-color: #FFFFFF;">
               <div style="display: flex; justify-content: space-between; align-items: baseline;">
-                <span style="font-weight: 700; font-size: 11px; color: #0B1220;">${p.title}</span>
+                <span style="font-weight: 700; font-size: 11px; color: #0B132B;">${p.title}</span>
                 <span style="font-size: 8.5px; color: #64748B; font-style: italic;">${p.subtitle}</span>
               </div>
               <p style="font-size: 9.5px; color: #334155; margin: 4px 0 6px 0; line-height: 1.4;">${p.body}</p>
               <div style="background-color: #EFF6FF; border-radius: 2px; padding: 4px 8px; font-size: 8.5px; color: #1E40AF; font-weight: 600;">
-                EntireFM Recommendation: ${p.takeaway}
+                TAFM Recommendation: ${p.takeaway}
               </div>
             </div>
           `
@@ -292,38 +292,38 @@ export function buildSlaBenchmarkHtml(data: SlaBenchmarkReportData): string {
         </div>
       </div>
 
-      <!-- About EntireFM Section -->
+      <!-- About TAFM Section -->
       <div style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 4px; padding: 12px 14px; margin-bottom: 16px;">
         <div style="font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.1em; color: #64748B; font-weight: 700; margin-bottom: 4px;">
-          About Entire Facilities Management
+          About Total Assured Facilities Management
         </div>
-        <h3 style="font-size: 13px; font-weight: 700; color: #0B1220; margin: 0 0 6px 0;">
+        <h3 style="font-size: 13px; font-weight: 700; color: #0B132B; margin: 0 0 6px 0;">
           Direct-Accountability Facilities Management &amp; Building Maintenance
         </h3>
-        <p style="font-size: 9.5px; color: #475569; margin: 0 0 8px 0; line-height: 1.45;">
+        <p style="font-size: 9.5px; color: #566378; margin: 0 0 8px 0; line-height: 1.45;">
           ${PPM_PACK_ABOUT_CONTENT.sections[0].paragraphs[0]}
         </p>
-        <p style="font-size: 9.5px; color: #475569; margin: 0 0 10px 0; line-height: 1.45;">
+        <p style="font-size: 9.5px; color: #566378; margin: 0 0 10px 0; line-height: 1.45;">
           ${PPM_PACK_ABOUT_CONTENT.sections[0].paragraphs[1]}
         </p>
         <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px; font-size: 9px; color: #334155;">
           <div style="display: flex; align-items: center; gap: 4px;">
-            <span style="color: #2563EB;">✓</span> 24/7/365 UK Commercial Helpdesk
+            <span style="color: #FF7A00;">✓</span> 24/7/365 UK Commercial Helpdesk
           </div>
           <div style="display: flex; align-items: center; gap: 4px;">
-            <span style="color: #2563EB;">✓</span> Direct self-delivery mobile engineers
+            <span style="color: #FF7A00;">✓</span> Direct self-delivery mobile engineers
           </div>
           <div style="display: flex; align-items: center; gap: 4px;">
-            <span style="color: #2563EB;">✓</span> EntireCAFM real-time live GPS &amp; job tracking
+            <span style="color: #FF7A00;">✓</span> TAFM CAFM real-time live GPS &amp; job tracking
           </div>
           <div style="display: flex; align-items: center; gap: 4px;">
-            <span style="color: #2563EB;">✓</span> Transparent first-time fix &amp; downtime metrics
+            <span style="color: #FF7A00;">✓</span> Transparent first-time fix &amp; downtime metrics
           </div>
         </div>
       </div>
 
       <!-- Soft CTA Box -->
-      <div style="background-color: #0B1220; color: #FFFFFF; border-radius: 4px; padding: 14px 16px; display: flex; justify-content: space-between; align-items: center;">
+      <div style="background-color: #0B132B; color: #FFFFFF; border-radius: 4px; padding: 14px 16px; display: flex; justify-content: space-between; align-items: center;">
         <div>
           <div style="font-size: 9px; text-transform: uppercase; letter-spacing: 0.1em; color: #60A5FA; font-weight: 700;">
             Next Step / Confidential Review
@@ -332,20 +332,20 @@ export function buildSlaBenchmarkHtml(data: SlaBenchmarkReportData): string {
             Benchmarking a commercial FM tender or reviewing existing contractor KPIs?
           </div>
           <div style="font-size: 9.5px; color: #94A3B8; margin-top: 2px;">
-            Speak with an EntireFM technical director for a confidential, asset-verified SLA gap analysis.
+            Speak with a TAFM technical director for a confidential, asset-verified SLA gap analysis.
           </div>
         </div>
         <div style="text-align: right; shrink-0; margin-left: 20px;">
           <div style="font-size: 14px; font-weight: 700; color: #FFFFFF;">020 4617 0228</div>
-          <div style="font-size: 9px; color: #60A5FA; margin-top: 2px;">enquiries@entirefm.com</div>
-          <div style="font-size: 8.5px; color: #94A3B8; margin-top: 2px;">www.entirefm.com</div>
+          <div style="font-size: 9px; color: #60A5FA; margin-top: 2px;">enquiries@tafm.co.uk</div>
+          <div style="font-size: 8.5px; color: #94A3B8; margin-top: 2px;">www.tafm.co.uk</div>
         </div>
       </div>
     </div>
 
     <!-- Page 2 Footer -->
     <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #E2E8F0; padding-top: 8px; font-size: 8.5px; color: #94A3B8;">
-      <span>Entire Facilities Management · Commercial Confidential</span>
+      <span>Total Assured Facilities Management · Commercial Confidential</span>
       <span>Page 2 of 2</span>
     </div>
   </div>

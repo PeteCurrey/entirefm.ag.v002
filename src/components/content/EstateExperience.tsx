@@ -30,7 +30,7 @@ const ESTATE_PROFILES: EstateType[] = [
     name: 'Commercial Offices & Corporate HQ',
     badge: 'Multi-Tenant & Occupied',
     imageKey: 'corporate-corridor',
-    imageAlt: 'EntireFM commercial office facilities and corridor maintenance',
+    imageAlt: 'TAFM commercial office facilities and corridor maintenance',
     operationalReality:
       'High occupancy density, managing agent scrutiny, tenant service level expectations, and leasehold service charge transparency.',
     maintenanceReality:
@@ -48,7 +48,7 @@ const ESTATE_PROFILES: EstateType[] = [
     name: 'Industrial & Manufacturing Plants',
     badge: 'Process & Production Critical',
     imageKey: 'hvac-plant-deck',
-    imageAlt: 'EntireFM heavy mechanical plant and industrial engineering',
+    imageAlt: 'TAFM heavy mechanical plant and industrial engineering',
     operationalReality:
       'Continuous production lines, high-voltage substations, process mechanical equipment, and strict statutory HSE compliance.',
     maintenanceReality:
@@ -66,7 +66,7 @@ const ESTATE_PROFILES: EstateType[] = [
     name: 'Logistics & Distribution Hubs',
     badge: 'High-Throughput Freight',
     imageKey: 'external-distribution-dusk',
-    imageAlt: 'EntireFM logistics distribution centre exterior and yard maintenance',
+    imageAlt: 'TAFM logistics distribution centre exterior and yard maintenance',
     operationalReality:
       '24/7 vehicle movement, high-volume loading docks, multi-acre yards, and critical time-sensitive freight turnaround.',
     maintenanceReality:
@@ -84,7 +84,7 @@ const ESTATE_PROFILES: EstateType[] = [
     name: 'Retail Parks & Shopping Centres',
     badge: 'Public Realm & High Footfall',
     imageKey: 'access-control-install',
-    imageAlt: 'EntireFM retail and public realm facilities engineering',
+    imageAlt: 'TAFM retail and public realm facilities engineering',
     operationalReality:
       'Public footfall safety, high visual presentation standards, complex landlord/tenant boundaries, and extended 7-day trading.',
     maintenanceReality:
@@ -102,7 +102,7 @@ const ESTATE_PROFILES: EstateType[] = [
     name: 'Education & University Campuses',
     badge: 'Multi-Building Estates',
     imageKey: 'hvac-cassette-service',
-    imageAlt: 'EntireFM education campus heating and ventilation engineering',
+    imageAlt: 'TAFM education campus heating and ventilation engineering',
     operationalReality:
       'Dispersed multi-building estates, student safeguarding protocols, intense term-time usage, and strict statutory safety.',
     maintenanceReality:
@@ -120,7 +120,7 @@ const ESTATE_PROFILES: EstateType[] = [
     name: 'Healthcare & Clinical Facilities',
     badge: 'Zero-Downtime Governance',
     imageKey: 'plumbing-booster-set',
-    imageAlt: 'EntireFM clinical water hygiene and mechanical pump sets',
+    imageAlt: 'TAFM clinical water hygiene and mechanical pump sets',
     operationalReality:
       'Vulnerable occupants, critical hygiene standards, non-stop 24/7 operation, and zero tolerance for unplanned utility outages.',
     maintenanceReality:
@@ -138,7 +138,7 @@ const ESTATE_PROFILES: EstateType[] = [
     name: 'Residential Blocks & Portfolios',
     badge: 'Managing Agent Support',
     imageKey: 'reception',
-    imageAlt: 'EntireFM residential block communal area facilities',
+    imageAlt: 'TAFM residential block communal area facilities',
     operationalReality:
       'Resident safety, communal area maintenance, Section 20 consultation alignment, and managing agent governance.',
     maintenanceReality:

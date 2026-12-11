@@ -11,7 +11,7 @@
  * NOTE ON CITATIONS:
  * In accordance with brand governance, NO specific named guides, editions, or table numbers
  * may be output. Output must frame benchmarks generally:
- * "EntireFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance."
+ * "TAFM indicative lifecycle benchmark, informed by industry-standard UK commercial maintenance guidance."
  *
  * Caching:
  * - 24-hour server-side cache keyed by `riskProfile:YYYY-MM-DD`.
@@ -100,7 +100,7 @@ async function fetchClaudeDrafting(
   profileName: string,
   apiKey: string
 ): Promise<string | null> {
-  const systemPrompt = `You are the Principal Asset Advisory Surveyor for EntireFM, an authoritative UK commercial facilities engineering consultancy.
+  const systemPrompt = `You are the Principal Asset Advisory Surveyor for TAFM, an authoritative UK commercial facilities engineering consultancy.
 Write a concise, authoritative "Why Lifecycle Planning Matters" commentary explaining WHY commercial building operators must forecast plant replacement proactively across rolling capital horizons rather than allowing assets to run to catastrophic failure.
 
 Strict Rules:
@@ -156,7 +156,7 @@ Draft the single-paragraph commentary adhering strictly to all negative constrai
 // 3. OPENAI UNIFIED FALLBACK (GPT-4o-mini)
 // ---------------------------------------------------------------------------
 async function fetchOpenAiFallback(profileName: string, apiKey: string): Promise<string | null> {
-  const systemPrompt = `You are the Principal Asset Advisory Surveyor for EntireFM, an authoritative UK facilities engineering consultancy.
+  const systemPrompt = `You are the Principal Asset Advisory Surveyor for TAFM, an authoritative UK facilities engineering consultancy.
 Write a concise, authoritative "Why Lifecycle Planning Matters" commentary explaining why forward capital planning for commercial building plant is superior to running to failure.
 
 Rules:

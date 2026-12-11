@@ -446,7 +446,7 @@ export async function authenticateMemberCredentials(
       success: false,
       notAMember: true,
       authUserId,
-      error: 'You have an EntireFM account, but have not joined The Lobby yet.',
+      error: 'You have a TAFM account, but have not joined The Lobby yet.',
     };
   }
 
@@ -493,7 +493,7 @@ export async function authenticateMemberCredentials(
   if (member.member_status === 'suspended') {
     return {
       success: false,
-      error: 'This account is temporarily suspended. Please contact community@entirefm.com.',
+      error: 'This account is temporarily suspended. Please contact community@tafm.co.uk.',
     };
   }
 

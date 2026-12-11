@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { reviewRamsByEntirefm } from '@/server/contractor/rams-service';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -10,8 +11,11 @@ export async function POST(
 ) {
   const session = await getCurrentSession();
   if (!session || session.orgType !== 'ENTIREFM') {
-    return NextResponse.json({ error: 'FORBIDDEN: EntireFM staff authentication required' }, { status: 403 });
+    return NextResponse.json({ error: 'FORBIDDEN: TAFM staff authentication required' }, { status: 403 });
   }
+
+  const permissionDenied = denyWithoutPermission(session, 'contractor:compliance_manage');
+  if (permissionDenied) return permissionDenied;
 
   const { id } = await params;
   let body: any = {};

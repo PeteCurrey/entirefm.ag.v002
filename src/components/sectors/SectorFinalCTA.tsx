@@ -16,7 +16,7 @@ export function SectorFinalCTA({
   serviceName,
   headline = "Your estate isn't generic. Your FM contract shouldn't be either.",
   subline = 'Tell us how your building operates and we will build the maintenance strategy, statutory compliance schedule, and priority SLA around it.',
-  imageSrc = '/images/editorial/entirefm-totem-headquarters-2000w.webp',
+  imageSrc = '/images/tafm/tafm-facade-detail.jpg',
 }: SectorFinalCTAProps) {
   const [formSubmitted, setFormSubmitted] = useState(false);
   const [formData, setFormData] = useState({
@@ -39,7 +39,7 @@ export function SectorFinalCTA({
       <div className="absolute inset-0 z-0">
         <Image
           src={imageSrc}
-          alt="EntireFM national operations centre and commercial estates engineering"
+          alt="TAFM national operations centre and commercial estates engineering"
           fill
           sizes="100vw"
           className="object-cover object-center brightness-[0.25] contrast-[1.1]"
@@ -107,7 +107,7 @@ export function SectorFinalCTA({
                     Estate Brief Received
                   </h3>
                   <p className="text-xs text-slate-400 font-light leading-relaxed max-w-md mx-auto">
-                    Thank you. A senior EntireFM technical director will review your estate parameters and respond within one business day.
+                    Thank you. A senior TAFM technical director will review your estate parameters and respond within one business day.
                   </p>
                 </div>
               ) : (

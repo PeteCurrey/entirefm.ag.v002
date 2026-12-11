@@ -84,14 +84,14 @@ export function RamsDetailClient({ rams: initialRams, currentPersonId, isContrac
       <div className="flex items-center justify-between">
         <Link
           href="/contractor/rams"
-          className="text-xs text-[#6D6D68] hover:text-white flex items-center gap-1.5 font-normal"
+          className="text-xs text-[#566378] hover:text-white flex items-center gap-1.5 font-normal"
         >
           <ArrowLeft className="w-3.5 h-3.5" /> Back to RAMS Dashboard
         </Link>
       </div>
 
       {/* Header Banner */}
-      <div className="rounded-2xl border border-[#E8E8E5] bg-gradient-to-r from-brand-carbon via-brand-carbon/90 to-brand-void p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-xl">
+      <div className="rounded-2xl border border-[#E4E7ED] bg-gradient-to-r from-brand-carbon via-brand-carbon/90 to-brand-void p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-xl">
         <div className="space-y-2">
           <div className="flex flex-wrap items-center gap-2">
             <span className="text-[10.5px] uppercase tracking-widest text-brand-electric-bright font-bold">
@@ -103,19 +103,19 @@ export function RamsDetailClient({ rams: initialRams, currentPersonId, isContrac
                   ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20'
                   : rams.status === 'CHANGES_REQUESTED'
                   ? 'bg-amber-500/10 text-amber-400 border-amber-500/20 font-bold'
-                  : 'bg-[#FAFAF8] text-[#111111] border-[#E8E8E5]'
+                  : 'bg-[#FBFBFA] text-[#0b132b] border-[#E4E7ED]'
               }`}
             >
               {rams.status.replace(/_/g, ' ')}
             </span>
             {rams.workOrderNumber && (
-              <span className="text-[10px] font-normal px-2 py-0.5 rounded bg-[#FAFAF8] text-[#111111] border border-[#E8E8E5]">
+              <span className="text-[10px] font-normal px-2 py-0.5 rounded bg-[#FBFBFA] text-[#0b132b] border border-[#E4E7ED]">
                 WO: {rams.workOrderNumber}
               </span>
             )}
           </div>
-          <h1 className="text-2xl sm:text-3xl font-light text-[#111111] tracking-tight">{rams.title}</h1>
-          <p className="text-xs text-[#6D6D68] font-normal">
+          <h1 className="text-2xl sm:text-3xl font-light text-[#0b132b] tracking-tight">{rams.title}</h1>
+          <p className="text-xs text-[#566378] font-normal">
             {rams.siteName} &bull; {rams.clientName} &bull; {rams.workCategory}
           </p>
         </div>
@@ -126,7 +126,7 @@ export function RamsDetailClient({ rams: initialRams, currentPersonId, isContrac
             type="button"
             onClick={handleDuplicate}
             disabled={isDuplicating}
-            className="px-3.5 py-2 rounded-lg border border-[#E8E8E5] bg-white shadow-sm hover:bg-[#F5F5F3] text-white text-xs font-normal flex items-center gap-1.5 transition-colors disabled:opacity-50"
+            className="px-3.5 py-2 rounded-lg border border-[#E4E7ED] bg-white shadow-sm hover:bg-[#F7F7F6] text-white text-xs font-normal flex items-center gap-1.5 transition-colors disabled:opacity-50"
           >
             <Copy className="w-3.5 h-3.5" />
             {isDuplicating ? 'Copying...' : 'Duplicate RAMS'}
@@ -147,9 +147,9 @@ export function RamsDetailClient({ rams: initialRams, currentPersonId, isContrac
       {/* Review Feedback Alert if Changes Requested */}
       {rams.status === 'CHANGES_REQUESTED' && rams.entirefmReview && (
         <div className="p-4 rounded-xl border border-amber-500/40 bg-amber-950/20 text-amber-300 space-y-2 text-xs font-normal">
-          <div className="flex items-center gap-2 font-bold text-[#111111]">
+          <div className="flex items-center gap-2 font-bold text-[#0b132b]">
             <AlertTriangle className="w-4 h-4 text-amber-400" />
-            <span>EntireFM Safety Review — Changes Requested</span>
+            <span>TAFM Safety Review — Changes Requested</span>
           </div>
           <p className="text-amber-200/90 font-sans leading-relaxed">
             {rams.entirefmReview.generalNotes || 'Please revise access equipment controls and clarify working at height arrangements.'}
@@ -161,7 +161,7 @@ export function RamsDetailClient({ rams: initialRams, currentPersonId, isContrac
       )}
 
       {/* Navigation Tabs */}
-      <div className="flex items-center gap-1 border-b border-[#E8E8E5] overflow-x-auto pb-2 text-xs font-normal">
+      <div className="flex items-center gap-1 border-b border-[#E4E7ED] overflow-x-auto pb-2 text-xs font-normal">
         {[
           { key: 'SCOPE', label: '1. Scope & Site' },
           { key: 'PEOPLE', label: '2. People & Competency' },
@@ -177,7 +177,7 @@ export function RamsDetailClient({ rams: initialRams, currentPersonId, isContrac
             className={`px-3 py-1.5 rounded-lg whitespace-nowrap transition-colors ${
               activeTab === t.key
                 ? 'bg-brand-electric text-white font-medium'
-                : 'text-[#111111] hover:text-white hover:bg-white'
+                : 'text-[#0b132b] hover:text-white hover:bg-white'
             }`}
           >
             {t.label}
@@ -190,32 +190,32 @@ export function RamsDetailClient({ rams: initialRams, currentPersonId, isContrac
         {/* TAB 1: Scope */}
         {activeTab === 'SCOPE' && (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-6 space-y-3">
-              <h3 className="text-sm font-medium text-[#111111] border-b border-[#E8E8E5] pb-3">
+            <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-6 space-y-3">
+              <h3 className="text-sm font-medium text-[#0b132b] border-b border-[#E4E7ED] pb-3">
                 Job Context &amp; Location
               </h3>
               <div className="space-y-2 text-xs font-normal">
                 <div>
                   <span className="text-[#9A9A95] block">Site Location</span>
-                  <span className="text-[#111111] block mt-0.5">{rams.siteName}</span>
-                  {rams.siteAddress && <span className="text-[#6D6D68] text-[11px] block">{rams.siteAddress}</span>}
+                  <span className="text-[#0b132b] block mt-0.5">{rams.siteName}</span>
+                  {rams.siteAddress && <span className="text-[#566378] text-[11px] block">{rams.siteAddress}</span>}
                 </div>
                 <div>
                   <span className="text-[#9A9A95] block">Client Account</span>
-                  <span className="text-[#111111] block mt-0.5">{rams.clientName}</span>
+                  <span className="text-[#0b132b] block mt-0.5">{rams.clientName}</span>
                 </div>
                 <div>
                   <span className="text-[#9A9A95] block">Planned Attendance</span>
-                  <span className="text-[#111111] block mt-0.5">{rams.plannedStartDate} &bull; {rams.workingHours}</span>
+                  <span className="text-[#0b132b] block mt-0.5">{rams.plannedStartDate} &bull; {rams.workingHours}</span>
                 </div>
               </div>
             </div>
 
-            <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-6 space-y-3">
-              <h3 className="text-sm font-medium text-[#111111] border-b border-[#E8E8E5] pb-3">
+            <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-6 space-y-3">
+              <h3 className="text-sm font-medium text-[#0b132b] border-b border-[#E4E7ED] pb-3">
                 Work Scope Description
               </h3>
-              <p className="text-xs text-[#6D6D68] font-light leading-relaxed">
+              <p className="text-xs text-[#566378] font-light leading-relaxed">
                 {rams.workScopeDescription}
               </p>
             </div>
@@ -224,15 +224,15 @@ export function RamsDetailClient({ rams: initialRams, currentPersonId, isContrac
 
         {/* TAB 2: People */}
         {activeTab === 'PEOPLE' && (
-          <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-6 space-y-4">
-            <h3 className="text-sm font-medium text-[#111111] border-b border-[#E8E8E5] pb-3">
+          <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-6 space-y-4">
+            <h3 className="text-sm font-medium text-[#0b132b] border-b border-[#E4E7ED] pb-3">
               Assigned Operatives &amp; Verified Competencies (CP-04)
             </h3>
-            <div className="divide-y divide-[#E8E8E5]">
+            <div className="divide-y divide-[#E4E7ED]">
               {rams.assignedOperatives.map((op) => (
                 <div key={op.operativeId} className="py-3 flex items-center justify-between text-xs font-normal">
                   <div>
-                    <span className="text-[#111111] font-medium block">{op.fullName}</span>
+                    <span className="text-[#0b132b] font-medium block">{op.fullName}</span>
                     <span className="text-[11px] text-[#9A9A95] block">{op.role} &bull; {op.trade}</span>
                   </div>
                   <span
@@ -252,16 +252,16 @@ export function RamsDetailClient({ rams: initialRams, currentPersonId, isContrac
 
         {/* TAB 3: Hazards & 5x5 Matrix */}
         {activeTab === 'HAZARDS' && (
-          <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-6 space-y-4">
-            <h3 className="text-sm font-medium text-[#111111] border-b border-[#E8E8E5] pb-3">
+          <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-6 space-y-4">
+            <h3 className="text-sm font-medium text-[#0b132b] border-b border-[#E4E7ED] pb-3">
               5x5 Hazard Identification &amp; Risk Mitigation Matrix
             </h3>
             <div className="space-y-3">
               {rams.hazards.map((h) => (
-                <div key={h.id} className="p-4 rounded-xl border border-[#E8E8E5] bg-[#FAFAF8] space-y-2 text-xs font-normal">
+                <div key={h.id} className="p-4 rounded-xl border border-[#E4E7ED] bg-[#FBFBFA] space-y-2 text-xs font-normal">
                   <div className="flex items-start justify-between gap-3">
                     <div>
-                      <span className="text-[#111111] font-bold font-sans text-sm block">{h.hazard}</span>
+                      <span className="text-[#0b132b] font-bold font-sans text-sm block">{h.hazard}</span>
                       <span className="text-[10.5px] text-[#9A9A95] block mt-0.5">
                         Persons at Risk: {h.personsAtRisk.join(', ')}
                       </span>
@@ -276,8 +276,8 @@ export function RamsDetailClient({ rams: initialRams, currentPersonId, isContrac
                     </div>
                   </div>
 
-                  <div className="text-[11px] text-[#6D6D68] font-sans space-y-1 pt-2 border-t border-[#E8E8E5]">
-                    <span className="font-bold text-[#111111] block">Key Physical Controls:</span>
+                  <div className="text-[11px] text-[#566378] font-sans space-y-1 pt-2 border-t border-[#E4E7ED]">
+                    <span className="font-bold text-[#0b132b] block">Key Physical Controls:</span>
                     <ul className="list-disc list-inside space-y-0.5">
                       {h.controls.map((c, cIdx) => (
                         <li key={cIdx}>{c}</li>
@@ -292,23 +292,23 @@ export function RamsDetailClient({ rams: initialRams, currentPersonId, isContrac
 
         {/* TAB 4: Method Steps */}
         {activeTab === 'METHOD' && (
-          <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-6 space-y-4">
-            <h3 className="text-sm font-medium text-[#111111] border-b border-[#E8E8E5] pb-3">
+          <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-6 space-y-4">
+            <h3 className="text-sm font-medium text-[#0b132b] border-b border-[#E4E7ED] pb-3">
               Step-by-Step Method Statement Procedure
             </h3>
             <div className="space-y-3">
               {methodStepsFromRams(rams).map((s) => (
-                <div key={s.sequence} className="p-4 rounded-xl border border-[#E8E8E5] bg-[#FAFAF8] space-y-1.5 text-xs">
+                <div key={s.sequence} className="p-4 rounded-xl border border-[#E4E7ED] bg-[#FBFBFA] space-y-1.5 text-xs">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2 font-normal">
                       <span className="w-5 h-5 rounded bg-brand-electric/20 text-brand-electric flex items-center justify-center font-bold text-xs">
                         {s.sequence}
                       </span>
-                      <span className="text-[#111111] font-bold">{s.title}</span>
+                      <span className="text-[#0b132b] font-bold">{s.title}</span>
                     </div>
                     <span className="text-[10px] font-normal text-[#9A9A95] uppercase">{s.responsibleRole}</span>
                   </div>
-                  <p className="text-[#6D6D68] font-light leading-relaxed pl-7">{s.description}</p>
+                  <p className="text-[#566378] font-light leading-relaxed pl-7">{s.description}</p>
                 </div>
               ))}
             </div>
@@ -317,11 +317,11 @@ export function RamsDetailClient({ rams: initialRams, currentPersonId, isContrac
 
         {/* TAB 7: Briefing Sign-Off */}
         {activeTab === 'BRIEFING' && (
-          <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-6 space-y-6">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E8E8E5] pb-4">
+          <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-6 space-y-6">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E4E7ED] pb-4">
               <div>
-                <h3 className="text-sm font-medium text-[#111111]">Digital Operative Briefing Register</h3>
-                <p className="text-xs text-[#6D6D68] font-light mt-0.5">
+                <h3 className="text-sm font-medium text-[#0b132b]">Digital Operative Briefing Register</h3>
+                <p className="text-xs text-[#566378] font-light mt-0.5">
                   Operatives assigned to this job must confirm they have read, understood, and will comply with all identified controls.
                 </p>
               </div>
@@ -339,7 +339,7 @@ export function RamsDetailClient({ rams: initialRams, currentPersonId, isContrac
               )}
             </div>
 
-            <div className="divide-y divide-[#E8E8E5] text-xs font-normal">
+            <div className="divide-y divide-[#E4E7ED] text-xs font-normal">
               {rams.operativeBriefings.length === 0 ? (
                 <div className="py-6 text-center text-[#9A9A95]">
                   No operative briefings recorded yet for version {rams.version}.
@@ -348,7 +348,7 @@ export function RamsDetailClient({ rams: initialRams, currentPersonId, isContrac
                 rams.operativeBriefings.map((b, idx) => (
                   <div key={idx} className="py-3 flex items-center justify-between">
                     <div>
-                      <span className="text-[#111111] font-medium block">{b.operativeName}</span>
+                      <span className="text-[#0b132b] font-medium block">{b.operativeName}</span>
                       <span className="text-[10.5px] text-[#9A9A95] block">
                         Briefed on v{b.version} &bull; {new Date(b.briefedAt).toLocaleString('en-GB')}
                       </span>

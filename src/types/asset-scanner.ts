@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ASSET SCANNER — DATA MODEL & TYPES
+ * TAFM ASSET SCANNER — DATA MODEL & TYPES
  * ============================================
  * Strong typing for Firestore documents and Cloud Storage conventions.
  * All member-owned documents are keyed strictly by Supabase auth.uid.

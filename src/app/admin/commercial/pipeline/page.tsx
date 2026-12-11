@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { listOpportunities, PipelineStage } from '@/server/commercial/pipeline';
 import { Briefcase, Plus, Filter, ArrowRight, ShieldCheck } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Commercial Pipeline & Deals | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Commercial Pipeline & Deals | TAFM Admin' };
 
 export default async function PipelinePage() {
   const opps = await listOpportunities();
@@ -11,10 +11,10 @@ export default async function PipelinePage() {
   const stages: { stage: PipelineStage; label: string; color: string }[] = [
     { stage: 'QUALIFIED', label: '1. Qualified', color: 'border-zinc-700 text-zinc-300' },
     { stage: 'DISCOVERY', label: '2. Discovery & Scope', color: 'border-blue-700 text-blue-300' },
-    { stage: 'SITE_SURVEY', label: '3. Site Survey', color: 'border-purple-700 text-purple-300' },
+    { stage: 'SITE_SURVEY', label: '3. Site Survey', color: 'border-brand-indigo text-brand-electric-bright' },
     { stage: 'PROPOSAL_PREPARATION', label: '4. Proposal Preparation', color: 'border-amber-700 text-amber-300' },
-    { stage: 'PROPOSAL_SENT', label: '5. Proposal Sent', color: 'border-pink-700 text-pink-300' },
-    { stage: 'NEGOTIATION', label: '6. Negotiation', color: 'border-indigo-700 text-indigo-300' },
+    { stage: 'PROPOSAL_SENT', label: '5. Proposal Sent', color: 'border-brand-magenta text-brand-purple' },
+    { stage: 'NEGOTIATION', label: '6. Negotiation', color: 'border-brand-indigo text-brand-electric-bright' },
     { stage: 'WON', label: '7. Won & Mobilisation', color: 'border-emerald-700 text-emerald-300' },
   ];
 
@@ -23,7 +23,7 @@ export default async function PipelinePage() {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
             COMMERCIAL PIPELINE &amp; DEAL STAGES
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Commercial Pipeline Board</h1>
@@ -69,12 +69,12 @@ export default async function PipelinePage() {
                   {stageOpps.map((opp) => (
                     <div
                       key={opp.id}
-                      className="p-3 bg-zinc-950 border border-zinc-800 rounded-lg text-xs space-y-1.5 hover:border-pink-500/40 transition-all"
+                      className="p-3 bg-zinc-950 border border-zinc-800 rounded-lg text-xs space-y-1.5 hover:border-brand-electric/40 transition-all"
                     >
                       <div className="flex items-start justify-between">
                         <span className="font-light text-white leading-snug">{opp.company}</span>
                         {opp.estimated_value_gbp && (
-                          <span className="text-[11px] text-pink-400 font-light whitespace-nowrap">
+                          <span className="text-[11px] text-brand-electric-bright font-light whitespace-nowrap">
                             £{opp.estimated_value_gbp.toLocaleString()}
                           </span>
                         )}

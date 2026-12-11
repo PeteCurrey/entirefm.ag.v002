@@ -84,10 +84,10 @@ const CAFM_GROUPS: NavGroup[] = [
     items: [
       { name: 'Clients Hub', href: '/admin/estate/clients' },
       { name: 'Managed Sites (Site 360)', href: '/admin/estate/sites' },
-      { name: 'Buildings & Spaces', href: '/admin/estate/spaces' },
+      { name: 'Buildings & Spaces', href: '/admin/estate/buildings-spaces' },
       { name: 'Asset Registry', href: '/admin/estate/assets' },
       { name: 'Contracts & SLAs', href: '/admin/estate/contracts' },
-      { name: 'EntireFM Team', href: '/admin/estate/team' },
+      { name: 'TAFM Team', href: '/admin/estate/team' },
       { name: 'Data Import Centre', href: '/admin/estate/imports' },
     ],
   },
@@ -159,7 +159,7 @@ const CAFM_GROUPS: NavGroup[] = [
     title: 'INTELLIGENCE & REPORTING',
     icon: BarChart3,
     items: [
-      { name: 'Operations Reports', href: '/admin/reporting/operations' },
+      { name: 'Operations Reports', href: '/admin/intelligence' },
       { name: 'Asset Telemetry & Intelligence', href: '/admin/estate/assets/telemetry' },
       { name: 'Energy & Sustainability', href: '/admin/energy' },
     ],
@@ -278,7 +278,8 @@ export function AdminSidebar({
     pathname.startsWith('/admin/newsletter') ||
     pathname.startsWith('/admin/lobby') ||
     pathname.startsWith('/admin/content') ||
-    pathname.startsWith('/admin/academy');
+    pathname.startsWith('/admin/academy') ||
+    pathname.startsWith('/admin/pulse');
 
   const [activeSection, setActiveSection] = useState<'CAFM' | 'WEBSITE'>(
     isWebsiteRoute ? 'WEBSITE' : 'CAFM'
@@ -292,16 +293,16 @@ export function AdminSidebar({
   const currentGroups = activeSection === 'CAFM' ? CAFM_GROUPS : WEBSITE_GROUPS;
 
   return (
-    <aside className="fixed left-0 top-0 z-30 flex h-screen w-64 flex-col border-r border-[#E8E8E5] bg-[#FFFFFF]">
+    <aside className="fixed left-0 top-0 z-30 flex h-screen w-64 flex-col border-r border-[#E4E7ED] bg-[#FFFFFF]">
       {/* Brand Header */}
-      <div className="flex h-14 items-center justify-between border-b border-[#E8E8E5] px-4">
+      <div className="flex h-14 items-center justify-between border-b border-[#E4E7ED] px-4">
         <Link href="/admin" className="flex items-center gap-2.5">
           <CafmBrandMark size="sm" />
           <div className="flex flex-col">
-            <span className="text-[13px] font-normal text-[#111111] tracking-tight leading-none">
-              EntireCAFM
+            <span className="text-[13px] font-normal text-[#0b132b] tracking-tight leading-none">
+              TAFM CAFM
             </span>
-            <span className="text-[10px] text-[#6D6D68] leading-tight mt-0.5">
+            <span className="text-[10px] text-[#566378] leading-tight mt-0.5">
               Control Desk
             </span>
           </div>
@@ -309,15 +310,15 @@ export function AdminSidebar({
       </div>
 
       {/* Product Split Segmented Control */}
-      <div className="p-3 pb-1 border-b border-[#E8E8E5] bg-[#FAFAF8]">
+      <div className="p-3 pb-1 border-b border-[#E4E7ED] bg-[#FBFBFA]">
         <div className="flex rounded-[8px] bg-[#EEEEEC] p-0.5 text-[11px] font-medium">
           <button
             type="button"
             onClick={() => setActiveSection('CAFM')}
             className={`flex-1 py-1 px-2 rounded-[6px] text-center transition-all ${
               activeSection === 'CAFM'
-                ? 'bg-[#FFFFFF] text-[#111111] shadow-xs'
-                : 'text-[#6D6D68] hover:text-[#111111]'
+                ? 'bg-[#FFFFFF] text-[#0b132b] shadow-xs'
+                : 'text-[#566378] hover:text-[#0b132b]'
             }`}
           >
             CAFM / Operations
@@ -327,8 +328,8 @@ export function AdminSidebar({
             onClick={() => setActiveSection('WEBSITE')}
             className={`flex-1 py-1 px-2 rounded-[6px] text-center transition-all ${
               activeSection === 'WEBSITE'
-                ? 'bg-[#FFFFFF] text-[#111111] shadow-xs'
-                : 'text-[#6D6D68] hover:text-[#111111]'
+                ? 'bg-[#FFFFFF] text-[#0b132b] shadow-xs'
+                : 'text-[#566378] hover:text-[#0b132b]'
             }`}
           >
             Website &amp; Leads
@@ -359,7 +360,7 @@ export function AdminSidebar({
                   <button
                     type="button"
                     onClick={() => toggleGroup(group.title)}
-                    className="flex w-full items-center justify-between px-2 py-1 text-left text-[11px] font-normal text-[#6D6D68] hover:text-[#111111] transition-colors rounded-[6px]"
+                    className="flex w-full items-center justify-between px-2 py-1 text-left text-[11px] font-normal text-[#566378] hover:text-[#0b132b] transition-colors rounded-[6px]"
                   >
                     <div className="flex items-center gap-1.5">
                       <GroupIcon className="h-3.5 w-3.5 text-[#9A9A95]" />
@@ -413,9 +414,9 @@ export function AdminSidebar({
                             } ${
                               isActive
                                 ? item.indent
-                                  ? 'bg-[#FAFAF8] text-[#111111] font-medium border-l-[2px] border-[#EA580C]'
-                                  : 'bg-[#FAFAF8] text-[#111111] font-normal border-l-[3px] border-[#EA580C] pl-2'
-                                : 'text-[#6D6D68] hover:bg-[#FAFAF8] hover:text-[#111111] font-light'
+                                  ? 'bg-[#FBFBFA] text-[#0b132b] font-medium border-l-[2px] border-[#FF7A00]'
+                                  : 'bg-[#FBFBFA] text-[#0b132b] font-normal border-l-[3px] border-[#FF7A00] pl-2'
+                                : 'text-[#566378] hover:bg-[#FBFBFA] hover:text-[#0b132b] font-light'
                             }`}
                           >
                             <span className="truncate flex items-center gap-1.5">
@@ -436,8 +437,8 @@ export function AdminSidebar({
                                 <span
                                   className={`rounded-[4px] px-1.5 py-0.2 text-[9px] font-normal ${
                                     isActive
-                                      ? 'bg-[#EA580C]/10 text-[#EA580C]'
-                                      : 'bg-[#F0F0EE] text-[#6D6D68]'
+                                      ? 'bg-[#FF7A00]/10 text-[#FF7A00]'
+                                      : 'bg-[#EFF0F3] text-[#566378]'
                                   }`}
                                 >
                                   {item.badge}
@@ -456,17 +457,17 @@ export function AdminSidebar({
       </div>
 
       {/* Account Footer */}
-      <div className="border-t border-[#E8E8E5] p-3 bg-[#FFFFFF]">
+      <div className="border-t border-[#E4E7ED] p-3 bg-[#FFFFFF]">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2 min-w-0">
-            <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-[6px] bg-[#111111] text-white text-[11.5px] font-normal">
+            <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-[6px] bg-[#0b132b] text-white text-[11.5px] font-normal">
               {session.name ? session.name.charAt(0) : 'U'}
             </div>
             <div className="min-w-0">
-              <div className="truncate text-[12px] font-normal text-[#111111] leading-tight">
+              <div className="truncate text-[12px] font-normal text-[#0b132b] leading-tight">
                 {session.name || 'User'}
               </div>
-              <div className="text-[10px] text-[#6D6D68] leading-tight">
+              <div className="text-[10px] text-[#566378] leading-tight">
                 {session.role}
               </div>
             </div>
@@ -476,7 +477,7 @@ export function AdminSidebar({
             <button
               type="submit"
               title="Sign out"
-              className="rounded-[6px] p-1.5 text-[#9A9A95] hover:bg-[#FAFAF8] hover:text-[#111111] transition-colors"
+              className="rounded-[6px] p-1.5 text-[#9A9A95] hover:bg-[#FBFBFA] hover:text-[#0b132b] transition-colors"
             >
               <LogOut className="h-3.5 w-3.5" />
             </button>

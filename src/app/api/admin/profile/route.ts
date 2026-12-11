@@ -63,7 +63,7 @@ export async function POST(request: Request) {
     // Build updated session object
     const updatedSession: UserSession = {
       ...session,
-      name: updatedFullName || 'EntireFM Administrator',
+      name: updatedFullName || 'TAFM Administrator',
       email: updatedEmail,
       orgName: updatedOrgName,
       expiresAt: Date.now() + 1000 * 60 * 60 * 24 * 7, // 7 days

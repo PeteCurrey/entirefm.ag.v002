@@ -33,7 +33,7 @@ export default async function AdminSupplyChainWorkforcePage() {
             Operative Intelligence &amp; Vetting
           </h1>
           <p className="text-xs text-slate-600 font-light mt-1">
-            Network-wide directory of contractor field operatives, verified trade certifications, EntireFM site approvals, and trade coverage.
+            Network-wide directory of contractor field operatives, verified trade certifications, TAFM site approvals, and trade coverage.
           </p>
         </div>
       </div>

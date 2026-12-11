@@ -123,19 +123,19 @@ export default function ContractorsMainHub() {
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Service',
-              name: 'EntireFM Facilities Management Contractor Network',
+              name: 'TAFM Facilities Management Contractor Network',
               serviceType: 'Contractor Network & Commercial FM Platform',
               provider: {
                 '@type': 'Organization',
-                name: 'EntireFM',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM',
+                url: 'https://www.tafm.co.uk',
               },
               offers: {
                 '@type': 'Offer',
                 price: '95',
                 priceCurrency: 'GBP',
                 description: 'Annual Contractor Network Membership (£95+VAT/year)',
-                url: 'https://www.entirefm.com/contractors/join',
+                url: 'https://www.tafm.co.uk/contractors/join',
               },
             }),
           }}
@@ -164,12 +164,12 @@ export default function ContractorsMainHub() {
           <div className="container-custom space-y-16">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
               <div className="lg:col-span-6 space-y-5">
-                <span className="eyebrow eyebrow-light">THE ENTIREFM PROPOSITION</span>
+                <span className="eyebrow eyebrow-light">THE TAFM PROPOSITION</span>
                 <h2 className="text-3xl sm:text-4xl font-extralight text-slate-900 tracking-tight leading-tight">
                   A Professional Contractor Network Built for Modern Commercial FM
                 </h2>
                 <p className="text-sm sm:text-base font-light text-slate-600 leading-relaxed">
-                  EntireFM manages comprehensive facilities management, planned maintenance (PPM), and reactive building services contracts across corporate offices, industrial logistics hubs, retail parks, and commercial property portfolios nationwide.
+                  TAFM manages comprehensive facilities management, planned maintenance (PPM), and reactive building services contracts across corporate offices, industrial logistics hubs, retail parks, and commercial property portfolios nationwide.
                 </p>
                 <p className="text-sm sm:text-base font-light text-slate-600 leading-relaxed">
                   To deliver consistent operational excellence on the ground, we work closely with an approved panel of specialist trade contractors. Our network provides regional contractors with direct visibility to relevant commercial work orders, structured digital job packs, and an operating environment built around transparency and prompt payment.
@@ -177,7 +177,7 @@ export default function ContractorsMainHub() {
               </div>
 
               <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2.5">
+                <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2.5">
                   <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                     <Building2 className="w-5 h-5 text-orange-400" />
                   </div>
@@ -187,7 +187,7 @@ export default function ContractorsMainHub() {
                   </p>
                 </div>
 
-                <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2.5">
+                <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2.5">
                   <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                     <ShieldCheck className="w-5 h-5 text-emerald-400" />
                   </div>
@@ -197,7 +197,7 @@ export default function ContractorsMainHub() {
                   </p>
                 </div>
 
-                <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2.5">
+                <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2.5">
                   <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                     <Clock className="w-5 h-5 text-blue-400" />
                   </div>
@@ -207,9 +207,9 @@ export default function ContractorsMainHub() {
                   </p>
                 </div>
 
-                <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2.5">
+                <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2.5">
                   <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                    <Briefcase className="w-5 h-5 text-purple-400" />
+                    <Briefcase className="w-5 h-5 text-brand-electric-bright" />
                   </div>
                   <h3 className="text-base font-semibold text-slate-900">£95 Annual Membership</h3>
                   <p className="text-xs text-slate-600 font-light leading-relaxed">
@@ -230,7 +230,7 @@ export default function ContractorsMainHub() {
                 Specialist Trades We Engage
               </h2>
               <p className="text-sm font-light text-slate-600 leading-relaxed">
-                EntireFM contracts specialist businesses across 10 commercial disciplines. Explore trade-specific compliance frameworks and requirements.
+                TAFM contracts specialist businesses across 10 commercial disciplines. Explore trade-specific compliance frameworks and requirements.
               </p>
             </div>
 
@@ -240,18 +240,18 @@ export default function ContractorsMainHub() {
                 return (
                   <div
                     key={t.slug}
-                    className="p-6 bg-white border border-slate-200 rounded-sm hover:border-[#EA580C]/40 hover:shadow-sm transition-all flex flex-col justify-between space-y-4 group"
+                    className="p-6 bg-white border border-slate-200 rounded-sm hover:border-[#FF7A00]/40 hover:shadow-sm transition-all flex flex-col justify-between space-y-4 group"
                   >
                     <div className="space-y-3">
                       <div className="flex items-center justify-between">
-                        <span className="p-2.5 bg-slate-900 text-white rounded-sm group-hover:bg-[#EA580C] transition-colors">
+                        <span className="p-2.5 bg-slate-900 text-white rounded-sm group-hover:bg-[#FF7A00] transition-colors">
                           <Icon className="w-5 h-5" />
                         </span>
                         <span className="text-[10px] font-mono text-slate-400 uppercase">
                           APPROVED DISCIPLINE
                         </span>
                       </div>
-                      <h3 className="text-lg font-semibold text-slate-900 group-hover:text-[#EA580C] transition-colors">
+                      <h3 className="text-lg font-semibold text-slate-900 group-hover:text-[#FF7A00] transition-colors">
                         {t.name}
                       </h3>
                       <p className="text-xs text-slate-600 font-light leading-relaxed">
@@ -275,7 +275,7 @@ export default function ContractorsMainHub() {
             <div className="max-w-3xl space-y-3">
               <span className="eyebrow eyebrow-light">APPLICATION &amp; ONBOARDING ROADMAP</span>
               <h2 className="text-3xl sm:text-4xl font-extralight text-slate-900 tracking-tight">
-                How the EntireFM Contractor Network Works
+                How the TAFM Contractor Network Works
               </h2>
               <p className="text-sm font-light text-slate-600 leading-relaxed">
                 A transparent, 4-stage intake process from initial qualification through to active job dispatch consideration.
@@ -307,10 +307,10 @@ export default function ContractorsMainHub() {
               ].map((item) => (
                 <div
                   key={item.step}
-                  className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 flex flex-col justify-between"
+                  className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 flex flex-col justify-between"
                 >
                   <div>
-                    <span className="text-[11px] font-mono font-bold text-[#EA580C] block mb-1">
+                    <span className="text-[11px] font-mono font-bold text-[#FF7A00] block mb-1">
                       STAGE {item.step}
                     </span>
                     <h3 className="text-base font-semibold text-slate-900">{item.title}</h3>
@@ -337,7 +337,7 @@ export default function ContractorsMainHub() {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
-                <h3 className="text-sm font-semibold text-slate-900 uppercase tracking-wider text-[#EA580C]">
+                <h3 className="text-sm font-semibold text-slate-900 uppercase tracking-wider text-[#FF7A00]">
                   1. Insurance Coverage
                 </h3>
                 <ul className="space-y-2 text-slate-600 font-light">
@@ -421,8 +421,8 @@ export default function ContractorsMainHub() {
                 { name: 'Greater London', badge: 'Active' },
                 { name: 'Nottingham & East', badge: 'Active' },
               ].map((loc, idx) => (
-                <div key={idx} className="p-4 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-1">
-                  <span className="text-[10px] font-mono text-[#EA580C] uppercase font-semibold">{loc.badge}</span>
+                <div key={idx} className="p-4 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-1">
+                  <span className="text-[10px] font-mono text-[#FF7A00] uppercase font-semibold">{loc.badge}</span>
                   <div className="text-xs font-semibold text-slate-900">{loc.name}</div>
                 </div>
               ))}
@@ -446,7 +446,7 @@ export default function ContractorsMainHub() {
         <div className="container-custom">
           <ContractorConversionBanner
             eyebrow="READY TO PUT YOUR BUSINESS FORWARD?"
-            title="Join the EntireFM Contractor Network"
+            title="Join the TAFM Contractor Network"
             description="Complete one streamlined qualification intake to tell us who you are, what services you provide, and where you operate. £95+VAT annual membership payable upon application submission."
             primaryCtaLabel="Apply to Join the Network"
             primaryCtaHref="/contractors/join"

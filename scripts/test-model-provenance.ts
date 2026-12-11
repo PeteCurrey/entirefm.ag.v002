@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PHASE 0L — MODEL PROVENANCE VERIFICATION
+ * TAFM PHASE 0L — MODEL PROVENANCE VERIFICATION
  * ===================================================
  * Requirement 12: Proves truthfully whether a real trained model exists
  * or the system is a governance/outcome-tracking framework only.
@@ -44,7 +44,7 @@ async function main() {
   const runTag = `PROV_TEST_${Date.now()}`;
 
   console.log('\n' + '═'.repeat(80));
-  console.log('  ENTIREFM — PHASE 0L MODEL PROVENANCE VERIFICATION');
+  console.log('  TAFM — PHASE 0L MODEL PROVENANCE VERIFICATION');
   console.log('═'.repeat(80));
 
   await cleanup(pg, runTag);

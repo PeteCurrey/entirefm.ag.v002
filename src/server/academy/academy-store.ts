@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ACADEMY DATA ACCESS & PERSISTENCE ENGINE
+ * TAFM ACADEMY DATA ACCESS & PERSISTENCE ENGINE
  * ===================================================
  * Manages Learning Paths, sanitized assessment projections,
  * server-side grading, member certification records, and
@@ -323,7 +323,7 @@ export async function recordModuleViewed(
     existing.updatedAt = now;
 
     if (isDbConfigured()) {
-      await dbQuery(`academy_member_certifications?id=eq.${existing.id}`, {
+      await dbQuery(`academy_member_certifications?id=eq.${encodeURIComponent(existing.id)}`, {
         method: 'PATCH',
         body: {
           viewed_modules: viewed,
@@ -550,7 +550,7 @@ export async function gradeAssessmentSubmission(
           const currentBadges: string[] = memberRows[0].badges || [];
           const badgeTitle = `${path.targetRole} Certified`;
           if (!currentBadges.includes(badgeTitle)) {
-            await dbQuery(`lobby_members?id=eq.${memberRows[0].id}`, {
+            await dbQuery(`lobby_members?id=eq.${encodeURIComponent(memberRows[0].id)}`, {
               method: 'PATCH',
               body: { badges: [...currentBadges, badgeTitle] },
             });

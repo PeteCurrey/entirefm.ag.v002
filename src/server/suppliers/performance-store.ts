@@ -18,7 +18,7 @@ function isUuid(val: string): boolean {
 
 function getOwnerFilter(supplierId: string): string {
   return isUuid(supplierId)
-    ? `organisation_id=eq.${supplierId}`
+    ? `organisation_id=eq.${encodeURIComponent(supplierId)}`
     : `supplier_org_id=eq.${encodeURIComponent(supplierId)}`;
 }
 

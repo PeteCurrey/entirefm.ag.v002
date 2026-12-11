@@ -1,7 +1,7 @@
-# EntireFM Sector Estate Strategy & Authority Model
+# TAFM Sector Estate Strategy & Authority Model
 
 ## 1. Executive Summary
-The EntireFM sector estate is built to serve real facilities management buyers (Facilities Managers, Estates Directors, Operations Managers, Procurement Heads) across UK commercial, industrial, and institutional property.
+The TAFM sector estate is built to serve real facilities management buyers (Facilities Managers, Estates Directors, Operations Managers, Procurement Heads) across UK commercial, industrial, and institutional property.
 
 Each sector page moves beyond generic promises into specific operational reality:
 - **Operating Context**: Footfall, hours, access windows, critical systems.

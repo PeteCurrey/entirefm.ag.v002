@@ -1,10 +1,22 @@
 import { NextResponse } from 'next/server';
 import { getEditionById, saveEdition, updateEditionStatus } from '@/server/lobby-daily/store';
 import { dispatchApprovedEdition, sendTestDailyEmail, runDailyDraftGeneration } from '@/server/lobby-daily/scheduler';
+import { getCurrentSession, requireAdminSession } from '@/server/identity';
 
 export const dynamic = 'force-dynamic';
 
 export async function POST(req: Request) {
+  // Defence in depth: this endpoint performs outward-facing / publishing actions.
+  // The middleware gates /api/admin/*, but never rely on that alone here.
+  try {
+    requireAdminSession(await getCurrentSession());
+  } catch {
+    return NextResponse.json(
+      { error: 'Forbidden: TAFM internal operations staff only' },
+      { status: 403 }
+    );
+  }
+
   try {
     const body = await req.json().catch(() => ({}));
     const { action, editionId, testEmail, updates } = body;

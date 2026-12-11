@@ -1,7 +1,7 @@
-# EntireFM Blog & Editorial Management System
+# TAFM Blog & Editorial Management System
 
 ## 1. System Architecture
-The EntireFM Blog System provides a comprehensive, database-backed management system for editorial articles, technical FM guides, and automated research workflows.
+The TAFM Blog System provides a comprehensive, database-backed management system for editorial articles, technical FM guides, and automated research workflows.
 
 - **Primary URL Structure**: `/post/[slug]` for all public articles.
 - **Admin Dashboard**: `/admin/blog` (accessible to authenticated staff via RBAC).
@@ -18,5 +18,5 @@ The EntireFM Blog System provides a comprehensive, database-backed management sy
 
 ## 3. SEO Governance & Anti-Cannibalisation
 - SERP preview with pixel-length validation.
-- Collision engine scans new topics against all 291 EntireFM routes.
+- Collision engine scans new topics against all 291 TAFM routes.
 - Pre-publication fact-checker detects inaccurate statutory claims or banned AI clichés.

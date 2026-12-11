@@ -1,5 +1,5 @@
 /**
- * ENTIRECAFM TALK TO QUOTE — PHASE 2 FIELD SCENARIO VALIDATION SUITE
+ * TAFM CAFM TALK TO QUOTE — PHASE 2 FIELD SCENARIO VALIDATION SUITE
  * =================================================================
  * Validates real-world field scenarios A, B, C, D, E, F and multi-turn conversational state.
  */
@@ -11,7 +11,7 @@ import { Quote } from '../src/server/commercial';
 
 async function runPhase2Tests() {
   console.log('═══════════════════════════════════════════════════════════════════');
-  console.log('  ENTIRECAFM TALK TO QUOTE — PHASE 2 FIELD SCENARIOS (A-F)');
+  console.log('  TAFM CAFM TALK TO QUOTE — PHASE 2 FIELD SCENARIOS (A-F)');
   console.log('═══════════════════════════════════════════════════════════════════\n');
 
   let passed = 0;
@@ -36,7 +36,7 @@ async function runPhase2Tests() {
     role: 'ENGINEER',
     permissions: ['quote:create', 'operations:read'],
     scopes: [],
-    email: 'dave.smith@entirefm.com',
+    email: 'dave.smith@tafm.co.uk',
   };
 
   // ──────────────────────────────────────────────────────────────────────────

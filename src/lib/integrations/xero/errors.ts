@@ -1,5 +1,5 @@
 /**
- * ENTIREFM XERO INTEGRATION ERRORS
+ * TAFM XERO INTEGRATION ERRORS
  * =================================
  * Structured, auditable, and security-hardened error classes.
  * Enforces secret redaction so tokens and secrets never leak into logs or UI.

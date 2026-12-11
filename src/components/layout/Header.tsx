@@ -3,8 +3,8 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import Link from 'next/link';
 import { Search, X } from 'lucide-react';
-import { BrandMark } from '@/components/brand/BrandMark';
 import { MarkAssembly } from '@/components/brand/MarkAssembly';
+import { TafmLockup } from '@/components/brand/TafmLockup';
 import { ExploreNavigation } from '@/components/layout/ExploreNavigation';
 import { GlobalSearchModal } from '@/components/layout/GlobalSearchModal';
 import { usePathname } from 'next/navigation';
@@ -105,7 +105,7 @@ export function Header({ solid = false, lightOnTransparent = false }: HeaderProp
             className="pointer-events-none absolute inset-0 -z-10"
             style={{
               background:
-                'linear-gradient(to bottom, rgba(11,18,32,.72) 0%, rgba(11,18,32,.34) 58%, transparent 100%)',
+                'linear-gradient(to bottom, rgba(11,19,43,.74) 0%, rgba(11,19,43,.36) 58%, transparent 100%)',
             }}
           />
         )}
@@ -115,33 +115,36 @@ export function Header({ solid = false, lightOnTransparent = false }: HeaderProp
             {/* ── Brand mark + wordmark ─────────────────────────────── */}
             <Link
               href="/"
-              className="group flex shrink-0 items-center gap-3"
-              aria-label="EntireFM — home"
+              className="group flex shrink-0 items-baseline gap-3"
+              aria-label="TAFM — home"
             >
+              {/* The lockup, drawn rather than set — see TafmLockup. There is
+                  no separate A icon beside it: the board's own header is the
+                  lockup alone, and an A next to the word TAFM stutters.
+
+                  `markRef` wraps the wordmark exactly, because MarkAssembly
+                  measures this box to work out where to land the letters. */}
               <span
                 ref={markRef}
                 data-brand-mark
-                className={`brand-mark relative block w-11 transition-all duration-500 ease-brand group-hover:scale-105 ${
-                  isLight ? 'text-slate-800' : 'text-brand-mist/55'
+                className={`brand-mark relative block w-[118px] transition-all duration-500 ease-brand group-hover:scale-[1.03] ${
+                  isLight ? 'text-brand-graphite' : 'text-white'
                 }`}
               >
-                <BrandMark state={assembled ? 'solid' : 'wire'} className="block w-full" />
+                <TafmLockup
+                  tone="inherit"
+                  withStrapline={false}
+                  className={`block w-full transition-opacity duration-500 ease-brand ${
+                    assembled ? 'opacity-100' : 'opacity-[0.22]'
+                  }`}
+                />
               </span>
-              <span className="flex flex-col leading-none">
-                <span
-                  className={`text-[19px] font-extralight tracking-[0.08em] transition-colors duration-300 ${
-                    isLight ? 'text-slate-900' : 'text-white'
-                  }`}
-                >
-                  Entire<span className="font-bold text-hero-pink">FM</span>
-                </span>
-                <span
-                  className={`mt-1 hidden text-[9px] font-medium tracking-[0.18em] transition-colors duration-300 2xl:block ${
-                    isLight ? 'text-slate-600' : 'text-brand-mist/45'
-                  }`}
-                >
-                  Facilities Management. Evolved.
-                </span>
+              <span
+                className={`mt-[3px] hidden self-end text-[8.5px] font-medium tracking-[0.17em] transition-colors duration-300 2xl:block ${
+                  isLight ? 'text-brand-silver' : 'text-brand-mist/50'
+                }`}
+              >
+                BETTER MANAGED. BETTER DELIVERED.
               </span>
             </Link>
 

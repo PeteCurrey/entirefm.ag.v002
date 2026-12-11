@@ -45,8 +45,8 @@ export function TemplateSite360() {
 
           {/* Hero Section */}
           <section className="mb-16 max-w-4xl space-y-5">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-purple-50 border border-purple-200 text-xs font-light text-purple-800">
-              <span className="h-1.5 w-1.5 rounded-full bg-purple-600 animate-pulse" />
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-brand-tint-50 border border-brand-tint-200 text-xs font-light text-brand-electric-ink">
+              <span className="h-1.5 w-1.5 rounded-full bg-brand-electric animate-pulse" />
               SITE 360 PHYSICAL ASSET CANVAS // SPATIAL FACILITIES MANAGEMENT
             </div>
 
@@ -83,7 +83,7 @@ export function TemplateSite360() {
           <section className="my-16">
             <ProductFrame
               src="/images/client-portal/entirecafm-site-360-workspace.png"
-              alt="EntireCAFM Site 360 Digital Operating Picture"
+              alt="TAFM CAFM Site 360 Digital Operating Picture"
               caption="Site 360 Physical Asset Canvas: Victoria House Commercial Complex (8,450 m² GIA, 48 online sensor nodes, live P1 boiler plant trip overlay, and on-site engineer tracking)."
               badge="48 SENSORS ONLINE"
               badgeType="telemetry"
@@ -124,7 +124,7 @@ export function TemplateSite360() {
           <ProposalSection
             defaultService="Site 360 Spatial Canvas Demonstration"
             headline="Experience Site 360 on Your Estate"
-            subheadline="See how EntireCAFM transforms static building drawings and maintenance spreadsheets into an interactive spatial operating canvas."
+            subheadline="See how TAFM CAFM transforms static building drawings and maintenance spreadsheets into an interactive spatial operating canvas."
           />
 
           {/* Newsletter Section */}

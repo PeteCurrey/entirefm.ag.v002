@@ -1,5 +1,5 @@
 /**
- * ENTIREFM GROWTH INTELLIGENCE STORE
+ * TAFM GROWTH INTELLIGENCE STORE
  * ==================================
  * Database query repository for leads, opportunities, page conversions,
  * funnels, and attribution with in-memory resilient fallback.
@@ -67,7 +67,7 @@ export async function listExtendedLeads(options: {
   if (isDbConfigured()) {
     let q = 'leads?select=*&order=received_at.desc';
     if (options.qualificationStatus) {
-      q += `&qualification_status=eq.${options.qualificationStatus}`;
+      q += `&qualification_status=eq.${encodeURIComponent(options.qualificationStatus)}`;
     }
     if (options.excludeSpam) {
       q += '&is_spam=eq.false';
@@ -144,7 +144,7 @@ export async function getLeadById(id: string): Promise<ExtendedLead | null> {
   if (mem) return mem;
 
   if (isDbConfigured()) {
-    const { data } = await dbQuery<any[]>(`leads?or=(id.eq.${id},enquiry_id.eq.${id})&select=*`);
+    const { data } = await dbQuery<any[]>(`leads?or=(id.eq.${encodeURIComponent(id)},enquiry_id.eq.${encodeURIComponent(id)})&select=*`);
     if (data && data.length > 0) {
       const r = data[0];
       return {
@@ -211,7 +211,7 @@ export async function updateLeadQualification(
   growthMemoryStore.leads.set(lead.enquiry_id, lead);
 
   if (isDbConfigured()) {
-    await dbQuery(`leads?or=(id.eq.${id},enquiry_id.eq.${id})`, {
+    await dbQuery(`leads?or=(id.eq.${encodeURIComponent(id)},enquiry_id.eq.${encodeURIComponent(id)})`, {
       method: 'PATCH',
       body: { qualification_status: qualificationStatus, notes: lead.notes },
     });
@@ -436,7 +436,7 @@ export async function getCommercialRecommendations(): Promise<CommercialRecommen
 
 export async function deleteLead(leadId: string): Promise<boolean> {
   if (isDbConfigured()) {
-    const { error } = await dbQuery(`leads?id=eq.${leadId}`, { method: 'DELETE' });
+    const { error } = await dbQuery(`leads?id=eq.${encodeURIComponent(leadId)}`, { method: 'DELETE' });
     if (!error) {
       growthMemoryStore.leads.delete(leadId);
       return true;

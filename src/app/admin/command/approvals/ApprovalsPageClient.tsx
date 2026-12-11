@@ -55,7 +55,7 @@ export function ApprovalsPageClient({ initialApprovals }: Props) {
           </button>
           <button
             onClick={() => setApprovals(approvals.filter((a) => a.id !== row.id))}
-            className="rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] px-2.5 py-1 text-[11px] text-[#686866] hover:text-[#101010] hover:bg-[#FAFAF8] transition-colors"
+            className="rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] px-2.5 py-1 text-[11px] text-[#686866] hover:text-[#101010] hover:bg-[#FBFBFA] transition-colors"
           >
             Reject
           </button>

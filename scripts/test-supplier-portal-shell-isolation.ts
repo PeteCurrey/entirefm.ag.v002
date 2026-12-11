@@ -1,5 +1,5 @@
 /**
- * EntireFM Supplier Portal Shell Isolation & Security Verification Suite
+ * TAFM Supplier Portal Shell Isolation & Security Verification Suite
  * ======================================================================
  * Tests and verifies:
  * 1. Public vs Protected route group classification
@@ -39,7 +39,7 @@ function assert(condition: boolean, message: string) {
 
 async function runTests() {
   console.log('\n======================================================');
-  console.log('🧪 EntireFM Supplier Portal Shell & Auth Isolation Test Suite');
+  console.log('🧪 TAFM Supplier Portal Shell & Auth Isolation Test Suite');
   console.log('======================================================\n');
 
   // --- TEST GROUP 1: Route Group Structure & Layout Separation ---

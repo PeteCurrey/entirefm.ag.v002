@@ -1,6 +1,6 @@
-# EntireFM Current Site (G3) Salvage Inventory
+# TAFM Current Site (G3) Salvage Inventory
 
-> Classification of all known G3 (entirefm.com) assets.
+> Classification of all known G3 (tafm.co.uk) assets.
 > Source: Live page fetches, August 2026.
 > Status: REUSE | REFACTOR | REDESIGN | DISCARD
 
@@ -96,7 +96,7 @@
 |-----|--------|--------|
 | `/fm-intelligence` | REUSE | Hub confirmed in footer |
 | `/blog` | REUSE | Blog confirmed in footer |
-| `/academy` | REUSE | EntireFM Academy — confirmed |
+| `/academy` | REUSE | TAFM Academy — confirmed |
 | `/resources/document-vault` | REUSE | Document vault — confirmed |
 | `/building-walk` | REUSE | Building Walk series — confirmed |
 | `/fm-market-report` | REUSE | Market Report — confirmed |

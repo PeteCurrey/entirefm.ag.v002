@@ -6,7 +6,7 @@ import { listContractorClients, listContractorIndependentJobs } from '@/server/c
 import { ContractorCustomersClient } from '@/components/contractor/ContractorCustomersClient';
 
 export const metadata: Metadata = {
-  title: 'My Customers & Jobs — Contractor Business Toolkit | EntireFM',
+  title: { absolute: 'My Customers & Jobs — Contractor Business Toolkit | TAFM' },
   description: 'Manage independent private customers, sites, and jobs.',
   robots: { index: false, follow: false, nocache: true },
 };

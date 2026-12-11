@@ -1,7 +1,7 @@
-# EntireFM Digital PR, Link Earning & Industry Authority Strategy
+# TAFM Digital PR, Link Earning & Industry Authority Strategy
 
 ## 1. Executive Summary
-The EntireFM Digital PR & Industry Authority engine turns our authoritative evergreen content, interactive FM tools, and research into high-quality backlinks, journalist citations, and industry recognition without spam, paid links, or mass outreach.
+The TAFM Digital PR & Industry Authority engine turns our authoritative evergreen content, interactive FM tools, and research into high-quality backlinks, journalist citations, and industry recognition without spam, paid links, or mass outreach.
 
 ```
   Research & Data / Interactive Tools / Technical Evergreen Guides

@@ -47,15 +47,15 @@ export function LeadStatusActionBar({ leadId, currentStatus }: LeadStatusActionB
       : 'neutral';
 
   return (
-    <div className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-5 space-y-4 shadow-xs">
-      <div className="flex items-center justify-between border-b border-[#E8E8E5] pb-3">
-        <h3 className="text-[11px] font-normal text-[#6D6D68] uppercase tracking-wider">
+    <div className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-5 space-y-4 shadow-xs">
+      <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
+        <h3 className="text-[11px] font-normal text-[#566378] uppercase tracking-wider">
           Qualification &amp; Status
         </h3>
         <StatusDot
           status={statusType}
           label={
-            <span className="font-medium text-[11px] uppercase tracking-wider text-[#111111]">
+            <span className="font-medium text-[11px] uppercase tracking-wider text-[#0b132b]">
               {status}
             </span>
           }
@@ -77,7 +77,7 @@ export function LeadStatusActionBar({ leadId, currentStatus }: LeadStatusActionB
             <button
               onClick={() => handleUpdate('QUALIFIED')}
               disabled={loading || status === 'QUALIFIED'}
-              className="inline-flex w-full items-center justify-center gap-1.5 px-3 py-2 rounded-[6px] text-[12.5px] font-normal bg-[#EA580C] hover:bg-[#C2410C] text-white shadow-xs disabled:opacity-40 transition-colors"
+              className="inline-flex w-full items-center justify-center gap-1.5 px-3 py-2 rounded-[6px] text-[12.5px] font-normal bg-[#FF7A00] hover:bg-[#E86A00] text-white shadow-xs disabled:opacity-40 transition-colors"
             >
               <CheckCircle2 className="h-3.5 w-3.5" />
               <span>Qualify Lead</span>
@@ -87,18 +87,18 @@ export function LeadStatusActionBar({ leadId, currentStatus }: LeadStatusActionB
               <button
                 onClick={() => handleUpdate('CONTACTED')}
                 disabled={loading || status === 'CONTACTED'}
-                className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-[6px] text-[11.5px] font-normal bg-[#FAFAF8] hover:bg-[#F0F0EE] text-[#111111] border border-[#E8E8E5] disabled:opacity-40 transition-colors"
+                className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-[6px] text-[11.5px] font-normal bg-[#FBFBFA] hover:bg-[#EFF0F3] text-[#0b132b] border border-[#E4E7ED] disabled:opacity-40 transition-colors"
               >
-                <PhoneCall className="h-3.5 w-3.5 text-[#6D6D68]" />
+                <PhoneCall className="h-3.5 w-3.5 text-[#566378]" />
                 <span>Mark Contacted</span>
               </button>
 
               <button
                 onClick={() => handleUpdate('OPPORTUNITY')}
                 disabled={loading || status === 'OPPORTUNITY'}
-                className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-[6px] text-[11.5px] font-normal bg-[#FAFAF8] hover:bg-[#F0F0EE] text-[#111111] border border-[#E8E8E5] disabled:opacity-40 transition-colors"
+                className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-[6px] text-[11.5px] font-normal bg-[#FBFBFA] hover:bg-[#EFF0F3] text-[#0b132b] border border-[#E4E7ED] disabled:opacity-40 transition-colors"
               >
-                <Sparkles className="h-3.5 w-3.5 text-[#EA580C]" />
+                <Sparkles className="h-3.5 w-3.5 text-[#FF7A00]" />
                 <span>Opportunity</span>
               </button>
             </div>
@@ -107,7 +107,7 @@ export function LeadStatusActionBar({ leadId, currentStatus }: LeadStatusActionB
               <button
                 onClick={() => handleUpdate('UNQUALIFIED')}
                 disabled={loading || status === 'UNQUALIFIED'}
-                className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-[6px] text-[11.5px] font-normal text-[#6D6D68] hover:text-[#111111] bg-[#FAFAF8] hover:bg-[#F0F0EE] border border-[#E8E8E5] disabled:opacity-40 transition-colors"
+                className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-[6px] text-[11.5px] font-normal text-[#566378] hover:text-[#0b132b] bg-[#FBFBFA] hover:bg-[#EFF0F3] border border-[#E4E7ED] disabled:opacity-40 transition-colors"
               >
                 <XCircle className="h-3.5 w-3.5" />
                 <span>Archive</span>

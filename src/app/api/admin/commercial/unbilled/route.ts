@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { listUnbilledCompletedWork } from '@/server/commercial';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export async function GET(request: NextRequest) {
   const session = await getCurrentSession();
@@ -8,6 +9,9 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
   }
 
-  const unbilled = await listUnbilledCompletedWork(session);
+  const permissionDenied = denyWithoutPermission(session, 'commercial:read');
+  if (permissionDenied) return permissionDenied;
+
+    const unbilled = await listUnbilledCompletedWork(session);
   return NextResponse.json({ data: unbilled });
 }

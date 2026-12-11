@@ -1,7 +1,7 @@
 /**
- * ENTIREFM SUPABASE AUTHENTICATION CLIENT & WRAPPER
+ * TAFM SUPABASE AUTHENTICATION CLIENT & WRAPPER
  * =================================================
- * Canonical identity provider interface for EntireFM.
+ * Canonical identity provider interface for TAFM.
  * Supabase Auth is the single authority for:
  *   - User credentials & passwords
  *   - Account registration & sign-up
@@ -10,7 +10,7 @@
  *   - Password recovery & reset
  *   - Session authentication
  *
- * EntireFM application code NEVER stores or hashes passwords.
+ * TAFM application code NEVER stores or hashes passwords.
  */
 
 import { getDbConfig } from '../db/client';

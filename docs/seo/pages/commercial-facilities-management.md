@@ -12,14 +12,14 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** Commercial Facilities Management | EntireFM
-* **Historic Meta Description:** EntireFM delivers commercial facilities management services to a wide range of industries. Our goal is to provide a great workplace environment with seamless integration. 
+* **Historic Title:** Commercial Facilities Management | TAFM
+* **Historic Meta Description:** TAFM delivers commercial facilities management services to a wide range of industries. Our goal is to provide a great workplace environment with seamless integration. 
 * **Historic H1:** Commercial Facilities Management Commercial Facilities Management Services FM Services for Commercial Site
 * **Historic Search Intent:** Target primary commercial and local queries around .
 
 ### Generation 2 (Wix Studio)
-* **Historic Title:** Corporate & Office Facilities Management | EntireFM
-* **Historic Meta Description:** EntireFM works closely with clients to provide expert facilities management services for office & corporate sites. Integrated workplace FM to support safety & compliance.
+* **Historic Title:** Corporate & Office Facilities Management | TAFM
+* **Historic Meta Description:** TAFM works closely with clients to provide expert facilities management services for office & corporate sites. Integrated workplace FM to support safety & compliance.
 * **Historic H1:** Office & Corporate Workplace Facilities Management Warehouse FM Construction FM Aviation FM
 
 ---

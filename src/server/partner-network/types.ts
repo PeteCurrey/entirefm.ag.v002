@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PARTNER NETWORK COMMERCIAL DOMAIN
+ * TAFM PARTNER NETWORK COMMERCIAL DOMAIN
  * ==========================================
  * Types for commercial products, supplier memberships, billing, invoices,
  * Stripe payments, event management, ticketing, sponsorship, and reporting.

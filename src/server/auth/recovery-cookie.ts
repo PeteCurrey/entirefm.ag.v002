@@ -1,5 +1,5 @@
 /**
- * ENTIREFM AUTH — Recovery Cookie Utilities
+ * TAFM AUTH — Recovery Cookie Utilities
  * ==========================================
  * Encodes and verifies the one-time, HMAC-signed, HTTP-only recovery cookie
  * used to securely pass a Supabase access_token from /auth/confirm to

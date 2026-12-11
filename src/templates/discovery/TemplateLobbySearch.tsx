@@ -108,7 +108,7 @@ export function TemplateLobbySearch() {
               <HelpCircle className="w-10 h-10 mx-auto text-brand-electric opacity-80" />
               <h2 className="text-lg font-bold text-white">We don't have a verified answer for that yet</h2>
               <p className="text-xs sm:text-sm text-brand-silver leading-relaxed">
-                Your search query has been logged to our editorial knowledge gap desk. You can ask our community of FM practitioners or submit it directly to Ask EntireFM.
+                Your search query has been logged to our editorial knowledge gap desk. You can ask our community of FM practitioners or submit it directly to Ask TAFM.
               </p>
               <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
                 <Link
@@ -121,7 +121,7 @@ export function TemplateLobbySearch() {
                   href="/lobby#ask-entirefm"
                   className="px-4 py-2.5 rounded-lg bg-white/5 text-brand-mist hover:text-white border border-white/10 text-xs font-semibold transition-colors"
                 >
-                  Submit to Ask EntireFM
+                  Submit to Ask TAFM
                 </Link>
               </div>
             </div>

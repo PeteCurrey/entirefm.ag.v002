@@ -1,11 +1,15 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { memoryStore } from '@/server/blog/store';
 import { generateDraftFromTopic } from '@/server/blog/generation';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export async function PATCH(
   req: NextRequest,
   context: { params: Promise<{ id: string }> }
 ) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   const { id } = await context.params;
   const body = await req.json();
   const topic = memoryStore.topics.find((t) => t.id === id);

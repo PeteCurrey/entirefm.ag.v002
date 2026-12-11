@@ -42,25 +42,25 @@ export default function WhatIsRiskAssessmentPage() {
               '@type': 'TechArticle',
               headline: config.h1,
               description: config.metaDescription,
-              image: `https://www.entirefm.com${config.heroImage.src}`,
+              image: `https://www.tafm.co.uk${config.heroImage.src}`,
               author: {
                 '@type': 'Organization',
-                name: 'EntireFM Compliance Team',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM Compliance Team',
+                url: 'https://www.tafm.co.uk',
               },
               publisher: {
                 '@type': 'Organization',
-                name: 'EntireFM',
+                name: 'TAFM',
                 logo: {
                   '@type': 'ImageObject',
-                  url: 'https://www.entirefm.com/logos/06-crystalline-colour-mark.webp',
+                  url: 'https://www.tafm.co.uk/logos/tafm-lockup-navy.svg',
                 },
               },
               datePublished: '2026-02-01T08:00:00+00:00',
               dateModified: '2026-08-20T10:00:00+00:00',
               mainEntityOfPage: {
                 '@type': 'WebPage',
-                '@id': 'https://www.entirefm.com/contractor-resources/risk-assessments/what-is-a-risk-assessment',
+                '@id': 'https://www.tafm.co.uk/contractor-resources/risk-assessments/what-is-a-risk-assessment',
               },
             }),
           }}
@@ -112,8 +112,8 @@ export default function WhatIsRiskAssessmentPage() {
                   A common flaw in contractor safety documentation is confusing a <strong>hazard</strong> with a <strong>risk</strong>. In UK occupational health and safety:
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
-                  <div className="p-5 rounded-sm bg-[#FAFAF8] border border-slate-200 space-y-2">
-                    <span className="text-[10px] font-bold text-[#EA580C] uppercase tracking-wider block">
+                  <div className="p-5 rounded-sm bg-[#FBFBFA] border border-slate-200 space-y-2">
+                    <span className="text-[10px] font-bold text-[#FF7A00] uppercase tracking-wider block">
                       THE HAZARD
                     </span>
                     <h3 className="text-base font-semibold text-slate-900">The Potential for Harm</h3>
@@ -122,7 +122,7 @@ export default function WhatIsRiskAssessmentPage() {
                     </p>
                   </div>
 
-                  <div className="p-5 rounded-sm bg-[#FAFAF8] border border-slate-200 space-y-2">
+                  <div className="p-5 rounded-sm bg-[#FBFBFA] border border-slate-200 space-y-2">
                     <span className="text-[10px] font-bold text-blue-600 uppercase tracking-wider block">
                       THE RISK
                     </span>
@@ -154,7 +154,7 @@ export default function WhatIsRiskAssessmentPage() {
                   { step: '5', title: 'Review your assessment and update if necessary', desc: 'Revisit the assessment when site conditions, plant, or scope change, or after any incident.' },
                 ].map((item) => (
                   <div key={item.step} className="p-4 bg-[#FAF9FB] border border-slate-200 rounded-sm flex items-start gap-3">
-                    <span className="w-5 h-5 rounded-full bg-[#EA580C] text-white flex items-center justify-center font-bold text-[11px] shrink-0">
+                    <span className="w-5 h-5 rounded-full bg-[#FF7A00] text-white flex items-center justify-center font-bold text-[11px] shrink-0">
                       {item.step}
                     </span>
                     <div>
@@ -176,7 +176,7 @@ export default function WhatIsRiskAssessmentPage() {
                 <p>
                   To make hazard assessment objective rather than subjective, facilities management organisations use a standard <strong>5×5 Risk Matrix</strong>.
                 </p>
-                <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 text-xs">
+                <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 text-xs">
                   <div className="font-mono font-bold text-slate-900 text-sm">
                     Risk Score = Likelihood (1–5) × Severity (1–5)
                   </div>
@@ -216,8 +216,8 @@ export default function WhatIsRiskAssessmentPage() {
         <div className="container-custom">
           <ContractorConversionBanner
             eyebrow="AUDIT-READY CONTRACTORS"
-            title="Join the EntireFM Contractor Network"
-            description="EntireFM engages vetted contractors who understand health &amp; safety compliance. Put your business forward for commercial maintenance contracts (£95+VAT annual membership)."
+            title="Join the TAFM Contractor Network"
+            description="TAFM engages vetted contractors who understand health &amp; safety compliance. Put your business forward for commercial maintenance contracts (£95+VAT annual membership)."
             primaryCtaLabel="Apply to Join Network"
             primaryCtaHref="/contractors/join"
             secondaryCtaLabel="How to Write a Risk Assessment"

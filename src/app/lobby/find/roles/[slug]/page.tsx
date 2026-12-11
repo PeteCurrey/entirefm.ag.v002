@@ -32,11 +32,11 @@ export async function generateMetadata({
   const role = PROFESSIONAL_ROLES.find((r) => r.slug === slug);
 
   if (!role) {
-    return { title: 'Role Guide Not Found | FIND — EntireFM' };
+    return { title: 'Role Guide Not Found | FIND — TAFM' };
   }
 
   return {
-    title: `${role.title} Role Guide & Career Specification | FIND · EntireFM`,
+    title: `${role.title} Role Guide & Career Specification | FIND · TAFM`,
     description: `Comprehensive UK professional guide for ${role.title}: responsibilities, technical knowledge, compliance duties, salary benchmarks, and progression paths.`,
     keywords: [
       role.title,
@@ -50,7 +50,7 @@ export async function generateMetadata({
       canonical: `${PRODUCTION_CANONICAL_HOST}/lobby/find/roles/${role.slug}`,
     },
     openGraph: {
-      title: `${role.title} Role Guide & Career Specification | FIND · EntireFM`,
+      title: `${role.title} Role Guide & Career Specification | FIND · TAFM`,
       description: `Comprehensive UK professional guide for ${role.title}: responsibilities, compliance duties, and salary benchmarks.`,
       url: `${PRODUCTION_CANONICAL_HOST}/lobby/find/roles/${role.slug}`,
       type: 'article',

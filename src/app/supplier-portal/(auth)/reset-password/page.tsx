@@ -152,7 +152,7 @@ export default function ResetPasswordPage() {
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
           <Link href="/" className="flex items-center gap-3">
             <span className="text-[17px] font-light tracking-tight text-white">
-              Entire<span className="font-light text-brand-pink">FM</span>
+              T<span className="font-light text-brand-pink">A</span>FM
             </span>
             <span className="rounded border border-slate-700 bg-slate-900/60 px-2 py-0.5 font-light text-[10.5px] uppercase tracking-wider text-slate-400">
               Supplier Portal
@@ -166,7 +166,7 @@ export default function ResetPasswordPage() {
       </main>
 
       <footer className="border-t border-slate-800/60 py-4 text-center text-[11px] text-slate-500">
-        EntireFM Unified Operations Platform · Secure Supplier Access
+        TAFM Unified Operations Platform · Secure Supplier Access
       </footer>
     </div>
   );
@@ -224,7 +224,7 @@ export default function ResetPasswordPage() {
             <CheckCircle2 className="h-10 w-10 text-emerald-400" />
             <h1 className="text-2xl font-extralight tracking-tight text-white">Password Updated</h1>
             <p className="text-[13px] leading-relaxed text-slate-400 max-w-xs">
-              Your new password has been saved. You can now sign in to the EntireFM Supplier Portal.
+              Your new password has been saved. You can now sign in to the TAFM Supplier Portal.
             </p>
           </div>
           <Link
@@ -249,7 +249,7 @@ export default function ResetPasswordPage() {
           </div>
           <h1 className="text-2xl font-extralight tracking-tight text-white">Set New Password</h1>
           <p className="mt-2 text-[13px] leading-relaxed text-slate-400">
-            Choose a strong password for your EntireFM supplier account.
+            Choose a strong password for your TAFM supplier account.
           </p>
         </div>
 

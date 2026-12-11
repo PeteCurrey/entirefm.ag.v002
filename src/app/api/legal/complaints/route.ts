@@ -82,7 +82,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json(
       {
         error:
-          'An unexpected error occurred while registering your complaint. Please email compliance@entirefm.com directly.',
+          'An unexpected error occurred while registering your complaint. Please email compliance@tafm.co.uk directly.',
       },
       { status: 500 }
     );

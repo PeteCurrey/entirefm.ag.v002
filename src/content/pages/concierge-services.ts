@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/concierge-services",
-  "title": "Corporate Concierge & Front-of-House Reception Services | Entire FM",
+  "title": "Corporate Concierge & Front-of-House Reception Services | TAFM",
   "metaDescription": "Professional corporate concierge and dedicated on-site caretakers for commercial offices, residential developments, and business parks.",
   "h1": "Corporate Concierge & Front-of-House Reception Services",
   "eyebrow": "Workplace & Facility Support",
   "heroIntro": "High-caliber corporate concierge, front-of-house receptionists, and on-site building caretakers managing visitor access, building security, deliveries, and day-to-day facilities tasks.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
   "historicIntent": "Historic commercial search intent for concierge services",
   "primaryIntent": "concierge services services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Elevating Tenant Experience and Building Management",
-      "body": "Having a dependable on-site presence ensures that minor building issues are resolved before they escalate, visitors receive a premium welcome, and contractors are supervised effectively. EntireFM delivers vetted, trained concierge and caretaking personnel."
+      "body": "Having a dependable on-site presence ensures that minor building issues are resolved before they escalate, visitors receive a premium welcome, and contractors are supervised effectively. TAFM delivers vetted, trained concierge and caretaking personnel."
     }
   ],
   "capabilities": [

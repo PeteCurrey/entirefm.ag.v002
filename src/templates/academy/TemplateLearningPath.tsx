@@ -399,7 +399,7 @@ export function TemplateLearningPath({ initialPath }: TemplateLearningPathProps)
             Academic Integrity &amp; Verifiable Credential Policy
           </h4>
           <p className="font-light">
-            EntireFM Academy assessments are graded exclusively on the server against rigorous technical rubrics. Badges represent verified completion of operational standards and can be verified by third parties and prospective employers on the EntireFM public credential registry.
+            TAFM Academy assessments are graded exclusively on the server against rigorous technical rubrics. Badges represent verified completion of operational standards and can be verified by third parties and prospective employers on the TAFM public credential registry.
           </p>
         </div>
       </main>

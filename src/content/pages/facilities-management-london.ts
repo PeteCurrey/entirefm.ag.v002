@@ -11,13 +11,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/facilities-management-london",
-  "title": "Facilities Management London | Commercial FM Services | Entire FM",
+  "title": "Facilities Management London | Commercial FM Services | TAFM",
   "metaDescription": "Commercial facilities management in London: planned preventative maintenance, M&E engineering, statutory compliance and reactive cover across Greater London.",
   "h1": "Facilities Management in London",
   "eyebrow": "London Regional Operations",
   "heroIntro": "London commercial property carries the tightest access rules, the heaviest compliance load and the least tolerance for disruption of any UK market.",
-  "heroDescription": "EntireFM maintains commercial property across London, delivering planned maintenance, mechanical and electrical engineering, statutory compliance and reactive cover scheduled around local site constraints.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroDescription": "TAFM maintains commercial property across London, delivering planned maintenance, mechanical and electrical engineering, statutory compliance and reactive cover scheduled around local site constraints.",
+  "heroImage": "/images/tafm/tafm-ppm-asset-survey.jpg",
   "historicIntent": "Historic commercial search intent for facilities management london",
   "primaryIntent": "facilities management london",
   "secondaryIntents": [
@@ -49,7 +49,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "What Makes Facilities Management in London Different",
-      "body": "Managing commercial facilities in London demands direct coordination with stringent access restrictions, congestion zones, and rigorous statutory standards. EntireFM provides engineered FM solutions structured around how London premises actually operate."
+      "body": "Managing commercial facilities in London demands direct coordination with stringent access restrictions, congestion zones, and rigorous statutory standards. TAFM provides engineered FM solutions structured around how London premises actually operate."
     },
     {
       "heading": "Comprehensive Hard & Soft FM Delivery Across London",
@@ -81,16 +81,16 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "Which areas of London does EntireFM cover?",
-      "answer": "EntireFM covers all commercial districts across Greater London and within the M25 corridor, including the City of London, Canary Wharf, West End, Southwark, King's Cross, and outer commercial corridors."
+      "question": "Which areas of London does TAFM cover?",
+      "answer": "TAFM covers all commercial districts across Greater London and within the M25 corridor, including the City of London, Canary Wharf, West End, Southwark, King's Cross, and outer commercial corridors."
     },
     {
       "question": "How are emergency callouts and out-of-hours response managed in London?",
       "answer": "Emergency response times are agreed per site during contract mobilisation based on asset criticality. Dedicated mobile engineering teams handle urgent HVAC, electrical, plumbing, and safety repairs 24/7."
     },
     {
-      "question": "How does EntireFM ensure statutory compliance across London commercial property?",
-      "answer": "Every site plant asset is surveyed, barcoded, and registered in EntireCAFM. All EICR, CP12 gas safety, fire alarm, and L8 water hygiene certifications are digitally maintained and accessible around the clock."
+      "question": "How does TAFM ensure statutory compliance across London commercial property?",
+      "answer": "Every site plant asset is surveyed, barcoded, and registered in TAFM CAFM. All EICR, CP12 gas safety, fire alarm, and L8 water hygiene certifications are digitally maintained and accessible around the clock."
     }
   ],
   "breadcrumbs": [

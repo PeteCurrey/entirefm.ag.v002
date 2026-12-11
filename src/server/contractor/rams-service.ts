@@ -1,5 +1,5 @@
 /**
- * ENTIREFM RAMS & SAFETY JOB PACK SERVICE (CP-05)
+ * TAFM RAMS & SAFETY JOB PACK SERVICE (CP-05)
  * ===============================================
  * Source of truth for job-specific RAMS, risk matrix computations,
  * operative eligibility cross-checks, version control, and approvals.
@@ -506,7 +506,7 @@ export async function approveRamsByContractor(
 }
 
 // ─────────────────────────────────────────────────────────────
-// 7. ENTIREFM COMPLIANCE REVIEW
+// 7. TAFM COMPLIANCE REVIEW
 // ─────────────────────────────────────────────────────────────
 export async function reviewRamsByEntirefm(
   ramsId: string,
@@ -518,7 +518,7 @@ export async function reviewRamsByEntirefm(
   session: UserSession
 ): Promise<{ success: boolean; error?: string }> {
   if (session.orgType !== 'ENTIREFM') {
-    return { success: false, error: 'FORBIDDEN: EntireFM staff authorisation required' };
+    return { success: false, error: 'FORBIDDEN: TAFM staff authorisation required' };
   }
 
   const rams = IN_MEMORY_RAMS_STORE.get(ramsId);
@@ -535,7 +535,7 @@ export async function reviewRamsByEntirefm(
   rams.status = nextStatus;
   rams.entirefmReview = {
     reviewedByPersonId: session.personId,
-    reviewedByName: session.name || 'EntireFM Safety Reviewer',
+    reviewedByName: session.name || 'TAFM Safety Reviewer',
     reviewedAt: now,
     decision: review.decision,
     generalNotes: review.generalNotes,
@@ -720,7 +720,7 @@ export function generateRamsPdfHtml(rams: RamsRecord): string {
       'This Risk Assessment and Method Statement has been prepared in accordance with the Health and Safety at Work etc. Act 1974 and the Management of Health and Safety at Work Regulations 1999.',
       'All operatives must sign the briefing register below prior to undertaking works on site.',
     ],
-    disclaimerText: 'EntireFM CAFM Supply Chain Safety Platform. Generated digitally with full audit trail.',
+    disclaimerText: 'TAFM CAFM Supply Chain Safety Platform. Generated digitally with full audit trail.',
   };
 
   return buildHtmlReport(pdfDef);

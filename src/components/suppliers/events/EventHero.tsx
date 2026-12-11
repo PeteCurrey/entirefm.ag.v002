@@ -14,7 +14,7 @@ export function EventHero() {
   ];
 
   return (
-    <section className="bg-[#0B1220] text-white relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28 border-b border-slate-800 isolate">
+    <section className="bg-[#0B132B] text-white relative overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-28 border-b border-slate-800 isolate">
       {/* Background Hero Image */}
       <div className="absolute inset-0 -z-30">
         <Image
@@ -33,7 +33,7 @@ export function EventHero() {
         className="absolute inset-0 -z-20"
         style={{
           background:
-            'linear-gradient(98deg, rgba(11,18,32,0.96) 0%, rgba(11,18,32,0.90) 45%, rgba(11,18,32,0.65) 75%, rgba(11,18,32,0.40) 100%)',
+            'linear-gradient(98deg, rgba(11,19,43,0.96) 0%, rgba(11,19,43,0.90) 45%, rgba(11,19,43,0.65) 75%, rgba(11,19,43,0.40) 100%)',
         }}
       />
 
@@ -41,7 +41,7 @@ export function EventHero() {
       <div
         aria-hidden="true"
         className="absolute inset-x-0 bottom-0 -z-10 h-32"
-        style={{ background: 'linear-gradient(to top, rgba(11,18,32,0.98), transparent)' }}
+        style={{ background: 'linear-gradient(to top, rgba(11,19,43,0.98), transparent)' }}
       />
 
       <div className="container-custom relative">
@@ -52,9 +52,9 @@ export function EventHero() {
         <div className="max-w-3xl space-y-6">
           {/* Eyebrow */}
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[4px] bg-white/10 border border-white/15 backdrop-blur-sm">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C] animate-pulse" />
-            <span className="text-[11px] font-semibold uppercase tracking-wider text-[#FFEDD5]">
-              ENTIREFM PARTNER NETWORK
+            <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00] animate-pulse" />
+            <span className="text-[11px] font-semibold uppercase tracking-wider text-[#FFF4E8]">
+              TAFM PARTNER NETWORK
             </span>
           </div>
 
@@ -65,14 +65,14 @@ export function EventHero() {
 
           {/* Supporting Copy */}
           <p className="text-base sm:text-xl text-slate-300 font-light leading-relaxed max-w-2xl">
-            Technical briefings. Supplier breakfasts. Manufacturer sessions. Practical training. Industry roundtables. EntireFM events are designed to give contractors more than another networking evening — they are places to learn, build relationships and understand where commercial FM is heading.
+            Technical briefings. Supplier breakfasts. Manufacturer sessions. Practical training. Industry roundtables. TAFM events are designed to give contractors more than another networking evening — they are places to learn, build relationships and understand where commercial FM is heading.
           </p>
 
           {/* Primary & Secondary CTAs */}
           <div className="flex flex-wrap items-center gap-4 pt-2">
             <Link
               href="/suppliers/membership"
-              className="px-6 py-3.5 rounded-[6px] bg-[#EA580C] hover:bg-[#C2410C] text-white text-xs font-semibold uppercase tracking-wider transition-all flex items-center gap-2 shadow-lg shadow-[#EA580C]/20"
+              className="px-6 py-3.5 rounded-[6px] bg-[#FF7A00] hover:bg-[#E86A00] text-white text-xs font-semibold uppercase tracking-wider transition-all flex items-center gap-2 shadow-lg shadow-[#FF7A00]/20"
             >
               <span>Explore Membership</span>
               <ArrowRight className="w-4 h-4" />
@@ -94,7 +94,7 @@ export function EventHero() {
           {/* Operational Proof Points */}
           <div className="pt-8 border-t border-white/10 grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div className="p-4 rounded-[6px] bg-white/[0.04] border border-white/10 backdrop-blur-sm">
-              <span className="text-[10.5px] font-bold uppercase tracking-wider text-[#FFEDD5] block mb-1">
+              <span className="text-[10.5px] font-bold uppercase tracking-wider text-[#FFF4E8] block mb-1">
                 KNOWLEDGE &amp; STANDARDS
               </span>
               <span className="text-xs font-normal text-slate-200">
@@ -103,7 +103,7 @@ export function EventHero() {
             </div>
 
             <div className="p-4 rounded-[6px] bg-white/[0.04] border border-white/10 backdrop-blur-sm">
-              <span className="text-[10.5px] font-bold uppercase tracking-wider text-[#FFEDD5] block mb-1">
+              <span className="text-[10.5px] font-bold uppercase tracking-wider text-[#FFF4E8] block mb-1">
                 MANUFACTURER ACCESS
               </span>
               <span className="text-xs font-normal text-slate-200">
@@ -112,7 +112,7 @@ export function EventHero() {
             </div>
 
             <div className="p-4 rounded-[6px] bg-white/[0.04] border border-white/10 backdrop-blur-sm">
-              <span className="text-[10.5px] font-bold uppercase tracking-wider text-[#FFEDD5] block mb-1">
+              <span className="text-[10.5px] font-bold uppercase tracking-wider text-[#FFF4E8] block mb-1">
                 REGIONAL HUBS
               </span>
               <span className="text-xs font-normal text-slate-200">

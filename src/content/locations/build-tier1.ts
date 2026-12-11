@@ -90,12 +90,12 @@ function buildShortForm(city: Tier1City, registryPaths: Set<string>): ContentRec
   if (city.slug === 'london') {
     return {
       path,
-      title: 'Outsourced Facilities Management London | EntireFM',
-      metaDescription: 'Outsource hard FM, soft FM, compliance, PPM and reactive maintenance across your London estate under one accountable EntireFM service model.',
+      title: 'Outsourced Facilities Management London | TAFM',
+      metaDescription: 'Outsource hard FM, soft FM, compliance, PPM and reactive maintenance across your London estate under one accountable TAFM service model.',
       h1: 'Outsourced Facilities Management in London',
       eyebrow: 'Single-Source FM Contracts',
       heroIntro: 'Consolidate multiple trade contractors and fragmented supplier relationships across London commercial estates into a single accountable facilities management contract.',
-      heroDescription: 'EntireFM delivers integrated hard FM, soft FM, planned maintenance, and statutory compliance under a unified operating model with defined SLAs, transparent EntireCAFM reporting, and structured contract mobilisation.',
+      heroDescription: 'TAFM delivers integrated hard FM, soft FM, planned maintenance, and statutory compliance under a unified operating model with defined SLAs, transparent TAFM CAFM reporting, and structured contract mobilisation.',
       heroImage: cityImage(city, 0),
       historicIntent: 'Historic commercial search intent for fm london',
       primaryIntent: 'outsourced facilities management london',
@@ -118,14 +118,14 @@ function buildShortForm(city: Tier1City, registryPaths: Set<string>): ContentRec
         'Supplier consolidation and single accountability',
         'Integrated hard and soft FM delivery',
         'Contract mobilisation and site onboarding',
-        'EntireCAFM technology and compliance visibility',
+        'TAFM CAFM technology and compliance visibility',
         'Service level agreements and KPI governance',
       ],
       requiredSections: ['hero', 'body', 'capabilities', 'faq', 'cta'],
       sections: [
         {
           heading: 'Consolidating Fragmented Trade Suppliers Under Single Accountability',
-          body: 'Managing a spread of separate contractors (such as mechanical engineers, electrical contractors, cleaning agencies, fire technicians, and water hygiene providers) inflates administrative overhead and creates dangerous compliance blindspots. EntireFM replaces fragmented supply with a single accountable contract, ensuring full operational ownership across all London premises with zero responsibility shifting between subcontractors.',
+          body: 'Managing a spread of separate contractors (such as mechanical engineers, electrical contractors, cleaning agencies, fire technicians, and water hygiene providers) inflates administrative overhead and creates dangerous compliance blindspots. TAFM replaces fragmented supply with a single accountable contract, ensuring full operational ownership across all London premises with zero responsibility shifting between subcontractors.',
           bullets: [
             'Single contract and dedicated account direction for all building services',
             'Elimination of finger-pointing between separate trade contractors',
@@ -144,7 +144,7 @@ function buildShortForm(city: Tier1City, registryPaths: Set<string>): ContentRec
           bullets: [
             'Comprehensive plant and physical asset verification surveys across all London sites',
             'Statutory compliance audit and obligation mapping against current UK regulations',
-            'Digital asset barcoding and registration within EntireCAFM',
+            'Digital asset barcoding and registration within TAFM CAFM',
             'Detailed SFG20 PPM schedule creation aligned with actual equipment lifecycle',
             'Contractual SLA and KPI agreement based on priority tiers and building criticality',
             'Structured incumbent supplier handover and TUPE / subcontractor transition management',
@@ -153,8 +153,8 @@ function buildShortForm(city: Tier1City, registryPaths: Set<string>): ContentRec
           ],
         },
         {
-          heading: 'EntireCAFM Technology, Real-Time SLA Tracking and Compliance Visibility',
-          body: 'Every outsourced contract is powered by EntireCAFM. Property managers, building operators, and financial controllers receive real-time visibility over work order status, engineer attendance tracking with time-stamped proof of work, statutory certification archives, quotations, and asset maintenance history.',
+          heading: 'TAFM CAFM Technology, Real-Time SLA Tracking and Compliance Visibility',
+          body: 'Every outsourced contract is powered by TAFM CAFM. Property managers, building operators, and financial controllers receive real-time visibility over work order status, engineer attendance tracking with time-stamped proof of work, statutory certification archives, quotations, and asset maintenance history.',
           bullets: [
             'Live client dashboard for real-time work order and attendance tracking',
             '100% digital statutory certificate vault (EICR, CP12, L8, fire alarm, LOLER)',
@@ -172,7 +172,7 @@ function buildShortForm(city: Tier1City, registryPaths: Set<string>): ContentRec
         },
         {
           heading: 'Procurement Simplification and Commercial Transparency',
-          body: 'Consolidating FM suppliers under EntireFM drastically reduces vendor management overhead, simplifies accounts payable into consolidated monthly billing, and delivers transparent, audit-ready expenditure reporting.',
+          body: 'Consolidating FM suppliers under TAFM drastically reduces vendor management overhead, simplifies accounts payable into consolidated monthly billing, and delivers transparent, audit-ready expenditure reporting.',
         },
       ],
       capabilities: [
@@ -192,15 +192,15 @@ function buildShortForm(city: Tier1City, registryPaths: Set<string>): ContentRec
           tag: 'Mobilisation',
         },
         {
-          name: 'EntireCAFM Portal & Digital Vault',
+          name: 'TAFM CAFM Portal & Digital Vault',
           description: 'Live work-order tracking, 100% digital compliance certificate archiving, and real-time KPI dashboards.',
           tag: 'Technology',
         },
       ],
       faqs: [
         {
-          question: 'How does outsourcing multiple FM disciplines to EntireFM benefit London organisations?',
-          answer: 'Consolidating multiple trade contractors under a single EntireFM contract reduces procurement overhead, eliminates responsibility shifting, and unifies all maintenance, compliance, and cleaning under one SLA-governed operating model with transparent CAFM reporting.',
+          question: 'How does outsourcing multiple FM disciplines to TAFM benefit London organisations?',
+          answer: 'Consolidating multiple trade contractors under a single TAFM contract reduces procurement overhead, eliminates responsibility shifting, and unifies all maintenance, compliance, and cleaning under one SLA-governed operating model with transparent CAFM reporting.',
         },
         {
           question: 'How is contract mobilisation and incumbent supplier handover handled in London?',
@@ -208,14 +208,14 @@ function buildShortForm(city: Tier1City, registryPaths: Set<string>): ContentRec
         },
         {
           question: 'How do SLA governance and KPI reporting work under an integrated contract?',
-          answer: 'Service levels, response windows (e.g. P1 emergency 2-4h), and completion targets are contractually defined and tracked in real time through our EntireCAFM portal with time-stamped proof-of-work documentation.',
+          answer: 'Service levels, response windows (e.g. P1 emergency 2-4h), and completion targets are contractually defined and tracked in real time through our TAFM CAFM portal with time-stamped proof-of-work documentation.',
         },
         {
           question: 'Can existing specialist subcontractors be retained within an outsourced model?',
           answer: 'Yes. Where incumbent specialist contractors perform well, they can be retained within our managed supply chain structure under unified compliance, health & safety, and invoicing governance.',
         },
         {
-          question: 'How does EntireFM\'s outsourced model support multi-site London estates?',
+          question: 'How does TAFM\'s outsourced model support multi-site London estates?',
           answer: 'We provide portfolio-wide asset registers, consistent PPM standards, centralised helpdesk dispatch, and property-by-property cost reconciliation across all London and M25 locations.',
         },
       ],
@@ -237,11 +237,11 @@ function buildShortForm(city: Tier1City, registryPaths: Set<string>): ContentRec
 
   return {
     path,
-    title: `FM ${city.name} | Outsourced Facilities Management | EntireFM`,
+    title: `FM ${city.name} | Outsourced Facilities Management | TAFM`,
     metaDescription: `Outsourced facilities management in ${city.name} under one contract: planned maintenance, reactive repairs, compliance and reporting from a single provider.`,
     h1: `FM ${city.name}: Outsourced Facilities Management Under One Contract`,
     eyebrow: 'Contracted FM',
-    heroIntro: `EntireFM provides contracted facilities management to commercial property across ${city.name}, consolidating planned maintenance, reactive repairs, statutory compliance and reporting into a single accountable contract.`,
+    heroIntro: `TAFM provides contracted facilities management to commercial property across ${city.name}, consolidating planned maintenance, reactive repairs, statutory compliance and reporting into a single accountable contract.`,
     heroDescription: `If you are currently running ${city.name} sites through a spread of individual trade suppliers, this page covers what changes when that moves to one provider, and how the transition is handled without losing service.`,
     heroImage: cityImage(city, 0),
     historicIntent: `Historic short-form FM provider search intent for ${city.name}`,
@@ -266,7 +266,7 @@ function buildShortForm(city: Tier1City, registryPaths: Set<string>): ContentRec
     sections: [
       {
         heading: `What a single FM contract covers in ${city.name}`,
-        body: `One contract replaces the separate arrangements most estates accumulate (a maintenance firm, an electrical contractor, a cleaning supplier, a compliance provider and whoever attends when something fails out of hours). EntireFM holds the whole scope, so responsibility for an issue does not move between suppliers while a building sits unusable.`,
+        body: `One contract replaces the separate arrangements most estates accumulate (a maintenance firm, an electrical contractor, a cleaning supplier, a compliance provider and whoever attends when something fails out of hours). TAFM holds the whole scope, so responsibility for an issue does not move between suppliers while a building sits unusable.`,
         bullets: CORE_SERVICES,
       },
       {
@@ -289,7 +289,7 @@ function buildShortForm(city: Tier1City, registryPaths: Set<string>): ContentRec
       },
       {
         heading: `How mobilisation works`,
-        body: `Mobilisation starts with an asset survey rather than a contract start date. Until the assets, their condition and their statutory obligations are known, any maintenance schedule is guesswork. From that survey EntireFM builds the PPM plan, the compliance calendar and the reactive response arrangements, then runs a defined handover period alongside outgoing suppliers so nothing lapses in the gap.`,
+        body: `Mobilisation starts with an asset survey rather than a contract start date. Until the assets, their condition and their statutory obligations are known, any maintenance schedule is guesswork. From that survey TAFM builds the PPM plan, the compliance calendar and the reactive response arrangements, then runs a defined handover period alongside outgoing suppliers so nothing lapses in the gap.`,
         bullets: [
           'Asset survey and condition assessment across all in-scope sites',
           'Statutory obligation mapping and compliance calendar',
@@ -308,8 +308,8 @@ function buildShortForm(city: Tier1City, registryPaths: Set<string>): ContentRec
     ],
     faqs: [
       {
-        question: `Can EntireFM take over an existing FM contract in ${city.name}?`,
-        answer: `Yes. Most mobilisations are transitions rather than new starts. The critical part is the handover window: EntireFM surveys the estate and builds the maintenance and compliance schedules before the outgoing provider stands down, so statutory testing does not lapse in the gap.`,
+        question: `Can TAFM take over an existing FM contract in ${city.name}?`,
+        answer: `Yes. Most mobilisations are transitions rather than new starts. The critical part is the handover window: TAFM surveys the estate and builds the maintenance and compliance schedules before the outgoing provider stands down, so statutory testing does not lapse in the gap.`,
       },
       {
         question: 'Is there a minimum contract size?',
@@ -350,13 +350,13 @@ function buildHeadTerm(city: Tier1City, registryPaths: Set<string>): ContentReco
   const path = `/facilities-management-${city.slug}`;
   return {
     path,
-    title: `Facilities Management ${city.name} | Commercial FM | EntireFM`,
+    title: `Facilities Management ${city.name} | Commercial FM | TAFM`,
     metaDescription: `Commercial facilities management in ${city.name}. Planned maintenance, M&E, compliance and reactive cover, planned around how ${city.name} buildings actually operate.`,
     h1: `Facilities Management in ${city.name}`,
     eyebrow: 'Commercial FM',
     heroIntro: city.positioning,
-    heroDescription: `EntireFM maintains commercial property across ${city.name}, providing planned maintenance, mechanical and electrical engineering, statutory compliance and reactive cover scheduled around local constraints.`,
-    heroImage: city.slug === 'manchester' ? '/images/editorial/entirefm-entirefm-premises-vans-2000w.webp' : (cityImage(city, 1) ?? cityImage(city, 0)),
+    heroDescription: `TAFM maintains commercial property across ${city.name}, providing planned maintenance, mechanical and electrical engineering, statutory compliance and reactive cover scheduled around local constraints.`,
+    heroImage: city.slug === 'manchester' ? '/images/tafm/tafm-fleet-van.jpg' : (cityImage(city, 1) ?? cityImage(city, 0)),
     historicIntent: `Historic head-term commercial search intent for facilities management in ${city.name}`,
     primaryIntent: `facilities management ${city.slug}`,
     secondaryIntents: [
@@ -403,8 +403,8 @@ function buildHeadTerm(city: Tier1City, registryPaths: Set<string>): ContentReco
     })),
     faqs: [
       {
-        question: `Which areas of ${city.name} does EntireFM cover?`,
-        answer: `${city.travelPattern} EntireFM runs nationally through regional operations, with engineering teams working to the area, and response planning is based on genuine travel capability rather than a marketing radius.`,
+        question: `Which areas of ${city.name} does TAFM cover?`,
+        answer: `${city.travelPattern} TAFM runs nationally through regional operations, with engineering teams working to the area, and response planning is based on genuine travel capability rather than a marketing radius.`,
       },
       {
         question: `What are the main compliance obligations for commercial buildings in ${city.name}?`,
@@ -420,7 +420,7 @@ function buildHeadTerm(city: Tier1City, registryPaths: Set<string>): ContentReco
       },
       {
         question: 'Can you work alongside our existing in-house team?',
-        answer: 'Yes. A common arrangement is in-house staff handling day-to-day site presence with EntireFM covering specialist engineering, statutory compliance and out-of-hours response. The split is defined during mobilisation so nothing sits in the gap between the two.',
+        answer: 'Yes. A common arrangement is in-house staff handling day-to-day site presence with TAFM covering specialist engineering, statutory compliance and out-of-hours response. The split is defined during mobilisation so nothing sits in the gap between the two.',
       },
     ],
     breadcrumbs: baseCrumbs(city, `Facilities Management ${city.name}`, path),
@@ -444,12 +444,12 @@ function buildRegional(city: Tier1City, registryPaths: Set<string>): ContentReco
   const path = `/${city.slug}-facilities-management`;
   return {
     path,
-    title: `${city.name} Facilities Management | Multi-Site Estates | EntireFM`,
+    title: `${city.name} Facilities Management | Multi-Site Estates | TAFM`,
     metaDescription: `Multi-site facilities management across ${city.name} and ${city.region}. Consistent standards, one reporting line and coordinated maintenance across every site.`,
     h1: `${city.name} Facilities Management for Multi-Site Estates`,
     eyebrow: 'Estate coverage',
     heroIntro: `Managing several buildings across ${city.name} creates a different problem from managing one: keeping standards, compliance and reporting consistent when every site has its own age, occupancy and constraints.`,
-    heroDescription: `EntireFM covers ${city.region} as a single operating area, so a portfolio spread across the city and its surrounding towns is maintained to one standard and reported through one line.`,
+    heroDescription: `TAFM covers ${city.region} as a single operating area, so a portfolio spread across the city and its surrounding towns is maintained to one standard and reported through one line.`,
     heroImage: cityImage(city, 2) ?? cityImage(city, 0),
     historicIntent: `Historic regional and portfolio search intent for ${city.name} facilities management`,
     primaryIntent: `${city.slug} facilities management`,
@@ -473,7 +473,7 @@ function buildRegional(city: Tier1City, registryPaths: Set<string>): ContentReco
     sections: [
       {
         heading: `Commercial districts covered across ${city.name}`,
-        body: `Each part of the city presents a different operating problem. These are the areas EntireFM works in and what tends to characterise the buildings there.`,
+        body: `Each part of the city presents a different operating problem. These are the areas TAFM works in and what tends to characterise the buildings there.`,
         bullets: city.districts.map((d) => `${d.name}: ${d.note}`),
       },
       {
@@ -541,11 +541,11 @@ function buildAreas(city: Tier1City, registryPaths: Set<string>): ContentRecord 
   const path = `/${city.slug}-facilities-management-areas`;
   return {
     path,
-    title: `${city.name} FM Coverage Areas | Districts Served | EntireFM`,
-    metaDescription: `Where EntireFM delivers facilities management across ${city.name}: district by district, with the access and building constraints that apply in each.`,
+    title: `${city.name} FM Coverage Areas | Districts Served | TAFM`,
+    metaDescription: `Where TAFM delivers facilities management across ${city.name}: district by district, with the access and building constraints that apply in each.`,
     h1: `${city.name} Facilities Management Coverage Areas`,
     eyebrow: 'Coverage',
-    heroIntro: `A district-by-district view of where EntireFM works across ${city.name}, and what tends to characterise the commercial buildings in each area.`,
+    heroIntro: `A district-by-district view of where TAFM works across ${city.name}, and what tends to characterise the commercial buildings in each area.`,
     heroDescription: `Coverage claims are only useful if they say something specific. This page sets out the areas served across ${city.region} and the constraints that apply in each one.`,
     heroImage: cityImage(city, 3) ?? cityImage(city, 0),
     historicIntent: `Historic coverage-area lookup intent for ${city.name} facilities management`,
@@ -564,7 +564,7 @@ function buildAreas(city: Tier1City, registryPaths: Set<string>): ContentRecord 
     sections: [
       {
         heading: `Areas covered across ${city.name}`,
-        body: `EntireFM works across the following commercial districts and estates. The note against each is what tends to matter operationally when maintaining buildings there.`,
+        body: `TAFM works across the following commercial districts and estates. The note against each is what tends to matter operationally when maintaining buildings there.`,
         bullets: city.districts.map((d) => `${d.name}: ${d.note}`),
       },
       {
@@ -573,7 +573,7 @@ function buildAreas(city: Tier1City, registryPaths: Set<string>): ContentRecord 
       },
       {
         heading: 'How coverage actually works',
-        body: `EntireFM operates nationally through regional operations. What that means in practice varies by area: some locations are staffed offices, some are storage and equipment bases, and all are supported by engineering teams working to the region. What matters commercially is not which of those sits nearest to you, but whether the response time can actually be met: those are agreed per site during mobilisation from genuine travel capability. Where a site needs guaranteed short-notice attendance, that is designed into the contract explicitly.`,
+        body: `TAFM operates nationally through regional operations. What that means in practice varies by area: some locations are staffed offices, some are storage and equipment bases, and all are supported by engineering teams working to the region. What matters commercially is not which of those sits nearest to you, but whether the response time can actually be met: those are agreed per site during mobilisation from genuine travel capability. Where a site needs guaranteed short-notice attendance, that is designed into the contract explicitly.`,
       },
     ],
     faqs: [
@@ -609,11 +609,11 @@ function buildServiceCatalogue(city: Tier1City, registryPaths: Set<string>): Con
   const path = `/fm-services-${city.slug}`;
   return {
     path,
-    title: `FM Services ${city.name} | Hard & Soft Services | EntireFM`,
+    title: `FM Services ${city.name} | Hard & Soft Services | TAFM`,
     metaDescription: `The full facilities management service list available in ${city.name}: hard services, soft services, statutory compliance and specialist engineering.`,
     h1: `FM Services in ${city.name}`,
     eyebrow: 'Service list',
-    heroIntro: `A straightforward list of what EntireFM delivers in ${city.name}, for buyers who already know they need a provider and want to check the scope covers what they have.`,
+    heroIntro: `A straightforward list of what TAFM delivers in ${city.name}, for buyers who already know they need a provider and want to check the scope covers what they have.`,
     heroDescription: `Hard services, soft services, statutory compliance and specialist engineering, available individually or consolidated into a single contract.`,
     heroImage: cityImage(city, 1) ?? cityImage(city, 0),
     historicIntent: `Historic service-listing search intent for FM services in ${city.name}`,
@@ -688,7 +688,7 @@ function buildServiceCatalogue(city: Tier1City, registryPaths: Set<string>): Con
       },
       {
         question: 'Do you use your own engineers or subcontractors?',
-        answer: 'It varies by service line and location. Rather than claim that every trade is employed in-house, EntireFM confirms the delivery model for each service line at proposal stage so it can be verified rather than taken on trust.',
+        answer: 'It varies by service line and location. Rather than claim that every trade is employed in-house, TAFM confirms the delivery model for each service line at proposal stage so it can be verified rather than taken on trust.',
       },
       {
         question: `Which services are most commonly needed in ${city.name}?`,

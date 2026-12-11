@@ -148,7 +148,7 @@ async function fetchClaudeDrafting(
   regionName: string,
   apiKey: string
 ): Promise<string | null> {
-  const systemPrompt = `You are the Chief Editorial Surveyor for EntireFM, an authoritative UK facilities management and engineering firm.
+  const systemPrompt = `You are the Chief Editorial Surveyor for TAFM, an authoritative UK facilities management and engineering firm.
 Transform the provided research notes into a single, cohesive 120–150 word "Commercial Landscape & Market Context" paragraph tailored to a client operating in the specified sector and region.
 
 Tone & Style Guidelines:
@@ -203,7 +203,7 @@ async function fetchOpenAiFallback(
   regionName: string,
   apiKey: string
 ): Promise<string | null> {
-  const systemPrompt = `You are a senior UK commercial FM consultant for EntireFM.
+  const systemPrompt = `You are a senior UK commercial FM consultant for TAFM.
 Write a concise, 120–150 word factual market context paragraph summarizing prevailing UK commercial maintenance cost pressures for the specified sector and region.
 
 Address three key factors:
@@ -284,7 +284,7 @@ const VALIDATION_JSON_SCHEMA = {
   additionalProperties: false,
 };
 
-const VALIDATION_SYSTEM_PROMPT = `You are an impartial, strict factual verification auditor for EntireFM technical publications.
+const VALIDATION_SYSTEM_PROMPT = `You are an impartial, strict factual verification auditor for TAFM technical publications.
 Your sole job is to cross-examine an AI-drafted commentary against the provided source grounding research notes.
 Search specifically for numeric, quantitative, or statistical claims (percentages, currency figures £/$, specific multiplier numbers, dates, or precise quantitative claims).
 
@@ -391,7 +391,7 @@ async function retryWithoutNumbers(
     '\n\nCRITICAL ADDITIONAL CONSTRAINT: Remove or generalise any specific number, percentage, currency amount, or exact statistic from your response. Keep all commentary directional and qualitative only (e.g. "costs have risen", "rates remain elevated") — absolutely no figures.';
 
   if (draftSource === 'CLAUDE' && anthropicKey && researchNotes) {
-    const systemPrompt = `You are the Chief Editorial Surveyor for EntireFM, an authoritative UK facilities management and engineering firm.
+    const systemPrompt = `You are the Chief Editorial Surveyor for TAFM, an authoritative UK facilities management and engineering firm.
 Transform the provided research notes into a single, cohesive 120–150 word "Commercial Landscape & Market Context" paragraph tailored to a client operating in the specified sector and region.
 
 Tone & Style Guidelines:
@@ -453,7 +453,7 @@ Tone & Style Guidelines:
           messages: [
             {
               role: 'system',
-              content: `You are a senior UK commercial FM consultant for EntireFM. Write a 120–150 word factual market context paragraph for the specified sector and region. Directional commentary only — no percentages, no currency figures, no named statistics.${strippingInstruction}`,
+              content: `You are a senior UK commercial FM consultant for TAFM. Write a 120–150 word factual market context paragraph for the specified sector and region. Directional commentary only — no percentages, no currency figures, no named statistics.${strippingInstruction}`,
             },
             {
               role: 'user',

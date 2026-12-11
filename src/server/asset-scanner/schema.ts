@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ASSET SCANNER — RUNTIME SCHEMA VALIDATION (ZOD)
+ * TAFM ASSET SCANNER — RUNTIME SCHEMA VALIDATION (ZOD)
  * ========================================================
  * Strict schemas for validating incoming requests and database writes.
  */

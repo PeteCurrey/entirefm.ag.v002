@@ -23,8 +23,8 @@ const CYCLE_STAGES: CycleStage[] = [
     summary: 'Every mechanical, electrical, and public health asset is physically audited on site, assigned a unique digital QR/barcode tag, and indexed by manufacturer, serial number, age, location, and condition.',
     deliverables: ['Live Digital Asset Condition Register', 'QR Code Asset Identity Badges', 'Baseline Degradation Assessment'],
     icon: QrCode,
-    imageSrc: '/images/editorial/entirefm-engineers-office-testing-2000w.webp',
-    imageAlt: 'EntireFM engineer conducting asset survey and digital tagging',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    imageAlt: 'TAFM engineer conducting asset survey and digital tagging',
   },
   {
     step: '02',
@@ -33,8 +33,8 @@ const CYCLE_STAGES: CycleStage[] = [
     summary: 'Assets are mapped against industry SFG20 maintenance standards and assigned criticality ratings based on business impact, tenant safety, and statutory obligations.',
     deliverables: ['SFG20 Task Specification Matrix', 'Asset Criticality Hierarchy (P1-P4)', 'Statutory Compliance Baseline Review'],
     icon: ShieldAlert,
-    imageSrc: '/images/editorial/entirefm-switchroom-survey-2000w.webp',
-    imageAlt: 'EntireFM engineers surveying critical plant equipment risk',
+    imageSrc: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
+    imageAlt: 'TAFM engineers surveying critical plant equipment risk',
   },
   {
     step: '03',
@@ -43,8 +43,8 @@ const CYCLE_STAGES: CycleStage[] = [
     summary: 'Creation of a balanced annual PPM calendar specifying exact monthly, quarterly, semi-annual, and annual service routines designed to prevent equipment failure and avoid operational clashes.',
     deliverables: ['52-Week Master Maintenance Schedule', 'Statutory Due-Date Milestone Tracker', 'Mobilisation Resource Plan'],
     icon: CalendarCheck2,
-    imageSrc: '/images/editorial/entirefm-client-review-2000w.webp',
-    imageAlt: 'EntireFM contract manager reviewing planned maintenance schedules',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    imageAlt: 'TAFM contract manager reviewing planned maintenance schedules',
   },
   {
     step: '04',
@@ -53,8 +53,8 @@ const CYCLE_STAGES: CycleStage[] = [
     summary: 'Directly employed mobile engineers execute planned task lists, carrying out physical inspections, filter swaps, lubrication, thermal surveys, and statutory safety tests.',
     deliverables: ['On-Site Engineering Execution', 'Digital Timesheets & Job Completion Notes', 'Real-Time CAFM Work Order Updates'],
     icon: Wrench,
-    imageSrc: '/images/editorial/entirefm-distribution-board-testing-2000w.webp',
-    imageAlt: 'EntireFM engineer performing on-site planned maintenance testing',
+    imageSrc: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
+    imageAlt: 'TAFM engineer performing on-site planned maintenance testing',
   },
   {
     step: '05',
@@ -63,18 +63,18 @@ const CYCLE_STAGES: CycleStage[] = [
     summary: 'Minor defects identified during routine inspections are quoted and repaired proactively before escalating into catastrophic equipment breakdowns.',
     deliverables: ['Early-Warning Defect Notifications', 'Transparent Remedial Quotations', 'Fast-Track Contractor Parts Dispatch'],
     icon: Layers,
-    imageSrc: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
-    imageAlt: 'EntireFM engineer conducting remedial switchboard repairs',
+    imageSrc: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
+    imageAlt: 'TAFM engineer conducting remedial switchboard repairs',
   },
   {
     step: '06',
     name: 'Compliance Archival',
     headline: 'Digital Logbooks & Audit-Ready Certification',
-    summary: 'All test certificates, gas safety records, EICR reports, and inspection sign-offs are archived directly into the EntireCAFM portal, accessible for statutory building audits 24/7.',
+    summary: 'All test certificates, gas safety records, EICR reports, and inspection sign-offs are archived directly into the TAFM CAFM portal, accessible for statutory building audits 24/7.',
     deliverables: ['Real-Time Statutory Compliance Dashboard', 'Searchable Digital Certificate Archive', 'Insurance & HSE Audit Readiness'],
     icon: FileCheck,
-    imageSrc: '/images/editorial/entirefm-hero-headquarters-2560w.webp',
-    imageAlt: 'EntireFM central operations and CAFM compliance logging desk',
+    imageSrc: '/images/tafm/tafm-hero-building.jpg',
+    imageAlt: 'TAFM central operations and CAFM compliance logging desk',
   },
   {
     step: '07',
@@ -83,8 +83,8 @@ const CYCLE_STAGES: CycleStage[] = [
     summary: 'Annual condition scoring and lifecycle degradation analytics highlight equipment nearing end-of-life, enabling facilities managers to budget capital expenditure with confidence.',
     deliverables: ['Forward 3-to-5 Year CapEx Replacement Forecasts', 'Total Cost of Ownership (TCO) Analysis', 'Energy Efficiency Upgrade Recommendations'],
     icon: TrendingUp,
-    imageSrc: '/images/editorial/entirefm-headquarters-exterior-2000w.webp',
-    imageAlt: 'EntireFM commercial operations and strategic estate planning facility',
+    imageSrc: '/images/tafm/tafm-hero-building.jpg',
+    imageAlt: 'TAFM commercial operations and strategic estate planning facility',
   },
 ];
 
@@ -112,7 +112,7 @@ export function MaintenanceCycleTimeline() {
             The 7-Stage Planned Maintenance Cycle
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed font-light">
-            From initial asset barcode audits and SFG20 scheduling to digital compliance logbooks and capital lifecycle planning — how EntireFM protects your estate.
+            From initial asset barcode audits and SFG20 scheduling to digital compliance logbooks and capital lifecycle planning — how TAFM protects your estate.
           </p>
         </div>
 

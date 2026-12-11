@@ -69,11 +69,11 @@ export const COMPANY_CONTENT: Record<string, ContentRecord> = {
   ...RESOURCES_CONTENT,
   // AI in Facilities Management Resource Centre & supporting guides.
   ...AI_RESOURCES_CONTENT,
-  // EntireCAFM Client Portal pages & interactive tour architecture
+  // TAFM CAFM Client Portal pages & interactive tour architecture
   ...CLIENT_PORTAL_CONTENT,
   // Working at Height, Rope Access & BMU Services
   ...WORKING_AT_HEIGHT_CONTENT,
-  // EntireFM Drone Services Division & Sub-Services
+  // TAFM Drone Services Division & Sub-Services
   ...DRONE_SERVICES_CONTENT,
   // Drone Inspection Planner Tool
   [droneInspectionPlannerRecord.path]: droneInspectionPlannerRecord,

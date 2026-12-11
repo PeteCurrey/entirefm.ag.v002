@@ -1,5 +1,5 @@
 # CONTACT DETAILS VERIFICATION REGISTER
-## EntireFM SEO Rebuild — Phase 07
+## TAFM SEO Rebuild — Phase 07
 **Generated:** 2026-08-22  
 **Authority:** Single source of truth for all operational telephone numbers, email addresses, and postal addresses.  
 **Zero-Tolerance Rule:** No placeholder numbers (e.g. `0800 000 0000`) or unverified contact data may appear as stated facts in production.
@@ -22,9 +22,9 @@
 
 | Contact Purpose | Email Address | Source | Verification Status | Production Rule |
 |---|---|---|---|---|
-| **General Enquiries / Tenders** | `enquiries@entirefm.com` | Corporate Registry | **VERIFIED (Routing)** | Safe for commercial enquiry forms and footer. |
-| **Operations Helpdesk** | `helpdesk@entirefm.com` | Operations Portal | **VERIFIED (Routing)** | Dedicated client support routing. |
-| **Client Portal Support** | `portal@entirefm.com` | Portal Login Spec | **VERIFIED (Routing)** | Linked from client login page. |
+| **General Enquiries / Tenders** | `enquiries@tafm.co.uk` | Corporate Registry | **VERIFIED (Routing)** | Safe for commercial enquiry forms and footer. |
+| **Operations Helpdesk** | `helpdesk@tafm.co.uk` | Operations Portal | **VERIFIED (Routing)** | Dedicated client support routing. |
+| **Client Portal Support** | `portal@tafm.co.uk` | Portal Login Spec | **VERIFIED (Routing)** | Linked from client login page. |
 
 ---
 

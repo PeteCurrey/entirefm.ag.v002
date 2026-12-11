@@ -63,7 +63,7 @@ export default function TradeLocationPage() {
         <LocationHero
           locationName={item.locationName}
           region={item.tradeName}
-          eyebrow="ENTIREFM CONTRACTOR NETWORK"
+          eyebrow="TAFM CONTRACTOR NETWORK"
           title={item.headline}
           subtitle={item.subheadline}
           intro={item.intro}
@@ -85,7 +85,7 @@ export default function TradeLocationPage() {
             <div className="prose-brand space-y-4 text-slate-700 text-sm sm:text-base font-light leading-relaxed">
               <p>{item.localCommercialContext}</p>
               <p>
-                Through the EntireFM Contractor Platform, {item.tradeName.toLowerCase()} contractors in {item.locationName} maintain verified compliance records, store operative certifications, generate site-specific RAMS, and receive clear commercial work instructions with purchase orders.
+                Through the TAFM Contractor Platform, {item.tradeName.toLowerCase()} contractors in {item.locationName} maintain verified compliance records, store operative certifications, generate site-specific RAMS, and receive clear commercial work instructions with purchase orders.
               </p>
             </div>
           </div>

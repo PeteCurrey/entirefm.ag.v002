@@ -1,7 +1,7 @@
-# EntireFM Guide Design Review & Architectural Comparison
+# TAFM Guide Design Review & Architectural Comparison
 
 ## 1. Executive Summary
-This design review audits and compares the initial four flagship evergreen guides against the EntireFM visual design standard (Porsche/Bloomberg elegance + modern technical engineering clarity):
+This design review audits and compares the initial four flagship evergreen guides against the TAFM visual design standard (Porsche/Bloomberg elegance + modern technical engineering clarity):
 1. **The Complete Guide to Facilities Management** (`/resources/guides/facilities-management-guide`)
 2. **The Complete Guide to Planned Preventative Maintenance** (`/resources/guides/ppm-guide`)
 3. **How to Build an FM Asset Register** (`/resources/guides/asset-register-guide`)

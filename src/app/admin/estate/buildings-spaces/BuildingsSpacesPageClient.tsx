@@ -66,36 +66,36 @@ export function BuildingsSpacesPageClient({ initialBuildings, initialSpaces }: P
           </div>
 
           <div className="relative">
-            <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-[#9B9B97]" />
+            <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-[#8B96A7]" />
             <input
               type="text"
               value={buildingSearch}
               onChange={(e) => setBuildingSearch(e.target.value)}
               placeholder="Search buildings..."
-              className="w-full rounded-[6px] border border-[#E4E4E1] bg-[#FAFAF8] pl-9 pr-3 py-1.5 text-[12px] text-[#101010] placeholder-[#9B9B97] focus:border-[#EA580C] focus:bg-[#FFFFFF] focus:outline-none"
+              className="w-full rounded-[6px] border border-[#E4E7ED] bg-[#FBFBFA] pl-9 pr-3 py-1.5 text-[12px] text-[#101010] placeholder-[#8B96A7] focus:border-[#FF7A00] focus:bg-[#FFFFFF] focus:outline-none"
             />
           </div>
 
-          <div className="overflow-x-auto rounded-[8px] border border-[#E4E4E1] bg-[#FFFFFF] shadow-xs">
+          <div className="overflow-x-auto rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-xs">
             <table className="w-full border-collapse text-left text-[12px]">
               <thead>
-                <tr className="border-b border-[#E4E4E1] bg-[#FAFAF8] text-[10.5px] font-normal uppercase tracking-wider text-[#686866]">
+                <tr className="border-b border-[#E4E7ED] bg-[#FBFBFA] text-[10.5px] font-normal uppercase tracking-wider text-[#686866]">
                   <th className="px-4 py-2.5">Building Name / Code</th>
                   <th className="px-4 py-2.5">GIA (sqm)</th>
                   <th className="px-4 py-2.5">Floors</th>
                   <th className="px-4 py-2.5">Status</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#E4E4E1]">
+              <tbody className="divide-y divide-[#E4E7ED]">
                 {filteredBuildings.length === 0 ? (
                   <tr>
-                    <td colSpan={4} className="p-6 text-center text-[#9B9B97] font-light">
+                    <td colSpan={4} className="p-6 text-center text-[#8B96A7] font-light">
                       No buildings recorded
                     </td>
                   </tr>
                 ) : (
                   filteredBuildings.map((b) => (
-                    <tr key={b.id} className="hover:bg-[#FAFAF8]">
+                    <tr key={b.id} className="hover:bg-[#FBFBFA]">
                       <td className="px-4 py-3">
                         <div className="font-medium text-[#101010]">{b.name}</div>
                         <div className="font-normal text-[10.5px] text-[#686866]">{b.building_code}</div>
@@ -126,41 +126,41 @@ export function BuildingsSpacesPageClient({ initialBuildings, initialSpaces }: P
           </div>
 
           <div className="relative">
-            <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-[#9B9B97]" />
+            <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-[#8B96A7]" />
             <input
               type="text"
               value={spaceSearch}
               onChange={(e) => setSpaceSearch(e.target.value)}
               placeholder="Search spaces by name or type..."
-              className="w-full rounded-[6px] border border-[#E4E4E1] bg-[#FAFAF8] pl-9 pr-3 py-1.5 text-[12px] text-[#101010] placeholder-[#9B9B97] focus:border-[#EA580C] focus:bg-[#FFFFFF] focus:outline-none"
+              className="w-full rounded-[6px] border border-[#E4E7ED] bg-[#FBFBFA] pl-9 pr-3 py-1.5 text-[12px] text-[#101010] placeholder-[#8B96A7] focus:border-[#FF7A00] focus:bg-[#FFFFFF] focus:outline-none"
             />
           </div>
 
-          <div className="overflow-x-auto rounded-[8px] border border-[#E4E4E1] bg-[#FFFFFF] shadow-xs">
+          <div className="overflow-x-auto rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-xs">
             <table className="w-full border-collapse text-left text-[12px]">
               <thead>
-                <tr className="border-b border-[#E4E4E1] bg-[#FAFAF8] text-[10.5px] font-normal uppercase tracking-wider text-[#686866]">
+                <tr className="border-b border-[#E4E7ED] bg-[#FBFBFA] text-[10.5px] font-normal uppercase tracking-wider text-[#686866]">
                   <th className="px-4 py-2.5">Space Name / Code</th>
                   <th className="px-4 py-2.5">Space Type</th>
                   <th className="px-4 py-2.5">Status</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#E4E4E1]">
+              <tbody className="divide-y divide-[#E4E7ED]">
                 {filteredSpaces.length === 0 ? (
                   <tr>
-                    <td colSpan={3} className="p-6 text-center text-[#9B9B97] font-light">
+                    <td colSpan={3} className="p-6 text-center text-[#8B96A7] font-light">
                       No spaces recorded
                     </td>
                   </tr>
                 ) : (
                   filteredSpaces.map((s) => (
-                    <tr key={s.id} className="hover:bg-[#FAFAF8]">
+                    <tr key={s.id} className="hover:bg-[#FBFBFA]">
                       <td className="px-4 py-3">
                         <div className="font-medium text-[#101010]">{s.name}</div>
                         <div className="font-normal text-[10.5px] text-[#686866]">{s.space_code}</div>
                       </td>
                       <td className="px-4 py-3">
-                        <span className="font-normal text-[10.5px] text-[#686866] bg-[#FAFAF8] px-2 py-0.5 rounded border border-[#E4E4E1]">
+                        <span className="font-normal text-[10.5px] text-[#686866] bg-[#FBFBFA] px-2 py-0.5 rounded border border-[#E4E7ED]">
                           {s.space_type}
                         </span>
                       </td>

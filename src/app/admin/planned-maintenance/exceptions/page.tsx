@@ -33,27 +33,27 @@ export default async function PPMExceptionsPage() {
           Missed Maintenance Occurrences
         </h2>
         {missedOccurrences.length > 0 ? (
-          <div className="overflow-x-auto rounded-lg border border-[#E8E8E5] bg-white shadow-sm">
+          <div className="overflow-x-auto rounded-lg border border-[#E4E7ED] bg-white shadow-sm">
             <table className="w-full border-collapse text-left text-[12.5px]">
               <thead>
-                <tr className="border-b border-[#E8E8E5] font-medium text-[10.5px] uppercase tracking-wider text-[#9A9A95]">
+                <tr className="border-b border-[#E4E7ED] font-medium text-[10.5px] uppercase tracking-wider text-[#9A9A95]">
                   <th className="px-5 py-3">Occurrence Code</th>
                   <th className="px-5 py-3">Planned Date</th>
                   <th className="px-5 py-3">Window End</th>
                   <th className="px-5 py-3">Missed Reason</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#E8E8E5]">
+              <tbody className="divide-y divide-[#E4E7ED]">
                 {missedOccurrences.map((o) => (
-                  <tr key={o.id} className="text-[#6D6D68] hover:bg-[#FAFAF8]">
+                  <tr key={o.id} className="text-[#566378] hover:bg-[#FBFBFA]">
                     <td className="px-5 py-4 font-normal text-[11px] text-white">{o.occurrence_code}</td>
-                    <td className="px-5 py-4 font-normal text-[11px] text-[#6D6D68]">
+                    <td className="px-5 py-4 font-normal text-[11px] text-[#566378]">
                       {new Date(o.planned_date).toLocaleDateString('en-GB')}
                     </td>
                     <td className="px-5 py-4 font-normal text-[11px] text-red-400">
                       {new Date(o.window_end_date).toLocaleDateString('en-GB')}
                     </td>
-                    <td className="px-5 py-4 text-[#6D6D68]">
+                    <td className="px-5 py-4 text-[#566378]">
                       {o.missed_reason || 'Window passed without completion'}
                     </td>
                   </tr>
@@ -85,8 +85,8 @@ export default async function PPMExceptionsPage() {
         </div>
 
         {pendingCandidates.length > 0 ? (
-          <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-5 text-[12.5px] text-[#6D6D68]">
-            There are <span className="font-light text-[#111111]">{pendingCandidates.length}</span> unverified asset candidate(s) awaiting review. These must be verified before maintenance requirements can be assigned.
+          <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-5 text-[12.5px] text-[#566378]">
+            There are <span className="font-light text-[#0b132b]">{pendingCandidates.length}</span> unverified asset candidate(s) awaiting review. These must be verified before maintenance requirements can be assigned.
           </div>
         ) : (
           <EmptyState

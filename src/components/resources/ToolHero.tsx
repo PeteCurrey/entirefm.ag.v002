@@ -28,7 +28,7 @@ export function ToolHero({
   icon: Icon,
 }: ToolHeroProps) {
   return (
-    <section className="relative overflow-hidden pt-32 pb-16 border-b border-brand-edge-dark bg-[#060A14] text-white font-sans print:hidden">
+    <section className="relative overflow-hidden pt-32 pb-16 border-b border-brand-edge-dark bg-[#050A16] text-white font-sans print:hidden">
       <div className="container-custom relative">
         <Breadcrumbs items={breadcrumbs} className="mb-8 text-xs text-slate-400 font-light" />
 

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM THE LOBBY DAILY — EMAIL HTML & PLAIN TEXT RENDERER
+ * TAFM THE LOBBY DAILY — EMAIL HTML & PLAIN TEXT RENDERER
  * ============================================================
  * Bulletproof, responsive table-based email rendering engine.
  *
@@ -36,8 +36,8 @@ export function tagUtmUrl(url: string, campaign: string, contentId: string): str
  * Generates email headers including RFC 8058 one-click unsubscribe
  */
 export function generateEmailHeaders(edition: LobbyDailyEdition, subscriberUnsubscribeToken: string): Record<string, string> {
-  const unsubUrl = `https://www.entirefm.com/lobby/unsubscribe?token=${subscriberUnsubscribeToken}`;
-  const mailtoUnsub = `mailto:unsubscribe@entirefm.com?subject=unsubscribe-${subscriberUnsubscribeToken}`;
+  const unsubUrl = `https://www.tafm.co.uk/lobby/unsubscribe?token=${subscriberUnsubscribeToken}`;
+  const mailtoUnsub = `mailto:unsubscribe@tafm.co.uk?subject=unsubscribe-${subscriberUnsubscribeToken}`;
 
   return {
     'List-Unsubscribe': `<${unsubUrl}>, <${mailtoUnsub}>`,
@@ -63,8 +63,8 @@ export function renderDailyEmailHtml(
   const campaign = edition.utmCampaign;
 
   const browserUrl = tagUtmUrl(edition.masthead.browserViewUrl, campaign, 'masthead_view_browser');
-  const unsubUrl = `https://www.entirefm.com/lobby/unsubscribe?token=${token}`;
-  const prefsUrl = `https://www.entirefm.com/lobby/preferences?token=${token}`;
+  const unsubUrl = `https://www.tafm.co.uk/lobby/unsubscribe?token=${token}`;
+  const prefsUrl = `https://www.tafm.co.uk/lobby/preferences?token=${token}`;
 
   return `<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
@@ -140,11 +140,11 @@ export function renderDailyEmailHtml(
                     <table border="0" cellpadding="0" cellspacing="0">
                       <tr>
                         <td style="padding-right: 12px;">
-                          <!-- EntireFM Logo Symbol -->
+                          <!-- TAFM Logo Symbol -->
                           <div style="width: 28px; height: 28px; background-color: #00E599; border-radius: 2px; text-align: center; line-height: 28px; color: #0A0D14; font-weight: 800; font-size: 14px; font-family: 'Work Sans', Arial, sans-serif;">E</div>
                         </td>
                         <td>
-                          <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #00E599; display: block; font-family: 'Work Sans', Arial, sans-serif;">ENTIREFM</span>
+                          <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #00E599; display: block; font-family: 'Work Sans', Arial, sans-serif;">TAFM</span>
                           <span style="font-size: 20px; font-weight: 300; letter-spacing: 0.05em; text-transform: uppercase; color: #FFFFFF; display: block; font-family: 'Work Sans', Arial, sans-serif; line-height: 22px;">THE LOBBY DAILY</span>
                         </td>
                       </tr>
@@ -190,7 +190,7 @@ export function renderDailyEmailHtml(
                     ${
                       edition.leadStory.image?.imageUrl
                         ? `<div style="width: 100%; max-height: 320px; overflow: hidden; background-color: #0A0D14; margin-bottom: 16px; border-radius: 2px;">
-                            <img src="${edition.leadStory.image.imageUrl.startsWith('/') ? 'https://www.entirefm.com' + edition.leadStory.image.imageUrl : edition.leadStory.image.imageUrl}" alt="${edition.leadStory.image.imageAlt || 'Lead story image'}" width="592" style="width: 100%; max-width: 592px; height: auto; display: block;" />
+                            <img src="${edition.leadStory.image.imageUrl.startsWith('/') ? 'https://www.tafm.co.uk' + edition.leadStory.image.imageUrl : edition.leadStory.image.imageUrl}" alt="${edition.leadStory.image.imageAlt || 'Lead story image'}" width="592" style="width: 100%; max-width: 592px; height: auto; display: block;" />
                           </div>`
                         : ''
                     }
@@ -267,7 +267,7 @@ export function renderDailyEmailHtml(
                                 ${item.headline}
                               </a>
                             </h3>
-                            <p style="font-size: 14px; line-height: 20px; color: #475569; margin: 0 0 4px 0;">
+                            <p style="font-size: 14px; line-height: 20px; color: #566378; margin: 0 0 4px 0;">
                               ${item.oneSentenceSummary}
                             </p>
                             <span style="font-size: 11px; color: #94A3B8;">Attribution: <em>${item.sourceName}</em></span>
@@ -308,7 +308,7 @@ export function renderDailyEmailHtml(
                                       ${story.headline}
                                     </a>
                                   </h3>
-                                  <p style="font-size: 14px; line-height: 21px; color: #475569; margin: 0 0 6px 0;">
+                                  <p style="font-size: 14px; line-height: 21px; color: #566378; margin: 0 0 6px 0;">
                                     ${story.summary}
                                   </p>
                                   <table border="0" cellpadding="0" cellspacing="0" width="100%">
@@ -388,7 +388,7 @@ export function renderDailyEmailHtml(
                                 ${c.headline}
                               </a>
                             </h4>
-                            <p style="font-size: 13px; line-height: 19px; color: #475569; margin: 0 0 4px 0;">
+                            <p style="font-size: 13px; line-height: 19px; color: #566378; margin: 0 0 4px 0;">
                               ${c.summary}
                             </p>
                             <span style="font-size: 11px; color: #94A3B8;">
@@ -440,7 +440,7 @@ export function renderDailyEmailHtml(
                     <h4 style="font-size: 15px; font-weight: 600; line-height: 20px; color: #0F172A; margin: 0 0 4px 0;">
                       ${edition.onTheHorizon.title} · <span style="color: #0284C7;">${edition.onTheHorizon.dateOrDeadline}</span>
                     </h4>
-                    <p style="font-size: 13px; line-height: 19px; color: #475569; margin: 0 0 4px 0;">
+                    <p style="font-size: 13px; line-height: 19px; color: #566378; margin: 0 0 4px 0;">
                       ${edition.onTheHorizon.description}
                     </p>
                     <span style="font-size: 11px; color: #94A3B8;">Milestone Source: <em>${edition.onTheHorizon.sourceName}</em></span>
@@ -455,12 +455,12 @@ export function renderDailyEmailHtml(
             <td style="padding: 24px 24px 20px 24px;" class="mobile-padding">
               <div style="border: 1px solid #E2E2DE; background-color: #FAFAFA; border-radius: 4px; padding: 18px 20px;">
                 <span style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; color: #00E599; display: block; margin-bottom: 4px;">
-                  ONE USEFUL THING · ENTIREFM RESOURCES
+                  ONE USEFUL THING · TAFM RESOURCES
                 </span>
                 <h3 style="font-size: 16px; font-weight: 600; line-height: 22px; color: #0F172A; margin: 0 0 6px 0;">
                   ${edition.oneUsefulThing.title}
                 </h3>
-                <p style="font-size: 13px; line-height: 20px; color: #475569; margin: 0 0 12px 0;">
+                <p style="font-size: 13px; line-height: 20px; color: #566378; margin: 0 0 12px 0;">
                   ${edition.oneUsefulThing.description}
                 </p>
                 <a href="${tagUtmUrl(edition.oneUsefulThing.linkUrl, campaign, 'one_useful_thing')}" target="_blank" style="display: inline-block; font-size: 13px; font-weight: 600; color: #0F172A; text-decoration: underline;">
@@ -507,7 +507,7 @@ export function renderDailyEmailHtml(
                   </td>
                 </tr>
                 <tr>
-                  <td style="padding-bottom: 16px; border-top: 1px solid #1E293B; padding-top: 16px;">
+                  <td style="padding-bottom: 16px; border-top: 1px solid #1C2541; padding-top: 16px;">
                     <table border="0" cellpadding="0" cellspacing="0" width="100%">
                       <tr>
                         <td align="left">
@@ -526,7 +526,7 @@ export function renderDailyEmailHtml(
                   </td>
                 </tr>
                 <tr>
-                  <td style="font-size: 11px; color: #475569; line-height: 16px;">
+                  <td style="font-size: 11px; color: #566378; line-height: 16px;">
                     ${edition.footer.legalEntity}<br />
                     ${edition.footer.registeredAddress}<br />
                     Direct editorial inquiries: <a href="mailto:${edition.footer.contactEmail}" style="color: #64748B; text-decoration: underline;">${edition.footer.contactEmail}</a>
@@ -558,13 +558,13 @@ export function renderDailyEmailText(
   options: { subscriberToken?: string; previewMode?: boolean } = {}
 ): string {
   const token = options.subscriberToken || 'preview-token';
-  const unsubUrl = `https://www.entirefm.com/lobby/unsubscribe?token=${token}`;
-  const prefsUrl = `https://www.entirefm.com/lobby/preferences?token=${token}`;
+  const unsubUrl = `https://www.tafm.co.uk/lobby/unsubscribe?token=${token}`;
+  const prefsUrl = `https://www.tafm.co.uk/lobby/preferences?token=${token}`;
 
   const lines: string[] = [];
 
   lines.push('===============================================================');
-  lines.push(`THE LOBBY DAILY by EntireFM — ${edition.masthead.ukDateFormatted}`);
+  lines.push(`THE LOBBY DAILY by TAFM — ${edition.masthead.ukDateFormatted}`);
   lines.push(`Edition #${edition.editionNumber} · ${edition.readingTimeMinutes} min read`);
   lines.push('What changed. Why it matters. What to do next.');
   lines.push('===============================================================\n');

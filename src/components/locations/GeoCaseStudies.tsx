@@ -70,7 +70,7 @@ export function GeoCaseStudies({ city }: GeoCaseStudiesProps) {
 
                   <div>
                     <span className="font-light text-brand-graphite block uppercase text-[10px] tracking-wider text-brand-electric mb-1">
-                      EntireFM Intervention:
+                      TAFM Intervention:
                     </span>
                     <p className="text-brand-silver leading-relaxed line-clamp-3">
                       {cs.approach}

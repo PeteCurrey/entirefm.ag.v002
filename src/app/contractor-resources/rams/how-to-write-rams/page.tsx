@@ -44,25 +44,25 @@ export default function HowToWriteRamsPage() {
               '@type': 'TechArticle',
               headline: config.h1,
               description: config.metaDescription,
-              image: `https://www.entirefm.com${config.heroImage.src}`,
+              image: `https://www.tafm.co.uk${config.heroImage.src}`,
               author: {
                 '@type': 'Organization',
-                name: 'EntireFM Technical Desk',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM Technical Desk',
+                url: 'https://www.tafm.co.uk',
               },
               publisher: {
                 '@type': 'Organization',
-                name: 'EntireFM',
+                name: 'TAFM',
                 logo: {
                   '@type': 'ImageObject',
-                  url: 'https://www.entirefm.com/logos/06-crystalline-colour-mark.webp',
+                  url: 'https://www.tafm.co.uk/logos/tafm-lockup-navy.svg',
                 },
               },
               datePublished: '2026-01-20T08:00:00+00:00',
               dateModified: '2026-08-20T10:00:00+00:00',
               mainEntityOfPage: {
                 '@type': 'WebPage',
-                '@id': 'https://www.entirefm.com/contractor-resources/rams/how-to-write-rams',
+                '@id': 'https://www.tafm.co.uk/contractor-resources/rams/how-to-write-rams',
               },
             }),
           }}
@@ -129,7 +129,7 @@ export default function HowToWriteRamsPage() {
               <h3 className="text-2xl font-light text-slate-900 tracking-tight">
                 Practical RAMS Example: Commercial Chiller Compressor Replacement
               </h3>
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4 text-xs">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4 text-xs">
                 <p className="text-slate-700 font-light leading-relaxed">
                   To illustrate how this 11-step process functions in the real world, consider an engineer replacing a semi-hermetic compressor on a rooftop chiller:
                 </p>
@@ -177,7 +177,7 @@ export default function HowToWriteRamsPage() {
         <div className="container-custom">
           <ContractorConversionBanner
             eyebrow="PUT YOUR RAMS TO WORK"
-            title="Join the EntireFM Contractor Network"
+            title="Join the TAFM Contractor Network"
             description="We partner with contractors who uphold professional safety standards. Put your business forward for commercial maintenance assignments. £95+VAT annual membership payable on submission."
             primaryCtaLabel="Apply to Join Network"
             primaryCtaHref="/contractors/join"

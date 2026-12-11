@@ -6,10 +6,10 @@
  * HIERARCHY:
  * Priority 1: Source-supplied editorial image (RSS enclosure, publisher media, legitimate OG)
  * Priority 2: Official organisation / event / awards media pack asset
- * Priority 3: Neutral EntireFM-owned subject photography (plant, switchgear, roofs, architecture — without forced branded uniforms)
+ * Priority 3: Neutral TAFM-owned subject photography (plant, switchgear, roofs, architecture — without forced branded uniforms)
  * Priority 4: Approved licensed editorial photography
  * Priority 5: Controlled topic fallback library
- * Last resort: Restrained typographic fallback (NEVER auto-substitute an EntireFM engineer photograph)
+ * Last resort: Restrained typographic fallback (NEVER auto-substitute a TAFM engineer photograph)
  */
 
 export type ImageType =
@@ -45,99 +45,99 @@ export const TOPIC_IMAGE_FALLBACKS: Record<string, ImageProvenance> = {
     imageUrl: '/images/editorial/building-safety-facade-inspection.jpg',
     imageType: 'topic-fallback',
     altText: 'Commercial building envelope access and facade safety survey',
-    credit: 'EntireFM Technical Asset Library',
-    copyrightOwner: 'EntireFM Ltd',
+    credit: 'TAFM Technical Asset Library',
+    copyrightOwner: 'TAFM Ltd',
   },
   'compliance': {
     imageUrl: '/images/editorial/commercial-switchgear-compliance.jpg',
     imageType: 'topic-fallback',
     altText: 'Commercial switchroom infrastructure and statutory compliance verification',
-    credit: 'EntireFM Technical Asset Library',
-    copyrightOwner: 'EntireFM Ltd',
+    credit: 'TAFM Technical Asset Library',
+    copyrightOwner: 'TAFM Ltd',
   },
   'hvac': {
     imageUrl: '/images/editorial/refrigerant-pressure-gauges-r410a.jpg',
     imageType: 'topic-fallback',
     altText: 'Refrigerant pressure testing manifold on commercial chiller unit',
-    credit: 'EntireFM Technical Asset Library',
-    copyrightOwner: 'EntireFM Ltd',
+    credit: 'TAFM Technical Asset Library',
+    copyrightOwner: 'TAFM Ltd',
   },
   'engineering': {
     imageUrl: '/images/editorial/rooftop-condenser-plant-deck.jpg',
     imageType: 'topic-fallback',
     altText: 'Commercial rooftop HVAC plant deck and chilled water infrastructure',
-    credit: 'EntireFM Technical Asset Library',
-    copyrightOwner: 'EntireFM Ltd',
+    credit: 'TAFM Technical Asset Library',
+    copyrightOwner: 'TAFM Ltd',
   },
   'electrical': {
     imageUrl: '/images/editorial/three-phase-distribution-board-eicr.jpg',
     imageType: 'topic-fallback',
     altText: 'Commercial electrical three-phase distribution board and circuit protection',
-    credit: 'EntireFM Technical Asset Library',
-    copyrightOwner: 'EntireFM Ltd',
+    credit: 'TAFM Technical Asset Library',
+    copyrightOwner: 'TAFM Ltd',
   },
   'water-hygiene': {
     imageUrl: '/images/editorial/potable-water-booster-pump-set.jpg',
     imageType: 'topic-fallback',
     altText: 'Cold water booster pump set and pressurized water storage',
-    credit: 'EntireFM Technical Asset Library',
-    copyrightOwner: 'EntireFM Ltd',
+    credit: 'TAFM Technical Asset Library',
+    copyrightOwner: 'TAFM Ltd',
   },
   'mobilisation': {
-    imageUrl: '/images/editorial/entirefm-corporate-corridor-1200w.webp',
+    imageUrl: '/images/tafm/tafm-atrium-corridor.jpg',
     imageType: 'topic-fallback',
     altText: 'Estate mobilization and commercial site handover context',
-    credit: 'EntireFM Technical Asset Library',
-    copyrightOwner: 'EntireFM Ltd',
+    credit: 'TAFM Technical Asset Library',
+    copyrightOwner: 'TAFM Ltd',
   },
   'property-estates': {
-    imageUrl: '/images/editorial/entirefm-rooftop-plant-night-1200w.webp',
+    imageUrl: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     imageType: 'topic-fallback',
     altText: 'Commercial office building rooftop plant deck at dusk',
-    credit: 'EntireFM Technical Asset Library',
-    copyrightOwner: 'EntireFM Ltd',
+    credit: 'TAFM Technical Asset Library',
+    copyrightOwner: 'TAFM Ltd',
   },
   'energy-sustainability': {
-    imageUrl: '/images/editorial/entirefm-ev-charging-1200w.webp',
+    imageUrl: '/images/tafm/tafm-hero-building.jpg',
     imageType: 'topic-fallback',
     altText: 'Commercial EV charging and electrical energy infrastructure',
-    credit: 'EntireFM Technical Asset Library',
-    copyrightOwner: 'EntireFM Ltd',
+    credit: 'TAFM Technical Asset Library',
+    copyrightOwner: 'TAFM Ltd',
   },
   'technology-cafm': {
-    imageUrl: '/images/editorial/entirefm-corporate-corridor-1200w.webp',
+    imageUrl: '/images/tafm/tafm-atrium-corridor.jpg',
     imageType: 'topic-fallback',
     altText: 'Modern commercial workplace and estate technology context',
-    credit: 'EntireFM Technical Asset Library',
-    copyrightOwner: 'EntireFM Ltd',
+    credit: 'TAFM Technical Asset Library',
+    copyrightOwner: 'TAFM Ltd',
   },
   'contracts': {
-    imageUrl: '/images/editorial/entirefm-external-distribution-dusk-1200w.webp',
+    imageUrl: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     imageType: 'topic-fallback',
     altText: 'Commercial logistics and corporate estate contract context',
-    credit: 'EntireFM Technical Asset Library',
-    copyrightOwner: 'EntireFM Ltd',
+    credit: 'TAFM Technical Asset Library',
+    copyrightOwner: 'TAFM Ltd',
   },
   'people-appointments': {
-    imageUrl: '/images/editorial/entirefm-reception-1200w.webp',
+    imageUrl: '/images/tafm/tafm-commercial-reception-cleaning.jpg',
     imageType: 'topic-fallback',
     altText: 'Corporate facilities management headquarters and executive workplace',
-    credit: 'EntireFM Technical Asset Library',
-    copyrightOwner: 'EntireFM Ltd',
+    credit: 'TAFM Technical Asset Library',
+    copyrightOwner: 'TAFM Ltd',
   },
   'events': {
     imageUrl: '/images/editorial/entirefm-manchester-castlefield-night-1280w.webp',
     imageType: 'topic-fallback',
     altText: 'Urban conference and industry event cityscape',
-    credit: 'EntireFM Technical Asset Library',
-    copyrightOwner: 'EntireFM Ltd',
+    credit: 'TAFM Technical Asset Library',
+    copyrightOwner: 'TAFM Ltd',
   },
   'awards': {
-    imageUrl: '/images/editorial/entirefm-totem-headquarters-1200w.webp',
+    imageUrl: '/images/tafm/tafm-facade-detail.jpg',
     imageType: 'topic-fallback',
     altText: 'Corporate headquarters architectural exterior',
-    credit: 'EntireFM Technical Asset Library',
-    copyrightOwner: 'EntireFM Ltd',
+    credit: 'TAFM Technical Asset Library',
+    copyrightOwner: 'TAFM Ltd',
   },
 };
 

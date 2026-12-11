@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ASSET INTELLIGENCE SUITE — PHASE 0K
+ * TAFM ASSET INTELLIGENCE SUITE — PHASE 0K
  * ============================================
  * Tests:
  * 1. Zero-data clean database experience
@@ -54,7 +54,7 @@ function section(title: string) {
 
 async function run() {
   console.log('======================================================================');
-  console.log('  EntireFM — Phase 0K: Asset Intelligence Test Suite');
+  console.log('  TAFM — Phase 0K: Asset Intelligence Test Suite');
   console.log('======================================================================');
 
   // ─── 1. ASSET AGE TRUTH SEMANTICS ─────────────────────────────────────────
@@ -400,8 +400,8 @@ async function run() {
   section('11. Controlled Failure Taxonomy & Repeat Failure Isolation');
 
   const taxonomy = ENTIREFM_CONTROLLED_FAILURE_TAXONOMY;
-  assert('EntireFM Controlled Failure Taxonomy includes UNKNOWN', taxonomy.includes('UNKNOWN'));
-  assert('EntireFM Controlled Failure Taxonomy has exactly 10 categories', taxonomy.length === 10);
+  assert('TAFM Controlled Failure Taxonomy includes UNKNOWN', taxonomy.includes('UNKNOWN'));
+  assert('TAFM Controlled Failure Taxonomy has exactly 10 categories', taxonomy.length === 10);
   assert('Taxonomy includes FUNCTIONAL_FAILURE', taxonomy.includes('FUNCTIONAL_FAILURE'));
   assert('Taxonomy includes ELECTRICAL_FAILURE', taxonomy.includes('ELECTRICAL_FAILURE'));
   assert('Taxonomy includes MECHANICAL_FAILURE', taxonomy.includes('MECHANICAL_FAILURE'));

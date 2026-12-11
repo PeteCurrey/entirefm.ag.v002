@@ -25,7 +25,7 @@ export function CapabilityLandscape() {
               Capability Landscape &amp; Specialist Disciplines
             </h2>
             <p className="mt-3 text-sm sm:text-base text-brand-mist/70 font-light max-w-2xl">
-              EntireFM integrates national Tier 1 contractors, specialist regional SMEs, OEM engineers, and technology innovators across eight structured operating disciplines.
+              TAFM integrates national Tier 1 contractors, specialist regional SMEs, OEM engineers, and technology innovators across eight structured operating disciplines.
             </p>
           </div>
           <Link

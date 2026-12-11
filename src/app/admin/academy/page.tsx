@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Academy Authoring & Curriculum Command | EntireFM Admin',
+  title: { absolute: 'Academy Authoring & Curriculum Command | TAFM Admin' },
   robots: { index: false, follow: false },
 };
 

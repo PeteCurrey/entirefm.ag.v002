@@ -214,15 +214,15 @@ export function TemplateMemberAssetDetail() {
     const events = asset.flaggedIssues.map((issue, idx) => ({
       id: `compliance-${asset.id}-${idx}`,
       title: `[Compliance Review] ${assetLabel}`,
-      description: `Asset: ${assetLabel}\nManufacturer: ${asset.manufacturer || 'N/A'}\nModel: ${asset.model || 'N/A'}\nSerial: ${asset.serialNumber || 'N/A'}\n\nFlagged Issue: ${issue}\n\nManaged via EntireFM My Estate.`,
+      description: `Asset: ${assetLabel}\nManufacturer: ${asset.manufacturer || 'N/A'}\nModel: ${asset.model || 'N/A'}\nSerial: ${asset.serialNumber || 'N/A'}\n\nFlagged Issue: ${issue}\n\nManaged via TAFM My Estate.`,
       startDate: new Date(Date.now() + 7 * 24 * 60 * 60 * 1000),
       durationMinutes: 60,
       reminderDaysBefore: 7,
       categories: ['Compliance', 'EstateManagement'],
     }));
 
-    const icsContent = generateIcsCalendar(`EntireFM Compliance — ${assetLabel}`, events);
-    downloadIcsFile(icsContent, `EntireFM_Compliance_${assetLabel.replace(/[^a-zA-Z0-9]/g, '_')}.ics`);
+    const icsContent = generateIcsCalendar(`TAFM Compliance — ${assetLabel}`, events);
+    downloadIcsFile(icsContent, `TAFM_Compliance_${assetLabel.replace(/[^a-zA-Z0-9]/g, '_')}.ics`);
   };
 
   if (loading) {

@@ -1,6 +1,6 @@
 #!/usr/bin/env tsx
 /**
- * ENTIREFM PHASE 03: PRODUCTION ACCEPTANCE, UX & END-TO-END REALITY AUDIT
+ * TAFM PHASE 03: PRODUCTION ACCEPTANCE, UX & END-TO-END REALITY AUDIT
  * =========================================================================
  * Full reality validation across:
  *   1. Client Defect & Work Order Journey
@@ -42,7 +42,7 @@ function assert(condition: boolean, msg: string): void {
 }
 
 console.log('\n╔════════════════════════════════════════════════════════════════════════════╗');
-console.log('║   ENTIREFM PHASE 03 — PRODUCTION ACCEPTANCE & REALITY AUDIT (36 CHECKS)    ║');
+console.log('║   TAFM PHASE 03 — PRODUCTION ACCEPTANCE & REALITY AUDIT (36 CHECKS)    ║');
 console.log('╚════════════════════════════════════════════════════════════════════════════╝\n');
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -402,11 +402,11 @@ console.log('╚═════════════════════�
     assert(renderedHtml.includes('GB 123 4567 89'), 'Renders contractor VAT number');
     assert(renderedHtml.includes('ABC Property Services'), 'Renders private customer name');
     assert(renderedHtml.includes('12 High Street'), 'Renders private site name');
-    assert(!renderedHtml.includes('EntireFM Operations Desk') && !renderedHtml.includes('Partner Network Job'), 'Zero EntireFM branding on private job');
+    assert(!renderedHtml.includes('TAFM Operations Desk') && !renderedHtml.includes('Partner Network Job'), 'Zero TAFM branding on private job');
 
     details.push('1. 56 structured business templates verified across all 8 suites.');
     details.push('2. Standalone contractor branding propagates into printable documents.');
-    details.push('3. 100% white-label isolation: Zero EntireFM branding on private customer documents.');
+    details.push('3. 100% white-label isolation: Zero TAFM branding on private customer documents.');
     details.push('4. CRM hierarchy Customer -> Sites -> Jobs -> Docs -> History operational.');
   } catch (err: any) {
     passed = false;
@@ -472,8 +472,8 @@ console.log('╚═════════════════════�
     assert(jobPacksContent.includes('INDEPENDENT') && jobPacksContent.includes('ENTIREFM'), 'Dual-mode Job Pack selector exists');
     assert(jobPacksContent.includes('Assemble Work-Ready Pack'), 'Job Pack assembly workflow exists');
 
-    details.push('1. Job Packs support both EntireFM Network Work Orders and Private Customer Jobs.');
-    details.push('2. Contractor performance dashboard segregates EntireFM Network KPIs from My Business revenue.');
+    details.push('1. Job Packs support both TAFM Network Work Orders and Private Customer Jobs.');
+    details.push('2. Contractor performance dashboard segregates TAFM Network KPIs from My Business revenue.');
     details.push('3. Zero cross-contamination between network and private business metrics.');
   } catch (err: any) {
     passed = false;
@@ -559,7 +559,7 @@ for (const r of auditResults) {
 console.log('\n────────────────────────────────────────────────────────────────────────────');
 if (allPassed) {
   console.log('🎉 PHASE 03 PRODUCTION ACCEPTANCE PASSED — ALL 10 AUDIT MODULES GREEN.');
-  console.log('   The EntireFM product is genuinely production-ready for clients, contractors, and operations.\n');
+  console.log('   The TAFM product is genuinely production-ready for clients, contractors, and operations.\n');
 } else {
   console.log('⚠️  One or more audit modules failed. Review output above.\n');
   process.exit(1);

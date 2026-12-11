@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PARTNER NETWORK — MEMBERSHIP FEES & INVITATION CODES TEST SUITE
+ * TAFM PARTNER NETWORK — MEMBERSHIP FEES & INVITATION CODES TEST SUITE
  * =======================================================================
  * Automated test suite covering all 17 critical compliance & commercial scenarios:
  * 1. Server-side price authority (£295 & £695)
@@ -59,7 +59,7 @@ async function runScenario(id: number, title: string, fn: () => Promise<void>) {
 
 async function main() {
   console.log('\n===============================================================');
-  console.log('ENTIREFM PARTNER NETWORK — COMMERCIAL PRICING & INVITATION SUITE');
+  console.log('TAFM PARTNER NETWORK — COMMERCIAL PRICING & INVITATION SUITE');
   console.log('===============================================================\n');
 
   // Scenario 1: Server-side Price Authority
@@ -286,7 +286,7 @@ async function main() {
       membershipFinalAmountGbp: 0,
       membershipPaymentStatus: 'WAIVED',
       paymentMethod: 'WAIVER',
-      waiverReason: 'EntireFM Invitation Code',
+      waiverReason: 'TAFM Invitation Code',
       createdAt: new Date().toISOString(),
       updatedAt: new Date().toISOString(),
     };

@@ -1,9 +1,9 @@
 # Content Intelligence Environment Variables
 
-This document lists the required environment variable names for connecting external analytics and Google Search Console data sources to the EntireFM Content Intelligence Engine.
+This document lists the required environment variable names for connecting external analytics and Google Search Console data sources to the TAFM Content Intelligence Engine.
 
 ## Google Search Console
-- `GOOGLE_SEARCH_CONSOLE_CLIENT_EMAIL`: Service account email with read-only access to property `https://www.entirefm.com`
+- `GOOGLE_SEARCH_CONSOLE_CLIENT_EMAIL`: Service account email with read-only access to property `https://www.tafm.co.uk`
 - `GOOGLE_SEARCH_CONSOLE_PRIVATE_KEY`: Service account private key string (formatted with `\n` linebreaks)
 
 ## Google Analytics 4

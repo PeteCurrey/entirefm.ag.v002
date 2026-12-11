@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/retail-cleaning",
-  "title": "Retail Cleaning Services | High-Footfall Store Cleaning | Entire FM",
+  "title": "Retail Cleaning Services | High-Footfall Store Cleaning | TAFM",
   "metaDescription": "Specialist retail facilities management for shopping centres, high-street chains, and retail parks. Out-of-hours maintenance, customer hygiene, and HVAC care.",
   "h1": "Retail Store & Commercial Shopping Concourse Cleaning",
   "eyebrow": "Sector Specialist Scope",
   "heroIntro": "Specialist facilities management engineered for retail environments. Delivering out-of-hours maintenance, HVAC temperature stability, customer washroom hygiene, and reactive emergency support across UK retail estates.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-fleet-van.jpg",
   "historicIntent": "Historic commercial search intent for retail cleaning",
   "primaryIntent": "retail cleaning services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Protecting Footfall, Brand Presentation & Trading Continuity",
-      "body": "Retail environments demand high uptime and immaculate visual standards. A failure in climate control or washroom plumbing directly harms customer dwell time and sales. EntireFM provides multi-site retail maintenance with dedicated account managers and rapid reactive support."
+      "body": "Retail environments demand high uptime and immaculate visual standards. A failure in climate control or washroom plumbing directly harms customer dwell time and sales. TAFM provides multi-site retail maintenance with dedicated account managers and rapid reactive support."
     }
   ],
   "capabilities": [

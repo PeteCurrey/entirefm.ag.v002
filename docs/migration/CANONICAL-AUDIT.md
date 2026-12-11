@@ -1,5 +1,5 @@
 # CANONICAL AUDIT & PRODUCTION URL NORMALISATION
-## EntireFM SEO Rebuild — Phase 08
+## TAFM SEO Rebuild — Phase 08
 **Generated:** 2026-08-22  
 **Authority:** Single authoritative canonical configuration.  
 **Rule:** 100% of indexable routes must resolve to their absolute production URL on `https://entirefm.com` with self-referencing canonicals.

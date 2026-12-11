@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/transport-facilities-management",
-  "title": "Transport Facilities Management | Transit Hubs & Rail Terminals | Entire FM",
+  "title": "Transport Facilities Management | Transit Hubs & Rail Terminals | TAFM",
   "metaDescription": "Total facilities management for sports stadiums, concert arenas, and leisure complexes. High-capacity cleaning, crowd safety systems, turnstiles, and pitch lighting.",
   "h1": "Transport Network & Interchange Facilities Management",
   "eyebrow": "Sports & Entertainment Scope",
   "heroIntro": "High-capacity facilities management and building engineering built for sports stadiums, concert arenas, and entertainment complexes. Managing rapid event turnarounds, turnstiles, and crowd safety infrastructure.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
   "historicIntent": "Historic commercial search intent for transport facilities management",
   "primaryIntent": "transport facilities management services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Built for High-Capacity Crowds and High-Stakes Events",
-      "body": "Large venues require meticulous pre-event safety testing and rapid post-event turnaround. EntireFM coordinates engineering and cleaning armies that ensure stadiums are compliant before doors open and immaculate after the crowds depart."
+      "body": "Large venues require meticulous pre-event safety testing and rapid post-event turnaround. TAFM coordinates engineering and cleaning armies that ensure stadiums are compliant before doors open and immaculate after the crowds depart."
     }
   ],
   "capabilities": [
@@ -71,7 +71,7 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "Can EntireFM handle multi-day festival and tournament turnarounds?",
+      "question": "Can TAFM handle multi-day festival and tournament turnarounds?",
       "answer": "Yes. We deploy rotating 24-hour cleaning and engineering crews to maintain venue standards across multi-day sporting events and concerts."
     }
   ],

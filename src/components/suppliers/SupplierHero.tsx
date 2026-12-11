@@ -21,14 +21,14 @@ interface SupplierHeroProps {
 }
 
 export function SupplierHero({
-  eyebrow = 'ENTIREFM // SUPPLY CHAIN & PARTNER NETWORK',
+  eyebrow = 'TAFM // SUPPLY CHAIN & PARTNER NETWORK',
   title,
   subtitle,
   intro,
   imageSrc,
   imageAlt,
   breadcrumbs,
-  primaryCta = { label: 'Become an EntireFM Supplier', href: '/suppliers/apply' },
+  primaryCta = { label: 'Become a TAFM Supplier', href: '/suppliers/apply' },
   secondaryCta = { label: 'How We Vet Our Supply Chain', href: '/suppliers/vetting' },
   facts = [],
   fullScreen = false,
@@ -86,13 +86,13 @@ export function SupplierHero({
         className="absolute inset-0 -z-10"
         style={{
           background:
-            'linear-gradient(98deg, rgba(11,18,32,0.96) 0%, rgba(11,18,32,0.88) 38%, rgba(11,18,32,0.60) 70%, rgba(11,18,32,0.38) 100%)',
+            'linear-gradient(98deg, rgba(11,19,43,0.96) 0%, rgba(11,19,43,0.88) 38%, rgba(11,19,43,0.60) 70%, rgba(11,19,43,0.38) 100%)',
         }}
       />
       <div
         aria-hidden="true"
         className="absolute inset-x-0 bottom-0 -z-10 h-44"
-        style={{ background: 'linear-gradient(to top, rgba(11,18,32,0.96), transparent)' }}
+        style={{ background: 'linear-gradient(to top, rgba(11,19,43,0.96), transparent)' }}
       />
       <div aria-hidden="true" className="facet-rule pointer-events-none absolute inset-0 -z-10 opacity-30" />
 

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PHASE 0L — SEAL TEST
+ * TAFM PHASE 0L — SEAL TEST
  * ==============================
  * Verifies the complete Phase 0L domain is correctly implemented and sealed.
  * This is the canonical seal test — ALL assertions must pass before Phase 0L

@@ -11,13 +11,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/facilities-management-services-london",
-  "title": "Facilities Management Services London | EntireFM",
+  "title": "Facilities Management Services London | TAFM",
   "metaDescription": "Integrated hard and soft facilities management services across London, including M&E engineering, SFG20 planned maintenance, compliance, and 24/7 reactive cover.",
   "h1": "Facilities Management Services in London",
   "eyebrow": "Commercial Service Scope",
-  "heroIntro": "EntireFM delivers single-source Hard and Soft facilities management services across Greater London, providing proactive engineering, statutory compliance, and tailored estate support.",
+  "heroIntro": "TAFM delivers single-source Hard and Soft facilities management services across Greater London, providing proactive engineering, statutory compliance, and tailored estate support.",
   "heroDescription": "From SFG20 planned preventative maintenance and mechanical & electrical engineering to commercial cleaning, specialist fabric care, and 24/7 emergency response, our mobile engineering fleet and central helpdesk support commercial property across all London boroughs.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
   "historicIntent": "Commercial search intent for facilities management services in London",
   "primaryIntent": "facilities management services london",
   "secondaryIntents": [
@@ -74,7 +74,7 @@ const record: ContentRecord = {
     },
     {
       "heading": "SFG20 Planned Maintenance & Digital Compliance Vault",
-      "body": "Every service contract begins with an on-site asset condition audit. We barcode physical plant, register serial numbers in EntireCAFM, and build an SFG20-aligned 52-week compliance calendar. All statutory certificates and photographic service records are stored in your client portal with 24/7 audit readiness."
+      "body": "Every service contract begins with an on-site asset condition audit. We barcode physical plant, register serial numbers in TAFM CAFM, and build an SFG20-aligned 52-week compliance calendar. All statutory certificates and photographic service records are stored in your client portal with 24/7 audit readiness."
     },
     {
       "heading": "24/7 London Mobile Emergency Response Desk",
@@ -98,7 +98,7 @@ const record: ContentRecord = {
       "tag": "Asset Care"
     },
     {
-      "name": "EntireCAFM Digital Management",
+      "name": "TAFM CAFM Digital Management",
       "description": "Live client dashboard for job tracking, statutory certificate archives, and transparent service charge data.",
       "tag": "Technology"
     },
@@ -116,15 +116,15 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "What facilities management services does EntireFM offer in London?",
-      "answer": "EntireFM provides full Hard and Soft FM across London, including planned preventative maintenance (SFG20), M&E engineering, commercial HVAC, fixed wire electrical testing, commercial cleaning, washroom care, fire safety testing, and 24/7 reactive repairs under one contract."
+      "question": "What facilities management services does TAFM offer in London?",
+      "answer": "TAFM provides full Hard and Soft FM across London, including planned preventative maintenance (SFG20), M&E engineering, commercial HVAC, fixed wire electrical testing, commercial cleaning, washroom care, fire safety testing, and 24/7 reactive repairs under one contract."
     },
     {
       "question": "How do you manage statutory compliance for London commercial buildings?",
-      "answer": "All building plant is logged in our EntireCAFM portal. We schedule and execute statutory audits for electrical (EICR), gas (CP12), fire detection, and water hygiene (L8), filing digital certificates directly against each asset for audit readiness."
+      "answer": "All building plant is logged in our TAFM CAFM portal. We schedule and execute statutory audits for electrical (EICR), gas (CP12), fire detection, and water hygiene (L8), filing digital certificates directly against each asset for audit readiness."
     },
     {
-      "question": "Can EntireFM handle multi-site commercial portfolios across Greater London?",
+      "question": "Can TAFM handle multi-site commercial portfolios across Greater London?",
       "answer": "Yes. We manage multi-building estates and dispersed property portfolios across London, providing unified service level agreements, consistent engineering standards, and centralised monthly reporting for managing agents and landlords."
     },
     {

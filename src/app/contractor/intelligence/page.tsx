@@ -8,8 +8,8 @@ import {
 import { ContractorIntelligenceClient } from '@/components/contractor/ContractorIntelligenceClient';
 
 export const metadata: Metadata = {
-  title: 'Contractor Intelligence & Compliance Watch | EntireFM',
-  description: 'Authoritative statutory updates, safety notices, and credential surveillance for EntireFM contractor partners.',
+  title: { absolute: 'Contractor Intelligence & Compliance Watch | TAFM' },
+  description: 'Authoritative statutory updates, safety notices, and credential surveillance for TAFM contractor partners.',
 };
 
 export const dynamic = 'force-dynamic';

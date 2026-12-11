@@ -58,7 +58,7 @@ export function CertificationBadge({
         {/* Badge Header */}
         <div className="space-y-1">
           <p className="text-[10px] font-mono uppercase tracking-widest text-amber-400/90 font-medium">
-            EntireFM Academy Credential
+            TAFM Academy Credential
           </p>
           <h3 className={`font-semibold tracking-tight text-white ${isLarge ? 'text-2xl' : 'text-xl'}`}>
             {targetRole}

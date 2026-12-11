@@ -1,8 +1,8 @@
-# EntireFM SEO Recovery Rebuild — Phase 01 Implementation Plan
+# TAFM SEO Recovery Rebuild — Phase 01 Implementation Plan
 
 ## Objective
 
-Reconstruct EntireFM's complete SEO history across three website generations, produce a master URL migration manifest, geographic SEO map, intent map, and proposed sitemap — all for human approval before any build begins.
+Reconstruct TAFM's complete SEO history across three website generations, produce a master URL migration manifest, geographic SEO map, intent map, and proposed sitemap — all for human approval before any build begins.
 
 ## Approach
 

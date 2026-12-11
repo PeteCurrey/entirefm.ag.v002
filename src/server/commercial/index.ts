@@ -1,5 +1,5 @@
 /**
- * ENTIREFM COMMERCIAL DOMAIN MODULE (Phase 0G)
+ * TAFM COMMERCIAL DOMAIN MODULE (Phase 0G)
  * ============================================
  * Commercial Intelligence + Talk-to-Quote:
  * Deterministic rate card hierarchy, callout/labour calculation,
@@ -153,7 +153,7 @@ export interface QuoteLine {
   line_type: 'LABOUR' | 'MATERIALS' | 'PLANT' | 'SUBCONTRACTOR';
   description: string;
   quantity: number;
-  unit_cost_gbp?: number;      // Internal cost to EntireFM
+  unit_cost_gbp?: number;      // Internal cost to TAFM
   unit_price_gbp: number;      // Selling price to client
   markup_percent?: number;
   tax_rate_percent: number;
@@ -318,7 +318,7 @@ export function applyTax(netGbp: number, taxRatePercent: number = 20.0): { taxGb
  */
 export const DEFAULT_PLATFORM_POLICY: CommercialPolicy = {
   scope_level: 'PLATFORM',
-  name: 'EntireFM Standard Policy',
+  name: 'TAFM Standard Policy',
   min_margin_pct: 20.0,
   target_margin_pct: 35.0,
   max_auto_quote_gbp: 500.0,
@@ -349,7 +349,7 @@ export async function getEffectivePolicy(context?: {
   // 1. Check contract policy
   if (context?.contractId) {
     const { data } = await dbQuery<CommercialPolicy[]>(
-      `commercial_policies?contract_id=eq.${context.contractId}&is_active=eq.true&limit=1`
+      `commercial_policies?contract_id=eq.${encodeURIComponent(context.contractId)}&is_active=eq.true&limit=1`
     );
     if (data && data.length > 0) return data[0];
   }
@@ -357,7 +357,7 @@ export async function getEffectivePolicy(context?: {
   // 2. Check client policy
   if (context?.clientAccountId) {
     const { data } = await dbQuery<CommercialPolicy[]>(
-      `commercial_policies?client_account_id=eq.${context.clientAccountId}&is_active=eq.true&limit=1`
+      `commercial_policies?client_account_id=eq.${encodeURIComponent(context.clientAccountId)}&is_active=eq.true&limit=1`
     );
     if (data && data.length > 0) return data[0];
   }
@@ -451,7 +451,7 @@ export async function resolveRateHierarchy(context: {
   // 1. Contract-specific
   if (context.contractId) {
     const { data } = await dbQuery<RateCard[]>(
-      `rate_cards?contract_id=eq.${context.contractId}&status=eq.ACTIVE&limit=1`
+      `rate_cards?contract_id=eq.${encodeURIComponent(context.contractId)}&status=eq.ACTIVE&limit=1`
     );
     if (data && data.length > 0) {
       return { rateCard: data[0], hierarchyLevel: 'CONTRACT_SPECIFIC', sourceName: `Contract Specific (${data[0].name})` };
@@ -461,7 +461,7 @@ export async function resolveRateHierarchy(context: {
   // 2. Client-level
   if (context.clientAccountId) {
     const { data } = await dbQuery<RateCard[]>(
-      `rate_cards?client_account_id=eq.${context.clientAccountId}&status=eq.ACTIVE&limit=1`
+      `rate_cards?client_account_id=eq.${encodeURIComponent(context.clientAccountId)}&status=eq.ACTIVE&limit=1`
     );
     if (data && data.length > 0) {
       return { rateCard: data[0], hierarchyLevel: 'CLIENT_STANDARD', sourceName: `Client Standard (${data[0].name})` };
@@ -471,7 +471,7 @@ export async function resolveRateHierarchy(context: {
   // 3. Provider agreed
   if (context.providerOrgId) {
     const { data } = await dbQuery<RateCard[]>(
-      `rate_cards?provider_org_id=eq.${context.providerOrgId}&status=eq.ACTIVE&limit=1`
+      `rate_cards?provider_org_id=eq.${encodeURIComponent(context.providerOrgId)}&status=eq.ACTIVE&limit=1`
     );
     if (data && data.length > 0) {
       return { rateCard: data[0], hierarchyLevel: 'PROVIDER_AGREED', sourceName: `Provider Agreed (${data[0].name})` };
@@ -627,7 +627,7 @@ export async function createQuoteDraftFromFieldScope(
 
   // 1. Fetch field scope
   const { data: scopes, error: scopeErr } = await dbQuery<any[]>(
-    `field_quote_scopes?id=eq.${fieldScopeId}&select=*`
+    `field_quote_scopes?id=eq.${encodeURIComponent(fieldScopeId)}&select=*`
   );
   if (scopeErr || !scopes || scopes.length === 0) {
     return { quote: null, exceptions: [], error: 'Field quote scope not found' };
@@ -640,7 +640,7 @@ export async function createQuoteDraftFromFieldScope(
   let siteId: string | undefined;
 
   if (scope.work_order_id) {
-    const { data: wos } = await dbQuery<any[]>(`work_orders?id=eq.${scope.work_order_id}&select=*`);
+    const { data: wos } = await dbQuery<any[]>(`work_orders?id=eq.${encodeURIComponent(scope.work_order_id)}&select=*`);
     if (wos && wos.length > 0) {
       clientAccountId = wos[0].organisation_id;
       contractId = wos[0].contract_id;
@@ -668,7 +668,7 @@ export async function createQuoteDraftFromFieldScope(
 
   if (rateCard) {
     const { data: items } = await dbQuery<RateCardItem[]>(
-      `rate_card_items?rate_card_id=eq.${rateCard.id}&select=*`
+      `rate_card_items?rate_card_id=eq.${encodeURIComponent(rateCard.id)}&select=*`
     );
     const labourRate = items?.[0] || {
       rate_type: 'HOURLY',
@@ -881,7 +881,7 @@ export async function createQuoteRevision(
 ): Promise<{ revisedQuote: Quote | null; error?: string }> {
   if (!session) return { revisedQuote: null, error: 'Authentication required' };
 
-  const { data: quotes } = await dbQuery<Quote[]>(`quotes?id=eq.${quoteId}&select=*`);
+  const { data: quotes } = await dbQuery<Quote[]>(`quotes?id=eq.${encodeURIComponent(quoteId)}&select=*`);
   if (!quotes || quotes.length === 0) return { revisedQuote: null, error: 'Quote not found' };
 
   const currentQuote = quotes[0];
@@ -900,7 +900,7 @@ export async function createQuoteRevision(
   });
 
   // Update quote with new version and reset status to INTERNAL_REVIEW
-  const { data: updated } = await dbQuery<Quote[]>(`quotes?id=eq.${quoteId}&select=*`, {
+  const { data: updated } = await dbQuery<Quote[]>(`quotes?id=eq.${encodeURIComponent(quoteId)}&select=*`, {
     method: 'PATCH',
     body: JSON.stringify({
       version: nextVersion,
@@ -931,7 +931,7 @@ export async function approveQuoteToIssue(
 ): Promise<{ success: boolean; error?: string }> {
   if (!session) return { success: false, error: 'Authentication required' };
 
-  const { data: quotes } = await dbQuery<Quote[]>(`quotes?id=eq.${quoteId}&select=*`);
+  const { data: quotes } = await dbQuery<Quote[]>(`quotes?id=eq.${encodeURIComponent(quoteId)}&select=*`);
   if (!quotes || quotes.length === 0) return { success: false, error: 'Quote not found' };
 
   const quote = quotes[0];
@@ -947,7 +947,7 @@ export async function approveQuoteToIssue(
   }
 
   // Transition to READY_TO_ISSUE
-  const { error } = await dbQuery(`quotes?id=eq.${quoteId}`, {
+  const { error } = await dbQuery(`quotes?id=eq.${encodeURIComponent(quoteId)}`, {
     method: 'PATCH',
     body: JSON.stringify({
       status: 'APPROVED',
@@ -979,7 +979,7 @@ export async function issueQuoteToClient(
 ): Promise<{ success: boolean; error?: string }> {
   if (!session) return { success: false, error: 'Authentication required' };
 
-  const { data: quotes } = await dbQuery<Quote[]>(`quotes?id=eq.${quoteId}&select=*`);
+  const { data: quotes } = await dbQuery<Quote[]>(`quotes?id=eq.${encodeURIComponent(quoteId)}&select=*`);
   if (!quotes || quotes.length === 0) return { success: false, error: 'Quote not found' };
 
   const quote = quotes[0];
@@ -987,7 +987,7 @@ export async function issueQuoteToClient(
     return { success: false, error: 'Quote must be internally approved before issuing to client' };
   }
 
-  const { error } = await dbQuery(`quotes?id=eq.${quoteId}`, {
+  const { error } = await dbQuery(`quotes?id=eq.${encodeURIComponent(quoteId)}`, {
     method: 'PATCH',
     body: JSON.stringify({
       status: 'SUBMITTED',
@@ -1079,7 +1079,7 @@ export async function recordClientQuoteDecision(params: {
 }): Promise<{ success: boolean; costCommitmentId?: string; error?: string }> {
   if (!params.session) return { success: false, error: 'Authentication required' };
 
-  const { data: quotes } = await dbQuery<Quote[]>(`quotes?id=eq.${params.quoteId}&select=*`);
+  const { data: quotes } = await dbQuery<Quote[]>(`quotes?id=eq.${encodeURIComponent(params.quoteId)}&select=*`);
   if (!quotes || quotes.length === 0) return { success: false, error: 'Quote not found' };
 
   const quote = quotes[0];
@@ -1087,7 +1087,7 @@ export async function recordClientQuoteDecision(params: {
 
   if (params.decision === 'APPROVED') {
     // 1. Update quote state
-    await dbQuery(`quotes?id=eq.${params.quoteId}`, {
+    await dbQuery(`quotes?id=eq.${encodeURIComponent(params.quoteId)}`, {
       method: 'PATCH',
       body: JSON.stringify({
         status: 'APPROVED',
@@ -1116,7 +1116,7 @@ export async function recordClientQuoteDecision(params: {
       costCommitmentId = commitments?.[0]?.id;
 
       // Update work order billing status to WIP
-      await dbQuery(`work_orders?id=eq.${quote.work_order_id}`, {
+      await dbQuery(`work_orders?id=eq.${encodeURIComponent(quote.work_order_id)}`, {
         method: 'PATCH',
         body: JSON.stringify({
           billing_status: 'WIP',
@@ -1137,7 +1137,7 @@ export async function recordClientQuoteDecision(params: {
     return { success: true, costCommitmentId };
   } else {
     // Rejected
-    await dbQuery(`quotes?id=eq.${params.quoteId}`, {
+    await dbQuery(`quotes?id=eq.${encodeURIComponent(params.quoteId)}`, {
       method: 'PATCH',
       body: JSON.stringify({
         status: 'REJECTED',
@@ -1427,6 +1427,66 @@ export async function detectMarginLeakage(): Promise<{
     missingPoCount: exceptions.filter((e) => e.exception_code === 'MISSING_CLIENT_PO').length,
     exceptions,
   };
+}
+
+/**
+ * Marks a commercial exception as resolved.
+ *
+ * Scope note: this clears the exception from the desk and records who did it,
+ * when, and why. It deliberately does NOT act on the underlying object — it will
+ * not re-price a quote, add the missing labour rate, refresh a stale supplier
+ * price, raise the missing client PO or adjust a cost variance. Those run through
+ * their own guarded paths in this module. Resolving here means "this warning has
+ * been dealt with", so the detail text is the operator's record of how.
+ */
+export async function resolveCommercialException(
+  exceptionId: string,
+  session: UserSession,
+  resolutionNotes: string
+): Promise<{ success: boolean; exception?: CommercialException; error?: string }> {
+  if (!session) return { success: false, error: 'Authentication required' };
+
+  if (!resolutionNotes?.trim()) {
+    return { success: false, error: 'Resolution notes are required' };
+  }
+
+  const { data: existingArr } = await dbQuery<CommercialException[]>(
+    `commercial_exceptions?id=eq.${encodeURIComponent(exceptionId)}&select=*&limit=1`
+  );
+  const existing = existingArr?.[0];
+  if (!existing) return { success: false, error: 'Commercial exception not found' };
+
+  if (existing.is_resolved) {
+    return { success: false, error: 'This exception is already resolved' };
+  }
+
+  const now = new Date().toISOString();
+  const patch = {
+    is_resolved: true,
+    resolved_at: now,
+    // resolved_by_person_id is a uuid FK into persons; never put a display name here.
+    resolved_by_person_id: session.personId,
+    resolution_notes: resolutionNotes.trim(),
+  };
+
+  const { error } = await dbQuery<any>(
+    `commercial_exceptions?id=eq.${encodeURIComponent(exceptionId)}`,
+    { method: 'PATCH', body: JSON.stringify(patch) }
+  );
+  if (error) return { success: false, error: String(error) };
+
+  await recordAuditEvent({
+    event_type: 'COMMERCIAL_EXCEPTION_RESOLVED',
+    object_type: 'commercial_exceptions',
+    object_id: exceptionId,
+    actor_id: session.personId,
+    actor_type: 'HUMAN',
+    before_state: { is_resolved: false, exception_code: existing.exception_code },
+    after_state: patch,
+    reason: resolutionNotes.trim(),
+  }).catch(() => {});
+
+  return { success: true, exception: { ...existing, ...patch } };
 }
 
 export async function createQuoteDirect(params: {

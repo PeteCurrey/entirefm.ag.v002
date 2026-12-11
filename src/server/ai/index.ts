@@ -1,5 +1,5 @@
 /**
- * ENTIREFM AI CONTROL PLANE DOMAIN MODULE (Phase 0A-R Hardened)
+ * TAFM AI CONTROL PLANE DOMAIN MODULE (Phase 0A-R Hardened)
  * ==============================================================
  * Comprehensive Governance Architecture:
  * Agent -> Version -> Run -> Action -> Tool Permission -> Autonomy Policy -> Escalation -> Human Override -> Cost Ledger.

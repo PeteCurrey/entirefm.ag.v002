@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PREDICTIVE — PREDICTION ENGINE (Phase 0L)
+ * TAFM PREDICTIVE — PREDICTION ENGINE (Phase 0L)
  * ===================================================
  * Creates and evaluates SHADOW/ASSIST predictions.
  */
@@ -56,7 +56,7 @@ export async function getPredictionHistory(
   limit = 50
 ): Promise<Prediction[]> {
   const { data } = await dbQuery<Prediction[]>(
-    `predictive_predictions?asset_id=eq.${assetId}&order=prediction_at.desc&limit=${limit}`
+    `predictive_predictions?asset_id=eq.${encodeURIComponent(assetId)}&order=prediction_at.desc&limit=${limit}`
   );
   return data ?? [];
 }
@@ -65,7 +65,7 @@ export async function getLatestPrediction(
   assetId: string
 ): Promise<Prediction | null> {
   const { data } = await dbQuery<Prediction[]>(
-    `predictive_predictions?asset_id=eq.${assetId}&order=prediction_at.desc&limit=1`
+    `predictive_predictions?asset_id=eq.${encodeURIComponent(assetId)}&order=prediction_at.desc&limit=1`
   );
   return data?.[0] ?? null;
 }
@@ -101,7 +101,7 @@ export async function evaluatePredictionPerformance(
 ): Promise<ValidationMetrics | null> {
   const [predsRes, outcomesRes] = await Promise.all([
     dbQuery<any[]>(
-      `predictive_predictions?model_version_id=eq.${versionId}&select=id,risk_level,prediction_at`
+      `predictive_predictions?model_version_id=eq.${encodeURIComponent(versionId)}&select=id,risk_level,prediction_at`
     ),
     dbQuery<any[]>(
       `predictive_prediction_outcomes?select=prediction_id,evaluation_result,confirmed_at`

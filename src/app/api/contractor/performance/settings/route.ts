@@ -1,10 +1,21 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { dbQuery } from '@/server/db/client';
+import { requireContractorApi } from '@/server/identity/api-guard';
 
 export async function GET(request: NextRequest) {
+  const guard = await requireContractorApi();
+  if (!guard.ok) return guard.response;
+  const session = guard.session;
+
   try {
+    // orgId was previously taken from the query string with no ownership check,
+    // so any caller could read — and via PATCH, change — another contractor's
+    // public performance visibility. It is now pinned to the caller's own
+    // organisation; internal staff may still target an org explicitly.
     const { searchParams } = new URL(request.url);
-    const orgId = searchParams.get('orgId');
+    const requestedOrgId = searchParams.get('orgId');
+    const orgId =
+      session.orgType === 'ENTIREFM' && requestedOrgId ? requestedOrgId : session.orgId;
 
     if (!orgId) {
       return NextResponse.json({ error: 'Organisation ID required' }, { status: 400 });
@@ -28,9 +39,15 @@ export async function GET(request: NextRequest) {
 }
 
 export async function PATCH(request: NextRequest) {
+  const guard = await requireContractorApi('contractor:admin');
+  if (!guard.ok) return guard.response;
+  const session = guard.session;
+
   try {
     const body = await request.json();
-    const { orgId, publicPerformanceVisible } = body;
+    const { orgId: requestedOrgId, publicPerformanceVisible } = body;
+    const orgId =
+      session.orgType === 'ENTIREFM' && requestedOrgId ? requestedOrgId : session.orgId;
 
     if (!orgId || typeof publicPerformanceVisible !== 'boolean') {
       return NextResponse.json({ error: 'Valid orgId and publicPerformanceVisible boolean required' }, { status: 400 });

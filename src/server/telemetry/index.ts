@@ -1,5 +1,5 @@
 /**
- * ENTIREFM TELEMETRY — INGESTION ENGINE (Phase 0L)
+ * TAFM TELEMETRY — INGESTION ENGINE (Phase 0L)
  * =================================================
  * Canonical telemetry ingestion, validation, normalisation,
  * quality enforcement, and sensor health monitoring.
@@ -228,7 +228,7 @@ export async function ingestObservation(
   }
 
   if (payload.sensor_id) {
-    await dbQuery(`telemetry_sensors?id=eq.${payload.sensor_id}`, {
+    await dbQuery(`telemetry_sensors?id=eq.${encodeURIComponent(payload.sensor_id)}`, {
       method: 'PATCH',
       body: { last_observation_at: payload.observed_at, last_known_quality: validation.quality },
     });
@@ -265,7 +265,7 @@ export async function getLatestReadings(
   assetId: string
 ): Promise<Record<MetricCode, TelemetryObservation | null>> {
   const { data } = await dbQuery<TelemetryObservation[]>(
-    `telemetry_observations?asset_id=eq.${assetId}&quality=in.(VALID,SUSPECT,OUT_OF_RANGE)&order=observed_at.desc&limit=100`
+    `telemetry_observations?asset_id=eq.${encodeURIComponent(assetId)}&quality=in.(VALID,SUSPECT,OUT_OF_RANGE)&order=observed_at.desc&limit=100`
   );
 
   const latest: Record<string, TelemetryObservation | null> = {};
@@ -284,7 +284,7 @@ export async function getTrend(
 ): Promise<TelemetryObservation[]> {
   const from = new Date(Date.now() - windowDays * 86400 * 1000).toISOString();
   const { data } = await dbQuery<TelemetryObservation[]>(
-    `telemetry_observations?asset_id=eq.${assetId}&metric_code=eq.${metricCode}&observed_at=gte.${from}&quality=in.(VALID,SUSPECT)&order=observed_at.asc&limit=5000`
+    `telemetry_observations?asset_id=eq.${encodeURIComponent(assetId)}&metric_code=eq.${encodeURIComponent(metricCode)}&observed_at=gte.${encodeURIComponent(from)}&quality=in.(VALID,SUSPECT)&order=observed_at.asc&limit=5000`
   );
   return data ?? [];
 }
@@ -295,7 +295,7 @@ export async function getAggregate(
   windowType: AggregateWindowType
 ): Promise<TelemetryAggregate[]> {
   const { data } = await dbQuery<TelemetryAggregate[]>(
-    `telemetry_aggregates?asset_id=eq.${assetId}&metric_code=eq.${metricCode}&window_type=eq.${windowType}&order=window_start.desc&limit=90`
+    `telemetry_aggregates?asset_id=eq.${encodeURIComponent(assetId)}&metric_code=eq.${encodeURIComponent(metricCode)}&window_type=eq.${encodeURIComponent(windowType)}&order=window_start.desc&limit=90`
   );
   return data ?? [];
 }
@@ -305,7 +305,7 @@ export async function checkSensorHealth(
   sensorId: string
 ): Promise<SensorHealthSignal | null> {
   const { data: sensors } = await dbQuery<TelemetrySensor[]>(
-    `telemetry_sensors?id=eq.${sensorId}&source_id=eq.${sourceId}`
+    `telemetry_sensors?id=eq.${encodeURIComponent(sensorId)}&source_id=eq.${encodeURIComponent(sourceId)}`
   );
   const sensor = sensors?.[0];
   if (!sensor) return null;
@@ -319,7 +319,7 @@ export async function checkSensorHealth(
     Date.now() - offlineThresholdSeconds * 1000
   ).toISOString();
   const { data: recent } = await dbQuery<TelemetryObservation[]>(
-    `telemetry_observations?sensor_id=eq.${sensorId}&observed_at=gte.${since}&quality=neq.INVALID&order=observed_at.desc&limit=20`
+    `telemetry_observations?sensor_id=eq.${encodeURIComponent(sensorId)}&observed_at=gte.${encodeURIComponent(since)}&quality=neq.INVALID&order=observed_at.desc&limit=20`
   );
 
   if (!recent || recent.length === 0) {
@@ -386,7 +386,7 @@ export async function getConnectorState(
   sourceId: string
 ): Promise<{ state: ConnectorState; last_error: string | null; last_connected_at: string | null }> {
   const { data } = await dbQuery<any[]>(
-    `asset_telemetry_sources?id=eq.${sourceId}&select=connector_state,last_error,last_connected_at`
+    `asset_telemetry_sources?id=eq.${encodeURIComponent(sourceId)}&select=connector_state,last_error,last_connected_at`
   );
   const source = data?.[0];
   if (!source) {
@@ -415,7 +415,7 @@ export async function getTelemetryCoverage(): Promise<TelemetryCoverageSummary> 
   const [sourcesRes, obsRes] = await Promise.all([
     dbQuery<any[]>('asset_telemetry_sources?select=connector_state,asset_id'),
     dbQuery<{ count: string }[]>(
-      `telemetry_observations?select=count&observed_at=gte.${new Date(Date.now() - 86400000).toISOString()}`
+      `telemetry_observations?select=count&observed_at=gte.${encodeURIComponent(new Date(Date.now() - 86400000).toISOString())}`
     ),
   ]);
 
@@ -462,7 +462,7 @@ export async function validateSourceAuthority(
   assetId: string
 ): Promise<SourceValidationResult> {
   const { data, error } = await dbQuery<TelemetrySource[]>(
-    `asset_telemetry_sources?id=eq.${sourceId}`
+    `asset_telemetry_sources?id=eq.${encodeURIComponent(sourceId)}`
   );
 
   if (error || !data || data.length === 0) {
@@ -510,8 +510,8 @@ export async function computeAggregates(
   windowEnd: string,
   sensorId?: string
 ): Promise<TelemetryAggregate | null> {
-  let url = `telemetry_observations?asset_id=eq.${assetId}&metric_code=eq.${metricCode}&observed_at=gte.${windowStart}&observed_at=lt.${windowEnd}`;
-  if (sensorId) url += `&sensor_id=eq.${sensorId}`;
+  let url = `telemetry_observations?asset_id=eq.${encodeURIComponent(assetId)}&metric_code=eq.${encodeURIComponent(metricCode)}&observed_at=gte.${encodeURIComponent(windowStart)}&observed_at=lt.${encodeURIComponent(windowEnd)}`;
+  if (sensorId) url += `&sensor_id=eq.${encodeURIComponent(sensorId)}`;
 
   const { data: obs } = await dbQuery<TelemetryObservation[]>(url);
   if (!obs || obs.length === 0) return null;
@@ -602,7 +602,7 @@ export async function applyRetentionPolicies(): Promise<RetentionPolicyExecution
     }
 
     const dateCol = table === 'telemetry_observations' ? 'observed_at' : 'window_start';
-    const { data: older } = await dbQuery<any[]>(`${table}?${dateCol}=lt.${cutoff}&limit=1000`);
+    const { data: older } = await dbQuery<any[]>(`${table}?${dateCol}=lt.${encodeURIComponent(cutoff)}&limit=1000`);
 
     results.push({
       policy_class: rc.class_name,

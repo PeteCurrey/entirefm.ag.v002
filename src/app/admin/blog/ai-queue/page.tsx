@@ -1,8 +1,9 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { memoryStore } from '@/server/blog/store';
+import { AiQueueActions } from './AiQueueActions';
 
-export const metadata: Metadata = { title: 'AI Draft Queue | Blog | EntireFM Admin' };
+export const metadata: Metadata = { title: 'AI Draft Queue | Blog | TAFM Admin' };
 
 export default function AiQueuePage() {
   const posts = Array.from(memoryStore.posts.values())
@@ -12,7 +13,7 @@ export default function AiQueuePage() {
   const statusBadge = (s: string) => {
     if (s === 'READY') return 'bg-cyan-900/40 text-cyan-300';
     if (s === 'NEEDS_REVIEW') return 'bg-orange-900/40 text-orange-300';
-    return 'bg-purple-900/40 text-purple-300';
+    return 'bg-brand-carbon/40 text-brand-electric-bright';
   };
 
   return (
@@ -54,12 +55,7 @@ export default function AiQueuePage() {
               <Link href={`/admin/blog/${post.id}`} className="text-xs bg-blue-700/40 text-blue-300 hover:bg-blue-600/40 px-3 py-1.5 rounded-lg">
                 Review & Edit
               </Link>
-              <button className="text-xs bg-emerald-800/40 text-emerald-300 hover:bg-emerald-700/40 px-3 py-1.5 rounded-lg">
-                Approve & Schedule
-              </button>
-              <button className="text-xs bg-red-900/30 text-red-400 hover:bg-red-900/50 px-3 py-1.5 rounded-lg">
-                Reject
-              </button>
+              <AiQueueActions postId={post.id} title={post.title} />
             </div>
           </div>
         ))}

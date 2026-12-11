@@ -1,5 +1,5 @@
 /**
- * ENTIREFM TELEMETRY — TYPE DEFINITIONS (Phase 0L)
+ * TAFM TELEMETRY — TYPE DEFINITIONS (Phase 0L)
  * =================================================
  * Canonical types for telemetry ingestion, quality, unit normalisation,
  * sensor health, and connector state.

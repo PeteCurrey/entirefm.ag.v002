@@ -7,13 +7,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/soft-facilities-management-london",
-  "title": "Soft Facilities Management London | Workplace & Cleaning Services | EntireFM",
+  "title": "Soft Facilities Management London | Workplace & Cleaning Services | TAFM",
   "metaDescription": "Professional Soft FM services across London commercial property: commercial cleaning, grounds care, security, washroom management, and workplace support.",
   "h1": "Soft Facilities Management in London",
   "eyebrow": "Workplace & Environmental Care",
-  "heroIntro": "EntireFM delivers high-standard Soft Facilities Management tailored to commercial offices, business centres, retail destinations, and multi-tenant estates across London.",
+  "heroIntro": "TAFM delivers high-standard Soft Facilities Management tailored to commercial offices, business centres, retail destinations, and multi-tenant estates across London.",
   "heroDescription": "From daily office cleaning and specialist floor scrubbing to external grounds maintenance, washroom hygiene, and front-of-house support, we maintain pristine working environments backed by digital KPI auditing.",
-  "heroImage": "/images/editorial/entirefm-reception-2000w.webp",
+  "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
   "historicIntent": "Commercial search intent for soft facilities management in London",
   "primaryIntent": "soft facilities management london",
   "secondaryIntents": [
@@ -42,7 +42,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Tailored Workplace Presentation & Hygiene Standards",
-      "body": "Workplace quality directly impacts tenant satisfaction and brand reputation. EntireFM delivers dependable Soft FM services managed by local supervisors using modern equipment and sustainable COSHH-compliant materials."
+      "body": "Workplace quality directly impacts tenant satisfaction and brand reputation. TAFM delivers dependable Soft FM services managed by local supervisors using modern equipment and sustainable COSHH-compliant materials."
     },
     {
       "heading": "Integrated Soft Services Under One Management Model",
@@ -67,19 +67,19 @@ const record: ContentRecord = {
     },
     {
       "name": "Quality KPI Scoring & CAFM Logs",
-      "description": "Digital supervisor audits with real-time scoring visible in EntireCAFM.",
+      "description": "Digital supervisor audits with real-time scoring visible in TAFM CAFM.",
       "tag": "Quality Control"
     }
   ],
   "assetTypes": [],
   "faqs": [
     {
-      "question": "What soft FM services does EntireFM provide in London?",
+      "question": "What soft FM services does TAFM provide in London?",
       "answer": "We deliver commercial office cleaning, contract cleaning, specialist floor scrubbing, window cleaning, washroom hygiene services, grounds maintenance, and waste management."
     },
     {
       "question": "How do you ensure cleaning quality across multiple London locations?",
-      "answer": "Area supervisors conduct regular digital quality audits, scoring hygiene standards against agreed KPIs with reports uploaded directly to your EntireCAFM dashboard."
+      "answer": "Area supervisors conduct regular digital quality audits, scoring hygiene standards against agreed KPIs with reports uploaded directly to your TAFM CAFM dashboard."
     },
     {
       "question": "Can Soft FM be bundled with Hard FM engineering?",

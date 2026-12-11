@@ -78,18 +78,18 @@ export function ContractorFaqAccordion({
                 className="w-full text-left p-4 sm:p-5 flex items-center justify-between gap-4 bg-white hover:bg-slate-50 transition-colors"
               >
                 <span className="text-sm sm:text-base font-semibold text-slate-900 flex items-center gap-2.5">
-                  <HelpCircle className="w-4 h-4 text-[#EA580C] shrink-0" />
+                  <HelpCircle className="w-4 h-4 text-[#FF7A00] shrink-0" />
                   <span>{faq.question}</span>
                 </span>
                 <ChevronDown
                   className={`w-4 h-4 text-slate-500 shrink-0 transition-transform duration-200 ${
-                    isOpen ? 'rotate-180 text-[#EA580C]' : ''
+                    isOpen ? 'rotate-180 text-[#FF7A00]' : ''
                   }`}
                 />
               </button>
 
               {isOpen && (
-                <div className="p-4 sm:p-5 pt-0 text-xs sm:text-sm font-light text-slate-600 leading-relaxed border-t border-slate-100 bg-[#FAFAF8]">
+                <div className="p-4 sm:p-5 pt-0 text-xs sm:text-sm font-light text-slate-600 leading-relaxed border-t border-slate-100 bg-[#FBFBFA]">
                   <p>{faq.answer}</p>
                 </div>
               )}

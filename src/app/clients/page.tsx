@@ -4,7 +4,7 @@
  * Estate overview: Needs Your Attention, activity summary,
  * property cards, and recent activity. Strictly scoped to
  * client organisation and assigned sites.
- * Built with the unified EntireCAFM backend design system.
+ * Built with the unified TAFM CAFM backend design system.
  */
 
 import React from 'react';
@@ -78,7 +78,7 @@ export default async function ClientDashboardPage() {
       `work_orders?organisation_id=eq.${encodeURIComponent(session.orgId)}&disposition_state=in.(AWAITING_CLIENT_APPROVAL,AWAITING_ACCESS)&status=not.in.(COMPLETED,CLOSED,CANCELLED)&select=id,work_order_number,title,disposition_state,site_id&limit=10`
     ),
     dbQuery<any[]>(
-      `maintenance_occurrences?status=in.(PLANNED,GENERATED)${siteIdFilter}&planned_date=gte.${new Date().toISOString().slice(0,10)}&select=id,occurrence_code,planned_date,status,plan:maintenance_plans(name)&order=planned_date.asc&limit=5`
+      `maintenance_occurrences?status=in.(PLANNED,GENERATED)${siteIdFilter}&planned_date=gte.${encodeURIComponent(new Date().toISOString().slice(0,10))}&select=id,occurrence_code,planned_date,status,plan:maintenance_plans(name)&order=planned_date.asc&limit=5`
     ),
     dbQuery<any[]>(
       `quotes?status=in.(DRAFT,ISSUED,PENDING_APPROVAL)${quotesFilter}&select=id,quote_number,title,total_price_gbp,status,site_id&limit=10`
@@ -285,7 +285,7 @@ export default async function ClientDashboardPage() {
               Managed Properties &amp; Portfolios
             </h2>
             <p className="text-[11.5px] text-cafm-text-secondary">
-              Physical facilities under active EntireFM operational management
+              Physical facilities under active TAFM operational management
             </p>
           </div>
           <Link
@@ -302,7 +302,7 @@ export default async function ClientDashboardPage() {
             <Building2 className="w-8 h-8 text-cafm-text-muted mx-auto mb-2" />
             <p className="text-[13px] text-cafm-text-primary font-medium">No properties assigned yet.</p>
             <p className="text-[11.5px] text-cafm-text-secondary mt-0.5">
-              Contact your EntireFM account manager to associate facilities with your account.
+              Contact your TAFM account manager to associate facilities with your account.
             </p>
           </Card>
         ) : (

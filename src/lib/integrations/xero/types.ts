@@ -1,5 +1,5 @@
 /**
- * ENTIREFM XERO INTEGRATION DOMAIN TYPES
+ * TAFM XERO INTEGRATION DOMAIN TYPES
  * =====================================
  * Canonical TypeScript interfaces for Xero OAuth 2.0, granular accounting
  * models, synchronisation results, webhook events, and token lifecycle.

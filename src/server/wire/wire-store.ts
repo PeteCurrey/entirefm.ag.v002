@@ -1,5 +1,5 @@
 /**
- * ENTIREFM THE WIRE — PEOPLE MOVES & APPOINTMENTS STORE
+ * TAFM THE WIRE — PEOPLE MOVES & APPOINTMENTS STORE
  * ========================================================
  * Filtered, formatted view of canonical_intelligence_items where
  * trade_tags contains 'people-appointments' or event_type = 'appointment'.

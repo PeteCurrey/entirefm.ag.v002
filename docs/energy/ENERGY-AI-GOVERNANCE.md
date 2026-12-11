@@ -1,4 +1,4 @@
-# EntireFM Energy AI Governance & Control Boundaries
+# TAFM Energy AI Governance & Control Boundaries
 
 ## 1. Allowed Energy AI Capabilities
 - Detect statistically anomalous overnight baseload demand.

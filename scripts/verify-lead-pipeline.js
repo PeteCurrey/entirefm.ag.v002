@@ -39,7 +39,7 @@ let configuredSinks = 0;
 
 if (resendApiKey) {
   console.log(`  ✓ RESEND_API_KEY: Configured (length: ${resendApiKey.length} chars)`);
-  console.log(`    Delivery email: ${leadDeliveryEmail || 'enquiries@entirefm.com (default)'}`);
+  console.log(`    Delivery email: ${leadDeliveryEmail || 'enquiries@tafm.co.uk (default)'}`);
   configuredSinks++;
 } else {
   console.log('  ✗ RESEND_API_KEY: NOT CONFIGURED');

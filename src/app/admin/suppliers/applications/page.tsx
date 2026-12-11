@@ -114,7 +114,7 @@ export default async function InboundApplicationsPage({
             Supplier Qualification Applications
           </h1>
           <p className="text-xs text-slate-600 font-light mt-1">
-            All inbound contractor registrations from the EntireFM public supplier portal. Live data from Supabase.
+            All inbound contractor registrations from the TAFM public supplier portal. Live data from Supabase.
           </p>
         </div>
 
@@ -137,7 +137,7 @@ export default async function InboundApplicationsPage({
           { label: 'Total', value: counts.total, bg: 'bg-slate-50', text: 'text-slate-900' },
           { label: 'In Progress', value: counts.started, bg: 'bg-amber-50', text: 'text-amber-900' },
           { label: 'Submitted', value: counts.submitted, bg: 'bg-blue-50', text: 'text-blue-900' },
-          { label: 'Under Review', value: counts.underReview, bg: 'bg-indigo-50', text: 'text-indigo-900' },
+          { label: 'Under Review', value: counts.underReview, bg: 'bg-brand-tint-50', text: 'text-brand-electric-ink' },
           { label: 'Info Required', value: counts.informationRequired, bg: 'bg-orange-50', text: 'text-orange-900' },
           { label: 'Approved', value: counts.approved, bg: 'bg-emerald-50', text: 'text-emerald-900' },
           { label: 'Unclassified', value: counts.classificationRequired, bg: 'bg-rose-50', text: 'text-rose-900' },

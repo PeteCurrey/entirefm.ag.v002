@@ -5,8 +5,8 @@ import { Building2, ShieldCheck, Users, Mail, Phone, Calendar, CheckCircle2 } fr
 import { getSupplierRelationshipOverview } from '@/server/suppliers/store';
 
 export const metadata = {
-  title: 'Supplier Relationship Overview | EntireFM Partner Network',
-  description: 'View your commercial partnership status, assigned EntireFM contacts, and annual review milestones.',
+  title: { absolute: 'Supplier Relationship Overview | TAFM Partner Network' },
+  description: 'View your commercial partnership status, assigned TAFM contacts, and annual review milestones.',
 };
 
 export default async function SupplierRelationshipPage() {
@@ -24,7 +24,7 @@ export default async function SupplierRelationshipPage() {
           Partner Relationship Overview
         </h1>
         <p className="text-xs text-slate-500 font-light mt-1">
-          Your commercial relationship parameters, assurance milestones, and assigned EntireFM management contacts.
+          Your commercial relationship parameters, assurance milestones, and assigned TAFM management contacts.
         </p>
       </div>
 
@@ -81,7 +81,7 @@ export default async function SupplierRelationshipPage() {
         <div className="space-y-6">
           <div className="bg-white border border-slate-200 rounded-sm p-6 shadow-sm space-y-4">
             <h2 className="font-light text-slate-900 font-sans text-sm pb-3 border-b border-slate-100 flex items-center gap-2">
-              <Users className="h-4 w-4 text-slate-400" /> {rel.assigned_entirefm_team.length > 0 ? 'Assigned EntireFM Team' : 'Supplier Support Desk'}
+              <Users className="h-4 w-4 text-slate-400" /> {rel.assigned_entirefm_team.length > 0 ? 'Assigned TAFM Team' : 'Supplier Support Desk'}
             </h2>
 
             {rel.assigned_entirefm_team.length > 0 ? (

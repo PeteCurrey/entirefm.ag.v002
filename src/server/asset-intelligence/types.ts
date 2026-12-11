@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ASSET INTELLIGENCE — TYPE DEFINITIONS (Phase 0K)
+ * TAFM ASSET INTELLIGENCE — TYPE DEFINITIONS (Phase 0K)
  * ==========================================================
  * Canonical types for Asset Intelligence, Lifecycle Cost,
  * Failure Analysis, and Predictive Maintenance Foundation.

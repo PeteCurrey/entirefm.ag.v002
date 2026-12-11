@@ -7,6 +7,7 @@ import { listQuotes } from '@/server/commercial';
 import { listMaintenancePlans } from '@/server/ppm';
 import { listClientInvoices } from '@/server/finance';
 import { ClientHubClient } from './ClientHubClient';
+import { getCurrentSession } from '@/server/identity';
 
 export const dynamic = 'force-dynamic';
 
@@ -15,6 +16,8 @@ interface Props {
 }
 
 export default async function ClientDetailPage({ params }: Props) {
+  // Scopes every tenant-aware query below to the signed-in operator.
+  const session = await getCurrentSession();
   const { id } = await params;
   const client = await getClientAccount(id);
 
@@ -24,7 +27,7 @@ export default async function ClientDetailPage({ params }: Props) {
 
   const [contracts, sites, quotes, ppmPlans, accountManagers, invoices] = await Promise.all([
     listContracts(client.id),
-    listSites({ clientAccountId: client.id }),
+    listSites({ scope: session, clientAccountId: client.id }),
     listQuotes({ clientAccountId: client.id }).catch(() => []),
     listMaintenancePlans({ clientAccountId: client.id }).catch(() => []),
     listEligibleAccountManagers().catch(() => []),
@@ -33,11 +36,11 @@ export default async function ClientDetailPage({ params }: Props) {
 
   const siteIds = sites.map((s) => s.id);
   const assets = (
-    await Promise.all(siteIds.map((sId) => listAssets({ siteId: sId })))
+    await Promise.all(siteIds.map((sId) => listAssets({ scope: session, siteId: sId })))
   ).flat();
 
   const workOrders = (
-    await Promise.all(siteIds.map((sId) => listWorkOrders({ siteId: sId })))
+    await Promise.all(siteIds.map((sId) => listWorkOrders({ scope: session, siteId: sId })))
   ).flat();
 
   return (

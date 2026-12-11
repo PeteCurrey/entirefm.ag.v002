@@ -67,11 +67,11 @@ export function SectorChallenges({
                   </p>
                 </div>
 
-                {/* EntireFM Engineered Solution */}
+                {/* TAFM Engineered Solution */}
                 <div className="p-4 rounded-sm bg-emerald-50/60 border border-emerald-100 space-y-1.5">
                   <div className="flex items-center gap-2 text-emerald-700 text-[11px] uppercase tracking-wider font-light">
                     <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />
-                    <span>EntireFM Engineered Solution</span>
+                    <span>TAFM Engineered Solution</span>
                   </div>
                   <p className="text-xs sm:text-[13px] text-slate-700 leading-relaxed">
                     {c.solution}

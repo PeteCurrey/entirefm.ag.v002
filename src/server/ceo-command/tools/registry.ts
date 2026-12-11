@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CEO COMMAND — CANONICAL TOOL REGISTRY (Phase 0I)
+ * TAFM CEO COMMAND — CANONICAL TOOL REGISTRY (Phase 0I)
  * ===========================================================
  * All tools that CEO Command may invoke are explicitly registered here.
  * CEO Command may only use approved tools from this registry.
@@ -210,7 +210,7 @@ export const CEO_TOOL_REGISTRY: CeoTool[] = [
     description: 'SFG20 maintenance schedules',
     required_permission: 'compliance:read',
     authoritative_service: 'LICENSE_REQUIRED',
-    license_note: 'SFG20 is a licensed standard published by the Building Engineering Services Association. Access requires an active SFG20 licence. EntireFM does not hold a platform licence; per-client licences may apply.',
+    license_note: 'SFG20 is a licensed standard published by the Building Engineering Services Association. Access requires an active SFG20 licence. TAFM does not hold a platform licence; per-client licences may apply.',
     read_only: true,
   },
   // ─── SUPPLY CHAIN ────────────────────────────────────────────

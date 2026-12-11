@@ -12,8 +12,8 @@ import { redirect } from 'next/navigation';
 import ClientHelpdeskConversationalClient from './ClientHelpdeskConversationalClient';
 
 export const metadata: Metadata = {
-  title: 'Report an Issue | Client Helpdesk — EntireFM',
-  description: 'Log maintenance and facilities issues directly with the EntireFM Helpdesk.',
+  title: { absolute: 'Report an Issue | Client Helpdesk — TAFM' },
+  description: 'Log maintenance and facilities issues directly with the TAFM Helpdesk.',
 };
 
 export const dynamic = 'force-dynamic';

@@ -29,14 +29,14 @@ export default async function AdminCareersDashboardPage() {
   return (
     <div className="space-y-8">
       {/* Page Header */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E8E8E5] pb-5">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E4E7ED] pb-5">
         <div>
           <div className="flex items-center gap-2 mb-1">
-            <span className="text-[11px] font-medium tracking-wider uppercase text-[#6D6D68]">
+            <span className="text-[11px] font-medium tracking-wider uppercase text-[#566378]">
               RECRUITMENT &amp; WORKFORCE MANAGEMENT
             </span>
           </div>
-          <h1 className="text-2xl font-light tracking-tight text-[#111111]">
+          <h1 className="text-2xl font-light tracking-tight text-[#0b132b]">
             Careers &amp; Recruitment Control Centre
           </h1>
         </div>
@@ -44,14 +44,14 @@ export default async function AdminCareersDashboardPage() {
         <div className="flex items-center gap-3">
           <Link
             href="/admin/careers/talent-pool"
-            className="px-3.5 py-2 text-xs font-normal text-[#111111] bg-white border border-[#E8E8E5] hover:border-[#CCCCCC] rounded transition-colors flex items-center gap-1.5"
+            className="px-3.5 py-2 text-xs font-normal text-[#0b132b] bg-white border border-[#E4E7ED] hover:border-[#CCCCCC] rounded transition-colors flex items-center gap-1.5"
           >
-            <Users className="w-3.5 h-3.5 text-[#6D6D68]" />
+            <Users className="w-3.5 h-3.5 text-[#566378]" />
             <span>Search Talent Pool</span>
           </Link>
           <Link
             href="/admin/careers/vacancies/new"
-            className="px-4 py-2 text-xs font-normal text-white bg-[#111111] hover:bg-[#222222] rounded transition-colors flex items-center gap-1.5 shadow-sm"
+            className="px-4 py-2 text-xs font-normal text-white bg-[#0b132b] hover:bg-[#222222] rounded transition-colors flex items-center gap-1.5 shadow-sm"
           >
             <PlusCircle className="w-3.5 h-3.5" />
             <span>Create Vacancy</span>
@@ -61,48 +61,48 @@ export default async function AdminCareersDashboardPage() {
 
       {/* KPI Metrics Grid */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <div className="p-5 rounded border border-[#E8E8E5] bg-white space-y-2 shadow-xs">
-          <div className="flex items-center justify-between text-xs font-normal text-[#6D6D68]">
+        <div className="p-5 rounded border border-[#E4E7ED] bg-white space-y-2 shadow-xs">
+          <div className="flex items-center justify-between text-xs font-normal text-[#566378]">
             <span>Active Vacancies</span>
-            <Briefcase className="w-4 h-4 text-[#111111]" />
+            <Briefcase className="w-4 h-4 text-[#0b132b]" />
           </div>
-          <div className="text-3xl font-extralight text-[#111111] tracking-tight">
+          <div className="text-3xl font-extralight text-[#0b132b] tracking-tight">
             {metrics.activeVacancies}
           </div>
-          <div className="text-[11px] text-[#6D6D68]">Live on public careers page</div>
+          <div className="text-[11px] text-[#566378]">Live on public careers page</div>
         </div>
 
-        <div className="p-5 rounded border border-[#E8E8E5] bg-white space-y-2 shadow-xs">
-          <div className="flex items-center justify-between text-xs font-normal text-[#6D6D68]">
+        <div className="p-5 rounded border border-[#E4E7ED] bg-white space-y-2 shadow-xs">
+          <div className="flex items-center justify-between text-xs font-normal text-[#566378]">
             <span>Awaiting Review</span>
-            <Clock className="w-4 h-4 text-[#EA580C]" />
+            <Clock className="w-4 h-4 text-[#FF7A00]" />
           </div>
-          <div className="text-3xl font-extralight text-[#EA580C] tracking-tight">
+          <div className="text-3xl font-extralight text-[#FF7A00] tracking-tight">
             {metrics.applicationsAwaitingReview}
           </div>
-          <div className="text-[11px] text-[#6D6D68]">New &amp; unreviewed applications</div>
+          <div className="text-[11px] text-[#566378]">New &amp; unreviewed applications</div>
         </div>
 
-        <div className="p-5 rounded border border-[#E8E8E5] bg-white space-y-2 shadow-xs">
-          <div className="flex items-center justify-between text-xs font-normal text-[#6D6D68]">
+        <div className="p-5 rounded border border-[#E4E7ED] bg-white space-y-2 shadow-xs">
+          <div className="flex items-center justify-between text-xs font-normal text-[#566378]">
             <span>Talent Network</span>
-            <Users className="w-4 h-4 text-[#2563EB]" />
+            <Users className="w-4 h-4 text-[#FF7A00]" />
           </div>
-          <div className="text-3xl font-extralight text-[#111111] tracking-tight">
+          <div className="text-3xl font-extralight text-[#0b132b] tracking-tight">
             {metrics.talentPoolCandidates}
           </div>
-          <div className="text-[11px] text-[#6D6D68]">Retained speculative profiles</div>
+          <div className="text-[11px] text-[#566378]">Retained speculative profiles</div>
         </div>
 
-        <div className="p-5 rounded border border-[#E8E8E5] bg-white space-y-2 shadow-xs">
-          <div className="flex items-center justify-between text-xs font-normal text-[#6D6D68]">
+        <div className="p-5 rounded border border-[#E4E7ED] bg-white space-y-2 shadow-xs">
+          <div className="flex items-center justify-between text-xs font-normal text-[#566378]">
             <span>Interviews &amp; Offers</span>
             <UserCheck className="w-4 h-4 text-[#059669]" />
           </div>
           <div className="text-3xl font-extralight text-[#059669] tracking-tight">
             {metrics.interviewsScheduled} / {metrics.offersExtended}
           </div>
-          <div className="text-[11px] text-[#6D6D68]">Active pipeline stages</div>
+          <div className="text-[11px] text-[#566378]">Active pipeline stages</div>
         </div>
       </div>
 
@@ -110,30 +110,30 @@ export default async function AdminCareersDashboardPage() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
         {/* LEFT COLUMN: Recent Applications (7 cols) */}
         <div className="lg:col-span-7 space-y-6">
-          <div className="border border-[#E8E8E5] rounded bg-white overflow-hidden shadow-xs">
-            <div className="px-6 py-4 border-b border-[#E8E8E5] flex items-center justify-between">
+          <div className="border border-[#E4E7ED] rounded bg-white overflow-hidden shadow-xs">
+            <div className="px-6 py-4 border-b border-[#E4E7ED] flex items-center justify-between">
               <div>
-                <h2 className="text-sm font-medium text-[#111111]">Recent Applications</h2>
-                <p className="text-xs text-[#6D6D68]">Latest candidates applying to active EntireFM vacancies</p>
+                <h2 className="text-sm font-medium text-[#0b132b]">Recent Applications</h2>
+                <p className="text-xs text-[#566378]">Latest candidates applying to active TAFM vacancies</p>
               </div>
               <Link
                 href="/admin/careers/applications"
-                className="text-xs text-[#2563EB] hover:underline font-normal flex items-center gap-1"
+                className="text-xs text-[#FF7A00] hover:underline font-normal flex items-center gap-1"
               >
                 <span>View ATS Queue</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
 
-            <div className="divide-y divide-[#E8E8E5]">
+            <div className="divide-y divide-[#E4E7ED]">
               {recentApplications.length === 0 ? (
-                <div className="p-6 text-center text-xs text-[#6D6D68]">No applications received yet.</div>
+                <div className="p-6 text-center text-xs text-[#566378]">No applications received yet.</div>
               ) : (
                 recentApplications.map((app) => (
                   <div key={app.id} className="p-4 hover:bg-[#F9F9F8] transition-colors flex items-center justify-between gap-4">
                     <div className="space-y-1 min-w-0">
                       <div className="flex items-center gap-2">
-                        <span className="text-sm font-normal text-[#111111]">
+                        <span className="text-sm font-normal text-[#0b132b]">
                           {app.firstName} {app.lastName}
                         </span>
                         <span
@@ -152,8 +152,8 @@ export default async function AdminCareersDashboardPage() {
                           {app.stage}
                         </span>
                       </div>
-                      <div className="text-xs text-[#6D6D68] truncate">
-                        Applied for: <strong className="font-normal text-[#111111]">{app.vacancyTitle}</strong>
+                      <div className="text-xs text-[#566378] truncate">
+                        Applied for: <strong className="font-normal text-[#0b132b]">{app.vacancyTitle}</strong>
                       </div>
                       <div className="text-[11px] text-[#8C8C85]">
                         {app.location} · Applied {app.createdAt.split('T')[0]}
@@ -162,7 +162,7 @@ export default async function AdminCareersDashboardPage() {
 
                     <Link
                       href={`/admin/careers/applications?id=${app.id}`}
-                      className="px-3 py-1.5 rounded border border-[#E8E8E5] text-xs font-normal text-[#111111] hover:bg-white hover:border-[#CCCCCC] shrink-0"
+                      className="px-3 py-1.5 rounded border border-[#E4E7ED] text-xs font-normal text-[#0b132b] hover:bg-[#FBFBFA] hover:border-[#CCCCCC] shrink-0"
                     >
                       Review
                     </Link>
@@ -173,31 +173,31 @@ export default async function AdminCareersDashboardPage() {
           </div>
 
           {/* Talent Pool Preview */}
-          <div className="border border-[#E8E8E5] rounded bg-white overflow-hidden shadow-xs">
-            <div className="px-6 py-4 border-b border-[#E8E8E5] flex items-center justify-between">
+          <div className="border border-[#E4E7ED] rounded bg-white overflow-hidden shadow-xs">
+            <div className="px-6 py-4 border-b border-[#E4E7ED] flex items-center justify-between">
               <div>
-                <h2 className="text-sm font-medium text-[#111111]">Recent Talent Network Registrations</h2>
-                <p className="text-xs text-[#6D6D68]">Speculative candidate profiles retained for future opportunities</p>
+                <h2 className="text-sm font-medium text-[#0b132b]">Recent Talent Network Registrations</h2>
+                <p className="text-xs text-[#566378]">Speculative candidate profiles retained for future opportunities</p>
               </div>
               <Link
                 href="/admin/careers/talent-pool"
-                className="text-xs text-[#2563EB] hover:underline font-normal flex items-center gap-1"
+                className="text-xs text-[#FF7A00] hover:underline font-normal flex items-center gap-1"
               >
                 <span>All Profiles</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
 
-            <div className="divide-y divide-[#E8E8E5]">
+            <div className="divide-y divide-[#E4E7ED]">
               {recentTalent.map((t) => (
                 <div key={t.id} className="p-4 hover:bg-[#F9F9F8] transition-colors flex items-center justify-between gap-4">
                   <div className="space-y-1 min-w-0">
                     <div className="flex items-center gap-2">
-                      <span className="text-sm font-normal text-[#111111]">
+                      <span className="text-sm font-normal text-[#0b132b]">
                         {t.firstName} {t.lastName}
                       </span>
                       {t.currentRole && (
-                        <span className="text-xs text-[#6D6D68]">({t.currentRole})</span>
+                        <span className="text-xs text-[#566378]">({t.currentRole})</span>
                       )}
                     </div>
                     <div className="flex flex-wrap gap-1 pt-0.5">
@@ -214,7 +214,7 @@ export default async function AdminCareersDashboardPage() {
 
                   <Link
                     href={`/admin/careers/talent-pool?id=${t.id}`}
-                    className="px-3 py-1.5 rounded border border-[#E8E8E5] text-xs font-normal text-[#111111] hover:bg-white shrink-0"
+                    className="px-3 py-1.5 rounded border border-[#E4E7ED] text-xs font-normal text-[#0b132b] hover:bg-[#FBFBFA] shrink-0"
                   >
                     View
                   </Link>
@@ -227,27 +227,27 @@ export default async function AdminCareersDashboardPage() {
         {/* RIGHT COLUMN: Live Vacancies & Alerts (5 cols) */}
         <div className="lg:col-span-5 space-y-6">
           {/* Active Vacancies */}
-          <div className="border border-[#E8E8E5] rounded bg-white overflow-hidden shadow-xs">
-            <div className="px-6 py-4 border-b border-[#E8E8E5] flex items-center justify-between">
+          <div className="border border-[#E4E7ED] rounded bg-white overflow-hidden shadow-xs">
+            <div className="px-6 py-4 border-b border-[#E4E7ED] flex items-center justify-between">
               <div>
-                <h2 className="text-sm font-medium text-[#111111]">Live Vacancies</h2>
-                <p className="text-xs text-[#6D6D68]">Currently active on public website</p>
+                <h2 className="text-sm font-medium text-[#0b132b]">Live Vacancies</h2>
+                <p className="text-xs text-[#566378]">Currently active on public website</p>
               </div>
               <Link
                 href="/admin/careers/vacancies"
-                className="text-xs text-[#2563EB] hover:underline font-normal"
+                className="text-xs text-[#FF7A00] hover:underline font-normal"
               >
                 Manage
               </Link>
             </div>
 
-            <div className="divide-y divide-[#E8E8E5]">
+            <div className="divide-y divide-[#E4E7ED]">
               {activeVacancies.map((v) => (
                 <div key={v.id} className="p-4 hover:bg-[#F9F9F8] transition-colors space-y-2">
                   <div className="flex items-start justify-between gap-2">
                     <Link
                       href={`/admin/careers/vacancies/${v.id}/edit`}
-                      className="text-sm font-normal text-[#111111] hover:text-[#2563EB] transition-colors line-clamp-1"
+                      className="text-sm font-normal text-[#0b132b] hover:text-[#FF7A00] transition-colors line-clamp-1"
                     >
                       {v.title}
                     </Link>
@@ -256,7 +256,7 @@ export default async function AdminCareersDashboardPage() {
                     </span>
                   </div>
 
-                  <div className="flex items-center justify-between text-xs text-[#6D6D68]">
+                  <div className="flex items-center justify-between text-xs text-[#566378]">
                     <span>{v.location}</span>
                     <span>Closes: {v.closingDate}</span>
                   </div>
@@ -264,10 +264,10 @@ export default async function AdminCareersDashboardPage() {
               ))}
             </div>
 
-            <div className="p-4 bg-[#F9F9F8] border-t border-[#E8E8E5]">
+            <div className="p-4 bg-[#F9F9F8] border-t border-[#E4E7ED]">
               <Link
                 href="/admin/careers/vacancies/new"
-                className="w-full py-2 bg-white border border-[#E8E8E5] hover:border-[#CCCCCC] rounded text-xs font-normal text-[#111111] flex items-center justify-center gap-1.5 transition-colors"
+                className="w-full py-2 bg-white border border-[#E4E7ED] hover:border-[#CCCCCC] rounded text-xs font-normal text-[#0b132b] flex items-center justify-center gap-1.5 transition-colors"
               >
                 <PlusCircle className="w-3.5 h-3.5" />
                 <span>Add New Job Opening</span>
@@ -276,12 +276,12 @@ export default async function AdminCareersDashboardPage() {
           </div>
 
           {/* Compliance & GDPR Status */}
-          <div className="border border-[#E8E8E5] rounded bg-white p-5 space-y-3 shadow-xs">
-            <div className="flex items-center gap-2 text-xs font-medium text-[#111111]">
+          <div className="border border-[#E4E7ED] rounded bg-white p-5 space-y-3 shadow-xs">
+            <div className="flex items-center gap-2 text-xs font-medium text-[#0b132b]">
               <CheckCircle2 className="w-4 h-4 text-[#059669]" />
               <span>GDPR &amp; Data Retention Compliance</span>
             </div>
-            <p className="text-xs text-[#6D6D68] leading-relaxed">
+            <p className="text-xs text-[#566378] leading-relaxed">
               All candidate CVs and speculative applications are captured with explicit processing consent and indexed with 24-month retention metadata. CV files are stored in private storage and accessed exclusively via signed admin tokens.
             </p>
           </div>

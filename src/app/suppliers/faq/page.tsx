@@ -10,9 +10,9 @@ import { TrustBar } from '@/components/trust/TrustBar';
 import { generateRouteMetadata } from '@/lib/metadata/generate-metadata';
 
 export const metadata: Metadata = generateRouteMetadata('/suppliers/faq', {
-  title: 'Supplier Network FAQ | Questions & Commercial Answers | EntireFM',
+  title: 'Supplier Network FAQ | Questions & Commercial Answers | TAFM',
   description:
-    'Frequently asked questions for contractors, specialists, OEMs, and technology partners joining the EntireFM Partner Network.',
+    'Frequently asked questions for contractors, specialists, OEMs, and technology partners joining the TAFM Partner Network.',
 });
 
 export default function SupplierFaqPage() {
@@ -33,8 +33,8 @@ export default function SupplierFaqPage() {
           title="Supplier &amp; Partner"
           subtitle="Network FAQ."
           intro="Direct, transparent answers regarding vetting, scoped approvals, compliance requirements, operational payments, and digital work order allocation."
-          imageSrc="/images/editorial/entirefm-client-review-2000w.webp"
-          imageAlt="EntireFM supplier helpdesk and commercial advisory team"
+          imageSrc="/images/tafm/tafm-ppm-asset-survey.jpg"
+          imageAlt="TAFM supplier helpdesk and commercial advisory team"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Start Supplier Application', href: '/suppliers/apply' }}
           secondaryCta={{ label: 'How We Work', href: '/suppliers/how-we-work' }}
@@ -85,7 +85,7 @@ export default function SupplierFaqPage() {
             {
               title: 'Become a Supplier',
               href: '/suppliers/apply',
-              description: 'Start your pre-qualification submission for the EntireFM supply chain.',
+              description: 'Start your pre-qualification submission for the TAFM supply chain.',
               tag: 'APPLY',
             },
           ]}

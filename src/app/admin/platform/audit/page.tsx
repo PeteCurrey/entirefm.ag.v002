@@ -17,10 +17,10 @@ export default async function AuditLogPage() {
       />
 
       {events.length > 0 ? (
-        <div className="overflow-x-auto rounded-lg border border-[#E8E8E5] bg-white shadow-sm">
+        <div className="overflow-x-auto rounded-lg border border-[#E4E7ED] bg-white shadow-sm">
           <table className="w-full min-w-[64rem] border-collapse text-left text-[12.5px]">
             <thead>
-              <tr className="border-b border-[#E8E8E5] font-medium text-[10.5px] uppercase tracking-wider text-[#9A9A95]">
+              <tr className="border-b border-[#E4E7ED] font-medium text-[10.5px] uppercase tracking-wider text-[#9A9A95]">
                 <th className="px-5 py-3">Timestamp</th>
                 <th className="px-5 py-3">Event Type</th>
                 <th className="px-5 py-3">Actor / Source</th>
@@ -28,9 +28,9 @@ export default async function AuditLogPage() {
                 <th className="px-5 py-3">Correlation ID</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E8E8E5]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {events.map((e) => (
-                <tr key={e.id} className="text-[#6D6D68] hover:bg-[#FAFAF8]">
+                <tr key={e.id} className="text-[#566378] hover:bg-[#FBFBFA]">
                   <td className="px-5 py-4 font-normal text-[11px] text-[#9A9A95]">
                     {new Date(e.created_at).toLocaleString('en-GB')}
                   </td>
@@ -38,7 +38,7 @@ export default async function AuditLogPage() {
                     {e.event_type}
                   </td>
                   <td className="px-5 py-4">
-                    <span className="font-normal text-[11px] text-[#111111]">{e.actor_type}</span>
+                    <span className="font-normal text-[11px] text-[#0b132b]">{e.actor_type}</span>
                     <div className="text-[11px] text-[#9A9A95]">{e.source}</div>
                   </td>
                   <td className="px-5 py-4 font-normal text-[11px]">

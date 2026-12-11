@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/healthcare-facilities-management",
-  "title": "Healthcare Facilities Management | Medical & Clinic FM | Entire FM",
+  "title": "Healthcare Facilities Management | Medical & Clinic FM | TAFM",
   "metaDescription": "Specialist non-clinical facilities management for medical centres, private clinics, dental practices, and healthcare offices across the UK.",
   "h1": "Healthcare Facilities Management & Clinical Estate Maintenance",
   "eyebrow": "Healthcare Estate Scope",
   "heroIntro": "Rigorous non-clinical facilities management and building maintenance for medical centres, outpatient clinics, care facilities, and dental practices. Ensuring strict hygiene, air quality, and statutory compliance.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
   "historicIntent": "Historic commercial search intent for healthcare facilities management",
   "primaryIntent": "healthcare facilities management services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Maintaining Safe, Hygienic Environments for Patient Care",
-      "body": "Healthcare buildings require heightened hygiene, clean indoor air, and flawless compliance documentation. EntireFM provides specialised non-clinical estate support tailored to medical practices and health centres."
+      "body": "Healthcare buildings require heightened hygiene, clean indoor air, and flawless compliance documentation. TAFM provides specialised non-clinical estate support tailored to medical practices and health centres."
     }
   ],
   "capabilities": [

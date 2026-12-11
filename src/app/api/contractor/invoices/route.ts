@@ -1,7 +1,7 @@
 /**
  * CONTRACTOR PORTAL — SUPPLIER INVOICE SUBMISSION
  * Contractors may submit invoices against their authorised POs.
- * They may NOT see: client prices, EntireFM margin, other suppliers' data.
+ * They may NOT see: client prices, TAFM margin, other suppliers' data.
  */
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession, hasPermission } from '@/server/identity';

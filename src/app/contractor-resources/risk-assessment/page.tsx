@@ -20,7 +20,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = generateRouteMetadata("/contractor-resources/risk-assessment", {
-  title: "Contractor Risk Assessment Guide UK: 5-Step Process & Matrix | EntireFM",
+  title: "Contractor Risk Assessment Guide UK: 5-Step Process & Matrix | TAFM",
   description:
     "Comprehensive UK guide to contractor risk assessments in commercial facilities management. 5-step HSE model, 5x5 risk evaluation matrix, hierarchy of controls, and trade hazards.",
 });
@@ -96,8 +96,8 @@ export default function RiskAssessmentGuidePage() {
                   { step: "04", title: "Record Your Significant Findings", desc: "Document the hazards, identified risks, control measures, responsible persons, and residual risk scores in an audit-ready format. (Mandatory for employers with 5 or more staff, and required by all FM clients regardless of business size)." },
                   { step: "05", title: "Review & Update When Conditions Change", desc: "Regularly audit the assessment. Immediately revise controls if new equipment is deployed, building operations alter, or an incident occurs on site." },
                 ].map((s) => (
-                  <div key={s.step} className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm flex gap-4">
-                    <span className="text-xl font-bold font-mono text-[#EA580C] shrink-0">{s.step}</span>
+                  <div key={s.step} className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm flex gap-4">
+                    <span className="text-xl font-bold font-mono text-[#FF7A00] shrink-0">{s.step}</span>
                     <div className="space-y-1">
                       <h3 className="text-sm sm:text-base font-semibold text-slate-900">{s.title}</h3>
                       <p className="text-xs sm:text-sm text-slate-600 font-light leading-relaxed">{s.desc}</p>
@@ -108,7 +108,7 @@ export default function RiskAssessmentGuidePage() {
                 {/* Deep Guide Quick Link */}
                 <div className="p-4 bg-[#FAF9FB] border border-slate-200 rounded-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mt-4">
                   <div className="space-y-0.5">
-                    <span className="text-[10px] font-mono font-bold text-[#EA580C] uppercase block">IN-DEPTH GUIDES</span>
+                    <span className="text-[10px] font-mono font-bold text-[#FF7A00] uppercase block">IN-DEPTH GUIDES</span>
                     <h4 className="text-sm font-semibold text-slate-900">What Is a Risk Assessment? &amp; How to Write One</h4>
                     <p className="text-xs text-slate-500 font-light">Explore our deep guides covering hazard identification, 5x5 scoring, and plantroom case studies.</p>
                   </div>
@@ -196,7 +196,7 @@ export default function RiskAssessmentGuidePage() {
         <div className="container-wide">
           <ContractorPortalCtaCard
             headline="Connect your risk assessments directly to live work orders."
-            description="EntireFM's Contractor Platform brings together risk assessments, method statements, operative qualifications, and dispatch work orders in one audited workspace."
+            description="TAFM's Contractor Platform brings together risk assessments, method statements, operative qualifications, and dispatch work orders in one audited workspace."
             bulletPoints={[
               "Pre-built commercial FM risk libraries for M&E, HVAC, Roofing & Cleaning",
               "Operative skills matrix automatically validates engineer training for high-risk tasks",
@@ -205,7 +205,7 @@ export default function RiskAssessmentGuidePage() {
             ]}
             primaryBtnText="Explore Compliance Tools in Portal"
             primaryBtnHref="/suppliers/membership#platform-overview"
-            secondaryBtnText="Join EntireFM Network"
+            secondaryBtnText="Join TAFM Network"
             secondaryBtnHref="/suppliers/membership"
           />
         </div>
@@ -220,7 +220,7 @@ export default function RiskAssessmentGuidePage() {
         {/* RELATED RESOURCES */}
         <ContractorRelatedGrid
           heading="Related Safety Guides &amp; Tools"
-          subheading="Deepen your safety documentation across the EntireFM contractor ecosystem."
+          subheading="Deepen your safety documentation across the TAFM contractor ecosystem."
           currentPath="/contractor-resources/risk-assessment"
         />
       </main>

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { getServicePerformance } from '@/server/growth/store';
 import { Briefcase, ArrowRight, TrendingUp } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Service Commercial Performance | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Service Commercial Performance | TAFM Admin' };
 
 export default async function ServicePerformancePage() {
   const services = await getServicePerformance();
@@ -12,7 +12,7 @@ export default async function ServicePerformancePage() {
     <main className="p-6 max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
             COMMERCIAL SERVICE DEMAND &amp; REVENUE
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Service Commercial Performance</h1>
@@ -43,9 +43,9 @@ export default async function ServicePerformancePage() {
             {services.map((s) => (
               <tr key={s.key} className="hover:bg-zinc-800/40">
                 <td className="py-3.5 px-4 font-light text-white">{s.label}</td>
-                <td className="py-3.5 px-4 text-pink-400 font-light">{s.leadsCount}</td>
+                <td className="py-3.5 px-4 text-brand-electric-bright font-light">{s.leadsCount}</td>
                 <td className="py-3.5 px-4 text-emerald-400 font-light">{s.qualifiedLeadsCount}</td>
-                <td className="py-3.5 px-4 font-normal text-purple-400">{s.assistedCount}</td>
+                <td className="py-3.5 px-4 font-normal text-brand-electric-bright">{s.assistedCount}</td>
                 <td className="py-3.5 px-4 font-normal text-zinc-400">
                   {s.pipelineValueGbp > 0 ? `£${s.pipelineValueGbp.toLocaleString()}` : '—'}
                 </td>

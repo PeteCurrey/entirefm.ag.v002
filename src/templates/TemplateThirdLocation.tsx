@@ -41,17 +41,17 @@ export function TemplateThirdLocation({ route, content }: TemplateProps) {
     ? cityImages[2].src
     : cityImages.length > 0
     ? cityImages[0].src
-    : '/images/editorial/entirefm-corporate-corridor-2000w.webp';
+    : '/images/tafm/tafm-atrium-corridor.jpg';
   const heroImageAlt = cityImages.length > 2
     ? cityImages[2].alt
-    : `EntireFM commercial facilities management and property estate maintenance in ${city}`;
+    : `TAFM commercial facilities management and property estate maintenance in ${city}`;
 
   const editorialImage = cityImages.length > 1
     ? cityImages[1].src
-    : '/images/editorial/entirefm-switchroom-survey-2000w.webp';
+    : '/images/tafm/tafm-electrical-engineer-switchboard.jpg';
   const editorialImageAlt = cityImages.length > 1
     ? cityImages[1].alt
-    : `EntireFM engineers conducting estate surveys in ${city}`;
+    : `TAFM engineers conducting estate surveys in ${city}`;
 
   const proofPills = [
     { figure: 'Multi-Tenant Care', label: 'Commercial Portfolio Management' },
@@ -64,7 +64,7 @@ export function TemplateThirdLocation({ route, content }: TemplateProps) {
     ? content.faqs
     : [
         {
-          question: `How does EntireFM support commercial landlords and managing agents in ${city}?`,
+          question: `How does TAFM support commercial landlords and managing agents in ${city}?`,
           answer: `We provide an integrated FM service covering common-parts M&E, statutory compliance, contract cleaning, grounds maintenance, and out-of-hours reactive cover. Our digital CAFM platform delivers transparent service-charge breakdown by site.`,
         },
         {

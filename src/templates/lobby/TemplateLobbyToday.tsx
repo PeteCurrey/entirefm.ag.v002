@@ -237,7 +237,7 @@ export function TemplateLobbyToday() {
                 <div className="lg:col-span-7 bg-[#07090E] text-white rounded-[6px] overflow-hidden flex flex-col justify-between group shadow-sm">
                   <div className="relative min-h-[280px] sm:min-h-[340px] overflow-hidden">
                     <Image
-                      src={data.threeThingsThatMatter.lead.heroImage || '/images/editorial/entirefm-rooftop-plant-night-1200w.webp'}
+                      src={data.threeThingsThatMatter.lead.heroImage || '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg'}
                       alt={data.threeThingsThatMatter.lead.heroImageAlt || data.threeThingsThatMatter.lead.title}
                       fill
                       priority
@@ -623,7 +623,7 @@ export function TemplateLobbyToday() {
                   </h3>
                 </div>
 
-                <div className="p-6 sm:p-8 bg-[#0B1220] text-white rounded-[6px] shadow-sm space-y-5 flex flex-col justify-between">
+                <div className="p-6 sm:p-8 bg-[#0B132B] text-white rounded-[6px] shadow-sm space-y-5 flex flex-col justify-between">
                   <div className="space-y-4">
                     <div className="flex items-center gap-2 text-xs text-brand-electric-bright font-normal">
                       <MessageSquare className="w-3.5 h-3.5" />
@@ -679,7 +679,7 @@ export function TemplateLobbyToday() {
                 <div className="lg:col-span-4 flex lg:justify-end">
                   <Link
                     href={data.oneUsefulThing.url}
-                    className="px-6 py-3 bg-[#0B1220] hover:bg-[#1E293B] text-white text-xs font-light tracking-wide rounded-[4px] inline-flex items-center gap-2 transition-colors shadow-sm"
+                    className="px-6 py-3 bg-[#0B132B] hover:bg-[#1C2541] text-white text-xs font-light tracking-wide rounded-[4px] inline-flex items-center gap-2 transition-colors shadow-sm"
                   >
                     <span>Launch &amp; download</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -690,7 +690,7 @@ export function TemplateLobbyToday() {
           )}
 
           {/* ── 8. ASK THE LOBBY INTEGRATION (Contextual Research Prompt) ── */}
-          <section className="bg-[#0B1220] text-white py-14 px-4 sm:px-6 lg:px-8 border-t border-neutral-800">
+          <section className="bg-[#0B132B] text-white py-14 px-4 sm:px-6 lg:px-8 border-t border-neutral-800">
             <div className="max-w-4xl mx-auto text-center space-y-5">
               <div className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-brand-electric/10 border border-brand-electric/20 text-brand-electric mx-auto">
                 <HelpCircle className="w-5 h-5" />

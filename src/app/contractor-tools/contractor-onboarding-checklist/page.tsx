@@ -10,9 +10,9 @@ import { ToolCrossLinks } from '@/components/contractor-tools/ToolCrossLinks';
 import type { ChecklistSection } from '@/components/contractor-tools/ChecklistEngine';
 
 export const metadata: Metadata = generateRouteMetadata('/contractor-tools/contractor-onboarding-checklist', {
-  title: 'Contractor Onboarding Checklist — Joining a Professional FM Network | EntireFM',
+  title: 'Contractor Onboarding Checklist — Joining a Professional FM Network | TAFM',
   description:
-    'Work through the information and documentation commonly needed when joining a professional FM contractor network. Aligned with the EntireFM supplier journey.',
+    'Work through the information and documentation commonly needed when joining a professional FM contractor network. Aligned with the TAFM supplier journey.',
 });
 
 const SECTIONS: ChecklistSection[] = [
@@ -104,7 +104,7 @@ const SECTIONS: ChecklistSection[] = [
       {
         id: 'ins-pl-cert',
         label: 'Public liability insurance certificate is current and available',
-        detail: 'Check the minimum limit required. EntireFM and most FM clients require a minimum of £5 million public liability cover.',
+        detail: 'Check the minimum limit required. TAFM and most FM clients require a minimum of £5 million public liability cover.',
       },
       {
         id: 'ins-el-cert',
@@ -307,7 +307,7 @@ const CROSS_LINKS = [
   { title: 'Contractor Compliance Guide', href: '/contractor-resources/contractor-compliance', badge: 'GUIDE' },
   { title: 'RAMS Guide', href: '/contractor-resources/rams', badge: 'GUIDE' },
   { title: 'Contractor Membership', href: '/suppliers/membership', badge: 'MEMBERSHIP' },
-  { title: 'Apply as an EntireFM Supplier', href: '/suppliers/apply', badge: 'APPLY' },
+  { title: 'Apply as a TAFM Supplier', href: '/suppliers/apply', badge: 'APPLY' },
   { title: 'Contractor Tools Hub', href: '/contractor-tools', badge: 'HUB' },
 ];
 
@@ -323,7 +323,7 @@ export default function ContractorOnboardingChecklistPage() {
         ]}
         eyebrow="CONTRACTOR TOOLS / ONBOARDING"
         title="Contractor Onboarding Checklist"
-        purpose="Work through the information and documentation commonly needed when joining a professional FM contractor network. Aligned with the EntireFM supplier journey."
+        purpose="Work through the information and documentation commonly needed when joining a professional FM contractor network. Aligned with the TAFM supplier journey."
         timeEstimate="5–8 minutes"
         outputs={['Readiness Score', 'Action List']}
       >

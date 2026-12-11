@@ -33,21 +33,21 @@ const STEPS: JourneyStep[] = [
       'Make, model, serial & condition logging',
       'Statutory compliance gap analysis',
     ],
-    imageSrc: '/images/editorial/entirefm-switchroom-survey-2000w.webp',
-    imageAlt: 'EntireFM engineer conducting physical asset audit and barcoding in commercial plant room',
+    imageSrc: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
+    imageAlt: 'TAFM engineer conducting physical asset audit and barcoding in commercial plant room',
   },
   {
     number: '02',
     title: 'Build & Mobilise',
     subtitle: '52-Week PPM & CAFM Onboarding',
-    description: 'We construct an SFG20-aligned maintenance matrix tailored to your operating hours. Every maintainable asset is uploaded to EntireCAFM with statutory test intervals, risk assessments, and assigned technician skill sets.',
+    description: 'We construct an SFG20-aligned maintenance matrix tailored to your operating hours. Every maintainable asset is uploaded to TAFM CAFM with statutory test intervals, risk assessments, and assigned technician skill sets.',
     deliverables: [
       'SFG20-aligned 52-week maintenance calendar',
-      'EntireCAFM client portal configuration',
+      'TAFM CAFM client portal configuration',
       'Agreed site priority SLAs (2hr / 4hr / Next-Day)',
     ],
-    imageSrc: '/images/editorial/entirefm-distribution-board-testing-2000w.webp',
-    imageAlt: 'EntireFM mobilising planned preventative maintenance schedule for commercial building',
+    imageSrc: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
+    imageAlt: 'TAFM mobilising planned preventative maintenance schedule for commercial building',
   },
   {
     number: '03',
@@ -59,20 +59,20 @@ const STEPS: JourneyStep[] = [
       '24/7 UK helpdesk priority emergency dispatch',
       'First-time fix van stocks & rapid parts supply',
     ],
-    imageSrc: '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
-    imageAlt: 'EntireFM mobile engineers carrying out preventative servicing on commercial rooftop plant',
+    imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
+    imageAlt: 'TAFM mobile engineers carrying out preventative servicing on commercial rooftop plant',
   },
   {
     number: '04',
     title: 'Evidence & Archive',
     subtitle: 'Digital Compliance Certification',
-    description: 'Engineers submit electronic worksheets and calibration test sheets directly from site. Certificates (EICR, Gas Safety, F-Gas, Legionella) are archived against the asset record in EntireCAFM within 24 hours.',
+    description: 'Engineers submit electronic worksheets and calibration test sheets directly from site. Certificates (EICR, Gas Safety, F-Gas, Legionella) are archived against the asset record in TAFM CAFM within 24 hours.',
     deliverables: [
       'Real-time job sheets & date-stamped photo proof',
       'Instant digital statutory certificate repository',
       'Insurer and landlord audit-ready exports',
     ],
-    imageSrc: '/images/editorial/entirefm-client-review-2000w.webp',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
     imageAlt: 'Digital compliance certificates and asset records reviewed in client portal',
   },
   {
@@ -85,8 +85,8 @@ const STEPS: JourneyStep[] = [
       'Asset lifecycle degradation tracking',
       'Proactive CapEx forward budget recommendations',
     ],
-    imageSrc: '/images/editorial/entirefm-headquarters-exterior-2000w.webp',
-    imageAlt: 'EntireFM operations review meeting delivering commercial asset lifecycle insights',
+    imageSrc: '/images/tafm/tafm-hero-building.jpg',
+    imageAlt: 'TAFM operations review meeting delivering commercial asset lifecycle insights',
   },
 ];
 
@@ -106,7 +106,7 @@ export function OperationalJourney() {
             </span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-light tracking-tight text-slate-900 leading-[1.15]">
-            How EntireFM delivers facilities management
+            How TAFM delivers facilities management
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-600 font-light leading-relaxed">
             Our structured 5-stage operating methodology converts raw physical assets into disciplined planned maintenance, verified compliance, and lower lifetime operating costs.

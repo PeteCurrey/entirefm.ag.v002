@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/post/the-importance-of-regular-maintenance-and-inspections-1",
-  "title": "Post/The Importance Of Regular Maintenance And Inspections 1 | Facilities Management & Engineering | Entire FM",
+  "title": "Post/The Importance Of Regular Maintenance And Inspections 1 | Facilities Management & Engineering | TAFM",
   "metaDescription": "Specialist commercial post/the importance of regular maintenance and inspections 1 across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.",
   "h1": "Post/The Importance Of Regular Maintenance And Inspections 1 — Facilities Management & Engineering",
   "eyebrow": "Commercial Estate Operations",
-  "heroIntro": "Entire Facilities Management provides single-source post/the importance of regular maintenance and inspections 1 for commercial property owners, managing agents, and industrial estates nationwide.",
+  "heroIntro": "Total Assured Facilities Management provides single-source post/the importance of regular maintenance and inspections 1 for commercial property owners, managing agents, and industrial estates nationwide.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-plant-engineering.jpg",
   "historicIntent": "Historic commercial search intent for post/the importance of regular maintenance and inspections 1",
   "primaryIntent": "post/the importance of regular maintenance and inspections 1 services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Delivering Excellence in Post/The Importance Of Regular Maintenance And Inspections 1",
-      "body": "EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
+      "body": "TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability."
     }
   ],
   "capabilities": [
@@ -71,7 +71,7 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "How does EntireFM deliver post/the importance of regular maintenance and inspections 1 contracts?",
+      "question": "How does TAFM deliver post/the importance of regular maintenance and inspections 1 contracts?",
       "answer": "We assign dedicated contract managers, schedule proactive maintenance visits, and provide out-of-hours helpdesk cover for contracted sites, with response times agreed per site."
     }
   ],

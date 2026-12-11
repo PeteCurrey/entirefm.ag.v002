@@ -1,4 +1,4 @@
-# EntireFM Conversion Architecture
+# TAFM Conversion Architecture
 
 > **Document:** `/docs/seo-rebuild/CONVERSION-ARCHITECTURE.md`  
 > **Phase:** 02H — Lead Generation, Commercial Funnels & Regional Call Routing  

@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import { memoryStore } from '@/server/blog/store';
 
-export const metadata: Metadata = { title: 'External Sources | Blog | EntireFM Admin' };
+export const metadata: Metadata = { title: 'External Sources | Blog | TAFM Admin' };
 
 export default function SourcesPage() {
   const sources = memoryStore.sources;
@@ -9,7 +9,7 @@ export default function SourcesPage() {
   const trustBadge = (trust: string) => {
     if (trust === 'OFFICIAL_GOV') return 'bg-emerald-900/40 text-emerald-300';
     if (trust === 'INDUSTRY_STANDARD') return 'bg-blue-900/40 text-blue-300';
-    if (trust === 'TRADE_PUBLICATION') return 'bg-purple-900/40 text-purple-300';
+    if (trust === 'TRADE_PUBLICATION') return 'bg-brand-carbon/40 text-brand-electric-bright';
     return 'bg-zinc-800 text-zinc-400';
   };
 

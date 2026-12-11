@@ -5,7 +5,7 @@ import { redirect } from 'next/navigation';
 import { Gift, Shield, Wrench, Truck, Fuel, GraduationCap, Building2, Sparkles } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Contractor Benefits & Partner Perks | EntireFM Contractor Platform',
+  title: { absolute: 'Contractor Benefits & Partner Perks | TAFM Contractor Platform' },
   description: 'National supply-chain buying power, trade counter accounts, and professional discounts.',
 };
 
@@ -35,7 +35,7 @@ export default async function ContractorBenefitsPage() {
     },
     {
       title: 'Branded PPE & Workwear',
-      description: 'Discounted dual-branded EntireFM contractor uniforms, hi-vis, and certified safety footwear.',
+      description: 'Discounted dual-branded TAFM contractor uniforms, hi-vis, and certified safety footwear.',
       icon: Shield,
       status: 'LAUNCHING Q4 2026',
     },
@@ -62,17 +62,17 @@ export default async function ContractorBenefitsPage() {
   return (
     <div className="space-y-6 font-sans">
       {/* Header */}
-      <div className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-6 sm:p-7 space-y-1.5 shadow-xs">
+      <div className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-6 sm:p-7 space-y-1.5 shadow-xs">
         <div className="flex items-center gap-2">
-          <span className="text-[10px] uppercase tracking-wider text-[#EA580C] font-bold">
+          <span className="text-[10px] uppercase tracking-wider text-[#FF7A00] font-bold">
             SUPPLY CHAIN COMMERCIAL PROGRAMME
           </span>
         </div>
-        <h1 className="text-2xl font-semibold text-[#111111] tracking-tight">
+        <h1 className="text-2xl font-semibold text-[#0b132b] tracking-tight">
           Contractor Benefits &amp; Commercial Partnerships
         </h1>
-        <p className="text-xs text-[#6D6D68] max-w-2xl font-normal leading-relaxed">
-          Leveraging EntireFM’s national procurement scale to provide approved supply chain partners with commercial discounts, trade merchant terms, and subsidised training.
+        <p className="text-xs text-[#566378] max-w-2xl font-normal leading-relaxed">
+          Leveraging TAFM’s national procurement scale to provide approved supply chain partners with commercial discounts, trade merchant terms, and subsidised training.
         </p>
       </div>
 
@@ -83,26 +83,26 @@ export default async function ContractorBenefitsPage() {
           return (
             <div
               key={item.title}
-              className="rounded-[8px] border border-[#E8E8E5] bg-[#FFFFFF] p-6 space-y-4 flex flex-col justify-between shadow-xs"
+              className="rounded-[8px] border border-[#E4E7ED] bg-[#FFFFFF] p-6 space-y-4 flex flex-col justify-between shadow-xs"
             >
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
-                  <div className="w-9 h-9 rounded-[6px] bg-[#FFF7ED] text-[#EA580C] flex items-center justify-center">
+                  <div className="w-9 h-9 rounded-[6px] bg-[#FFF7ED] text-[#FF7A00] flex items-center justify-center">
                     <Icon className="w-4 h-4" />
                   </div>
-                  <span className="text-[9.5px] font-semibold text-[#6D6D68] bg-[#FAFAF8] px-2 py-0.5 rounded-[4px] border border-[#E8E8E5]">
+                  <span className="text-[9.5px] font-semibold text-[#566378] bg-[#FBFBFA] px-2 py-0.5 rounded-[4px] border border-[#E4E7ED]">
                     {item.status}
                   </span>
                 </div>
                 <div>
-                  <h3 className="text-sm font-semibold text-[#111111]">{item.title}</h3>
-                  <p className="text-xs text-[#6D6D68] font-normal mt-1 leading-relaxed">
+                  <h3 className="text-sm font-semibold text-[#0b132b]">{item.title}</h3>
+                  <p className="text-xs text-[#566378] font-normal mt-1 leading-relaxed">
                     {item.description}
                   </p>
                 </div>
               </div>
 
-              <div className="pt-3 border-t border-[#E8E8E5] text-[11.5px] font-medium text-[#EA580C]">
+              <div className="pt-3 border-t border-[#E4E7ED] text-[11.5px] font-medium text-[#FF7A00]">
                 Available to all approved network contractors &rarr;
               </div>
             </div>

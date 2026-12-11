@@ -188,7 +188,7 @@ const EXCLUDED = {
     paths: ['/error404', '/post', '/fullscreen-page'],
   },
   'wix demo content': {
-    reason: 'Unused Wix template demo pages. Never EntireFM content — recommend 410 Gone.',
+    reason: 'Unused Wix template demo pages. Never TAFM content — recommend 410 Gone.',
     paths: ['/fm/epic-battle-montage', '/fm/good-morning-london', '/fm/hero-squad-interview', '/fm/training-session-with-master', '/fm/villain-showdown-finale'],
   },
 };

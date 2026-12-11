@@ -6,7 +6,7 @@
 
 ---
 
-# EntireFM Final Service Architecture
+# TAFM Final Service Architecture
 
 > **Document:** `/docs/seo-rebuild/FINAL-SERVICE-ARCHITECTURE.md`  
 > **Phase:** 02D — Service Hierarchy & Historic URL Restoration  
@@ -18,7 +18,7 @@
 
 ```mermaid
 graph TD
-    Services[EntireFM Service Ecosystem]
+    Services[TAFM Service Ecosystem]
     
     subgraph Hard FM & Technical Engineering
         ME["/mechanical-electrical (M&E Services)"]

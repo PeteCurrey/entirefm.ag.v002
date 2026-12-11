@@ -3,13 +3,16 @@ import { listSites } from '@/server/estate';
 import { listWorkOrders } from '@/server/work';
 import { AdminPageHeader } from '@/components/admin/AdminPageHeader';
 import { WorkOrdersMapCard } from '@/components/admin/WorkOrdersMapCard';
+import { getCurrentSession } from '@/server/identity';
 
 export const dynamic = 'force-dynamic';
 
 export default async function OperationsMapPage() {
+  // Scopes every tenant-aware query below to the signed-in operator.
+  const session = await getCurrentSession();
   const [sites, activeJobs] = await Promise.all([
-    listSites({ status: 'ACTIVE' }),
-    listWorkOrders({ limit: 100 }),
+    listSites({ scope: session, status: 'ACTIVE' }),
+    listWorkOrders({ scope: session, limit: 100 }),
   ]);
 
   return (

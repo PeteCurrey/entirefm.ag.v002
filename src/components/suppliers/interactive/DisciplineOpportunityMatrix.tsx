@@ -86,7 +86,7 @@ const OPPORTUNITY_CATEGORIES: OpportunityCategory[] = [
     ],
     slaAttendance: 'Structured project milestones with pre-mobilisation meetings',
     paymentTerm: 'Milestone stage valuations against verified completion evidence',
-    contractType: 'Standard JCT Minor Works / EntireFM Project Orders',
+    contractType: 'Standard JCT Minor Works / TAFM Project Orders',
     preferredAccreditations: ['Principal Contractor H&S (CHAS Elite / Constructionline Gold)', 'ISO 9001 / ISO 45001'],
   },
   {
@@ -125,7 +125,7 @@ export function DisciplineOpportunityMatrix() {
             Predictable Volume Across Four Operating Streams
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-            EntireFM manages diverse national property portfolios. We match your company directly to the commercial streams that fit your operational capacity, trade licenses, and geographical reach.
+            TAFM manages diverse national property portfolios. We match your company directly to the commercial streams that fit your operational capacity, trade licenses, and geographical reach.
           </p>
         </div>
 

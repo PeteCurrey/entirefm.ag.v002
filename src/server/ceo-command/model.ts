@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CEO COMMAND — GOVERNED MODEL LAYER (Phase 0I)
+ * TAFM CEO COMMAND — GOVERNED MODEL LAYER (Phase 0I)
  * =======================================================
  * Architecture:
  *
@@ -99,7 +99,7 @@ export function wrapUntrustedEvidence(label: string, content: string): string {
 
 // ── System Prompt ─────────────────────────────────────────────────────────────
 function buildSystemPrompt(approvedToolIds: string[]): string {
-  return `You are EntireFM CEO Command — an enterprise intelligence assistant for a UK Facilities Management company.
+  return `You are TAFM CEO Command — an enterprise intelligence assistant for a UK Facilities Management company.
 
 ROLE: You help executive users understand their operational data. You are read-only. You never write, approve, suspend, dispatch, or mutate anything.
 
@@ -164,7 +164,7 @@ export async function checkModelBudget(
   try {
     const today = new Date().toISOString().split('T')[0];
     const { data: runs } = await dbQuery<any[]>(
-      `ai_runs?ai_agent_id=eq.${agentCode}&started_at=gte.${today}T00:00:00Z&select=total_cost_gbp`
+      `ai_runs?ai_agent_id=eq.${encodeURIComponent(agentCode)}&started_at=gte.${encodeURIComponent(today)}T00:00:00Z&select=total_cost_gbp`
     );
     const spentToday = (runs || []).reduce(
       (sum: number, r: { total_cost_gbp?: number | string }) => sum + (Number(r.total_cost_gbp) || 0),

@@ -1,5 +1,5 @@
 # COMMERCIAL CREDIBILITY & B2B BUYER CONFIDENCE AUDIT
-## EntireFM SEO Rebuild — Phase 07
+## TAFM SEO Rebuild — Phase 07
 **Generated:** 2026-08-22  
 **Evaluation Standard:** *"If I were responsible for a £250k–£2m FM contract, would this page give me confidence to contact this organisation?"*
 

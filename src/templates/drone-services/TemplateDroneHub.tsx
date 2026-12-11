@@ -110,7 +110,7 @@ export function TemplateDroneHub({ route, content }: TemplateDroneHubProps) {
         <DroneThermalReveal />
 
         {/* ========================================================================= */}
-        {/* 07 — ENTIREFM 3D IMMERSIVE SPATIAL EXPERIENCE */}
+        {/* 07 — TAFM 3D IMMERSIVE SPATIAL EXPERIENCE */}
         {/* ========================================================================= */}
         <DroneGaussianSplatExperience />
 
@@ -130,7 +130,7 @@ export function TemplateDroneHub({ route, content }: TemplateDroneHubProps) {
         <DronePpmSeasons />
 
         {/* ========================================================================= */}
-        {/* 11 — ENTIRECAFM OPERATIONAL PLATFORM */}
+        {/* 11 — TAFM CAFM OPERATIONAL PLATFORM */}
         {/* ========================================================================= */}
         <DroneCafmAction />
 
@@ -188,7 +188,7 @@ export function TemplateDroneHub({ route, content }: TemplateDroneHubProps) {
           <DroneServiceFaq
             eyebrow="COMMERCIAL DRONE FAQ"
             title="Frequently Asked Questions"
-            intro="Authoritative technical details on UK CAA regulations, weather limits, engineering deliverables, and EntireFM physical remedial execution."
+            intro="Authoritative technical details on UK CAA regulations, weather limits, engineering deliverables, and TAFM physical remedial execution."
             faqs={content.faqs}
           />
         )}

@@ -1,4 +1,4 @@
-# EntireFM Energy Anomaly Detection Methodology
+# TAFM Energy Anomaly Detection Methodology
 
 ## 1. Multi-Method Anomaly Engine
 Anomalies are explicitly categorised by origin to prevent false confidence:

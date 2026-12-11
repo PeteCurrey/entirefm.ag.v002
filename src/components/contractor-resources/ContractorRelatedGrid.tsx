@@ -68,14 +68,14 @@ const ALL_RESOURCE_LINKS: ResourceLink[] = [
   {
     title: "Supplier Platform & Membership",
     href: "/suppliers/membership",
-    description: "Join the EntireFM supplier network with the tools to manage your business (£95/yr).",
+    description: "Join the TAFM supplier network with the tools to manage your business (£95/yr).",
     category: "MEMBERSHIP",
   },
 ];
 
 export function ContractorRelatedGrid({
   heading = "Related Contractor Resources",
-  subheading = "Explore practical guides, templates and compliance tools across the EntireFM contractor ecosystem.",
+  subheading = "Explore practical guides, templates and compliance tools across the TAFM contractor ecosystem.",
   currentPath,
   customLinks,
 }: ContractorRelatedGridProps) {
@@ -104,10 +104,10 @@ export function ContractorRelatedGrid({
               className="bg-white border border-slate-200 rounded-sm p-5 space-y-3 shadow-xs hover:-translate-y-1 hover:shadow-card transition-all group flex flex-col justify-between"
             >
               <div className="space-y-2">
-                <span className="text-[9.5px] font-bold uppercase tracking-wider text-[#EA580C]">
+                <span className="text-[9.5px] font-bold uppercase tracking-wider text-[#FF7A00]">
                   {link.category}
                 </span>
-                <h3 className="text-sm font-semibold text-slate-900 group-hover:text-[#EA580C] transition-colors leading-snug">
+                <h3 className="text-sm font-semibold text-slate-900 group-hover:text-[#FF7A00] transition-colors leading-snug">
                   {link.title}
                 </h3>
                 <p className="text-xs text-slate-600 font-light leading-relaxed">
@@ -115,7 +115,7 @@ export function ContractorRelatedGrid({
                 </p>
               </div>
 
-              <div className="pt-2 flex items-center gap-1 text-[11.5px] font-medium text-[#EA580C]">
+              <div className="pt-2 flex items-center gap-1 text-[11.5px] font-medium text-[#FF7A00]">
                 <span>Read Resource</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </div>

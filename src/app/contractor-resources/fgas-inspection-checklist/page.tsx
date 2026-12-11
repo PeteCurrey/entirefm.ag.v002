@@ -9,7 +9,7 @@ import { ContractorRelatedGrid } from "@/components/contractor-resources/Contrac
 import { generateRouteMetadata } from "@/lib/metadata/generate-metadata";
 
 export const metadata: Metadata = generateRouteMetadata("/contractor-resources/fgas-inspection-checklist", {
-  title: "F-Gas Statutory Inspection & Leak Test Checklist | HVAC Tool | EntireFM",
+  title: "F-Gas Statutory Inspection & Leak Test Checklist | HVAC Tool | TAFM",
   description:
     "Standard statutory F-Gas leak testing checklist and refrigerant logbook framework under UK F-Gas Regulations. CO2 equivalent calculations, leak checks, and recovery tracking.",
 });
@@ -176,7 +176,7 @@ export default function FgasChecklistPage() {
         </section>
 
         <ContractorPortalCtaCard
-          headline="Upload F-Gas logs directly to EntireFM work orders"
+          headline="Upload F-Gas logs directly to TAFM work orders"
           description="Contractor Platform members store Refcom certificates, engineer Cat 1 cards, and digital leak logs inside the Contractor Portal Document Vault."
           primaryBtnText="Explore Contractor Membership (£95/yr)"
           primaryBtnHref="/suppliers/membership"

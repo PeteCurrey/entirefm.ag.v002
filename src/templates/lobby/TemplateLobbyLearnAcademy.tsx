@@ -70,7 +70,7 @@ export function TemplateLobbyLearnAcademy() {
             </div>
             <div>
               <h1 className="text-3xl sm:text-5xl font-extralight tracking-tight text-neutral-900 mb-3">
-                EntireFM Academy.
+                TAFM Academy.
               </h1>
               <p className="text-sm sm:text-base font-light text-neutral-600 max-w-3xl leading-relaxed">
                 Engineering-grounded professional development pathways for UK facilities managers, compliance directors, and building custodians. Complete practical operational modules, pass a rigorous gated assessment, and earn a verifiable credential you can publish to LinkedIn.
@@ -202,7 +202,7 @@ export function TemplateLobbyLearnAcademy() {
 
         {/* Footer Disclaimer */}
         <div className="border-t border-neutral-200 pt-6 text-[11px] font-light text-neutral-400 leading-relaxed">
-          EntireFM Academy credentials verify competence in commercial facilities management operational standards, statutory compliance obligations, and SFG20 maintenance regimes.
+          TAFM Academy credentials verify competence in commercial facilities management operational standards, statutory compliance obligations, and SFG20 maintenance regimes.
         </div>
       </main>
 

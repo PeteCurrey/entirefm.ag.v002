@@ -1,5 +1,5 @@
 /**
- * ENTIREFM AI ASSET REGISTER BUILDER & RECONCILIATION ENGINE
+ * TAFM AI ASSET REGISTER BUILDER & RECONCILIATION ENGINE
  * ==========================================================
  * Parses multi-format asset schedules (CSV, JSON, PDF tables, photos, text),
  * runs deterministic and fuzzy duplicate detection against the canonical

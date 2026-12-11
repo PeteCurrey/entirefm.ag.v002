@@ -1,13 +1,13 @@
 /**
- * ENTIREFM FIELD REPORTING ENGINE — REVISION 4.0 PDF & PRINT ENGINE
+ * TAFM FIELD REPORTING ENGINE — REVISION 4.0 PDF & PRINT ENGINE
  * =================================================================
  * Controlled document renderer generating compliant A4 operational documentation.
- * Conforms strictly to EntireFM Controlled Document Specification:
+ * Conforms strictly to TAFM Controlled Document Specification:
  *   - REV: 4.0
  *   - DATE: MAR 2026
- *   - Dark Navy EntireFM Header (#0A1628)
+ *   - Dark Navy TAFM Header (#0A1628)
  *   - Undistorted Brand Logo & Faceted Geometry
- *   - Purple Section Headings (#6366F1 / #4F46E5)
+ *   - Purple Section Headings (#6366F1 / #E86A00)
  *   - Dark Navy Table Headers & Precision Metric Grids
  *   - Audited Digital Verification Sign-Off Blocks
  */
@@ -18,10 +18,10 @@ import type { FullReportPack, SignatureType } from './types';
 // ─── BRAND LOGO SVG VECTOR MARK ───────────────────────────────
 const ENTIREFM_LOGO_SVG = `
 <svg width="220" height="42" viewBox="0 0 220 42" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="32" height="32" y="5" rx="6" fill="#1E293B"/>
-  <path d="M6 11L16 21L26 11" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect width="32" height="32" y="5" rx="6" fill="#1C2541"/>
+  <path d="M6 11L16 21L26 11" stroke="#FF7A00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M6 21L16 31L26 21" stroke="#818CF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="42" y="27" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">Entire<tspan fill="#38BDF8">FM</tspan></text>
+  <text x="42" y="27" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">T<tspan fill="#FF7A00">A</tspan>FM</text>
 </svg>
 `;
 
@@ -173,7 +173,7 @@ export function generateRev4ReportHtml(pack: FullReportPack): string {
         <div class="section-header">06 &nbsp; JOB OUTCOME &amp; COMPLETION STATUS</div>
         <div class="outcome-banner">
           <span class="outcome-badge">${escapeHtml(outcome.replace(/_/g, ' '))}</span>
-          <span class="outcome-sub">All statutory safety checks completed in accordance with EntireFM SFG20 standard.</span>
+          <span class="outcome-sub">All statutory safety checks completed in accordance with TAFM SFG20 standard.</span>
         </div>
       </div>
 
@@ -510,7 +510,7 @@ export function generateRev4ReportHtml(pack: FullReportPack): string {
           <div class="sig-meta">
             <strong>Name:</strong> ${escapeHtml(engineerSig?.signatory_name || engineerName)}<br/>
             <strong>Position:</strong> ${escapeHtml(engineerSig?.signatory_position || 'Senior Field Engineer')}<br/>
-            <strong>Declaration:</strong> Certified accurate and compliant with EntireFM standards.
+            <strong>Declaration:</strong> Certified accurate and compliant with TAFM standards.
           </div>
         </div>
 
@@ -606,7 +606,7 @@ export function generateRev4ReportHtml(pack: FullReportPack): string {
     .header-control-box .doc-code {
       font-size: 11pt;
       font-weight: 700;
-      color: #38BDF8;
+      color: #FF7A00;
       margin-bottom: 2px;
     }
 
@@ -641,7 +641,7 @@ export function generateRev4ReportHtml(pack: FullReportPack): string {
       page-break-inside: avoid;
     }
     .section-header {
-      background-color: #4F46E5;
+      background-color: #E86A00;
       color: #FFFFFF;
       font-size: 8.5pt;
       font-weight: 700;
@@ -673,7 +673,7 @@ export function generateRev4ReportHtml(pack: FullReportPack): string {
     .data-table td {
       padding: 6px 8px;
       border: 1px solid #E2E8F0;
-      color: #1E293B;
+      color: #1C2541;
     }
     .data-table tbody tr:nth-child(even) {
       background-color: #F8FAFC;
@@ -701,7 +701,7 @@ export function generateRev4ReportHtml(pack: FullReportPack): string {
       color: #0F172A;
     }
     .narrative-box {
-      border: 1px solid #CBD5E1;
+      border: 1px solid #C4CCD8;
       background: #F8FAFC;
       padding: 10px 12px;
       font-size: 8.5pt;
@@ -750,7 +750,7 @@ export function generateRev4ReportHtml(pack: FullReportPack): string {
     /* OUTCOME BANNER */
     .outcome-banner {
       background: #F1F5F9;
-      border-left: 4px solid #4F46E5;
+      border-left: 4px solid #E86A00;
       padding: 10px 14px;
       display: flex;
       align-items: center;
@@ -759,7 +759,7 @@ export function generateRev4ReportHtml(pack: FullReportPack): string {
     .outcome-badge {
       font-weight: 700;
       font-size: 10pt;
-      color: #4F46E5;
+      color: #E86A00;
       letter-spacing: 0.5px;
     }
     .outcome-sub {
@@ -769,7 +769,7 @@ export function generateRev4ReportHtml(pack: FullReportPack): string {
 
     /* SIGNATURE BLOCK */
     .sig-card {
-      border: 1px solid #CBD5E1;
+      border: 1px solid #C4CCD8;
       padding: 10px;
       background: #FAFAFA;
       border-radius: 2px;
@@ -793,7 +793,7 @@ export function generateRev4ReportHtml(pack: FullReportPack): string {
     .sig-img { max-height: 55px; max-width: 180px; object-fit: contain; }
     .sig-stamp {
       text-align: center;
-      color: #1E293B;
+      color: #1C2541;
     }
     .stamp-verified {
       font-size: 8pt;
@@ -811,14 +811,14 @@ export function generateRev4ReportHtml(pack: FullReportPack): string {
     .sig-stamp-empty .muted { display: block; font-size: 6.5pt; }
     .sig-meta {
       font-size: 7pt;
-      color: #475569;
+      color: #566378;
       line-height: 1.3;
     }
 
     /* FOOTER */
     .footer-band {
       margin-top: 24px;
-      border-top: 1px solid #CBD5E1;
+      border-top: 1px solid #C4CCD8;
       padding-top: 8px;
       display: flex;
       justify-content: space-between;
@@ -871,7 +871,7 @@ export function generateRev4ReportHtml(pack: FullReportPack): string {
 
   <!-- CONTROLLED FOOTER -->
   <div class="footer-band">
-    <div><strong>EntireFM Facilities Management</strong> &bull; Controlled Document System Rev 4.0 &bull; Confidential</div>
+    <div><strong>TAFM Facilities Management</strong> &bull; Controlled Document System Rev 4.0 &bull; Confidential</div>
     <div>${escapeHtml(reportNumber)} &bull; Generated ${new Date().toISOString().slice(0, 10)}</div>
   </div>
 
@@ -905,7 +905,7 @@ export function generateRev4PdfBinary(pack: FullReportPack): {
 
   // Build structured text content for PDF 1.4 stream
   const title = `${template.name} - ${reportNumber}`;
-  const metaText = `EntireFM CAFM Rev 4.0 | ${docCode} | Ref: ${reportNumber} | Site: ${siteName}`;
+  const metaText = `TAFM CAFM Rev 4.0 | ${docCode} | Ref: ${reportNumber} | Site: ${siteName}`;
 
   // Synthesize standard compliant PDF 1.4 stream
   const pdfSource = `%PDF-1.4
@@ -963,7 +963,7 @@ f
 BT
 /F1 16 Tf
 40 810 Td
-(EntireFM) Tj
+(TAFM) Tj
 /F2 10 Tf
 80 810 Td
 ( - Facilities Management) Tj
@@ -1001,7 +1001,7 @@ BT
 40 712 Td
 (Document System: ) Tj
 /F2 9 Tf
-( EntireFM Controlled Document Specification Rev 4.0) Tj
+( TAFM Controlled Document Specification Rev 4.0) Tj
 ET
 BT
 /F1 9 Tf
@@ -1020,7 +1020,7 @@ BT
 (EXECUTIVE OPERATIONAL RECORD) Tj
 /F2 8 Tf
 50 632 Td
-(This document forms an authoritative operational record within the EntireFM CAFM estate.) Tj
+(This document forms an authoritative operational record within the TAFM CAFM estate.) Tj
 50 618 Td
 (Statutory maintenance, asset survey items, and defect rectifications are preserved) Tj
 50 604 Td
@@ -1030,7 +1030,7 @@ ET
 BT
 /F2 7 Tf
 40 30 Td
-(EntireFM CAFM Platform - Controlled Document System Rev 4.0 - Confidential) Tj
+(TAFM CAFM Platform - Controlled Document System Rev 4.0 - Confidential) Tj
 /F2 7 Tf
 480 30 Td
 (Page 1 of 1) Tj

@@ -105,7 +105,7 @@ export function TechnologyCafmSection({
                   </div>
                   <div>
                     <span className="text-xs font-normal text-white block">
-                      EntireCAFM Operational Portal
+                      TAFM CAFM Operational Portal
                     </span>
                     <span className="text-[10px] text-slate-400 font-normal">
                       Asset Intelligence & Compliance Engine

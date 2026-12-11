@@ -1,4 +1,4 @@
-# ENTIREFM — SECTOR CONTENT DIFFERENTIATION AUDIT
+# TAFM — SECTOR CONTENT DIFFERENTIATION AUDIT
 ## Verification of Sector-Specific Operational Intent & Zero Noun-Swap Templates
 
 **Generated:** 2026-08-22 19:16:00 UTC  

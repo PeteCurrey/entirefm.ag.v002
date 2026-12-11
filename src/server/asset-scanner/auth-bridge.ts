@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPABASE AUTH <-> FIRESTORE VERIFICATION BRIDGE
+ * TAFM SUPABASE AUTH <-> FIRESTORE VERIFICATION BRIDGE
  * ==========================================================
  * Explicit server-side verification of Supabase Auth JWTs.
  * Prevents client-supplied UID spoofing before performing any

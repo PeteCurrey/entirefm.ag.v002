@@ -1,4 +1,4 @@
-# EntireFM Design Direction & Visual Positioning Brief
+# TAFM Design Direction & Visual Positioning Brief
 
 > **Document:** `/docs/seo-rebuild/DESIGN-DIRECTION.md`  
 > **Phase:** 02M — Visual Identity, Industrial Authority & UI/UX Standards  
@@ -8,7 +8,7 @@
 
 ## 1. Brand Personality & Visual Positioning
 
-EntireFM must look and feel like an **established, highly technical, national facilities management contractor** capable of maintaining complex, high-value commercial and industrial estates.
+TAFM must look and feel like an **established, highly technical, national facilities management contractor** capable of maintaining complex, high-value commercial and industrial estates.
 
 ```
        ESTABLISHED & EXPERIENCED (Est. 2009)

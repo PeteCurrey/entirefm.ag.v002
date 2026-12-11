@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/building-maintenance",
-  "title": "Commercial Building Fabric Maintenance | Property Repairs | Entire FM",
+  "title": "Commercial Building Fabric Maintenance | Property Repairs | TAFM",
   "metaDescription": "Comprehensive commercial building fabric maintenance. Internal and external property repairs, roofing, carpentry, glazing, ceilings, and multi-trade works.",
   "h1": "Commercial Building Fabric Maintenance & Repairs",
   "eyebrow": "Building Fabric Services",
   "heroIntro": "Proactive and reactive fabric maintenance protecting structural integrity, tenant presentation, and asset value across commercial and industrial building portfolios.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-security-access-control.jpg",
   "historicIntent": "Historic commercial search intent for building maintenance",
   "primaryIntent": "building maintenance services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Preserving Asset Quality Through Proactive Fabric Care",
-      "body": "Neglected building fabric leads to water ingress, accelerated wear, and higher dilapidation liabilities. EntireFM provides multi-trade fabric maintenance that keeps commercial properties secure, weather-tight, and visually pristine."
+      "body": "Neglected building fabric leads to water ingress, accelerated wear, and higher dilapidation liabilities. TAFM provides multi-trade fabric maintenance that keeps commercial properties secure, weather-tight, and visually pristine."
     }
   ],
   "capabilities": [

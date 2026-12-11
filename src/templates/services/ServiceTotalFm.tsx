@@ -45,7 +45,7 @@ export function ServiceTotalFm({ route, content }: TemplateProps) {
       iconName: 'twentyFourSevenOps' as const,
     },
     {
-      label: 'ENTIRECAFM',
+      label: 'TAFM CAFM',
       sublabel: 'Consolidated SLA Governance',
       iconName: 'dataInsights' as const,
     },
@@ -56,8 +56,8 @@ export function ServiceTotalFm({ route, content }: TemplateProps) {
       name: 'Single-Source Integrated Facilities Management (Total FM)',
       description: 'Consolidating disparate vendor contracts into one unified, self-delivered facilities management partnership. Seamlessly blending Hard FM engineering with Soft FM service delivery under one accountable SLA.',
       tag: 'Total FM Delivery',
-      imageSrc: '/images/editorial/entirefm-hero-headquarters-2560w.webp',
-      imageAlt: 'EntireFM national facilities management headquarters and operations coordination center',
+      imageSrc: '/images/tafm/tafm-hero-building.jpg',
+      imageAlt: 'TAFM national facilities management headquarters and operations coordination center',
       keyPoints: [
         'Consolidated single-source SLA reducing contract administration overhead by 35%',
         'Dedicated Key Account Manager and regional engineering supervisors',
@@ -71,8 +71,8 @@ export function ServiceTotalFm({ route, content }: TemplateProps) {
       name: '24/7 National Operations Helpdesk & Rapid Mobile Triage',
       description: 'Round-the-clock facilities support desk staffed by experienced technical coordinators, orchestrating directly employed mobile engineering and trade teams across the UK.',
       tag: '24/7 Operations Desk',
-      imageSrc: '/images/editorial/entirefm-entirefm-premises-vans-2000w.webp',
-      imageAlt: 'EntireFM mobile engineering fleet stationed 24/7 for nationwide response',
+      imageSrc: '/images/tafm/tafm-fleet-van.jpg',
+      imageAlt: 'TAFM mobile engineering fleet stationed 24/7 for nationwide response',
       keyPoints: [
         '24/7/365 single telephone and digital helpdesk dispatch channel',
         'Contracted emergency attendance SLAs (2hr / 4hr priority response)',
@@ -85,8 +85,8 @@ export function ServiceTotalFm({ route, content }: TemplateProps) {
       name: 'Technical Hard Facilities Management & Building Engineering',
       description: 'Comprehensive engineering stewardship: statutory electrical testing (EICR), HVAC chillers, commercial boilers, fire life-safety systems, and SFG20 planned preventative regimes.',
       tag: 'Hard FM Engineering',
-      imageSrc: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
-      imageAlt: 'EntireFM engineer testing commercial electrical switchgear and building infrastructure',
+      imageSrc: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
+      imageAlt: 'TAFM engineer testing commercial electrical switchgear and building infrastructure',
       keyPoints: [
         'SFG20-aligned maintenance schedules configured for all maintainable plant items',
         'Statutory Gas Safe CP12, F-Gas, L8, and BS 7671 certification',
@@ -100,7 +100,7 @@ export function ServiceTotalFm({ route, content }: TemplateProps) {
       description: 'High-specification contract cleaning, washroom hygiene, front-of-house concierge reception, automated security gates, and four-season grounds maintenance.',
       tag: 'Soft FM Services',
       imageSrc: '/images/locations/birmingham/facilities-management-birmingham-city-centre-offices-1600w.webp',
-      imageAlt: 'EntireFM soft services and corporate contract cleaning in modern commercial building',
+      imageAlt: 'TAFM soft services and corporate contract cleaning in modern commercial building',
       keyPoints: [
         'BICSc colour-coded commercial office and industrial cleaning programmes',
         'SIA-licensed corporate security concierge and automated barrier maintenance',
@@ -141,7 +141,7 @@ export function ServiceTotalFm({ route, content }: TemplateProps) {
       subtitle: 'Compliance & SLA Tracking',
       iconName: 'dataInsights' as const,
       assets: [
-        'EntireCAFM Client Portal Dashboard',
+        'TAFM CAFM Client Portal Dashboard',
         'Digital Statutory Compliance Certificate Vault',
         'Real-Time 24/7 Reactive Ticket Tracking',
         '10-Year Forward CapEx Financial Models',
@@ -154,7 +154,7 @@ export function ServiceTotalFm({ route, content }: TemplateProps) {
     {
       number: '01',
       title: 'Estate Asset & Vendor Consolidation Audit',
-      description: 'We survey all building plant, review existing vendor agreements, and formulate a single unified asset register in EntireCAFM.',
+      description: 'We survey all building plant, review existing vendor agreements, and formulate a single unified asset register in TAFM CAFM.',
     },
     {
       number: '02',
@@ -175,12 +175,12 @@ export function ServiceTotalFm({ route, content }: TemplateProps) {
 
   const faqs = content.faqs && content.faqs.length > 0 ? content.faqs : [
     {
-      question: 'What is the commercial benefit of consolidating Hard and Soft FM under EntireFM?',
-      answer: 'Consolidating with EntireFM provides single-source accountability, eliminates multi-contractor margin stacking, simplifies invoice processing to a single monthly schedule, and gives property managers total visibility through one digital CAFM portal.',
+      question: 'What is the commercial benefit of consolidating Hard and Soft FM under TAFM?',
+      answer: 'Consolidating with TAFM provides single-source accountability, eliminates multi-contractor margin stacking, simplifies invoice processing to a single monthly schedule, and gives property managers total visibility through one digital CAFM portal.',
     },
     {
-      question: 'Does EntireFM directly employ engineers or subcontract service delivery?',
-      answer: 'EntireFM operates a direct self-delivery model. Our M&E engineers, gas technicians, cleaning operatives, and grounds teams are directly employed, uniformed, and background vetted, ensuring strict quality control and consistent service standards.',
+      question: 'Does TAFM directly employ engineers or subcontract service delivery?',
+      answer: 'TAFM operates a direct self-delivery model. Our M&E engineers, gas technicians, cleaning operatives, and grounds teams are directly employed, uniformed, and background vetted, ensuring strict quality control and consistent service standards.',
     },
     {
       question: 'How does your 24/7 helpdesk handle out-of-hours emergencies?',
@@ -207,7 +207,7 @@ export function ServiceTotalFm({ route, content }: TemplateProps) {
           serviceFacts={[
             { label: 'Delivery Model', value: 'Direct Self-Delivery' },
             { label: 'Operations Desk', value: '24/7/365 Nationwide' },
-            { label: 'Management Portal', value: 'EntireCAFM Certified' },
+            { label: 'Management Portal', value: 'TAFM CAFM Certified' },
           ]}
         />
 
@@ -221,10 +221,10 @@ export function ServiceTotalFm({ route, content }: TemplateProps) {
         <ServiceEditorialIntro
           eyebrow="SINGLE-SOURCE ACCOUNTABILITY"
           heading="Transforming Facilities Management from Fragmented Contractors to Strategic Partnership"
-          subheading="Managing separate contractors for M&E, HVAC, cleaning, fire safety, security, and grounds creates administrative friction, finger-pointing during failures, and hidden margin stacking. EntireFM replaces fragmented supply chains with one unified, self-delivered Total FM partnership."
+          subheading="Managing separate contractors for M&E, HVAC, cleaning, fire safety, security, and grounds creates administrative friction, finger-pointing during failures, and hidden margin stacking. TAFM replaces fragmented supply chains with one unified, self-delivered Total FM partnership."
           paragraphs={[
             'Under our integrated model, your estate benefits from a dedicated Key Account Manager, directly employed technical engineers, and 24/7 helpdesk dispatch.',
-            'Every maintenance task, statutory certificate, and reactive callout is tracked in real time through EntireCAFM, providing managing agents and corporate property directors with absolute audit certainty and operational peace of mind.',
+            'Every maintenance task, statutory certificate, and reactive callout is tracked in real time through TAFM CAFM, providing managing agents and corporate property directors with absolute audit certainty and operational peace of mind.',
           ]}
           bullets={[
             'Consolidated single-source SLA reducing contract administration overhead by 35%',
@@ -232,8 +232,8 @@ export function ServiceTotalFm({ route, content }: TemplateProps) {
             'Transparent unified monthly billing and digital service charge breakdowns',
             'Direct self-delivery model eliminating sub-contractor margin stacking',
           ]}
-          imageSrc="/images/editorial/entirefm-hero-headquarters-2560w.webp"
-          imageAlt="EntireFM national facilities management headquarters and operations coordination center"
+          imageSrc="/images/tafm/tafm-hero-building.jpg"
+          imageAlt="TAFM national facilities management headquarters and operations coordination center"
           imageCaption="Single-Source Total Facilities Management Delivery"
           sideBadge={{ figure: 'Total FM & CAFM', label: 'Service Model' }}
         />
@@ -288,10 +288,10 @@ export function ServiceTotalFm({ route, content }: TemplateProps) {
           subtitle="Delivering Total FM partnerships across multi-tenant corporate offices, retail portfolios, logistics hubs, healthcare facilities, and industrial estates."
         />
 
-        {/* 10. ENTIRECAFM DIGITAL PORTAL SHOWCASE */}
+        {/* 10. TAFM CAFM DIGITAL PORTAL SHOWCASE */}
         <TechnologyCafmSection
           eyebrow="CONSOLIDATED DIGITAL GOVERNANCE"
-          title="Complete Estate Visibility in EntireCAFM"
+          title="Complete Estate Visibility in TAFM CAFM"
           subtitle="Control your entire facilities management contract through one intuitive dashboard—from live work orders to statutory compliance scores."
         />
 

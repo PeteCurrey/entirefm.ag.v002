@@ -20,18 +20,18 @@ export async function generateMetadata({
   const pathway = CAREER_PATHWAYS.find((p) => p.slug === slug);
 
   if (!pathway) {
-    return { title: 'Career Pathway Not Found | FIND — EntireFM' };
+    return { title: 'Career Pathway Not Found | FIND — TAFM' };
   }
 
   return {
-    title: `${pathway.title} Career Progression Pathway | FIND · EntireFM`,
+    title: `${pathway.title} Career Progression Pathway | FIND · TAFM`,
     description: `Structured progression route in UK facilities management: ${pathway.summary.slice(0, 150)}`,
     keywords: [pathway.title, 'FM career progression', 'facilities management career path', 'FM ladder'],
     alternates: {
       canonical: `${PRODUCTION_CANONICAL_HOST}/lobby/find/careers/${pathway.slug}`,
     },
     openGraph: {
-      title: `${pathway.title} Career Progression Pathway | FIND · EntireFM`,
+      title: `${pathway.title} Career Progression Pathway | FIND · TAFM`,
       description: `Structured progression route in UK facilities management: stages, core skills, and qualifications.`,
       url: `${PRODUCTION_CANONICAL_HOST}/lobby/find/careers/${pathway.slug}`,
       type: 'article',
@@ -133,7 +133,7 @@ export default async function CareerPathwayDetailPage({
               {pathway.qualificationsNote}
             </p>
             <p className="text-[10px] font-mono text-neutral-400">
-              *EntireFM does not confer qualifications or accreditation. References indicate recognized industry bodies (IWFM, CIBSE, RICS, NEBOSH).
+              *TAFM does not confer qualifications or accreditation. References indicate recognized industry bodies (IWFM, CIBSE, RICS, NEBOSH).
             </p>
           </div>
         </section>

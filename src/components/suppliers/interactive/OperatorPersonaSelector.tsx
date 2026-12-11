@@ -41,7 +41,7 @@ const PERSONAS: OperatorPersona[] = [
       'Protected regional operating postcodes (no cross-country dead miles)',
       'Prompt, guaranteed payment terms with automated CAFM job signoff',
       'No bidding fees or bidding platform subscription costs',
-      'Direct contact with dedicated EntireFM Regional Operations Managers',
+      'Direct contact with dedicated TAFM Regional Operations Managers',
     ],
     operationalModel: 'Primary dispatch within 30-mile radius; direct engineer mobile app check-in.',
     onboardingRoute: 'Streamlined 3-day verification of statutory licences and public liability.',
@@ -56,7 +56,7 @@ const PERSONAS: OperatorPersona[] = [
     icon: Building2,
     keyBenefits: [
       'Multi-site contract aggregation across corporate and retail portfolios',
-      'API integration into client CAFM and EntireCAFM enterprise feeds',
+      'API integration into client CAFM and TAFM CAFM enterprise feeds',
       'Unified monthly consolidated billing with pre-audited asset schedules',
       'Executive quarterly performance reviews and volume forecasting',
     ],
@@ -74,7 +74,7 @@ const PERSONAS: OperatorPersona[] = [
     keyBenefits: [
       'Direct channel for factory commissioning and extended warranty servicing',
       'Guaranteed genuine OEM replacement parts supply contracts',
-      'Joint technical training programmes with EntireFM operations teams',
+      'Joint technical training programmes with TAFM operations teams',
       'Asset replacement early-warning pipeline for aging client plant',
     ],
     operationalModel: 'Specialist tier escalation for tier-1 asset overhauls, major rebuilds, and warranty servicing.',
@@ -108,10 +108,10 @@ const PERSONAS: OperatorPersona[] = [
     keyBenefits: [
       'Direct pilot access to live commercial HVAC and electrical plant',
       'Real-world operational telemetry validation alongside engineering teams',
-      'Integration into EntireCAFM automated ticket generation pipeline',
+      'Integration into TAFM CAFM automated ticket generation pipeline',
       'Commercial joint-go-to-market opportunities for proven solutions',
     ],
-    operationalModel: 'Pilot sandbox deployment with joint EntireFM engineering oversight.',
+    operationalModel: 'Pilot sandbox deployment with joint TAFM engineering oversight.',
     onboardingRoute: 'Information security audit (ISO 27001 / UK GDPR) and hardware testing protocol.',
     targetTrades: ['Vibration IoT Sensors', 'Thermal Drone Surveys', 'Wireless Legionella Monitoring', 'AI Energy Telemetry'],
   },
@@ -132,7 +132,7 @@ export function OperatorPersonaSelector() {
             Tailored Engagement for Every Operator Category
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-            Our supply chain is not one-size-fits-all. Select your business profile below to see how EntireFM structures contracts, work distribution, and onboarding for your specific capability.
+            Our supply chain is not one-size-fits-all. Select your business profile below to see how TAFM structures contracts, work distribution, and onboarding for your specific capability.
           </p>
         </div>
 

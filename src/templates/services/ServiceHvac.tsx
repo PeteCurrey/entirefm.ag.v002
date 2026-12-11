@@ -54,8 +54,8 @@ export function ServiceHvac({ route, content }: TemplateProps) {
       name: 'VRV / VRF Air Conditioning Servicing',
       description: 'Comprehensive diagnostics, refrigerant leak testing, filter cleaning, condensate drainage clearing, and coil sanitisation for commercial multi-split systems.',
       tag: 'Air Conditioning',
-      imageSrc: '/images/editorial/entirefm-hvac-cassette-service-2000w.webp',
-      imageAlt: 'EntireFM engineer servicing ceiling cassette air conditioning',
+      imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+      imageAlt: 'TAFM engineer servicing ceiling cassette air conditioning',
       keyPoints: [
         'Quarterly filter sanitisation and coil chemical washing',
         'Electronic refrigerant leak detection and pressure testing',
@@ -69,8 +69,8 @@ export function ServiceHvac({ route, content }: TemplateProps) {
       name: 'Air Handling Units (AHUs) & Ductwork',
       description: 'Filter replacements, drive belt tensioning, motor bearing lubrication, coil sanitisation, and static pressure balancing for central air handling systems.',
       tag: 'Ventilation',
-      imageSrc: '/images/editorial/entirefm-hvac-thermal-survey-2000w.webp',
-      imageAlt: 'EntireFM engineer conducting thermal survey on AHU ductwork',
+      imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+      imageAlt: 'TAFM engineer conducting thermal survey on AHU ductwork',
       keyPoints: [
         'G4 pre-filter and F7/HEPA final filter replacements',
         'Drive belt tensioning and laser pulley alignment',
@@ -82,8 +82,8 @@ export function ServiceHvac({ route, content }: TemplateProps) {
       name: 'Commercial Chillers & Cooling Plant',
       description: 'Preventative servicing for air-cooled and water-cooled chillers, compressor overhauls, glycol fluid analysis, and condenser fin cleaning.',
       tag: 'Chillers',
-      imageSrc: '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
-      imageAlt: 'EntireFM engineers inspecting rooftop chiller plant deck',
+      imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
+      imageAlt: 'TAFM engineers inspecting rooftop chiller plant deck',
       keyPoints: [
         'Compressor oil analysis and vibration monitoring',
         'Evaporator and condenser tube descaling',
@@ -94,8 +94,8 @@ export function ServiceHvac({ route, content }: TemplateProps) {
       name: 'Commercial Boilers & Heating Plant',
       description: 'Servicing of commercial condensing boilers, burner combustion tuning, expansion vessel re-pressurisation, and circulation pump overhauls.',
       tag: 'Heating',
-      imageSrc: '/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp',
-      imageAlt: 'EntireFM engineers servicing heating pumps and pipework',
+      imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+      imageAlt: 'TAFM engineers servicing heating pumps and pipework',
       keyPoints: [
         'Flue gas combustion analysis and burner calibration',
         'Commercial gas safety CP12 certification',
@@ -107,8 +107,8 @@ export function ServiceHvac({ route, content }: TemplateProps) {
       name: 'Refrigerant F-Gas Statutory Logging',
       description: 'Rigorous tracking of fluorinated greenhouse gases, electronic leak testing, and digital logbook maintenance satisfying UK F-Gas regulations.',
       tag: 'Compliance',
-      imageSrc: '/images/editorial/entirefm-hvac-refrigerant-check-2000w.webp',
-      imageAlt: 'EntireFM engineers testing HVAC refrigerant circuits',
+      imageSrc: '/images/tafm/tafm-refrigerant-gauges.jpg',
+      imageAlt: 'TAFM engineers testing HVAC refrigerant circuits',
       keyPoints: [
         'Certified F-Gas Category 1 engineers',
         'Mandatory periodic leak test scheduling by CO2 equivalent',
@@ -119,8 +119,8 @@ export function ServiceHvac({ route, content }: TemplateProps) {
       name: 'TM44 Air Conditioning Energy Assessments',
       description: 'Statutory energy inspections for air conditioning systems with rated output above 12kW, identifying efficiency improvements and compliance certs.',
       tag: 'Energy Auditing',
-      imageSrc: '/images/editorial/entirefm-client-review-2000w.webp',
-      imageAlt: 'EntireFM engineer reviewing HVAC energy telemetry with client',
+      imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+      imageAlt: 'TAFM engineer reviewing HVAC energy telemetry with client',
       keyPoints: [
         'Legally required TM44 energy certification for UK premises',
         'Plant sizing vs heat load adequacy analysis',
@@ -172,7 +172,7 @@ export function ServiceHvac({ route, content }: TemplateProps) {
     title: r.replace(/^\//, '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
     path: r,
     category: 'Related Engineering Scope',
-    description: `Explore EntireFM capabilities for ${r.replace(/^\//, '').replace(/-/g, ' ')}.`,
+    description: `Explore TAFM capabilities for ${r.replace(/^\//, '').replace(/-/g, ' ')}.`,
   }));
 
   const faqs = (content.faqs && content.faqs.length > 0)
@@ -203,8 +203,8 @@ export function ServiceHvac({ route, content }: TemplateProps) {
           title="Commercial HVAC Contractor"
           highlightedTitle="— Heating, Ventilation & AC"
           intro="Certified commercial climate engineering. We install, maintain, and certify commercial heating, chillers, air handling units, and VRV/VRF air conditioning systems for optimal air quality and statutory F-Gas compliance."
-          imageSrc="/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp"
-          imageAlt="EntireFM engineers inspecting commercial rooftop HVAC condensers at dusk"
+          imageSrc="/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
+          imageAlt="TAFM engineers inspecting commercial rooftop HVAC condensers at dusk"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Arrange an HVAC Review', href: '#enquiry' }}
           serviceFacts={[
@@ -223,7 +223,7 @@ export function ServiceHvac({ route, content }: TemplateProps) {
           heading="Specialist Climate Engineering for Commercial Estates"
           subheading="Maintaining precise temperature control, high indoor air quality, and certified energy efficiency."
           paragraphs={[
-            'Maintaining optimal indoor environmental quality, temperature stability, and energy efficiency requires specialist HVAC expertise. EntireFM provides planned preventative maintenance and reactive engineering for offices, retail centres, healthcare facilities, and industrial manufacturing plants.',
+            'Maintaining optimal indoor environmental quality, temperature stability, and energy efficiency requires specialist HVAC expertise. TAFM provides planned preventative maintenance and reactive engineering for offices, retail centres, healthcare facilities, and industrial manufacturing plants.',
             'Our mobile engineers handle complete air conditioning, ventilation, and boiler room infrastructure — from routine quarterly filter changes and coil cleaning to complex chiller compressor overhauls and BMS control integration.',
           ]}
           bullets={[
@@ -232,8 +232,8 @@ export function ServiceHvac({ route, content }: TemplateProps) {
             'Integration with building management systems (BMS) for automated fault alerting and temperature profiling',
             'Emergency breakdown response for server room cooling and critical plant rooms',
           ]}
-          imageSrc="/images/editorial/entirefm-hvac-plant-deck-2000w.webp"
-          imageAlt="EntireFM engineers walking rooftop plant deck between air handling units"
+          imageSrc="/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
+          imageAlt="TAFM engineers walking rooftop plant deck between air handling units"
           imageCaption="Air Handling Unit Maintenance & Rooftop Plant Diagnostics"
           sideBadge={{ figure: 'F-Gas & TM44', label: 'Compliance Standard' }}
         />

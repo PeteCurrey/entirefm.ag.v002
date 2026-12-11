@@ -69,13 +69,13 @@ export function PpmPlannerClient() {
   return (
     <div className="space-y-6">
       {/* Asset Task List */}
-      <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm overflow-hidden">
-        <div className="flex items-center justify-between px-5 py-4 border-b border-[#E8E8E5]">
+      <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm overflow-hidden">
+        <div className="flex items-center justify-between px-5 py-4 border-b border-[#E4E7ED]">
           <div>
             <span className="text-[10px] uppercase tracking-widest text-brand-electric-bright font-bold">
               PPM ASSET & ACTIVITY REGISTER
             </span>
-            <p className="text-xs text-[#6D6D68] mt-0.5">Add assets and assign frequencies to generate your 12-month plan.</p>
+            <p className="text-xs text-[#566378] mt-0.5">Add assets and assign frequencies to generate your 12-month plan.</p>
           </div>
           <button
             onClick={addTask}
@@ -86,7 +86,7 @@ export function PpmPlannerClient() {
           </button>
         </div>
 
-        <div className="divide-y divide-[#E8E8E5]">
+        <div className="divide-y divide-[#E4E7ED]">
           {tasks.map((task) => (
             <div key={task.id} className="px-5 py-3 grid grid-cols-12 gap-3 items-center text-xs font-normal">
               <div className="col-span-4">
@@ -95,14 +95,14 @@ export function PpmPlannerClient() {
                   value={task.assetName}
                   onChange={(e) => updateTask(task.id, 'assetName', e.target.value)}
                   placeholder="Asset / Activity name..."
-                  className="w-full p-2 rounded bg-[#FAFAF8] border border-[#E8E8E5] text-white font-sans focus:border-brand-electric focus:outline-none"
+                  className="w-full p-2 rounded bg-[#FBFBFA] border border-[#E4E7ED] text-white font-sans focus:border-brand-electric focus:outline-none"
                 />
               </div>
               <div className="col-span-3">
                 <select
                   value={task.discipline}
                   onChange={(e) => updateTask(task.id, 'discipline', e.target.value)}
-                  className="w-full p-2 rounded bg-[#FAFAF8] border border-[#E8E8E5] text-white focus:border-brand-electric focus:outline-none"
+                  className="w-full p-2 rounded bg-[#FBFBFA] border border-[#E4E7ED] text-white focus:border-brand-electric focus:outline-none"
                 >
                   {DISCIPLINE_OPTIONS.map((d) => (
                     <option key={d} value={d}>{d}</option>
@@ -113,7 +113,7 @@ export function PpmPlannerClient() {
                 <select
                   value={task.frequency}
                   onChange={(e) => updateTask(task.id, 'frequency', e.target.value as PpmFrequency)}
-                  className="w-full p-2 rounded bg-[#FAFAF8] border border-[#E8E8E5] text-white focus:border-brand-electric focus:outline-none"
+                  className="w-full p-2 rounded bg-[#FBFBFA] border border-[#E4E7ED] text-white focus:border-brand-electric focus:outline-none"
                 >
                   {FREQUENCY_OPTIONS.map((f) => (
                     <option key={f.value} value={f.value}>{f.label}</option>
@@ -128,7 +128,7 @@ export function PpmPlannerClient() {
                     min={0.5}
                     step={0.5}
                     onChange={(e) => updateTask(task.id, 'estimatedHoursPerVisit', Number(e.target.value))}
-                    className="w-full p-2 rounded bg-[#FAFAF8] border border-[#E8E8E5] text-white text-center focus:border-brand-electric focus:outline-none"
+                    className="w-full p-2 rounded bg-[#FBFBFA] border border-[#E4E7ED] text-white text-center focus:border-brand-electric focus:outline-none"
                   />
                 </div>
                 <span className="text-[9px] text-[#9A9A95] block text-center mt-0.5">hrs/visit</span>
@@ -147,12 +147,12 @@ export function PpmPlannerClient() {
       </div>
 
       {/* Plan Output */}
-      <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm overflow-hidden">
-        <div className="flex items-center justify-between px-5 py-4 border-b border-[#E8E8E5]">
+      <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm overflow-hidden">
+        <div className="flex items-center justify-between px-5 py-4 border-b border-[#E4E7ED]">
           <div className="flex items-center gap-3">
             <CalendarDays className="w-5 h-5 text-brand-electric" />
             <div>
-              <span className="text-sm font-medium text-[#111111] block">12-Month PPM Schedule</span>
+              <span className="text-sm font-medium text-[#0b132b] block">12-Month PPM Schedule</span>
               <span className="text-[10.5px] font-normal text-[#9A9A95] block">
                 {plan.annualTotalVisits} planned visits &bull; {plan.annualTotalHours} engineer hours / year
               </span>
@@ -162,7 +162,7 @@ export function PpmPlannerClient() {
             <button
               onClick={() => setViewMode('CALENDAR')}
               className={`px-3 py-1.5 rounded-lg text-xs font-normal transition-colors ${
-                viewMode === 'CALENDAR' ? 'bg-brand-electric text-white' : 'border border-[#E8E8E5] text-[#6D6D68] hover:text-white'
+                viewMode === 'CALENDAR' ? 'bg-brand-electric text-white' : 'border border-[#E4E7ED] text-[#566378] hover:text-white'
               }`}
             >
               Calendar
@@ -170,7 +170,7 @@ export function PpmPlannerClient() {
             <button
               onClick={() => setViewMode('LIST')}
               className={`px-3 py-1.5 rounded-lg text-xs font-normal transition-colors ${
-                viewMode === 'LIST' ? 'bg-brand-electric text-white' : 'border border-[#E8E8E5] text-[#6D6D68] hover:text-white'
+                viewMode === 'LIST' ? 'bg-brand-electric text-white' : 'border border-[#E4E7ED] text-[#566378] hover:text-white'
               }`}
             >
               By Month
@@ -187,11 +187,11 @@ export function PpmPlannerClient() {
                   key={month.monthNumber}
                   className={`rounded-lg border p-2.5 space-y-1 ${
                     month.scheduledTasks.length > 0
-                      ? 'border-brand-electric/30 bg-[#FAFAF8]'
-                      : 'border-[#E8E8E5] bg-[#FAFAF8]'
+                      ? 'border-brand-electric/30 bg-[#FBFBFA]'
+                      : 'border-[#E4E7ED] bg-[#FBFBFA]'
                   }`}
                 >
-                  <div className="text-[10.5px] font-bold text-[#111111]">{month.monthLabel}</div>
+                  <div className="text-[10.5px] font-bold text-[#0b132b]">{month.monthLabel}</div>
                   {month.scheduledTasks.length === 0 ? (
                     <div className="text-[9px] text-[#9A9A95] font-normal">—</div>
                   ) : (
@@ -202,7 +202,7 @@ export function PpmPlannerClient() {
                       <div className="text-[9.5px] text-[#9A9A95] font-normal">{month.totalHours}h</div>
                       <div className="space-y-0.5">
                         {month.scheduledTasks.slice(0, 3).map((t, i) => (
-                          <div key={i} className="text-[8.5px] text-[#6D6D68] truncate">{t.assetName}</div>
+                          <div key={i} className="text-[8.5px] text-[#566378] truncate">{t.assetName}</div>
                         ))}
                         {month.scheduledTasks.length > 3 && (
                           <div className="text-[8.5px] text-brand-electric/60">+{month.scheduledTasks.length - 3} more</div>
@@ -218,15 +218,15 @@ export function PpmPlannerClient() {
 
         {/* List View */}
         {viewMode === 'LIST' && (
-          <div className="divide-y divide-[#E8E8E5]">
+          <div className="divide-y divide-[#E4E7ED]">
             {plan.months.map((month) => (
               <div key={month.monthNumber}>
                 <button
                   onClick={() => setExpandedMonth(expandedMonth === month.monthNumber ? null : month.monthNumber)}
-                  className="w-full px-5 py-3 flex items-center justify-between text-xs font-normal hover:bg-[#F5F5F3] transition-colors"
+                  className="w-full px-5 py-3 flex items-center justify-between text-xs font-normal hover:bg-[#F7F7F6] transition-colors"
                 >
                   <div className="flex items-center gap-3">
-                    <span className="text-[#111111] font-bold w-6">{month.monthLabel}</span>
+                    <span className="text-[#0b132b] font-bold w-6">{month.monthLabel}</span>
                     <span className="text-[#9A9A95]">
                       {month.scheduledTasks.length} visit{month.scheduledTasks.length !== 1 ? 's' : ''} &bull; {month.totalHours}h
                     </span>
@@ -238,11 +238,11 @@ export function PpmPlannerClient() {
                   )}
                 </button>
                 {expandedMonth === month.monthNumber && month.scheduledTasks.length > 0 && (
-                  <div className="bg-[#FAFAF8] px-5 py-2 divide-y divide-[#E8E8E5]">
+                  <div className="bg-[#FBFBFA] px-5 py-2 divide-y divide-[#E4E7ED]">
                     {month.scheduledTasks.map((t, i) => (
                       <div key={i} className="py-2 flex items-center justify-between text-[11px] font-normal">
                         <div>
-                          <span className="text-[#111111] font-medium block">{t.assetName}</span>
+                          <span className="text-[#0b132b] font-medium block">{t.assetName}</span>
                           <span className="text-[#9A9A95] block">{t.discipline} &bull; {t.frequency.replace(/_/g, ' ')}</span>
                         </div>
                         <span className="text-brand-electric-bright shrink-0">{t.estimatedHours}h</span>
@@ -257,13 +257,13 @@ export function PpmPlannerClient() {
       </div>
 
       {/* Annual Summary by Trade */}
-      <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-5 space-y-3">
-        <h3 className="text-xs font-medium text-[#6D6D68] uppercase tracking-widest">Annual Trade Demand Summary</h3>
+      <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-5 space-y-3">
+        <h3 className="text-xs font-medium text-[#566378] uppercase tracking-widest">Annual Trade Demand Summary</h3>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
           {Object.entries(disciplineSummary).map(([disc, data]) => (
-            <div key={disc} className="p-3 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] space-y-1">
-              <span className="text-[10.5px] font-normal text-[#6D6D68] block">{disc}</span>
-              <span className="text-[#111111] font-bold text-sm block">{data.hours}h</span>
+            <div key={disc} className="p-3 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] space-y-1">
+              <span className="text-[10.5px] font-normal text-[#566378] block">{disc}</span>
+              <span className="text-[#0b132b] font-bold text-sm block">{data.hours}h</span>
               <span className="text-[#9A9A95] text-[10px] block">{data.visits} visits</span>
             </div>
           ))}

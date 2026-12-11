@@ -1,10 +1,10 @@
 # Content Ownership & Search Intent Model
 
 ## 1. Intent Ownership Principles
-Every indexable URL in the EntireFM estate maps to a designated primary query family and topic cluster.
+Every indexable URL in the TAFM estate maps to a designated primary query family and topic cluster.
 
 ## 2. Topic Clusters
-1. `AI_TECHNOLOGY`: AI in Facilities Management, EntireCAFM, Predictive Analytics.
+1. `AI_TECHNOLOGY`: AI in Facilities Management, TAFM CAFM, Predictive Analytics.
 2. `PPM_MAINTENANCE`: Planned Preventative Maintenance, SFG20 Schedules, Asset Lifecycle.
 3. `COMPLIANCE`: Statutory compliance, Building Safety Act 2022, Fire Safety Order, EICR, TMV.
 4. `ME_ENGINEERING`: Mechanical & Electrical building services.
@@ -14,4 +14,4 @@ Every indexable URL in the EntireFM estate maps to a designated primary query fa
 8. `FM_FUNDAMENTALS`: Facilities management glossary, duty of care, landlord obligations.
 9. `SECTORS`: Logistics, Healthcare, Education, Heritage, Commercial Offices.
 10. `LOCATIONS`: 21 Primary UK Regional FM Hubs.
-11. `ENTIRECAFM`: Dedicated CAFM software, engineer mobile app, client portal.
+11. `TAFM CAFM`: Dedicated CAFM software, engineer mobile app, client portal.

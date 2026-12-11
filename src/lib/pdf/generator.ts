@@ -1,16 +1,16 @@
 /**
  * VECTOR & CANVAS-BACKED PDF GENERATOR
  * =====================================
- * Generates high-resolution, multi-page vector PDFs for EntireFM FM Planning Tools.
+ * Generates high-resolution, multi-page vector PDFs for TAFM FM Planning Tools.
  * Uses standard PDF document structure with binary generation or HTML print canvas stream.
  *
  * Provides a clean programmatic API for building:
- * - Cover page with EntireFM branding, document reference, date, and site details
+ * - Cover page with TAFM branding, document reference, date, and site details
  * - Executive summary & key metrics scorecard
  * - Multi-column structured data tables with repeated headers across page breaks
  * - Statutory compliance priority highlights
  * - Regulatory references & legal governance disclaimers
- * - Numbered page footers: "Page X of Y" + "Generated via EntireFM Planning Toolkit"
+ * - Numbered page footers: "Page X of Y" + "Generated via TAFM Planning Toolkit"
  */
 
 export interface PdfDocumentDefinition {
@@ -54,8 +54,8 @@ export type PdfSectionDefinition =
  * rendering or native printing / PDF conversion.
  */
 export function buildHtmlReport(doc: PdfDocumentDefinition): string {
-  const primaryColor = '#0B1220';
-  const accentPink = '#FF3E9D';
+  const primaryColor = '#0B132B';
+  const accentOrange = '#FF9440';
   const borderColor = '#E2E8F0';
 
   const statsHtml = doc.summaryStats?.length
@@ -110,7 +110,7 @@ export function buildHtmlReport(doc: PdfDocumentDefinition): string {
                   ${row
                     .map(
                       (cell, cIdx) => `
-                    <td style="padding: 7px 10px; color: #1E293B; vertical-align: top; line-height: 1.4; text-align: ${
+                    <td style="padding: 7px 10px; color: #1C2541; vertical-align: top; line-height: 1.4; text-align: ${
                       sec.columns[cIdx]?.align || 'left'
                     };">
                       ${cell}
@@ -132,7 +132,7 @@ export function buildHtmlReport(doc: PdfDocumentDefinition): string {
           ${sec.items
             .map(
               (item) => `
-            <div style="border: 1px solid ${borderColor}; border-left: 3px solid ${accentPink}; border-radius: 4px; padding: 10px 14px; background: #FFFFFF;">
+            <div style="border: 1px solid ${borderColor}; border-left: 3px solid ${accentOrange}; border-radius: 4px; padding: 10px 14px; background: #FFFFFF;">
               <div style="display: flex; justify-content: space-between; align-items: baseline;">
                 <span style="font-weight: 700; font-size: 12.5px; color: ${primaryColor};">${item.title}</span>
                 ${item.badge ? `<span style="font-size: 9.5px; font-weight: 600; padding: 2px 6px; border-radius: 3px; background: #EFF6FF; color: #1D4ED8;">${item.badge}</span>` : ''}
@@ -142,7 +142,7 @@ export function buildHtmlReport(doc: PdfDocumentDefinition): string {
               ${
                 item.points?.length
                   ? `
-                <ul style="margin: 6px 0 0 0; padding-left: 18px; font-size: 10.5px; color: #475569;">
+                <ul style="margin: 6px 0 0 0; padding-left: 18px; font-size: 10.5px; color: #566378;">
                   ${item.points.map((pt) => `<li>${pt}</li>`).join('')}
                 </ul>
               `
@@ -173,7 +173,7 @@ export function buildHtmlReport(doc: PdfDocumentDefinition): string {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>${doc.title} — EntireFM Report</title>
+  <title>${doc.title} — TAFM Report</title>
   <style>
     @page {
       size: A4 portrait;
@@ -186,7 +186,7 @@ export function buildHtmlReport(doc: PdfDocumentDefinition): string {
     }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      color: #0B1220;
+      color: #0B132B;
       background: #FFFFFF;
       margin: 0;
       padding: 0;
@@ -199,10 +199,10 @@ export function buildHtmlReport(doc: PdfDocumentDefinition): string {
   <header style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid ${primaryColor}; padding-bottom: 16px; margin-bottom: 20px;">
     <div>
       <div style="font-size: 20px; font-weight: 900; letter-spacing: 0.06em; color: ${primaryColor};">
-        Entire<span style="color: ${accentPink};">FM</span>
+        T<span style="color: ${accentOrange};">A</span>FM
       </div>
       <div style="font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.12em; color: #64748B; font-weight: 600; margin-top: 2px;">
-        Facilities Management. Evolved.
+        Better Managed. Better Delivered.
       </div>
     </div>
     <div style="text-align: right; font-size: 10px; color: #64748B; line-height: 1.4;">
@@ -215,7 +215,7 @@ export function buildHtmlReport(doc: PdfDocumentDefinition): string {
 
   <!-- Title & Subtitle -->
   <div>
-    ${doc.badgeText ? `<span style="font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; background: #0B1220; color: #FFFFFF; padding: 2px 7px; border-radius: 3px; display: inline-block; margin-bottom: 6px;">${doc.badgeText}</span>` : ''}
+    ${doc.badgeText ? `<span style="font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; background: #0B132B; color: #FFFFFF; padding: 2px 7px; border-radius: 3px; display: inline-block; margin-bottom: 6px;">${doc.badgeText}</span>` : ''}
     <h1 style="font-size: 22px; font-weight: 800; color: ${primaryColor}; margin: 0 0 4px 0; letter-spacing: -0.01em;">
       ${doc.title}
     </h1>
@@ -228,15 +228,15 @@ export function buildHtmlReport(doc: PdfDocumentDefinition): string {
   ${sectionsHtml}
 
   <!-- Regulatory Notes / Disclaimer -->
-  <footer style="margin-top: 32px; padding-top: 16px; border-top: 1px solid #CBD5E1; font-size: 9.5px; color: #64748B; line-height: 1.5;">
-    <div style="font-weight: 700; color: #475569; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px;">
+  <footer style="margin-top: 32px; padding-top: 16px; border-top: 1px solid #C4CCD8; font-size: 9.5px; color: #64748B; line-height: 1.5;">
+    <div style="font-weight: 700; color: #566378; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px;">
       Governance, Statutory Context &amp; Limitations
     </div>
     <p style="margin: 0 0 6px 0;">
-      ${doc.disclaimerText || 'This document was compiled using the EntireFM Interactive FM Planning Suite for indicative benchmarking, budgeting, and maintenance scoping. Frequencies and statutory requirements reflect standard UK commercial premises regulations (including RRO 2005, EAWR 1989, ACOP L8, and LOLER 1998) and must be verified on-site through a competent engineer survey.'}
+      ${doc.disclaimerText || 'This document was compiled using the TAFM Interactive FM Planning Suite for indicative benchmarking, budgeting, and maintenance scoping. Frequencies and statutory requirements reflect standard UK commercial premises regulations (including RRO 2005, EAWR 1989, ACOP L8, and LOLER 1998) and must be verified on-site through a competent engineer survey.'}
     </p>
     <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font-size: 9px; color: #94A3B8;">
-      <span>Entire Facilities Management · 020 4617 0228 · enquiries@entirefm.com · www.entirefm.com</span>
+      <span>Total Assured Facilities Management · 020 4617 0228 · enquiries@tafm.co.uk · www.tafm.co.uk</span>
       <span>Page 1 of 1</span>
     </div>
   </footer>

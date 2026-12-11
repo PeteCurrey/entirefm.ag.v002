@@ -90,19 +90,19 @@ export function DocumentUploadModal({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#FAFAF8] backdrop-blur-sm">
-      <div className="bg-white border border-[#E8E8E5] rounded-xl w-full max-w-2xl overflow-hidden shadow-2xl animate-in fade-in zoom-in-95 duration-150">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#FBFBFA] backdrop-blur-sm">
+      <div className="bg-white border border-[#E4E7ED] rounded-xl w-full max-w-2xl overflow-hidden shadow-2xl animate-in fade-in zoom-in-95 duration-150">
         {/* Modal Header */}
-        <div className="flex items-center justify-between px-6 py-4 border-b border-[#E8E8E5] bg-[#FAFAF8]">
+        <div className="flex items-center justify-between px-6 py-4 border-b border-[#E4E7ED] bg-[#FBFBFA]">
           <div>
             <span className="text-[10px] uppercase tracking-widest text-brand-electric-bright font-bold">
               DOCUMENT VAULT 2.0
             </span>
-            <h2 className="text-lg font-light text-[#111111]">Upload Compliance Document</h2>
+            <h2 className="text-lg font-light text-[#0b132b]">Upload Compliance Document</h2>
           </div>
           <button
             onClick={onClose}
-            className="text-[#6D6D68] hover:text-white transition-colors p-1 rounded-lg hover:bg-[#F5F5F3]"
+            className="text-[#566378] hover:text-white transition-colors p-1 rounded-lg hover:bg-[#F7F7F6]"
           >
             <X className="w-5 h-5" />
           </button>
@@ -118,7 +118,7 @@ export function DocumentUploadModal({
           )}
 
           {/* File Selector */}
-          <div className="border-2 border-dashed border-[#E8E8E5] hover:border-brand-electric/50 transition-colors rounded-xl p-6 text-center cursor-pointer bg-[#FAFAF8] relative">
+          <div className="border-2 border-dashed border-[#E4E7ED] hover:border-brand-electric/50 transition-colors rounded-xl p-6 text-center cursor-pointer bg-[#FBFBFA] relative">
             <input
               type="file"
               accept=".pdf,.jpg,.jpeg,.png,.docx"
@@ -137,14 +137,14 @@ export function DocumentUploadModal({
               <Upload className="w-8 h-8 text-brand-electric-bright" />
               {selectedFile ? (
                 <div>
-                  <p className="text-sm font-normal text-[#111111]">{selectedFile.name}</p>
+                  <p className="text-sm font-normal text-[#0b132b]">{selectedFile.name}</p>
                   <p className="text-xs text-[#9A9A95] mt-0.5 font-normal">
                     {(selectedFile.size / 1024).toFixed(1)} KB &bull; Click or drop to replace
                   </p>
                 </div>
               ) : (
                 <div>
-                  <p className="text-sm font-normal text-[#111111]">Drag &amp; drop document or click to browse</p>
+                  <p className="text-sm font-normal text-[#0b132b]">Drag &amp; drop document or click to browse</p>
                   <p className="text-xs text-[#9A9A95] mt-0.5">PDF, PNG, JPG up to 25MB</p>
                 </div>
               )}
@@ -153,23 +153,23 @@ export function DocumentUploadModal({
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="text-xs font-normal text-[#111111] block mb-1.5">Document Title *</label>
+              <label className="text-xs font-normal text-[#0b132b] block mb-1.5">Document Title *</label>
               <input
                 type="text"
                 required
                 value={docTitle}
                 onChange={(e) => setDocTitle(e.target.value)}
                 placeholder="e.g. Public Liability Policy 2026/27"
-                className="w-full px-3.5 py-2.5 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] text-white text-sm focus:border-brand-electric focus:outline-none"
+                className="w-full px-3.5 py-2.5 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] text-white text-sm focus:border-brand-electric focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="text-xs font-normal text-[#111111] block mb-1.5">Category *</label>
+              <label className="text-xs font-normal text-[#0b132b] block mb-1.5">Category *</label>
               <select
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
-                className="w-full px-3.5 py-2.5 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] text-white text-sm focus:border-brand-electric focus:outline-none"
+                className="w-full px-3.5 py-2.5 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] text-white text-sm focus:border-brand-electric focus:outline-none"
               >
                 <option value="INSURANCE">Insurance</option>
                 <option value="ACCREDITATIONS">Accreditations</option>
@@ -190,81 +190,81 @@ export function DocumentUploadModal({
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div>
-              <label className="text-xs font-normal text-[#111111] block mb-1.5">Insurer / Awarding Body</label>
+              <label className="text-xs font-normal text-[#0b132b] block mb-1.5">Insurer / Awarding Body</label>
               <input
                 type="text"
                 value={insurer}
                 onChange={(e) => setInsurer(e.target.value)}
                 placeholder="e.g. AXA Insurance / NICEIC"
-                className="w-full px-3.5 py-2.5 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] text-white text-sm focus:border-brand-electric focus:outline-none"
+                className="w-full px-3.5 py-2.5 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] text-white text-sm focus:border-brand-electric focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="text-xs font-normal text-[#111111] block mb-1.5">Policy / Reg Number</label>
+              <label className="text-xs font-normal text-[#0b132b] block mb-1.5">Policy / Reg Number</label>
               <input
                 type="text"
                 value={policyNumber}
                 onChange={(e) => setPolicyNumber(e.target.value)}
                 placeholder="e.g. POL-8921-2026"
-                className="w-full px-3.5 py-2.5 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] text-white text-sm focus:border-brand-electric focus:outline-none"
+                className="w-full px-3.5 py-2.5 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] text-white text-sm focus:border-brand-electric focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="text-xs font-normal text-[#111111] block mb-1.5">Cover Limit (£)</label>
+              <label className="text-xs font-normal text-[#0b132b] block mb-1.5">Cover Limit (£)</label>
               <input
                 type="number"
                 value={coverLimit}
                 onChange={(e) => setCoverLimit(e.target.value)}
                 placeholder="e.g. 5000000"
-                className="w-full px-3.5 py-2.5 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] text-white text-sm focus:border-brand-electric focus:outline-none"
+                className="w-full px-3.5 py-2.5 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] text-white text-sm focus:border-brand-electric focus:outline-none"
               />
             </div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="text-xs font-normal text-[#111111] block mb-1.5">Issue Date</label>
+              <label className="text-xs font-normal text-[#0b132b] block mb-1.5">Issue Date</label>
               <input
                 type="date"
                 value={issueDate}
                 onChange={(e) => setIssueDate(e.target.value)}
-                className="w-full px-3.5 py-2.5 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] text-white text-sm focus:border-brand-electric focus:outline-none"
+                className="w-full px-3.5 py-2.5 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] text-white text-sm focus:border-brand-electric focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="text-xs font-normal text-[#111111] block mb-1.5">Expiry Date (if applicable)</label>
+              <label className="text-xs font-normal text-[#0b132b] block mb-1.5">Expiry Date (if applicable)</label>
               <input
                 type="date"
                 value={expiryDate}
                 onChange={(e) => setExpiryDate(e.target.value)}
-                className="w-full px-3.5 py-2.5 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] text-white text-sm focus:border-brand-electric focus:outline-none"
+                className="w-full px-3.5 py-2.5 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] text-white text-sm focus:border-brand-electric focus:outline-none"
               />
             </div>
           </div>
 
           <div>
-            <label className="text-xs font-normal text-[#111111] block mb-1.5">Notes &amp; Scope Summary</label>
+            <label className="text-xs font-normal text-[#0b132b] block mb-1.5">Notes &amp; Scope Summary</label>
             <textarea
               rows={2}
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
               placeholder="Add optional notes, cover endorsements, or certificate scope..."
-              className="w-full px-3.5 py-2 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] text-white text-sm focus:border-brand-electric focus:outline-none"
+              className="w-full px-3.5 py-2 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] text-white text-sm focus:border-brand-electric focus:outline-none"
             />
           </div>
 
-          <p className="text-xs text-[#6D6D68] font-light">
+          <p className="text-xs text-[#566378] font-light">
             We will store this record securely in your Document Vault and notify you in advance before expiry.
           </p>
 
-          <div className="flex items-center justify-end gap-3 pt-4 border-t border-[#E8E8E5]">
+          <div className="flex items-center justify-end gap-3 pt-4 border-t border-[#E4E7ED]">
             <button
               type="button"
               onClick={onClose}
-              className="px-4 py-2.5 rounded-lg border border-[#E8E8E5] text-sm font-normal text-[#111111] hover:text-white hover:bg-[#FAFAF8] transition-colors"
+              className="px-4 py-2.5 rounded-lg border border-[#E4E7ED] text-sm font-normal text-[#0b132b] hover:text-white hover:bg-[#FBFBFA] transition-colors"
             >
               Cancel
             </button>

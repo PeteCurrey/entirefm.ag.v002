@@ -10,7 +10,7 @@ import { ToolCrossLinks } from '@/components/contractor-tools/ToolCrossLinks';
 import type { ChecklistSection } from '@/components/contractor-tools/ChecklistEngine';
 
 export const metadata: Metadata = generateRouteMetadata('/contractor-tools/contractor-document-checklist', {
-  title: 'Contractor Document Checklist — What to Keep Current | EntireFM',
+  title: 'Contractor Document Checklist — What to Keep Current | TAFM',
   description:
     'A practical mobile-friendly document checklist for UK contractors covering insurance, qualifications, RAMS, COSHH, certifications and site evidence. Distinguishes legal duties from best practice.',
 });

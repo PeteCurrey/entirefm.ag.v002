@@ -3,7 +3,7 @@
  * ==================================
  * WHAT THESE ARE, AND WHAT THEY ARE NOT
  * -------------------------------------
- * These are anonymised profiles of the *kinds* of estate EntireFM maintains
+ * These are anonymised profiles of the *kinds* of estate TAFM maintains
  * and how the work is approached on each. They are not client case studies.
  *
  * That distinction is deliberate and it is a constraint, not a style choice:

@@ -1,10 +1,10 @@
-# EntireFM Case Study & Project Standard
+# TAFM Case Study & Project Standard
 
 ## 1. Case Study Editorial Structure
-Every case study published on EntireFM.com must follow this factual narrative:
+Every case study published on tafm.co.uk must follow this factual narrative:
 1. **The Estate & Operational Context**: Building type, square footage / layout profile, and operational constraints (e.g. trading hours, out-of-hours access).
 2. **The Operational Challenge**: What engineering or management failure existed (e.g. disjointed contractors, lack of statutory asset hierarchy, recurrent HVAC tripping).
-3. **The Technical Approach**: What EntireFM physically performed (e.g. Uniclass 2015 asset logging, CIBSE Guide M scheduled testing, primary chiller compressor overhaul).
+3. **The Technical Approach**: What TAFM physically performed (e.g. Uniclass 2015 asset logging, CIBSE Guide M scheduled testing, primary chiller compressor overhaul).
 4. **The Verifiable Outcome**: Factual operational improvements (e.g. single consolidated PPM calendar, restored statutory EICR certification, zero unplanned trading outages).
 
 ## 2. Permitted Client Presentation

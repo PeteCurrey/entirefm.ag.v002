@@ -1,10 +1,10 @@
 # [SUPERSEDED & DEPRECATED] PHASE 09 — PRODUCTION LAUNCH REPORT
 > [!CAUTION]
 > **SUPERSEDED BY PHASE 09R**: This document was created prematurely prior to rendered-page data audit and does not reflect true live production validation state.
-> For true remediation and actual implementation verification, refer to [`/docs/qa/PHASE-09R-REMEDIATION-REPORT.md`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/qa/PHASE-09R-REMEDIATION-REPORT.md) and [`/docs/qa/IMPLEMENTATION-TRUTH.md`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/qa/IMPLEMENTATION-TRUTH.md).
+> For true remediation and actual implementation verification, refer to [`/docs/qa/PHASE-09R-REMEDIATION-REPORT.md`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/qa/PHASE-09R-REMEDIATION-REPORT.md) and [`/docs/qa/IMPLEMENTATION-TRUTH.md`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/qa/IMPLEMENTATION-TRUTH.md).
 > Current Status: `READY_FOR_REPEAT_PHASE_08_LAUNCH_AUDIT` (NOT `PRODUCTION_LIVE_AND_VALIDATED`).
 
-## EntireFM SEO Recovery Rebuild
+## TAFM SEO Recovery Rebuild
 **Original Date:** 2026-08-22 17:50:00 UTC  
 **Superseded Date:** 2026-08-22 18:40:00 UTC  
 **Status:** `SUPERSEDED_BY_PHASE_09R`  
@@ -38,7 +38,7 @@
 ══════════════════════════════════════════════════════════════
 ```
 
-Full route-by-route evidence recorded in [`/docs/migration/PRODUCTION-HISTORIC-ROUTE-VALIDATION.csv`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/migration/PRODUCTION-HISTORIC-ROUTE-VALIDATION.csv).
+Full route-by-route evidence recorded in [`/docs/migration/PRODUCTION-HISTORIC-ROUTE-VALIDATION.csv`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/migration/PRODUCTION-HISTORIC-ROUTE-VALIDATION.csv).
 
 ---
 
@@ -63,7 +63,7 @@ All 3 primary London landing pages and the complete regional sub-cluster operate
 * **301 Redirects Passing:** 0 (Direct 200 preserve preferred)
 * **Unmapped URLs:** 0
 * **Broken Destinations:** 0
-* Recorded in [`/docs/migration/PRODUCTION-CURRENT-URL-VALIDATION.csv`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/docs/migration/PRODUCTION-CURRENT-URL-VALIDATION.csv).
+* Recorded in [`/docs/migration/PRODUCTION-CURRENT-URL-VALIDATION.csv`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/docs/migration/PRODUCTION-CURRENT-URL-VALIDATION.csv).
 
 ---
 

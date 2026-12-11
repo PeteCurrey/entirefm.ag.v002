@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CEO COMMAND — EXECUTIVE BRIEF GENERATOR (Phase 0I)
+ * TAFM CEO COMMAND — EXECUTIVE BRIEF GENERATOR (Phase 0I)
  * ============================================================
  * On-demand executive brief. Sections are populated from canonical
  * domain services. Empty domains are stated concisely as NO_DATA.
@@ -13,6 +13,7 @@ import { getFinanceKPISummary, detectBillingLeakage } from '../finance';
 import { listActiveSLARisks } from '../work';
 import { listAIRuns } from '../ai';
 import { getPlatformIntegrationStates, summariseIntegrations } from '../platform/integrations';
+import { SYSTEM_SCOPE } from '@/server/identity/scope';
 
 export interface BriefSection {
   title: string;
@@ -53,7 +54,7 @@ export async function generateExecutiveBrief(): Promise<ExecutiveBrief> {
   try {
     const [openWOs, slaRisks] = await Promise.all([
       getCount('work_orders', 'status=in.(OPEN,IN_PROGRESS,ASSIGNED)'),
-      listActiveSLARisks().then(r => r.length).catch(() => 0),
+      listActiveSLARisks(SYSTEM_SCOPE).then(r => r.length).catch(() => 0),
     ]);
     sections.push({
       title: 'Operations',
@@ -92,8 +93,8 @@ export async function generateExecutiveBrief(): Promise<ExecutiveBrief> {
     const today = new Date().toISOString().split('T')[0];
     const in30 = new Date(Date.now() + 30 * 86400000).toISOString().split('T')[0];
     const [dueSoon, overdue] = await Promise.all([
-      getCount('maintenance_occurrences', `status=eq.SCHEDULED&scheduled_date=gte.${today}&scheduled_date=lte.${in30}`),
-      getCount('maintenance_occurrences', `status=eq.SCHEDULED&scheduled_date=lt.${today}`),
+      getCount('maintenance_occurrences', `status=eq.SCHEDULED&scheduled_date=gte.${encodeURIComponent(today)}&scheduled_date=lte.${encodeURIComponent(in30)}`),
+      getCount('maintenance_occurrences', `status=eq.SCHEDULED&scheduled_date=lt.${encodeURIComponent(today)}`),
     ]);
     sections.push({
       title: 'Planned Maintenance',

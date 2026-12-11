@@ -63,11 +63,11 @@ export function DroneDigitalTwinSection() {
             </div>
           </div>
 
-          {/* Visual 2: EntireCAFM 3D Site Workspace */}
+          {/* Visual 2: TAFM CAFM 3D Site Workspace */}
           <div className="relative rounded-sm overflow-hidden bg-slate-950 min-h-[400px] flex flex-col justify-end p-8 sm:p-10 shadow-md group">
             <Image
               src="/images/client-portal/entirecafm-site-360-workspace.png"
-              alt="EntireCAFM Site 360 3D spatial workspace"
+              alt="TAFM CAFM Site 360 3D spatial workspace"
               fill
               className="object-cover object-center filter brightness-[0.80] contrast-[1.05] transition-transform duration-700 group-hover:scale-105"
               sizes="(max-width: 1024px) 100vw, 50vw"
@@ -76,7 +76,7 @@ export function DroneDigitalTwinSection() {
 
             <div className="relative z-10 space-y-2 text-white">
               <span className="text-xs uppercase tracking-widest text-cyan-400 font-medium">
-                EntireCAFM Site 360 Workspace
+                TAFM CAFM Site 360 Workspace
               </span>
               <h3 className="text-xl sm:text-2xl font-light">
                 Connected Directly to Maintenance Work Orders

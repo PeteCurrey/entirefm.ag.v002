@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CONTRACTOR DOCUMENT BUILDER & EXPORT ENGINE
+ * TAFM CONTRACTOR DOCUMENT BUILDER & EXPORT ENGINE
  * =====================================================
  * CRUD lifecycle, draft management, signature capture, versioning,
  * photo attachments, and custom white-label branded PDF/HTML export generator.
@@ -184,8 +184,8 @@ export function renderBrandedDocumentHtml(
 
   const companyContactHtml = isEntireFm
     ? `<div style="font-size: 11px; color: #64748b; text-align: right;">
-         <div>EntireFM Operations Desk</div>
-         <div>enquiries@entirefm.com · www.entirefm.com</div>
+         <div>TAFM Operations Desk</div>
+         <div>enquiries@tafm.co.uk · www.tafm.co.uk</div>
        </div>`
     : `<div style="font-size: 11px; color: #64748b; text-align: right;">
          ${brand.phone ? `<div>Tel: ${brand.phone}</div>` : ''}
@@ -201,7 +201,7 @@ export function renderBrandedDocumentHtml(
       const displayVal = typeof val === 'boolean' ? (val ? '✓ Yes' : '✗ No') : (val || '—');
       return `
         <div style="margin-bottom: 12px; page-break-inside: avoid;">
-          <div style="font-size: 11px; font-weight: 600; color: #475569; margin-bottom: 3px;">${f.label}</div>
+          <div style="font-size: 11px; font-weight: 600; color: #566378; margin-bottom: 3px;">${f.label}</div>
           <div style="font-size: 12px; color: #0f172a; background: #f8fafc; padding: 8px 12px; border-radius: 6px; border: 1px solid #e2e8f0;">
             ${String(displayVal).replace(/\n/g, '<br/>')}
           </div>
@@ -211,7 +211,7 @@ export function renderBrandedDocumentHtml(
 
     return `
       <div style="margin-bottom: 24px; page-break-inside: avoid;">
-        <h3 style="font-size: 14px; font-weight: 700; color: #0f172a; border-bottom: 1px solid #cbd5e1; padding-bottom: 6px; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px;">
+        <h3 style="font-size: 14px; font-weight: 700; color: #0f172a; border-bottom: 1px solid #c4ccd8; padding-bottom: 6px; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px;">
           ${sec.title}
         </h3>
         ${fieldsHtml}
@@ -223,7 +223,7 @@ export function renderBrandedDocumentHtml(
   const signaturesHtml = doc.signatures && doc.signatures.length > 0
     ? `
       <div style="margin-top: 30px; page-break-inside: avoid;">
-        <h3 style="font-size: 14px; font-weight: 700; color: #0f172a; border-bottom: 1px solid #cbd5e1; padding-bottom: 6px; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px;">
+        <h3 style="font-size: 14px; font-weight: 700; color: #0f172a; border-bottom: 1px solid #c4ccd8; padding-bottom: 6px; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px;">
           Authorisation &amp; Signatures
         </h3>
         <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px;">
@@ -232,7 +232,7 @@ export function renderBrandedDocumentHtml(
               <div style="font-size: 12px; font-weight: 700; color: #0f172a;">${sig.name}</div>
               <div style="font-size: 10.5px; color: #64748b; margin-top: 2px;">Role: ${sig.role}</div>
               <div style="font-size: 10px; color: #0284c7; margin-top: 6px; font-family: monospace;">Signed: ${new Date(sig.signed_at).toLocaleString('en-GB')}</div>
-              <div style="margin-top: 8px; font-family: 'Brush Script MT', cursive, sans-serif; font-size: 18px; color: #0f172a; border-top: 1px dashed #cbd5e1; padding-top: 4px;">
+              <div style="margin-top: 8px; font-family: 'Brush Script MT', cursive, sans-serif; font-size: 18px; color: #0f172a; border-top: 1px dashed #c4ccd8; padding-top: 4px;">
                 ${sig.name}
               </div>
             </div>
@@ -246,7 +246,7 @@ export function renderBrandedDocumentHtml(
   const photosHtml = doc.photos && doc.photos.length > 0
     ? `
       <div style="margin-top: 30px; page-break-inside: avoid;">
-        <h3 style="font-size: 14px; font-weight: 700; color: #0f172a; border-bottom: 1px solid #cbd5e1; padding-bottom: 6px; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px;">
+        <h3 style="font-size: 14px; font-weight: 700; color: #0f172a; border-bottom: 1px solid #c4ccd8; padding-bottom: 6px; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px;">
           Worksite Photo Evidence
         </h3>
         <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px;">

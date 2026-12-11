@@ -75,11 +75,11 @@ export function SectorRiskCasebook({
                     </p>
                   </div>
 
-                  {/* Column 3: EntireFM Engineering Mitigation */}
+                  {/* Column 3: TAFM Engineering Mitigation */}
                   <div className="lg:col-span-4 space-y-2 bg-slate-900 text-white p-5 rounded-sm border border-slate-800">
                     <span className="text-[10.5px] uppercase tracking-wider text-emerald-400 font-light flex items-center gap-1.5">
                       <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-                      EntireFM Engineered Response
+                      TAFM Engineered Response
                     </span>
                     <p className="text-xs sm:text-sm text-slate-300 font-light leading-relaxed">
                       {c.solution}

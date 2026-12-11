@@ -14,8 +14,8 @@ export function AnalyticsTopNavButton() {
       href="/admin/analytics"
       className={`relative flex h-8 w-8 items-center justify-center rounded-[8px] border transition-all shadow-[0_1px_2px_rgba(0,0,0,0.02)] ${
         isActive
-          ? 'border-[#FF3E9D] bg-[#FFF5F9] text-[#FF3E9D]'
-          : 'border-[#E4E4E1] bg-[#F5F5F3] text-[#686866] hover:bg-white hover:text-[#101010] hover:border-[#D1D1CD]'
+          ? 'border-[#FF9440] bg-[#FFF5F9] text-[#FF9440]'
+          : 'border-[#E4E7ED] bg-[#F7F7F6] text-[#686866] hover:bg-white hover:text-[#101010] hover:border-[#D1D1CD]'
       }`}
       aria-label="Open website analytics"
       title="Website Analytics"

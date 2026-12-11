@@ -1,9 +1,9 @@
 /**
- * ENTIREFM SUPPLIER SUPABASE AUTH & LIFECYCLE TEST SUITE
+ * TAFM SUPPLIER SUPABASE AUTH & LIFECYCLE TEST SUITE
  * =======================================================
  * Proves:
  * 1. Supabase Auth is canonical credential & authentication authority
- * 2. EntireFM stores ZERO supplier passwords or password hashes
+ * 2. TAFM stores ZERO supplier passwords or password hashes
  * 3. User Registration creates/links Supabase Auth user to Supplier Domain User
  * 4. Organisation Setup with duplicate safeguards
  * 5. Blank Application Draft generation (no mock data)
@@ -60,7 +60,7 @@ function assert(condition: boolean, testName: string, detail?: string) {
 
 async function runTests() {
   console.log('\n══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER SUPABASE AUTH & LIFECYCLE TEST SUITE');
+  console.log('  TAFM SUPPLIER SUPABASE AUTH & LIFECYCLE TEST SUITE');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   // Test 1: Zero Application Password Storage Audit

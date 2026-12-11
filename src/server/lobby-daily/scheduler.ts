@@ -1,5 +1,5 @@
 /**
- * ENTIREFM THE LOBBY DAILY — AUTOMATED SCHEDULER & DISPATCH ENGINE
+ * TAFM THE LOBBY DAILY — AUTOMATED SCHEDULER & DISPATCH ENGINE
  * =================================================================
  * Orchestrates the daily morning publishing timeline:
  * - 04:30 Europe/London: Harvest & score candidates

@@ -12,8 +12,8 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** EntireFM | What is Facilities Management
-* **Historic Meta Description:** EntireFM is a leading provider of facilities management. What is facilities management? 
+* **Historic Title:** TAFM | What is Facilities Management
+* **Historic Meta Description:** TAFM is a leading provider of facilities management. What is facilities management? 
 * **Historic H1:** What is Facilities Management?
 * **Historic Search Intent:** Target primary commercial and local queries around .
 

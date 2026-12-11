@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — TEST SUITE
+ * TAFM LIVE INTELLIGENCE PLATFORM — TEST SUITE
  * =================================================
  * Unit tests verifying taxonomy classification, CPV mapping,
  * jurisdiction assignment, event deduplication clustering,
@@ -146,7 +146,7 @@ describe('OpportunityStore', () => {
       status: 'awarded',
       officialNoticeUrl: 'https://find-tender.service.gov.uk/2',
       awardDetails: {
-        supplierName: 'EntireFM Ltd',
+        supplierName: 'TAFM Ltd',
         awardedValue: '£4,200,000',
         awardedDate: new Date().toISOString(),
       },
@@ -160,6 +160,6 @@ describe('OpportunityStore', () => {
 
     const awards = store.getContractAwards();
     assert.equal(awards.length, 1);
-    assert.equal(awards[0].awardDetails?.supplierName, 'EntireFM Ltd');
+    assert.equal(awards[0].awardDetails?.supplierName, 'TAFM Ltd');
   });
 });

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM FIELD REPORTING ENGINE — ASSET REGISTER SYNC
+ * TAFM FIELD REPORTING ENGINE — ASSET REGISTER SYNC
  * =======================================================
  * Creates and updates canonical CAFM assets from field survey schedules.
  * Ensures emergency lighting / fire call point surveys directly populate
@@ -29,7 +29,7 @@ export async function syncEmergencyLightingAssets(
 
     // Check if asset already exists for this site by asset_reference
     const { data: existingAssets } = await dbQuery<any[]>(
-      `assets?site_id=eq.${siteId}&asset_reference=eq.${encodeURIComponent(row.asset_reference)}&limit=1`
+      `assets?site_id=eq.${encodeURIComponent(siteId)}&asset_reference=eq.${encodeURIComponent(row.asset_reference)}&limit=1`
     );
 
     const assetPayload = {
@@ -56,7 +56,7 @@ export async function syncEmergencyLightingAssets(
 
     if (existingAssets && existingAssets.length > 0) {
       const existing = existingAssets[0];
-      await dbQuery(`assets?id=eq.${existing.id}`, {
+      await dbQuery(`assets?id=eq.${encodeURIComponent(existing.id)}`, {
         method: 'PATCH',
         body: assetPayload,
       });

@@ -16,7 +16,7 @@ import {
   CheckCircle2,
 } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Commercial Operations & Pipeline Control | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Commercial Operations & Pipeline Control | TAFM Admin' };
 
 export default async function CommercialOverviewPage() {
   const metrics = await getCommercialDashboardMetrics();
@@ -31,7 +31,7 @@ export default async function CommercialOverviewPage() {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <span className="text-[11px] uppercase tracking-widest text-pink-400 font-light">
+          <span className="text-[11px] uppercase tracking-widest text-brand-electric-bright font-light">
             COMMERCIAL PIPELINE &amp; SALES OPERATIONS
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Commercial Control Centre</h1>
@@ -42,7 +42,7 @@ export default async function CommercialOverviewPage() {
         <div className="flex items-center gap-2">
           <Link
             href="/admin/commercial/pipeline"
-            className="text-xs bg-pink-600 hover:bg-pink-500 text-white font-light px-3.5 py-2 rounded-lg flex items-center gap-1.5 shadow-sm transition-colors"
+            className="text-xs bg-brand-indigo hover:bg-brand-electric text-white font-light px-3.5 py-2 rounded-lg flex items-center gap-1.5 shadow-sm transition-colors"
           >
             <Briefcase className="h-3.5 w-3.5" /> Pipeline Board
           </Link>
@@ -64,7 +64,7 @@ export default async function CommercialOverviewPage() {
 
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
           <div className="text-zinc-500 text-[10px] uppercase font-medium">PROPOSALS OUT</div>
-          <div className="mt-1 text-xl font-light text-pink-400">{metrics.proposalsOutCount}</div>
+          <div className="mt-1 text-xl font-light text-brand-electric-bright">{metrics.proposalsOutCount}</div>
         </div>
 
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
@@ -84,7 +84,7 @@ export default async function CommercialOverviewPage() {
 
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
           <div className="text-zinc-500 text-[10px] uppercase font-medium">PIPELINE VALUE</div>
-          <div className="mt-1 text-xl font-light text-purple-400">
+          <div className="mt-1 text-xl font-light text-brand-electric-bright">
             {metrics.totalPipelineValueGbp > 0 ? `£${metrics.totalPipelineValueGbp.toLocaleString()}` : 'NO DATA YET'}
           </div>
         </div>
@@ -101,7 +101,7 @@ export default async function CommercialOverviewPage() {
               </h3>
               <Link
                 href="/admin/commercial/tasks"
-                className="text-xs text-pink-400 hover:text-pink-300 font-light"
+                className="text-xs text-brand-electric-bright hover:text-brand-purple font-light"
               >
                 View all tasks &rarr;
               </Link>
@@ -155,9 +155,9 @@ export default async function CommercialOverviewPage() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             <Link
               href="/admin/commercial/pipeline"
-              className="p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:border-pink-500/40 transition-all block group"
+              className="p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:border-brand-electric/40 transition-all block group"
             >
-              <h4 className="text-xs font-normal text-white group-hover:text-pink-300 flex items-center gap-1">
+              <h4 className="text-xs font-normal text-white group-hover:text-brand-purple flex items-center gap-1">
                 Commercial Pipeline <ArrowRight className="h-3 w-3" />
               </h4>
               <p className="text-[11px] text-zinc-400 mt-1">Stage tracking from Discovery to Tender and Won.</p>
@@ -174,7 +174,7 @@ export default async function CommercialOverviewPage() {
             </Link>
 
             <Link
-              href="/admin/commercial/proposals"
+              href="/admin/commercial/quotes"
               className="p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:border-emerald-500/40 transition-all block group"
             >
               <h4 className="text-xs font-normal text-white group-hover:text-emerald-300 flex items-center gap-1">
@@ -194,7 +194,7 @@ export default async function CommercialOverviewPage() {
               </h3>
               <Link
                 href="/admin/commercial/pipeline"
-                className="text-xs text-pink-400 hover:text-pink-300 font-light"
+                className="text-xs text-brand-electric-bright hover:text-brand-purple font-light"
               >
                 View Pipeline &rarr;
               </Link>
@@ -215,7 +215,7 @@ export default async function CommercialOverviewPage() {
                       </div>
                     </div>
                     <div className="text-right">
-                      <span className="text-[10px] uppercase px-2 py-0.5 rounded bg-zinc-800 text-pink-400 font-light">
+                      <span className="text-[10px] uppercase px-2 py-0.5 rounded bg-zinc-800 text-brand-electric-bright font-light">
                         {opp.stage}
                       </span>
                       <div className="text-[11px] font-normal text-zinc-300 mt-1">

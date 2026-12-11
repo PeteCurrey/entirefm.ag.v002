@@ -88,7 +88,7 @@ export function ServiceRequestsPageClient({ initialRequests }: Props) {
                 ? 'bg-rose-50 text-rose-700 border border-rose-200'
                 : row.priority === 'P2_HIGH'
                 ? 'bg-amber-50 text-amber-700 border border-amber-200'
-                : 'bg-[#FAFAF8] text-[#686866] border border-[#E4E4E1]'
+                : 'bg-[#FBFBFA] text-[#686866] border border-[#E4E7ED]'
             }`}
           >
             {row.priority}
@@ -105,8 +105,8 @@ export function ServiceRequestsPageClient({ initialRequests }: Props) {
             row.status === 'NEW'
               ? 'bg-blue-50 text-blue-700 border border-blue-200'
               : row.status === 'TRIAGED'
-              ? 'bg-purple-50 text-purple-700 border border-purple-200'
-              : 'bg-[#FAFAF8] text-[#686866] border border-[#E4E4E1]'
+              ? 'bg-brand-tint-50 text-brand-electric-ink border border-brand-tint-200'
+              : 'bg-[#FBFBFA] text-[#686866] border border-[#E4E7ED]'
           }`}
         >
           {row.status}
@@ -170,15 +170,15 @@ export function ServiceRequestsPageClient({ initialRequests }: Props) {
       {/* Create Service Request Modal */}
       {isModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/40 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-[#FFFFFF] rounded-[12px] border border-[#E4E4E1] max-w-lg w-full p-6 space-y-4 shadow-2xl animate-in zoom-in-95 duration-150">
-            <div className="flex items-center justify-between pb-3 border-b border-[#E4E4E1]">
+          <div className="bg-[#FFFFFF] rounded-[12px] border border-[#E4E7ED] max-w-lg w-full p-6 space-y-4 shadow-2xl animate-in zoom-in-95 duration-150">
+            <div className="flex items-center justify-between pb-3 border-b border-[#E4E7ED]">
               <div>
                 <h3 className="text-base font-light text-[#101010]">Log Service Request</h3>
                 <p className="text-xs text-[#686866]">
                   Record an inbound helpdesk fault or client request for triage and assignment.
                 </p>
               </div>
-              <button onClick={() => setIsModalOpen(false)} className="text-[#9B9B97] hover:text-[#101010]">
+              <button onClick={() => setIsModalOpen(false)} className="text-[#8B96A7] hover:text-[#101010]">
                 <X className="h-4 w-4" />
               </button>
             </div>
@@ -198,7 +198,7 @@ export function ServiceRequestsPageClient({ initialRequests }: Props) {
                   value={form.title}
                   onChange={(e) => set('title', e.target.value)}
                   placeholder="e.g. Heating failure — 2nd floor east wing"
-                  className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                 />
               </div>
 
@@ -210,7 +210,7 @@ export function ServiceRequestsPageClient({ initialRequests }: Props) {
                   value={form.description}
                   onChange={(e) => set('description', e.target.value)}
                   placeholder="Describe the reported fault or request in detail..."
-                  className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none resize-none"
+                  className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none resize-none"
                 />
               </div>
 
@@ -220,7 +220,7 @@ export function ServiceRequestsPageClient({ initialRequests }: Props) {
                   <select
                     value={form.priority}
                     onChange={(e) => set('priority', e.target.value)}
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   >
                     <option value="P1_CRITICAL">P1 Critical</option>
                     <option value="P2_HIGH">P2 High</option>
@@ -234,7 +234,7 @@ export function ServiceRequestsPageClient({ initialRequests }: Props) {
                   <select
                     value={form.source}
                     onChange={(e) => set('source', e.target.value)}
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   >
                     <option value="ADMIN_DESK">Admin Desk</option>
                     <option value="CLIENT_PORTAL">Client Portal</option>
@@ -246,7 +246,7 @@ export function ServiceRequestsPageClient({ initialRequests }: Props) {
                 </div>
               </div>
 
-              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4E4E1]">
+              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4E7ED]">
                 <Button variant="secondary" size="sm" onClick={() => setIsModalOpen(false)}>
                   Cancel
                 </Button>

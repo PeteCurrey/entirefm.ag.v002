@@ -67,7 +67,7 @@ export function TemplateCommunityAdmin() {
         <div className="flex items-center justify-between mb-8 pb-4 border-b border-white/10">
           <div>
             <span className="text-xs font-bold uppercase tracking-wider text-rose-400">
-              EntireFM Staff Operations
+              TAFM Staff Operations
             </span>
             <h1 className="text-2xl font-bold text-white mt-1">Community Moderation & Editorial Desk</h1>
           </div>

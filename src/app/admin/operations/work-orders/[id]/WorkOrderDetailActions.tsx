@@ -82,10 +82,10 @@ export function WorkOrderDetailActions({ workOrderId, workOrderNumber, currentSt
 
   return (
     <>
-      <div className="flex flex-wrap items-center justify-between gap-3 pt-2 pb-4 border-b border-[#E8E8E5]">
+      <div className="flex flex-wrap items-center justify-between gap-3 pt-2 pb-4 border-b border-[#E4E7ED]">
         <Link
           href="/admin/operations/work-orders"
-          className="inline-flex items-center gap-1.5 text-xs text-[#6D6D68] hover:text-[#111111] transition-colors"
+          className="inline-flex items-center gap-1.5 text-xs text-[#566378] hover:text-[#0b132b] transition-colors"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
           Back to Work Orders
@@ -95,27 +95,27 @@ export function WorkOrderDetailActions({ workOrderId, workOrderNumber, currentSt
           {/* Contextual Workflow: Create Quote */}
           <Link
             href={`/admin/commercial/quotes?create=true&workOrderId=${encodeURIComponent(workOrderId)}&ref=${encodeURIComponent(workOrderNumber)}`}
-            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium text-[#111111] bg-white hover:bg-[#F5F5F3] border border-[#E8E8E5] shadow-2xs transition-all hover:-translate-y-0.5"
+            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium text-[#0b132b] bg-white hover:bg-[#F7F7F6] border border-[#E4E7ED] shadow-2xs transition-all hover:-translate-y-0.5"
             title="Create a proposal or variation quote for this work order"
           >
-            <FileText className="h-3.5 w-3.5 text-[#EA580C]" />
+            <FileText className="h-3.5 w-3.5 text-[#FF7A00]" />
             <span>Create Quote</span>
           </Link>
 
           {/* Contextual Workflow: Create Invoice */}
           <Link
             href={`/admin/finance/client-invoices?create=true&workOrderId=${encodeURIComponent(workOrderId)}&ref=${encodeURIComponent(workOrderNumber)}`}
-            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium text-white bg-[#EA580C] hover:bg-[#C2410C] shadow-2xs transition-all hover:-translate-y-0.5"
+            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium text-white bg-[#FF7A00] hover:bg-[#E86A00] shadow-2xs transition-all hover:-translate-y-0.5"
             title="Generate client billing invoice for this work order"
           >
             <Receipt className="h-3.5 w-3.5" />
             <span>Create Invoice</span>
           </Link>
 
-          <div className="h-4 w-px bg-[#E8E8E5] mx-1" />
+          <div className="h-4 w-px bg-[#E4E7ED] mx-1" />
 
           {/* Status Changer */}
-          <div className="flex items-center gap-1.5 bg-white border border-[#E8E8E5] px-2.5 py-1 rounded-lg shadow-2xs">
+          <div className="flex items-center gap-1.5 bg-white border border-[#E4E7ED] px-2.5 py-1 rounded-lg shadow-2xs">
             <span className="text-[11px] text-[#9A9A95] uppercase tracking-wider font-medium">
               Status:
             </span>
@@ -123,15 +123,15 @@ export function WorkOrderDetailActions({ workOrderId, workOrderNumber, currentSt
               value={status}
               disabled={isUpdatingStatus}
               onChange={(e) => handleStatusChange(e.target.value)}
-              className="bg-transparent text-xs text-[#111111] font-medium border-0 outline-none cursor-pointer focus:ring-0"
+              className="bg-transparent text-xs text-[#0b132b] font-medium border-0 outline-none cursor-pointer focus:ring-0"
             >
               {STATUS_OPTIONS.map((opt) => (
-                <option key={opt.value} value={opt.value} className="bg-white text-[#111111]">
+                <option key={opt.value} value={opt.value} className="bg-white text-[#0b132b]">
                   {opt.label}
                 </option>
               ))}
             </select>
-            {isUpdatingStatus && <Loader2 className="h-3 w-3 animate-spin text-[#EA580C]" />}
+            {isUpdatingStatus && <Loader2 className="h-3 w-3 animate-spin text-[#FF7A00]" />}
             {statusSuccess && <CheckCircle2 className="h-3 w-3 text-emerald-600" />}
           </div>
 
@@ -165,13 +165,13 @@ export function WorkOrderDetailActions({ workOrderId, workOrderNumber, currentSt
                 <AlertTriangle className="h-5 w-5" />
               </div>
               <div>
-                <h3 className="text-sm font-medium text-[#111111]">Delete Work Order</h3>
+                <h3 className="text-sm font-medium text-[#0b132b]">Delete Work Order</h3>
                 <p className="text-xs text-zinc-400">{workOrderNumber}</p>
               </div>
             </div>
 
             <p className="text-xs text-zinc-300 leading-relaxed">
-              Are you sure you want to delete work order <span className="text-[#111111] font-medium">{workOrderNumber}</span>?
+              Are you sure you want to delete work order <span className="text-[#0b132b] font-medium">{workOrderNumber}</span>?
               This will permanently remove the record and unlink any related activities. This action cannot be undone.
             </p>
 

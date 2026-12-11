@@ -1,4 +1,4 @@
-# EntireFM 90-Day Organic Growth & Search Remediation Plan
+# TAFM 90-Day Organic Growth & Search Remediation Plan
 
 ## Phase 1: Weeks 1–2 (Technical & Indexation Baseline Verification)
 - [x] Consolidate Edge Proxy and Middleware in `src/proxy.ts` (Next.js 16 compliant).

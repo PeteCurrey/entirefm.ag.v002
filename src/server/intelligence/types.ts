@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — TYPE DEFINITIONS
+ * TAFM LIVE INTELLIGENCE PLATFORM — TYPE DEFINITIONS
  * =======================================================
  * Canonical data structures for multi-source ingestion, authority tiers,
  * legal status, devolved UK jurisdictions, event deduplication,

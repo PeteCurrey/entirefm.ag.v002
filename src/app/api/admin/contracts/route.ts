@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { listContracts, createContract } from '@/server/estate';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export async function GET(request: NextRequest) {
   try {
@@ -8,6 +9,10 @@ export async function GET(request: NextRequest) {
     if (!session) {
       return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'estate:read');
+    if (permissionDenied) return permissionDenied;
+
     const { searchParams } = new URL(request.url);
     const clientAccountId = searchParams.get('clientAccountId') || undefined;
     const contracts = await listContracts(clientAccountId);
@@ -23,6 +28,9 @@ export async function POST(request: NextRequest) {
     if (!session) {
       return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'estate:write');
+    if (permissionDenied) return permissionDenied;
 
     const body = await request.json();
     const {

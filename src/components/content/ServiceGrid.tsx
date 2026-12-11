@@ -68,7 +68,7 @@ function CardBackdrop({ imageKey }: { imageKey: string }) {
         className="absolute inset-0 transition-opacity duration-[900ms] ease-brand group-hover:opacity-90"
         style={{
           background:
-            'linear-gradient(to top, rgba(11,18,32,.95) 12%, rgba(11,18,32,.74) 52%, rgba(11,18,32,.54) 100%)',
+            'linear-gradient(to top, rgba(11,19,43,.95) 12%, rgba(11,19,43,.74) 52%, rgba(11,19,43,.54) 100%)',
         }}
       />
     </span>
@@ -467,7 +467,7 @@ export function LocationGrid() {
               National coverage, run as regional operations
             </h2>
             <p className="mt-3 sm:mt-4 text-sm sm:text-[15px] leading-relaxed text-brand-mist/60">
-              EntireFM runs nationally through regional operations, with mobile engineering
+              TAFM runs nationally through regional operations, with mobile engineering
               teams working to each area. What makes a city page useful is knowing how buildings
               there actually operate — not a postcode on a letterhead.
             </p>

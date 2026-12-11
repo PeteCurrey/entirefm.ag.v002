@@ -1,4 +1,4 @@
-# EntireFM Pre-Launch SEO Scorecard & Quality Gate
+# TAFM Pre-Launch SEO Scorecard & Quality Gate
 
 > **Document:** `/docs/seo-rebuild/PRE-LAUNCH-SEO-SCORECARD.md`  
 > **Phase:** 02P — Quality Assurance & Risk Mitigation  

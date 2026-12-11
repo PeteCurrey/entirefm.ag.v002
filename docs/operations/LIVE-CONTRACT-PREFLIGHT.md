@@ -1,7 +1,7 @@
 # EntireOperations Live Contract Control & Operations Preflight Reconciliation
 
 ## Executive Summary
-This document reconciles all existing operational primitives in EntireCAFM and maps them to the **Phase 7 Live Contract Control Centre, Operational Health & Exception Management** engine with **zero duplicate models**.
+This document reconciles all existing operational primitives in TAFM CAFM and maps them to the **Phase 7 Live Contract Control Centre, Operational Health & Exception Management** engine with **zero duplicate models**.
 
 ---
 
@@ -15,7 +15,7 @@ This document reconciles all existing operational primitives in EntireCAFM and m
 | **PPM Control & Evidence Gates** | `PPMPlan`, `PPMTask`<br>`src/server/estate/index.ts` | **EXTEND** | **NO** | Reuses existing SFG20 PPM routines; enforces evidence gates (readings, photos, engineer notes) before completion. |
 | **Reactive Triage & Repeat Issues** | `ServiceRequest`, `WorkOrder`<br>`src/server/work/index.ts` | **EXTEND** | **NO** | Implements automated recurring failure detection on same asset/location over 60-day windows. |
 | **Defects & Remedial Lineage** | `Defect`, `Quote`<br>`src/server/commercial/index.ts` | **EXTEND** | **NO** | Retains full chain: WorkOrder &rarr; Defect &rarr; Quote &rarr; Client Approval &rarr; Remedial WorkOrder &rarr; Evidence. |
-| **Compliance Evidence Monitoring** | `ComplianceObligation`<br>`src/server/compliance/index.ts` | **EXTEND** | **NO** | Categorises responsibilities (EntireFM, Client, Landlord, Third Party) and tracks certificate review schedules. |
+| **Compliance Evidence Monitoring** | `ComplianceObligation`<br>`src/server/compliance/index.ts` | **EXTEND** | **NO** | Categorises responsibilities (TAFM, Client, Landlord, Third Party) and tracks certificate review schedules. |
 | **Contractor & Supply Chain QA** | `Contractor`, `Engineer`<br>`src/server/supply-chain/index.ts` | **EXTEND** | **NO** | Component performance metrics (acceptance, attendance, completion, evidence rejection) with low-sample safeguards. |
 | **Cost & Commitment Exceptions** | `CommercialSummary`, `Quote`<br>`src/server/commercial/index.ts` | **EXTEND** | **NO** | Monitors committed vs actual costs, unapproved quote ageing, and cost variances against configured contract baselines. |
 | **Client Actions Register** | `commercial_tasks`<br>`src/server/commercial/pipeline.ts` | **EXTEND** | **NO** | Centralises quote approvals, access authorizations, and document requests awaiting client action. |

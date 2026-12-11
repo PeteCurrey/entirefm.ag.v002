@@ -4,7 +4,7 @@ import { listDefects } from '@/server/field';
 import { DefectsPageClient } from './DefectsPageClient';
 
 export const metadata: Metadata = {
-  title: 'Defects & Remedial Actions | EntireFM Operations',
+  title: { absolute: 'Defects & Remedial Actions | TAFM Operations' },
   description: 'Physical flaws, safety hazards, and statutory non-compliances logged from field observations.',
 };
 

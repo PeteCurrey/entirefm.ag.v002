@@ -44,7 +44,7 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
     name: content.location || slug.charAt(0).toUpperCase() + slug.slice(1),
     region: 'United Kingdom',
     tier: 2,
-    email: `${slug}@entirefm.com`,
+    email: `${slug}@tafm.co.uk`,
     tagline: `Facilities Management & Technical Engineering in ${content.location || slug}`,
     metaDescription: content.metaDescription,
     districts: ['Central Commercial District', 'Business Parks', 'Industrial Corridors', 'Logistics Zones'],
@@ -59,12 +59,12 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
       { serviceName: 'Commercial Cleaning', href: '/cleaning-services', isExistingLegacy: true },
       { serviceName: 'Industrial Cleaning', href: '/industrial-cleaning', isExistingLegacy: true },
     ],
-    operatingContext: `EntireFM delivers comprehensive commercial facilities management, M&E engineering, and planned maintenance across ${content.location || slug}.`,
+    operatingContext: `TAFM delivers comprehensive commercial facilities management, M&E engineering, and planned maintenance across ${content.location || slug}.`,
     technicalChallenges: ['Managing statutory compliance across multi-tenant buildings', 'Rapid emergency response across urban centres'],
     faqs: [
       {
-        question: `How do EntireFM deliver facilities management in ${content.location || slug}?`,
-        answer: `We operate direct mobile engineering crews and specialist soft service teams across ${content.location || slug}, managed in real time through EntireCAFM.`,
+        question: `How do TAFM deliver facilities management in ${content.location || slug}?`,
+        answer: `We operate direct mobile engineering crews and specialist soft service teams across ${content.location || slug}, managed in real time through TAFM CAFM.`,
       },
     ],
   };
@@ -79,15 +79,15 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
   const cityImages = (locationImages.cities as Record<string, any>)[slug]?.images || [];
   const heroImage = cityImages.length > 0
     ? cityImages[0].src
-    : '/images/editorial/entirefm-headquarters-exterior-2000w.webp';
+    : '/images/tafm/tafm-hero-building.jpg';
   const heroImageAlt = cityImages.length > 0
     ? cityImages[0].alt
-    : `EntireFM commercial facilities management and engineering operations in ${geo.name}`;
+    : `TAFM commercial facilities management and engineering operations in ${geo.name}`;
 
   const isLondon = slug === 'london';
 
   return (
-    <div className="min-h-screen bg-[#FBFBFA] text-[#101010] antialiased selection:bg-[#EA580C] selection:text-white">
+    <div className="min-h-screen bg-[#FBFBFA] text-[#101010] antialiased selection:bg-[#FF7A00] selection:text-white">
       <Header solid />
 
       <main className="pt-24 pb-20">
@@ -102,9 +102,9 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
               <div className="lg:col-span-7 space-y-4">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FED7AA] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#C2410C]">
-                    <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C] animate-pulse" />
-                    {content.eyebrow || (isLondon ? 'ENTIREFM LONDON · REGIONAL OPERATIONS HUB' : `${geo.name.toUpperCase()} REGIONAL HUB`)}
+                  <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FFD6AD] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#E86A00]">
+                    <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00] animate-pulse" />
+                    {content.eyebrow || (isLondon ? 'TAFM LONDON · REGIONAL OPERATIONS HUB' : `${geo.name.toUpperCase()} REGIONAL HUB`)}
                   </span>
                   <span className="font-normal text-[11px] text-[#686866]">
                     {geo.region}
@@ -116,7 +116,7 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
                     content.h1
                   ) : isLondon ? (
                     <>
-                      EntireFM London{' '}
+                      TAFM London{' '}
                       <span className="font-extralight block mt-1">
                         Regional Operations
                       </span>
@@ -133,8 +133,8 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
 
                 <p className="text-[15.5px] sm:text-[16.5px] text-[#4B5563] leading-relaxed pt-1">
                   {content.heroIntro || (isLondon
-                    ? "Explore EntireFM's London operational coverage, engineering services, local FM delivery model and support for commercial properties across Greater London."
-                    : `${geo.tagline}. EntireFM provides integrated Hard FM, statutory PPM, mechanical & electrical engineering, commercial cleaning, and building fabric care across ${geo.name}'s commercial property estate.`
+                    ? "Explore TAFM's London operational coverage, engineering services, local FM delivery model and support for commercial properties across Greater London."
+                    : `${geo.tagline}. TAFM provides integrated Hard FM, statutory PPM, mechanical & electrical engineering, commercial cleaning, and building fabric care across ${geo.name}'s commercial property estate.`
                   )}
                 </p>
 
@@ -142,17 +142,17 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
                 <div className="flex flex-wrap items-center gap-3 pt-3">
                   <a
                     href={`mailto:${geo.email}`}
-                    className="inline-flex items-center gap-2 rounded-[8px] bg-[#EA580C] px-5 py-3 text-[13px] font-normal text-white shadow hover:bg-[#D44708] transition-all"
+                    className="inline-flex items-center gap-2 rounded-[8px] bg-[#FF7A00] px-5 py-3 text-[13px] font-normal text-white shadow hover:bg-[#D44708] transition-all"
                   >
                     <Mail className="h-4 w-4" />
                     <span>{geo.email}</span>
                   </a>
                   <Link
                     href={`/locations/${slug}/services`}
-                    className="inline-flex items-center gap-1.5 rounded-[8px] border border-[#E4E4E1] bg-white px-4 py-3 text-[13px] font-normal text-[#101010] hover:bg-[#F5F5F3] transition-colors shadow-sm"
+                    className="inline-flex items-center gap-1.5 rounded-[8px] border border-[#E4E7ED] bg-white px-4 py-3 text-[13px] font-normal text-[#101010] hover:bg-[#F7F7F6] transition-colors shadow-sm"
                   >
                     <span>View {geo.name} Service Catalogue</span>
-                    <ArrowRight className="h-3.5 w-3.5 text-[#9B9B97]" />
+                    <ArrowRight className="h-3.5 w-3.5 text-[#8B96A7]" />
                   </Link>
                 </div>
 
@@ -175,8 +175,8 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
 
               {/* Right: City Architectural/Operational Media */}
               <div className="lg:col-span-5">
-                <div className="relative rounded-[12px] border border-[#E4E4E1] bg-white p-2 shadow-md">
-                  <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[8px] bg-[#F5F5F3]">
+                <div className="relative rounded-[12px] border border-[#E4E7ED] bg-white p-2 shadow-md">
+                  <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[8px] bg-[#F7F7F6]">
                     <Image
                       src={heroImage}
                       alt={heroImageAlt}
@@ -201,10 +201,10 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
           {/* ── PROMINENT CONTEXTUAL LINK TO LONDON FLAGSHIP ───────────── */}
           {isLondon && (
             <section className="mb-14">
-              <div className="rounded-[14px] border-2 border-[#EA580C]/25 bg-white p-6 sm:p-7 shadow-[0_4px_20px_rgba(234,88,12,0.06)] flex flex-col md:flex-row items-start md:items-center justify-between gap-5">
+              <div className="rounded-[14px] border-2 border-[#FF7A00]/25 bg-white p-6 sm:p-7 shadow-[0_4px_20px_rgba(234,88,12,0.06)] flex flex-col md:flex-row items-start md:items-center justify-between gap-5">
                 <div className="space-y-1.5 max-w-2xl">
                   <div className="flex items-center gap-2">
-                    <span className="inline-flex items-center gap-1.5 rounded-[4px] bg-[#EA580C]/10 px-2 py-0.5 text-[10px] font-semibold text-[#EA580C] uppercase tracking-wider">
+                    <span className="inline-flex items-center gap-1.5 rounded-[4px] bg-[#FF7A00]/10 px-2 py-0.5 text-[10px] font-semibold text-[#FF7A00] uppercase tracking-wider">
                       Commercial Flagship
                     </span>
                     <span className="font-normal text-[11px] text-[#686866]">
@@ -215,15 +215,15 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
                     Looking for our Primary Facilities Management London Proposition?
                   </h2>
                   <p className="text-[13.5px] text-[#4B5563] leading-relaxed">
-                    This page details EntireFM’s regional coverage, engineering footprint, and operational delivery across Greater London. For our broad commercial FM scope, single-source contracting model, and planned preventative maintenance service, visit our flagship page:
+                    This page details TAFM’s regional coverage, engineering footprint, and operational delivery across Greater London. For our broad commercial FM scope, single-source contracting model, and planned preventative maintenance service, visit our flagship page:
                   </p>
                 </div>
                 <Link
                   href="/facilities-management-london"
-                  className="inline-flex items-center gap-2 rounded-[8px] bg-[#101010] px-5 py-3 text-[13px] font-medium text-white hover:bg-[#EA580C] transition-all shrink-0 shadow-sm group"
+                  className="inline-flex items-center gap-2 rounded-[8px] bg-[#101010] px-5 py-3 text-[13px] font-medium text-white hover:bg-[#FF7A00] transition-all shrink-0 shadow-sm group"
                 >
                   <span>Facilities Management London</span>
-                  <ArrowRight className="h-4 w-4 text-[#EA580C] group-hover:text-white transition-colors" />
+                  <ArrowRight className="h-4 w-4 text-[#FF7A00] group-hover:text-white transition-colors" />
                 </Link>
               </div>
             </section>
@@ -236,9 +236,9 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
 
           {/* ── 2. LOCAL COMMERCIAL CONTEXT ───────────────────────────── */}
           <section className="mb-16">
-            <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
+            <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
               <div className="max-w-3xl mb-8">
-                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FED7AA] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#C2410C] mb-2">
+                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FFD6AD] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#E86A00] mb-2">
                   {isLondon ? 'REGIONAL OPERATIONS & LOGISTICS' : 'COMMERCIAL PROFILE'}
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-extralight text-[#101010] tracking-tight">
@@ -251,9 +251,9 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
 
               {/* Technical Challenges & Property Stock Grid */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="rounded-[10px] border border-[#E4E4E1] bg-[#FBFBFA] p-5">
+                <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FBFBFA] p-5">
                   <div className="flex items-center gap-2 mb-3">
-                    <Building2 className="h-4 w-4 text-[#EA580C]" />
+                    <Building2 className="h-4 w-4 text-[#FF7A00]" />
                     <h3 className="text-[14px] font-normal text-[#101010]">
                       {isLondon ? 'London Property Environments Supported' : 'Predominant Property Stock & Assets'}
                     </h3>
@@ -261,16 +261,16 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
                   <ul className="space-y-2">
                     {geo.propertyTypes.map((item, idx) => (
                       <li key={idx} className="flex items-start gap-2 text-[12.5px] text-[#4B5563]">
-                        <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C] shrink-0 mt-1.5" />
+                        <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00] shrink-0 mt-1.5" />
                         <span>{item}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
 
-                <div className="rounded-[10px] border border-[#E4E4E1] bg-[#FBFBFA] p-5">
+                <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FBFBFA] p-5">
                   <div className="flex items-center gap-2 mb-3">
-                    <Wrench className="h-4 w-4 text-[#2563EB]" />
+                    <Wrench className="h-4 w-4 text-[#FF7A00]" />
                     <h3 className="text-[14px] font-normal text-[#101010]">
                       {isLondon ? 'London Operational & Logistics Management' : 'Operational & Engineering Priorities'}
                     </h3>
@@ -292,7 +292,7 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
           <section className="mb-16">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
               <div>
-                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FED7AA] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#C2410C] mb-2">
+                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FFD6AD] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#E86A00] mb-2">
                   {isLondon ? 'LONDON REGIONAL GATEWAY' : 'LOCAL DELIVERY'}
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-extralight text-[#101010] tracking-tight">
@@ -301,7 +301,7 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
               </div>
               <Link
                 href={`/locations/${slug}/services`}
-                className="inline-flex items-center gap-1 text-[13px] font-normal text-[#EA580C] hover:underline"
+                className="inline-flex items-center gap-1 text-[13px] font-normal text-[#FF7A00] hover:underline"
               >
                 View Complete {geo.name} Catalogue <ArrowRight className="h-3.5 w-3.5" />
               </Link>
@@ -312,19 +312,19 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
                 <Link
                   key={svc.href}
                   href={svc.href}
-                  className="rounded-[10px] border border-[#E4E4E1] bg-white p-5 flex flex-col justify-between hover:border-[#D1D1CD] hover:shadow-md transition-all group"
+                  className="rounded-[10px] border border-[#E4E7ED] bg-white p-5 flex flex-col justify-between hover:border-[#D1D1CD] hover:shadow-md transition-all group"
                 >
                   <div>
-                    <span className="text-[10px] font-normal uppercase tracking-wider text-[#9B9B97] block mb-1">
+                    <span className="text-[10px] font-normal uppercase tracking-wider text-[#8B96A7] block mb-1">
                       {svc.isExistingLegacy ? 'SPECIALIST SERVICE' : 'FM CAPABILITY'}
                     </span>
-                    <h3 className="text-[15px] font-normal text-[#101010] group-hover:text-[#EA580C] transition-colors">
+                    <h3 className="text-[15px] font-normal text-[#101010] group-hover:text-[#FF7A00] transition-colors">
                       {svc.serviceName}
                     </h3>
                   </div>
-                  <div className="pt-4 border-t border-[#F0F0EE] mt-4 flex items-center justify-between text-[11.5px] font-normal text-[#686866]">
+                  <div className="pt-4 border-t border-[#EFF0F3] mt-4 flex items-center justify-between text-[11.5px] font-normal text-[#686866]">
                     <span>Active in {geo.name}</span>
-                    <ArrowUpRight className="h-3.5 w-3.5 text-[#9B9B97] group-hover:text-[#EA580C] transition-colors" />
+                    <ArrowUpRight className="h-3.5 w-3.5 text-[#8B96A7] group-hover:text-[#FF7A00] transition-colors" />
                   </div>
                 </Link>
               ))}
@@ -332,7 +332,7 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
 
             {/* Existing Legacy Landing Pages Strip */}
             {geo.legacyUrls.length > 0 && (
-              <div className="mt-8 rounded-[12px] border border-[#E4E4E1] bg-[#FBFBFA] p-5">
+              <div className="mt-8 rounded-[12px] border border-[#E4E7ED] bg-[#FBFBFA] p-5">
                 <p className="text-[10.5px] font-normal uppercase tracking-wider text-[#686866] mb-3">
                   {isLondon ? 'London Service & Discipline Specific Pages' : `Dedicated ${geo.name} Service & Sector Landing Pages`}
                 </p>
@@ -346,10 +346,10 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
                       <Link
                         key={url}
                         href={url}
-                        className="inline-flex items-center gap-1 rounded-[6px] border border-[#E4E4E1] bg-white px-3 py-1.5 text-[12px] text-[#374151] hover:border-[#EA580C] hover:text-[#EA580C] transition-colors"
+                        className="inline-flex items-center gap-1 rounded-[6px] border border-[#E4E7ED] bg-white px-3 py-1.5 text-[12px] text-[#374151] hover:border-[#FF7A00] hover:text-[#FF7A00] transition-colors"
                       >
                         <span>{label}</span>
-                        <ArrowUpRight className="h-3 w-3 text-[#9B9B97]" />
+                        <ArrowUpRight className="h-3 w-3 text-[#8B96A7]" />
                       </Link>
                     );
                   })}
@@ -360,9 +360,9 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
 
           {/* ── 4. SECTORS SERVED IN THIS MARKET ──────────────────────── */}
           <section className="mb-16">
-            <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
+            <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
               <div className="max-w-2xl mb-6">
-                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FED7AA] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#C2410C] mb-2">
+                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FFD6AD] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#E86A00] mb-2">
                   SECTOR EXPERTISE
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-extralight text-[#101010] tracking-tight">
@@ -374,9 +374,9 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
                 {geo.keySectors.map((sector, idx) => (
                   <div
                     key={idx}
-                    className="rounded-[8px] border border-[#E4E4E1] bg-[#FBFBFA] p-3.5 flex items-center gap-2.5"
+                    className="rounded-[8px] border border-[#E4E7ED] bg-[#FBFBFA] p-3.5 flex items-center gap-2.5"
                   >
-                    <div className="h-2 w-2 rounded-full bg-[#EA580C] shrink-0" />
+                    <div className="h-2 w-2 rounded-full bg-[#FF7A00] shrink-0" />
                     <span className="text-[13px] font-normal text-[#101010]">
                       {sector}
                     </span>
@@ -386,19 +386,19 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
             </div>
           </section>
 
-          {/* ── 5. ENTIRECAFM PLATFORM INTEGRATION ────────────────────── */}
+          {/* ── 5. TAFM CAFM PLATFORM INTEGRATION ────────────────────── */}
           <section className="mb-16">
-            <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
+            <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div className="lg:col-span-6 space-y-4">
-                  <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FED7AA] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#C2410C]">
+                  <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FFD6AD] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#E86A00]">
                     TECHNOLOGY PLATFORM
                   </span>
                   <h2 className="text-2xl sm:text-3xl font-extralight text-[#101010] tracking-tight">
                     Real-Time CAFM Visibility for {geo.name} Estates
                   </h2>
                   <p className="text-[14px] text-[#4B5563] leading-relaxed">
-                    All maintenance, compliance visits, and reactive callouts across {geo.name} are managed directly through EntireCAFM. Authorised clients receive 24/7 access to live work order progress, engineer GPS check-ins, and digital compliance vaults.
+                    All maintenance, compliance visits, and reactive callouts across {geo.name} are managed directly through TAFM CAFM. Authorised clients receive 24/7 access to live work order progress, engineer GPS check-ins, and digital compliance vaults.
                   </p>
                   <div className="space-y-2 pt-2">
                     {[
@@ -417,8 +417,8 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
                       href="/client-portal"
                       className="inline-flex items-center gap-1.5 rounded-[8px] bg-[#101010] px-4 py-2.5 text-[12.5px] font-normal text-white hover:bg-[#252525] transition-colors"
                     >
-                      Explore EntireCAFM Client Portal
-                      <ArrowRight className="h-3.5 w-3.5 text-[#EA580C]" />
+                      Explore TAFM CAFM Client Portal
+                      <ArrowRight className="h-3.5 w-3.5 text-[#FF7A00]" />
                     </Link>
                   </div>
                 </div>
@@ -426,8 +426,8 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
                 <div className="lg:col-span-6">
                   <ProductFrame
                     src="/images/client-portal/entirecafm-dashboard-live.png"
-                    alt={`EntireCAFM Live Portal in ${geo.name}`}
-                    caption={`EntireCAFM Portal: Real-time estate telemetry and engineer dispatch in ${geo.name}.`}
+                    alt={`TAFM CAFM Live Portal in ${geo.name}`}
+                    caption={`TAFM CAFM Portal: Real-time estate telemetry and engineer dispatch in ${geo.name}.`}
                     badge="LIVE OPERATIONS"
                     badgeType="live"
                     aspectRatio="16/10"
@@ -439,9 +439,9 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
 
           {/* ── 6. DISTRICTS & SURROUNDING COVERAGE ────────────────────── */}
           <section className="mb-16">
-            <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
+            <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
               <div className="max-w-2xl mb-6">
-                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FED7AA] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#C2410C] mb-2">
+                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FFD6AD] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#E86A00] mb-2">
                   {isLondon ? 'REGIONAL FOOTPRINT' : 'AREAS COVERED'}
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-extralight text-[#101010] tracking-tight">
@@ -456,9 +456,9 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
                 {geo.districts.map((d, idx) => (
                   <div
                     key={idx}
-                    className="rounded-[6px] border border-[#E4E4E1] bg-[#FBFBFA] px-3 py-2 text-[12.5px] text-[#374151] flex items-center gap-2"
+                    className="rounded-[6px] border border-[#E4E7ED] bg-[#FBFBFA] px-3 py-2 text-[12.5px] text-[#374151] flex items-center gap-2"
                   >
-                    <MapPin className="h-3.5 w-3.5 text-[#EA580C] shrink-0" />
+                    <MapPin className="h-3.5 w-3.5 text-[#FF7A00] shrink-0" />
                     <span className="truncate">{d}</span>
                   </div>
                 ))}
@@ -468,13 +468,13 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
 
           {/* ── 7. FAQS ───────────────────────────────────────────────── */}
           <section className="mb-16">
-            <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
+            <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-6 sm:p-8 lg:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
               <div className="max-w-2xl mb-8">
-                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FED7AA] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#C2410C] mb-2">
+                <span className="inline-flex items-center gap-1.5 rounded-[5px] border border-[#FFD6AD] bg-[#FFF7ED] px-2.5 py-0.5 text-[10.5px] font-normal text-[#E86A00] mb-2">
                   FREQUENTLY ASKED QUESTIONS
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-extralight text-[#101010] tracking-tight">
-                  {isLondon ? 'EntireFM London Regional Operations — FAQ' : `Facilities Management in ${geo.name}`}
+                  {isLondon ? 'TAFM London Regional Operations — FAQ' : `Facilities Management in ${geo.name}`}
                 </h2>
               </div>
 
@@ -482,7 +482,7 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
                 {geo.faqs.map((faq, idx) => (
                   <div
                     key={idx}
-                    className="rounded-[10px] border border-[#E4E4E1] bg-[#FBFBFA] p-5"
+                    className="rounded-[10px] border border-[#E4E7ED] bg-[#FBFBFA] p-5"
                   >
                     <h3 className="text-[15px] font-normal text-[#101010] mb-2">
                       {faq.question}
@@ -499,7 +499,7 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
           {/* ── 8. RELATED LOCATIONS ──────────────────────────────────── */}
           <section className="mb-16">
             <div className="max-w-2xl mb-6">
-              <span className="text-[10.5px] font-normal uppercase tracking-wider text-[#9B9B97] block mb-1">
+              <span className="text-[10.5px] font-normal uppercase tracking-wider text-[#8B96A7] block mb-1">
                 REGIONAL NETWORK
               </span>
               <h2 className="text-xl font-light text-[#101010]">
@@ -515,9 +515,9 @@ export function TemplateCityHub({ route, content }: TemplateCityHubProps) {
                   <Link
                     key={otherSlug}
                     href={`/locations/${otherSlug}`}
-                    className="inline-flex items-center gap-1.5 rounded-[8px] border border-[#E4E4E1] bg-white px-3 py-2 text-[12px] font-normal text-[#374151] hover:border-[#EA580C] hover:text-[#EA580C] transition-colors"
+                    className="inline-flex items-center gap-1.5 rounded-[8px] border border-[#E4E7ED] bg-white px-3 py-2 text-[12px] font-normal text-[#374151] hover:border-[#FF7A00] hover:text-[#FF7A00] transition-colors"
                   >
-                    <MapPin className="h-3 w-3 text-[#9B9B97]" />
+                    <MapPin className="h-3 w-3 text-[#8B96A7]" />
                     <span>{otherSlug === 'london' ? 'London Regional Operations' : `${otherGeo.name} Regional Operations`}</span>
                   </Link>
                 ))}

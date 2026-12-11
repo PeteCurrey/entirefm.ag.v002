@@ -25,20 +25,20 @@ const HOME_FAQS = [
   {
     question: 'What does a commercial facilities management contract include?',
     answer:
-      'EntireFM holds the entire building services scope under one contract. This typically integrates Hard FM (mechanical and electrical engineering, HVAC, boiler servicing, statutory fixed-wire testing, fire systems), Planned Preventative Maintenance (SFG20-aligned PPM schedules), Soft FM (commercial and industrial cleaning, security, grounds maintenance), and 24/7 reactive emergency fault attendance.',
+      'TAFM holds the entire building services scope under one contract. This typically integrates Hard FM (mechanical and electrical engineering, HVAC, boiler servicing, statutory fixed-wire testing, fire systems), Planned Preventative Maintenance (SFG20-aligned PPM schedules), Soft FM (commercial and industrial cleaning, security, grounds maintenance), and 24/7 reactive emergency fault attendance.',
   },
   {
     question: 'What is the operational difference between Hard FM and Soft FM?',
     answer:
-      'Hard FM refers to the physical, technical and safety-critical infrastructure of a building that cannot be removed (HV/LV distribution boards, chillers, air handling units, plumbing, gas, fire alarms, and building fabric). Soft FM encompasses human-centric workplace services (contract office cleaning, specialist decontamination, security guarding, waste management, and grounds care). EntireFM coordinates both so maintenance access and daily operations never conflict.',
+      'Hard FM refers to the physical, technical and safety-critical infrastructure of a building that cannot be removed (HV/LV distribution boards, chillers, air handling units, plumbing, gas, fire alarms, and building fabric). Soft FM encompasses human-centric workplace services (contract office cleaning, specialist decontamination, security guarding, waste management, and grounds care). TAFM coordinates both so maintenance access and daily operations never conflict.',
   },
   {
-    question: 'How does EntireFM formulate a Planned Preventative Maintenance (PPM) programme?',
+    question: 'How does TAFM formulate a Planned Preventative Maintenance (PPM) programme?',
     answer:
-      'Every PPM contract begins with a rigorous on-site asset condition audit. We barcode-tag physical equipment, register make/model/serial numbers into EntireCAFM, and map every maintainable asset against SFG20 task definitions and statutory compliance intervals. This produces a 52-week maintenance calendar guaranteeing full legal compliance without guesswork.',
+      'Every PPM contract begins with a rigorous on-site asset condition audit. We barcode-tag physical equipment, register make/model/serial numbers into TAFM CAFM, and map every maintainable asset against SFG20 task definitions and statutory compliance intervals. This produces a 52-week maintenance calendar guaranteeing full legal compliance without guesswork.',
   },
   {
-    question: 'Can EntireFM manage multi-site commercial portfolios across different UK regions?',
+    question: 'Can TAFM manage multi-site commercial portfolios across different UK regions?',
     answer:
       'Yes. We support corporate portfolios, logistics hubs, retail chains, and property managing agents across the UK. Service delivery is coordinated centrally through our operations desk with assigned mobile engineering teams deployed regionally, providing single-point accountability and unified monthly CAFM compliance reporting across all sites.',
   },
@@ -58,7 +58,7 @@ const HOME_FAQS = [
       'Effective PPM directly reduces unexpected asset breakdowns by identifying worn components during routine servicing. When urgent plant failures or building fabric emergencies occur, our central operations desk coordinates reactive engineer attendance based on agreed site priority bands and criticality SLAs, with direct access to your site’s CAFM asset history.',
   },
   {
-    question: 'How do we transition our estate to EntireFM from an existing provider?',
+    question: 'How do we transition our estate to TAFM from an existing provider?',
     answer:
       'Changing FM provider is straightforward with our managed onboarding framework. We review your existing asset registers and compliance certificates, identify any historic compliance gaps or outstanding remedial works, establish clear communication protocols with your facilities team, and take full operational ownership from Day 1.',
   },
@@ -131,7 +131,7 @@ const RAIL_ITEMS = [
   {
     imageKey: 'client-review',
     eyebrow: 'Technology',
-    title: 'EntireCAFM Portal & Helpdesk',
+    title: 'TAFM CAFM Portal & Helpdesk',
     body: 'Real-time asset tracking, digital compliance certification archives and 24/7 reactive emergency dispatch.',
     href: '/client-portal',
   },
@@ -155,7 +155,7 @@ export function TemplateHome() {
           eyebrow="What we do"
           title="Your space."
           titleAccent="Our expertise."
-          body="EntireFM has maintained commercial property since 2009 — offices and multi-let estates, motorway services, distribution and manufacturing, supermarkets and retail. The approach is consistent; the service is not. What separates us is how well we understand each client's operation, which is why the schedule for a distribution centre looks nothing like the schedule for a managing agent's portfolio."
+          body="TAFM has maintained commercial property since 2009 — offices and multi-let estates, motorway services, distribution and manufacturing, supermarkets and retail. The approach is consistent; the service is not. What separates us is how well we understand each client's operation, which is why the schedule for a distribution centre looks nothing like the schedule for a managing agent's portfolio."
           points={[
             'A named account manager and a defined escalation route',
             'Every maintenance plan built from an asset survey, not a template',
@@ -220,7 +220,7 @@ export function TemplateHome() {
         {/* Second full-bleed break — the brand, before the close. */}
         <FullBleedFeature
           imageKey="corporate-corridor"
-          eyebrow="Facilities Management. Evolved."
+          eyebrow="Better Managed. Better Delivered."
           title="One estate. One contract. One accountable provider."
           body="Fragmented supply is expensive in ways that never appear on a single invoice: compliance gaps between providers who each assume someone else holds the certificate, reactive costs that rise because nobody owns the recurring fault, and management time spent chasing rather than deciding."
           href="/contact-us"

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM AUTOMATED SECURITY & TENANT ISOLATION TEST SUITE
+ * TAFM AUTOMATED SECURITY & TENANT ISOLATION TEST SUITE
  * =========================================================
  * Tests:
  * 1. Authentication & Session Verification
@@ -32,7 +32,7 @@ function assert(condition: boolean, message: string) {
 }
 
 console.log('\n========================================================');
-console.log('  ENTIREFM AUTOMATED SECURITY & ISOLATION TEST SUITE');
+console.log('  TAFM AUTOMATED SECURITY & ISOLATION TEST SUITE');
 console.log('========================================================\n');
 
 // --------------------------------------------------------------------------
@@ -83,18 +83,18 @@ assert(hasScope(clientSessionA, 'SITE', 'site-beta-999') === false, 'Client A BL
 
 const ceoSession: UserSession = {
   personId: '00000000-0000-0000-0000-000000000001',
-  email: 'ceo@entirefm.com',
+  email: 'ceo@tafm.co.uk',
   name: 'Chief Executive',
   role: 'CEO',
   orgId: '00000000-0000-0000-0000-000000000000',
-  orgName: 'EntireFM Headquarters',
+  orgName: 'TAFM Headquarters',
   orgType: 'ENTIREFM',
   permissions: getRolePermissions('CEO'),
   scopes: [{ type: 'ORGANISATION', id: '00000000-0000-0000-0000-000000000000' }],
   expiresAt: Date.now() + 1000 * 60 * 60,
 };
 
-assert(hasScope(ceoSession, 'SITE', 'site-alpha-001') === true, 'EntireFM CEO has administrative scope over managed estate');
+assert(hasScope(ceoSession, 'SITE', 'site-alpha-001') === true, 'TAFM CEO has administrative scope over managed estate');
 
 // --------------------------------------------------------------------------
 // 3. Permission Boundaries ("What can this person do?")
@@ -108,11 +108,11 @@ assert(hasPermission(clientSessionA, 'ai:control') === false, 'Client Admin cann
 
 const engineerSession: UserSession = {
   personId: '30000000-0000-0000-0000-000000000001',
-  email: 'engineer@entirefm.com',
+  email: 'engineer@tafm.co.uk',
   name: 'Field Engineer',
   role: 'ENGINEER',
   orgId: '00000000-0000-0000-0000-000000000000',
-  orgName: 'EntireFM Headquarters',
+  orgName: 'TAFM Headquarters',
   orgType: 'ENTIREFM',
   permissions: getRolePermissions('ENGINEER'),
   scopes: [],

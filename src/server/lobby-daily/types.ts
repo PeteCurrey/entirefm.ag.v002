@@ -1,5 +1,5 @@
 /**
- * ENTIREFM — THE LOBBY DAILY PUBLISHING SYSTEM
+ * TAFM — THE LOBBY DAILY PUBLISHING SYSTEM
  * ============================================
  * Canonical TypeScript definitions for The Lobby Daily morning briefing.
  * Positioning: "What changed. Why it matters. What to do next."
@@ -46,7 +46,7 @@ export interface MastheadData {
   estimatedReadingMinutes: number;
   browserViewUrl: string;
   publicationName: string; // "THE LOBBY DAILY"
-  publisherName: string;   // "EntireFM"
+  publisherName: string;   // "TAFM"
 }
 
 export interface LeadStory {
@@ -144,7 +144,7 @@ export interface FooterDetails {
   unsubscribeUrl: string;
   preferencesUrl: string;
   privacyNoticeUrl: string;
-  legalEntity: string; // "EntireFM Ltd, Registered in England & Wales"
+  legalEntity: string; // "TAFM Ltd, Registered in England & Wales"
   registeredAddress: string;
   contactEmail: string;
   recipientEmail: string;

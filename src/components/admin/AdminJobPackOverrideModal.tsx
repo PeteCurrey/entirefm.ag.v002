@@ -117,7 +117,7 @@ export function AdminJobPackOverrideModal({ isOpen, onClose, onSuccess, jobPack 
           </div>
 
           <div className="p-3 rounded bg-amber-50 border border-amber-200 text-amber-900 text-[11px] font-sans">
-            Authorising this override records an immutable audit event with your EntireFM identity. Critical statutory requirements remain recorded.
+            Authorising this override records an immutable audit event with your TAFM identity. Critical statutory requirements remain recorded.
           </div>
 
           <div className="flex items-center justify-end gap-3 pt-3 border-t border-slate-200">

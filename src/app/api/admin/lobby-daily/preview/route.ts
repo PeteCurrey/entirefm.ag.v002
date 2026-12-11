@@ -1,10 +1,14 @@
 import { NextResponse } from 'next/server';
 import { getEditionById } from '@/server/lobby-daily/store';
 import { renderDailyEmailHtml, renderDailyEmailText } from '@/server/lobby-daily/email-renderer';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET(req: Request) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   const { searchParams } = new URL(req.url);
   const id = searchParams.get('id');
   const format = searchParams.get('format') || 'html';

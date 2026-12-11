@@ -1,5 +1,5 @@
 /**
- * ENTIREFM AUTOMATED CHASING & ESCALATION SWEEP (Phase 0M Addendum)
+ * TAFM AUTOMATED CHASING & ESCALATION SWEEP (Phase 0M Addendum)
  * ===================================================================
  * Evaluates all active work orders on a scheduled cadence (e.g. every 15 mins),
  * runs the pure evaluateJobChase decision function against real DB state,
@@ -83,11 +83,11 @@ export async function runChaseSweep(currentTimeMs: number = Date.now()): Promise
     try {
       // 2. Fetch associated artifacts in parallel
       const [assignmentRes, visitsRes, quotesRes, orgRes] = await Promise.all([
-        dbQuery<any[]>(`work_assignments?work_order_id=eq.${wo.id}&order=created_at.desc&limit=1`),
-        dbQuery<any[]>(`visits?work_order_id=eq.${wo.id}&order=created_at.desc&limit=1`),
-        dbQuery<any[]>(`quotes?work_order_id=eq.${wo.id}&order=created_at.desc&limit=5`),
+        dbQuery<any[]>(`work_assignments?work_order_id=eq.${encodeURIComponent(wo.id)}&order=created_at.desc&limit=1`),
+        dbQuery<any[]>(`visits?work_order_id=eq.${encodeURIComponent(wo.id)}&order=created_at.desc&limit=1`),
+        dbQuery<any[]>(`quotes?work_order_id=eq.${encodeURIComponent(wo.id)}&order=created_at.desc&limit=5`),
         wo.provider_organisation_id
-          ? dbQuery<any[]>(`organisations?id=eq.${wo.provider_organisation_id}&select=id,name,email&limit=1`)
+          ? dbQuery<any[]>(`organisations?id=eq.${encodeURIComponent(wo.provider_organisation_id)}&select=id,name,email&limit=1`)
           : Promise.resolve({ data: null, error: null, status: 200 }),
       ]);
 
@@ -108,7 +108,7 @@ export async function runChaseSweep(currentTimeMs: number = Date.now()): Promise
 
       if (!providerEmail && assignment?.provider_org_id && assignment.provider_org_id !== wo.provider_organisation_id) {
         const assignOrgRes = await dbQuery<any[]>(
-          `organisations?id=eq.${assignment.provider_org_id}&select=id,name,email&limit=1`
+          `organisations?id=eq.${encodeURIComponent(assignment.provider_org_id)}&select=id,name,email&limit=1`
         );
         if (assignOrgRes.error) {
           console.warn(
@@ -229,7 +229,7 @@ export async function runChaseSweep(currentTimeMs: number = Date.now()): Promise
 
         // Increment assignment chase count if assignment exists
         if (assignment) {
-          await dbQuery(`work_assignments?id=eq.${assignment.id}`, {
+          await dbQuery(`work_assignments?id=eq.${encodeURIComponent(assignment.id)}`, {
             method: 'PATCH',
             body: {
               chase_count: attemptNumber,
@@ -271,7 +271,7 @@ export async function runChaseSweep(currentTimeMs: number = Date.now()): Promise
         });
 
         if (assignment) {
-          await dbQuery(`work_assignments?id=eq.${assignment.id}`, {
+          await dbQuery(`work_assignments?id=eq.${encodeURIComponent(assignment.id)}`, {
             method: 'PATCH',
             body: {
               status: 'EXPIRED',
@@ -308,7 +308,7 @@ export async function runChaseSweep(currentTimeMs: number = Date.now()): Promise
         });
 
         if (assignment) {
-          await dbQuery(`work_assignments?id=eq.${assignment.id}`, {
+          await dbQuery(`work_assignments?id=eq.${encodeURIComponent(assignment.id)}`, {
             method: 'PATCH',
             body: {
               escalated_at: new Date(currentTimeMs).toISOString(),

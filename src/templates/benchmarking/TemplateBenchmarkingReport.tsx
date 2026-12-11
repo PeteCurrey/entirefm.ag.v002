@@ -69,7 +69,7 @@ export function TemplateBenchmarkingReport({ initialReport, hasMemberSession }: 
   }, [hasMemberSession]);
 
   const handleShare = async () => {
-    const url = typeof window !== 'undefined' ? window.location.href : 'https://entirefm.com/lobby/benchmarking';
+    const url = typeof window !== 'undefined' ? window.location.href : 'https://tafm.co.uk/lobby/benchmarking';
     const title = `State of UK Facilities Management ${report.year} — The Lobby Benchmarks`;
 
     if (typeof navigator !== 'undefined' && navigator.share) {
@@ -316,7 +316,7 @@ export function TemplateBenchmarkingReport({ initialReport, hasMemberSession }: 
                         </div>
                         <div className="w-full h-2 rounded-full bg-brand-void overflow-hidden">
                           <div
-                            className="h-full bg-purple-500 rounded-full"
+                            className="h-full bg-brand-electric rounded-full"
                             style={{ width: `${Math.max(item.percentage, 4)}%` }}
                           />
                         </div>
@@ -459,7 +459,7 @@ export function TemplateBenchmarkingReport({ initialReport, hasMemberSession }: 
                 <span>Methodology &amp; Privacy Governance</span>
               </div>
               <p className="text-xs text-brand-silver leading-relaxed font-light">
-                <strong>Data Provenance:</strong> Statistics displayed in this benchmarking report are derived exclusively from self-reported survey submissions by verified EntireFM Lobby members. This dataset reflects practitioner sentiment and operational reality across participating UK estates; it is not a scientific sample or an exhaustive national census.
+                <strong>Data Provenance:</strong> Statistics displayed in this benchmarking report are derived exclusively from self-reported survey submissions by verified TAFM Lobby members. This dataset reflects practitioner sentiment and operational reality across participating UK estates; it is not a scientific sample or an exhaustive national census.
               </p>
               <p className="text-xs text-brand-silver leading-relaxed font-light">
                 <strong>Privacy Suppression Rule:</strong> To eliminate any possibility of practitioner or estate deanonymisation through data linkage, any demographic or operational cut with fewer than 10 verified respondents (n &lt; 10) is suppressed and excluded from the public report. We never widen groupings silently or substitute estimated values.

@@ -189,9 +189,9 @@ function impactLevelFromTier(authorityTier?: number, isStatutory?: boolean): Bri
 // renders a broken image. A console.warn is emitted to flag backfill need.
 // ---------------------------------------------------------------------------
 const FALLBACK_IMAGES = [
-  '/images/editorial/entirefm-hvac-refrigerant-check-1200w.webp',
-  '/images/editorial/entirefm-plumbing-booster-set-1200w.webp',
-  '/images/editorial/entirefm-switchgear-inspection-1200w.webp',
+  '/images/tafm/tafm-refrigerant-gauges.jpg',
+  '/images/tafm/tafm-potable-water-booster-pump.jpg',
+  '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
 ];
 
 /**
@@ -325,7 +325,7 @@ export async function getHomepageGeneralNews(limit = 4): Promise<GeneralNewsItem
   // 2. Real-time RSS fallback if DB is empty or unconfigured
   try {
     const res = await fetch('http://feeds.bbci.co.uk/news/business/rss.xml', {
-      headers: { 'User-Agent': 'EntireFM-Lobby/1.0' },
+      headers: { 'User-Agent': 'TAFM-Lobby/1.0' },
       next: { revalidate: 1800 },
     });
     if (res.ok) {
@@ -735,7 +735,7 @@ export async function getLobbyHomepageData(): Promise<ResolvedLobbyHomepageData>
   checkArticleStaleness("Engineer's note", engineersNote, 7);
   checkArticleStaleness('Useful thing', usefulThing, 7);
   checkArticleStaleness('From the field', fromTheField, 7);
-  checkArticleStaleness('Ask EntireFM', askEntireFM, 7);
+  checkArticleStaleness('Ask TAFM', askEntireFM, 7);
 
   // Fetch live briefing wire, compliance watch, general UK news, and weather concurrently.
   // All adhere to zero-fake-data: returns [] or null on empty/offline.
@@ -790,7 +790,7 @@ export function generateLobbyRssXml(): string {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>The Lobby | EntireFM Facilities Intelligence</title>
+    <title>The Lobby | TAFM Facilities Intelligence</title>
     <link>${siteUrl}/lobby</link>
     <description>The daily briefing room for UK facilities management professionals: regulatory updates, engineering diagnostics, and compliance analysis.</description>
     <language>en-gb</language>

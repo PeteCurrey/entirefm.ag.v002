@@ -17,7 +17,7 @@ import { dbQuery } from '@/server/db/client';
 import { redirect } from 'next/navigation';
 import Link from 'next/link';
 
-export const metadata: Metadata = { title: 'User Detail — EntireFM Admin' };
+export const metadata: Metadata = { title: 'User Detail — TAFM Admin' };
 export const dynamic = 'force-dynamic';
 
 export default async function UserDetailPage({
@@ -67,17 +67,17 @@ export default async function UserDetailPage({
       <div className="flex items-center gap-2 text-[12.5px] text-[#9A9A95]">
         <Link href="/admin/platform/users" className="hover:text-white transition-colors">Platform Users</Link>
         <span>/</span>
-        <span className="text-[#111111]">{person.first_name} {person.last_name}</span>
+        <span className="text-[#0b132b]">{person.first_name} {person.last_name}</span>
       </div>
 
       {/* Identity Block */}
-      <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-6 space-y-5">
+      <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-6 space-y-5">
         <div className="flex items-start justify-between">
           <div>
-            <h1 className="text-xl font-extralight text-[#111111]">
+            <h1 className="text-xl font-extralight text-[#0b132b]">
               {person.first_name} {person.last_name}
             </h1>
-            <div className="mt-1 font-normal text-[12.5px] text-[#6D6D68]">{person.email}</div>
+            <div className="mt-1 font-normal text-[12.5px] text-[#566378]">{person.email}</div>
             {person.mobile && (
               <div className="mt-0.5 font-normal text-[12px] text-[#9A9A95]">{person.mobile}</div>
             )}
@@ -100,9 +100,9 @@ export default async function UserDetailPage({
           </div>
           <div className="space-y-2">
             {memberships.map((m: any) => (
-              <div key={m.id} className="flex items-center justify-between rounded border border-[#E8E8E5] bg-[#FAFAF8] px-4 py-3">
+              <div key={m.id} className="flex items-center justify-between rounded border border-[#E4E7ED] bg-[#FBFBFA] px-4 py-3">
                 <div>
-                  <span className="text-[13px] font-normal text-[#111111]">{m.organisation?.name || 'Organisation'}</span>
+                  <span className="text-[13px] font-normal text-[#0b132b]">{m.organisation?.name || 'Organisation'}</span>
                   <span className="ml-2 font-normal text-[10px] text-[#9A9A95]">{m.organisation?.org_type}</span>
                 </div>
                 <div className="flex items-center gap-3">
@@ -124,7 +124,7 @@ export default async function UserDetailPage({
             </div>
             <div className="flex flex-wrap gap-2">
               {scopes.map((s: any, idx: number) => (
-                <span key={idx} className="rounded border border-[#E8E8E5] bg-[#FAFAF8] px-2.5 py-1 font-normal text-[11px] text-[#6D6D68]">
+                <span key={idx} className="rounded border border-[#E4E7ED] bg-[#FBFBFA] px-2.5 py-1 font-normal text-[11px] text-[#566378]">
                   {s.type}: {s.id.split('-')[0]}…
                 </span>
               ))}
@@ -134,14 +134,14 @@ export default async function UserDetailPage({
       </div>
 
       {/* Effective Access Inspector */}
-      <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-6">
-        <h2 className="text-[15px] font-extralight text-[#111111] mb-4">Effective Access Inspector</h2>
+      <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-6">
+        <h2 className="text-[15px] font-extralight text-[#0b132b] mb-4">Effective Access Inspector</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
           {keyResources.map((res) => {
             const canAccess = permissions.includes(res.permission as any);
             return (
-              <div key={res.permission} className="flex items-center justify-between rounded border border-[#E8E8E5] bg-[#FAFAF8] px-4 py-2.5">
-                <span className="text-[13px] text-[#6D6D68]">{res.label}</span>
+              <div key={res.permission} className="flex items-center justify-between rounded border border-[#E4E7ED] bg-[#FBFBFA] px-4 py-2.5">
+                <span className="text-[13px] text-[#566378]">{res.label}</span>
                 <span className={`text-[11px] font-normal${canAccess ? 'text-emerald-400' : 'text-rose-400'}`}>
                   {canAccess ? '✓ CAN VIEW' : '✗ BLOCKED'}
                 </span>
@@ -153,7 +153,7 @@ export default async function UserDetailPage({
 
       {/* Account Controls */}
       <div className="rounded-lg border border-rose-500/20 bg-rose-500/5 p-6">
-        <h2 className="text-[15px] font-extralight text-[#111111] mb-2">Account Controls</h2>
+        <h2 className="text-[15px] font-extralight text-[#0b132b] mb-2">Account Controls</h2>
         <p className="text-[12.5px] text-[#9A9A95] mb-4">
           Disabling or revoking access immediately invalidates all active sessions across all portals, APIs, and AI tools.
         </p>
@@ -179,7 +179,7 @@ export default async function UserDetailPage({
       {/* Audited VIEW-AS Launch */}
       {session.permissions.includes(PERMISSION.VIEW_AS_USER as any) || session.role === 'SUPER_ADMIN' ? (
         <div className="rounded-lg border border-brand-electric/20 bg-brand-electric/5 p-6">
-          <h2 className="text-[15px] font-extralight text-[#111111] mb-2">Audited Support View-As</h2>
+          <h2 className="text-[15px] font-extralight text-[#0b132b] mb-2">Audited Support View-As</h2>
           <p className="text-[12.5px] text-[#9A9A95] mb-4">
             Launch a read-only audited session as this user. All actions are logged against your operator identity ({session.email}). 
             This does NOT impersonate their token — it records your operator identity on every event.

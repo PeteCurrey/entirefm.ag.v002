@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { listClientAccounts, createClientAccount, getClientAccount } from '@/server/estate';
 import { validateAccountManager } from '@/server/estate/account-managers';
-
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export async function GET() {
   try {
@@ -10,6 +10,10 @@ export async function GET() {
     if (!session || session.orgType !== 'ENTIREFM') {
       return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'estate:read');
+    if (permissionDenied) return permissionDenied;
+
     const clients = await listClientAccounts();
     return NextResponse.json({ success: true, clients });
   } catch (error: any) {
@@ -23,6 +27,9 @@ export async function POST(request: NextRequest) {
     if (!session || session.orgType !== 'ENTIREFM') {
       return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'estate:write');
+    if (permissionDenied) return permissionDenied;
 
     const body = await request.json();
     const {

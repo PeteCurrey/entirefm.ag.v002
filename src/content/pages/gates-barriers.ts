@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/gates-barriers",
-  "title": "Automated Gates & Vehicle Barriers | Perimeter Access | Entire FM",
+  "title": "Automated Gates & Vehicle Barriers | Perimeter Access | TAFM",
   "metaDescription": "Planned maintenance and force testing for automated gates, rising arm barriers, turnstiles, and bollards. Statutory safety compliance across commercial premises.",
   "h1": "Automated Gates, Barriers & Perimeter Access Control",
   "eyebrow": "Perimeter Security & Automation",
   "heroIntro": "Statutory safety maintenance, force testing, and reactive repairs for commercial automated gates, vehicle barriers, pedestrian turnstiles, and security bollards.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-grounds-maintenance-estate.jpg",
   "historicIntent": "Historic commercial search intent for gates barriers",
   "primaryIntent": "gates barriers services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Safety Regulations for Powered Gates and Vehicle Barriers",
-      "body": "Automated gates and barriers are classified as machinery and carry strict legal maintenance requirements under the Supply of Machinery (Safety) Regulations. EntireFM ensures all safety sensors, anti-crush devices, and physical mechanisms remain compliant and safe."
+      "body": "Automated gates and barriers are classified as machinery and carry strict legal maintenance requirements under the Supply of Machinery (Safety) Regulations. TAFM ensures all safety sensors, anti-crush devices, and physical mechanisms remain compliant and safe."
     }
   ],
   "capabilities": [

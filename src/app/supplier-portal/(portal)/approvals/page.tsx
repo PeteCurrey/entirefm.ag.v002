@@ -6,7 +6,7 @@ import { getSupplierOrganisationById, getPortalStatusDisplay } from '@/server/su
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Authorised Scope & Restrictions | EntireFM Supplier Portal',
+  title: { absolute: 'Authorised Scope & Restrictions | TAFM Supplier Portal' },
   description: 'View specific trade approvals, regional boundaries, and active operational restrictions.',
 };
 
@@ -26,7 +26,7 @@ export default async function SupplierApprovalsPage() {
           AUTHORISED WORK SCOPE &amp; BOUNDARIES
         </span>
         <h1 className="text-2xl font-extralight tracking-tight text-slate-900 mt-1">
-          EntireFM Approvals &amp; Restrictions
+          TAFM Approvals &amp; Restrictions
         </h1>
         <p className="text-xs text-slate-500 font-light mt-1">
           Detailed summary of your organisation&apos;s authorized scope for work allocation.
@@ -69,7 +69,7 @@ export default async function SupplierApprovalsPage() {
             </div>
           ) : (
             <div className="p-6 text-center text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded space-y-2">
-              <p>No service approvals granted yet. Technical approvals are issued upon completion of the EntireFM technical vetting process.</p>
+              <p>No service approvals granted yet. Technical approvals are issued upon completion of the TAFM technical vetting process.</p>
               <Link href="/supplier-portal/onboarding" className="text-brand-pink font-bold hover:underline inline-block">
                 View Application Progress &rarr;
               </Link>

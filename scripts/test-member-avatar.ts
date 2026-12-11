@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ACCEPTANCE TEST SUITE: MEMBER PROFILE PICTURE SYSTEM
+ * TAFM ACCEPTANCE TEST SUITE: MEMBER PROFILE PICTURE SYSTEM
  * =============================================================
  * Validates all 18 criteria of the member profile picture architecture:
  * 1. Branded initials fallback for new/photo-less members
@@ -54,14 +54,14 @@ function it(name: string, fn: () => void | Promise<void>) {
 
 async function runAllTests() {
   console.log('\n======================================================');
-  console.log('ENTIREFM: MEMBER PROFILE PICTURE SYSTEM TEST SUITE');
+  console.log('TAFM: MEMBER PROFILE PICTURE SYSTEM TEST SUITE');
   console.log('======================================================\n');
 
   // Create two separate test members for isolation tests
   const memberA = await createMember({
     first_name: 'Peter',
     last_name: 'Currey',
-    email: `peter.avatar.test.${Date.now()}@entirefm.com`,
+    email: `peter.avatar.test.${Date.now()}@tafm.co.uk`,
     password: 'Password123!',
     termsVersion: '2026.1',
     privacyVersion: '2026.1',
@@ -70,7 +70,7 @@ async function runAllTests() {
   const memberB = await createMember({
     first_name: 'Sarah',
     last_name: 'Jenkins',
-    email: `sarah.avatar.test.${Date.now()}@entirefm.com`,
+    email: `sarah.avatar.test.${Date.now()}@tafm.co.uk`,
     password: 'Password123!',
     termsVersion: '2026.1',
     privacyVersion: '2026.1',

@@ -76,7 +76,7 @@ const CHAPTERS: Chapter[] = [
     title: 'Rapid Post-Storm Damage Assessment',
     narrative: 'Rapid deployment following severe weather, structural impact, or tenant claims. Produce comprehensive, timestamped photographic dossiers for loss adjusters and insurance underwriters.',
     mediaType: 'image',
-    imageSrc: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
+    imageSrc: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     links: [
       { label: 'Emergency & Insurance Claim Surveys', href: '/services/drone-services/emergency-insurance-surveys' },
     ],
@@ -85,7 +85,7 @@ const CHAPTERS: Chapter[] = [
     number: '06',
     category: 'REALITY CAPTURE & DIGITAL TWINS',
     title: 'Navigable 3D Models & High-Level Media',
-    narrative: 'Immersive EntireFM 3D digital twins, dense point clouds, and broadcast-quality 6K architectural media for remote asset walkthroughs, stakeholder presentations, and long-term BIM archives.',
+    narrative: 'Immersive TAFM 3D digital twins, dense point clouds, and broadcast-quality 6K architectural media for remote asset walkthroughs, stakeholder presentations, and long-term BIM archives.',
     mediaType: 'video',
     videoSrc: mediaUrl('/video/drone/photography.mp4'),
     imageSrc: '/images/drone/photography_poster.png',

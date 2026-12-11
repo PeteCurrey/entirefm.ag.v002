@@ -23,7 +23,7 @@ export function GeoDifferentiators({ city }: GeoDifferentiatorsProps) {
       num: '03',
       title: 'Digital Compliance Vault',
       subtitle: 'Instant audit readiness',
-      description: `Every certificate, gas CP12, EICR, water test, and photographic job sheet is recorded live against the physical asset in EntireCAFM, available 24/7 for landlord, auditor, or insurer review.`,
+      description: `Every certificate, gas CP12, EICR, water test, and photographic job sheet is recorded live against the physical asset in TAFM CAFM, available 24/7 for landlord, auditor, or insurer review.`,
     },
     {
       num: '04',
@@ -37,9 +37,9 @@ export function GeoDifferentiators({ city }: GeoDifferentiatorsProps) {
     <section className="section-padding bg-white border-b border-brand-edge">
       <div className="container-wide">
         <div className="max-w-3xl mb-16" data-reveal>
-          <p className="eyebrow">The EntireFM difference</p>
+          <p className="eyebrow">The TAFM difference</p>
           <h2 className="text-display-md text-brand-graphite mt-3">
-            Why Property Leaders Choose EntireFM in {city}
+            Why Property Leaders Choose TAFM in {city}
           </h2>
           <p className="mt-3.5 text-sm sm:text-base text-brand-silver leading-relaxed">
             Four operational principles that eliminate facilities friction, protect building compliance, and give property managers complete transparency.

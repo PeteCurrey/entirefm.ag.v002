@@ -82,7 +82,7 @@ export default async function LobbyDailyAnalyticsPage() {
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5">
           <div className="flex items-center justify-between text-zinc-400 text-xs">
             <span>Total Delivered Briefings</span>
-            <MailCheck className="h-4 w-4 text-purple-400" />
+            <MailCheck className="h-4 w-4 text-brand-electric-bright" />
           </div>
           <div className="mt-2 text-2xl font-light text-white">{totalSentDispatches}</div>
           <div className="mt-1 text-[11px] text-zinc-500">{sentEditions.length} editions dispatched</div>
@@ -121,7 +121,7 @@ export default async function LobbyDailyAnalyticsPage() {
           </div>
 
           <div className="p-4 bg-zinc-950 rounded-lg border border-zinc-800 space-y-1">
-            <span className="text-[10px] font-normal uppercase text-purple-400">Weekly Briefing Only</span>
+            <span className="text-[10px] font-normal uppercase text-brand-electric-bright">Weekly Briefing Only</span>
             <div className="text-xl font-normal text-white">{weeklyOnly}</div>
             <p className="text-[11px] text-zinc-500">Thursday 07:00 UK weekly digest</p>
           </div>

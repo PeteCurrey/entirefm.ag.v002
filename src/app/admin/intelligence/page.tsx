@@ -8,8 +8,8 @@ import {
 import { AdminIntelligenceClient } from '@/components/admin/intelligence/AdminIntelligenceClient';
 
 export const metadata: Metadata = {
-  title: 'Admin Intelligence Centre & Tender Radar | EntireFM',
-  description: 'Intelligence governance, human review queue, and public sector tender radar for EntireFM.',
+  title: { absolute: 'Admin Intelligence Centre & Tender Radar | TAFM' },
+  description: 'Intelligence governance, human review queue, and public sector tender radar for TAFM.',
 };
 
 export const dynamic = 'force-dynamic';

@@ -41,7 +41,7 @@ export const LOCATION_GLOSSARY_DATA: Record<string, LocationGlossaryData> = {
       {
         term: 'ULEZ & Congestion Zone Travel Planning',
         definition: 'Logistical route planning and vehicle compliance required for mobile engineering fleets operating within London’s Ultra Low Emission Zone and Congestion Charge zones.',
-        localRelevance: 'EntireFM dispatches Euro 6 and electric mobile engineering vans ensuring rapid attendance across Zones 1–6 without transport delays or compliance penalties.',
+        localRelevance: 'TAFM dispatches Euro 6 and electric mobile engineering vans ensuring rapid attendance across Zones 1–6 without transport delays or compliance penalties.',
       },
       {
         term: 'Multi-Let Service Charge Scrutiny (RICS Professional Statement)',
@@ -69,10 +69,10 @@ export const LOCATION_GLOSSARY_DATA: Record<string, LocationGlossaryData> = {
     faqs: [
       {
         question: 'How do London congestion and emission zones affect FM engineer callout times?',
-        answer: 'EntireFM utilises strategically positioned regional mobile engineers operating fully ULEZ-compliant vehicles with real-time GPS dispatch to hit agreed emergency response SLAs across Central and Greater London.',
+        answer: 'TAFM utilises strategically positioned regional mobile engineers operating fully ULEZ-compliant vehicles with real-time GPS dispatch to hit agreed emergency response SLAs across Central and Greater London.',
       },
       {
-        question: 'Can EntireFM manage landlord vs tenant demise boundaries in London multi-let offices?',
+        question: 'Can TAFM manage landlord vs tenant demise boundaries in London multi-let offices?',
         answer: 'Yes. Our CAFM system segregates base-build landlord plant (communal chillers, risers, life safety) from individual tenant demise fit-out assets, providing distinct reporting and invoicing.',
       },
     ],
@@ -101,7 +101,7 @@ export const LOCATION_GLOSSARY_DATA: Record<string, LocationGlossaryData> = {
       {
         term: 'Trafford Park High-Voltage Industrial Distribution',
         definition: 'High-voltage substation and 3-phase switchgear maintenance supporting heavy continuous manufacturing operations.',
-        localRelevance: 'EntireFM provides certified high-voltage and low-voltage electrical inspection preventing unplanned production downtime in Manchester industrial hubs.',
+        localRelevance: 'TAFM provides certified high-voltage and low-voltage electrical inspection preventing unplanned production downtime in Manchester industrial hubs.',
       },
       {
         term: 'Metrolink & City Centre Access Permitting',
@@ -142,7 +142,7 @@ export const LOCATION_GLOSSARY_DATA: Record<string, LocationGlossaryData> = {
       {
         term: 'Automotive Supply Chain JIT Maintenance Windows',
         definition: 'Precision PPM scheduling synchronised with Just-In-Time (JIT) manufacturing shifts where machine or power failure interrupts assembly lines.',
-        localRelevance: 'EntireFM executes mechanical plant overhauls and switchgear servicing during pre-agreed factory downtime windows across the West Midlands.',
+        localRelevance: 'TAFM executes mechanical plant overhauls and switchgear servicing during pre-agreed factory downtime windows across the West Midlands.',
       },
       {
         term: 'Birmingham Clean Air Zone (CAZ) Fleet Compliance',
@@ -188,7 +188,7 @@ export const LOCATION_GLOSSARY_DATA: Record<string, LocationGlossaryData> = {
       {
         term: 'BREEAM & ESG Environmental Building Services Auditing',
         definition: 'Ongoing M&E maintenance and energy optimisation required to uphold high BREEAM and NABERS UK environmental performance ratings.',
-        localRelevance: 'Leeds institutional landlords rely on EntireFM for energy-efficient HVAC tuning, LED conversion, and digital compliance logging.',
+        localRelevance: 'Leeds institutional landlords rely on TAFM for energy-efficient HVAC tuning, LED conversion, and digital compliance logging.',
       },
       {
         term: 'Waterfront & River Aire Flood Defence Inspection',
@@ -316,7 +316,7 @@ export const LOCATION_GLOSSARY_DATA: Record<string, LocationGlossaryData> = {
       {
         term: 'Workplace Parking Levy (WPL) Impact on FM Mobility',
         definition: 'Managing corporate parking and EV charging infrastructure under Nottingham’s unique local Workplace Parking Levy scheme.',
-        localRelevance: 'EntireFM supports employers in upgrading commercial EV chargers and electrical sub-metering to manage transport compliance.',
+        localRelevance: 'TAFM supports employers in upgrading commercial EV chargers and electrical sub-metering to manage transport compliance.',
       },
     ],
     sectorContext: 'Bioscience, universities, commercial law, retail, and engineering along the Trent Valley.',
@@ -410,7 +410,7 @@ export const LOCATION_GLOSSARY_DATA: Record<string, LocationGlossaryData> = {
     relatedCitySlugs: ['sheffield', 'derby', 'nottingham', 'rotherham', 'matlock'],
     faqs: [
       {
-        question: 'Can EntireFM service distribution centres at Markham Vale?',
+        question: 'Can TAFM service distribution centres at Markham Vale?',
         answer: 'Yes. We deliver Hard & Soft FM across Markham Vale, including dock maintenance, high-bay lighting, and 24/7 reactive response.',
       },
     ],
@@ -434,7 +434,7 @@ export const LOCATION_GLOSSARY_DATA: Record<string, LocationGlossaryData> = {
       {
         term: 'Distributed Regional Portfolio Route Optimisation',
         definition: 'Strategic scheduling of multi-trade mobile engineering visits to service geographically dispersed properties across large rural counties.',
-        localRelevance: 'EntireFM groups multi-site statutory testing across Lincolnshire to minimize client travel surcharges and maximize on-site productive hours.',
+        localRelevance: 'TAFM groups multi-site statutory testing across Lincolnshire to minimize client travel surcharges and maximize on-site productive hours.',
       },
       {
         term: 'Agritech & Food Processing Hygiene Standards',
@@ -521,7 +521,7 @@ export const LOCATION_GLOSSARY_DATA: Record<string, LocationGlossaryData> = {
       {
         term: 'High-Precision Temperature & Humidity Validation',
         definition: 'Ultra-tight environmental tolerances required for precision machining and additive manufacturing cleanrooms.',
-        localRelevance: 'EntireFM provides calibrated HVAC sensor balancing across Rotherham Advanced Manufacturing Park research facilities.',
+        localRelevance: 'TAFM provides calibrated HVAC sensor balancing across Rotherham Advanced Manufacturing Park research facilities.',
       },
       {
         term: 'Factory Floor Epoxy & Heavy Industrial Decontamination',
@@ -538,7 +538,7 @@ export const LOCATION_GLOSSARY_DATA: Record<string, LocationGlossaryData> = {
     relatedCitySlugs: ['sheffield', 'doncaster', 'chesterfield', 'leeds'],
     faqs: [
       {
-        question: 'Can EntireFM service advanced cleanroom and research facilities at the AMP?',
+        question: 'Can TAFM service advanced cleanroom and research facilities at the AMP?',
         answer: 'Yes. We deliver specialised M&E, environmental validation, and statutory compliance tailored to precision research standards.',
       },
     ],
@@ -907,7 +907,7 @@ export const LOCATION_GLOSSARY_DATA: Record<string, LocationGlossaryData> = {
     relatedCitySlugs: ['chesterfield', 'derby', 'sheffield', 'nottingham'],
     faqs: [
       {
-        question: 'Can EntireFM service rural commercial properties across the Derbyshire Dales?',
+        question: 'Can TAFM service rural commercial properties across the Derbyshire Dales?',
         answer: 'Yes. We deliver scheduled PPM and rapid reactive attendance across Matlock, Bakewell, and the wider Peak District.',
       },
     ],

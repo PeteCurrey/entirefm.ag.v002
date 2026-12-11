@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPPLIER RFI, REVIEW & SCOPED APPROVAL ENGINE
+ * TAFM SUPPLIER RFI, REVIEW & SCOPED APPROVAL ENGINE
  * =======================================================
  * Manages Request For Information (RFI) lifecycle, supplier responses,
  * re-reviews, scoped approvals with geographic/service boundaries,

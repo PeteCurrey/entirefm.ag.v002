@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CHASING & ESCALATION ENGINE AUTOMATION SUITE
+ * TAFM CHASING & ESCALATION ENGINE AUTOMATION SUITE
  * ======================================================
  * Tests:
  *   1. Pure decision logic across all chase types (evaluateJobChase)
@@ -44,7 +44,7 @@ import { runChaseSweep } from '../src/server/work/orchestrator/chasing-sweep';
 
 async function runSuite() {
   console.log('\n======================================================');
-  console.log('ENTIREFM CHASING ENGINE AUTOMATION SUITE');
+  console.log('TAFM CHASING ENGINE AUTOMATION SUITE');
   console.log('======================================================\n');
 
   const now = Date.now();

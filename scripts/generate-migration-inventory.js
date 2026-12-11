@@ -79,7 +79,7 @@ console.log('Written CURRENT-TO-NEW-MIGRATION-MAP.csv');
 // 3. Generate /config/production-redirects.json
 const redirects = {
   $schema: 'https://json-schema.org/draft/2020-12/schema',
-  description: 'EntireFM Approved Production Redirects Registry',
+  description: 'TAFM Approved Production Redirects Registry',
   version: '1.0.0',
   generated: '2026-08-22',
   authority: '/config/production-url-manifest.json',

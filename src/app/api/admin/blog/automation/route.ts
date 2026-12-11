@@ -1,8 +1,12 @@
 import { NextResponse } from 'next/server';
 import { memoryStore } from '@/server/blog/store';
 import { runWeeklyAutomationCycle } from '@/server/blog/automation';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export async function GET() {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   return NextResponse.json({
     settings: memoryStore.settings,
     jobs: memoryStore.jobs.slice(0, 20),
@@ -10,6 +14,9 @@ export async function GET() {
 }
 
 export async function POST(req: Request) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   const body = await req.json();
   if (body._action === 'UPDATE_SETTINGS') {
     Object.assign(memoryStore.settings, body.settings);

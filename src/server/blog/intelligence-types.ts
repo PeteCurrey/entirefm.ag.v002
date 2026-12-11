@@ -36,7 +36,7 @@ export type TopicCluster =
   | 'FM_FUNDAMENTALS'
   | 'SECTORS'
   | 'LOCATIONS'
-  | 'ENTIRECAFM';
+  | 'TAFM CAFM';
 
 export type ContentFreshness =
   | 'CURRENT'

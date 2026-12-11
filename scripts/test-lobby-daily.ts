@@ -64,7 +64,7 @@ function assert(condition: boolean, label: string, detail?: string) {
 
 async function runTests() {
   console.log('\n===============================================================');
-  console.log('ENTIREFM THE LOBBY DAILY — END-TO-END VERIFICATION SUITE');
+  console.log('TAFM THE LOBBY DAILY — END-TO-END VERIFICATION SUITE');
   console.log('===============================================================\n');
 
   // ── TEST GROUP 1: Image Fallbacks & Provenance ───────────────────────────
@@ -117,7 +117,7 @@ async function runTests() {
 
     assert(edition.editionNumber === 145, 'Edition number correctly assigned (145)');
     assert(edition.masthead.publicationName === 'THE LOBBY DAILY', 'Publication name is "THE LOBBY DAILY"');
-    assert(edition.masthead.publisherName === 'EntireFM', 'Publisher is "EntireFM"');
+    assert(edition.masthead.publisherName === 'TAFM', 'Publisher is "TAFM"');
     assert(edition.masthead.ukDateFormatted.includes('28 August 2026'), 'UK Date formatted correctly');
 
     // Section Checks
@@ -146,19 +146,19 @@ async function runTests() {
       assert(html.includes('THE LOBBY DAILY'), 'HTML includes dark masthead branding');
       assert(html.includes('What changed. Why it matters. What to do next.'), 'HTML includes exact positioning statement');
       assert(html.includes('utm_source=the_lobby_daily'), 'All links are tagged with UTM tracking parameters');
-      assert(html.includes('https://www.entirefm.com/lobby/unsubscribe?token=test-token-12345'), 'One-click unsubscribe URL rendered in footer');
-      assert(html.includes('https://www.entirefm.com/lobby/preferences?token=test-token-12345'), 'Preference centre URL rendered in footer');
-      assert(html.includes('EntireFM Ltd'), 'UK GDPR legal entity footer present');
+      assert(html.includes('https://www.tafm.co.uk/lobby/unsubscribe?token=test-token-12345'), 'One-click unsubscribe URL rendered in footer');
+      assert(html.includes('https://www.tafm.co.uk/lobby/preferences?token=test-token-12345'), 'Preference centre URL rendered in footer');
+      assert(html.includes('TAFM Ltd'), 'UK GDPR legal entity footer present');
 
       // Plain text check
       const text = renderDailyEmailText(edition, { subscriberToken: 'test-token-12345' });
-      assert(text.includes('THE LOBBY DAILY by EntireFM'), 'Plain text contains header');
+      assert(text.includes('THE LOBBY DAILY by TAFM'), 'Plain text contains header');
       assert(text.includes('WHY IT MATTERS:'), 'Plain text contains Why It Matters section');
       assert(text.includes('/lobby/unsubscribe?token=test-token-12345'), 'Plain text contains unsubscribe link');
 
       // RFC 8058 Headers
       const headers = generateEmailHeaders(edition, 'test-token-12345');
-      assert(headers['List-Unsubscribe'].includes('https://www.entirefm.com/lobby/unsubscribe?token=test-token-12345'), 'RFC 8058 List-Unsubscribe header present');
+      assert(headers['List-Unsubscribe'].includes('https://www.tafm.co.uk/lobby/unsubscribe?token=test-token-12345'), 'RFC 8058 List-Unsubscribe header present');
       assert(headers['List-Unsubscribe-Post'] === 'List-Unsubscribe=One-Click', 'RFC 8058 List-Unsubscribe-Post: List-Unsubscribe=One-Click header present');
     }
   }

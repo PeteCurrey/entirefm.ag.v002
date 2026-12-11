@@ -1,9 +1,9 @@
 /**
- * ENTIREFM ASK THE LOBBY — GROUNDING & RETRIEVAL ENGINE
+ * TAFM ASK THE LOBBY — GROUNDING & RETRIEVAL ENGINE
  * ======================================================
  * Grounded professional FM research desk and search engine.
  * Synthesizes source-backed structured answers exclusively from
- * indexed EntireFM canonical intelligence, procurement, compliance,
+ * indexed TAFM canonical intelligence, procurement, compliance,
  * technical standards, and public community data.
  * Zero fabricated knowledge.
  */
@@ -153,7 +153,7 @@ export class AskTheLobbyEngine {
       relatedActions,
       confidenceScore: 0.92,
       isGrounded: true,
-      disclaimer: 'This intelligence briefing is compiled from verified statutory and technical publications indexed by EntireFM and does not replace site-specific competent person inspection.',
+      disclaimer: 'This intelligence briefing is compiled from verified statutory and technical publications indexed by TAFM and does not replace site-specific competent person inspection.',
       generatedAt: new Date().toISOString(),
     };
   }

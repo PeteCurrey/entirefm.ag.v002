@@ -7,7 +7,7 @@ import {
 import { AdminPulseClient } from '@/components/admin/pulse/AdminPulseClient';
 
 export const metadata: Metadata = {
-  title: 'Pulse Survey Health & Suppression Monitor | EntireFM Admin',
+  title: { absolute: 'Pulse Survey Health & Suppression Monitor | TAFM Admin' },
 };
 
 export const dynamic = 'force-dynamic';

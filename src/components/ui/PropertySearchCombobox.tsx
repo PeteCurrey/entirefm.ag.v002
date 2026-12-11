@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * ENTIREFM — PREDICTIVE PROPERTY SEARCH COMBOBOX
+ * TAFM — PREDICTIVE PROPERTY SEARCH COMBOBOX
  * ==============================================================================
  * Institutional, accessible type-ahead property search component for Log a Job.
  *
@@ -11,7 +11,7 @@
  * - Strict 2-character debounce threshold to minimize database queries
  * - Full ARIA combobox pattern with keyboard navigation (Up, Down, Enter, Escape)
  * - Dedicated loading, empty ("No authorised properties found"), error, and selected states
- * - Fully aligned with EntireFM Work Sans design system & slate color tokens
+ * - Fully aligned with TAFM Work Sans design system & slate color tokens
  */
 
 import React, { useState, useEffect, useRef, useId, useCallback } from 'react';
@@ -381,7 +381,7 @@ export function PropertySearchCombobox({
                     setIsOpen(false);
                     onSelectManualAddress();
                   }}
-                  className="mt-2 inline-flex items-center gap-1 text-[11px] text-[#EA580C] hover:underline font-medium"
+                  className="mt-2 inline-flex items-center gap-1 text-[11px] text-[#FF7A00] hover:underline font-medium"
                 >
                   Enter address manually →
                 </button>

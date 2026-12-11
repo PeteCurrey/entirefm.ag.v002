@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PREDICTIVE — MODEL REGISTRY & STATE MACHINE (Phase 0L)
+ * TAFM PREDICTIVE — MODEL REGISTRY & STATE MACHINE (Phase 0L)
  * ================================================================
  * Canonical model registry with enforced state machine.
  */
@@ -76,7 +76,7 @@ export async function getModelVersion(
   versionId: string
 ): Promise<PredictiveModelVersion | null> {
   const { data } = await dbQuery<PredictiveModelVersion[]>(
-    `predictive_model_versions?id=eq.${versionId}`
+    `predictive_model_versions?id=eq.${encodeURIComponent(versionId)}`
   );
   return data?.[0] ?? null;
 }
@@ -85,7 +85,7 @@ export async function getModelVersionsByModel(
   modelId: string
 ): Promise<PredictiveModelVersion[]> {
   const { data } = await dbQuery<PredictiveModelVersion[]>(
-    `predictive_model_versions?model_id=eq.${modelId}&order=version.desc`
+    `predictive_model_versions?model_id=eq.${encodeURIComponent(modelId)}&order=version.desc`
   );
   return data ?? [];
 }
@@ -154,7 +154,7 @@ export async function promoteModelVersion(
   if (toState === 'ASSIST') updateBody.assist_started_at = new Date().toISOString();
 
   const { data, error } = await dbQuery<PredictiveModelVersion[]>(
-    `predictive_model_versions?id=eq.${versionId}`,
+    `predictive_model_versions?id=eq.${encodeURIComponent(versionId)}`,
     { method: 'PATCH', body: updateBody }
   );
 
@@ -183,7 +183,7 @@ export async function rejectModelVersion(
   const version = await getModelVersion(versionId);
   if (!version) return false;
 
-  await dbQuery(`predictive_model_versions?id=eq.${versionId}`, {
+  await dbQuery(`predictive_model_versions?id=eq.${encodeURIComponent(versionId)}`, {
     method: 'PATCH',
     body: { status: 'REJECTED', notes: reason },
   });
@@ -231,7 +231,7 @@ export async function recordDriftEvent(
     },
   });
 
-  await dbQuery(`predictive_model_versions?id=eq.${versionId}`, {
+  await dbQuery(`predictive_model_versions?id=eq.${encodeURIComponent(versionId)}`, {
     method: 'PATCH',
     body: { notes: `REVIEW_REQUIRED: ${driftType} drift detected at ${new Date().toISOString()}` },
   });
@@ -243,7 +243,7 @@ export async function setValidationMetrics(
   versionId: string,
   metrics: ValidationMetrics
 ): Promise<boolean> {
-  const { error } = await dbQuery(`predictive_model_versions?id=eq.${versionId}`, {
+  const { error } = await dbQuery(`predictive_model_versions?id=eq.${encodeURIComponent(versionId)}`, {
     method: 'PATCH',
     body: {
       validation_metrics: metrics,

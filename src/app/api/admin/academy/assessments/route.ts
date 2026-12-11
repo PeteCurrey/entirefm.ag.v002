@@ -10,19 +10,10 @@ async function resolveAdminUser(request: Request): Promise<{ isAdmin: boolean; a
     return { isAdmin: true, adminIdentifier: session.email || session.name };
   }
 
-  const authHeader = request.headers.get('authorization') || '';
-  if (authHeader.startsWith('Bearer ')) {
-    const token = authHeader.slice(7).trim();
-    if (token === 'admin-test-token-007' || token.startsWith('admin-curl-')) {
-      return { isAdmin: true, adminIdentifier: 'admin@entirefm.com' };
-    }
-  }
-
-  const roleHeader = request.headers.get('x-admin-role');
-  if (roleHeader === 'SUPER_ADMIN' || roleHeader === 'CEO' || roleHeader === 'ADMINISTRATOR') {
-    return { isAdmin: true, adminIdentifier: request.headers.get('x-admin-user') || 'admin@entirefm.com' };
-  }
-
+  // A test bridge previously granted full admin to any caller sending a Bearer
+  // token of 'admin-test-token-007' or 'admin-curl-*', or simply the header
+  // 'x-admin-role: SUPER_ADMIN' — unauthenticated privilege escalation
+  // reachable with a single curl. The verified session is now the only way in.
   return { isAdmin: false };
 }
 
@@ -30,7 +21,7 @@ async function resolveAdminUser(request: Request): Promise<{ isAdmin: boolean; a
  * GET /api/admin/academy/assessments?pathId=...
  * 
  * STRICT ACCESS CONTROL:
- * Only authenticated EntireFM internal administrators may call this endpoint.
+ * Only authenticated TAFM internal administrators may call this endpoint.
  * This is the ONLY endpoint in the entire application that returns raw questions
  * containing correctOptionId and explanations for authoring purposes.
  */
@@ -99,7 +90,7 @@ export async function PUT(request: Request) {
     const updated = await upsertAdminAssessment(
       pathId,
       questions,
-      adminIdentifier || 'admin@entirefm.com'
+      adminIdentifier || 'admin@tafm.co.uk'
     );
 
     return NextResponse.json({ success: true, assessment: updated });

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM MY ESTATE WORKSPACE — END-TO-END VERIFICATION TEST SUITE
+ * TAFM MY ESTATE WORKSPACE — END-TO-END VERIFICATION TEST SUITE
  * ================================================================
  * Validates Prompts 1, 2, 3, and 4 against non-negotiable contracts:
  *
@@ -266,7 +266,7 @@ async function runMyEstateTests() {
     asset.flaggedIssues.map((issue, idx) => ({
       id: `compliance-${asset.id}-${idx}`,
       title: `[Compliance Review] ${asset.assetType || asset.manufacturer || 'Asset'}`,
-      description: `Asset: ${asset.assetType}\nManufacturer: ${asset.manufacturer}\nModel: ${asset.model}\nSerial: ${asset.serialNumber}\n\nFlagged Issue: ${issue}\n\nManaged via EntireFM My Estate.`,
+      description: `Asset: ${asset.assetType}\nManufacturer: ${asset.manufacturer}\nModel: ${asset.model}\nSerial: ${asset.serialNumber}\n\nFlagged Issue: ${issue}\n\nManaged via TAFM My Estate.`,
       startDate: new Date('2026-09-15T09:00:00Z'),
       durationMinutes: 60,
       reminderDaysBefore: 7,
@@ -274,7 +274,7 @@ async function runMyEstateTests() {
     }))
   );
 
-  const icsContent = generateIcsCalendar('EntireFM Estate Compliance Schedule', icsEventList);
+  const icsContent = generateIcsCalendar('TAFM Estate Compliance Schedule', icsEventList);
 
   assert(icsContent.includes('BEGIN:VCALENDAR'), 'ICS file starts with BEGIN:VCALENDAR');
   assert(icsContent.includes('BEGIN:VEVENT'), 'ICS file includes BEGIN:VEVENT');

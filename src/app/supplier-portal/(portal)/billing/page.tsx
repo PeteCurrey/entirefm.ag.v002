@@ -5,7 +5,7 @@ import { Receipt, FileText, Building2, CheckCircle2 } from 'lucide-react';
 import { getSupplierOrganisationById } from '@/server/suppliers/supplier-auth-store';
 
 export const metadata = {
-  title: 'Commercial Remittances & Statements | EntireFM Supplier Portal',
+  title: { absolute: 'Commercial Remittances & Statements | TAFM Supplier Portal' },
   description: 'View work order payment remittances, contractor statements, and tax documentation.',
 };
 
@@ -29,7 +29,7 @@ export default async function SupplierPortalBillingPage() {
           Remittances &amp; Statements
         </h1>
         <p className="text-xs text-slate-500 font-light mt-1">
-          Track work order remittances, contractor payment statements, and tax documentation for your EntireFM supplier account.
+          Track work order remittances, contractor payment statements, and tax documentation for your TAFM supplier account.
         </p>
       </div>
 

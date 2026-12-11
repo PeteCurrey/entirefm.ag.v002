@@ -3,7 +3,7 @@ import path from 'path';
 
 async function testApplySingleJourney() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER APPLY — SINGLE JOURNEY VERIFICATION       ');
+  console.log('  TAFM SUPPLIER APPLY — SINGLE JOURNEY VERIFICATION       ');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   const applyPagePath = path.join(process.cwd(), 'src/app/suppliers/apply/page.tsx');

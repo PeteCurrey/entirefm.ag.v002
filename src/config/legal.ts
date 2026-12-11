@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LEGAL & GOVERNANCE CONFIGURATION — SINGLE SOURCE OF TRUTH
+ * TAFM LEGAL & GOVERNANCE CONFIGURATION — SINGLE SOURCE OF TRUTH
  * =================================================================
  * Central registry of corporate identity, regulatory registrations,
  * DPO/compliance channels, verified subprocessors, cookie inventory,
@@ -105,11 +105,11 @@ export interface LegalCategory {
 
 export const LEGAL_CONFIG: LegalEntityConfig = {
   legalName: ORGANIZATION_CONFIG.legalName, // 'Alkota Group Limited'
-  brandName: ORGANIZATION_CONFIG.brandName, // 'EntireFM'
-  tradingStatement: ORGANIZATION_CONFIG.tradingName, // 'EntireFM (trading name of Alkota Group Limited)'
+  brandName: ORGANIZATION_CONFIG.brandName, // 'TAFM'
+  tradingStatement: ORGANIZATION_CONFIG.tradingName, // 'TAFM (trading name of Alkota Group Limited)'
   companyNumber: ORGANIZATION_CONFIG.companyNumber, // '13535215'
   registeredOffice: {
-    addressLines: ['Alkota Group Limited t/a EntireFM', 'Operations Headquarters'],
+    addressLines: ['Alkota Group Limited t/a TAFM', 'Operations Headquarters'],
     city: 'Lincoln / Nationwide Operations',
     postcode: 'LN5 7AQ',
     country: 'United Kingdom',
@@ -120,14 +120,14 @@ export const LEGAL_CONFIG: LegalEntityConfig = {
   dataProtectionOfficer: {
     title: 'Data Protection & Governance Lead',
     name: TODO_VERIFY,
-    email: 'privacy@entirefm.com',
-    postalAddress: 'Data Protection Officer, EntireFM (Alkota Group Limited), United Kingdom',
+    email: 'privacy@tafm.co.uk',
+    postalAddress: 'Data Protection Officer, TAFM (Alkota Group Limited), United Kingdom',
     phone: '020 4617 0228',
   },
   complianceOfficer: {
     title: 'Head of Quality, Health, Safety & Compliance',
     name: TODO_VERIFY,
-    email: 'compliance@entirefm.com',
+    email: 'compliance@tafm.co.uk',
   },
   insurances: {
     employersLiability: TODO_VERIFY,
@@ -178,7 +178,7 @@ export const SUBPROCESSOR_REGISTER: SubprocessorEntry[] = [
     internationalTransferAssessment: 'Primary database cluster hosted in AWS London (eu-west-2). Provider support and operational management subject to US parent entity access controls.',
     transferSafeguard: 'UK Addendum to EU SCCs & Supabase Enterprise Data Processing Agreement',
     dpaInPlace: true,
-    productService: 'EntireFM CAFM Platform, Database, Document Vault',
+    productService: 'TAFM CAFM Platform, Database, Document Vault',
     status: 'VERIFIED_ACTIVE',
     effectiveDate: '2026-01-01',
   },
@@ -246,7 +246,7 @@ export const COOKIE_INVENTORY: CookieInventoryItem[] = [
   {
     id: 'cookie-efm-session',
     name: 'efm_session',
-    provider: 'EntireFM (First-party)',
+    provider: 'TAFM (First-party)',
     category: 'essential',
     purpose: 'Cryptographically signed session cookie identifying authenticated clients, contractors, and staff.',
     duration: 'Session / 24 Hours',
@@ -258,7 +258,7 @@ export const COOKIE_INVENTORY: CookieInventoryItem[] = [
   {
     id: 'cookie-efm-consent',
     name: 'efm_consent_prefs',
-    provider: 'EntireFM (First-party)',
+    provider: 'TAFM (First-party)',
     category: 'essential',
     purpose: 'Stores your granular cookie preferences so the site respects your choices on return visits.',
     duration: '12 Months',
@@ -270,7 +270,7 @@ export const COOKIE_INVENTORY: CookieInventoryItem[] = [
   {
     id: 'storage-efm-journey',
     name: 'efm_journey_trail',
-    provider: 'EntireFM (First-party)',
+    provider: 'TAFM (First-party)',
     category: 'functional',
     purpose: 'Maintains privacy-safe in-session browsing trail (capped at 15 anonymized URLs) for service context.',
     duration: 'Session (cleared on browser close)',
@@ -298,10 +298,10 @@ export const COOKIE_INVENTORY: CookieInventoryItem[] = [
  */
 export const LEGAL_CATEGORIES: LegalCategory[] = [
   {
-    id: 'using-entirefm',
-    slug: 'using-entirefm',
-    title: 'Using EntireFM',
-    description: 'Terms governing use of the EntireFM public website, digital tools, acceptable portal use, and digital accessibility commitments.',
+    id: 'using-tafm',
+    slug: 'using-tafm',
+    title: 'Using TAFM',
+    description: 'Terms governing use of the TAFM public website, digital tools, acceptable portal use, and digital accessibility commitments.',
     iconName: 'Globe',
     policySlugs: ['terms-of-use', 'acceptable-use', 'accessibility'],
   },
@@ -309,7 +309,7 @@ export const LEGAL_CATEGORIES: LegalCategory[] = [
     id: 'privacy-data',
     slug: 'privacy-data',
     title: 'Privacy & Data Protection',
-    description: 'How EntireFM processes personal data, manages B2B contact intelligence, cookies, client data processing (Article 28 DPA), and data subject rights.',
+    description: 'How TAFM processes personal data, manages B2B contact intelligence, cookies, client data processing (Article 28 DPA), and data subject rights.',
     iconName: 'ShieldCheck',
     policySlugs: [
       'privacy',
@@ -366,7 +366,7 @@ export const LEGAL_CATEGORIES: LegalCategory[] = [
     id: 'community',
     slug: 'community',
     title: 'The Lobby Community',
-    description: 'Participation standards, moderation principles and acceptable use rules governing EntireFM\'s professional FM intelligence community.',
+    description: 'Participation standards, moderation principles and acceptable use rules governing TAFM\'s professional FM intelligence community.',
     iconName: 'Users',
     policySlugs: ['community-guidelines', 'acceptable-use'],
   },

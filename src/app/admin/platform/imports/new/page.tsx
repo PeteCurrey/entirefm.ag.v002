@@ -93,7 +93,7 @@ function NewImportForm() {
       <ImportStepper currentStep="UPLOAD" />
 
       {/* 1. Entity Type Selection */}
-      <div className="rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] p-5 shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+      <div className="rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] p-5 shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
         <h2 className="text-[11px] font-normal uppercase tracking-wider text-[#686866] mb-4">STEP 1 — SELECT DATA TYPE</h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
           {ENTITY_TYPES.map(({ id, label, icon: Icon, description, color }) => (
@@ -102,8 +102,8 @@ function NewImportForm() {
               onClick={() => setSelectedEntityType(id)}
               className={`flex flex-col items-start gap-2 rounded-[12px] border p-4 text-left transition-all ${
                 selectedEntityType === id
-                  ? 'border-[#FF6B24] bg-[#FFF7F3] shadow-[0_0_0_2px_rgba(255,107,36,0.15)]'
-                  : 'border-[#E4E4E1] bg-[#FFFFFF] hover:border-[#D0D0CD]'
+                  ? 'border-[#FF9440] bg-[#FFF7F3] shadow-[0_0_0_2px_rgba(255,107,36,0.15)]'
+                  : 'border-[#E4E7ED] bg-[#FFFFFF] hover:border-[#D0D0CD]'
               }`}
             >
               <div className={`flex h-8 w-8 items-center justify-center rounded-[8px] ${color} text-white`}>
@@ -119,7 +119,7 @@ function NewImportForm() {
       </div>
 
       {/* 2. Source System Selection */}
-      <div className="rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] p-5 shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+      <div className="rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] p-5 shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
         <h2 className="text-[11px] font-normal uppercase tracking-wider text-[#686866] mb-4">STEP 2 — SOURCE SYSTEM</h2>
         <div className="flex flex-wrap gap-2">
           {SOURCE_SYSTEMS.map(({ id, label }) => (
@@ -128,8 +128,8 @@ function NewImportForm() {
               onClick={() => setSelectedSourceSystem(id)}
               className={`rounded-[8px] border px-4 py-2 text-[13px] font-normal transition-all ${
                 selectedSourceSystem === id
-                  ? 'border-[#FF6B24] bg-[#FF6B24] text-white'
-                  : 'border-[#E4E4E1] bg-[#FFFFFF] text-[#686866] hover:border-[#D0D0CD]'
+                  ? 'border-[#FF9440] bg-[#FF9440] text-white'
+                  : 'border-[#E4E7ED] bg-[#FFFFFF] text-[#686866] hover:border-[#D0D0CD]'
               }`}
             >
               {label}
@@ -139,7 +139,7 @@ function NewImportForm() {
       </div>
 
       {/* 3. File Upload */}
-      <div className="rounded-[16px] border border-[#E4E4E1] bg-[#FFFFFF] p-5 shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+      <div className="rounded-[16px] border border-[#E4E7ED] bg-[#FFFFFF] p-5 shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
         <h2 className="text-[11px] font-normal uppercase tracking-wider text-[#686866] mb-4">STEP 3 — UPLOAD CSV FILE</h2>
         <div
           onDrop={handleDrop}
@@ -148,10 +148,10 @@ function NewImportForm() {
           onClick={() => fileRef.current?.click()}
           className={`flex flex-col items-center justify-center rounded-[12px] border-2 border-dashed p-10 text-center cursor-pointer transition-all ${
             dragActive
-              ? 'border-[#FF6B24] bg-[#FFF7F3]'
+              ? 'border-[#FF9440] bg-[#FFF7F3]'
               : csvFile
               ? 'border-[#15803D] bg-[#F0FDF4]'
-              : 'border-[#D0D0CD] bg-[#FAFAF9] hover:border-[#FF6B24] hover:bg-[#FFF7F3]'
+              : 'border-[#D0D0CD] bg-[#FAFAF9] hover:border-[#FF9440] hover:bg-[#FFF7F3]'
           }`}
         >
           <input
@@ -171,7 +171,7 @@ function NewImportForm() {
             <>
               <FileUp className="h-8 w-8 text-[#D0D0CD] mb-2" />
               <p className="font-light text-[#686866]">Drop your CSV file here</p>
-              <p className="text-[12px] text-[#9B9B97] mt-1">or click to browse · Maximum 25 MB</p>
+              <p className="text-[12px] text-[#8B96A7] mt-1">or click to browse · Maximum 25 MB</p>
             </>
           )}
         </div>
@@ -191,7 +191,7 @@ function NewImportForm() {
         <button
           onClick={handleUpload}
           disabled={!selectedEntityType || !csvFile || uploading}
-          className="inline-flex items-center gap-2 rounded-[10px] bg-[#FF6B24] px-6 py-2.5 text-[13px] font-normal text-white hover:bg-[#E9540F] transition-colors shadow-sm disabled:opacity-50 disabled:cursor-not-allowed"
+          className="inline-flex items-center gap-2 rounded-[10px] bg-[#FF9440] px-6 py-2.5 text-[13px] font-normal text-white hover:bg-[#E9540F] transition-colors shadow-sm disabled:opacity-50 disabled:cursor-not-allowed"
         >
           {uploading ? 'Uploading…' : 'Upload & Map Columns →'}
         </button>

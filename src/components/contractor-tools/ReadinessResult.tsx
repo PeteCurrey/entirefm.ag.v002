@@ -215,7 +215,7 @@ export function ReadinessResult({ summary, onReset }: ReadinessResultProps) {
       {/* Conversion Section */}
       <section
         aria-labelledby="conversion-heading"
-        className="rounded-sm border border-slate-200 bg-[#0B1220] p-6 sm:p-8"
+        className="rounded-sm border border-slate-200 bg-[#0B132B] p-6 sm:p-8"
       >
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
           <div className="max-w-2xl">
@@ -229,14 +229,14 @@ export function ReadinessResult({ summary, onReset }: ReadinessResultProps) {
               Your documents shouldn&rsquo;t live in isolation.
             </h3>
             <p className="text-sm text-slate-300 mt-2.5 leading-relaxed font-light">
-              Professional contractors need more than individual PDFs and spreadsheets. EntireFM brings contractor information, documentation, work orders and job evidence into one connected operating environment.
+              Professional contractors need more than individual PDFs and spreadsheets. TAFM brings contractor information, documentation, work orders and job evidence into one connected operating environment.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0">
             <Link
               href="/supplier-portal/register"
               onClick={handlePortalClick}
-              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-sm bg-brand-electric hover:bg-blue-700 text-white text-xs font-normal tracking-wider uppercase shadow-sm transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1220]"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-sm bg-brand-electric hover:bg-blue-700 text-white text-xs font-normal tracking-wider uppercase shadow-sm transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B132B]"
             >
               <Building2 className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Explore the Contractor Portal</span>
@@ -245,7 +245,7 @@ export function ReadinessResult({ summary, onReset }: ReadinessResultProps) {
             <Link
               href="/suppliers/membership"
               onClick={handleMembershipClick}
-              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-sm bg-white/5 hover:bg-white/10 border border-white/15 text-white text-xs font-normal tracking-wider uppercase transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1220]"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-sm bg-white/5 hover:bg-white/10 border border-white/15 text-white text-xs font-normal tracking-wider uppercase transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B132B]"
             >
               <CreditCard className="h-3.5 w-3.5 text-white/60" aria-hidden="true" />
               <span>View Contractor Membership</span>
@@ -253,10 +253,10 @@ export function ReadinessResult({ summary, onReset }: ReadinessResultProps) {
             <Link
               href="/suppliers/apply"
               onClick={handleApplyClick}
-              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-sm bg-white/5 hover:bg-white/10 border border-white/15 text-white text-xs font-normal tracking-wider uppercase transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1220]"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-sm bg-white/5 hover:bg-white/10 border border-white/15 text-white text-xs font-normal tracking-wider uppercase transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B132B]"
             >
               <FileText className="h-3.5 w-3.5 text-white/60" aria-hidden="true" />
-              <span>Apply to become an EntireFM supplier</span>
+              <span>Apply to become a TAFM supplier</span>
             </Link>
           </div>
         </div>

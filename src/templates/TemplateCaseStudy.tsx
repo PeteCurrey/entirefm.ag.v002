@@ -218,7 +218,7 @@ function DetailPanel({ item, onClose }: { item: Engagement; onClose: () => void 
             className="absolute inset-0"
             style={{
               background:
-                'linear-gradient(to top, rgba(11,18,32,1) 4%, rgba(11,18,32,.45) 60%, rgba(11,18,32,.2) 100%)',
+                'linear-gradient(to top, rgba(11,19,43,1) 4%, rgba(11,19,43,.45) 60%, rgba(11,19,43,.2) 100%)',
             }}
           />
           <button

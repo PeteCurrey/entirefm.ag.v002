@@ -322,7 +322,7 @@ export function WorkOrderDetailClient({
           <div className="space-y-2 text-xs">
             <div>
               <span className="text-brand-mist/50 block">Contractor Partner</span>
-              <span className="text-white font-normal">{workOrder.provider?.name || 'EntireFM Direct Operations'}</span>
+              <span className="text-white font-normal">{workOrder.provider?.name || 'TAFM Direct Operations'}</span>
             </div>
             <div>
               <span className="text-brand-mist/50 block">Lead Operative</span>
@@ -332,7 +332,7 @@ export function WorkOrderDetailClient({
             </div>
             <div>
               <span className="text-brand-mist/50 block">Contact</span>
-              <span className="text-brand-mist/70">{workOrder.lead_engineer?.phone || workOrder.provider?.phone || 'Via EntireFM Helpdesk'}</span>
+              <span className="text-brand-mist/70">{workOrder.lead_engineer?.phone || workOrder.provider?.phone || 'Via TAFM Helpdesk'}</span>
             </div>
           </div>
         </div>
@@ -428,7 +428,7 @@ export function WorkOrderDetailClient({
               (workOrder.activities || []).map((act: any) => (
                 <div key={act.id} className="p-3 rounded-xl bg-brand-void/60 border border-brand-edge-dark/50 text-xs space-y-1">
                   <div className="flex items-center justify-between text-brand-mist/50">
-                    <span className="font-medium text-white">{act.actor ? `${act.actor.first_name} ${act.actor.last_name}` : 'EntireFM System'}</span>
+                    <span className="font-medium text-white">{act.actor ? `${act.actor.first_name} ${act.actor.last_name}` : 'TAFM System'}</span>
                     <span className="font-mono text-[10.5px]">{new Date(act.created_at).toLocaleString('en-GB')}</span>
                   </div>
                   <p className="text-brand-mist/90">{act.message}</p>

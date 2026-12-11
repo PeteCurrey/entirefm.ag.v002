@@ -167,39 +167,39 @@ const EXEMPTIONS = [
     route: '/facilities-management-glossary',
     claim: 'OPS_SELF_DELIVERY',
     reason:
-      'Defines "self-delivery" as an industry term so buyers can read other providers\' proposals. Definitional, not a claim about EntireFM.',
+      'Defines "self-delivery" as an industry term so buyers can read other providers\' proposals. Definitional, not a claim about TAFM.',
   },
   {
     route: '/fm-support-n-contact/facilities-management-glossary',
     claim: 'OPS_SELF_DELIVERY',
     reason: 'Nested form of the same glossary page.',
   },
-  // Careers pages list certifications EntireFM *funds for its engineers*.
+  // Careers pages list certifications TAFM *funds for its engineers*.
   // That is a staff benefit, not a claim that the company holds them.
   ...['/job-board', '/employment-portal', '/careers'].flatMap((route) =>
     ['ACCRED_GAS_SAFE', 'ACCRED_NICEIC', 'ACCRED_FGAS_REFCOM'].map((claim) => ({
       route,
       claim,
-      reason: 'Lists certifications funded for engineers as a benefit — not a claim EntireFM holds them.',
+      reason: 'Lists certifications funded for engineers as a benefit — not a claim TAFM holds them.',
     }))
   ),
   // The Compliance Centre explains what the LAW requires of whoever does the
   // work. "Anyone working on a gas fitting must be Gas Safe registered" is a
-  // statement about the duty holder's contractor, not a claim EntireFM holds
+  // statement about the duty holder's contractor, not a claim TAFM holds
   // the registration — the page never says we do.
   {
     route: '/compliance/commercial-gas-safety',
     claim: 'ACCRED_GAS_SAFE',
     reason:
-      'States the legal registration requirement placed on anyone carrying out gas work. Explanatory, not a claim EntireFM is registered.',
+      'States the legal registration requirement placed on anyone carrying out gas work. Explanatory, not a claim TAFM is registered.',
   },
-  // Supply-chain pages state what EntireFM *requires of subcontractors*.
-  // Again a requirement placed on others, not a claim about EntireFM.
+  // Supply-chain pages state what TAFM *requires of subcontractors*.
+  // Again a requirement placed on others, not a claim about TAFM.
   ...['/fm-supply-chain', '/fm-supply-form', '/marketplace'].flatMap((route) =>
     ['ACCRED_CHAS', 'ACCRED_SAFECONTRACTOR', 'ACCRED_ISO_9001'].map((claim) => ({
       route,
       claim,
-      reason: 'States accreditations required of subcontractors, not held by EntireFM.',
+      reason: 'States accreditations required of subcontractors, not held by TAFM.',
     }))
   ),
 ];
@@ -234,7 +234,7 @@ const SELF_TEST = {
     'older London office stock, often on tenanted floors',
     'Manchester Office Cleaning services for corporate estates',
     'Manchester city centre and Spinningfields',
-    'EntireFM runs nationally through regional operations',
+    'TAFM runs nationally through regional operations',
     'National coverage, delivered through regional operations',
     'a mix of offices, storage and engineering teams working to each area',
     'Sheffield city centre and Lower Don Valley',

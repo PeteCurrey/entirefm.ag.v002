@@ -1,4 +1,4 @@
-# EntireFM Search Intent Map
+# TAFM Search Intent Map
 
 > Maps search intent → historic pages → proposed G3 canonical URLs
 > Source: Historic sitemap analysis + G3 live page content
@@ -6,7 +6,7 @@
 ---
 
 ## Intent Cluster: `brand-navigation`
-**Query patterns:** "EntireFM", "Entire Facilities Management", "FM company UK"
+**Query patterns:** "TAFM", "Total Assured Facilities Management", "FM company UK"
 
 | Historic URL(s) | G3 Target | Action |
 |-----------------|-----------|--------|
@@ -206,7 +206,7 @@
 ---
 
 ## Intent Cluster: `client-support`
-**Query patterns:** "EntireFM login", "FM helpdesk", "report FM issue"
+**Query patterns:** "TAFM login", "FM helpdesk", "report FM issue"
 
 | Historic URL(s) | G3 Target | Notes |
 |-----------------|-----------|-------|

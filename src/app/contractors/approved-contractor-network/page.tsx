@@ -44,15 +44,15 @@ export default function ApprovedContractorNetworkPage() {
               serviceType: 'Contractor Compliance Assurance & Approved Supplier Network',
               provider: {
                 '@type': 'Organization',
-                name: 'EntireFM',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM',
+                url: 'https://www.tafm.co.uk',
               },
               offers: {
                 '@type': 'Offer',
                 price: '95',
                 priceCurrency: 'GBP',
                 description: 'Annual Approved Contractor Network Membership (£95+VAT/year)',
-                url: 'https://www.entirefm.com/contractors/join',
+                url: 'https://www.tafm.co.uk/contractors/join',
               },
             }),
           }}
@@ -93,32 +93,32 @@ export default function ApprovedContractorNetworkPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 text-xs">
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
-                <span className="text-[10px] font-mono text-[#EA580C] uppercase font-semibold">PILLAR 01</span>
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
+                <span className="text-[10px] font-mono text-[#FF7A00] uppercase font-semibold">PILLAR 01</span>
                 <h3 className="text-base font-semibold text-slate-900">Statutory Due Diligence</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
                   Verification of Companies House standing, registered business structure, VAT registration, and declared trade trading history.
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
-                <span className="text-[10px] font-mono text-[#EA580C] uppercase font-semibold">PILLAR 02</span>
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
+                <span className="text-[10px] font-mono text-[#FF7A00] uppercase font-semibold">PILLAR 02</span>
                 <h3 className="text-base font-semibold text-slate-900">Insurance Adequacy</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
                   Confirmation of active £5m–£10m Public Liability and £10m Employers Liability policies with verified indemnity clauses.
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
-                <span className="text-[10px] font-mono text-[#EA580C] uppercase font-semibold">PILLAR 03</span>
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
+                <span className="text-[10px] font-mono text-[#FF7A00] uppercase font-semibold">PILLAR 03</span>
                 <h3 className="text-base font-semibold text-slate-900">SSIP Safety Verification</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
                   Mutual recognition under Safety Schemes in Procurement (CHAS, SafeContractor, Constructionline) confirming CDM 2015 Stage 1 competence.
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
-                <span className="text-[10px] font-mono text-[#EA580C] uppercase font-semibold">PILLAR 04</span>
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
+                <span className="text-[10px] font-mono text-[#FF7A00] uppercase font-semibold">PILLAR 04</span>
                 <h3 className="text-base font-semibold text-slate-900">Technical Accreditations</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
                   Trade-specific certifications (NICEIC, Gas Safe, Refcom, BAFE, BM TRADA) demonstrating competent person standards for site tasks.
@@ -134,7 +134,7 @@ export default function ApprovedContractorNetworkPage() {
             <div className="max-w-3xl space-y-3">
               <span className="eyebrow eyebrow-light">VETTING CRITERIA</span>
               <h2 className="text-3xl sm:text-4xl font-extralight text-slate-900 tracking-tight">
-                What EntireFM Looks for in an Approved Contractor
+                What TAFM Looks for in an Approved Contractor
               </h2>
               <p className="text-sm font-light text-slate-600 leading-relaxed">
                 When assessing applications for our approved network, our assurance team evaluates four essential operational attributes:
@@ -144,7 +144,7 @@ export default function ApprovedContractorNetworkPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 text-xs">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
                 <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
-                  <ShieldCheck className="w-5 h-5 text-[#EA580C]" />
+                  <ShieldCheck className="w-5 h-5 text-[#FF7A00]" />
                   <span>1. Health, Safety &amp; RAMS Competency</span>
                 </div>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -158,7 +158,7 @@ export default function ApprovedContractorNetworkPage() {
                   <span>2. Qualified &amp; Card-Carrying Workforce</span>
                 </div>
                 <p className="text-slate-600 font-light leading-relaxed">
-                  Operatives attending EntireFM client buildings must hold verified trade cards (ECS Gold, JIB-PMES, CSCS Skilled Worker) and relevant manufacturer or statutory certifications. Unqualified labour is strictly forbidden on our commercial contracts.
+                  Operatives attending TAFM client buildings must hold verified trade cards (ECS Gold, JIB-PMES, CSCS Skilled Worker) and relevant manufacturer or statutory certifications. Unqualified labour is strictly forbidden on our commercial contracts.
                 </p>
               </div>
 
@@ -174,7 +174,7 @@ export default function ApprovedContractorNetworkPage() {
 
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
                 <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
-                  <FileCheck className="w-5 h-5 text-purple-600" />
+                  <FileCheck className="w-5 h-5 text-brand-electric-ink" />
                   <span>4. Digital Reporting &amp; Photographic Evidence</span>
                 </div>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -201,7 +201,7 @@ export default function ApprovedContractorNetworkPage() {
         <div className="container-custom">
           <ContractorConversionBanner
             eyebrow="READY TO QUALIFY?"
-            title="Apply to Become an Approved EntireFM Contractor"
+            title="Apply to Become an Approved TAFM Contractor"
             description="Complete our online pre-qualification intake. Join our network of vetted regional trade specialists for commercial FM opportunities. £95+VAT annual membership payable upon application submission."
             primaryCtaLabel="Apply for Approved Status"
             primaryCtaHref="/contractors/join"

@@ -808,7 +808,7 @@ export function TemplateLobbyDo() {
               From Question to Output
             </h2>
             <p className="text-xs sm:text-sm font-light text-neutral-600 leading-relaxed">
-              EntireFM is not a collection of isolated tools. It is an interconnected operational engine that converts business tasks into structured documentation and verified outcomes.
+              TAFM is not a collection of isolated tools. It is an interconnected operational engine that converts business tasks into structured documentation and verified outcomes.
             </p>
           </div>
 
@@ -884,7 +884,7 @@ export function TemplateLobbyDo() {
               Get the work done, without administrative friction.
             </h2>
             <p className="text-xs sm:text-sm font-light text-neutral-600 leading-relaxed">
-              EntireFM builds practical operational tooling so property teams can focus on running safer, more compliant, and more efficient commercial buildings.
+              TAFM builds practical operational tooling so property teams can focus on running safer, more compliant, and more efficient commercial buildings.
             </p>
           </div>
 

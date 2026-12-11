@@ -5,6 +5,7 @@ import {
   getSnapshotHistory,
   getAdminCutCounts,
 } from '@/server/benchmarking/survey-store';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -13,6 +14,9 @@ export const dynamic = 'force-dynamic';
  * Retrieves latest snapshot, snapshot history, and per-cut response counts for admin visibility.
  */
 export async function GET(req: Request) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   try {
     const url = new URL(req.url);
     const yearParam = url.searchParams.get('year');
@@ -41,6 +45,9 @@ export async function GET(req: Request) {
  * Manually initiates an immediate snapshot generation run.
  */
 export async function POST(req: Request) {
+  const guard = await requireAdminApi('comms:access');
+  if (!guard.ok) return guard.response;
+
   try {
     const url = new URL(req.url);
     const yearParam = url.searchParams.get('year');

@@ -101,7 +101,7 @@ export default function EditPostPage() {
           </a>
           <Link
             href={`/admin/blog/distribution`}
-            className="text-xs bg-pink-950/60 hover:bg-pink-900/60 text-pink-300 border border-pink-800/60 px-3 py-2 rounded-lg font-normal"
+            className="text-xs bg-brand-magenta/60 hover:bg-brand-magenta/60 text-brand-purple border border-brand-magenta/60 px-3 py-2 rounded-lg font-normal"
           >
             Distribute ↗
           </Link>
@@ -234,7 +234,7 @@ export default function EditPostPage() {
             {/* Live SERP Snippet Preview */}
             <div className="bg-zinc-950 border border-zinc-800 rounded-lg p-3 space-y-1">
               <div className="text-[11px] text-zinc-400">
-                https://www.entirefm.com › post › {post.slug}
+                https://www.tafm.co.uk › post › {post.slug}
               </div>
               <div className="text-xs font-normal text-blue-400 truncate">
                 {post.seoTitle || post.title}

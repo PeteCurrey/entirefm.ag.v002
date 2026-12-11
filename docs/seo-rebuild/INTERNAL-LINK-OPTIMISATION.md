@@ -1,5 +1,5 @@
 # INTERNAL LINK GRAPH & TOPICAL AUTHORITY OPTIMISATION
-## EntireFM SEO Recovery Rebuild — Phase 05
+## TAFM SEO Recovery Rebuild — Phase 05
 **Generated:** 2026-08-22  
 **Status:** Graph Optimization & Click Depth Architecture
 
@@ -7,7 +7,7 @@
 
 ## 1. Graph Click Depth & Hierarchy Analysis
 
-Every protected commercial route in the EntireFM estate is structured to be reachable within **1 to 3 meaningful clicks** from the homepage:
+Every protected commercial route in the TAFM estate is structured to be reachable within **1 to 3 meaningful clicks** from the homepage:
 
 ```mermaid
 graph TD

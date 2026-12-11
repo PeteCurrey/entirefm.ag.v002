@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ORGANISATIONS DOMAIN MODULE
+ * TAFM ORGANISATIONS DOMAIN MODULE
  * ====================================
  * Organisation lifecycle, multi-tenant isolation, and membership management.
  */

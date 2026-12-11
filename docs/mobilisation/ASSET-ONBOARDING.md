@@ -1,4 +1,4 @@
-# EntireFM Asset Register Ingestion & Data Quality Standard
+# TAFM Asset Register Ingestion & Data Quality Standard
 
 ## 1. Multi-Format Asset Ingestion
 - Supports spreadsheet uploads, existing CAFM exports, and surveyor discovery logs.

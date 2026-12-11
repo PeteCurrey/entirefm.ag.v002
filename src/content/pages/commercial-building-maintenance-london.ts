@@ -7,13 +7,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/commercial-building-maintenance-london",
-  "title": "Commercial Building Maintenance London | Fabric & Planned Repairs | EntireFM",
+  "title": "Commercial Building Maintenance London | Fabric & Planned Repairs | TAFM",
   "metaDescription": "Planned and reactive building fabric maintenance across London commercial estates: roofing, doors, glazing, drainage, and property preservation.",
   "h1": "Commercial Building Maintenance in London",
   "eyebrow": "Fabric Maintenance & Property Preservation",
-  "heroIntro": "EntireFM provides complete building fabric maintenance and proactive property upkeep for commercial landlords, corporate occupiers, and managing agents across London.",
+  "heroIntro": "TAFM provides complete building fabric maintenance and proactive property upkeep for commercial landlords, corporate occupiers, and managing agents across London.",
   "heroDescription": "From roof inspections and gutter clearance to automatic door servicing, fire door compliance checks, glazing repairs, and internal fabric upkeep, our multi-skilled maintenance teams keep commercial premises safe, weatherproof, and attractive.",
-  "heroImage": "/images/editorial/entirefm-corporate-corridor-2000w.webp",
+  "heroImage": "/images/tafm/tafm-atrium-corridor.jpg",
   "historicIntent": "Commercial search intent for building maintenance in London",
   "primaryIntent": "commercial building maintenance london",
   "secondaryIntents": [
@@ -42,11 +42,11 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Preserving Commercial Asset Value & Structural Integrity",
-      "body": "Building fabric degradation leads to costly water ingress, tenant disputes, and dilapidation liabilities. EntireFM implements structured fabric inspection programmes to identify and resolve maintenance issues early."
+      "body": "Building fabric degradation leads to costly water ingress, tenant disputes, and dilapidation liabilities. TAFM implements structured fabric inspection programmes to identify and resolve maintenance issues early."
     },
     {
       "heading": "Statutory Fabric Audits & Fire Door Inspection",
-      "body": "We conduct regular fire door surveys, automatic barrier testing, and emergency exit hardware audits, logging photographic evidence and certification in EntireCAFM."
+      "body": "We conduct regular fire door surveys, automatic barrier testing, and emergency exit hardware audits, logging photographic evidence and certification in TAFM CAFM."
     }
   ],
   "capabilities": [

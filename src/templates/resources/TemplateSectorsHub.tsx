@@ -38,7 +38,7 @@ const PRIMARY_SECTORS = [
     title: 'Industrial & Manufacturing',
     path: '/industrial-facilities-management',
     icon: Factory,
-    image: '/images/editorial/entirefm-switchroom-survey-2000w.webp',
+    image: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     summary:
       'Continuous production uptime, heavy electrical switchgear, high-load plant reliability, and strict permit-to-work governance.',
     priorities: ['Shift-pattern aligned PPM', 'Main HV/LV distribution', 'Statutory LEV compliance', 'LOTO safety governance'],
@@ -48,7 +48,7 @@ const PRIMARY_SECTORS = [
     title: 'Commercial Offices & Corporate',
     path: '/commercial-facilities-management',
     icon: Building2,
-    image: '/images/editorial/entirefm-corporate-corridor-2000w.webp',
+    image: '/images/tafm/tafm-atrium-corridor.jpg',
     summary:
       'Multi-tenant HVAC zoning, workplace presentation, front-of-house comfort, out-of-hours works, and transparent landlord-tenant reporting.',
     priorities: ['Zoned VRV/VRF balancing', 'Pristine common parts', 'Discreet out-of-hours works', 'RICS service charge audit'],
@@ -58,7 +58,7 @@ const PRIMARY_SECTORS = [
     title: 'Logistics & Warehousing',
     path: '/logistics-facilities-management',
     icon: Truck,
-    image: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
+    image: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     summary:
       'High-throughput distribution hubs, dock leveller servicing, roller shutter maintenance, high-bay lighting, and 24/7 yard resilience.',
     priorities: ['Dock & shutter uptime', 'High-bay lighting at 15m', '24/7 emergency response', 'Yard interceptors & gritting'],
@@ -68,7 +68,7 @@ const PRIMARY_SECTORS = [
     title: 'Retail & Shopping Centres',
     path: '/retail-facilities-management',
     icon: ShoppingBag,
-    image: '/images/editorial/entirefm-access-control-install-2000w.webp',
+    image: '/images/tafm/tafm-security-access-control.jpg',
     summary:
       'Public realm footfall, store trading hours protection, multi-site PPM consistency, customer-facing HVAC, and rapid fault triage.',
     priorities: ['Zero trading disruption', 'Customer comfort cooling', 'Multi-site PPM schedules', 'Automatic entrance safety'],
@@ -142,8 +142,8 @@ export function TemplateSectorsHub({ route, content }: TemplateSectorsHubProps) 
         <section className="relative min-h-[65vh] lg:min-h-[72vh] flex flex-col justify-between bg-slate-950 text-white overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
-              src="/images/editorial/entirefm-totem-headquarters-2000w.webp"
-              alt="EntireFM national commercial facilities management and estates engineering"
+              src="/images/tafm/tafm-facade-detail.jpg"
+              alt="TAFM national commercial facilities management and estates engineering"
               fill
               priority
               sizes="100vw"
@@ -186,7 +186,7 @@ export function TemplateSectorsHub({ route, content }: TemplateSectorsHubProps) 
                 </h1>
 
                 <p className="text-base sm:text-lg text-slate-300 font-light leading-relaxed max-w-2xl">
-                  Different commercial environments face radically different operational, compliance, and occupant demands. EntireFM structures Hard FM, Planned Preventative Maintenance (PPM), and building services around the operational reality of your sector.
+                  Different commercial environments face radically different operational, compliance, and occupant demands. TAFM structures Hard FM, Planned Preventative Maintenance (PPM), and building services around the operational reality of your sector.
                 </p>
 
                 <div className="pt-2 flex flex-wrap items-center gap-4">
@@ -215,7 +215,7 @@ export function TemplateSectorsHub({ route, content }: TemplateSectorsHubProps) 
                 </div>
                 <div className="py-2 sm:py-0 sm:px-6 flex items-center justify-between sm:justify-start gap-3">
                   <span className="text-[11px] font-light uppercase tracking-wider text-slate-400">Governance:</span>
-                  <span className="text-xs font-normal text-white">EntireCAFM Certified</span>
+                  <span className="text-xs font-normal text-white">TAFM CAFM Certified</span>
                 </div>
               </div>
             </div>
@@ -322,7 +322,7 @@ export function TemplateSectorsHub({ route, content }: TemplateSectorsHubProps) 
                 Specialist Facilities Environments We Support
               </h2>
               <p className="text-sm text-slate-600 font-light leading-relaxed">
-                From academic campuses to logistics hubs and hotel estates, EntireFM delivers disciplined facilities management tailored to your specific building environment.
+                From academic campuses to logistics hubs and hotel estates, TAFM delivers disciplined facilities management tailored to your specific building environment.
               </p>
             </div>
 
@@ -408,7 +408,7 @@ export function TemplateSectorsHub({ route, content }: TemplateSectorsHubProps) 
         <SectorFinalCTA
           serviceName="Sector Facilities Management"
           headline="Discuss Facilities Management for Your Estate"
-          subline="Speak directly with EntireFM technical directors. We develop comprehensive operational proposals and maintenance schedules tailored to your precise estate requirements."
+          subline="Speak directly with TAFM technical directors. We develop comprehensive operational proposals and maintenance schedules tailored to your precise estate requirements."
         />
       </main>
 

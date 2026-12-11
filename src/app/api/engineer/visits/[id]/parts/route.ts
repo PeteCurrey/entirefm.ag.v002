@@ -1,10 +1,14 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { recordOperationalPart } from '@/server/field/operations-store';
+import { requireEngineerApi, resolveFieldOperativeId } from '@/server/identity/api-guard';
 
 export async function POST(
   req: NextRequest,
   { params }: { params: Promise<{ id: string }> }
 ) {
+  const guard = await requireEngineerApi();
+  if (!guard.ok) return guard.response;
+  const session = guard.session;
   try {
     const { id } = await params;
     const body = await req.json();

@@ -31,12 +31,12 @@ export async function generateMetadata({
 
   if (!topic) {
     return {
-      title: 'Compliance Topic Not Found | CHECK — EntireFM',
+      title: 'Compliance Topic Not Found | CHECK — TAFM',
     };
   }
 
   return {
-    title: `${topic.title} — FM Statutory Compliance | CHECK · EntireFM`,
+    title: `${topic.title} — FM Statutory Compliance | CHECK · TAFM`,
     description: `Authoritative UK guidance on ${topic.title}: responsible person, inspection frequencies, mandatory evidence requirements, and official legislative sources.`,
     keywords: [
       topic.title,
@@ -49,7 +49,7 @@ export async function generateMetadata({
       canonical: `${PRODUCTION_CANONICAL_HOST}/lobby/check/${topic.slug}`,
     },
     openGraph: {
-      title: `${topic.title} — FM Statutory Compliance | CHECK · EntireFM`,
+      title: `${topic.title} — FM Statutory Compliance | CHECK · TAFM`,
       description: `Authoritative UK guidance on ${topic.title}: responsible person, inspection frequencies, and mandatory evidence requirements.`,
       url: `${PRODUCTION_CANONICAL_HOST}/lobby/check/${topic.slug}`,
       type: 'article',
@@ -218,17 +218,17 @@ export default async function ComplianceTopicPage({
           </div>
         </section>
 
-        {/* ── ENTIREFM PRACTICAL GUIDANCE ──────────────────────────────── */}
+        {/* ── TAFM PRACTICAL GUIDANCE ──────────────────────────────── */}
         <section className="bg-white border border-neutral-200/90 rounded-[4px] p-6 shadow-2xs space-y-3">
           <h2 className="text-[10px] uppercase font-mono tracking-widest text-neutral-600 font-semibold flex items-center gap-2">
             <span className="h-px w-4 bg-brand-electric" />
-            EntireFM Practical Guidance
+            TAFM Practical Guidance
           </h2>
           <p className="text-sm font-light text-neutral-700 leading-relaxed italic">
             {topic.entireFmGuidance}
           </p>
           <p className="text-[11px] font-light text-neutral-400">
-            EntireFM practical interpretation is separate from official statutory guidance. Always verify against primary legislation.
+            TAFM practical interpretation is separate from official statutory guidance. Always verify against primary legislation.
           </p>
         </section>
 

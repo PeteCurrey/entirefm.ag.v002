@@ -65,7 +65,7 @@ export default async function EngineerProfilePage() {
         <div className="space-y-2 text-xs divide-y divide-brand-edge-dark/60">
           <div className="flex justify-between py-1.5">
             <span className="text-brand-mist/70">Application Core</span>
-            <span className="font-bold text-white">EntireFM Field v2.0 (Mobile)</span>
+            <span className="font-bold text-white">TAFM Field v2.0 (Mobile)</span>
           </div>
           <div className="flex justify-between py-1.5">
             <span className="text-brand-mist/70">Offline Storage Engine</span>
@@ -83,7 +83,7 @@ export default async function EngineerProfilePage() {
           </div>
           <div className="flex justify-between py-1.5">
             <span className="text-brand-mist/70">Organization Domain</span>
-            <span className="font-medium text-white">{session.orgType} &bull; EntireFM</span>
+            <span className="font-medium text-white">{session.orgType} &bull; TAFM</span>
           </div>
         </div>
       </div>

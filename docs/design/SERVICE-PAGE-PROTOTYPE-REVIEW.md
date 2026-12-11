@@ -1,4 +1,4 @@
-# ENTIREFM — SERVICE PAGE PROTOTYPE REVIEW
+# TAFM — SERVICE PAGE PROTOTYPE REVIEW
 
 **Document Version**: 1.0.0  
 **Date**: 2026-08-23  
@@ -9,12 +9,12 @@
 
 ## 1. Executive Summary & Design Objective
 
-The EntireFM service-page architecture has been completely redesigned from flat, generic "SEO text walls" into high-authority, visually rich commercial service experiences. 
+The TAFM service-page architecture has been completely redesigned from flat, generic "SEO text walls" into high-authority, visually rich commercial service experiences. 
 
 ### Core Architectural Principles:
 1. **Preserve 100% SEO Integrity**: Zero URL changes, zero redirects of historic routes, zero content reduction, full server-rendered HTML for search engines, valid JSON-LD structured schemas, and self-canonicals.
 2. **Distinct Visual Character per Service**: Rather than stamping a single card grid across every page, each service discipline receives custom-engineered storytelling modules reflecting its true operational nature.
-3. **Photographic & Editorial Richness**: Authentic photography across plant rooms, switchgear, rooftop chillers, and industrial environments paired with clean typography and EntireFM brand pink accents.
+3. **Photographic & Editorial Richness**: Authentic photography across plant rooms, switchgear, rooftop chillers, and industrial environments paired with clean typography and TAFM brand pink accents.
 4. **Interactive Technical Features**: Unique interactive architectural diagrams and workflows (Building Systems Map, Airflow Journey, 7-Stage PPM Cycle, Industrial Environments Gallery).
 5. **High-Converting Commercial UX**: Specific commercial CTAs tailored to service intent, integrated phone lines (`020 4586 5422`), and embedded light-variant enquiry forms.
 
@@ -41,7 +41,7 @@ The EntireFM service-page architecture has been completely redesigned from flat,
 ## 3. Evaluation Across Quality Benchmarks
 
 ### A. Visual Identity & Brand Consistency
-- **Gradient Discipline**: Consistent use of EntireFM brand tokens (`#FF3E9D` → `#ED3899` → `#C026D3` gradient accents, hairline rules, glowing badges).
+- **Gradient Discipline**: Consistent use of TAFM brand tokens (`#FF3E9D` → `#ED3899` → `#C026D3` gradient accents, hairline rules, glowing badges).
 - **Dark Ground Hierarchy**: High-contrast dark sections (`#0B1220` graphite / carbon) with subtle 60-degree facet rules create depth without looking like generic SaaS templates.
 - **Micro-interactions**: Clean hover states on interactive tabs, smooth focus rings on form inputs, and responsive image zoom transitions.
 

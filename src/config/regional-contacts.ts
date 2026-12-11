@@ -1,5 +1,5 @@
 /**
- * ENTIREFM REGIONAL CONTACT & INBOX MATRIX
+ * TAFM REGIONAL CONTACT & INBOX MATRIX
  * ========================================
  * Structured contact inboxes and regional telephone routing for geographical
  * landing pages, ensuring direct mailto: and tel: conversion architecture.
@@ -23,8 +23,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   london: {
     city: 'London',
     slug: 'london',
-    email: 'london@entirefm.com',
-    emailHref: 'mailto:london@entirefm.com',
+    email: 'london@tafm.co.uk',
+    emailHref: 'mailto:london@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -35,8 +35,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   manchester: {
     city: 'Manchester',
     slug: 'manchester',
-    email: 'manchester@entirefm.com',
-    emailHref: 'mailto:manchester@entirefm.com',
+    email: 'manchester@tafm.co.uk',
+    emailHref: 'mailto:manchester@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -47,8 +47,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   birmingham: {
     city: 'Birmingham',
     slug: 'birmingham',
-    email: 'birmingham@entirefm.com',
-    emailHref: 'mailto:birmingham@entirefm.com',
+    email: 'birmingham@tafm.co.uk',
+    emailHref: 'mailto:birmingham@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -59,8 +59,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   leeds: {
     city: 'Leeds',
     slug: 'leeds',
-    email: 'leeds@entirefm.com',
-    emailHref: 'mailto:leeds@entirefm.com',
+    email: 'leeds@tafm.co.uk',
+    emailHref: 'mailto:leeds@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -71,8 +71,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   sheffield: {
     city: 'Sheffield',
     slug: 'sheffield',
-    email: 'sheffield@entirefm.com',
-    emailHref: 'mailto:sheffield@entirefm.com',
+    email: 'sheffield@tafm.co.uk',
+    emailHref: 'mailto:sheffield@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -83,8 +83,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   liverpool: {
     city: 'Liverpool',
     slug: 'liverpool',
-    email: 'liverpool@entirefm.com',
-    emailHref: 'mailto:liverpool@entirefm.com',
+    email: 'liverpool@tafm.co.uk',
+    emailHref: 'mailto:liverpool@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -95,8 +95,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   derby: {
     city: 'Derby',
     slug: 'derby',
-    email: 'derby@entirefm.com',
-    emailHref: 'mailto:derby@entirefm.com',
+    email: 'derby@tafm.co.uk',
+    emailHref: 'mailto:derby@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -107,8 +107,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   nottingham: {
     city: 'Nottingham',
     slug: 'nottingham',
-    email: 'nottingham@entirefm.com',
-    emailHref: 'mailto:nottingham@entirefm.com',
+    email: 'nottingham@tafm.co.uk',
+    emailHref: 'mailto:nottingham@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -121,8 +121,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   oxford: {
     city: 'Oxford',
     slug: 'oxford',
-    email: 'oxford@entirefm.com',
-    emailHref: 'mailto:oxford@entirefm.com',
+    email: 'oxford@tafm.co.uk',
+    emailHref: 'mailto:oxford@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -133,8 +133,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   chesterfield: {
     city: 'Chesterfield',
     slug: 'chesterfield',
-    email: 'chesterfield@entirefm.com',
-    emailHref: 'mailto:chesterfield@entirefm.com',
+    email: 'chesterfield@tafm.co.uk',
+    emailHref: 'mailto:chesterfield@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -145,8 +145,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   doncaster: {
     city: 'Doncaster',
     slug: 'doncaster',
-    email: 'doncaster@entirefm.com',
-    emailHref: 'mailto:doncaster@entirefm.com',
+    email: 'doncaster@tafm.co.uk',
+    emailHref: 'mailto:doncaster@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -157,8 +157,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   rotherham: {
     city: 'Rotherham',
     slug: 'rotherham',
-    email: 'rotherham@entirefm.com',
-    emailHref: 'mailto:rotherham@entirefm.com',
+    email: 'rotherham@tafm.co.uk',
+    emailHref: 'mailto:rotherham@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -169,8 +169,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   lincoln: {
     city: 'Lincoln',
     slug: 'lincoln',
-    email: 'lincoln@entirefm.com',
-    emailHref: 'mailto:lincoln@entirefm.com',
+    email: 'lincoln@tafm.co.uk',
+    emailHref: 'mailto:lincoln@tafm.co.uk',
     phone: {
       display: '01522 449 449',
       href: 'tel:01522449449',
@@ -181,8 +181,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   bradford: {
     city: 'Bradford',
     slug: 'bradford',
-    email: 'bradford@entirefm.com',
-    emailHref: 'mailto:bradford@entirefm.com',
+    email: 'bradford@tafm.co.uk',
+    emailHref: 'mailto:bradford@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -193,8 +193,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   bolton: {
     city: 'Bolton',
     slug: 'bolton',
-    email: 'bolton@entirefm.com',
-    emailHref: 'mailto:bolton@entirefm.com',
+    email: 'bolton@tafm.co.uk',
+    emailHref: 'mailto:bolton@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -205,8 +205,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   bury: {
     city: 'Bury',
     slug: 'bury',
-    email: 'bury@entirefm.com',
-    emailHref: 'mailto:bury@entirefm.com',
+    email: 'bury@tafm.co.uk',
+    emailHref: 'mailto:bury@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -217,8 +217,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   preston: {
     city: 'Preston',
     slug: 'preston',
-    email: 'preston@entirefm.com',
-    emailHref: 'mailto:preston@entirefm.com',
+    email: 'preston@tafm.co.uk',
+    emailHref: 'mailto:preston@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -229,8 +229,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   wigan: {
     city: 'Wigan',
     slug: 'wigan',
-    email: 'wigan@entirefm.com',
-    emailHref: 'mailto:wigan@entirefm.com',
+    email: 'wigan@tafm.co.uk',
+    emailHref: 'mailto:wigan@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -241,8 +241,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   grimsby: {
     city: 'Grimsby',
     slug: 'grimsby',
-    email: 'grimsby@entirefm.com',
-    emailHref: 'mailto:grimsby@entirefm.com',
+    email: 'grimsby@tafm.co.uk',
+    emailHref: 'mailto:grimsby@tafm.co.uk',
     phone: {
       display: '01522 449 449',
       href: 'tel:01522449449',
@@ -253,8 +253,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   telford: {
     city: 'Telford',
     slug: 'telford',
-    email: 'telford@entirefm.com',
-    emailHref: 'mailto:telford@entirefm.com',
+    email: 'telford@tafm.co.uk',
+    emailHref: 'mailto:telford@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -265,8 +265,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   matlock: {
     city: 'Matlock',
     slug: 'matlock',
-    email: 'matlock@entirefm.com',
-    emailHref: 'mailto:matlock@entirefm.com',
+    email: 'matlock@tafm.co.uk',
+    emailHref: 'mailto:matlock@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -279,8 +279,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   hull: {
     city: 'Hull',
     slug: 'hull',
-    email: 'hull@entirefm.com',
-    emailHref: 'mailto:hull@entirefm.com',
+    email: 'hull@tafm.co.uk',
+    emailHref: 'mailto:hull@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -291,8 +291,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   mansfield: {
     city: 'Mansfield',
     slug: 'mansfield',
-    email: 'mansfield@entirefm.com',
-    emailHref: 'mailto:mansfield@entirefm.com',
+    email: 'mansfield@tafm.co.uk',
+    emailHref: 'mailto:mansfield@tafm.co.uk',
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',
@@ -303,8 +303,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   grantham: {
     city: 'Grantham',
     slug: 'grantham',
-    email: 'grantham@entirefm.com',
-    emailHref: 'mailto:grantham@entirefm.com',
+    email: 'grantham@tafm.co.uk',
+    emailHref: 'mailto:grantham@tafm.co.uk',
     phone: {
       display: '01522 449 449',
       href: 'tel:01522449449',
@@ -315,8 +315,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   newark: {
     city: 'Newark',
     slug: 'newark',
-    email: 'newark@entirefm.com',
-    emailHref: 'mailto:newark@entirefm.com',
+    email: 'newark@tafm.co.uk',
+    emailHref: 'mailto:newark@tafm.co.uk',
     phone: {
       display: '01522 449 449',
       href: 'tel:01522449449',
@@ -327,8 +327,8 @@ const REGIONAL_INBOX_MAP: Record<string, Partial<RegionalContact>> = {
   scunthorpe: {
     city: 'Scunthorpe',
     slug: 'scunthorpe',
-    email: 'scunthorpe@entirefm.com',
-    emailHref: 'mailto:scunthorpe@entirefm.com',
+    email: 'scunthorpe@tafm.co.uk',
+    emailHref: 'mailto:scunthorpe@tafm.co.uk',
     phone: {
       display: '01522 449 449',
       href: 'tel:01522449449',
@@ -352,8 +352,8 @@ export function getRegionalContact(cityOrSlug: string): RegionalContact {
     return {
       city: item.city || cityOrSlug,
       slug: matchedKey,
-      email: item.email || `${matchedKey}@entirefm.com`,
-      emailHref: item.emailHref || `mailto:${matchedKey}@entirefm.com`,
+      email: item.email || `${matchedKey}@tafm.co.uk`,
+      emailHref: item.emailHref || `mailto:${matchedKey}@tafm.co.uk`,
       phone: item.phone || { display: '020 4617 0228', href: 'tel:02046170228' },
       regionName: item.regionName || `${cityOrSlug} & Regional Corridors`,
       coverageLabel: item.coverageLabel || 'Regional Operations Desk',
@@ -366,8 +366,8 @@ export function getRegionalContact(cityOrSlug: string): RegionalContact {
   return {
     city: cleanCity,
     slug: inferredSlug,
-    email: `${inferredSlug}@entirefm.com`,
-    emailHref: `mailto:${inferredSlug}@entirefm.com`,
+    email: `${inferredSlug}@tafm.co.uk`,
+    emailHref: `mailto:${inferredSlug}@tafm.co.uk`,
     phone: {
       display: '020 4617 0228',
       href: 'tel:02046170228',

@@ -83,7 +83,7 @@ export function ContractorFragmentationSummary({ summary }: ContractorFragmentat
             <span className="text-[11px] text-slate-500 uppercase tracking-wider font-light">
               Disciplines Mapped
             </span>
-            <span className="p-1.5 rounded-sm bg-purple-50 text-purple-600">
+            <span className="p-1.5 rounded-sm bg-brand-tint-50 text-brand-electric-ink">
               <Layers className="w-3.5 h-3.5" />
             </span>
           </div>

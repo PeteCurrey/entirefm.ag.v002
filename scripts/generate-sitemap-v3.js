@@ -72,7 +72,7 @@ const cities = [
 const lines = [];
 
 lines.push('# MASTER SITEMAP V3');
-lines.push('## EntireFM — Complete Route Estate');
+lines.push('## TAFM — Complete Route Estate');
 lines.push('');
 lines.push('**Generated from:** `/config/route-registry.json`  ');
 lines.push('**Do not hand-maintain this file.** Regenerate using `node scripts/generate-sitemap-v3.js`  ');

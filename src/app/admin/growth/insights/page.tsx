@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { getCommercialRecommendations } from '@/server/growth/store';
 import { Sparkles, ArrowRight, CheckCircle2, AlertTriangle, Zap } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Commercial Insights & Actions | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Commercial Insights & Actions | TAFM Admin' };
 
 export default async function CommercialInsightsPage() {
   const recommendations = await getCommercialRecommendations();
@@ -12,7 +12,7 @@ export default async function CommercialInsightsPage() {
     <main className="p-6 max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
             EVIDENCE-BASED OBSERVATIONS &amp; RECOMMENDATIONS
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Commercial Insights &amp; Recommendations</h1>
@@ -33,7 +33,7 @@ export default async function CommercialInsightsPage() {
           <div key={rec.id} className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 space-y-3">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
-                <span className="text-[10px] uppercase px-2 py-0.5 rounded bg-pink-950/60 text-pink-300 border border-pink-800/40 font-light">
+                <span className="text-[10px] uppercase px-2 py-0.5 rounded bg-brand-magenta/60 text-brand-purple border border-brand-magenta/40 font-light">
                   {rec.type}
                 </span>
                 <span className="text-[10px] uppercase px-2 py-0.5 rounded bg-zinc-800 text-zinc-400 font-light">
@@ -51,7 +51,7 @@ export default async function CommercialInsightsPage() {
                 <p className="text-zinc-300 leading-relaxed">{rec.observation}</p>
               </div>
               <div className="p-3.5 bg-zinc-950 border border-zinc-800 rounded-lg space-y-1">
-                <span className="text-pink-400 font-medium text-[10px] uppercase block">Recommended Action</span>
+                <span className="text-brand-electric-bright font-medium text-[10px] uppercase block">Recommended Action</span>
                 <p className="text-zinc-200 leading-relaxed font-normal">{rec.recommendation}</p>
               </div>
             </div>

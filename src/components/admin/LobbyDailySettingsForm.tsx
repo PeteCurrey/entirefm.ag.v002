@@ -173,7 +173,7 @@ export function LobbyDailySettingsForm({ initialSettings }: Props) {
       {/* Sender Identity */}
       <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5 space-y-4">
         <div className="flex items-center gap-2 text-white text-sm font-medium">
-          <Mail className="h-4 w-4 text-purple-400" /> Sender Identity &amp; Routing
+          <Mail className="h-4 w-4 text-brand-electric-bright" /> Sender Identity &amp; Routing
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
           <div>

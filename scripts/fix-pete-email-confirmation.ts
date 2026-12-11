@@ -1,11 +1,11 @@
 /**
  * Fix Pete's email confirmation in Supabase Auth admin API
- * Confirms email for pete@entirefm.com and activates lobby_member record
+ * Confirms email for pete@tafm.co.uk and activates lobby_member record
  */
 
 const SUPABASE_URL = 'https://tyrknahwlodspvzfkdzk.supabase.co';
 const SERVICE_ROLE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InR5cmtuYWh3bG9kc3B2emZrZHprIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc4NzQxODQ3OCwiZXhwIjoyMTAyOTk0NDc4fQ.yBVGBP0r4YRHwY1rBhsnZqO-n_alrhwTO-_VmTNfJjM';
-const TARGET_EMAIL = 'pete@entirefm.com';
+const TARGET_EMAIL = 'pete@tafm.co.uk';
 
 async function main() {
   console.log(`[1] Looking up Supabase Auth user: ${TARGET_EMAIL}`);
@@ -124,7 +124,7 @@ async function main() {
     console.warn(`[WARN] No lobby_members row found for ${TARGET_EMAIL}. You may need to create one.`);
   }
 
-  console.log('\n✅ Done. Pete can now sign in at /join or /lobby with pete@entirefm.com');
+  console.log('\n✅ Done. Pete can now sign in at /join or /lobby with pete@tafm.co.uk');
 }
 
 main().catch((err) => {

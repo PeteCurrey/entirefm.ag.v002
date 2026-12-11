@@ -1,5 +1,5 @@
 /**
- * ENTIREFM DRONE SERVICES CONTENT REGISTRY
+ * TAFM DRONE SERVICES CONTENT REGISTRY
  * =========================================
  * Aggregated dictionary of all 12 Drone Services content records.
  */

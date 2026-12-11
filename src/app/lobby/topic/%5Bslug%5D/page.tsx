@@ -22,12 +22,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   if (!topic) {
     return {
-      title: 'Topic Not Found | The Lobby | EntireFM',
+      title: 'Topic Not Found | The Lobby | TAFM',
       robots: { index: false, follow: false },
     };
   }
 
-  const title = `${topic.name} Intelligence & Briefings | The Lobby | EntireFM`;
+  const title = `${topic.name} Intelligence & Briefings | The Lobby | TAFM`;
   const description = topic.description;
   const canIndex = canIndexStaticBuild();
 

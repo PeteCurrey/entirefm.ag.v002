@@ -7,13 +7,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/commercial-water-hygiene-london",
-  "title": "Commercial Water Hygiene London | Legionella L8 Compliance | EntireFM",
+  "title": "Commercial Water Hygiene London | Legionella L8 Compliance | TAFM",
   "metaDescription": "ACOP L8 water hygiene management, Legionella risk assessments, temperature monitoring, and tank disinfections for commercial estates and tall buildings across London.",
   "h1": "Commercial Water Hygiene & Legionella Control in London",
   "eyebrow": "Water Hygiene & ACOP L8 Compliance",
-  "heroIntro": "EntireFM provides certified commercial water hygiene management, Legionella risk assessments, and monitoring services across London commercial property.",
+  "heroIntro": "TAFM provides certified commercial water hygiene management, Legionella risk assessments, and monitoring services across London commercial property.",
   "heroDescription": "From high-rise office towers with complex booster systems to multi-site industrial estates, our water hygiene specialists implement rigorous ACOP L8 compliance schemes, temperature testing, water sampling, and calorifier descaling.",
-  "heroImage": "/images/editorial/entirefm-plumbing-booster-set-2000w.webp",
+  "heroImage": "/images/tafm/tafm-potable-water-booster-pump.jpg",
   "historicIntent": "Commercial search intent for water hygiene and Legionella in London",
   "primaryIntent": "commercial water hygiene london",
   "secondaryIntents": [
@@ -42,11 +42,11 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Controlling Legionella in Complex London Water Systems",
-      "body": "London commercial property often features extensive pipe runs, cold water storage tanks, and intermittently tenanted floors that create dead-legs and temperature stratification. EntireFM implements proactive monitoring to prevent bacterial proliferation."
+      "body": "London commercial property often features extensive pipe runs, cold water storage tanks, and intermittently tenanted floors that create dead-legs and temperature stratification. TAFM implements proactive monitoring to prevent bacterial proliferation."
     },
     {
       "heading": "Complete ACOP L8 & HSG274 Compliance Management",
-      "body": "We conduct comprehensive Legionella Risk Assessments (LRA), establish written control schemes, and record all monthly sentinel temperature tests digitally in EntireCAFM for complete audit protection."
+      "body": "We conduct comprehensive Legionella Risk Assessments (LRA), establish written control schemes, and record all monthly sentinel temperature tests digitally in TAFM CAFM for complete audit protection."
     }
   ],
   "capabilities": [
@@ -83,7 +83,7 @@ const record: ContentRecord = {
     },
     {
       "question": "How are water test results and lab certificates stored?",
-      "answer": "All water hygiene inspection sheets and UKAS laboratory sampling certificates are uploaded to your EntireCAFM dashboard, accessible 24/7 during HSE or local authority audits."
+      "answer": "All water hygiene inspection sheets and UKAS laboratory sampling certificates are uploaded to your TAFM CAFM dashboard, accessible 24/7 during HSE or local authority audits."
     }
   ],
   "breadcrumbs": [

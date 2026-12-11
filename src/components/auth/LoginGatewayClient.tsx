@@ -28,8 +28,8 @@ const CARDS: {
     eyebrow: 'CLIENT ACCESS',
     description: 'Access your sites, requests, compliance and performance data.',
     cta: 'Continue as Client',
-    imageSrc: '/images/editorial/entirefm-birmingham-login-client.png',
-    imageAlt: 'EntireFM managed commercial estate, Birmingham',
+    imageSrc: '/images/tafm/tafm-fleet-van.jpg',
+    imageAlt: 'TAFM managed commercial estate, Birmingham',
     objectPosition: 'center center',
   },
   {
@@ -39,7 +39,7 @@ const CARDS: {
     description: 'Manage work orders, opportunities and supplier activity.',
     cta: 'Continue as Supplier',
     imageSrc: '/images/suppliers/supplier-events-hero.jpg',
-    imageAlt: 'EntireFM supplier relationship meeting',
+    imageAlt: 'TAFM supplier relationship meeting',
     objectPosition: 'center 30%',
   },
   {
@@ -48,8 +48,8 @@ const CARDS: {
     eyebrow: 'ENGINEER ACCESS',
     description: 'Access assigned jobs, site information and field workflows.',
     cta: 'Continue as Engineer',
-    imageSrc: '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
-    imageAlt: 'EntireFM engineers on a rooftop plant deck',
+    imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
+    imageAlt: 'TAFM engineers on a rooftop plant deck',
     objectPosition: 'center 40%',
   },
 ];
@@ -63,7 +63,7 @@ export function LoginGatewayClient({ errorCode, redirectParam }: LoginGatewayCli
       {/* Minimal header — fully transparent, images bleed behind it */}
       <header className="fixed inset-x-0 top-0 z-30 flex items-center justify-between h-[64px] px-6 sm:px-10">
         <Link href="/" className="text-[17px] font-extralight tracking-[0.08em] text-white">
-          Entire<span className="font-bold text-hero-pink">FM</span>
+          T<span className="font-bold text-hero-pink">A</span>FM
         </Link>
         <Link
           href="/"
@@ -122,7 +122,7 @@ export function LoginGatewayClient({ errorCode, redirectParam }: LoginGatewayCli
                   className={`text-[10px] font-normal uppercase tracking-[0.20em] block mb-4 transition-colors duration-300 ${
                     card.role === 'CLIENT' ? 'text-brand-electric-bright' :
                     card.role === 'SUPPLIER' ? 'text-brand-pink-light' :
-                    'text-violet-300'
+                    'text-brand-electric-bright'
                   }`}
                 >
                   {card.eyebrow}
@@ -149,7 +149,7 @@ export function LoginGatewayClient({ errorCode, redirectParam }: LoginGatewayCli
                       ? 'text-brand-electric-bright border-brand-electric/40 group-hover:border-brand-electric'
                       : card.role === 'SUPPLIER'
                       ? 'text-brand-pink-light border-brand-pink/30 group-hover:border-brand-pink'
-                      : 'text-violet-300 border-violet-400/30 group-hover:border-violet-400'
+                      : 'text-brand-electric-bright border-brand-electric-bright/30 group-hover:border-brand-electric-bright'
                   }`}
                 >
                   {card.cta}
@@ -164,7 +164,7 @@ export function LoginGatewayClient({ errorCode, redirectParam }: LoginGatewayCli
       {/* Footer notice */}
       <footer className="fixed bottom-0 inset-x-0 z-20 border-t border-white/[0.06] bg-brand-void/60 backdrop-blur-sm py-3 px-6 text-center">
         <p className="text-[10.5px] font-light text-brand-mist/35">
-          Protected Enterprise Environment · All access is audited · EntireFM Unified Operations Platform
+          Protected Enterprise Environment · All access is audited · TAFM Unified Operations Platform
         </p>
       </footer>
 

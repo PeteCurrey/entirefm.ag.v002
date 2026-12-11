@@ -3,6 +3,7 @@ import { listCampaigns, saveCampaign, getCampaignById } from '@/server/newslette
 import { validateCampaignPreSend, renderCampaignHtml, renderCampaignPlainText } from '@/server/newsletter/composer';
 import { sendEmail } from '@/server/newsletter/provider';
 import { NewsletterCampaign } from '@/server/newsletter/types';
+import { getCurrentSession, requireAdminSession } from '@/server/identity';
 
 export async function GET(req: Request) {
   const campaigns = await listCampaigns();
@@ -10,6 +11,17 @@ export async function GET(req: Request) {
 }
 
 export async function POST(req: Request) {
+  // Defence in depth: this endpoint performs outward-facing / publishing actions.
+  // The middleware gates /api/admin/*, but never rely on that alone here.
+  try {
+    requireAdminSession(await getCurrentSession());
+  } catch {
+    return NextResponse.json(
+      { error: 'Forbidden: TAFM internal operations staff only' },
+      { status: 403 }
+    );
+  }
+
   try {
     const body = await req.json();
     const { action, campaign, testRecipient } = body;
@@ -23,8 +35,8 @@ export async function POST(req: Request) {
       if (!testRecipient) {
         return NextResponse.json({ error: 'Please specify a test recipient email' }, { status: 400 });
       }
-      const html = renderCampaignHtml(campaign, 'https://www.entirefm.com/fm-briefing/unsubscribe?test=1');
-      const text = renderCampaignPlainText(campaign, 'https://www.entirefm.com/fm-briefing/unsubscribe?test=1');
+      const html = renderCampaignHtml(campaign, 'https://www.tafm.co.uk/fm-briefing/unsubscribe?test=1');
+      const text = renderCampaignPlainText(campaign, 'https://www.tafm.co.uk/fm-briefing/unsubscribe?test=1');
 
       const result = await sendEmail({
         to: testRecipient,

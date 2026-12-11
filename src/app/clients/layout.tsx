@@ -3,7 +3,7 @@
  * =========================================
  * Dedicated client operating environment with scope indicator and navigation.
  * Strict server-side authorization and noindex enforcement.
- * Formatted with the unified EntireCAFM backend design system.
+ * Formatted with the unified TAFM CAFM backend design system.
  */
 
 import React from 'react';
@@ -16,7 +16,7 @@ import { Building2, Plus, ArrowUpRight, LogOut } from 'lucide-react';
 import '../admin/cafm.css';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Client Portal — EntireFM' },
+  title: { absolute: 'Client Portal — TAFM' },
   robots: { index: false, follow: false, nocache: true },
 };
 
@@ -62,7 +62,7 @@ export default async function ClientsLayout({ children }: { children: React.Reac
         </div>
       )}
 
-      {/* Visual Distinction Accent: EntireCAFM Orange Brand Indicator */}
+      {/* Visual Distinction Accent: TAFM CAFM Orange Brand Indicator */}
       <div className="h-1 bg-cafm-orange" />
 
       {/* Main Client Top Navigation */}
@@ -71,7 +71,7 @@ export default async function ClientsLayout({ children }: { children: React.Reac
           <div className="flex items-center gap-3 sm:gap-4 min-w-0">
             <Link href="/clients" className="flex items-center gap-2 shrink-0">
               <span className="text-[17px] font-light tracking-tight text-cafm-text-primary">
-                Entire<span className="font-medium text-cafm-orange">FM</span>
+                T<span className="font-medium text-cafm-orange">A</span>FM
               </span>
               <Badge variant="orange" size="xs">
                 Client Dashboard

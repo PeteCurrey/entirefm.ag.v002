@@ -155,11 +155,11 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
   return (
     <div className="space-y-6 max-w-7xl mx-auto p-4 sm:p-6">
       {/* 1. Header & Controls */}
-      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-[#E4E4E1] pb-5">
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-[#E4E7ED] pb-5">
         <div>
           <div className="flex items-center gap-2 mb-1">
-            <span className="h-2 w-2 rounded-full bg-[#FF3E9D]" />
-            <span className="text-[11px] font-normal uppercase tracking-wider text-[#FF3E9D]">
+            <span className="h-2 w-2 rounded-full bg-[#FF9440]" />
+            <span className="text-[11px] font-normal uppercase tracking-wider text-[#FF9440]">
               WEBSITE PERFORMANCE &amp; COMMERCIAL INTELLIGENCE
             </span>
           </div>
@@ -174,7 +174,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
         {/* Date Controls & Action Bar */}
         <div className="flex flex-wrap items-center gap-2.5">
           {/* Period Selector */}
-          <div className="flex items-center rounded-[8px] border border-[#E4E4E1] bg-white p-1 shadow-sm">
+          <div className="flex items-center rounded-[8px] border border-[#E4E7ED] bg-white p-1 shadow-sm">
             {(
               [
                 { key: '7d', label: '7D' },
@@ -191,7 +191,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
                 className={`px-3 py-1 text-xs font-normal rounded-[6px] transition-colors ${
                   period === p.key
                     ? 'bg-[#101010] text-white shadow-sm'
-                    : 'text-[#686866] hover:bg-[#F5F5F3] hover:text-[#101010]'
+                    : 'text-[#686866] hover:bg-[#F7F7F6] hover:text-[#101010]'
                 }`}
               >
                 {p.label}
@@ -203,10 +203,10 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
           <button
             onClick={handleRefresh}
             disabled={loading}
-            className="flex items-center gap-1.5 px-3 py-1.5 rounded-[8px] border border-[#E4E4E1] bg-white text-xs font-normal text-[#686866] hover:text-[#101010] hover:bg-[#F5F5F3] shadow-sm transition-all"
+            className="flex items-center gap-1.5 px-3 py-1.5 rounded-[8px] border border-[#E4E7ED] bg-white text-xs font-normal text-[#686866] hover:text-[#101010] hover:bg-[#F7F7F6] shadow-sm transition-all"
             title="Force refresh data"
           >
-            <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin text-[#FF3E9D]' : ''}`} />
+            <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin text-[#FF9440]' : ''}`} />
             <span className="hidden sm:inline">Refresh</span>
           </button>
         </div>
@@ -243,10 +243,10 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
       {/* 2. Primary KPI Strip */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
         {/* Users */}
-        <div className="rounded-[12px] border border-[#E4E4E1] bg-white p-4 shadow-sm space-y-1.5">
+        <div className="rounded-[12px] border border-[#E4E7ED] bg-white p-4 shadow-sm space-y-1.5">
           <div className="flex items-center justify-between">
             <span className="text-[10px] uppercase font-light text-[#686866]">Website Users</span>
-            <Users className="h-4 w-4 text-[#9B9B97]" />
+            <Users className="h-4 w-4 text-[#8B96A7]" />
           </div>
           <div className="flex items-baseline gap-2">
             <span className="text-2xl sm:text-3xl font-extralight text-[#101010]">
@@ -255,15 +255,15 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
           </div>
           <div className="flex items-center justify-between pt-1">
             {integrations.ga4.connected ? renderDeltaPill(kpis.users) : <span className="text-[10px] font-normal text-zinc-400">GA4 Not Connected</span>}
-            <span className="text-[10px] text-[#9B9B97] font-normal">vs prev {data.dateRange.label.toLowerCase()}</span>
+            <span className="text-[10px] text-[#8B96A7] font-normal">vs prev {data.dateRange.label.toLowerCase()}</span>
           </div>
         </div>
 
         {/* Sessions */}
-        <div className="rounded-[12px] border border-[#E4E4E1] bg-white p-4 shadow-sm space-y-1.5">
+        <div className="rounded-[12px] border border-[#E4E7ED] bg-white p-4 shadow-sm space-y-1.5">
           <div className="flex items-center justify-between">
             <span className="text-[10px] uppercase font-light text-[#686866]">Total Sessions</span>
-            <Globe className="h-4 w-4 text-[#9B9B97]" />
+            <Globe className="h-4 w-4 text-[#8B96A7]" />
           </div>
           <div className="flex items-baseline gap-2">
             <span className="text-2xl sm:text-3xl font-extralight text-[#101010]">
@@ -272,29 +272,29 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
           </div>
           <div className="flex items-center justify-between pt-1">
             {integrations.ga4.connected ? renderDeltaPill(kpis.sessions) : <span className="text-[10px] font-normal text-zinc-400">GA4 Not Connected</span>}
-            <span className="text-[10px] text-[#9B9B97] font-normal">vs prev period</span>
+            <span className="text-[10px] text-[#8B96A7] font-normal">vs prev period</span>
           </div>
         </div>
 
         {/* Enquiries */}
-        <div className="rounded-[12px] border border-[#E4E4E1] bg-white p-4 shadow-sm space-y-1.5">
+        <div className="rounded-[12px] border border-[#E4E7ED] bg-white p-4 shadow-sm space-y-1.5">
           <div className="flex items-center justify-between">
             <span className="text-[10px] uppercase font-light text-[#686866]">Inbound Enquiries</span>
-            <Mail className="h-4 w-4 text-[#FF3E9D]" />
+            <Mail className="h-4 w-4 text-[#FF9440]" />
           </div>
           <div className="flex items-baseline gap-2">
-            <span className="text-2xl sm:text-3xl font-extralight text-[#FF3E9D]">
+            <span className="text-2xl sm:text-3xl font-extralight text-[#FF9440]">
               {kpis.enquiries.current.toLocaleString()}
             </span>
           </div>
           <div className="flex items-center justify-between pt-1">
             {renderDeltaPill(kpis.enquiries)}
-            <span className="text-[10px] text-[#9B9B97] font-normal">EntireFM DB Sink</span>
+            <span className="text-[10px] text-[#8B96A7] font-normal">TAFM DB Sink</span>
           </div>
         </div>
 
         {/* Conversion Rate */}
-        <div className="rounded-[12px] border border-[#E4E4E1] bg-white p-4 shadow-sm space-y-1.5">
+        <div className="rounded-[12px] border border-[#E4E7ED] bg-white p-4 shadow-sm space-y-1.5">
           <div className="flex items-center justify-between">
             <span className="text-[10px] uppercase font-light text-[#686866]">Website Conversion</span>
             <Zap className="h-4 w-4 text-[#15803D]" />
@@ -306,13 +306,13 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
           </div>
           <div className="flex items-center justify-between pt-1">
             {renderDeltaPill(kpis.conversionRate)}
-            <span className="text-[10px] text-[#9B9B97] font-normal">Enquiries ÷ Sessions</span>
+            <span className="text-[10px] text-[#8B96A7] font-normal">Enquiries ÷ Sessions</span>
           </div>
         </div>
       </div>
 
       {/* 3. Sub-Navigation Tabs */}
-      <div className="flex border-b border-[#E4E4E1] overflow-x-auto gap-2 text-xs font-normal text-[#686866]">
+      <div className="flex border-b border-[#E4E7ED] overflow-x-auto gap-2 text-xs font-normal text-[#686866]">
         {[
           { key: 'overview', label: 'Executive Overview' },
           { key: 'acquisition', label: 'Traffic & Acquisition' },
@@ -343,8 +343,8 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
           {/* Traffic Trend & Enquiries vs Traffic */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
             {/* Primary Time Series Chart */}
-            <div className="lg:col-span-8 rounded-[16px] border border-[#E4E4E1] bg-white p-5 shadow-sm space-y-4">
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#E4E4E1] pb-3">
+            <div className="lg:col-span-8 rounded-[16px] border border-[#E4E7ED] bg-white p-5 shadow-sm space-y-4">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#E4E7ED] pb-3">
                 <div>
                   <h3 className="text-sm font-normal text-[#101010]">Website Traffic &amp; Enquiries Timeline</h3>
                   <p className="text-[11.5px] text-[#686866]">Daily trend for {data.dateRange.label.toLowerCase()}</p>
@@ -357,7 +357,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
                       className={`px-2.5 py-1 rounded text-[11px] font-normal capitalize transition-colors ${
                         trafficMetric === m
                           ? 'bg-[#101010] text-white'
-                          : 'bg-[#F5F5F3] text-[#686866] hover:text-[#101010]'
+                          : 'bg-[#F7F7F6] text-[#686866] hover:text-[#101010]'
                       }`}
                     >
                       {m === 'organicClicks' ? 'Google Clicks' : m}
@@ -369,13 +369,13 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
               {/* Chart Visualizer */}
               {timeSeries.length === 0 ? (
                 <div className="h-64 flex flex-col items-center justify-center text-center p-8 text-xs text-[#686866] gap-2">
-                  <BarChart3 className="h-8 w-8 text-[#9B9B97]" />
+                  <BarChart3 className="h-8 w-8 text-[#8B96A7]" />
                   <p className="font-light text-slate-800">No Time-Series Data Available for This Period</p>
                   <p className="text-[11px] text-slate-500">Connect Google Analytics 4 to stream live traffic time series.</p>
                 </div>
               ) : (
                 <div className="space-y-2">
-                  <div className="h-56 flex items-end gap-1.5 pt-6 pb-2 px-2 overflow-x-auto border-b border-[#E4E4E1]">
+                  <div className="h-56 flex items-end gap-1.5 pt-6 pb-2 px-2 overflow-x-auto border-b border-[#E4E7ED]">
                     {timeSeries.map((pt, idx) => {
                       const val = pt[trafficMetric] || 0;
                       const maxVal = Math.max(...timeSeries.map((t) => t[trafficMetric] || 0), 10);
@@ -393,7 +393,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
 
                           {/* Enquiries Indicator Pin */}
                           {enquiriesCount > 0 && (
-                            <span className="h-2 w-2 rounded-full bg-[#FF3E9D] ring-2 ring-white" title={`${enquiriesCount} enquiry`} />
+                            <span className="h-2 w-2 rounded-full bg-[#FF9440] ring-2 ring-white" title={`${enquiriesCount} enquiry`} />
                           )}
 
                           {/* Bar */}
@@ -401,7 +401,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
                             style={{ height: `${heightPct}%` }}
                             className={`w-full rounded-t-[3px] transition-all ${
                               enquiriesCount > 0
-                                ? 'bg-gradient-to-t from-[#101010] to-[#FF3E9D]'
+                                ? 'bg-gradient-to-t from-[#101010] to-[#FF9440]'
                                 : 'bg-[#101010]/80 group-hover:bg-[#101010]'
                             }`}
                           />
@@ -409,7 +409,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
                       );
                     })}
                   </div>
-                  <div className="flex justify-between text-[10px] font-normal text-[#9B9B97] px-2">
+                  <div className="flex justify-between text-[10px] font-normal text-[#8B96A7] px-2">
                     <span>{timeSeries[0]?.date}</span>
                     <span>{timeSeries[timeSeries.length - 1]?.date}</span>
                   </div>
@@ -418,8 +418,8 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
             </div>
 
             {/* Channels & Conversion Breakdown */}
-            <div className="lg:col-span-4 rounded-[16px] border border-[#E4E4E1] bg-white p-5 shadow-sm space-y-4">
-              <div className="border-b border-[#E4E4E1] pb-3">
+            <div className="lg:col-span-4 rounded-[16px] border border-[#E4E7ED] bg-white p-5 shadow-sm space-y-4">
+              <div className="border-b border-[#E4E7ED] pb-3">
                 <h3 className="text-sm font-normal text-[#101010]">Enquiries by Acquisition Channel</h3>
                 <p className="text-[11.5px] text-[#686866]">Which marketing channels convert</p>
               </div>
@@ -435,11 +435,11 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
                       <div className="flex items-center justify-between text-xs">
                         <span className="font-light text-[#101010]">{src.channel}</span>
                         <div className="flex items-center gap-2">
-                          <span className="font-light text-[#FF3E9D]">{src.enquiries} leads</span>
+                          <span className="font-light text-[#FF9440]">{src.enquiries} leads</span>
                           <span className="font-normal text-[11px] text-[#686866]">({src.sharePct}%)</span>
                         </div>
                       </div>
-                      <div className="h-1.5 w-full rounded-full bg-[#F0F0EE] overflow-hidden">
+                      <div className="h-1.5 w-full rounded-full bg-[#EFF0F3] overflow-hidden">
                         <div
                           style={{ width: `${Math.min(100, Math.max(5, src.sharePct))}%` }}
                           className="h-full bg-[#101010] rounded-full"
@@ -453,15 +453,15 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
           </div>
 
           {/* Top Lead Generating Pages Table */}
-          <div className="rounded-[16px] border border-[#E4E4E1] bg-white overflow-hidden shadow-sm">
-            <div className="p-5 border-b border-[#E4E4E1] flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#F9F9F8]">
+          <div className="rounded-[16px] border border-[#E4E7ED] bg-white overflow-hidden shadow-sm">
+            <div className="p-5 border-b border-[#E4E7ED] flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#F9F9F8]">
               <div>
                 <h3 className="text-sm font-normal text-[#101010]">Pages Generating Commercial Enquiries</h3>
                 <p className="text-[11.5px] text-[#686866]">Direct page attribution joined with database lead sink</p>
               </div>
               <button
                 onClick={() => exportToCsv('entirefm-top-pages', data.topPages)}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[6px] border border-[#E4E4E1] bg-white text-xs font-normal text-[#101010] hover:bg-[#F5F5F3] transition-colors"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[6px] border border-[#E4E7ED] bg-white text-xs font-normal text-[#101010] hover:bg-[#F7F7F6] transition-colors"
               >
                 <Download className="h-3.5 w-3.5" />
                 <span>Export CSV</span>
@@ -475,7 +475,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
             ) : (
               <div className="overflow-x-auto">
                 <table className="w-full text-left text-xs text-[#333332]">
-                  <thead className="bg-[#F5F5F3] font-normal uppercase text-[10px] text-[#686866] border-b border-[#E4E4E1]">
+                  <thead className="bg-[#F7F7F6] font-normal uppercase text-[10px] text-[#686866] border-b border-[#E4E7ED]">
                     <tr>
                       <th className="py-3 px-4">Page Path</th>
                       <th className="py-3 px-4">Type</th>
@@ -485,23 +485,23 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
                       <th className="py-3 px-4 text-right">Conversion Rate</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-[#E4E4E1]">
+                  <tbody className="divide-y divide-[#E4E7ED]">
                     {data.topPages.slice(0, 10).map((p) => (
                       <tr key={p.path} className="hover:bg-[#FAFAF9] transition-colors">
                         <td className="py-3.5 px-4 font-normal text-[#101010] max-w-xs truncate">
-                          <a href={p.path} target="_blank" rel="noreferrer" className="hover:text-[#FF3E9D] flex items-center gap-1">
+                          <a href={p.path} target="_blank" rel="noreferrer" className="hover:text-[#FF9440] flex items-center gap-1">
                             <span>{p.path}</span>
-                            <ExternalLink className="h-3 w-3 text-[#9B9B97]" />
+                            <ExternalLink className="h-3 w-3 text-[#8B96A7]" />
                           </a>
                         </td>
                         <td className="py-3.5 px-4">
-                          <span className="px-2 py-0.5 rounded text-[9.5px] font-normal uppercase bg-[#F0F0EE] text-[#686866]">
+                          <span className="px-2 py-0.5 rounded text-[9.5px] font-normal uppercase bg-[#EFF0F3] text-[#686866]">
                             {p.pageType}
                           </span>
                         </td>
                         <td className="py-3.5 px-4 text-right font-normal">{p.views.toLocaleString()}</td>
                         <td className="py-3.5 px-4 text-right font-normal">{p.sessions.toLocaleString()}</td>
-                        <td className="py-3.5 px-4 text-right font-light text-[#FF3E9D]">
+                        <td className="py-3.5 px-4 text-right font-light text-[#FF9440]">
                           {p.enquiries > 0 ? p.enquiries : '—'}
                         </td>
                         <td className="py-3.5 px-4 text-right font-light text-[#15803D]">
@@ -522,15 +522,15 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
         <div className="space-y-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {/* Traffic Sources */}
-            <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-5 shadow-sm space-y-4">
-              <div className="border-b border-[#E4E4E1] pb-3">
+            <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-5 shadow-sm space-y-4">
+              <div className="border-b border-[#E4E7ED] pb-3">
                 <h3 className="text-sm font-normal text-[#101010]">Marketing Channels (GA4)</h3>
                 <p className="text-[11.5px] text-[#686866]">Default Channel Grouping with Enquiry Conversion</p>
               </div>
 
               <div className="overflow-x-auto">
                 <table className="w-full text-left text-xs text-[#333332]">
-                  <thead className="bg-[#F5F5F3] font-normal uppercase text-[10px] text-[#686866] border-b border-[#E4E4E1]">
+                  <thead className="bg-[#F7F7F6] font-normal uppercase text-[10px] text-[#686866] border-b border-[#E4E7ED]">
                     <tr>
                       <th className="py-2.5 px-3">Channel</th>
                       <th className="py-2.5 px-3 text-right">Sessions</th>
@@ -539,13 +539,13 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
                       <th className="py-2.5 px-3 text-right">Conv %</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-[#E4E4E1]">
+                  <tbody className="divide-y divide-[#E4E7ED]">
                     {data.trafficSources.map((src) => (
                       <tr key={src.channel} className="hover:bg-[#FAFAF9]">
                         <td className="py-2.5 px-3 font-light text-[#101010]">{src.channel}</td>
                         <td className="py-2.5 px-3 text-right font-normal">{src.sessions.toLocaleString()}</td>
                         <td className="py-2.5 px-3 text-right font-normal">{src.sharePct}%</td>
-                        <td className="py-2.5 px-3 text-right font-light text-[#FF3E9D]">{src.enquiries}</td>
+                        <td className="py-2.5 px-3 text-right font-light text-[#FF9440]">{src.enquiries}</td>
                         <td className="py-2.5 px-3 text-right font-normal text-[#15803D]">
                           {src.conversionRate !== null ? `${src.conversionRate}%` : '—'}
                         </td>
@@ -557,8 +557,8 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
             </div>
 
             {/* Referring Domains */}
-            <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-5 shadow-sm space-y-4">
-              <div className="border-b border-[#E4E4E1] pb-3">
+            <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-5 shadow-sm space-y-4">
+              <div className="border-b border-[#E4E7ED] pb-3">
                 <h3 className="text-sm font-normal text-[#101010]">Top Referring Websites</h3>
                 <p className="text-[11.5px] text-[#686866]">Inbound referrals from external domains &amp; partner portals</p>
               </div>
@@ -570,7 +570,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
               ) : (
                 <div className="overflow-x-auto">
                   <table className="w-full text-left text-xs text-[#333332]">
-                    <thead className="bg-[#F5F5F3] font-normal uppercase text-[10px] text-[#686866] border-b border-[#E4E4E1]">
+                    <thead className="bg-[#F7F7F6] font-normal uppercase text-[10px] text-[#686866] border-b border-[#E4E7ED]">
                       <tr>
                         <th className="py-2.5 px-3">Source Domain</th>
                         <th className="py-2.5 px-3">Medium</th>
@@ -578,13 +578,13 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
                         <th className="py-2.5 px-3 text-right">Leads</th>
                       </tr>
                     </thead>
-                    <tbody className="divide-y divide-[#E4E4E1]">
+                    <tbody className="divide-y divide-[#E4E7ED]">
                       {data.referringSites.slice(0, 8).map((ref, idx) => (
                         <tr key={idx} className="hover:bg-[#FAFAF9]">
                           <td className="py-2.5 px-3 font-normal text-[#101010]">{ref.source}</td>
                           <td className="py-2.5 px-3 font-normal text-slate-500">{ref.medium}</td>
                           <td className="py-2.5 px-3 text-right font-normal">{ref.sessions.toLocaleString()}</td>
-                          <td className="py-2.5 px-3 text-right font-light text-[#FF3E9D]">{ref.enquiries}</td>
+                          <td className="py-2.5 px-3 text-right font-light text-[#FF9440]">{ref.enquiries}</td>
                         </tr>
                       ))}
                     </tbody>
@@ -596,8 +596,8 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
 
           {/* Device & Geographic Breakdown */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-5 shadow-sm space-y-4">
-              <h3 className="text-sm font-normal text-[#101010] border-b border-[#E4E4E1] pb-3">Device Mix</h3>
+            <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-5 shadow-sm space-y-4">
+              <h3 className="text-sm font-normal text-[#101010] border-b border-[#E4E7ED] pb-3">Device Mix</h3>
               <div className="space-y-3">
                 <div className="flex items-center justify-between text-xs">
                   <span className="flex items-center gap-2 text-slate-700">
@@ -623,11 +623,11 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
               </div>
             </div>
 
-            <div className="md:col-span-2 rounded-[16px] border border-[#E4E4E1] bg-white p-5 shadow-sm space-y-4">
-              <h3 className="text-sm font-normal text-[#101010] border-b border-[#E4E4E1] pb-3">Top Visitor Geographies</h3>
+            <div className="md:col-span-2 rounded-[16px] border border-[#E4E7ED] bg-white p-5 shadow-sm space-y-4">
+              <h3 className="text-sm font-normal text-[#101010] border-b border-[#E4E7ED] pb-3">Top Visitor Geographies</h3>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                 {data.geographicBreakdown.slice(0, 8).map((geo, idx) => (
-                  <div key={idx} className="p-3 bg-[#FBFBFA] border border-[#E4E4E1] rounded-[8px] space-y-1">
+                  <div key={idx} className="p-3 bg-[#FBFBFA] border border-[#E4E7ED] rounded-[8px] space-y-1">
                     <span className="text-xs font-normal text-[#101010] block truncate">
                       {geo.city ? `${geo.city}` : geo.country}
                     </span>
@@ -647,7 +647,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
         <div className="space-y-6">
           {/* SEO KPI Strip */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-            <div className="p-4 rounded-[12px] bg-white border border-[#E4E4E1] shadow-sm space-y-1">
+            <div className="p-4 rounded-[12px] bg-white border border-[#E4E7ED] shadow-sm space-y-1">
               <span className="text-[10px] uppercase font-light text-[#686866] block">Organic Clicks</span>
               <span className="text-2xl font-extralight text-[#101010]">
                 {integrations.searchConsole.connected ? kpis.organicClicks.current.toLocaleString() : '—'}
@@ -655,7 +655,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
               {integrations.searchConsole.connected && renderDeltaPill(kpis.organicClicks)}
             </div>
 
-            <div className="p-4 rounded-[12px] bg-white border border-[#E4E4E1] shadow-sm space-y-1">
+            <div className="p-4 rounded-[12px] bg-white border border-[#E4E7ED] shadow-sm space-y-1">
               <span className="text-[10px] uppercase font-light text-[#686866] block">Search Impressions</span>
               <span className="text-2xl font-extralight text-[#101010]">
                 {integrations.searchConsole.connected ? kpis.organicImpressions.current.toLocaleString() : '—'}
@@ -663,7 +663,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
               {integrations.searchConsole.connected && renderDeltaPill(kpis.organicImpressions)}
             </div>
 
-            <div className="p-4 rounded-[12px] bg-white border border-[#E4E4E1] shadow-sm space-y-1">
+            <div className="p-4 rounded-[12px] bg-white border border-[#E4E7ED] shadow-sm space-y-1">
               <span className="text-[10px] uppercase font-light text-[#686866] block">Average CTR</span>
               <span className="text-2xl font-extralight text-[#101010]">
                 {integrations.searchConsole.connected ? `${kpis.avgCtr.current}%` : '—'}
@@ -671,7 +671,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
               {integrations.searchConsole.connected && renderDeltaPill(kpis.avgCtr)}
             </div>
 
-            <div className="p-4 rounded-[12px] bg-white border border-[#E4E4E1] shadow-sm space-y-1">
+            <div className="p-4 rounded-[12px] bg-white border border-[#E4E7ED] shadow-sm space-y-1">
               <span className="text-[10px] uppercase font-light text-[#686866] block">Average Position</span>
               <span className="text-2xl font-extralight text-[#101010]">
                 {integrations.searchConsole.connected ? kpis.avgPosition.current : '—'}
@@ -681,15 +681,15 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
           </div>
 
           {/* Deterministic SEO Opportunities */}
-          <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-5 shadow-sm space-y-4">
-            <div className="flex items-center justify-between border-b border-[#E4E4E1] pb-3">
+          <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-5 shadow-sm space-y-4">
+            <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
               <div>
                 <h3 className="text-sm font-normal text-[#101010]">Deterministic SEO &amp; Growth Opportunities</h3>
                 <p className="text-[11.5px] text-[#686866]">
                   Data-driven recommendations computed from real Search Console queries and conversion rates
                 </p>
               </div>
-              <span className="text-xs font-light text-[#FF3E9D]">
+              <span className="text-xs font-light text-[#FF9440]">
                 {data.seoOpportunities.length} actionable items
               </span>
             </div>
@@ -703,7 +703,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
                 {data.seoOpportunities.map((opp) => (
                   <div
                     key={opp.id}
-                    className="p-4 rounded-[10px] bg-[#FBFBFA] border border-[#E4E4E1] space-y-2 hover:border-[#D1D1CD] transition-colors"
+                    className="p-4 rounded-[10px] bg-[#FBFBFA] border border-[#E4E7ED] space-y-2 hover:border-[#D1D1CD] transition-colors"
                   >
                     <div className="flex items-start justify-between gap-2">
                       <h4 className="text-xs font-normal text-[#101010] leading-snug">{opp.title}</h4>
@@ -722,7 +722,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
 
                     <p className="text-[11.5px] text-[#686866] leading-relaxed">{opp.reason}</p>
 
-                    <div className="p-2.5 rounded-[6px] bg-white border border-[#E4E4E1] text-[11px] text-[#333332]">
+                    <div className="p-2.5 rounded-[6px] bg-white border border-[#E4E7ED] text-[11px] text-[#333332]">
                       <strong className="font-light text-[#101010]">Action:</strong> {opp.recommendation}
                     </div>
                   </div>
@@ -732,15 +732,15 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
           </div>
 
           {/* Top Search Queries Table */}
-          <div className="rounded-[16px] border border-[#E4E4E1] bg-white overflow-hidden shadow-sm">
-            <div className="p-5 border-b border-[#E4E4E1] flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#F9F9F8]">
+          <div className="rounded-[16px] border border-[#E4E7ED] bg-white overflow-hidden shadow-sm">
+            <div className="p-5 border-b border-[#E4E7ED] flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#F9F9F8]">
               <div>
                 <h3 className="text-sm font-normal text-[#101010]">Google Search Queries</h3>
                 <p className="text-[11.5px] text-[#686866]">Genuine Google Search Console queries and click-through rates</p>
               </div>
               <button
                 onClick={() => exportToCsv('entirefm-search-queries', data.searchQueries)}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[6px] border border-[#E4E4E1] bg-white text-xs font-normal text-[#101010] hover:bg-[#F5F5F3] transition-colors"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[6px] border border-[#E4E7ED] bg-white text-xs font-normal text-[#101010] hover:bg-[#F7F7F6] transition-colors"
               >
                 <Download className="h-3.5 w-3.5" />
                 <span>Export CSV</span>
@@ -754,7 +754,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
             ) : (
               <div className="overflow-x-auto max-h-[400px]">
                 <table className="w-full text-left text-xs text-[#333332]">
-                  <thead className="bg-[#F5F5F3] font-normal uppercase text-[10px] text-[#686866] border-b border-[#E4E4E1] sticky top-0">
+                  <thead className="bg-[#F7F7F6] font-normal uppercase text-[10px] text-[#686866] border-b border-[#E4E7ED] sticky top-0">
                     <tr>
                       <th className="py-3 px-4">Search Query</th>
                       <th className="py-3 px-4 text-right">Clicks</th>
@@ -763,14 +763,14 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
                       <th className="py-3 px-4 text-right">Avg Position</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-[#E4E4E1]">
+                  <tbody className="divide-y divide-[#E4E7ED]">
                     {data.searchQueries.map((q, idx) => (
                       <tr key={idx} className="hover:bg-[#FAFAF9]">
                         <td className="py-3 px-4 font-normal text-[#101010]">{q.query}</td>
                         <td className="py-3 px-4 text-right font-light">{q.clicks.toLocaleString()}</td>
                         <td className="py-3 px-4 text-right font-normal text-[#686866]">{q.impressions.toLocaleString()}</td>
                         <td className="py-3 px-4 text-right font-normal text-[#15803D]">{q.ctr}%</td>
-                        <td className="py-3 px-4 text-right font-light text-[#FF3E9D]">{q.position}</td>
+                        <td className="py-3 px-4 text-right font-light text-[#FF9440]">{q.position}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -785,15 +785,15 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
       {activeTab === 'pages' && (
         <div className="space-y-6">
           {/* Canonical Services Performance */}
-          <div className="rounded-[16px] border border-[#E4E4E1] bg-white overflow-hidden shadow-sm">
-            <div className="p-5 border-b border-[#E4E4E1] flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#F9F9F8]">
+          <div className="rounded-[16px] border border-[#E4E7ED] bg-white overflow-hidden shadow-sm">
+            <div className="p-5 border-b border-[#E4E7ED] flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#F9F9F8]">
               <div>
                 <h3 className="text-sm font-normal text-[#101010]">Canonical Service Lines Performance</h3>
                 <p className="text-[11.5px] text-[#686866]">Enquiries generated per commercial service capability</p>
               </div>
               <button
                 onClick={() => exportToCsv('entirefm-service-performance', data.servicePerformance)}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[6px] border border-[#E4E4E1] bg-white text-xs font-normal text-[#101010] hover:bg-[#F5F5F3] transition-colors"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[6px] border border-[#E4E7ED] bg-white text-xs font-normal text-[#101010] hover:bg-[#F7F7F6] transition-colors"
               >
                 <Download className="h-3.5 w-3.5" />
                 <span>Export CSV</span>
@@ -802,7 +802,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
 
             <div className="overflow-x-auto">
               <table className="w-full text-left text-xs text-[#333332]">
-                <thead className="bg-[#F5F5F3] font-normal uppercase text-[10px] text-[#686866] border-b border-[#E4E4E1]">
+                <thead className="bg-[#F7F7F6] font-normal uppercase text-[10px] text-[#686866] border-b border-[#E4E7ED]">
                   <tr>
                     <th className="py-3 px-4">Service Line</th>
                     <th className="py-3 px-4">Canonical Path</th>
@@ -812,13 +812,13 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
                     <th className="py-3 px-4 text-right">Conv Rate</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-[#E4E4E1]">
+                <tbody className="divide-y divide-[#E4E7ED]">
                   {data.servicePerformance.map((srv) => (
                     <tr key={srv.serviceName} className="hover:bg-[#FAFAF9]">
                       <td className="py-3.5 px-4 font-light text-[#101010]">{srv.serviceName}</td>
                       <td className="py-3.5 px-4 font-normal text-[#686866]">{srv.canonicalPath}</td>
                       <td className="py-3.5 px-4 text-right font-normal">{srv.sessions.toLocaleString()}</td>
-                      <td className="py-3.5 px-4 text-right font-light text-[#FF3E9D]">{srv.enquiries}</td>
+                      <td className="py-3.5 px-4 text-right font-light text-[#FF9440]">{srv.enquiries}</td>
                       <td className="py-3.5 px-4 text-right font-light text-[#15803D]">{srv.qualifiedLeads}</td>
                       <td className="py-3.5 px-4 text-right font-normal text-[#686866]">
                         {srv.conversionRate !== null ? `${srv.conversionRate}%` : '—'}
@@ -831,15 +831,15 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
           </div>
 
           {/* Canonical Location Performance */}
-          <div className="rounded-[16px] border border-[#E4E4E1] bg-white overflow-hidden shadow-sm">
-            <div className="p-5 border-b border-[#E4E4E1] flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#F9F9F8]">
+          <div className="rounded-[16px] border border-[#E4E7ED] bg-white overflow-hidden shadow-sm">
+            <div className="p-5 border-b border-[#E4E7ED] flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#F9F9F8]">
               <div>
                 <h3 className="text-sm font-normal text-[#101010]">Regional &amp; City Landing Pages</h3>
                 <p className="text-[11.5px] text-[#686866]">Search visibility and commercial lead volume by metro region</p>
               </div>
               <button
                 onClick={() => exportToCsv('entirefm-location-performance', data.locationPerformance)}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[6px] border border-[#E4E4E1] bg-white text-xs font-normal text-[#101010] hover:bg-[#F5F5F3] transition-colors"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[6px] border border-[#E4E7ED] bg-white text-xs font-normal text-[#101010] hover:bg-[#F7F7F6] transition-colors"
               >
                 <Download className="h-3.5 w-3.5" />
                 <span>Export CSV</span>
@@ -848,7 +848,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
 
             <div className="overflow-x-auto">
               <table className="w-full text-left text-xs text-[#333332]">
-                <thead className="bg-[#F5F5F3] font-normal uppercase text-[10px] text-[#686866] border-b border-[#E4E4E1]">
+                <thead className="bg-[#F7F7F6] font-normal uppercase text-[10px] text-[#686866] border-b border-[#E4E7ED]">
                   <tr>
                     <th className="py-3 px-4">Location</th>
                     <th className="py-3 px-4">Route</th>
@@ -858,14 +858,14 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
                     <th className="py-3 px-4 text-right">Conv %</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-[#E4E4E1]">
+                <tbody className="divide-y divide-[#E4E7ED]">
                   {data.locationPerformance.map((loc) => (
                     <tr key={loc.locationName} className="hover:bg-[#FAFAF9]">
                       <td className="py-3.5 px-4 font-light text-[#101010]">{loc.locationName}</td>
                       <td className="py-3.5 px-4 font-normal text-[#686866]">{loc.canonicalPath}</td>
                       <td className="py-3.5 px-4 text-right font-normal">{loc.organicClicks.toLocaleString()}</td>
                       <td className="py-3.5 px-4 text-right font-normal text-[#686866]">{loc.organicImpressions.toLocaleString()}</td>
-                      <td className="py-3.5 px-4 text-right font-light text-[#FF3E9D]">{loc.enquiries}</td>
+                      <td className="py-3.5 px-4 text-right font-light text-[#FF9440]">{loc.enquiries}</td>
                       <td className="py-3.5 px-4 text-right font-normal text-[#15803D]">
                         {loc.conversionRate !== null ? `${loc.conversionRate}%` : '—'}
                       </td>
@@ -881,8 +881,8 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
       {/* TAB: CONVERSIONS & INTERACTIVE TOOLS */}
       {activeTab === 'conversions' && (
         <div className="space-y-6">
-          <div className="rounded-[16px] border border-[#E4E4E1] bg-white overflow-hidden shadow-sm">
-            <div className="p-5 border-b border-[#E4E4E1] flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#F9F9F8]">
+          <div className="rounded-[16px] border border-[#E4E7ED] bg-white overflow-hidden shadow-sm">
+            <div className="p-5 border-b border-[#E4E7ED] flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#F9F9F8]">
               <div>
                 <h3 className="text-sm font-normal text-[#101010]">Interactive Resource Tools Performance</h3>
                 <p className="text-[11.5px] text-[#686866]">
@@ -893,7 +893,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
 
             <div className="overflow-x-auto">
               <table className="w-full text-left text-xs text-[#333332]">
-                <thead className="bg-[#F5F5F3] font-normal uppercase text-[10px] text-[#686866] border-b border-[#E4E4E1]">
+                <thead className="bg-[#F7F7F6] font-normal uppercase text-[10px] text-[#686866] border-b border-[#E4E7ED]">
                   <tr>
                     <th className="py-3 px-4">Interactive Tool</th>
                     <th className="py-3 px-4">Tool Path</th>
@@ -904,12 +904,12 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
                     <th className="py-3 px-4 text-right">Leads Generated</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-[#E4E4E1]">
+                <tbody className="divide-y divide-[#E4E7ED]">
                   {data.toolPerformance.map((tool) => (
                     <tr key={tool.toolId} className="hover:bg-[#FAFAF9]">
                       <td className="py-3.5 px-4 font-light text-[#101010]">{tool.toolName}</td>
                       <td className="py-3.5 px-4 font-normal text-[#686866]">
-                        <a href={tool.path} target="_blank" rel="noreferrer" className="hover:text-[#FF3E9D]">
+                        <a href={tool.path} target="_blank" rel="noreferrer" className="hover:text-[#FF9440]">
                           {tool.path}
                         </a>
                       </td>
@@ -919,7 +919,7 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
                       <td className="py-3.5 px-4 text-right font-light text-[#15803D]">
                         {tool.completionRate !== null ? `${tool.completionRate}%` : '—'}
                       </td>
-                      <td className="py-3.5 px-4 text-right font-light text-[#FF3E9D]">{tool.enquiries}</td>
+                      <td className="py-3.5 px-4 text-right font-light text-[#FF9440]">{tool.enquiries}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -934,10 +934,10 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
         <div className="space-y-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* Google Analytics 4 Setup */}
-            <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-6 shadow-sm space-y-4">
-              <div className="flex items-center justify-between border-b border-[#E4E4E1] pb-4">
+            <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-6 shadow-sm space-y-4">
+              <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-4">
                 <div className="flex items-center gap-2.5">
-                  <div className="h-8 w-8 rounded-[8px] bg-[#FFF5F9] border border-[#FF3E9D]/30 flex items-center justify-center text-[#FF3E9D]">
+                  <div className="h-8 w-8 rounded-[8px] bg-[#FFF5F9] border border-[#FF9440]/30 flex items-center justify-center text-[#FF9440]">
                     <Globe className="h-4 w-4" />
                   </div>
                   <div>
@@ -958,9 +958,9 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
 
               <div className="space-y-3 text-xs text-[#686866]">
                 <p>
-                  Streams real session, active user, device, and landing-page engagement metrics directly into the EntireFM command centre via the GA4 Data API v1beta.
+                  Streams real session, active user, device, and landing-page engagement metrics directly into the TAFM command centre via the GA4 Data API v1beta.
                 </p>
-                <div className="p-3 bg-[#FBFBFA] border border-[#E4E4E1] rounded-[8px] font-normal text-[11px] space-y-1">
+                <div className="p-3 bg-[#FBFBFA] border border-[#E4E7ED] rounded-[8px] font-normal text-[11px] space-y-1">
                   <div className="text-slate-500 font-light">REQUIRED ENVIRONMENT VARIABLES:</div>
                   <div>GOOGLE_ANALYTICS_PROPERTY_ID=987654321</div>
                   <div>GOOGLE_CLIENT_EMAIL=service-account@project.iam.gserviceaccount.com</div>
@@ -970,8 +970,8 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
             </div>
 
             {/* Google Search Console Setup */}
-            <div className="rounded-[16px] border border-[#E4E4E1] bg-white p-6 shadow-sm space-y-4">
-              <div className="flex items-center justify-between border-b border-[#E4E4E1] pb-4">
+            <div className="rounded-[16px] border border-[#E4E7ED] bg-white p-6 shadow-sm space-y-4">
+              <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-4">
                 <div className="flex items-center gap-2.5">
                   <div className="h-8 w-8 rounded-[8px] bg-[#F0FDF4] border border-[#BBF7D0] flex items-center justify-center text-[#15803D]">
                     <Search className="h-4 w-4" />
@@ -994,11 +994,11 @@ export function AnalyticsDashboardClient({ initialData }: AnalyticsDashboardClie
 
               <div className="space-y-3 text-xs text-[#686866]">
                 <p>
-                  Provides verified search queries, organic impressions, click-through rates, and average SERP positions for all EntireFM web properties.
+                  Provides verified search queries, organic impressions, click-through rates, and average SERP positions for all TAFM web properties.
                 </p>
-                <div className="p-3 bg-[#FBFBFA] border border-[#E4E4E1] rounded-[8px] font-normal text-[11px] space-y-1">
+                <div className="p-3 bg-[#FBFBFA] border border-[#E4E7ED] rounded-[8px] font-normal text-[11px] space-y-1">
                   <div className="text-slate-500 font-light">REQUIRED ENVIRONMENT VARIABLES:</div>
-                  <div>SEARCH_CONSOLE_SITE_URL=https://entirefm.com</div>
+                  <div>SEARCH_CONSOLE_SITE_URL=https://tafm.co.uk</div>
                   <div>GOOGLE_CLIENT_EMAIL=service-account@project.iam.gserviceaccount.com</div>
                   <div>GOOGLE_PRIVATE_KEY=&quot;-----BEGIN PRIVATE KEY-----\n...&quot;</div>
                 </div>

@@ -98,13 +98,13 @@ function PreferencesContent() {
           <span>Back to The Lobby</span>
         </Link>
         <span className="text-[10px] uppercase tracking-widest text-[#00E599] font-semibold block">
-          ENTIREFM AUDIENCE PREFERENCE CENTRE
+          TAFM AUDIENCE PREFERENCE CENTRE
         </span>
         <h1 className="text-2xl sm:text-3xl font-extralight text-white tracking-tight">
           Subscription Preferences
         </h1>
         <p className="text-xs sm:text-sm text-white/60 font-light leading-relaxed">
-          Manage your email intelligence dispatches from EntireFM. Choose which publications you receive or unsubscribe anytime.
+          Manage your email intelligence dispatches from TAFM. Choose which publications you receive or unsubscribe anytime.
         </p>
       </div>
 
@@ -118,7 +118,7 @@ function PreferencesContent() {
       {status === 'unsubscribed' && (
         <div className="bg-amber-950/40 border border-amber-800/80 rounded-sm p-4 flex items-center gap-3 text-amber-300 text-xs font-normal">
           <CheckCircle2 className="w-5 h-5 text-amber-400 shrink-0" />
-          <span>You have been unsubscribed from all EntireFM publications.</span>
+          <span>You have been unsubscribed from all TAFM publications.</span>
         </div>
       )}
 
@@ -231,7 +231,7 @@ function PreferencesContent() {
             onClick={handleUnsubscribeAll}
             className="text-xs text-white/40 hover:text-white/80 underline font-normal transition-colors"
           >
-            Unsubscribe from all EntireFM emails
+            Unsubscribe from all TAFM emails
           </button>
         </div>
       </form>

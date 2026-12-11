@@ -61,40 +61,40 @@ export function ActionRequiredQueue({
       {items.length === 0 ? (
         <div className="flex flex-col items-center justify-center p-8 text-center gap-2">
           <CheckCircle2 className="h-6 w-6 text-[#15803D]" />
-          <p className="font-normal text-[#111111] text-[13px]">No immediate actions required</p>
-          <p className="text-[12px] text-[#6D6D68]">All work orders and enquiries are currently acknowledged.</p>
+          <p className="font-normal text-[#0b132b] text-[13px]">No immediate actions required</p>
+          <p className="text-[12px] text-[#566378]">All work orders and enquiries are currently acknowledged.</p>
         </div>
       ) : (
-        <div className="divide-y divide-[#E8E8E5] max-h-[380px] overflow-y-auto">
+        <div className="divide-y divide-[#E4E7ED] max-h-[380px] overflow-y-auto">
           {items.map((item) => {
             const config = typeConfig[item.type] || typeConfig.CRITICAL;
             const Icon = config.icon;
             return (
-              <div key={item.id} className="px-4 py-3.5 flex items-start gap-3 hover:bg-[#FAFAF8] transition-colors">
+              <div key={item.id} className="px-4 py-3.5 flex items-start gap-3 hover:bg-[#FBFBFA] transition-colors">
                 <div className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-[4px] ${
                   item.type === 'CRITICAL' || item.type === 'OVERDUE' ? 'bg-red-50 text-red-600' :
                   item.type === 'SLA_RISK' ? 'bg-amber-50 text-amber-600' :
-                  item.type === 'NEW_LEAD' ? 'bg-orange-50 text-[#EA580C]' : 'bg-blue-50 text-blue-600'
+                  item.type === 'NEW_LEAD' ? 'bg-orange-50 text-[#FF7A00]' : 'bg-blue-50 text-blue-600'
                 }`}>
                   <Icon className="h-3.5 w-3.5" />
                 </div>
                 <div className="flex-1 min-w-0">
                   <div className="flex items-start justify-between gap-2">
-                    <p className="text-[13px] font-normal text-[#111111] leading-snug">{item.title}</p>
+                    <p className="text-[13px] font-normal text-[#0b132b] leading-snug">{item.title}</p>
                     <Badge variant={config.badgeVariant as any} size="xs">{config.label}</Badge>
                   </div>
-                  <p className="text-[11.5px] text-[#6D6D68] mt-0.5">{item.location}</p>
+                  <p className="text-[11.5px] text-[#566378] mt-0.5">{item.location}</p>
                   <p className="text-[11.5px] text-[#B45309] mt-0.5">{item.urgencyDetail}</p>
                   <div className="flex gap-2 mt-2">
                     {item.targetHref ? (
-                      <Link href={item.targetHref} className="inline-flex items-center gap-1 rounded-[4px] bg-[#111111] px-2.5 py-1 text-[11px] font-normal text-white hover:bg-[#252525] transition-colors">
+                      <Link href={item.targetHref} className="inline-flex items-center gap-1 rounded-[4px] bg-[#0b132b] px-2.5 py-1 text-[11px] font-normal text-white hover:bg-[#252525] transition-colors">
                         {item.primaryActionLabel} <ArrowRight className="h-3 w-3" />
                       </Link>
                     ) : (
                       <Button size="xs" onClick={() => onItemAction?.(item)}>{item.primaryActionLabel}</Button>
                     )}
                     {item.entityType === 'work_order' && (
-                      <button onClick={() => onItemInspect?.(item)} className="inline-flex items-center gap-1 rounded-[4px] border border-[#E8E8E5] px-2 py-1 text-[11px] font-normal text-[#6D6D68] hover:border-[#111111] hover:text-[#111111] transition-colors">
+                      <button onClick={() => onItemInspect?.(item)} className="inline-flex items-center gap-1 rounded-[4px] border border-[#E4E7ED] px-2 py-1 text-[11px] font-normal text-[#566378] hover:border-[#0b132b] hover:text-[#0b132b] transition-colors">
                         <Wrench className="h-3 w-3" /> Inspect
                       </button>
                     )}

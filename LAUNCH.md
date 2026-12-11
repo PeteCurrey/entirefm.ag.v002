@@ -1,4 +1,4 @@
-# Launch runbook — connecting entirefm.com
+# Launch runbook — connecting tafm.co.uk
 
 Everything below has been verified locally against a production-simulation
 build. The steps are in dependency order; steps 1–3 are the ones that decide
@@ -17,7 +17,7 @@ In Vercel → Project → Settings → Environment Variables, scoped to
 | Variable | Value | Why |
 |---|---|---|
 | `ALLOW_SEARCH_INDEXING` | `true` | Without it every page ships `noindex` and `robots.txt` says `Disallow: /` |
-| `NEXT_PUBLIC_SITE_URL` | `https://www.entirefm.com` | Third condition of the gate; also fixes sitemap and canonical hosts |
+| `NEXT_PUBLIC_SITE_URL` | `https://www.tafm.co.uk` | Third condition of the gate; also fixes sitemap and canonical hosts |
 | `VERCEL_ENV` | *(set by Vercel automatically)* | Second condition — nothing to do |
 
 Then **redeploy**. A redeploy is mandatory; the variables only take effect
@@ -27,7 +27,7 @@ through a build.
 difference between a successful launch and a silent failure:
 
 ```bash
-curl -s https://www.entirefm.com/robots.txt
+curl -s https://www.tafm.co.uk/robots.txt
 ```
 
 You want `Allow: /`. If you see `Disallow: /`, the gate did not open — the
@@ -64,10 +64,10 @@ and confirm the row is there with its conversion page recorded.
 
 ## 3. Point the domain
 
-Vercel → Project → Settings → Domains → add `www.entirefm.com` and
-`entirefm.com`, then follow the DNS instructions Vercel gives you.
+Vercel → Project → Settings → Domains → add `www.tafm.co.uk` and
+`tafm.co.uk`, then follow the DNS instructions Vercel gives you.
 
-Set **`www.entirefm.com` as the primary**, with the apex redirecting to it.
+Set **`www.tafm.co.uk` as the primary**, with the apex redirecting to it.
 Every canonical URL in the build points at `www`, so making the apex primary
 would put the whole site one redirect away from its own canonicals.
 
@@ -75,7 +75,7 @@ would put the whole site one redirect away from its own canonicals.
 
 ## 4. Tell Google, the same day
 
-1. Search Console → **Sitemaps** → submit `https://www.entirefm.com/sitemap.xml`
+1. Search Console → **Sitemaps** → submit `https://www.tafm.co.uk/sitemap.xml`
 2. Search Console → **URL Inspection** → request indexing on the pages that
    used to earn the traffic, highest value first:
    - `/facilities-management-london`

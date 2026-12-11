@@ -42,8 +42,8 @@ export function ClientPortalHero({ breadcrumbs }: ClientPortalHeroProps) {
       <div ref={mediaRef} className="absolute inset-0 -z-20 will-change-transform">
         <div className="absolute inset-0">
           <Image
-            src="/images/editorial/entirefm-hero-headquarters-2560w.webp"
-            alt="EntireFM headquarters and national operational management centre at dusk"
+            src="/images/tafm/tafm-hero-building.jpg"
+            alt="TAFM headquarters and national operational management centre at dusk"
             fill
             priority
             sizes="100vw"
@@ -58,7 +58,7 @@ export function ClientPortalHero({ breadcrumbs }: ClientPortalHeroProps) {
         className="absolute inset-0 -z-10"
         style={{
           background:
-            'linear-gradient(102deg, rgba(11,18,32,0.96) 0%, rgba(11,18,32,0.90) 42%, rgba(11,18,32,0.65) 75%, rgba(11,18,32,0.45) 100%)',
+            'linear-gradient(102deg, rgba(11,19,43,0.96) 0%, rgba(11,19,43,0.90) 42%, rgba(11,19,43,0.65) 75%, rgba(11,19,43,0.45) 100%)',
         }}
       />
       <div
@@ -86,7 +86,7 @@ export function ClientPortalHero({ breadcrumbs }: ClientPortalHeroProps) {
           <div className="lg:col-span-6 space-y-5 sm:space-y-6 max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-white/5 border border-white/10 text-[10px] sm:text-[11px] font-light tracking-wider text-brand-pink">
               <span className="h-1.5 w-1.5 rounded-full bg-brand-pink animate-pulse" />
-              ENTIRECAFM // LIVE ESTATE OPERATING ENVIRONMENT
+              TAFM CAFM // LIVE ESTATE OPERATING ENVIRONMENT
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extralight tracking-tight text-white leading-[1.08]">
@@ -97,7 +97,7 @@ export function ClientPortalHero({ breadcrumbs }: ClientPortalHeroProps) {
             </h1>
 
             <p className="text-sm sm:text-base lg:text-lg text-slate-300 font-light leading-relaxed">
-              EntireCAFM gives authorised clients live visibility across their estate — sites, assets, work orders, engineers, statutory compliance, planned maintenance and commercial performance.
+              TAFM CAFM gives authorised clients live visibility across their estate — sites, assets, work orders, engineers, statutory compliance, planned maintenance and commercial performance.
             </p>
 
             <p className="text-xs sm:text-sm text-slate-400 font-light tracking-wide border-l border-brand-pink/60 pl-3">
@@ -116,7 +116,7 @@ export function ClientPortalHero({ breadcrumbs }: ClientPortalHeroProps) {
                 href="#live-operating-picture"
                 className="btn-ghost-light py-3 sm:py-3.5 px-4 sm:px-5 text-xs sm:text-sm w-full sm:w-auto text-center justify-center"
               >
-                Explore EntireCAFM
+                Explore TAFM CAFM
               </a>
             </div>
 
@@ -149,7 +149,7 @@ export function ClientPortalHero({ breadcrumbs }: ClientPortalHeroProps) {
                     <span className="w-2.5 h-2.5 rounded-full bg-slate-700" />
                   </div>
                   <span className="text-[11px] text-slate-300 ml-2 font-light">
-                    EntireCAFM Client Console // 42 Managed Facilities
+                    TAFM CAFM Client Console // 42 Managed Facilities
                   </span>
                 </div>
                 <div className="flex items-center gap-1.5 text-[10.5px] text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-800/60 font-light">
@@ -162,7 +162,7 @@ export function ClientPortalHero({ breadcrumbs }: ClientPortalHeroProps) {
               <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xs border border-white/10 bg-slate-900">
                 <Image
                   src="/images/client-portal/entirecafm-dashboard-live.png"
-                  alt="EntireCAFM Live Client Operating Platform Dashboard showing 42 managed facilities, 3846 assets, and real-time SLA metrics"
+                  alt="TAFM CAFM Live Client Operating Platform Dashboard showing 42 managed facilities, 3846 assets, and real-time SLA metrics"
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 50vw"

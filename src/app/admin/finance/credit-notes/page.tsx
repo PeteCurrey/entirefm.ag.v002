@@ -33,9 +33,9 @@ export default async function CreditNotesPage() {
           icon="TrendingDown"
         />
       ) : (
-        <div className="bg-white border border-[#E8E8E5] rounded-xl overflow-hidden shadow-2xl">
-          <table className="w-full text-left text-xs font-normal text-[#111111]">
-            <thead className="bg-[#FAFAF8] uppercase text-[10.5px] font-normal text-[#6D6D68] border-b border-[#E8E8E5]">
+        <div className="bg-white border border-[#E4E7ED] rounded-xl overflow-hidden shadow-2xl">
+          <table className="w-full text-left text-xs font-normal text-[#0b132b]">
+            <thead className="bg-[#FBFBFA] uppercase text-[10.5px] font-normal text-[#566378] border-b border-[#E4E7ED]">
               <tr>
                 <th className="p-3.5">Ref</th>
                 <th className="p-3.5">Type</th>
@@ -47,12 +47,12 @@ export default async function CreditNotesPage() {
                 <th className="p-3.5">Date</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E8E8E5]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {creditNotes.map((cn: any) => (
-                <tr key={cn.id} className="hover:bg-[#F5F5F3] transition-colors">
+                <tr key={cn.id} className="hover:bg-[#F7F7F6] transition-colors">
                   <td className="p-3.5 font-light text-white">{cn.credit_note_ref}</td>
                   <td className="p-3.5">
-                    <span className={`px-2 py-0.5 rounded text-[10px] ${cn.credit_note_type === 'CLIENT' ? 'bg-blue-950/60 text-blue-300' : 'bg-purple-950/60 text-purple-300'}`}>
+                    <span className={`px-2 py-0.5 rounded text-[10px] ${cn.credit_note_type === 'CLIENT' ? 'bg-blue-950/60 text-blue-300' : 'bg-brand-carbon/60 text-brand-electric-bright'}`}>
                       {cn.credit_note_type}
                     </span>
                   </td>
@@ -61,7 +61,7 @@ export default async function CreditNotesPage() {
                   <td className="p-3.5">£{(Number(cn.subtotal_gbp) || 0).toFixed(2)}</td>
                   <td className="p-3.5 font-light text-brand-electric">£{(Number(cn.total_amount_gbp) || 0).toFixed(2)}</td>
                   <td className="p-3.5">
-                    <span className="px-2 py-0.5 rounded text-[10px] bg-[#F5F5F3] text-[#111111]">{cn.status}</span>
+                    <span className="px-2 py-0.5 rounded text-[10px] bg-[#F7F7F6] text-[#0b132b]">{cn.status}</span>
                   </td>
                   <td className="p-3.5">{cn.created_at ? new Date(cn.created_at).toLocaleDateString('en-GB') : '—'}</td>
                 </tr>

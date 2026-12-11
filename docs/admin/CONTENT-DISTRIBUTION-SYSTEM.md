@@ -1,8 +1,8 @@
-# EntireFM Content Distribution System
+# TAFM Content Distribution System
 
 ## Multi-Channel Syndication Map
 
-Every substantive article published on EntireFM is connected to multiple downstream channels:
+Every substantive article published on TAFM is connected to multiple downstream channels:
 
 | Channel | Trigger / Mode | Format | Attribution / UTM |
 |---|---|---|---|

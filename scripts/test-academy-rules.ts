@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ACADEMY SECURITY RULES & DATA INTEGRITY TEST SUITE
+ * TAFM ACADEMY SECURITY RULES & DATA INTEGRITY TEST SUITE
  * ============================================================
  * Production evidence test verifying Prompt 1 requirements:
  *   (a) A client cannot read correctOptionId.
@@ -118,7 +118,7 @@ class AcademyRlsSimulator {
 
 async function runRuleTests() {
   console.log('================================================================');
-  console.log('ENTIREFM ACADEMY: DATA MODEL & SECURITY RULES TEST SUITE');
+  console.log('TAFM ACADEMY: DATA MODEL & SECURITY RULES TEST SUITE');
   console.log('================================================================\n');
 
   const sim = new AcademyRlsSimulator();

@@ -1,8 +1,8 @@
-# EntireFM Multi-Touch Attribution Methodology
+# TAFM Multi-Touch Attribution Methodology
 
 ## 1. Attribution Models Defined
 
-The EntireFM attribution system avoids single-touch bias by capturing and storing multiple perspectives for every inbound commercial enquiry:
+The TAFM attribution system avoids single-touch bias by capturing and storing multiple perspectives for every inbound commercial enquiry:
 
 ```
   Organic Search (Google)
@@ -21,7 +21,7 @@ The EntireFM attribution system avoids single-touch bias by capturing and storin
 ```
 
 ### Attribution Definitions
-1. **First Touch (Acquisition)**: The initial landing page and referrer that introduced the visitor to EntireFM.
+1. **First Touch (Acquisition)**: The initial landing page and referrer that introduced the visitor to TAFM.
 2. **Last Touch (Conversion Page)**: The exact URL where the visitor completed and submitted the enquiry form.
 3. **Assisted Pages**: All substantive intermediate URLs (services, guides, tools, blog articles) engaged prior to submission.
 4. **Lead Creation Form**: The specific form component (`form_id`) and variant used.

@@ -30,7 +30,7 @@ export function LocationHero({
   primaryCTA = '#enquiry',
 }: LocationHeroProps) {
   const h1Text = heroH1 || `${city} Facilities Management & 24/7 Operations`;
-  const defaultIntro = intro || `EntireFM provides comprehensive Hard & Soft Facilities Management across ${city}. Our certified mobile engineering fleet and 24/7 helpdesk deliver planned maintenance, statutory compliance, and emergency reactive support.`;
+  const defaultIntro = intro || `TAFM provides comprehensive Hard & Soft Facilities Management across ${city}. Our certified mobile engineering fleet and 24/7 helpdesk deliver planned maintenance, statutory compliance, and emergency reactive support.`;
 
   return (
     <section className="bg-brand-graphite border-b border-brand-edge-dark text-white py-12 sm:py-16 relative overflow-hidden">

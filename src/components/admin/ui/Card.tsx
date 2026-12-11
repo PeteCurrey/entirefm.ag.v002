@@ -32,8 +32,8 @@ export function Card({
     <div
       className={`rounded-[14px] border bg-[#FFFFFF] transition-all duration-200 ${
         active
-          ? 'border-[#FF6B24] ring-1 ring-[#FF6B24] shadow-[0_4px_16px_rgba(255,107,36,0.08)]'
-          : 'border-[#E4E4E1] shadow-[0_1px_3px_rgba(0,0,0,0.02)]'
+          ? 'border-[#FF9440] ring-1 ring-[#FF9440] shadow-[0_4px_16px_rgba(255,107,36,0.08)]'
+          : 'border-[#E4E7ED] shadow-[0_1px_3px_rgba(0,0,0,0.02)]'
       } ${
         hoverable
           ? 'hover:border-[#D1D1CD] hover:shadow-[0_4px_12px_rgba(0,0,0,0.04)] cursor-pointer'
@@ -43,7 +43,7 @@ export function Card({
     >
       {hasHeader && (
         <div
-          className={`flex items-center justify-between border-b border-[#E4E4E1] ${
+          className={`flex items-center justify-between border-b border-[#E4E7ED] ${
             compact ? 'px-4 py-2.5' : 'px-5 py-3.5'
           }`}
         >

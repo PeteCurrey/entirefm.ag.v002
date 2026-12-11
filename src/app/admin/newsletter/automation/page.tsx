@@ -83,8 +83,8 @@ export default function AutomationSettingsPage() {
       </div>
 
       {genMessage && (
-        <div className="p-4 bg-zinc-900 border border-pink-500/40 rounded-xl text-xs text-pink-300 flex items-center gap-2">
-          <CheckCircle2 className="h-4 w-4 text-pink-400" />
+        <div className="p-4 bg-zinc-900 border border-brand-electric/40 rounded-xl text-xs text-brand-purple flex items-center gap-2">
+          <CheckCircle2 className="h-4 w-4 text-brand-electric-bright" />
           <span>{genMessage}</span>
         </div>
       )}
@@ -168,7 +168,7 @@ export default function AutomationSettingsPage() {
             className={`w-full py-2 px-3 rounded-lg text-xs font-normal transition-colors ${
               settings?.autoSendEnabled
                 ? 'bg-zinc-800 hover:bg-zinc-700 text-zinc-200 border border-zinc-700'
-                : 'bg-pink-600 hover:bg-pink-500 text-white'
+                : 'bg-brand-indigo hover:bg-brand-electric text-white'
             }`}
           >
             {settings?.autoSendEnabled ? 'Disable Auto Send' : 'Enable Auto Send'}
@@ -190,7 +190,7 @@ export default function AutomationSettingsPage() {
             disabled={generating}
             className="bg-zinc-800 hover:bg-zinc-700 text-white text-xs font-normal py-2.5 px-4 rounded-lg border border-zinc-700 flex items-center gap-2"
           >
-            <Play className="h-3.5 w-3.5 text-pink-400" />
+            <Play className="h-3.5 w-3.5 text-brand-electric-bright" />
             {generating ? 'Compiling Briefing...' : 'Compile Issue 01 Draft'}
           </button>
         </div>
@@ -203,7 +203,7 @@ export default function AutomationSettingsPage() {
             </h3>
           </div>
           <p className="text-xs text-zinc-400 leading-relaxed">
-            Immediately halts all automated newsletter drafting and campaign dispatching across EntireFM without affecting the blog editorial pipeline.
+            Immediately halts all automated newsletter drafting and campaign dispatching across TAFM without affecting the blog editorial pipeline.
           </p>
           <button
             onClick={() => handleToggle('killSwitchPaused')}

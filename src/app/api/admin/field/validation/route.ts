@@ -1,13 +1,17 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { validateServiceReport } from '@/server/field/operations-store';
+import { requireAdminApi } from '@/server/identity/api-guard';
 
 export async function POST(req: NextRequest) {
+  const guard = await requireAdminApi('operations:write');
+  if (!guard.ok) return guard.response;
+
   try {
     const body = await req.json();
     const {
       visitId,
       action = 'VALIDATE',
-      reviewerName = 'EntireFM Operations Lead',
+      reviewerName = 'TAFM Operations Lead',
       correctionReason,
     } = body;
 

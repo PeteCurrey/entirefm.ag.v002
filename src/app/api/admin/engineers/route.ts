@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { listEligibleInternalEngineers } from '@/server/work/engineers';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -10,6 +11,9 @@ export async function GET() {
     if (!session || session.orgType !== 'ENTIREFM') {
       return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'operations:read');
+    if (permissionDenied) return permissionDenied;
 
     const engineers = await listEligibleInternalEngineers();
     return NextResponse.json({ success: true, engineers });

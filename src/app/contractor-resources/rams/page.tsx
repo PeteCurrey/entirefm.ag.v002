@@ -22,7 +22,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = generateRouteMetadata("/contractor-resources/rams", {
-  title: "RAMS for Contractors: Risk Assessment & Method Statement UK | EntireFM",
+  title: "RAMS for Contractors: Risk Assessment & Method Statement UK | TAFM",
   description:
     "Complete contractor guide to RAMS (Risk Assessment & Method Statement) in the UK. Understand legal duties, document anatomy, differences between RA and MS, and client review expectations.",
 });
@@ -107,34 +107,34 @@ export default function RamsGuidePage() {
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 my-4">
                   <Link
                     href="/contractor-resources/rams/what-are-rams"
-                    className="p-3.5 bg-[#FAF9FB] border border-slate-200 rounded-sm hover:border-[#EA580C] hover:bg-white transition-all group"
+                    className="p-3.5 bg-[#FAF9FB] border border-slate-200 rounded-sm hover:border-[#FF7A00] hover:bg-white transition-all group"
                   >
-                    <span className="text-[10px] font-mono text-[#EA580C] font-semibold block">DEEP GUIDE</span>
-                    <span className="text-xs font-semibold text-slate-900 group-hover:text-[#EA580C]">What Are RAMS? &rarr;</span>
+                    <span className="text-[10px] font-mono text-[#FF7A00] font-semibold block">DEEP GUIDE</span>
+                    <span className="text-xs font-semibold text-slate-900 group-hover:text-[#FF7A00]">What Are RAMS? &rarr;</span>
                     <span className="text-[11px] text-slate-500 font-light block mt-0.5">Statutory legal basis &amp; meaning</span>
                   </Link>
 
                   <Link
                     href="/contractor-resources/rams/how-to-write-rams"
-                    className="p-3.5 bg-[#FAF9FB] border border-slate-200 rounded-sm hover:border-[#EA580C] hover:bg-white transition-all group"
+                    className="p-3.5 bg-[#FAF9FB] border border-slate-200 rounded-sm hover:border-[#FF7A00] hover:bg-white transition-all group"
                   >
-                    <span className="text-[10px] font-mono text-[#EA580C] font-semibold block">STEP-BY-STEP</span>
-                    <span className="text-xs font-semibold text-slate-900 group-hover:text-[#EA580C]">How to Write RAMS &rarr;</span>
+                    <span className="text-[10px] font-mono text-[#FF7A00] font-semibold block">STEP-BY-STEP</span>
+                    <span className="text-xs font-semibold text-slate-900 group-hover:text-[#FF7A00]">How to Write RAMS &rarr;</span>
                     <span className="text-[11px] text-slate-500 font-light block mt-0.5">11-step authoring workflow</span>
                   </Link>
 
                   <Link
                     href="/contractor-resources/rams/what-is-a-method-statement"
-                    className="p-3.5 bg-[#FAF9FB] border border-slate-200 rounded-sm hover:border-[#EA580C] hover:bg-white transition-all group"
+                    className="p-3.5 bg-[#FAF9FB] border border-slate-200 rounded-sm hover:border-[#FF7A00] hover:bg-white transition-all group"
                   >
-                    <span className="text-[10px] font-mono text-[#EA580C] font-semibold block">PROCEDURE</span>
-                    <span className="text-xs font-semibold text-slate-900 group-hover:text-[#EA580C]">Method Statements &rarr;</span>
+                    <span className="text-[10px] font-mono text-[#FF7A00] font-semibold block">PROCEDURE</span>
+                    <span className="text-xs font-semibold text-slate-900 group-hover:text-[#FF7A00]">Method Statements &rarr;</span>
                     <span className="text-[11px] text-slate-500 font-light block mt-0.5">Safe Systems of Work guide</span>
                   </Link>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
-                  <div className="p-5 rounded-sm bg-[#FAFAF8] border border-slate-200 space-y-2">
-                    <span className="text-[10px] font-bold text-[#EA580C] uppercase tracking-wider block">
+                  <div className="p-5 rounded-sm bg-[#FBFBFA] border border-slate-200 space-y-2">
+                    <span className="text-[10px] font-bold text-[#FF7A00] uppercase tracking-wider block">
                       PART 1: THE RISK ASSESSMENT
                     </span>
                     <h3 className="text-base font-semibold text-slate-900">What could go wrong?</h3>
@@ -143,7 +143,7 @@ export default function RamsGuidePage() {
                     </p>
                   </div>
 
-                  <div className="p-5 rounded-sm bg-[#FAFAF8] border border-slate-200 space-y-2">
+                  <div className="p-5 rounded-sm bg-[#FBFBFA] border border-slate-200 space-y-2">
                     <span className="text-[10px] font-bold text-blue-600 uppercase tracking-wider block">
                       PART 2: THE METHOD STATEMENT
                     </span>
@@ -164,7 +164,7 @@ export default function RamsGuidePage() {
               </h2>
               <div className="prose-brand space-y-4 text-slate-700 text-sm sm:text-base font-light leading-relaxed">
                 <p>
-                  When an FM organisation such as EntireFM reviews a subcontractor's RAMS, the review desk is ensuring that the contractor understands the physical realities of the site and possesses the technical competence to safeguard building occupants, assets, and operatives.
+                  When an FM organisation such as TAFM reviews a subcontractor's RAMS, the review desk is ensuring that the contractor understands the physical realities of the site and possesses the technical competence to safeguard building occupants, assets, and operatives.
                 </p>
                 <div className="space-y-3 pt-2">
                   {[
@@ -185,7 +185,7 @@ export default function RamsGuidePage() {
                       desc: "Actionable protocols for fire evacuation, first aid cover, chemical spill control, or rescue from height.",
                     },
                   ].map((item, idx) => (
-                    <div key={idx} className="flex items-start gap-3 p-4 bg-[#FAFAF8] border border-slate-200 rounded-sm">
+                    <div key={idx} className="flex items-start gap-3 p-4 bg-[#FBFBFA] border border-slate-200 rounded-sm">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                       <div>
                         <h4 className="text-xs sm:text-sm font-semibold text-slate-900">{item.title}</h4>
@@ -223,7 +223,7 @@ export default function RamsGuidePage() {
                 ].map((s) => (
                   <div key={s.n} className="p-3.5 bg-white border border-slate-200 rounded-sm shadow-xs space-y-1">
                     <div className="flex items-center gap-2">
-                      <span className="font-mono text-xs font-bold text-[#EA580C]">{s.n}</span>
+                      <span className="font-mono text-xs font-bold text-[#FF7A00]">{s.n}</span>
                       <h4 className="text-xs sm:text-sm font-semibold text-slate-900">{s.t}</h4>
                     </div>
                     <p className="text-[11.5px] text-slate-600 font-light leading-relaxed">{s.d}</p>
@@ -247,12 +247,12 @@ export default function RamsGuidePage() {
         <div className="container-wide">
           <ContractorPortalCtaCard
             headline="Stop generating static Word RAMS for every job."
-            description="The EntireFM Contractor Platform includes a built-in RAMS creator tailored specifically for commercial FM trades. Select pre-vetted hazard libraries, attach engineer competencies, and collect digital operative sign-offs directly on site."
+            description="The TAFM Contractor Platform includes a built-in RAMS creator tailored specifically for commercial FM trades. Select pre-vetted hazard libraries, attach engineer competencies, and collect digital operative sign-offs directly on site."
             bulletPoints={[
               "FM-specific RAMS builder with trade templates (HVAC, Electrical, Plumbing, Cleaning)",
               "Integrated Document Vault holding valid insurance policies and trade qualifications",
               "Operative sign-off matrix tracking who has read and acknowledged the method statement",
-              "Real-time work dispatch and purchase order linkage in the EntireFM contractor ecosystem",
+              "Real-time work dispatch and purchase order linkage in the TAFM contractor ecosystem",
             ]}
             primaryBtnText="Explore RAMS Builder in Portal"
             primaryBtnHref="/suppliers/membership#platform-overview"
@@ -271,7 +271,7 @@ export default function RamsGuidePage() {
         {/* RELATED RESOURCES */}
         <ContractorRelatedGrid
           heading="Related Contractor Guides &amp; Templates"
-          subheading="Deepen your compliance and documentation workflow across the EntireFM contractor ecosystem."
+          subheading="Deepen your compliance and documentation workflow across the TAFM contractor ecosystem."
           currentPath="/contractor-resources/rams"
         />
       </main>

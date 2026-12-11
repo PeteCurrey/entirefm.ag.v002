@@ -15,7 +15,7 @@ import {
   Layers,
 } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Energy & Building Performance | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Energy & Building Performance | TAFM Admin' };
 
 export default async function EnergyOverviewPage() {
   const metrics = await getEnergyDashboardMetrics();
@@ -28,7 +28,7 @@ export default async function EnergyOverviewPage() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <span className="text-[11px] uppercase tracking-widest text-emerald-400 font-light">
-            ENTIRECAFM BUILDING PERFORMANCE &amp; ENERGY INTELLIGENCE
+            TAFM CAFM BUILDING PERFORMANCE &amp; ENERGY INTELLIGENCE
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Energy &amp; Building Performance</h1>
           <p className="text-sm text-zinc-400">
@@ -70,7 +70,7 @@ export default async function EnergyOverviewPage() {
 
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4">
           <div className="text-zinc-500 text-[10px] uppercase font-medium">BASELOAD ALERTS</div>
-          <div className="mt-1 text-xl font-light text-purple-400">{metrics.baseloadAlertsCount}</div>
+          <div className="mt-1 text-xl font-light text-brand-electric-bright">{metrics.baseloadAlertsCount}</div>
         </div>
 
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-4">

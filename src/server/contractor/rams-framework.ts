@@ -1,5 +1,5 @@
 /**
- * ENTIREFM RAMS & RISK ASSESSMENT CANONICAL FRAMEWORK (CP-05)
+ * TAFM RAMS & RISK ASSESSMENT CANONICAL FRAMEWORK (CP-05)
  * ==========================================================
  * Canonical FM-specific Activity Catalogue, Hazard & Control Library,
  * 5x5 Risk Matrix, Standard Method Sequences, PPE, Plant, and Permits.
@@ -131,7 +131,7 @@ export const CANONICAL_HAZARDS: CanonicalHazardItem[] = [
     ],
     residualLikelihood: 1,
     residualSeverity: 2,
-    entirefmMandatoryControl: 'Enclosed podiums with guardrails are required for all working at height >2 metres in EntireFM facilities.',
+    entirefmMandatoryControl: 'Enclosed podiums with guardrails are required for all working at height >2 metres in TAFM facilities.',
   },
   {
     id: 'HAZ_HEIGHT_DROPPED_OBJECTS',
@@ -303,7 +303,7 @@ export const CANONICAL_HAZARDS: CanonicalHazardItem[] = [
       'Inspect site Asbestos Register and location survey with building manager prior to drilling or intrusive work.',
       'Confirm work location is marked clear of known ACMs (insulation boards, pipe lagging, artex).',
       'If unexpected fibrous materials or damaged lagging are discovered, initiate immediate STOP WORK protocol.',
-      'Evacuate and demarcate area with warning tape; notify EntireFM Operations and building manager immediately.',
+      'Evacuate and demarcate area with warning tape; notify TAFM Operations and building manager immediately.',
     ],
     residualLikelihood: 1,
     residualSeverity: 2,
@@ -399,7 +399,7 @@ export const CANONICAL_FM_ACTIVITIES: FmActivityTemplate[] = [
       {
         sequence: 1,
         title: 'Arrival, Site Induction & Sign-In',
-        description: 'Report to site security / building reception. Sign in visitors book, present EntireFM contractor credentials, review site safety rules, and obtain necessary access keys.',
+        description: 'Report to site security / building reception. Sign in visitors book, present TAFM contractor credentials, review site safety rules, and obtain necessary access keys.',
         responsibleRole: 'Lead Operative',
       },
       {
@@ -639,7 +639,7 @@ export const RAMS_TEMPLATE_PRESETS: Record<string, TemplateRamsPreset> = {
     templateDescription: 'Combined Risk Assessment & Method Statement pack with operative sign-off briefing.',
     trade: 'BUILDING_FABRIC',
     defaultTitle: 'Facilities Management Unified RAMS Pack',
-    workScopeDescription: 'Comprehensive planned maintenance and reactive engineering scope adhering to EntireFM safety management systems.',
+    workScopeDescription: 'Comprehensive planned maintenance and reactive engineering scope adhering to TAFM safety management systems.',
     requiresWorkingAtHeight: true,
     requiresElectricalIsolation: true,
     requiresHotWorks: false,
@@ -655,7 +655,7 @@ export const RAMS_TEMPLATE_PRESETS: Record<string, TemplateRamsPreset> = {
       { sequence: 1, title: 'Arrival, Site Induction & Work Order Confirmation', description: 'Report to site reception, sign visitor register, confirm work scope and inspect site hazards.', responsibleRole: 'Lead Operative' },
       { sequence: 2, title: 'Work Area Segregation & Warning Signage', description: 'Erect physical barriers around the work zone and deploy safety warning signs to protect occupants.', responsibleRole: 'Operatives' },
       { sequence: 3, title: 'Safe Isolation & Pre-Use Plant Checks', description: 'Verify all isolation locks and tags, inspect access equipment tags and personal protective gear.', responsibleRole: 'Lead Operative' },
-      { sequence: 4, title: 'Execution of Scheduled Technical Works', description: 'Carry out planned works in accordance with manufacturer guidelines and EntireFM standard operating procedures.', responsibleRole: 'Qualified Engineer' },
+      { sequence: 4, title: 'Execution of Scheduled Technical Works', description: 'Carry out planned works in accordance with manufacturer guidelines and TAFM standard operating procedures.', responsibleRole: 'Qualified Engineer' },
       { sequence: 5, title: 'Functional Commissioning & Quality Verification', description: 'Test newly installed or serviced plant, restore isolations safely, and benchmark operational metrics.', responsibleRole: 'Qualified Engineer' },
       { sequence: 6, title: 'Housekeeping, Recycling & Handover Sign-Off', description: 'Clear work area, remove packaging and waste, demonstrate system operation to client, capture digital sign-off.', responsibleRole: 'Lead Operative' },
     ],
@@ -747,7 +747,7 @@ export const RAMS_TEMPLATE_PRESETS: Record<string, TemplateRamsPreset> = {
       { sequence: 1, title: 'Identify Dynamic Trigger / Site Change', description: 'Observe unexpected change in site environment (e.g. water leak, tenant presence, structural damage, weather deterioration).', responsibleRole: 'Operatives' },
       { sequence: 2, title: 'Immediate Work Pause & Point-of-Work Evaluation', description: 'Pause active work. Evaluate whether existing RAMS controls remain sufficient or if additional safeguards are required.', responsibleRole: 'Lead Operative' },
       { sequence: 3, title: 'Apply Adapted Controls or Escalate Stop Work', description: 'Deploy secondary barriers, upgrade PPE, or initiate STOP WORK escalation if risk cannot be mitigated locally.', responsibleRole: 'Lead Operative' },
-      { sequence: 4, title: 'Re-authorisation & Safe Resumption', description: 'Confirm with EntireFM Operations / building management that adapted controls make it safe to proceed.', responsibleRole: 'Lead Operative' },
+      { sequence: 4, title: 'Re-authorisation & Safe Resumption', description: 'Confirm with TAFM Operations / building management that adapted controls make it safe to proceed.', responsibleRole: 'Lead Operative' },
     ],
     selectedPpe: ['Safety Boots', 'High Visibility Vest', 'Safety Glasses', 'Gloves'],
     selectedPlant: ['Demarcation Tape', 'Task Lighting'],
@@ -1045,7 +1045,7 @@ export const RAMS_TEMPLATE_PRESETS: Record<string, TemplateRamsPreset> = {
       { sequence: 1, title: 'Asbestos Register Review with Building Manager', description: 'Inspect site Asbestos Register drawings. Confirm target work room/ceiling void is documented clear of ACMs.', responsibleRole: 'Lead Operative' },
       { sequence: 2, title: 'Visual Demarcation & Briefing', description: 'Brief all operatives on any adjacent ACM locations (e.g. labelled risers or boiler flues) that must not be touched.', responsibleRole: 'Lead Operative' },
       { sequence: 3, title: 'Non-Intrusive Task Execution', description: 'Carry out works using surface mount fixings or existing containment routes without cutting into suspicious materials.', responsibleRole: 'Operatives' },
-      { sequence: 4, title: 'Emergency Discovery Protocol (If ACM Suspected)', description: 'If unlabelled fibrous material is found, halt work immediately, evacuate area, tape off room, and notify EntireFM.', responsibleRole: 'Lead Operative' },
+      { sequence: 4, title: 'Emergency Discovery Protocol (If ACM Suspected)', description: 'If unlabelled fibrous material is found, halt work immediately, evacuate area, tape off room, and notify TAFM.', responsibleRole: 'Lead Operative' },
     ],
     selectedPpe: ['Safety Boots', 'High Visibility Vest', 'FFP3 Respirator (Emergency Standby)', 'Disposable Type 5/6 Coveralls (Emergency Standby)'],
     selectedPlant: ['Asbestos Register Copy', 'Warning Barrier Tape', 'STOP WORK Protocol Card'],

@@ -29,47 +29,47 @@ export default async function PlatformIntegrationsPage() {
           return (
             <div
               key={s.id}
-              className="flex flex-col justify-between rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-6 space-y-6"
+              className="flex flex-col justify-between rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-6 space-y-6"
             >
               <div>
                 <div className="flex items-start justify-between">
                   <div>
-                    <h3 className="font-light text-[#111111] text-[15px]">{s.name}</h3>
-                    <div className="text-[12px] text-[#6D6D68] mt-0.5">Provider: {s.provider}</div>
+                    <h3 className="font-light text-[#0b132b] text-[15px]">{s.name}</h3>
+                    <div className="text-[12px] text-[#566378] mt-0.5">Provider: {s.provider}</div>
                   </div>
-                  <span className={`rounded px-2.5 py-1 font-normal text-[10.5px] border${LICENSING_COLOURS[s.licensing_status] ?? 'bg-[#F5F5F3] text-[#6D6D68] border-[#E8E8E5]'}`}>
+                  <span className={`rounded px-2.5 py-1 font-normal text-[10.5px] border${LICENSING_COLOURS[s.licensing_status] ?? 'bg-[#F7F7F6] text-[#566378] border-[#E4E7ED]'}`}>
                     {s.licensing_status.replace(/_/g, ' ')}
                   </span>
                 </div>
 
-                <div className="mt-4 grid grid-cols-2 gap-2 text-[11.5px] font-normal text-[#6D6D68] border-t border-[#E8E8E5] pt-4">
-                  <div>Code: <span className="text-[#111111]">{s.code}</span></div>
-                  <div>Version: <span className="text-[#111111]">{s.version}</span></div>
-                  <div>Type: <span className="text-[#111111]">{s.source_type}</span></div>
-                  <div>Effective: <span className="text-[#111111]">{s.effective_date}</span></div>
+                <div className="mt-4 grid grid-cols-2 gap-2 text-[11.5px] font-normal text-[#566378] border-t border-[#E4E7ED] pt-4">
+                  <div>Code: <span className="text-[#0b132b]">{s.code}</span></div>
+                  <div>Version: <span className="text-[#0b132b]">{s.version}</span></div>
+                  <div>Type: <span className="text-[#0b132b]">{s.source_type}</span></div>
+                  <div>Effective: <span className="text-[#0b132b]">{s.effective_date}</span></div>
                 </div>
 
                 {isSFG20 && (
-                  <div className="mt-5 rounded bg-[#FAFAF8] p-3.5 text-[11.5px] text-[#6D6D68] space-y-2 border border-[#E8E8E5]">
-                    <div className="font-light text-[#111111]">Capabilities & Governance:</div>
-                    <ul className="space-y-1 text-[11px] list-disc list-inside text-[#6D6D68]">
+                  <div className="mt-5 rounded bg-[#FBFBFA] p-3.5 text-[11.5px] text-[#566378] space-y-2 border border-[#E4E7ED]">
+                    <div className="font-light text-[#0b132b]">Capabilities & Governance:</div>
+                    <ul className="space-y-1 text-[11px] list-disc list-inside text-[#566378]">
                       <li>Maintenance schedule mapping</li>
                       <li>Source version tracking</li>
                       <li>Task content adapter (requires customer SFG20/Facilities-iQ license)</li>
                     </ul>
                     {s.licensing_status === 'NOT_CONFIGURED' && (
                       <div className="text-amber-300/90 text-[11px] pt-1">
-                        ⚠ Proprietary SFG20 schedule content is NOT active. Contact EntireFM to configure the secure API connector.
+                        ⚠ Proprietary SFG20 schedule content is NOT active. Contact TAFM to configure the secure API connector.
                       </div>
                     )}
                   </div>
                 )}
               </div>
 
-              <div className="border-t border-[#E8E8E5] pt-4 flex justify-between items-center text-[12px]">
+              <div className="border-t border-[#E4E7ED] pt-4 flex justify-between items-center text-[12px]">
                 <span className="text-[#9A9A95] text-[11px]">Lineage ID: {s.id.substring(0, 8)}...</span>
                 <button
-                  className="rounded bg-[#F5F5F3] px-3 py-1 text-[11.5px] font-normal text-[#111111] hover:bg-[#FAFAF8] hover:text-white transition border border-[#E8E8E5]"
+                  className="rounded bg-[#F7F7F6] px-3 py-1 text-[11.5px] font-normal text-[#0b132b] hover:bg-[#FBFBFA] hover:text-white transition border border-[#E4E7ED]"
                   disabled
                 >
                   Configure Connector
@@ -80,7 +80,7 @@ export default async function PlatformIntegrationsPage() {
         })}
       </div>
 
-      <div className="rounded-lg border border-[#E8E8E5] bg-[#FAFAF8] p-4 text-[11.5px] text-[#9A9A95]">
+      <div className="rounded-lg border border-[#E4E7ED] bg-[#FBFBFA] p-4 text-[11.5px] text-[#9A9A95]">
         Note: API credentials and licence keys are managed securely at the server environment layer and are never exposed in the platform UI.
       </div>
     </div>

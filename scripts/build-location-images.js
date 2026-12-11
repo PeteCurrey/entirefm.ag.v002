@@ -42,49 +42,49 @@ const EDITORIAL_OUT = path.join(ROOT, 'public', 'images', 'editorial');
  */
 const EDITORIAL = {
   Electrical: [
-    { index: 0, slug: 'switchgear-inspection', alt: 'EntireFM engineer testing a distribution board in a commercial switch room' },
-    { index: 4, slug: 'distribution-board-testing', alt: 'EntireFM engineer working on live distribution equipment with test instruments' },
-    { index: 2, slug: 'rooftop-plant-night', alt: 'EntireFM engineer working on rooftop plant at night above a lit city skyline' },
-    { index: 5, slug: 'client-review', alt: 'EntireFM engineer reviewing building performance data with a client in an operations room' },
-    { index: 6, slug: 'site-arrival', alt: 'EntireFM van and engineer arriving at a commercial site at dusk' },
-    { index: 9, slug: 'switchroom-survey', alt: 'Two EntireFM engineers surveying switchgear in a plant room' },
-    { index: 8, slug: 'ev-charging', alt: 'EntireFM engineer servicing electric vehicle charging equipment at a commercial car park' },
-    { index: 7, slug: 'access-control-install', alt: 'EntireFM engineer installing access control equipment in a corridor' },
-    { index: 1, slug: 'engineers-office-testing', alt: 'Two EntireFM engineers arriving with test equipment in a commercial office' },
-    { index: 3, slug: 'external-distribution-dusk', alt: 'EntireFM engineer working at an external distribution enclosure at dusk' },
+    { index: 0, slug: 'switchgear-inspection', alt: 'TAFM engineer testing a distribution board in a commercial switch room' },
+    { index: 4, slug: 'distribution-board-testing', alt: 'TAFM engineer working on live distribution equipment with test instruments' },
+    { index: 2, slug: 'rooftop-plant-night', alt: 'TAFM engineer working on rooftop plant at night above a lit city skyline' },
+    { index: 5, slug: 'client-review', alt: 'TAFM engineer reviewing building performance data with a client in an operations room' },
+    { index: 6, slug: 'site-arrival', alt: 'TAFM van and engineer arriving at a commercial site at dusk' },
+    { index: 9, slug: 'switchroom-survey', alt: 'Two TAFM engineers surveying switchgear in a plant room' },
+    { index: 8, slug: 'ev-charging', alt: 'TAFM engineer servicing electric vehicle charging equipment at a commercial car park' },
+    { index: 7, slug: 'access-control-install', alt: 'TAFM engineer installing access control equipment in a corridor' },
+    { index: 1, slug: 'engineers-office-testing', alt: 'Two TAFM engineers arriving with test equipment in a commercial office' },
+    { index: 3, slug: 'external-distribution-dusk', alt: 'TAFM engineer working at an external distribution enclosure at dusk' },
   ],
-  // Genuine EntireFM photography recovered from the legacy Wix estates. These
+  // Genuine TAFM photography recovered from the legacy Wix estates. These
   // are real photographs of real people and real premises, which is why they
   // carry the About page — the rest of the library is brand imagery.
   Authentic: [
-    { index: 2, slug: 'sheffield-rooftop-survey', alt: 'Two EntireFM staff on a rooftop above Sheffield, looking out over the city', hero: true },
+    { index: 2, slug: 'sheffield-rooftop-survey', alt: 'Two TAFM staff on a rooftop above Sheffield, looking out over the city', hero: true },
     { index: 1, slug: 'manchester-castlefield-night', alt: 'Manchester Castlefield basin at night, with the Beetham Tower behind', hero: true },
-    { index: 0, slug: 'entirefm-premises-vans', alt: 'EntireFM premises with branded vans parked outside' },
+    { index: 0, slug: 'entirefm-premises-vans', alt: 'TAFM premises with branded vans parked outside' },
   ],
   // Air conditioning, ventilation and refrigeration. Deliberately spans the
   // range the service actually covers: rooftop condensers, an indoor cassette,
   // an AHU, plantroom pumps, and the refrigerant gauges that appear on the
   // F-Gas compliance page.
   HVAC: [
-    { index: 0, slug: 'hvac-rooftop-condensers', alt: 'Two EntireFM engineers inspecting rooftop condenser units at dusk above a city skyline', hero: true },
-    { index: 2, slug: 'hvac-cassette-service', alt: 'EntireFM engineer servicing a ceiling cassette air conditioning unit in a commercial office' },
-    { index: 4, slug: 'hvac-thermal-survey', alt: 'EntireFM engineer thermal imaging ductwork on an air handling unit' },
-    { index: 8, slug: 'hvac-refrigerant-check', alt: 'Two EntireFM engineers checking refrigerant pressures on an air handling unit with manifold gauges' },
-    { index: 7, slug: 'hvac-plant-deck', alt: 'Two EntireFM engineers walking a rooftop plant deck between air handling units at dusk' },
-    { index: 1, slug: 'hvac-plantroom-pumps', alt: 'EntireFM engineers surveying pumps and pipework in a commercial plant room' },
+    { index: 0, slug: 'hvac-rooftop-condensers', alt: 'Two TAFM engineers inspecting rooftop condenser units at dusk above a city skyline', hero: true },
+    { index: 2, slug: 'hvac-cassette-service', alt: 'TAFM engineer servicing a ceiling cassette air conditioning unit in a commercial office' },
+    { index: 4, slug: 'hvac-thermal-survey', alt: 'TAFM engineer thermal imaging ductwork on an air handling unit' },
+    { index: 8, slug: 'hvac-refrigerant-check', alt: 'Two TAFM engineers checking refrigerant pressures on an air handling unit with manifold gauges' },
+    { index: 7, slug: 'hvac-plant-deck', alt: 'Two TAFM engineers walking a rooftop plant deck between air handling units at dusk' },
+    { index: 1, slug: 'hvac-plantroom-pumps', alt: 'TAFM engineers surveying pumps and pipework in a commercial plant room' },
   ],
   // Commercial plumbing, drainage and gas.
   Plumbing: [
-    { index: 0, slug: 'plumbing-pressure-test', alt: 'EntireFM engineers checking pressure on copper pipework in a commercial plant room' },
-    { index: 2, slug: 'plumbing-booster-set', alt: 'EntireFM engineer inspecting a pressurisation and booster pump set' },
-    { index: 1, slug: 'plumbing-callout-arrival', alt: 'EntireFM branded van at a commercial unit with an engineer arriving on site' },
+    { index: 0, slug: 'plumbing-pressure-test', alt: 'TAFM engineers checking pressure on copper pipework in a commercial plant room' },
+    { index: 2, slug: 'plumbing-booster-set', alt: 'TAFM engineer inspecting a pressurisation and booster pump set' },
+    { index: 1, slug: 'plumbing-callout-arrival', alt: 'TAFM branded van at a commercial unit with an engineer arriving on site' },
   ],
   'Branded Building': [
     // The homepage hero. Wide, cinematic, and dark on the left where the
     // headline sits — which is why this frame rather than the tighter ones.
-    { index: 5, slug: 'hero-headquarters', alt: 'EntireFM headquarters at dusk, illuminated signage along the building facade', hero: true },
-    { index: 3, slug: 'headquarters-exterior', alt: 'EntireFM branded signage on a modern commercial building exterior at dusk' },
-    { index: 0, slug: 'reception', alt: 'EntireFM branded reception area inside a commercial building' },
+    { index: 5, slug: 'hero-headquarters', alt: 'TAFM headquarters at dusk, illuminated signage along the building facade', hero: true },
+    { index: 3, slug: 'headquarters-exterior', alt: 'TAFM branded signage on a modern commercial building exterior at dusk' },
+    { index: 0, slug: 'reception', alt: 'TAFM branded reception area inside a commercial building' },
   ],
 };
 
@@ -98,46 +98,46 @@ const WIDTHS = [1600, 800];
  */
 const SELECTION = {
   London: [
-    { index: 0,  slug: 'city-of-london-skyline',    alt: 'EntireFM facilities management van on a City of London street at dusk, with the Gherkin behind' },
-    { index: 2,  slug: 'rooftop-plant-inspection',  alt: 'EntireFM engineer inspecting rooftop plant on a London commercial building, the Shard on the skyline' },
-    { index: 4,  slug: 'tower-bridge-response',     alt: 'EntireFM mobile engineering van beside the Thames at Tower Bridge, London' },
-    { index: 6,  slug: 'engineers-st-pauls',        alt: 'Two EntireFM engineers on a London rooftop reviewing plant data, St Paul’s Cathedral behind them' },
+    { index: 0,  slug: 'city-of-london-skyline',    alt: 'TAFM facilities management van on a City of London street at dusk, with the Gherkin behind' },
+    { index: 2,  slug: 'rooftop-plant-inspection',  alt: 'TAFM engineer inspecting rooftop plant on a London commercial building, the Shard on the skyline' },
+    { index: 4,  slug: 'tower-bridge-response',     alt: 'TAFM mobile engineering van beside the Thames at Tower Bridge, London' },
+    { index: 6,  slug: 'engineers-st-pauls',        alt: 'Two TAFM engineers on a London rooftop reviewing plant data, St Paul’s Cathedral behind them' },
   ],
   Manchester: [
-    { index: 0,  slug: 'deansgate-city-centre',     alt: 'EntireFM facilities management van on a wet Manchester city-centre street at dusk' },
-    { index: 2,  slug: 'castlefield-viaduct',       alt: 'EntireFM van beside the Castlefield canal basin and railway viaducts, Manchester' },
-    { index: 9,  slug: 'rooftop-plant-engineers',   alt: 'EntireFM engineers carrying out rooftop plant checks above the Manchester skyline' },
-    { index: 5,  slug: 'reception-front-of-house',  alt: 'EntireFM branded reception area inside a Manchester commercial building' },
+    { index: 0,  slug: 'deansgate-city-centre',     alt: 'TAFM facilities management van on a wet Manchester city-centre street at dusk' },
+    { index: 2,  slug: 'castlefield-viaduct',       alt: 'TAFM van beside the Castlefield canal basin and railway viaducts, Manchester' },
+    { index: 9,  slug: 'rooftop-plant-engineers',   alt: 'TAFM engineers carrying out rooftop plant checks above the Manchester skyline' },
+    { index: 5,  slug: 'reception-front-of-house',  alt: 'TAFM branded reception area inside a Manchester commercial building' },
   ],
   Birmingham: [
-    { index: 0,  slug: 'city-centre-offices',       alt: 'EntireFM facilities management van outside a Birmingham city-centre office building at dusk' },
-    { index: 1,  slug: 'gas-street-canal',          alt: 'EntireFM van beside the Birmingham canal network at Gas Street Basin' },
-    { index: 2,  slug: 'industrial-plant-survey',   alt: 'EntireFM engineers in hi-vis surveying industrial plant on a Birmingham site at night' },
-    { index: 5,  slug: 'library-of-birmingham',     alt: 'EntireFM van on a Birmingham street with the Library of Birmingham illuminated behind' },
+    { index: 0,  slug: 'city-centre-offices',       alt: 'TAFM facilities management van outside a Birmingham city-centre office building at dusk' },
+    { index: 1,  slug: 'gas-street-canal',          alt: 'TAFM van beside the Birmingham canal network at Gas Street Basin' },
+    { index: 2,  slug: 'industrial-plant-survey',   alt: 'TAFM engineers in hi-vis surveying industrial plant on a Birmingham site at night' },
+    { index: 5,  slug: 'library-of-birmingham',     alt: 'TAFM van on a Birmingham street with the Library of Birmingham illuminated behind' },
   ],
   Sheffield: [
-    { index: 0,  slug: 'city-centre-response',      alt: 'EntireFM facilities management van in Sheffield city centre at dusk' },
-    { index: 5,  slug: 'winter-garden',             alt: 'EntireFM engineer walking past the Sheffield Winter Garden glasshouse in Millennium Square' },
-    { index: 4,  slug: 'rooftop-plant-checks',      alt: 'EntireFM engineers carrying out rooftop plant checks above Sheffield' },
-    { index: 7,  slug: 'industrial-unit',           alt: 'EntireFM van at a Sheffield industrial unit loading bay' },
+    { index: 0,  slug: 'city-centre-response',      alt: 'TAFM facilities management van in Sheffield city centre at dusk' },
+    { index: 5,  slug: 'winter-garden',             alt: 'TAFM engineer walking past the Sheffield Winter Garden glasshouse in Millennium Square' },
+    { index: 4,  slug: 'rooftop-plant-checks',      alt: 'TAFM engineers carrying out rooftop plant checks above Sheffield' },
+    { index: 7,  slug: 'industrial-unit',           alt: 'TAFM van at a Sheffield industrial unit loading bay' },
   ],
   Nottingham: [
-    { index: 0,  slug: 'old-market-square',         alt: 'EntireFM facilities management van in Old Market Square, Nottingham, outside the Council House' },
-    { index: 2,  slug: 'rooftop-city-view',         alt: 'EntireFM engineers on a Nottingham rooftop with the Council House dome on the skyline' },
-    { index: 3,  slug: 'plant-room-maintenance',    alt: 'EntireFM engineer maintaining pump plant in a Nottingham commercial plant room' },
-    { index: 8,  slug: 'operations-centre',         alt: 'EntireFM operations centre monitoring live building performance data' },
+    { index: 0,  slug: 'old-market-square',         alt: 'TAFM facilities management van in Old Market Square, Nottingham, outside the Council House' },
+    { index: 2,  slug: 'rooftop-city-view',         alt: 'TAFM engineers on a Nottingham rooftop with the Council House dome on the skyline' },
+    { index: 3,  slug: 'plant-room-maintenance',    alt: 'TAFM engineer maintaining pump plant in a Nottingham commercial plant room' },
+    { index: 8,  slug: 'operations-centre',         alt: 'TAFM operations centre monitoring live building performance data' },
   ],
   Derby: [
-    { index: 0,  slug: 'cathedral-quarter',         alt: 'EntireFM facilities management van in Derby’s Cathedral Quarter at dusk' },
-    { index: 4,  slug: 'rooftop-survey',            alt: 'EntireFM engineers carrying out a rooftop survey above Derby city centre' },
-    { index: 3,  slug: 'industrial-estate',         alt: 'EntireFM van at a Derby industrial estate loading bay at night' },
-    { index: 9,  slug: 'riverside-mills',           alt: 'EntireFM van beside Derby’s historic riverside mill buildings' },
+    { index: 0,  slug: 'cathedral-quarter',         alt: 'TAFM facilities management van in Derby’s Cathedral Quarter at dusk' },
+    { index: 4,  slug: 'rooftop-survey',            alt: 'TAFM engineers carrying out a rooftop survey above Derby city centre' },
+    { index: 3,  slug: 'industrial-estate',         alt: 'TAFM van at a Derby industrial estate loading bay at night' },
+    { index: 9,  slug: 'riverside-mills',           alt: 'TAFM van beside Derby’s historic riverside mill buildings' },
   ],
   Liverpool: [
-    { index: 0,  slug: 'pier-head-liver-building',  alt: 'EntireFM facilities management van at the Pier Head with the Royal Liver Building behind, Liverpool' },
-    { index: 4,  slug: 'waterfront-plant-room',     alt: 'EntireFM engineer working in a plant room overlooking the Liverpool waterfront' },
-    { index: 3,  slug: 'rooftop-waterfront',        alt: 'EntireFM engineers reviewing rooftop plant above the Liverpool waterfront' },
-    { index: 6,  slug: 'commercial-district',       alt: 'EntireFM engineers entering a commercial building in Liverpool’s business district' },
+    { index: 0,  slug: 'pier-head-liver-building',  alt: 'TAFM facilities management van at the Pier Head with the Royal Liver Building behind, Liverpool' },
+    { index: 4,  slug: 'waterfront-plant-room',     alt: 'TAFM engineer working in a plant room overlooking the Liverpool waterfront' },
+    { index: 3,  slug: 'rooftop-waterfront',        alt: 'TAFM engineers reviewing rooftop plant above the Liverpool waterfront' },
+    { index: 6,  slug: 'commercial-district',       alt: 'TAFM engineers entering a commercial building in Liverpool’s business district' },
   ],
 };
 

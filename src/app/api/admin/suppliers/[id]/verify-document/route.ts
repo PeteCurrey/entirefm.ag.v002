@@ -11,7 +11,7 @@ export async function POST(
   try {
     const session = await getCurrentSession();
     if (!session || (session.orgType !== 'ENTIREFM' && !session.viewAsContext)) {
-      return NextResponse.json({ error: 'Forbidden: EntireFM compliance staff only' }, { status: 403 });
+      return NextResponse.json({ error: 'Forbidden: TAFM compliance staff only' }, { status: 403 });
     }
 
     const { id: contractorOrgId } = await params;

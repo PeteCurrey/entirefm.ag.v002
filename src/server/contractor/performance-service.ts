@@ -1,8 +1,8 @@
 /**
- * ENTIREFM CONTRACTOR PERFORMANCE SERVICE (CP-01/02 & BUSINESS TOOLKIT)
+ * TAFM CONTRACTOR PERFORMANCE SERVICE (CP-01/02 & BUSINESS TOOLKIT)
  * ======================================================================
  * Computes deterministic performance benchmarks clearly separated into:
- *   1. EntireFM Network Performance (Contractual EntireFM KPIs, SLA, Tier)
+ *   1. TAFM Network Performance (Contractual TAFM KPIs, SLA, Tier)
  *   2. My Business Performance (Independent Jobs, Revenue, Sign-offs, Utilisation)
  */
 
@@ -13,7 +13,7 @@ export interface ContractorPerformanceMetrics {
   contractorOrgId: string;
   contractorName: string;
   
-  // ─── 1. ENTIREFM NETWORK PERFORMANCE ────────────────────────────────────
+  // ─── 1. TAFM NETWORK PERFORMANCE ────────────────────────────────────
   network: {
     totalAssignmentsOffered: number;
     totalAssignmentsAccepted: number;

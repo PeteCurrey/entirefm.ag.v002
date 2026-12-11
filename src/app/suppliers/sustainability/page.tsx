@@ -10,9 +10,9 @@ import { ArrowRight, Leaf, Truck, Recycle, Zap, Users, HeartHandshake, CheckCirc
 import { generateRouteMetadata } from '@/lib/metadata/generate-metadata';
 
 export const metadata: Metadata = generateRouteMetadata('/suppliers/sustainability', {
-  title: 'Supply Chain Sustainability & Social Value | Decarbonisation | EntireFM',
+  title: 'Supply Chain Sustainability & Social Value | Decarbonisation | TAFM',
   description:
-    'Discover EntireFM’s practical, evidence-led approach to supply chain sustainability, Scope 3 fleet decarbonisation, circular waste diversion, and local SME social value.',
+    'Discover TAFM’s practical, evidence-led approach to supply chain sustainability, Scope 3 fleet decarbonisation, circular waste diversion, and local SME social value.',
 });
 
 export default function SustainabilityPage() {
@@ -32,9 +32,9 @@ export default function SustainabilityPage() {
           eyebrow="SUSTAINABILITY // PRACTICAL ESG &amp; SOCIAL VALUE"
           title="Practical environmental progress."
           subtitle="Measurable supply chain impact."
-          intro="EntireFM prioritises practical, verifiable environmental improvement over superficial ESG marketing. We work with suppliers to reduce vehicle miles, divert waste from landfill, and generate local social value."
-          imageSrc="/images/editorial/entirefm-ev-charging-2000w.webp"
-          imageAlt="EntireFM sustainable electric vehicle infrastructure and energy management"
+          intro="TAFM prioritises practical, verifiable environmental improvement over superficial ESG marketing. We work with suppliers to reduce vehicle miles, divert waste from landfill, and generate local social value."
+          imageSrc="/images/tafm/tafm-hero-building.jpg"
+          imageAlt="TAFM sustainable electric vehicle infrastructure and energy management"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Join Our Sustainable Network', href: '/suppliers/apply' }}
           secondaryCta={{ label: 'Review Supplier Standards', href: '/suppliers/standards' }}
@@ -106,7 +106,7 @@ export default function SustainabilityPage() {
               Partner with a Sustainability-Focused FM Provider
             </h2>
             <p className="text-sm text-slate-600 max-w-xl mx-auto font-light leading-relaxed">
-              If your business delivers practical environmental improvements and certified trade craft, join the EntireFM supplier network.
+              If your business delivers practical environmental improvements and certified trade craft, join the TAFM supplier network.
             </p>
             <div className="pt-2 flex flex-wrap items-center justify-center gap-4">
               <Link href="/suppliers/apply" className="btn-primary">

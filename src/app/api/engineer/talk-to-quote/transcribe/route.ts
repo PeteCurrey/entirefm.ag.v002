@@ -40,7 +40,7 @@ export async function POST(request: NextRequest) {
     whisperFormData.append('file', audioFile, 'recording.webm');
     whisperFormData.append('model', 'whisper-1');
     whisperFormData.append('language', 'en');
-    whisperFormData.append('prompt', 'EntireCAFM Facilities Management: Grundfos, Wilo, pump, AHU, boiler, mechanical seal, LSH, plant room, HVAC');
+    whisperFormData.append('prompt', 'TAFM CAFM Facilities Management: Grundfos, Wilo, pump, AHU, boiler, mechanical seal, LSH, plant room, HVAC');
 
     const res = await fetch('https://api.openai.com/v1/audio/transcriptions', {
       method: 'POST',

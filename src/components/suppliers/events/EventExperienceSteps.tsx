@@ -44,28 +44,28 @@ const STEPS = [
 
 export function EventExperienceSteps() {
   return (
-    <section className="py-20 lg:py-28 bg-[#FAFAF8] border-b border-[#E8E8E5]">
+    <section className="py-20 lg:py-28 bg-[#FBFBFA] border-b border-[#E4E7ED]">
       <div className="container-custom">
         {/* Header */}
         <div className="max-w-2xl mb-14 space-y-4">
           <div className="inline-flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C]" />
-            <span className="text-[11px] font-bold uppercase tracking-wider text-[#EA580C]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00]" />
+            <span className="text-[11px] font-bold uppercase tracking-wider text-[#FF7A00]">
               THE EVENT EXPERIENCE
             </span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[#111111]">
+          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[#0b132b]">
             Not another networking event.
           </h2>
-          <p className="text-sm sm:text-base text-[#6D6D68] font-light leading-relaxed">
-            Every EntireFM event is designed around a structured programme, not an open drinks evening. Here is what a typical session looks like from arrival to action.
+          <p className="text-sm sm:text-base text-[#566378] font-light leading-relaxed">
+            Every TAFM event is designed around a structured programme, not an open drinks evening. Here is what a typical session looks like from arrival to action.
           </p>
         </div>
 
         {/* Steps — horizontal scroll on mobile, grid on desktop */}
         <div className="relative">
           {/* Connector Line (desktop only) */}
-          <div className="hidden lg:block absolute top-[52px] left-[calc(1/12*100%+2px)] right-[calc(1/12*100%+2px)] h-px bg-[#E8E8E5] z-0" />
+          <div className="hidden lg:block absolute top-[52px] left-[calc(1/12*100%+2px)] right-[calc(1/12*100%+2px)] h-px bg-[#E4E7ED] z-0" />
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-6">
             {STEPS.map((step, idx) => {
@@ -74,28 +74,28 @@ export function EventExperienceSteps() {
               return (
                 <div key={step.number} className="relative flex flex-col items-center text-center group">
                   {/* Step Circle */}
-                  <div className="relative z-10 flex items-center justify-center w-[60px] h-[60px] rounded-full bg-white border-2 border-[#E8E8E5] group-hover:border-[#EA580C] transition-colors duration-300 shadow-sm mb-4">
-                    <Icon className="w-6 h-6 text-[#6D6D68] group-hover:text-[#EA580C] transition-colors" />
+                  <div className="relative z-10 flex items-center justify-center w-[60px] h-[60px] rounded-full bg-white border-2 border-[#E4E7ED] group-hover:border-[#FF7A00] transition-colors duration-300 shadow-sm mb-4">
+                    <Icon className="w-6 h-6 text-[#566378] group-hover:text-[#FF7A00] transition-colors" />
                   </div>
 
                   {/* Number + Verb */}
                   <div className="space-y-0.5 mb-3">
-                    <span className="block text-[10px] font-bold uppercase tracking-widest text-[#EA580C]">
+                    <span className="block text-[10px] font-bold uppercase tracking-widest text-[#FF7A00]">
                       {step.number}
                     </span>
-                    <h3 className="text-sm font-semibold text-[#111111]">{step.verb}</h3>
+                    <h3 className="text-sm font-semibold text-[#0b132b]">{step.verb}</h3>
                   </div>
 
                   {/* Description */}
-                  <p className="text-[11.5px] text-[#6D6D68] font-light leading-relaxed px-1">
+                  <p className="text-[11.5px] text-[#566378] font-light leading-relaxed px-1">
                     {step.description}
                   </p>
 
                   {/* Arrow connector — visible on mobile, hidden on desktop (line handles it) */}
                   {!isLast && (
-                    <div className="sm:hidden mt-4 text-[#E8E8E5]">
+                    <div className="sm:hidden mt-4 text-[#E4E7ED]">
                       <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M8 2L8 14M8 14L4 10M8 14L12 10" stroke="#CBD5E1" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                        <path d="M8 2L8 14M8 14L4 10M8 14L12 10" stroke="#C4CCD8" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
                       </svg>
                     </div>
                   )}
@@ -106,9 +106,9 @@ export function EventExperienceSteps() {
         </div>
 
         {/* Closing Note */}
-        <div className="mt-14 p-6 rounded-[8px] bg-[#FFFFFF] border border-[#E8E8E5] max-w-2xl mx-auto text-center">
-          <p className="text-sm text-[#6D6D68] font-light leading-relaxed">
-            <span className="font-semibold text-[#111111]">Membership does not guarantee work.</span> EntireFM events are designed to improve your business capability and professional position — not to act as a tender pipeline. Commercial introductions happen naturally through quality relationships.
+        <div className="mt-14 p-6 rounded-[8px] bg-[#FFFFFF] border border-[#E4E7ED] max-w-2xl mx-auto text-center">
+          <p className="text-sm text-[#566378] font-light leading-relaxed">
+            <span className="font-semibold text-[#0b132b]">Membership does not guarantee work.</span> TAFM events are designed to improve your business capability and professional position — not to act as a tender pipeline. Commercial introductions happen naturally through quality relationships.
           </p>
         </div>
       </div>

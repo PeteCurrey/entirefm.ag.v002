@@ -1,5 +1,5 @@
 /**
- * ENTIREFM MONTHLY ESTATE REPORT TEST SUITE
+ * TAFM MONTHLY ESTATE REPORT TEST SUITE
  * ==========================================
  * Tests all components of the automated monthly performance report workflow:
  * 1. Date Range & Period Calculation ('LAST_MONTH' / 'PREVIOUS_MONTH')
@@ -31,7 +31,7 @@ function assert(condition: boolean, message: string) {
 
 async function runSuite() {
   console.log('\n=============================================================');
-  console.log('  ENTIREFM MONTHLY ESTATE PERFORMANCE REPORT TEST SUITE');
+  console.log('  TAFM MONTHLY ESTATE PERFORMANCE REPORT TEST SUITE');
   console.log('=============================================================\n');
 
   // ── 1. Date Range & Period Calculation ────────────────────────────────────

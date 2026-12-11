@@ -9,15 +9,15 @@ import { Button } from '@/components/admin/ui/Button';
 import { BulkUploadModal } from '@/components/admin/estate/BulkUploadModal';
 
 const FORMAT_COLOURS: Record<string, string> = {
-  XLSX: 'bg-indigo-900/40 text-indigo-300',
+  XLSX: 'bg-brand-carbon/40 text-brand-electric-bright',
   CSV: 'bg-blue-900/40 text-blue-300',
-  COBIE: 'bg-purple-900/40 text-purple-300',
+  COBIE: 'bg-brand-carbon/40 text-brand-electric-bright',
   DOCUMENT_OCR: 'bg-amber-900/40 text-amber-300',
-  MANUAL: 'bg-[#F5F5F3] text-[#6D6D68]',
+  MANUAL: 'bg-[#F7F7F6] text-[#566378]',
 };
 
 const STATUS_COLOURS: Record<string, string> = {
-  DRAFT: 'bg-[#F5F5F3] text-[#6D6D68]',
+  DRAFT: 'bg-[#F7F7F6] text-[#566378]',
   MAPPED: 'bg-amber-900/40 text-amber-300',
   VALIDATING: 'bg-blue-900/40 text-blue-300',
   READY_FOR_PREVIEW: 'bg-cyan-900/40 text-cyan-300',
@@ -64,9 +64,9 @@ export function ImportsPageClient({ initialBatches }: ImportsPageClientProps) {
 
       {/* Quick Launch Cards */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div className="rounded-[12px] border border-[#E4E4E1] bg-[#FFFFFF] p-5 shadow-xs flex flex-col justify-between">
+        <div className="rounded-[12px] border border-[#E4E7ED] bg-[#FFFFFF] p-5 shadow-xs flex flex-col justify-between">
           <div>
-            <div className="flex items-center gap-2 text-[#FF6B24] font-semibold text-[13.5px]">
+            <div className="flex items-center gap-2 text-[#FF9440] font-semibold text-[13.5px]">
               <Users className="h-4 w-4" />
               Client Ingestion Engine
             </div>
@@ -74,7 +74,7 @@ export function ImportsPageClient({ initialBatches }: ImportsPageClientProps) {
               Import customer accounts, commercial agreements, tiers, phone numbers, and emails directly from CSV spreadsheets.
             </p>
           </div>
-          <div className="mt-4 pt-3 border-t border-[#E4E4E1] flex justify-end">
+          <div className="mt-4 pt-3 border-t border-[#E4E7ED] flex justify-end">
             <Button
               variant="secondary"
               size="sm"
@@ -86,9 +86,9 @@ export function ImportsPageClient({ initialBatches }: ImportsPageClientProps) {
           </div>
         </div>
 
-        <div className="rounded-[12px] border border-[#E4E4E1] bg-[#FFFFFF] p-5 shadow-xs flex flex-col justify-between">
+        <div className="rounded-[12px] border border-[#E4E7ED] bg-[#FFFFFF] p-5 shadow-xs flex flex-col justify-between">
           <div>
-            <div className="flex items-center gap-2 text-[#FF6B24] font-semibold text-[13.5px]">
+            <div className="flex items-center gap-2 text-[#FF9440] font-semibold text-[13.5px]">
               <Building2 className="h-4 w-4" />
               Facility & Site Ingestion Engine
             </div>
@@ -96,7 +96,7 @@ export function ImportsPageClient({ initialBatches }: ImportsPageClientProps) {
               Import property facilities, addresses, postal codes, and automatically link them to existing client accounts.
             </p>
           </div>
-          <div className="mt-4 pt-3 border-t border-[#E4E4E1] flex justify-end">
+          <div className="mt-4 pt-3 border-t border-[#E4E7ED] flex justify-end">
             <Button
               variant="primary"
               size="sm"
@@ -110,10 +110,10 @@ export function ImportsPageClient({ initialBatches }: ImportsPageClientProps) {
       </div>
 
       {batches.length > 0 ? (
-        <div className="overflow-x-auto rounded-lg border border-[#E4E4E1] bg-[#FFFFFF]">
+        <div className="overflow-x-auto rounded-lg border border-[#E4E7ED] bg-[#FFFFFF]">
           <table className="w-full min-w-[80rem] border-collapse text-left text-[12.5px]">
             <thead>
-              <tr className="border-b border-[#E4E4E1] bg-[#F9F9F8] font-medium text-[10.5px] uppercase tracking-wider text-[#686866]">
+              <tr className="border-b border-[#E4E7ED] bg-[#F9F9F8] font-medium text-[10.5px] uppercase tracking-wider text-[#686866]">
                 <th className="px-5 py-3">Batch</th>
                 <th className="px-5 py-3">File Name</th>
                 <th className="px-5 py-3">Format</th>
@@ -126,18 +126,18 @@ export function ImportsPageClient({ initialBatches }: ImportsPageClientProps) {
                 <th className="px-5 py-3">Created</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E4E4E1]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {batches.map((b) => (
                 <tr key={b.id} className="hover:bg-[#F9F9F8]">
                   <td className="px-5 py-4 font-mono text-[11px] text-[#101010]">{b.batch_number}</td>
                   <td className="px-5 py-4 text-[#101010]">{b.file_name}</td>
                   <td className="px-5 py-4">
-                    <span className={`rounded px-2 py-0.5 font-medium text-[10px] ${FORMAT_COLOURS[b.source_format] ?? 'bg-[#F0F0EE] text-[#686866]'}`}>
+                    <span className={`rounded px-2 py-0.5 font-medium text-[10px] ${FORMAT_COLOURS[b.source_format] ?? 'bg-[#EFF0F3] text-[#686866]'}`}>
                       {b.source_format}
                     </span>
                   </td>
                   <td className="px-5 py-4">
-                    <span className={`rounded px-2 py-0.5 font-medium text-[10px] ${STATUS_COLOURS[b.status] ?? 'bg-[#F0F0EE] text-[#686866]'}`}>
+                    <span className={`rounded px-2 py-0.5 font-medium text-[10px] ${STATUS_COLOURS[b.status] ?? 'bg-[#EFF0F3] text-[#686866]'}`}>
                       {b.status}
                     </span>
                   </td>

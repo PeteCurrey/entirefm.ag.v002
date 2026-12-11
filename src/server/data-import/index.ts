@@ -1,5 +1,5 @@
 /**
- * ENTIREFM DATA IMPORT & SIMPRO MIGRATION ENGINE (Phase 0I-PRE)
+ * TAFM DATA IMPORT & SIMPRO MIGRATION ENGINE (Phase 0I-PRE)
  * =============================================================
  * Enterprise data staging, column mapping, idempotency, duplicate
  * detection, validation, dry-run preview, atomic commit, and rollback.
@@ -365,7 +365,7 @@ export function validateMappedRow(
         severity: 'ERROR',
         field_name: 'parent_client_external_id',
         issue_code: 'UNRESOLVED_PARENT_CLIENT',
-        message: `Parent client external ID '${parentExtId}' does not exist in EntireCAFM. Please import clients first.`,
+        message: `Parent client external ID '${parentExtId}' does not exist in TAFM CAFM. Please import clients first.`,
         raw_value: parentExtId,
         resolution: 'UNRESOLVED',
         created_at: new Date().toISOString(),
@@ -599,16 +599,16 @@ export async function applyMappingAndValidate(
     throw new Error('Permission denied: data_import:map required to configure import mapping.');
   }
 
-  const batchRes = await dbQuery<DataImportBatch[]>(`data_import_batches?id=eq.${batchId}&select=*`);
+  const batchRes = await dbQuery<DataImportBatch[]>(`data_import_batches?id=eq.${encodeURIComponent(batchId)}&select=*`);
   const batch = batchRes.data?.[0];
   if (!batch) throw new Error(`Import batch '${batchId}' not found.`);
 
-  await dbQuery(`data_import_batches?id=eq.${batchId}`, {
+  await dbQuery(`data_import_batches?id=eq.${encodeURIComponent(batchId)}`, {
     method: 'PATCH',
     body: { status: 'VALIDATING', mapping_config: mapping, updated_at: new Date().toISOString() },
   });
 
-  const rowsRes = await dbQuery<DataImportRow[]>(`data_import_rows?batch_id=eq.${batchId}&select=*&order=row_index.asc`);
+  const rowsRes = await dbQuery<DataImportRow[]>(`data_import_rows?batch_id=eq.${encodeURIComponent(batchId)}&select=*&order=row_index.asc`);
   const stagedRows = rowsRes.data || [];
 
   // Build validation context
@@ -643,7 +643,7 @@ export async function applyMappingAndValidate(
     }
   } else if (batch.entity_type === 'SITE') {
     const extRes = await dbQuery<any[]>(
-      `sites?source_system=eq.${batch.source_system}&external_id=not.is.null&select=id,external_id,source_hash,name,postcode,address_line1,city,source_record_reference,created_at,updated_at,imported_at`
+      `sites?source_system=eq.${encodeURIComponent(batch.source_system)}&external_id=not.is.null&select=id,external_id,source_hash,name,postcode,address_line1,city,source_record_reference,created_at,updated_at,imported_at`
     );
     for (const s of extRes.data || []) {
       if (s.external_id) existingByExtId.set(s.external_id, { id: s.id, source_hash: s.source_hash || '', record: s });
@@ -667,7 +667,7 @@ export async function applyMappingAndValidate(
   const allIssues: DataImportIssue[] = [];
   const sampleMappedRows: DataImportPreviewSummary['sampleMappedRows'] = [];
 
-  await dbQuery(`data_import_issues?batch_id=eq.${batchId}`, { method: 'DELETE' });
+  await dbQuery(`data_import_issues?batch_id=eq.${encodeURIComponent(batchId)}`, { method: 'DELETE' });
 
   for (const row of stagedRows) {
     const mapped: Record<string, any> = {};
@@ -752,7 +752,7 @@ export async function applyMappingAndValidate(
 
     allIssues.push(...rowIssuesWithBatch);
 
-    await dbQuery(`data_import_rows?id=eq.${row.id}`, {
+    await dbQuery(`data_import_rows?id=eq.${encodeURIComponent(row.id)}`, {
       method: 'PATCH',
       body: {
         mapped_data: mapped,
@@ -809,7 +809,7 @@ export async function applyMappingAndValidate(
 
   const finalStatus = errorCount > 0 && validCount === 0 && unchangedCount === 0 && changeDetectedCount === 0 ? 'VALIDATION_FAILED' : 'READY_FOR_REVIEW';
 
-  await dbQuery(`data_import_batches?id=eq.${batchId}`, {
+  await dbQuery(`data_import_batches?id=eq.${encodeURIComponent(batchId)}`, {
     method: 'PATCH',
     body: {
       status: finalStatus,
@@ -857,7 +857,7 @@ export async function commitImport(
     throw new Error('Permission denied: data_import:commit required to commit imported records.');
   }
 
-  const batchRes = await dbQuery<DataImportBatch[]>(`data_import_batches?id=eq.${batchId}&select=*`);
+  const batchRes = await dbQuery<DataImportBatch[]>(`data_import_batches?id=eq.${encodeURIComponent(batchId)}&select=*`);
   const batch = batchRes.data?.[0];
   if (!batch) throw new Error(`Import batch '${batchId}' not found.`);
 
@@ -867,13 +867,13 @@ export async function commitImport(
 
   // Pre-commit gate: block if POSSIBLE_DUPLICATE or CONFLICT rows lack decisions
   const unresolvedRes = await dbQuery<DataImportRow[]>(
-    `data_import_rows?batch_id=eq.${batchId}&status=in.(POSSIBLE_DUPLICATE,CONFLICT)&select=id,row_index,status`
+    `data_import_rows?batch_id=eq.${encodeURIComponent(batchId)}&status=in.(POSSIBLE_DUPLICATE,CONFLICT)&select=id,row_index,status`
   );
   const unresolvedRows = unresolvedRes.data || [];
 
   if (unresolvedRows.length > 0) {
     const decisionRes = await dbQuery<any[]>(
-      `data_import_duplicate_decisions?batch_id=eq.${batchId}&select=row_id`
+      `data_import_duplicate_decisions?batch_id=eq.${encodeURIComponent(batchId)}&select=row_id`
     );
     const decidedRowIds = new Set((decisionRes.data || []).map((d) => d.row_id));
     const stillBlocked = unresolvedRows.filter((r) => !decidedRowIds.has(r.id));
@@ -887,18 +887,18 @@ export async function commitImport(
     }
   }
 
-  await dbQuery(`data_import_batches?id=eq.${batchId}`, {
+  await dbQuery(`data_import_batches?id=eq.${encodeURIComponent(batchId)}`, {
     method: 'PATCH',
     body: { status: 'IMPORTING', updated_at: new Date().toISOString() },
   });
 
   const rowsRes = await dbQuery<DataImportRow[]>(
-    `data_import_rows?batch_id=eq.${batchId}&status=in.(VALID,DUPLICATE,UNCHANGED,CHANGE_DETECTED,POSSIBLE_DUPLICATE,CONFLICT)&select=*&order=row_index.asc`
+    `data_import_rows?batch_id=eq.${encodeURIComponent(batchId)}&status=in.(VALID,DUPLICATE,UNCHANGED,CHANGE_DETECTED,POSSIBLE_DUPLICATE,CONFLICT)&select=*&order=row_index.asc`
   );
   const rows = rowsRes.data || [];
 
   const allDecisionsRes = await dbQuery<any[]>(
-    `data_import_duplicate_decisions?batch_id=eq.${batchId}&select=row_id,decision,candidate_entity_id`
+    `data_import_duplicate_decisions?batch_id=eq.${encodeURIComponent(batchId)}&select=row_id,decision,candidate_entity_id`
   );
   const decisionByRowId = new Map<string, { decision: string; candidateEntityId?: string }>(
     (allDecisionsRes.data || []).map((d) => [d.row_id, { decision: d.decision, candidateEntityId: d.candidate_entity_id }])
@@ -922,7 +922,7 @@ export async function commitImport(
       // UNCHANGED: zero writes
       if (row.status === 'UNCHANGED') {
         skippedCount++;
-        await dbQuery(`data_import_rows?id=eq.${row.id}`, {
+        await dbQuery(`data_import_rows?id=eq.${encodeURIComponent(row.id)}`, {
           method: 'PATCH',
           body: { status: 'SKIPPED' },
         });
@@ -941,7 +941,7 @@ export async function commitImport(
         if (!dec) {
           blockedCount++;
           blockedRowsResult.push({ rowIndex: row.row_index, reason: `No decision recorded for ${row.status} row` });
-          await dbQuery(`data_import_rows?id=eq.${row.id}`, {
+          await dbQuery(`data_import_rows?id=eq.${encodeURIComponent(row.id)}`, {
             method: 'PATCH',
             body: { status: 'ROLLBACK_BLOCKED' },
           });
@@ -949,7 +949,7 @@ export async function commitImport(
         }
         if (dec.decision === 'IGNORE_ROW' || dec.decision === 'USE_EXISTING') {
           skippedCount++;
-          await dbQuery(`data_import_rows?id=eq.${row.id}`, { method: 'PATCH', body: { status: 'SKIPPED' } });
+          await dbQuery(`data_import_rows?id=eq.${encodeURIComponent(row.id)}`, { method: 'PATCH', body: { status: 'SKIPPED' } });
           continue;
         }
         // CREATE_NEW falls through to normal create
@@ -969,22 +969,22 @@ export async function commitImport(
           }
 
           if (batch.entity_type === 'CLIENT') {
-            await dbQuery(`organisations?id=eq.${row.matched_entity_id}`, { method: 'PATCH', body: patchBody });
+            await dbQuery(`organisations?id=eq.${encodeURIComponent(row.matched_entity_id)}`, { method: 'PATCH', body: patchBody });
           } else if (batch.entity_type === 'SITE') {
-            await dbQuery(`sites?id=eq.${row.matched_entity_id}`, { method: 'PATCH', body: patchBody });
+            await dbQuery(`sites?id=eq.${encodeURIComponent(row.matched_entity_id)}`, { method: 'PATCH', body: patchBody });
           } else if (batch.entity_type === 'CONTRACTOR') {
-            await dbQuery(`organisations?id=eq.${row.matched_entity_id}`, { method: 'PATCH', body: patchBody });
+            await dbQuery(`organisations?id=eq.${encodeURIComponent(row.matched_entity_id)}`, { method: 'PATCH', body: patchBody });
           }
 
           updatedEntityIds.push(row.matched_entity_id);
           updatedCount++;
-          await dbQuery(`data_import_rows?id=eq.${row.id}`, {
+          await dbQuery(`data_import_rows?id=eq.${encodeURIComponent(row.id)}`, {
             method: 'PATCH',
             body: { status: 'IMPORTED', target_entity_id: row.matched_entity_id },
           });
         } else {
           skippedCount++;
-          await dbQuery(`data_import_rows?id=eq.${row.id}`, { method: 'PATCH', body: { status: 'SKIPPED' } });
+          await dbQuery(`data_import_rows?id=eq.${encodeURIComponent(row.id)}`, { method: 'PATCH', body: { status: 'SKIPPED' } });
         }
         continue;
       }
@@ -1032,7 +1032,7 @@ export async function commitImport(
 
         const targetId = clientRes.data?.[0]?.id || orgId;
         createdEntityIds.push(targetId);
-        await dbQuery(`data_import_rows?id=eq.${row.id}`, {
+        await dbQuery(`data_import_rows?id=eq.${encodeURIComponent(row.id)}`, {
           method: 'PATCH',
           body: { status: 'IMPORTED', target_entity_id: targetId },
         });
@@ -1043,7 +1043,7 @@ export async function commitImport(
         let clientAccountId: string | null = mapped.client_account_id || null;
         if (!clientAccountId && mapped.parent_client_external_id) {
           const clientFind = await dbQuery<any[]>(
-            `client_accounts?source_system=eq.${batch.source_system}&external_id=eq.${mapped.parent_client_external_id}&select=id,organisation_id`
+            `client_accounts?source_system=eq.${encodeURIComponent(batch.source_system)}&external_id=eq.${encodeURIComponent(mapped.parent_client_external_id)}&select=id,organisation_id`
           );
           clientAccountId = clientFind.data?.[0]?.id || null;
           clientOrgId = clientFind.data?.[0]?.organisation_id || session.orgId;
@@ -1052,7 +1052,7 @@ export async function commitImport(
           const clientFindByName = await dbQuery<any[]>(`organisations?name=ilike.%${mapped.parent_client_name}%&select=id`);
           if (clientFindByName.data?.[0]?.id) {
             clientOrgId = clientFindByName.data[0].id;
-            const caRes = await dbQuery<any[]>(`client_accounts?organisation_id=eq.${clientOrgId}&select=id`);
+            const caRes = await dbQuery<any[]>(`client_accounts?organisation_id=eq.${encodeURIComponent(clientOrgId)}&select=id`);
             clientAccountId = caRes.data?.[0]?.id || null;
           }
         }
@@ -1083,7 +1083,7 @@ export async function commitImport(
 
         const targetId = siteRes.data?.[0]?.id || `site-${Date.now()}`;
         createdEntityIds.push(targetId);
-        await dbQuery(`data_import_rows?id=eq.${row.id}`, {
+        await dbQuery(`data_import_rows?id=eq.${encodeURIComponent(row.id)}`, {
           method: 'PATCH',
           body: { status: 'IMPORTED', target_entity_id: targetId },
         });
@@ -1132,7 +1132,7 @@ export async function commitImport(
 
         const targetId = provRes.data?.[0]?.id || orgId;
         createdEntityIds.push(targetId);
-        await dbQuery(`data_import_rows?id=eq.${row.id}`, {
+        await dbQuery(`data_import_rows?id=eq.${encodeURIComponent(row.id)}`, {
           method: 'PATCH',
           body: { status: 'IMPORTED', target_entity_id: targetId },
         });
@@ -1140,7 +1140,7 @@ export async function commitImport(
       }
     } catch (err: any) {
       errors.push(`Row ${row.row_index}: ${err.message || String(err)}`);
-      await dbQuery(`data_import_rows?id=eq.${row.id}`, {
+      await dbQuery(`data_import_rows?id=eq.${encodeURIComponent(row.id)}`, {
         method: 'PATCH',
         body: { status: 'FAILED', error_messages: [err.message || String(err)] },
       });
@@ -1149,7 +1149,7 @@ export async function commitImport(
 
   const finalStatus = errors.length > 0 ? 'COMPLETED_WITH_ERRORS' : 'COMPLETED';
 
-  await dbQuery(`data_import_batches?id=eq.${batchId}`, {
+  await dbQuery(`data_import_batches?id=eq.${encodeURIComponent(batchId)}`, {
     method: 'PATCH',
     body: {
       status: finalStatus,
@@ -1206,7 +1206,7 @@ export async function rollbackImport(
     throw new Error('Permission denied: data_import:rollback required to rollback an import batch.');
   }
 
-  const batchRes = await dbQuery<DataImportBatch[]>(`data_import_batches?id=eq.${batchId}&select=*`);
+  const batchRes = await dbQuery<DataImportBatch[]>(`data_import_batches?id=eq.${encodeURIComponent(batchId)}&select=*`);
   const batch = batchRes.data?.[0];
   if (!batch) throw new Error(`Import batch '${batchId}' not found.`);
 
@@ -1223,7 +1223,7 @@ export async function rollbackImport(
   }
 
   const importedRowsRes = await dbQuery<DataImportRow[]>(
-    `data_import_rows?batch_id=eq.${batchId}&status=eq.IMPORTED&select=*`
+    `data_import_rows?batch_id=eq.${encodeURIComponent(batchId)}&status=eq.IMPORTED&select=*`
   );
   const importedRows = importedRowsRes.data || [];
 
@@ -1239,18 +1239,18 @@ export async function rollbackImport(
     let dependencyReason: string | null = null;
 
     if (batch.entity_type === 'SITE') {
-      const woRes = await dbQuery<any[]>(`work_orders?site_id=eq.${entityId}&select=id&limit=1`);
+      const woRes = await dbQuery<any[]>(`work_orders?site_id=eq.${encodeURIComponent(entityId)}&select=id&limit=1`);
       if ((woRes.data || []).length > 0) {
         dependencyReason = `Site has downstream Work Orders. Cannot automatically remove.`;
       }
       if (!dependencyReason) {
-        const assetRes = await dbQuery<any[]>(`assets?site_id=eq.${entityId}&select=id&limit=1`);
+        const assetRes = await dbQuery<any[]>(`assets?site_id=eq.${encodeURIComponent(entityId)}&select=id&limit=1`);
         if ((assetRes.data || []).length > 0) {
           dependencyReason = `Site has downstream Assets. Cannot automatically remove.`;
         }
       }
     } else if (batch.entity_type === 'CLIENT') {
-      const siteRes = await dbQuery<any[]>(`sites?organisation_id=eq.${entityId}&select=id&limit=1`);
+      const siteRes = await dbQuery<any[]>(`sites?organisation_id=eq.${encodeURIComponent(entityId)}&select=id&limit=1`);
       if ((siteRes.data || []).length > 0) {
         dependencyReason = `Client org has dependent Sites. Cannot automatically remove.`;
       }
@@ -1259,10 +1259,10 @@ export async function rollbackImport(
     if (!dependencyReason) {
       let currentRecord: any = null;
       if (batch.entity_type === 'SITE') {
-        const recRes = await dbQuery<any[]>(`sites?id=eq.${entityId}&select=updated_at,imported_at,source_hash`);
+        const recRes = await dbQuery<any[]>(`sites?id=eq.${encodeURIComponent(entityId)}&select=updated_at,imported_at,source_hash`);
         currentRecord = recRes.data?.[0];
       } else if (batch.entity_type === 'CLIENT' || batch.entity_type === 'CONTRACTOR') {
-        const recRes = await dbQuery<any[]>(`organisations?id=eq.${entityId}&select=updated_at,imported_at,source_hash`);
+        const recRes = await dbQuery<any[]>(`organisations?id=eq.${encodeURIComponent(entityId)}&select=updated_at,imported_at,source_hash`);
         currentRecord = recRes.data?.[0];
       }
 
@@ -1275,23 +1275,23 @@ export async function rollbackImport(
     if (dependencyReason) {
       blockedCount++;
       blockedReasons.push({ entityId, entityType: batch.entity_type, reason: dependencyReason });
-      await dbQuery(`data_import_rows?id=eq.${row.id}`, {
+      await dbQuery(`data_import_rows?id=eq.${encodeURIComponent(row.id)}`, {
         method: 'PATCH',
         body: { status: 'ROLLBACK_BLOCKED' },
       });
       reasons.push(`Row ${row.row_index}: BLOCKED — ${dependencyReason}`);
     } else {
       if (batch.entity_type === 'SITE') {
-        await dbQuery(`sites?id=eq.${entityId}`, { method: 'DELETE' });
+        await dbQuery(`sites?id=eq.${encodeURIComponent(entityId)}`, { method: 'DELETE' });
       } else if (batch.entity_type === 'CLIENT') {
-        await dbQuery(`client_accounts?import_batch_id=eq.${batchId}`, { method: 'DELETE' });
-        await dbQuery(`organisations?id=eq.${entityId}`, { method: 'DELETE' });
+        await dbQuery(`client_accounts?import_batch_id=eq.${encodeURIComponent(batchId)}`, { method: 'DELETE' });
+        await dbQuery(`organisations?id=eq.${encodeURIComponent(entityId)}`, { method: 'DELETE' });
       } else if (batch.entity_type === 'CONTRACTOR') {
-        await dbQuery(`provider_organisations?import_batch_id=eq.${batchId}`, { method: 'DELETE' });
-        await dbQuery(`organisations?id=eq.${entityId}`, { method: 'DELETE' });
+        await dbQuery(`provider_organisations?import_batch_id=eq.${encodeURIComponent(batchId)}`, { method: 'DELETE' });
+        await dbQuery(`organisations?id=eq.${encodeURIComponent(entityId)}`, { method: 'DELETE' });
       }
       rolledBackCount++;
-      await dbQuery(`data_import_rows?id=eq.${row.id}`, {
+      await dbQuery(`data_import_rows?id=eq.${encodeURIComponent(row.id)}`, {
         method: 'PATCH',
         body: { status: 'ROLLED_BACK' },
       });
@@ -1300,7 +1300,7 @@ export async function rollbackImport(
 
   const newBatchStatus = blockedCount > 0 ? (rolledBackCount > 0 ? 'COMPLETED_WITH_ERRORS' : 'FAILED') : 'ROLLED_BACK';
 
-  await dbQuery(`data_import_batches?id=eq.${batchId}`, {
+  await dbQuery(`data_import_batches?id=eq.${encodeURIComponent(batchId)}`, {
     method: 'PATCH',
     body: {
       status: newBatchStatus,
@@ -1360,7 +1360,7 @@ export async function resolveImportDuplicate(
 
   const { batchId, rowId, decision, candidateEntityId, notes } = input;
 
-  const rowRes = await dbQuery<DataImportRow[]>(`data_import_rows?id=eq.${rowId}&select=*`);
+  const rowRes = await dbQuery<DataImportRow[]>(`data_import_rows?id=eq.${encodeURIComponent(rowId)}&select=*`);
   const row = rowRes.data?.[0];
   if (!row) throw new Error(`Import row '${rowId}' not found.`);
 
@@ -1369,11 +1369,11 @@ export async function resolveImportDuplicate(
 
   let candidateName = '';
   if (candidateEntityId) {
-    const orgRes = await dbQuery<any[]>(`organisations?id=eq.${candidateEntityId}&select=name`);
+    const orgRes = await dbQuery<any[]>(`organisations?id=eq.${encodeURIComponent(candidateEntityId)}&select=name`);
     if (orgRes.data?.[0]?.name) {
       candidateName = orgRes.data[0].name;
     } else {
-      const siteRes = await dbQuery<any[]>(`sites?id=eq.${candidateEntityId}&select=name`);
+      const siteRes = await dbQuery<any[]>(`sites?id=eq.${encodeURIComponent(candidateEntityId)}&select=name`);
       candidateName = siteRes.data?.[0]?.name || '';
     }
   }
@@ -1438,7 +1438,7 @@ export async function getImportRowDiff(
     throw new Error('Permission denied: data_import:view required.');
   }
 
-  const rowRes = await dbQuery<DataImportRow[]>(`data_import_rows?id=eq.${rowId}&batch_id=eq.${batchId}&select=*`);
+  const rowRes = await dbQuery<DataImportRow[]>(`data_import_rows?id=eq.${encodeURIComponent(rowId)}&batch_id=eq.${encodeURIComponent(batchId)}&select=*`);
   const row = rowRes.data?.[0];
   if (!row) throw new Error(`Import row '${rowId}' not found.`);
 
@@ -1485,12 +1485,12 @@ export async function checkRollbackSafety(
     throw new Error('Permission denied: data_import:view required.');
   }
 
-  const batchRes = await dbQuery<DataImportBatch[]>(`data_import_batches?id=eq.${batchId}&select=*`);
+  const batchRes = await dbQuery<DataImportBatch[]>(`data_import_batches?id=eq.${encodeURIComponent(batchId)}&select=*`);
   const batch = batchRes.data?.[0];
   if (!batch) throw new Error(`Import batch '${batchId}' not found.`);
 
   const importedRowsRes = await dbQuery<DataImportRow[]>(
-    `data_import_rows?batch_id=eq.${batchId}&status=eq.IMPORTED&select=*`
+    `data_import_rows?batch_id=eq.${encodeURIComponent(batchId)}&status=eq.IMPORTED&select=*`
   );
   const importedRows = importedRowsRes.data || [];
 
@@ -1505,18 +1505,18 @@ export async function checkRollbackSafety(
     let dependencyReason: string | null = null;
 
     if (batch.entity_type === 'SITE') {
-      const woRes = await dbQuery<any[]>(`work_orders?site_id=eq.${entityId}&select=id&limit=1`);
+      const woRes = await dbQuery<any[]>(`work_orders?site_id=eq.${encodeURIComponent(entityId)}&select=id&limit=1`);
       if ((woRes.data || []).length > 0) {
         dependencyReason = `Site has downstream Work Orders. Cannot automatically remove.`;
       }
       if (!dependencyReason) {
-        const assetRes = await dbQuery<any[]>(`assets?site_id=eq.${entityId}&select=id&limit=1`);
+        const assetRes = await dbQuery<any[]>(`assets?site_id=eq.${encodeURIComponent(entityId)}&select=id&limit=1`);
         if ((assetRes.data || []).length > 0) {
           dependencyReason = `Site has downstream Assets. Cannot automatically remove.`;
         }
       }
     } else if (batch.entity_type === 'CLIENT') {
-      const siteRes = await dbQuery<any[]>(`sites?organisation_id=eq.${entityId}&select=id&limit=1`);
+      const siteRes = await dbQuery<any[]>(`sites?organisation_id=eq.${encodeURIComponent(entityId)}&select=id&limit=1`);
       if ((siteRes.data || []).length > 0) {
         dependencyReason = `Client org has dependent Sites. Cannot automatically remove.`;
       }
@@ -1525,10 +1525,10 @@ export async function checkRollbackSafety(
     if (!dependencyReason) {
       let currentRecord: any = null;
       if (batch.entity_type === 'SITE') {
-        const recRes = await dbQuery<any[]>(`sites?id=eq.${entityId}&select=updated_at,imported_at`);
+        const recRes = await dbQuery<any[]>(`sites?id=eq.${encodeURIComponent(entityId)}&select=updated_at,imported_at`);
         currentRecord = recRes.data?.[0];
       } else if (batch.entity_type === 'CLIENT' || batch.entity_type === 'CONTRACTOR') {
-        const recRes = await dbQuery<any[]>(`organisations?id=eq.${entityId}&select=updated_at,imported_at`);
+        const recRes = await dbQuery<any[]>(`organisations?id=eq.${encodeURIComponent(entityId)}&select=updated_at,imported_at`);
         currentRecord = recRes.data?.[0];
       }
 
@@ -1568,10 +1568,10 @@ export async function getImportBatch(
   }
 
   const [batchRes, fileRes, issuesRes, rowsRes] = await Promise.all([
-    dbQuery<DataImportBatch[]>(`data_import_batches?id=eq.${batchId}&select=*`),
-    dbQuery<DataImportFile[]>(`data_import_files?batch_id=eq.${batchId}&select=*`),
-    dbQuery<DataImportIssue[]>(`data_import_issues?batch_id=eq.${batchId}&select=*&order=row_index.asc`),
-    dbQuery<DataImportRow[]>(`data_import_rows?batch_id=eq.${batchId}&select=*&order=row_index.asc&limit=100`),
+    dbQuery<DataImportBatch[]>(`data_import_batches?id=eq.${encodeURIComponent(batchId)}&select=*`),
+    dbQuery<DataImportFile[]>(`data_import_files?batch_id=eq.${encodeURIComponent(batchId)}&select=*`),
+    dbQuery<DataImportIssue[]>(`data_import_issues?batch_id=eq.${encodeURIComponent(batchId)}&select=*&order=row_index.asc`),
+    dbQuery<DataImportRow[]>(`data_import_rows?batch_id=eq.${encodeURIComponent(batchId)}&select=*&order=row_index.asc&limit=100`),
   ]);
 
   const batch = batchRes.data?.[0];
@@ -1599,7 +1599,7 @@ export async function generateIssueCSV(batchId: string, session: UserSession): P
     throw new Error('Permission denied: data_import:view required.');
   }
 
-  const issuesRes = await dbQuery<DataImportIssue[]>(`data_import_issues?batch_id=eq.${batchId}&select=*&order=row_index.asc`);
+  const issuesRes = await dbQuery<DataImportIssue[]>(`data_import_issues?batch_id=eq.${encodeURIComponent(batchId)}&select=*&order=row_index.asc`);
   const issues = issuesRes.data || [];
 
   const headers = ['Row', 'Severity', 'Field', 'IssueCode', 'Message', 'RawValue'];
@@ -1680,7 +1680,7 @@ export async function listMappingTemplates(
   _session?: UserSession
 ): Promise<DataImportMapping[]> {
   const query = entityType
-    ? `data_import_mappings?entity_type=eq.${entityType}&select=*&order=created_at.desc`
+    ? `data_import_mappings?entity_type=eq.${encodeURIComponent(entityType)}&select=*&order=created_at.desc`
     : 'data_import_mappings?select=*&order=created_at.desc';
 
   const res = await dbQuery<DataImportMapping[]>(query);

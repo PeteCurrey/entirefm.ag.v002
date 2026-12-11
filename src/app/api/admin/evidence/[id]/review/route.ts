@@ -3,6 +3,7 @@ import { getCurrentSession } from '@/server/identity';
 import { rejectEvidence } from '@/server/field';
 import { dbQuery } from '@/server/db/client';
 import { recordAuditEvent } from '@/server/audit';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -14,6 +15,9 @@ export async function POST(
   if (!session) {
     return NextResponse.json({ error: 'Authentication required' }, { status: 401 });
   }
+
+  const permissionDenied = denyWithoutPermission(session, 'compliance:evidence_review');
+  if (permissionDenied) return permissionDenied;
 
   const { id } = await context.params;
   let body: any = {};

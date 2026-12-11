@@ -1,5 +1,5 @@
 /**
- * ENTIREFM — RED-04 FINANCE TRUTH & OPERATIONAL PIPELINE TEST SUITE
+ * TAFM — RED-04 FINANCE TRUTH & OPERATIONAL PIPELINE TEST SUITE
  * =================================================================
  * Validates the complete finance pipeline against live Supabase:
  *   Invoice → SoD → Approval → Actual Cost → Commitment → Margin
@@ -88,7 +88,7 @@ async function cleanup(pg: Client) {
 
 async function run() {
   console.log('\n══════════════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM RED-04: FINANCE TRUTH & PIPELINE VERIFICATION SUITE');
+  console.log('  TAFM RED-04: FINANCE TRUTH & PIPELINE VERIFICATION SUITE');
   console.log('══════════════════════════════════════════════════════════════════════\n');
 
   const pg = new Client({ connectionString: CONNECTION_STRING, ssl: { rejectUnauthorized: false } });
@@ -115,15 +115,15 @@ async function run() {
     await pg.query(`
       INSERT INTO organisations (id, code, name, org_type, created_at, updated_at)
       VALUES 
-        ($1, 'ORG-FIN-CLIENT', 'EntireFM Test Client Ltd', 'CLIENT', NOW(), NOW()),
-        ($2, 'ORG-FIN-SUPP', 'EntireFM Test HVAC Ltd', 'CONTRACTOR', NOW(), NOW())
+        ($1, 'ORG-FIN-CLIENT', 'TAFM Test Client Ltd', 'CLIENT', NOW(), NOW()),
+        ($2, 'ORG-FIN-SUPP', 'TAFM Test HVAC Ltd', 'CONTRACTOR', NOW(), NOW())
       ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name
     `, [FX.org, FX.supplier_org]);
 
     // Client Account & Contract (£120k annual = £10k/month)
     await pg.query(`
       INSERT INTO client_accounts (id, organisation_id, account_code, name, status, created_at, updated_at)
-      VALUES ($1, $2, 'CA-FIN-001', 'EntireFM Test Client Ltd', 'ACTIVE', NOW(), NOW())
+      VALUES ($1, $2, 'CA-FIN-001', 'TAFM Test Client Ltd', 'ACTIVE', NOW(), NOW())
       ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name
     `, [FX.client_account, FX.org]);
 

@@ -4,7 +4,7 @@ import { AdminPageHeader } from '@/components/admin/AdminPageHeader';
 import { EmptyState } from '@/components/admin/EmptyState';
 
 export const metadata: Metadata = {
-  title: { absolute: 'EntireFM Operations Cockpit' },
+  title: { absolute: 'TAFM Operations Cockpit' },
   robots: { index: false, follow: false, nocache: true },
 };
 
@@ -32,7 +32,7 @@ export default async function AdminSubRoutePage({ params }: AdminSubRouteProps) 
       <AdminPageHeader
         category={category}
         title={title}
-        description={`Canonical domain view for EntireFM ${title} · Path: ${path}`}
+        description={`Canonical domain view for TAFM ${title} · Path: ${path}`}
       />
 
       <EmptyState

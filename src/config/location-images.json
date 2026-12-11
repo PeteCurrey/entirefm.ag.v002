@@ -5,7 +5,7 @@
       "city": "London",
       "images": [
         {
-          "alt": "EntireFM facilities management van on a City of London street at dusk, with the Gherkin behind",
+          "alt": "TAFM facilities management van on a City of London street at dusk, with the Gherkin behind",
           "source": "entire facilities london 001.png",
           "widths": {
             "800": "/images/locations/london/facilities-management-london-city-of-london-skyline-800w.webp",
@@ -14,7 +14,7 @@
           "src": "/images/locations/london/facilities-management-london-city-of-london-skyline-1600w.webp"
         },
         {
-          "alt": "EntireFM engineer inspecting rooftop plant on a London commercial building, the Shard on the skyline",
+          "alt": "TAFM engineer inspecting rooftop plant on a London commercial building, the Shard on the skyline",
           "source": "entire facilities london 003.png",
           "widths": {
             "800": "/images/locations/london/facilities-management-london-rooftop-plant-inspection-800w.webp",
@@ -23,7 +23,7 @@
           "src": "/images/locations/london/facilities-management-london-rooftop-plant-inspection-1600w.webp"
         },
         {
-          "alt": "EntireFM mobile engineering van beside the Thames at Tower Bridge, London",
+          "alt": "TAFM mobile engineering van beside the Thames at Tower Bridge, London",
           "source": "entire facilities london 005.png",
           "widths": {
             "800": "/images/locations/london/facilities-management-london-tower-bridge-response-800w.webp",
@@ -32,7 +32,7 @@
           "src": "/images/locations/london/facilities-management-london-tower-bridge-response-1600w.webp"
         },
         {
-          "alt": "Two EntireFM engineers on a London rooftop reviewing plant data, St Paul’s Cathedral behind them",
+          "alt": "Two TAFM engineers on a London rooftop reviewing plant data, St Paul’s Cathedral behind them",
           "source": "entire facilities london 007.png",
           "widths": {
             "800": "/images/locations/london/facilities-management-london-engineers-st-pauls-800w.webp",
@@ -46,7 +46,7 @@
       "city": "Manchester",
       "images": [
         {
-          "alt": "EntireFM facilities management van and engineers outside a modern glass commercial building in Manchester at dusk",
+          "alt": "TAFM facilities management van and engineers outside a modern glass commercial building in Manchester at dusk",
           "source": "media_1787518460552.jpg",
           "widths": {
             "800": "/images/locations/manchester/facilities-management-manchester-hero-800w.webp",
@@ -56,17 +56,17 @@
           "src": "/images/locations/manchester/facilities-management-manchester-hero-2000w.webp"
         },
         {
-          "alt": "EntireFM liveried vans parked outside company premises ready for deployment across Manchester and the North West",
+          "alt": "TAFM liveried vans parked outside company premises ready for deployment across Manchester and the North West",
           "source": "entirefm-premises-vans.jpg",
           "widths": {
-            "800": "/images/editorial/entirefm-entirefm-premises-vans-800w.webp",
-            "1200": "/images/editorial/entirefm-entirefm-premises-vans-1200w.webp",
-            "2000": "/images/editorial/entirefm-entirefm-premises-vans-2000w.webp"
+            "800": "/images/tafm/tafm-fleet-van.jpg",
+            "1200": "/images/tafm/tafm-fleet-van.jpg",
+            "2000": "/images/tafm/tafm-fleet-van.jpg"
           },
-          "src": "/images/editorial/entirefm-entirefm-premises-vans-2000w.webp"
+          "src": "/images/tafm/tafm-fleet-van.jpg"
         },
         {
-          "alt": "EntireFM engineers carrying out rooftop plant checks above the Manchester skyline",
+          "alt": "TAFM engineers carrying out rooftop plant checks above the Manchester skyline",
           "source": "entire facilities management manchester Image Aug 22, 2026, 05_51_53 PM (10).png",
           "widths": {
             "800": "/images/locations/manchester/facilities-management-manchester-rooftop-plant-engineers-800w.webp",
@@ -75,7 +75,7 @@
           "src": "/images/locations/manchester/facilities-management-manchester-rooftop-plant-engineers-1600w.webp"
         },
         {
-          "alt": "EntireFM branded reception area inside a Manchester commercial building",
+          "alt": "TAFM branded reception area inside a Manchester commercial building",
           "source": "entire facilities management manchester Image Aug 22, 2026, 05_51_50 PM (6).png",
           "widths": {
             "800": "/images/locations/manchester/facilities-management-manchester-reception-front-of-house-800w.webp",
@@ -89,7 +89,7 @@
       "city": "Birmingham",
       "images": [
         {
-          "alt": "EntireFM facilities management van outside a Birmingham city-centre office building at dusk",
+          "alt": "TAFM facilities management van outside a Birmingham city-centre office building at dusk",
           "source": "entire facilities management birmingham Image Aug 22, 2026, 06_27_28 PM.png",
           "widths": {
             "800": "/images/locations/birmingham/facilities-management-birmingham-city-centre-offices-800w.webp",
@@ -98,7 +98,7 @@
           "src": "/images/locations/birmingham/facilities-management-birmingham-city-centre-offices-1600w.webp"
         },
         {
-          "alt": "EntireFM van beside the Birmingham canal network at Gas Street Basin",
+          "alt": "TAFM van beside the Birmingham canal network at Gas Street Basin",
           "source": "entire facilities management birmingham Image Aug 22, 2026, 06_27_43 PM.png",
           "widths": {
             "800": "/images/locations/birmingham/facilities-management-birmingham-gas-street-canal-800w.webp",
@@ -107,7 +107,7 @@
           "src": "/images/locations/birmingham/facilities-management-birmingham-gas-street-canal-1600w.webp"
         },
         {
-          "alt": "EntireFM engineers in hi-vis surveying industrial plant on a Birmingham site at night",
+          "alt": "TAFM engineers in hi-vis surveying industrial plant on a Birmingham site at night",
           "source": "entire facilities management birmingham Image Aug 22, 2026, 06_28_02 PM.png",
           "widths": {
             "800": "/images/locations/birmingham/facilities-management-birmingham-industrial-plant-survey-800w.webp",
@@ -116,7 +116,7 @@
           "src": "/images/locations/birmingham/facilities-management-birmingham-industrial-plant-survey-1600w.webp"
         },
         {
-          "alt": "EntireFM van on a Birmingham street with the Library of Birmingham illuminated behind",
+          "alt": "TAFM van on a Birmingham street with the Library of Birmingham illuminated behind",
           "source": "entire facilities management birmingham Image Aug 22, 2026, 06_28_37 PM.png",
           "widths": {
             "800": "/images/locations/birmingham/facilities-management-birmingham-library-of-birmingham-800w.webp",
@@ -130,7 +130,7 @@
       "city": "Sheffield",
       "images": [
         {
-          "alt": "EntireFM facilities management van in Sheffield city centre at dusk",
+          "alt": "TAFM facilities management van in Sheffield city centre at dusk",
           "source": "entire facilities management sheffield Image Aug 22, 2026, 06_39_14 PM (1).png",
           "widths": {
             "800": "/images/locations/sheffield/facilities-management-sheffield-city-centre-response-800w.webp",
@@ -139,7 +139,7 @@
           "src": "/images/locations/sheffield/facilities-management-sheffield-city-centre-response-1600w.webp"
         },
         {
-          "alt": "EntireFM engineer walking past the Sheffield Winter Garden glasshouse in Millennium Square",
+          "alt": "TAFM engineer walking past the Sheffield Winter Garden glasshouse in Millennium Square",
           "source": "entire facilities management sheffield Image Aug 22, 2026, 06_39_16 PM (6).png",
           "widths": {
             "800": "/images/locations/sheffield/facilities-management-sheffield-winter-garden-800w.webp",
@@ -148,7 +148,7 @@
           "src": "/images/locations/sheffield/facilities-management-sheffield-winter-garden-1600w.webp"
         },
         {
-          "alt": "EntireFM engineers carrying out rooftop plant checks above Sheffield",
+          "alt": "TAFM engineers carrying out rooftop plant checks above Sheffield",
           "source": "entire facilities management sheffield Image Aug 22, 2026, 06_39_16 PM (5).png",
           "widths": {
             "800": "/images/locations/sheffield/facilities-management-sheffield-rooftop-plant-checks-800w.webp",
@@ -157,7 +157,7 @@
           "src": "/images/locations/sheffield/facilities-management-sheffield-rooftop-plant-checks-1600w.webp"
         },
         {
-          "alt": "EntireFM van at a Sheffield industrial unit loading bay",
+          "alt": "TAFM van at a Sheffield industrial unit loading bay",
           "source": "entire facilities management sheffield Image Aug 22, 2026, 06_39_17 PM (8).png",
           "widths": {
             "800": "/images/locations/sheffield/facilities-management-sheffield-industrial-unit-800w.webp",
@@ -171,7 +171,7 @@
       "city": "Nottingham",
       "images": [
         {
-          "alt": "EntireFM facilities management van in Old Market Square, Nottingham, outside the Council House",
+          "alt": "TAFM facilities management van in Old Market Square, Nottingham, outside the Council House",
           "source": "entire facilities management nottingham Image Aug 22, 2026, 07_04_54 PM (1).png",
           "widths": {
             "800": "/images/locations/nottingham/facilities-management-nottingham-old-market-square-800w.webp",
@@ -180,7 +180,7 @@
           "src": "/images/locations/nottingham/facilities-management-nottingham-old-market-square-1600w.webp"
         },
         {
-          "alt": "EntireFM engineers on a Nottingham rooftop with the Council House dome on the skyline",
+          "alt": "TAFM engineers on a Nottingham rooftop with the Council House dome on the skyline",
           "source": "entire facilities management nottingham Image Aug 22, 2026, 07_04_55 PM (3).png",
           "widths": {
             "800": "/images/locations/nottingham/facilities-management-nottingham-rooftop-city-view-800w.webp",
@@ -189,7 +189,7 @@
           "src": "/images/locations/nottingham/facilities-management-nottingham-rooftop-city-view-1600w.webp"
         },
         {
-          "alt": "EntireFM engineer maintaining pump plant in a Nottingham commercial plant room",
+          "alt": "TAFM engineer maintaining pump plant in a Nottingham commercial plant room",
           "source": "entire facilities management nottingham Image Aug 22, 2026, 07_04_55 PM (4).png",
           "widths": {
             "800": "/images/locations/nottingham/facilities-management-nottingham-plant-room-maintenance-800w.webp",
@@ -198,7 +198,7 @@
           "src": "/images/locations/nottingham/facilities-management-nottingham-plant-room-maintenance-1600w.webp"
         },
         {
-          "alt": "EntireFM operations centre monitoring live building performance data",
+          "alt": "TAFM operations centre monitoring live building performance data",
           "source": "entire facilities management nottingham Image Aug 22, 2026, 07_04_56 PM (8).png",
           "widths": {
             "800": "/images/locations/nottingham/facilities-management-nottingham-operations-centre-800w.webp",
@@ -212,7 +212,7 @@
       "city": "Derby",
       "images": [
         {
-          "alt": "EntireFM facilities management van in Derby’s Cathedral Quarter at dusk",
+          "alt": "TAFM facilities management van in Derby’s Cathedral Quarter at dusk",
           "source": "entire facilities management derby Image Aug 22, 2026, 06_46_09 PM (1).png",
           "widths": {
             "800": "/images/locations/derby/facilities-management-derby-cathedral-quarter-800w.webp",
@@ -221,7 +221,7 @@
           "src": "/images/locations/derby/facilities-management-derby-cathedral-quarter-1600w.webp"
         },
         {
-          "alt": "EntireFM engineers carrying out a rooftop survey above Derby city centre",
+          "alt": "TAFM engineers carrying out a rooftop survey above Derby city centre",
           "source": "entire facilities management derby Image Aug 22, 2026, 06_46_12 PM (5).png",
           "widths": {
             "800": "/images/locations/derby/facilities-management-derby-rooftop-survey-800w.webp",
@@ -230,7 +230,7 @@
           "src": "/images/locations/derby/facilities-management-derby-rooftop-survey-1600w.webp"
         },
         {
-          "alt": "EntireFM van at a Derby industrial estate loading bay at night",
+          "alt": "TAFM van at a Derby industrial estate loading bay at night",
           "source": "entire facilities management derby Image Aug 22, 2026, 06_46_12 PM (4).png",
           "widths": {
             "800": "/images/locations/derby/facilities-management-derby-industrial-estate-800w.webp",
@@ -239,7 +239,7 @@
           "src": "/images/locations/derby/facilities-management-derby-industrial-estate-1600w.webp"
         },
         {
-          "alt": "EntireFM van beside Derby’s historic riverside mill buildings",
+          "alt": "TAFM van beside Derby’s historic riverside mill buildings",
           "source": "entire facilities management derby Image Aug 22, 2026, 06_46_15 PM (10).png",
           "widths": {
             "800": "/images/locations/derby/facilities-management-derby-riverside-mills-800w.webp",
@@ -253,7 +253,7 @@
       "city": "Liverpool",
       "images": [
         {
-          "alt": "EntireFM facilities management van at the Pier Head with the Royal Liver Building behind, Liverpool",
+          "alt": "TAFM facilities management van at the Pier Head with the Royal Liver Building behind, Liverpool",
           "source": "entire facilities management liverpool Image Aug 22, 2026, 07_10_51 PM (1).png",
           "widths": {
             "800": "/images/locations/liverpool/facilities-management-liverpool-pier-head-liver-building-800w.webp",
@@ -262,7 +262,7 @@
           "src": "/images/locations/liverpool/facilities-management-liverpool-pier-head-liver-building-1600w.webp"
         },
         {
-          "alt": "EntireFM engineer working in a plant room overlooking the Liverpool waterfront",
+          "alt": "TAFM engineer working in a plant room overlooking the Liverpool waterfront",
           "source": "entire facilities management liverpool Image Aug 22, 2026, 07_10_52 PM (5).png",
           "widths": {
             "800": "/images/locations/liverpool/facilities-management-liverpool-waterfront-plant-room-800w.webp",
@@ -271,7 +271,7 @@
           "src": "/images/locations/liverpool/facilities-management-liverpool-waterfront-plant-room-1600w.webp"
         },
         {
-          "alt": "EntireFM engineers reviewing rooftop plant above the Liverpool waterfront",
+          "alt": "TAFM engineers reviewing rooftop plant above the Liverpool waterfront",
           "source": "entire facilities management liverpool Image Aug 22, 2026, 07_10_52 PM (4).png",
           "widths": {
             "800": "/images/locations/liverpool/facilities-management-liverpool-rooftop-waterfront-800w.webp",
@@ -280,7 +280,7 @@
           "src": "/images/locations/liverpool/facilities-management-liverpool-rooftop-waterfront-1600w.webp"
         },
         {
-          "alt": "EntireFM engineers entering a commercial building in Liverpool’s business district",
+          "alt": "TAFM engineers entering a commercial building in Liverpool’s business district",
           "source": "entire facilities management liverpool Image Aug 22, 2026, 07_10_53 PM (7).png",
           "widths": {
             "800": "/images/locations/liverpool/facilities-management-liverpool-commercial-district-800w.webp",
@@ -296,125 +296,125 @@
   },
   "editorial": {
     "switchgear-inspection": {
-      "alt": "EntireFM engineer testing a distribution board in a commercial switch room",
+      "alt": "TAFM engineer testing a distribution board in a commercial switch room",
       "source": "entire facilities management electrical services Image Aug 22, 2026, 07_17_53 PM (1).png",
       "widths": {
-        "800": "/images/editorial/entirefm-switchgear-inspection-800w.webp",
-        "1200": "/images/editorial/entirefm-switchgear-inspection-1200w.webp",
-        "2000": "/images/editorial/entirefm-switchgear-inspection-2000w.webp"
+        "800": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
+        "1200": "/images/tafm/tafm-commercial-switchgear-compliance.jpg",
+        "2000": "/images/tafm/tafm-commercial-switchgear-compliance.jpg"
       },
-      "src": "/images/editorial/entirefm-switchgear-inspection-2000w.webp"
+      "src": "/images/tafm/tafm-commercial-switchgear-compliance.jpg"
     },
     "distribution-board-testing": {
-      "alt": "EntireFM engineer working on live distribution equipment with test instruments",
+      "alt": "TAFM engineer working on live distribution equipment with test instruments",
       "source": "entire facilities management electrical services Image Aug 22, 2026, 07_17_54 PM (5).png",
       "widths": {
-        "800": "/images/editorial/entirefm-distribution-board-testing-800w.webp",
-        "1200": "/images/editorial/entirefm-distribution-board-testing-1200w.webp",
-        "2000": "/images/editorial/entirefm-distribution-board-testing-2000w.webp"
+        "800": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
+        "1200": "/images/tafm/tafm-three-phase-eicr-testing.jpg",
+        "2000": "/images/tafm/tafm-three-phase-eicr-testing.jpg"
       },
-      "src": "/images/editorial/entirefm-distribution-board-testing-2000w.webp"
+      "src": "/images/tafm/tafm-three-phase-eicr-testing.jpg"
     },
     "birmingham-work-behind-contract": {
-      "alt": "EntireFM facilities management operations in Birmingham — the work behind the contract",
+      "alt": "TAFM facilities management operations in Birmingham — the work behind the contract",
       "source": "entire facilities management birmingham Image Aug 22, 2026, 06_34_49 PM (1).png",
       "widths": {
-        "800": "/images/editorial/entirefm-birmingham-work-behind-contract-800w.webp",
-        "1200": "/images/editorial/entirefm-birmingham-work-behind-contract-1200w.webp",
-        "2000": "/images/editorial/entirefm-birmingham-work-behind-contract-2000w.webp"
+        "800": "/images/tafm/tafm-london-commercial-estates.jpg",
+        "1200": "/images/tafm/tafm-london-commercial-estates.jpg",
+        "2000": "/images/tafm/tafm-london-commercial-estates.jpg"
       },
-      "src": "/images/editorial/entirefm-birmingham-work-behind-contract-2000w.webp"
+      "src": "/images/tafm/tafm-london-commercial-estates.jpg"
     },
     "rooftop-plant-night": {
-      "alt": "EntireFM engineer working on rooftop plant at night above a lit city skyline",
+      "alt": "TAFM engineer working on rooftop plant at night above a lit city skyline",
       "source": "entire facilities management electrical services Image Aug 22, 2026, 07_17_54 PM (3).png",
       "widths": {
-        "800": "/images/editorial/entirefm-rooftop-plant-night-800w.webp",
-        "1200": "/images/editorial/entirefm-rooftop-plant-night-1200w.webp",
-        "2000": "/images/editorial/entirefm-rooftop-plant-night-2000w.webp"
+        "800": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
+        "1200": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
+        "2000": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
       },
-      "src": "/images/editorial/entirefm-rooftop-plant-night-2000w.webp"
+      "src": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
     },
     "client-review": {
-      "alt": "EntireFM engineer reviewing building performance data with a client in an operations room",
+      "alt": "TAFM engineer reviewing building performance data with a client in an operations room",
       "source": "entire facilities management electrical services Image Aug 22, 2026, 07_17_55 PM (6).png",
       "widths": {
-        "800": "/images/editorial/entirefm-client-review-800w.webp",
-        "1200": "/images/editorial/entirefm-client-review-1200w.webp",
-        "2000": "/images/editorial/entirefm-client-review-2000w.webp"
+        "800": "/images/tafm/tafm-ppm-asset-survey.jpg",
+        "1200": "/images/tafm/tafm-ppm-asset-survey.jpg",
+        "2000": "/images/tafm/tafm-ppm-asset-survey.jpg"
       },
-      "src": "/images/editorial/entirefm-client-review-2000w.webp"
+      "src": "/images/tafm/tafm-ppm-asset-survey.jpg"
     },
     "site-arrival": {
-      "alt": "EntireFM van and engineer arriving at a commercial site at dusk",
+      "alt": "TAFM van and engineer arriving at a commercial site at dusk",
       "source": "entire facilities management electrical services Image Aug 22, 2026, 07_17_55 PM (7).png",
       "widths": {
-        "800": "/images/editorial/entirefm-site-arrival-800w.webp",
-        "1200": "/images/editorial/entirefm-site-arrival-1200w.webp",
-        "2000": "/images/editorial/entirefm-site-arrival-2000w.webp"
+        "800": "/images/tafm/tafm-fleet-van.jpg",
+        "1200": "/images/tafm/tafm-fleet-van.jpg",
+        "2000": "/images/tafm/tafm-fleet-van.jpg"
       },
-      "src": "/images/editorial/entirefm-site-arrival-2000w.webp"
+      "src": "/images/tafm/tafm-fleet-van.jpg"
     },
     "switchroom-survey": {
-      "alt": "Two EntireFM engineers surveying switchgear in a plant room",
+      "alt": "Two TAFM engineers surveying switchgear in a plant room",
       "source": "entire facilities management electrical services Image Aug 22, 2026, 07_17_56 PM (10).png",
       "widths": {
-        "800": "/images/editorial/entirefm-switchroom-survey-800w.webp",
-        "1200": "/images/editorial/entirefm-switchroom-survey-1200w.webp",
-        "2000": "/images/editorial/entirefm-switchroom-survey-2000w.webp"
+        "800": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
+        "1200": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
+        "2000": "/images/tafm/tafm-electrical-engineer-switchboard.jpg"
       },
-      "src": "/images/editorial/entirefm-switchroom-survey-2000w.webp"
+      "src": "/images/tafm/tafm-electrical-engineer-switchboard.jpg"
     },
     "ev-charging": {
-      "alt": "EntireFM engineer servicing electric vehicle charging equipment at a commercial car park",
+      "alt": "TAFM engineer servicing electric vehicle charging equipment at a commercial car park",
       "source": "entire facilities management electrical services Image Aug 22, 2026, 07_17_55 PM (9).png",
       "widths": {
-        "800": "/images/editorial/entirefm-ev-charging-800w.webp",
-        "1200": "/images/editorial/entirefm-ev-charging-1200w.webp",
-        "2000": "/images/editorial/entirefm-ev-charging-2000w.webp"
+        "800": "/images/tafm/tafm-hero-building.jpg",
+        "1200": "/images/tafm/tafm-hero-building.jpg",
+        "2000": "/images/tafm/tafm-hero-building.jpg"
       },
-      "src": "/images/editorial/entirefm-ev-charging-2000w.webp"
+      "src": "/images/tafm/tafm-hero-building.jpg"
     },
     "access-control-install": {
-      "alt": "EntireFM engineer installing access control equipment in a corridor",
+      "alt": "TAFM engineer installing access control equipment in a corridor",
       "source": "entire facilities management electrical services Image Aug 22, 2026, 07_17_55 PM (8).png",
       "widths": {
-        "800": "/images/editorial/entirefm-access-control-install-800w.webp",
-        "1200": "/images/editorial/entirefm-access-control-install-1200w.webp",
-        "2000": "/images/editorial/entirefm-access-control-install-2000w.webp"
+        "800": "/images/tafm/tafm-security-access-control.jpg",
+        "1200": "/images/tafm/tafm-security-access-control.jpg",
+        "2000": "/images/tafm/tafm-security-access-control.jpg"
       },
-      "src": "/images/editorial/entirefm-access-control-install-2000w.webp"
+      "src": "/images/tafm/tafm-security-access-control.jpg"
     },
     "engineers-office-testing": {
-      "alt": "Two EntireFM engineers arriving with test equipment in a commercial office",
+      "alt": "Two TAFM engineers arriving with test equipment in a commercial office",
       "source": "entire facilities management electrical services Image Aug 22, 2026, 07_17_54 PM (2).png",
       "widths": {
-        "800": "/images/editorial/entirefm-engineers-office-testing-800w.webp",
-        "1200": "/images/editorial/entirefm-engineers-office-testing-1200w.webp",
-        "2000": "/images/editorial/entirefm-engineers-office-testing-2000w.webp"
+        "800": "/images/tafm/tafm-ppm-asset-survey.jpg",
+        "1200": "/images/tafm/tafm-ppm-asset-survey.jpg",
+        "2000": "/images/tafm/tafm-ppm-asset-survey.jpg"
       },
-      "src": "/images/editorial/entirefm-engineers-office-testing-2000w.webp"
+      "src": "/images/tafm/tafm-ppm-asset-survey.jpg"
     },
     "external-distribution-dusk": {
-      "alt": "EntireFM engineer working at an external distribution enclosure at dusk",
+      "alt": "TAFM engineer working at an external distribution enclosure at dusk",
       "source": "entire facilities management electrical services Image Aug 22, 2026, 07_17_54 PM (4).png",
       "widths": {
-        "800": "/images/editorial/entirefm-external-distribution-dusk-800w.webp",
-        "1200": "/images/editorial/entirefm-external-distribution-dusk-1200w.webp",
-        "2000": "/images/editorial/entirefm-external-distribution-dusk-2000w.webp"
+        "800": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
+        "1200": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
+        "2000": "/images/tafm/tafm-electrical-engineer-switchboard.jpg"
       },
-      "src": "/images/editorial/entirefm-external-distribution-dusk-2000w.webp"
+      "src": "/images/tafm/tafm-electrical-engineer-switchboard.jpg"
     },
     "sheffield-rooftop-survey": {
-      "alt": "Two EntireFM staff on a rooftop above Sheffield, looking out over the city",
+      "alt": "Two TAFM staff on a rooftop above Sheffield, looking out over the city",
       "source": "sheffield-rooftop-survey.jpg",
       "widths": {
-        "900": "/images/editorial/entirefm-sheffield-rooftop-survey-900w.webp",
-        "1280": "/images/editorial/entirefm-sheffield-rooftop-survey-1280w.webp",
-        "1920": "/images/editorial/entirefm-sheffield-rooftop-survey-1920w.webp",
-        "2560": "/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp"
+        "900": "/images/tafm/tafm-building-safety-facade.jpg",
+        "1280": "/images/tafm/tafm-building-safety-facade.jpg",
+        "1920": "/images/tafm/tafm-building-safety-facade.jpg",
+        "2560": "/images/tafm/tafm-building-safety-facade.jpg"
       },
-      "src": "/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp"
+      "src": "/images/tafm/tafm-building-safety-facade.jpg"
     },
     "manchester-castlefield-night": {
       "alt": "Manchester Castlefield basin at night, with the Beetham Tower behind",
@@ -428,156 +428,156 @@
       "src": "/images/editorial/entirefm-manchester-castlefield-night-2560w.webp"
     },
     "entirefm-premises-vans": {
-      "alt": "EntireFM premises with branded vans parked outside",
+      "alt": "TAFM premises with branded vans parked outside",
       "source": "entirefm-premises-vans.jpg",
       "widths": {
-        "800": "/images/editorial/entirefm-entirefm-premises-vans-800w.webp",
-        "1200": "/images/editorial/entirefm-entirefm-premises-vans-1200w.webp",
-        "2000": "/images/editorial/entirefm-entirefm-premises-vans-2000w.webp"
+        "800": "/images/tafm/tafm-fleet-van.jpg",
+        "1200": "/images/tafm/tafm-fleet-van.jpg",
+        "2000": "/images/tafm/tafm-fleet-van.jpg"
       },
-      "src": "/images/editorial/entirefm-entirefm-premises-vans-2000w.webp"
+      "src": "/images/tafm/tafm-fleet-van.jpg"
     },
     "hvac-rooftop-condensers": {
-      "alt": "Two EntireFM engineers inspecting rooftop condenser units at dusk above a city skyline",
+      "alt": "Two TAFM engineers inspecting rooftop condenser units at dusk above a city skyline",
       "source": "entire facilities management hvac air con Image Aug 22, 2026, 08_20_35 PM (1).png",
       "widths": {
-        "900": "/images/editorial/entirefm-hvac-rooftop-condensers-900w.webp",
-        "1280": "/images/editorial/entirefm-hvac-rooftop-condensers-1280w.webp",
-        "1920": "/images/editorial/entirefm-hvac-rooftop-condensers-1920w.webp",
-        "2560": "/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp"
+        "900": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
+        "1280": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
+        "1920": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
+        "2560": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
       },
-      "src": "/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp"
+      "src": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
     },
     "hvac-cassette-service": {
-      "alt": "EntireFM engineer servicing a ceiling cassette air conditioning unit in a commercial office",
+      "alt": "TAFM engineer servicing a ceiling cassette air conditioning unit in a commercial office",
       "source": "entire facilities management hvac air con Image Aug 22, 2026, 08_20_37 PM (3).png",
       "widths": {
-        "800": "/images/editorial/entirefm-hvac-cassette-service-800w.webp",
-        "1200": "/images/editorial/entirefm-hvac-cassette-service-1200w.webp",
-        "2000": "/images/editorial/entirefm-hvac-cassette-service-2000w.webp"
+        "800": "/images/tafm/tafm-plant-engineering.jpg",
+        "1200": "/images/tafm/tafm-plant-engineering.jpg",
+        "2000": "/images/tafm/tafm-plant-engineering.jpg"
       },
-      "src": "/images/editorial/entirefm-hvac-cassette-service-2000w.webp"
+      "src": "/images/tafm/tafm-plant-engineering.jpg"
     },
     "hvac-thermal-survey": {
-      "alt": "EntireFM engineer thermal imaging ductwork on an air handling unit",
+      "alt": "TAFM engineer thermal imaging ductwork on an air handling unit",
       "source": "entire facilities management hvac air con Image Aug 22, 2026, 08_20_38 PM (5).png",
       "widths": {
-        "800": "/images/editorial/entirefm-hvac-thermal-survey-800w.webp",
-        "1200": "/images/editorial/entirefm-hvac-thermal-survey-1200w.webp",
-        "2000": "/images/editorial/entirefm-hvac-thermal-survey-2000w.webp"
+        "800": "/images/tafm/tafm-plant-engineering.jpg",
+        "1200": "/images/tafm/tafm-plant-engineering.jpg",
+        "2000": "/images/tafm/tafm-plant-engineering.jpg"
       },
-      "src": "/images/editorial/entirefm-hvac-thermal-survey-2000w.webp"
+      "src": "/images/tafm/tafm-plant-engineering.jpg"
     },
     "hvac-refrigerant-check": {
-      "alt": "Two EntireFM engineers checking refrigerant pressures on an air handling unit with manifold gauges",
+      "alt": "Two TAFM engineers checking refrigerant pressures on an air handling unit with manifold gauges",
       "source": "entire facilities management hvac air con Image Aug 22, 2026, 08_20_39 PM (9).png",
       "widths": {
-        "800": "/images/editorial/entirefm-hvac-refrigerant-check-800w.webp",
-        "1200": "/images/editorial/entirefm-hvac-refrigerant-check-1200w.webp",
-        "2000": "/images/editorial/entirefm-hvac-refrigerant-check-2000w.webp"
+        "800": "/images/tafm/tafm-refrigerant-gauges.jpg",
+        "1200": "/images/tafm/tafm-refrigerant-gauges.jpg",
+        "2000": "/images/tafm/tafm-refrigerant-gauges.jpg"
       },
-      "src": "/images/editorial/entirefm-hvac-refrigerant-check-2000w.webp"
+      "src": "/images/tafm/tafm-refrigerant-gauges.jpg"
     },
     "hvac-plant-deck": {
-      "alt": "Two EntireFM engineers walking a rooftop plant deck between air handling units at dusk",
+      "alt": "Two TAFM engineers walking a rooftop plant deck between air handling units at dusk",
       "source": "entire facilities management hvac air con Image Aug 22, 2026, 08_20_39 PM (8).png",
       "widths": {
-        "800": "/images/editorial/entirefm-hvac-plant-deck-800w.webp",
-        "1200": "/images/editorial/entirefm-hvac-plant-deck-1200w.webp",
-        "2000": "/images/editorial/entirefm-hvac-plant-deck-2000w.webp"
+        "800": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
+        "1200": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
+        "2000": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
       },
-      "src": "/images/editorial/entirefm-hvac-plant-deck-2000w.webp"
+      "src": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg"
     },
     "hvac-plantroom-pumps": {
-      "alt": "EntireFM engineers surveying pumps and pipework in a commercial plant room",
+      "alt": "TAFM engineers surveying pumps and pipework in a commercial plant room",
       "source": "entire facilities management hvac air con Image Aug 22, 2026, 08_20_37 PM (2).png",
       "widths": {
-        "800": "/images/editorial/entirefm-hvac-plantroom-pumps-800w.webp",
-        "1200": "/images/editorial/entirefm-hvac-plantroom-pumps-1200w.webp",
-        "2000": "/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp"
+        "800": "/images/tafm/tafm-plant-engineering.jpg",
+        "1200": "/images/tafm/tafm-plant-engineering.jpg",
+        "2000": "/images/tafm/tafm-plant-engineering.jpg"
       },
-      "src": "/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp"
+      "src": "/images/tafm/tafm-plant-engineering.jpg"
     },
     "plumbing-pressure-test": {
-      "alt": "EntireFM engineers checking pressure on copper pipework in a commercial plant room",
+      "alt": "TAFM engineers checking pressure on copper pipework in a commercial plant room",
       "source": "ChatGPT Image Aug 22, 2026, 09_34_14 PM.png",
       "widths": {
-        "800": "/images/editorial/entirefm-plumbing-pressure-test-800w.webp",
-        "1200": "/images/editorial/entirefm-plumbing-pressure-test-1200w.webp",
-        "2000": "/images/editorial/entirefm-plumbing-pressure-test-2000w.webp"
+        "800": "/images/tafm/tafm-potable-water-booster-pump.jpg",
+        "1200": "/images/tafm/tafm-potable-water-booster-pump.jpg",
+        "2000": "/images/tafm/tafm-potable-water-booster-pump.jpg"
       },
-      "src": "/images/editorial/entirefm-plumbing-pressure-test-2000w.webp"
+      "src": "/images/tafm/tafm-potable-water-booster-pump.jpg"
     },
     "plumbing-booster-set": {
-      "alt": "EntireFM engineer inspecting a pressurisation and booster pump set",
+      "alt": "TAFM engineer inspecting a pressurisation and booster pump set",
       "source": "entire facilities management plumbing Image Aug 22, 2026, 09_33_58 PM.png",
       "widths": {
-        "800": "/images/editorial/entirefm-plumbing-booster-set-800w.webp",
-        "1200": "/images/editorial/entirefm-plumbing-booster-set-1200w.webp",
-        "2000": "/images/editorial/entirefm-plumbing-booster-set-2000w.webp"
+        "800": "/images/tafm/tafm-potable-water-booster-pump.jpg",
+        "1200": "/images/tafm/tafm-potable-water-booster-pump.jpg",
+        "2000": "/images/tafm/tafm-potable-water-booster-pump.jpg"
       },
-      "src": "/images/editorial/entirefm-plumbing-booster-set-2000w.webp"
+      "src": "/images/tafm/tafm-potable-water-booster-pump.jpg"
     },
     "plumbing-callout-arrival": {
-      "alt": "EntireFM branded van at a commercial unit with an engineer arriving on site",
+      "alt": "TAFM branded van at a commercial unit with an engineer arriving on site",
       "source": "entire facilities management plumbing Image Aug 22, 2026, 09_33_40 PM.png",
       "widths": {
-        "800": "/images/editorial/entirefm-plumbing-callout-arrival-800w.webp",
-        "1200": "/images/editorial/entirefm-plumbing-callout-arrival-1200w.webp",
-        "2000": "/images/editorial/entirefm-plumbing-callout-arrival-2000w.webp"
+        "800": "/images/tafm/tafm-fleet-van.jpg",
+        "1200": "/images/tafm/tafm-fleet-van.jpg",
+        "2000": "/images/tafm/tafm-fleet-van.jpg"
       },
-      "src": "/images/editorial/entirefm-plumbing-callout-arrival-2000w.webp"
+      "src": "/images/tafm/tafm-fleet-van.jpg"
     },
     "hero-headquarters": {
-      "alt": "EntireFM headquarters at dusk, illuminated signage along the building facade",
+      "alt": "TAFM headquarters at dusk, illuminated signage along the building facade",
       "source": "a642cbea-b3d4-4ab3-9e2c-652172921bb8.png",
       "widths": {
-        "900": "/images/editorial/entirefm-hero-headquarters-900w.webp",
-        "1280": "/images/editorial/entirefm-hero-headquarters-1280w.webp",
-        "1920": "/images/editorial/entirefm-hero-headquarters-1920w.webp",
-        "2560": "/images/editorial/entirefm-hero-headquarters-2560w.webp"
+        "900": "/images/tafm/tafm-hero-building.jpg",
+        "1280": "/images/tafm/tafm-hero-building.jpg",
+        "1920": "/images/tafm/tafm-hero-building.jpg",
+        "2560": "/images/tafm/tafm-hero-building.jpg"
       },
-      "src": "/images/editorial/entirefm-hero-headquarters-2560w.webp"
+      "src": "/images/tafm/tafm-hero-building.jpg"
     },
     "headquarters-exterior": {
-      "alt": "EntireFM branded signage on a modern commercial building exterior at dusk",
+      "alt": "TAFM branded signage on a modern commercial building exterior at dusk",
       "source": "EntireFM 01.png",
       "widths": {
-        "800": "/images/editorial/entirefm-headquarters-exterior-800w.webp",
-        "1200": "/images/editorial/entirefm-headquarters-exterior-1200w.webp",
-        "2000": "/images/editorial/entirefm-headquarters-exterior-2000w.webp"
+        "800": "/images/tafm/tafm-hero-building.jpg",
+        "1200": "/images/tafm/tafm-hero-building.jpg",
+        "2000": "/images/tafm/tafm-hero-building.jpg"
       },
-      "src": "/images/editorial/entirefm-headquarters-exterior-2000w.webp"
+      "src": "/images/tafm/tafm-hero-building.jpg"
     },
     "reception": {
-      "alt": "EntireFM branded reception area inside a commercial building",
+      "alt": "TAFM branded reception area inside a commercial building",
       "source": "0c21ecde-cc89-4509-951a-5d9d65a7a8be.png",
       "widths": {
-        "800": "/images/editorial/entirefm-reception-800w.webp",
-        "1200": "/images/editorial/entirefm-reception-1200w.webp",
-        "2000": "/images/editorial/entirefm-reception-2000w.webp"
+        "800": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
+        "1200": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
+        "2000": "/images/tafm/tafm-commercial-reception-cleaning.jpg"
       },
-      "src": "/images/editorial/entirefm-reception-2000w.webp"
+      "src": "/images/tafm/tafm-commercial-reception-cleaning.jpg"
     },
     "corporate-corridor": {
-      "alt": "EntireFM branding along modern commercial office corridor and directory sign",
+      "alt": "TAFM branding along modern commercial office corridor and directory sign",
       "source": "entirefm-corporate-corridor.jpg",
       "widths": {
-        "800": "/images/editorial/entirefm-corporate-corridor-800w.webp",
-        "1200": "/images/editorial/entirefm-corporate-corridor-1200w.webp",
-        "2000": "/images/editorial/entirefm-corporate-corridor-2000w.webp"
+        "800": "/images/tafm/tafm-atrium-corridor.jpg",
+        "1200": "/images/tafm/tafm-atrium-corridor.jpg",
+        "2000": "/images/tafm/tafm-atrium-corridor.jpg"
       },
-      "src": "/images/editorial/entirefm-corporate-corridor-2000w.webp"
+      "src": "/images/tafm/tafm-atrium-corridor.jpg"
     },
     "totem-headquarters": {
-      "alt": "EntireFM illuminated corporate totem signage outside a modern commercial facility at dusk",
+      "alt": "TAFM illuminated corporate totem signage outside a modern commercial facility at dusk",
       "source": "entirefm-totem-headquarters.jpg",
       "widths": {
-        "800": "/images/editorial/entirefm-totem-headquarters-800w.webp",
-        "1200": "/images/editorial/entirefm-totem-headquarters-1200w.webp",
-        "2000": "/images/editorial/entirefm-totem-headquarters-2000w.webp"
+        "800": "/images/tafm/tafm-facade-detail.jpg",
+        "1200": "/images/tafm/tafm-facade-detail.jpg",
+        "2000": "/images/tafm/tafm-facade-detail.jpg"
       },
-      "src": "/images/editorial/entirefm-totem-headquarters-2000w.webp"
+      "src": "/images/tafm/tafm-facade-detail.jpg"
     },
     "london-aerial-poster": {
       "alt": "Aerial view over London at dusk, with Tower Bridge and the Thames",
@@ -590,7 +590,7 @@
       "src": "/images/editorial/entirefm-london-aerial-poster-2560w.webp"
     },
     "rope-access-bmu": {
-      "alt": "EntireFM IRATA-certified rope access technician performing high-level building maintenance on a commercial façade",
+      "alt": "TAFM IRATA-certified rope access technician performing high-level building maintenance on a commercial façade",
       "source": "services/working-at-height/hero-rope-access.png",
       "widths": {
         "800": "/images/services/working-at-height/hero-rope-access.png",
@@ -600,14 +600,14 @@
       "src": "/images/services/working-at-height/hero-rope-access.png"
     },
     "commercial-cleaning": {
-      "alt": "EntireFM commercial workplace hygiene and corporate office cleaning",
+      "alt": "TAFM commercial workplace hygiene and corporate office cleaning",
       "source": "entire facilities management cleaning reception.png",
       "widths": {
-        "800": "/images/editorial/entirefm-reception-800w.webp",
-        "1200": "/images/editorial/entirefm-reception-1200w.webp",
-        "2000": "/images/editorial/entirefm-reception-2000w.webp"
+        "800": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
+        "1200": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
+        "2000": "/images/tafm/tafm-commercial-reception-cleaning.jpg"
       },
-      "src": "/images/editorial/entirefm-reception-2000w.webp"
+      "src": "/images/tafm/tafm-commercial-reception-cleaning.jpg"
     }
   }
 }

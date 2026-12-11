@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SUPPLIER OPPORTUNITIES & ALLOCATION STORE (System A)
+ * TAFM SUPPLIER OPPORTUNITIES & ALLOCATION STORE (System A)
  * ==============================================================
  * Manages contractor opportunities marketplace, competitive quotes,
  * tender invitations, supplier responses, awards, and operating availability.
@@ -38,7 +38,7 @@ function isUuid(val: string): boolean {
 
 function getOwnerFilter(supplierId: string): string {
   return isUuid(supplierId)
-    ? `organisation_id=eq.${supplierId}`
+    ? `organisation_id=eq.${encodeURIComponent(supplierId)}`
     : `supplier_org_id=eq.${encodeURIComponent(supplierId)}`;
 }
 

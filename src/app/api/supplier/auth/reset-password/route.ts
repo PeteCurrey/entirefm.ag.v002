@@ -2,7 +2,7 @@
  * POST /api/supplier/auth/reset-password
  * =======================================
  * Updates a user's password in Supabase Auth using the active recovery session token.
- * EntireFM does NOT store or hash the new password.
+ * TAFM does NOT store or hash the new password.
  */
 
 import { NextResponse } from 'next/server';

@@ -67,7 +67,7 @@ const FABRIC_STEPS = [
     step: 5,
     title: 'Technical Desk Review',
     description:
-      'EntireFM conducts due diligence on your trade craftsmanship qualifications, dust-control RAMS, and health & safety documentation.',
+      'TAFM conducts due diligence on your trade craftsmanship qualifications, dust-control RAMS, and health & safety documentation.',
     badge: 'Step 5',
   },
   {
@@ -85,14 +85,14 @@ export default function FabricMaintenanceContractorPage() {
     '@graph': [
       {
         '@type': 'Service',
-        '@id': 'https://www.entirefm.com/contractors/fabric-maintenance#service',
+        '@id': 'https://www.tafm.co.uk/contractors/fabric-maintenance#service',
         name: 'Commercial Fabric Maintenance Contractor Network',
         serviceType: 'Facilities Management Commercial Building Fabric Contractor Onboarding & Work Allocation',
         description: config.metaDescription,
         provider: {
           '@type': 'Organization',
-          name: 'EntireFM',
-          url: 'https://www.entirefm.com',
+          name: 'TAFM',
+          url: 'https://www.tafm.co.uk',
         },
         areaServed: {
           '@type': 'Country',
@@ -103,22 +103,22 @@ export default function FabricMaintenanceContractorPage() {
           price: '95',
           priceCurrency: 'GBP',
           description: 'Annual Contractor Network Membership (£95+VAT/year)',
-          url: 'https://www.entirefm.com/contractors/join',
+          url: 'https://www.tafm.co.uk/contractors/join',
         },
       },
       {
         '@type': 'BreadcrumbList',
-        '@id': 'https://www.entirefm.com/contractors/fabric-maintenance#breadcrumb',
+        '@id': 'https://www.tafm.co.uk/contractors/fabric-maintenance#breadcrumb',
         itemListElement: config.breadcrumbs.map((crumb, idx) => ({
           '@type': 'ListItem',
           position: idx + 1,
           name: crumb.name,
-          item: `https://www.entirefm.com${crumb.url}`,
+          item: `https://www.tafm.co.uk${crumb.url}`,
         })),
       },
       {
         '@type': 'FAQPage',
-        '@id': 'https://www.entirefm.com/contractors/fabric-maintenance#faq',
+        '@id': 'https://www.tafm.co.uk/contractors/fabric-maintenance#faq',
         mainEntity: config.faqs.map((faq) => ({
           '@type': 'Question',
           name: faq.question,
@@ -162,7 +162,7 @@ export default function FabricMaintenanceContractorPage() {
 
         {/* 2. QUICK ANSWER */}
         {config.quickSummary && (
-          <section className="py-12 bg-[#FAFAF8] border-b border-slate-200">
+          <section className="py-12 bg-[#FBFBFA] border-b border-slate-200">
             <div className="container-custom">
               <ContractorQuickAnswer
                 question={config.quickSummary.question}
@@ -188,9 +188,9 @@ export default function FabricMaintenanceContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-xs">
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <DoorClosed className="w-5 h-5 text-[#EA580C]" />
+                  <DoorClosed className="w-5 h-5 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">Statutory Fire Door Auditing &amp; Remedials</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -198,7 +198,7 @@ export default function FabricMaintenanceContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Layers className="w-5 h-5 text-blue-500" />
                 </div>
@@ -208,7 +208,7 @@ export default function FabricMaintenanceContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Hammer className="w-5 h-5 text-emerald-500" />
                 </div>
@@ -218,7 +218,7 @@ export default function FabricMaintenanceContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Wrench className="w-5 h-5 text-amber-500" />
                 </div>
@@ -228,9 +228,9 @@ export default function FabricMaintenanceContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Paintbrush className="w-5 h-5 text-purple-500" />
+                  <Paintbrush className="w-5 h-5 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">Plasterwork, Drylining &amp; Commercial Re-Decoration</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -238,7 +238,7 @@ export default function FabricMaintenanceContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Building2 className="w-5 h-5 text-rose-500" />
                 </div>
@@ -267,7 +267,7 @@ export default function FabricMaintenanceContractorPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-xs">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Building2 className="w-4 h-4 text-[#EA580C]" />
+                  <Building2 className="w-4 h-4 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Grade-A Corporate Offices</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -291,13 +291,13 @@ export default function FabricMaintenanceContractorPage() {
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Logistics Hubs &amp; Industrial Warehouses</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
-                  Sectional loading bay door repairs, forklift impact protection bollards, metal cladding sheet replacement, and concrete expansion joint mastic resealing, often working alongside our <Link href="/contractors/roofing" className="text-[#EA580C] underline font-medium">commercial roofing contractors</Link>.
+                  Sectional loading bay door repairs, forklift impact protection bollards, metal cladding sheet replacement, and concrete expansion joint mastic resealing, often working alongside our <Link href="/contractors/roofing" className="text-[#FF7A00] underline font-medium">commercial roofing contractors</Link>.
                 </p>
               </div>
 
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <ShieldCheck className="w-4 h-4 text-purple-500" />
+                  <ShieldCheck className="w-4 h-4 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Educational &amp; Healthcare Estates</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -321,7 +321,7 @@ export default function FabricMaintenanceContractorPage() {
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Multi-Tenanted Business Parks</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
-                  Managing landlord common areas, dividing partitions, tenant dilapidation remedials, and external perimeter repairs, interfacing cleanly with our <Link href="/contractors/electrical" className="text-[#EA580C] underline font-medium">commercial electrical contractors</Link> for integrated containment.
+                  Managing landlord common areas, dividing partitions, tenant dilapidation remedials, and external perimeter repairs, interfacing cleanly with our <Link href="/contractors/electrical" className="text-[#FF7A00] underline font-medium">commercial electrical contractors</Link> for integrated containment.
                 </p>
               </div>
             </div>
@@ -342,7 +342,7 @@ export default function FabricMaintenanceContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs font-light">
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
                     <ClipboardCheck className="w-5 h-5 text-emerald-400" />
@@ -353,7 +353,7 @@ export default function FabricMaintenanceContractorPage() {
                   </div>
                 </div>
                 <p className="text-slate-700 leading-relaxed">
-                  Scheduled systematically in accordance with <Link href="/contractor-resources/facilities-management/what-is-ppm" className="text-[#EA580C] underline font-medium">SFG20 building fabric standards</Link> to identify progressive wear, maintain statutory fire compartmentation, and eliminate minor defects before they escalate.
+                  Scheduled systematically in accordance with <Link href="/contractor-resources/facilities-management/what-is-ppm" className="text-[#FF7A00] underline font-medium">SFG20 building fabric standards</Link> to identify progressive wear, maintain statutory fire compartmentation, and eliminate minor defects before they escalate.
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-2">
@@ -371,10 +371,10 @@ export default function FabricMaintenanceContractorPage() {
                 </ul>
               </div>
 
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
-                    <AlertTriangle className="w-5 h-5 text-[#EA580C]" />
+                    <AlertTriangle className="w-5 h-5 text-[#FF7A00]" />
                   </span>
                   <div>
                     <h3 className="text-lg font-semibold text-slate-900">Reactive Fabric Repairs</h3>
@@ -386,15 +386,15 @@ export default function FabricMaintenanceContractorPage() {
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Urgent reactive attendance aligned with individual work order priority targets to secure premises, board glazing, or make building fabric safe.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Rapid sourcing and replacement of commercial ironmongery, emergency panic bolts, and heavy-duty floor spring closers.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Comprehensive photographic close-out documentation evidencing completed repairs and compliance restoration before invoicing.</span>
                   </li>
                 </ul>
@@ -434,8 +434,8 @@ export default function FabricMaintenanceContractorPage() {
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 text-xs font-light">
               <div className="space-y-6">
-                <div className="border-l-2 border-[#EA580C] pl-5 space-y-1.5">
-                  <span className="text-[11px] font-mono font-semibold text-[#EA580C] uppercase tracking-wider">
+                <div className="border-l-2 border-[#FF7A00] pl-5 space-y-1.5">
+                  <span className="text-[11px] font-mono font-semibold text-[#FF7A00] uppercase tracking-wider">
                     SPECIFICATION 01 // STATUTORY COMPARTMENTATION
                   </span>
                   <h3 className="text-base font-semibold text-slate-900">Fire Door Regulatory Precision</h3>
@@ -515,24 +515,24 @@ export default function FabricMaintenanceContractorPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs font-light">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
-                <div className="flex items-center gap-2 text-[#EA580C] font-semibold text-sm">
+                <div className="flex items-center gap-2 text-[#FF7A00] font-semibold text-sm">
                   <ShieldCheck className="w-5 h-5" />
                   <span>Insurance Cover Expectations</span>
                 </div>
                 <p className="text-slate-500 text-[11px]">
-                  EntireFM&apos;s network admission requirements include £5m Public Liability and £10m Employers&apos; Liability cover. Individual client frameworks or estates may specify additional or different insurance requirements depending on the nature and scale of the work:
+                  TAFM&apos;s network admission requirements include £5m Public Liability and £10m Employers&apos; Liability cover. Individual client frameworks or estates may specify additional or different insurance requirements depending on the nature and scale of the work:
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Public Liability:</strong> £5,000,000 network admission baseline; £10,000,000 frequently specified by clients for major commercial portfolios.</span>
                   </li>
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Employers Liability:</strong> £10,000,000 statutory requirement for all workforce personnel.</span>
                   </li>
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Height &amp; Hot Works Endorsement:</strong> Policy coverage extending to access equipment and thermal tooling where applicable.</span>
                   </li>
                 </ul>
@@ -603,10 +603,10 @@ export default function FabricMaintenanceContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs font-light">
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
-                    <FileCheck className="w-5 h-5 text-[#EA580C]" />
+                    <FileCheck className="w-5 h-5 text-[#FF7A00]" />
                   </span>
                   <div>
                     <h3 className="text-lg font-semibold text-slate-900">Task-Specific Method Statements &amp; Dust Controls</h3>
@@ -614,25 +614,25 @@ export default function FabricMaintenanceContractorPage() {
                   </div>
                 </div>
                 <p className="text-slate-700 leading-relaxed">
-                  Every building fabric intervention on commercial property requires clear step-by-step method statements. Whether adjusting fire doors or repairing a suspended ceiling grid, facilities teams inspect the sequence of work before issuing permits. Review our comprehensive guide on <Link href="/contractor-resources/rams/what-are-rams" className="text-[#EA580C] underline font-medium">what commercial RAMS are</Link>.
+                  Every building fabric intervention on commercial property requires clear step-by-step method statements. Whether adjusting fire doors or repairing a suspended ceiling grid, facilities teams inspect the sequence of work before issuing permits. Review our comprehensive guide on <Link href="/contractor-resources/rams/what-are-rams" className="text-[#FF7A00] underline font-medium">what commercial RAMS are</Link>.
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Clear method statements for fire door repairs detailing component certification and retention of fire resistance ratings.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Safe systems of work for ceiling void access, specifying PASMA-assembled mobile towers, fall-arrest harnesses, and step-ladder rules.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
-                    <span>Learn more in our guide on <Link href="/contractor-resources/rams/how-to-write-rams" className="text-[#EA580C] underline font-medium">how to write compliant commercial RAMS</Link>.</span>
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
+                    <span>Learn more in our guide on <Link href="/contractor-resources/rams/how-to-write-rams" className="text-[#FF7A00] underline font-medium">how to write compliant commercial RAMS</Link>.</span>
                   </li>
                 </ul>
               </div>
 
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
                     <ShieldCheck className="w-5 h-5 text-blue-500" />
@@ -652,7 +652,7 @@ export default function FabricMaintenanceContractorPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
-                    <span>Full compliance with <Link href="/contractor-resources/risk-assessments/what-is-a-risk-assessment" className="text-[#EA580C] underline font-medium">commercial risk assessment standards</Link>, documenting barrier cordoning around active work areas.</span>
+                    <span>Full compliance with <Link href="/contractor-resources/risk-assessments/what-is-a-risk-assessment" className="text-[#FF7A00] underline font-medium">commercial risk assessment standards</Link>, documenting barrier cordoning around active work areas.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
@@ -663,7 +663,7 @@ export default function FabricMaintenanceContractorPage() {
             </div>
 
             {/* Professional Responsibility Note */}
-            <div className="rounded-sm border border-slate-200 bg-[#FAFAF8] p-5 text-xs text-slate-500 font-light leading-relaxed max-w-4xl mx-auto text-center">
+            <div className="rounded-sm border border-slate-200 bg-[#FBFBFA] p-5 text-xs text-slate-500 font-light leading-relaxed max-w-4xl mx-auto text-center">
               <strong className="text-slate-800 font-semibold">Professional Competency Notice:</strong> Site-specific RAMS, method statements, and control measures must always be prepared, reviewed, and signed off by the contractor&apos;s own qualified competent persons to reflect the specific site, task, equipment, and operational risks.
             </div>
           </div>
@@ -674,7 +674,7 @@ export default function FabricMaintenanceContractorPage() {
           <div className="container-custom space-y-12">
             <ContractorStepByStep
               eyebrow="ONBOARDING ROADMAP"
-              title="How EntireFM's Contractor Network Works"
+              title="How TAFM's Contractor Network Works"
               subtitle="A clear, structured, and transparent process for putting your commercial building fabric business forward."
               steps={FABRIC_STEPS}
               columns={2}
@@ -686,7 +686,7 @@ export default function FabricMaintenanceContractorPage() {
                 Transparent Operating Proposition
               </p>
               <p>
-                Membership provides access to EntireFM&apos;s approved supplier framework, compliance management tools, and consideration for relevant commercial work orders. Membership does not guarantee contract awards or minimum work volumes.
+                Membership provides access to TAFM&apos;s approved supplier framework, compliance management tools, and consideration for relevant commercial work orders. Membership does not guarantee contract awards or minimum work volumes.
               </p>
             </div>
           </div>
@@ -698,17 +698,17 @@ export default function FabricMaintenanceContractorPage() {
             <div className="max-w-3xl space-y-3">
               <span className="eyebrow eyebrow-light">BUSINESS VALUE</span>
               <h2 className="text-3xl sm:text-4xl font-extralight text-slate-900 tracking-tight leading-tight">
-                Why Building Fabric Contractors Join EntireFM
+                Why Building Fabric Contractors Join TAFM
               </h2>
               <p className="text-sm font-light text-slate-600 leading-relaxed">
-                Joining the EntireFM Contractor Network positions your carpentry, joinery, and building fabric firm as an approved supplier for commercial facilities management requirements:
+                Joining the TAFM Contractor Network positions your carpentry, joinery, and building fabric firm as an approved supplier for commercial facilities management requirements:
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-xs font-light">
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2.5">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Building2 className="w-4 h-4 text-[#EA580C]" />
+                  <Building2 className="w-4 h-4 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Commercial Frameworks</h3>
                 <p className="text-slate-600 leading-relaxed">
@@ -716,7 +716,7 @@ export default function FabricMaintenanceContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2.5">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <ShieldCheck className="w-4 h-4 text-emerald-500" />
                 </div>
@@ -726,7 +726,7 @@ export default function FabricMaintenanceContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2.5">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Clock className="w-4 h-4 text-blue-500" />
                 </div>
@@ -736,9 +736,9 @@ export default function FabricMaintenanceContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2.5">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <FileCheck className="w-4 h-4 text-purple-500" />
+                  <FileCheck className="w-4 h-4 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Streamlined Admin</h3>
                 <p className="text-slate-600 leading-relaxed">
@@ -778,7 +778,7 @@ export default function FabricMaintenanceContractorPage() {
           <ContractorConversionBanner
             eyebrow="APPLY TO JOIN"
             title="Put Your Fabric Maintenance Business Forward for Commercial FM Work"
-            description="Join the EntireFM Contractor Network. Complete the online intake, submit your compliance details, and access commercial facilities management opportunities across the UK. £95+VAT annual membership payable upon application submission."
+            description="Join the TAFM Contractor Network. Complete the online intake, submit your compliance details, and access commercial facilities management opportunities across the UK. £95+VAT annual membership payable upon application submission."
             primaryCtaLabel="Join Contractor Network (£95/yr)"
             primaryCtaHref="/contractors/join"
             secondaryCtaLabel="Find Out How FM Work Works"

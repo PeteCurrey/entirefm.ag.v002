@@ -7,14 +7,14 @@ import { getJobListings } from '@/server/jobs/jobs-store';
 import { PRODUCTION_CANONICAL_HOST } from '@/config/site';
 
 export const metadata: Metadata = {
-  title: 'FM Employers & Recruiting Organisations | FIND — EntireFM',
+  title: { absolute: 'FM Employers & Recruiting Organisations | FIND — TAFM' },
   description:
     'Discover organisations actively employing facilities management and property engineering professionals across the UK. Grounded in verified database listings.',
   alternates: {
     canonical: `${PRODUCTION_CANONICAL_HOST}/lobby/find/employers`,
   },
   openGraph: {
-    title: 'FM Employers & Recruiting Organisations | FIND — EntireFM',
+    title: 'FM Employers & Recruiting Organisations | FIND — TAFM',
     description:
       'Organisations actively recruiting facilities management and property professionals across the UK.',
     url: `${PRODUCTION_CANONICAL_HOST}/lobby/find/employers`,

@@ -4,7 +4,7 @@ import { evaluateSupplierHardGates } from '../src/server/allocation/allocation-e
 
 async function runPhase1bRTruthSealTestSuite() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER MARKETING PHASE 1B-R TRUTH SEAL SUITE     ');
+  console.log('  TAFM SUPPLIER MARKETING PHASE 1B-R TRUTH SEAL SUITE     ');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   // Test 1: Canonical Pricing Model Source of Truth

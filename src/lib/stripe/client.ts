@@ -1,8 +1,8 @@
 /**
- * ENTIREFM STRIPE CLIENT & CHECKOUT INFRASTRUCTURE
+ * TAFM STRIPE CLIENT & CHECKOUT INFRASTRUCTURE
  * =================================================
  * Secure server-side Stripe SDK initialization and helpers for
- * the EntireFM Supplier Membership annual payment (£95 + VAT = £114.00).
+ * the TAFM Supplier Membership annual payment (£95 + VAT = £114.00).
  *
  * COMMERCIAL MODEL: One membership. £95 + VAT / year.
  * All pricing is resolved from SUPPLIER_MEMBERSHIP — never from client input.
@@ -24,7 +24,7 @@ export function getStripeClient(): Stripe {
       apiVersion: '2025-02-24.acacia' as any,
       typescript: true,
       appInfo: {
-        name: 'EntireFM Supplier Platform',
+        name: 'TAFM Supplier Platform',
         version: '3.0.0',
       },
     });
@@ -44,7 +44,7 @@ export interface CreateMembershipCheckoutParams {
 }
 
 /**
- * Creates a Stripe Checkout Session for the EntireFM Supplier Membership.
+ * Creates a Stripe Checkout Session for the TAFM Supplier Membership.
  *
  * CANONICAL PRICE: £95 + 20% VAT = £114.00 (11,400 pence).
  * This is resolved server-side only — never trust client-supplied amounts.

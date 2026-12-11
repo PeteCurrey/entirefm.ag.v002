@@ -28,7 +28,7 @@ export function EnquiryForm({
   pageType = 'commercial-service',
   sector = 'Commercial Property',
   headline = 'Tell Us What You Need',
-  subheadline = 'Give us a little information about your estate or requirement and the right member of the EntireFM team will review it.',
+  subheadline = 'Give us a little information about your estate or requirement and the right member of the TAFM team will review it.',
   ctaText = 'Send Enquiry',
   badgeText = 'Commercial Enquiry',
   variant = 'light',
@@ -214,7 +214,7 @@ export function EnquiryForm({
             isLight ? 'text-slate-600' : 'text-slate-300'
           }`}
         >
-          Thank you. Your enquiry has been submitted to EntireFM. An operations director or regional technical manager will review your estate requirements promptly.
+          Thank you. Your enquiry has been submitted to TAFM. An operations director or regional technical manager will review your estate requirements promptly.
         </p>
 
         {enquiryId && (

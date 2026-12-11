@@ -33,7 +33,7 @@ const PILLARS: SustainabilityPillar[] = [
     name: 'Scope 3 Carbon & Fleet Decarbonisation',
     badge: 'EMISSION REDUCTION // ROUTE LOGISTICS',
     tagline: 'Optimising engineer dispatch radiuses and transitioning to electric service fleets.',
-    description: 'Up to 70% of supply chain carbon emissions stem from vehicle transit. EntireFM prioritises regional dispatch within 30 miles to eliminate unnecessary travel mileage and champions EV fleet adoption.',
+    description: 'Up to 70% of supply chain carbon emissions stem from vehicle transit. TAFM prioritises regional dispatch within 30 miles to eliminate unnecessary travel mileage and champions EV fleet adoption.',
     icon: Truck,
     keyInitiatives: [
       'Intelligent CAFM geospatial clustering to eliminate cross-county travel',
@@ -81,7 +81,7 @@ const PILLARS: SustainabilityPillar[] = [
     name: 'Asset Energy Efficiency & Optimization',
     badge: 'BUILDING PERFORMANCE // BMS OPTIMISATION',
     tagline: 'Tuning building plant to minimize kWh consumption and carbon intensity.',
-    description: 'Suppliers are EntireFM’s front-line energy champions. Our maintenance regimes focus on heat exchanger efficiency, VFD inverter optimization, and BMS setpoint tuning.',
+    description: 'Suppliers are TAFM’s front-line energy champions. Our maintenance regimes focus on heat exchanger efficiency, VFD inverter optimization, and BMS setpoint tuning.',
     icon: Sun,
     keyInitiatives: [
       'SFG20 seasonal chiller condenser descaling and boiler burner tuning',
@@ -89,7 +89,7 @@ const PILLARS: SustainabilityPillar[] = [
       'LED lighting retrofit surveys conducted alongside statutory EICR testing',
       'BMS deadband optimization to prevent simultaneous heating and cooling',
     ],
-    metricsTarget: 'Average 12% energy reduction on plantrooms following EntireFM planned maintenance',
+    metricsTarget: 'Average 12% energy reduction on plantrooms following TAFM planned maintenance',
     reportingRequirement: 'Energy defect and optimization opportunities logged directly in CAFM worksheets',
   },
 ];
@@ -109,7 +109,7 @@ export function SustainabilityFramework() {
             Our Four Pillars of Sustainable Partner Delivery
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-            EntireFM is committed to driving Scope 3 carbon reduction, circular engineering, and measurable social value across all UK managed client estates.
+            TAFM is committed to driving Scope 3 carbon reduction, circular engineering, and measurable social value across all UK managed client estates.
           </p>
         </div>
 

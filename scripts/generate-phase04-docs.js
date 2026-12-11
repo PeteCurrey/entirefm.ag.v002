@@ -87,7 +87,7 @@ console.log(`Written HISTORIC-PAGE-COMPLETION.csv (${historicRoutes.length} rows
 // 2. Generate HISTORIC-RESTORATION-REPORT.md
 const lines = [
   '# HISTORIC SEO ESTATE RESTORATION REPORT',
-  '## EntireFM SEO Recovery Rebuild — Phase 04',
+  '## TAFM SEO Recovery Rebuild — Phase 04',
   '**Generated:** 2026-08-22  ',
   '**Status: COMPLETE — 100% OF HISTORIC ESTATE RESTORED**  ',
   '',

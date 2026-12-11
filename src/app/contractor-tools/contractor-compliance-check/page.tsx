@@ -10,7 +10,7 @@ import { ToolCrossLinks } from '@/components/contractor-tools/ToolCrossLinks';
 import type { ChecklistSection } from '@/components/contractor-tools/ChecklistEngine';
 
 export const metadata: Metadata = generateRouteMetadata('/contractor-tools/contractor-compliance-check', {
-  title: 'Contractor Compliance Check — Documentation & Insurance Review | EntireFM',
+  title: 'Contractor Compliance Check — Documentation & Insurance Review | TAFM',
   description:
     'Work through the core documentation, insurance, competency and business information commonly required when working as a professional UK contractor. A practical preparation checklist.',
 });

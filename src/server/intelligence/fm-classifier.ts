@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — FM TAXONOMY CLASSIFIER & RELEVANCE GATE
+ * TAFM LIVE INTELLIGENCE PLATFORM — FM TAXONOMY CLASSIFIER & RELEVANCE GATE
  * ==============================================================================
  * Evaluates candidate statutory updates, regulatory notices, procurement awards,
  * and news items against a multi-dimensional FM Relevance Gate.

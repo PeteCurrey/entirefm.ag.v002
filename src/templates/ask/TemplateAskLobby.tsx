@@ -37,7 +37,7 @@ const EXAMPLE_PROMPTS = [
   'Show me open HVAC maintenance tenders in London.',
   'What do I need to know about F-gas quotas if I manage chillers?',
   'What is the standard testing interval for commercial EICRs?',
-  'What tools does EntireFM have for contract mobilisation?',
+  'What tools does TAFM have for contract mobilisation?',
   'Who won the recent major public sector cleaning contracts?',
 ];
 
@@ -204,11 +204,11 @@ export function TemplateAskLobby() {
                     onClick={() => setMode('deep_research')}
                     className={`px-3 py-1.5 text-xs font-medium uppercase tracking-wider rounded-[4px] transition-colors flex items-center gap-1.5 ${
                       mode === 'deep_research'
-                        ? 'bg-purple-900 text-white font-medium'
+                        ? 'bg-brand-carbon text-white font-medium'
                         : 'text-neutral-600 hover:text-neutral-900 hover:bg-neutral-100'
                     }`}
                   >
-                    <Sparkles className="w-3 h-3 text-purple-300" />
+                    <Sparkles className="w-3 h-3 text-brand-electric-bright" />
                     <span>Deep Research</span>
                   </button>
                 </div>
@@ -305,7 +305,7 @@ export function TemplateAskLobby() {
                       type="button"
                       onClick={handleDownloadPdf}
                       className="inline-flex items-center gap-1.5 text-xs text-neutral-600 hover:text-neutral-900 transition-colors"
-                      title="Download EntireFM Branded PDF Report"
+                      title="Download TAFM Branded PDF Report"
                     >
                       <Download className="w-3.5 h-3.5" />
                       <span>Download PDF</span>
@@ -342,7 +342,7 @@ export function TemplateAskLobby() {
               {answer.researchStages && (
                 <div className="bg-neutral-50 border border-neutral-200/80 p-4 rounded-[6px] space-y-2.5">
                   <div className="text-[10px] uppercase tracking-widest text-neutral-400 font-semibold flex items-center gap-1.5">
-                    <Layers className="w-3 h-3 text-purple-700" />
+                    <Layers className="w-3 h-3 text-brand-electric-ink" />
                     <span>Research Execution Pipeline</span>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-normal">
@@ -351,7 +351,7 @@ export function TemplateAskLobby() {
                         {stage.status === 'completed' ? (
                           <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                         ) : stage.status === 'running' ? (
-                          <RotateCw className="w-3.5 h-3.5 text-purple-600 animate-spin shrink-0" />
+                          <RotateCw className="w-3.5 h-3.5 text-brand-electric-ink animate-spin shrink-0" />
                         ) : stage.status === 'failed' ? (
                           <AlertCircle className="w-3.5 h-3.5 text-rose-600 shrink-0" />
                         ) : (
@@ -510,20 +510,20 @@ export function TemplateAskLobby() {
 
               {/* Upgrade to Deep Research Banner (If in Quick Ask Mode) */}
               {answer.mode === 'ask' && answer.isGrounded && (
-                <div className="bg-purple-500/5 border border-purple-500/20 p-5 rounded-[6px] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div className="bg-brand-electric/5 border border-brand-electric/20 p-5 rounded-[6px] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div className="space-y-1">
-                    <h4 className="text-xs font-semibold text-purple-950 flex items-center gap-1.5">
-                      <Sparkles className="w-3.5 h-3.5 text-purple-600" />
+                    <h4 className="text-xs font-semibold text-brand-electric-ink flex items-center gap-1.5">
+                      <Sparkles className="w-3.5 h-3.5 text-brand-electric-ink" />
                       <span>Need a comprehensive multi-source investigation?</span>
                     </h4>
-                    <p className="text-[11px] font-light text-purple-900/80">
+                    <p className="text-[11px] font-light text-brand-electric-ink/80">
                       Upgrade this question into a full Deep Research Report covering statutory primary law, technical standards, and procurement benchmarks.
                     </p>
                   </div>
                   <button
                     type="button"
                     onClick={handleDeepResearchUpgrade}
-                    className="px-5 py-2.5 bg-purple-900 hover:bg-purple-800 text-white text-xs uppercase tracking-wider rounded-[4px] transition-colors shrink-0 font-medium shadow-sm"
+                    className="px-5 py-2.5 bg-brand-carbon hover:bg-brand-indigo text-white text-xs uppercase tracking-wider rounded-[4px] transition-colors shrink-0 font-medium shadow-sm"
                   >
                     Deep Research This &rarr;
                   </button>

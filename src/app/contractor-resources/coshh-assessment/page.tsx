@@ -20,7 +20,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = generateRouteMetadata("/contractor-resources/coshh-assessment", {
-  title: "COSHH Assessment Guide for Contractors UK | EntireFM",
+  title: "COSHH Assessment Guide for Contractors UK | TAFM",
   description:
     "Complete contractor guide to COSHH assessments (Control of Substances Hazardous to Health Regulations 2002). Chemical safety, Safety Data Sheets (SDS), exposure limits, ventilation, and storage.",
 });
@@ -99,9 +99,9 @@ export default function CoshhAssessmentGuidePage() {
                     { n: "07", t: "Prepare Emergency & Spill Procedures", d: "Eyewash stations, chemical spill kits, neutralising agents, and evacuation routes." },
                     { n: "08", t: "Inform, Instruct & Train Operatives", d: "Ensure technicians understand GHS hazard pictograms, SDS sheets, and PPE donning/doffing." },
                   ].map((p) => (
-                    <div key={p.n} className="p-4 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-1">
+                    <div key={p.n} className="p-4 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-1">
                       <div className="flex items-center gap-2">
-                        <span className="font-mono text-xs font-bold text-[#EA580C]">{p.n}</span>
+                        <span className="font-mono text-xs font-bold text-[#FF7A00]">{p.n}</span>
                         <h4 className="text-xs sm:text-sm font-semibold text-slate-900">{p.t}</h4>
                       </div>
                       <p className="text-[11.5px] text-slate-600 font-light leading-relaxed">{p.d}</p>
@@ -150,7 +150,7 @@ export default function CoshhAssessmentGuidePage() {
 
                 <div className="p-4 bg-white border border-slate-200 rounded-sm shadow-xs space-y-2">
                   <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
-                    <AlertTriangle className="w-4 h-4 text-purple-600" />
+                    <AlertTriangle className="w-4 h-4 text-brand-electric-ink" />
                     <span>4. Ingestion (Swallowing)</span>
                   </div>
                   <p className="text-xs text-slate-600 font-light leading-relaxed">
@@ -166,11 +166,11 @@ export default function CoshhAssessmentGuidePage() {
         <div className="container-wide">
           <ContractorPortalCtaCard
             headline="Store your COSHH sheets &amp; safety policies digitally."
-            description="EntireFM's Contractor Platform gives UK trade contractors a centralised Document Vault to store chemical safety data sheets, COSHH assessments, and trade accreditations with automated 90/60/30-day renewal alerts."
+            description="TAFM's Contractor Platform gives UK trade contractors a centralised Document Vault to store chemical safety data sheets, COSHH assessments, and trade accreditations with automated 90/60/30-day renewal alerts."
             bulletPoints={[
               "Centralised digital Document Vault for SDS and COSHH assessments",
               "Attach chemical safety sheets directly to digital work orders & RAMS",
-              "Automatic verification against EntireFM's commercial supplier standards",
+              "Automatic verification against TAFM's commercial supplier standards",
               "All-inclusive supplier membership (£95/yr) with fair work dispatch eligibility",
             ]}
             primaryBtnText="Explore Document Vault in Portal"

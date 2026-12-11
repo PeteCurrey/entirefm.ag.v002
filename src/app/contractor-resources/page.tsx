@@ -27,7 +27,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = generateRouteMetadata("/contractor-resources", {
-  title: "Contractor Resources | RAMS, Templates & Compliance Guides | EntireFM",
+  title: "Contractor Resources | RAMS, Templates & Compliance Guides | TAFM",
   description:
     "Practical guidance, downloadable templates and compliance frameworks for UK contractors. RAMS, risk assessments, method statements, COSHH, and FM supply chain standards.",
 });
@@ -189,7 +189,7 @@ const CATEGORIES = [
         title: "How to Get Facilities Management Work",
         href: "/contractor-resources/winning-work/how-to-get-facilities-management-work",
         badge: "GROWTH",
-        desc: "Commercial procurement, SSIP accreditations, managing agent panels, and joining EntireFM.",
+        desc: "Commercial procurement, SSIP accreditations, managing agent panels, and joining TAFM.",
       },
       {
         title: "Method Statement Template",
@@ -257,7 +257,7 @@ const CATEGORIES = [
       {
         title: "Digital Job Packs & Work Order Dispatch",
         href: "/suppliers/membership#platform-overview",
-        desc: "How EntireFM connects work instructions, site access notes, and completion evidence.",
+        desc: "How TAFM connects work instructions, site access notes, and completion evidence.",
         badge: "OPERATIONS",
       },
       {
@@ -282,7 +282,7 @@ const CATEGORIES = [
         badge: "CALCULATOR",
       },
       {
-        title: "Joining the EntireFM Supplier Network",
+        title: "Joining the TAFM Supplier Network",
         href: "/suppliers/membership",
         desc: "Supplier Platform membership (£95/yr): operating system, document vault, and work eligibility.",
         badge: "MEMBERSHIP",
@@ -293,9 +293,9 @@ const CATEGORIES = [
 
 const HUB_FAQS = [
   {
-    question: "Why does EntireFM provide free contractor resources and templates?",
+    question: "Why does TAFM provide free contractor resources and templates?",
     answer:
-      "EntireFM works with specialist contractors across the UK. Supplying clear, professional frameworks for RAMS, risk assessments, and compliance helps elevate standards across the entire supply chain. High-quality documentation protects engineers on site and ensures commercial clients receive audit-ready records.",
+      "TAFM works with specialist contractors across the UK. Supplying clear, professional frameworks for RAMS, risk assessments, and compliance helps elevate standards across the entire supply chain. High-quality documentation protects engineers on site and ensures commercial clients receive audit-ready records.",
   },
   {
     question: "Can I download and use these templates for my own business?",
@@ -308,9 +308,9 @@ const HUB_FAQS = [
       "No generic template can guarantee statutory compliance on its own. Templates provide a professional structural baseline, but you must assess actual site risks, operative competencies, equipment suitability, and client-specific requirements for every job.",
   },
   {
-    question: "What is the EntireFM Contractor Platform?",
+    question: "What is the TAFM Contractor Platform?",
     answer:
-      "The EntireFM Contractor Platform is a dedicated digital operating environment for UK contractors. For £95+VAT/year, members receive an integrated compliance dashboard, document vault with automated 90/60/30-day expiry tracking, FM-specific RAMS builder, workforce competency matrix, business calculators, and eligibility for applicable work across EntireFM's client portfolio.",
+      "The TAFM Contractor Platform is a dedicated digital operating environment for UK contractors. For £95+VAT/year, members receive an integrated compliance dashboard, document vault with automated 90/60/30-day expiry tracking, FM-specific RAMS builder, workforce competency matrix, business calculators, and eligibility for applicable work across TAFM's client portfolio.",
   },
 ];
 
@@ -328,7 +328,7 @@ export default function ContractorResourcesHubPage() {
       <main id="main" className="flex-grow">
         {/* HERO */}
         <ContractorResourceHero
-          eyebrow="ENTIREFM CONTRACTOR KNOWLEDGE BASE"
+          eyebrow="TAFM CONTRACTOR KNOWLEDGE BASE"
           title="Contractor Resources"
           subtitle="Practical guidance, templates and compliance frameworks."
           intro="Practical guidance, downloadable templates and compliance resources to help UK contractors manage RAMS, risk assessments, documentation and commercial FM work professionally."
@@ -351,8 +351,8 @@ export default function ContractorResourcesHubPage() {
                   <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 pb-5">
                     <div className="space-y-2 max-w-2xl">
                       <div className="flex items-center gap-2">
-                        <Icon className="w-4 h-4 text-[#EA580C]" />
-                        <span className="text-[10px] font-bold uppercase tracking-widest text-[#EA580C]">
+                        <Icon className="w-4 h-4 text-[#FF7A00]" />
+                        <span className="text-[10px] font-bold uppercase tracking-widest text-[#FF7A00]">
                           {cat.eyebrow}
                         </span>
                       </div>
@@ -375,13 +375,13 @@ export default function ContractorResourcesHubPage() {
                       <Link
                         key={art.href}
                         href={art.href}
-                        className="bg-[#FAFAF8] border border-slate-200 rounded-sm p-6 space-y-3 shadow-xs hover:-translate-y-1 hover:border-[#EA580C]/50 hover:bg-white hover:shadow-card transition-all group flex flex-col justify-between"
+                        className="bg-[#FBFBFA] border border-slate-200 rounded-sm p-6 space-y-3 shadow-xs hover:-translate-y-1 hover:border-[#FF7A00]/50 hover:bg-white hover:shadow-card transition-all group flex flex-col justify-between"
                       >
                         <div className="space-y-2.5">
                           <span className="inline-block text-[9.5px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-xs bg-white border border-slate-200 text-slate-700">
                             {art.badge}
                           </span>
-                          <h3 className="text-base font-semibold text-slate-900 group-hover:text-[#EA580C] transition-colors leading-snug">
+                          <h3 className="text-base font-semibold text-slate-900 group-hover:text-[#FF7A00] transition-colors leading-snug">
                             {art.title}
                           </h3>
                           <p className="text-xs text-slate-600 font-light leading-relaxed">
@@ -389,7 +389,7 @@ export default function ContractorResourcesHubPage() {
                           </p>
                         </div>
 
-                        <div className="pt-3 border-t border-slate-200/60 flex items-center justify-between text-xs font-medium text-[#EA580C]">
+                        <div className="pt-3 border-t border-slate-200/60 flex items-center justify-between text-xs font-medium text-[#FF7A00]">
                           <span>Read Full Resource</span>
                           <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                         </div>
@@ -411,7 +411,7 @@ export default function ContractorResourcesHubPage() {
               "Centralised Document Vault with automated 90/60/30-day renewal alerts",
               "Integrated RAMS builder with site controls and digital operative sign-offs",
               "Direct work order dispatch, photographic evidence & purchase order tracking",
-              "Verified supply chain partner status within EntireFM's commercial network (£95/yr)",
+              "Verified supply chain partner status within TAFM's commercial network (£95/yr)",
             ]}
             primaryBtnText="Explore the Contractor Portal"
             primaryBtnHref="/suppliers/membership#platform-overview"
@@ -423,7 +423,7 @@ export default function ContractorResourcesHubPage() {
         {/* FAQ ACCORDION */}
         <ContractorFaqAccordion
           title="Contractor Resources &amp; Platform FAQs"
-          subtitle="Answers to common questions regarding template use, statutory compliance, and EntireFM contractor membership."
+          subtitle="Answers to common questions regarding template use, statutory compliance, and TAFM contractor membership."
           faqs={HUB_FAQS}
         />
       </main>

@@ -18,7 +18,7 @@ export function PhysicalToDigitalBridge() {
       num: '01',
       actor: 'Authorised Client',
       role: 'Property & FM Leaders',
-      action: 'Logs reactive defect or schedules term PPM directly in EntireCAFM with pre-set spending limits.',
+      action: 'Logs reactive defect or schedules term PPM directly in TAFM CAFM with pre-set spending limits.',
       icon: Building2,
     },
     {
@@ -67,7 +67,7 @@ export function PhysicalToDigitalBridge() {
             The screen is only half the operation.
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-            EntireCAFM does not exist in isolation. It is the proprietary digital central nervous system of an established national facilities management engineering company with hundreds of engineers, specialist fleet vehicles, and millions of square feet under management.
+            TAFM CAFM does not exist in isolation. It is the proprietary digital central nervous system of an established national facilities management engineering company with hundreds of engineers, specialist fleet vehicles, and millions of square feet under management.
           </p>
         </div>
 
@@ -105,8 +105,8 @@ export function PhysicalToDigitalBridge() {
           {/* Left Column: Real-World Engineering Photo */}
           <div className="lg:col-span-6 relative aspect-[16/10] overflow-hidden rounded-sm border border-slate-200 shadow-sm">
             <Image
-              src="/images/editorial/entirefm-hvac-refrigerant-check-2000w.webp"
-              alt="EntireFM senior engineering technician conducting chiller plant inspection with calibrated diagnostic tools"
+              src="/images/tafm/tafm-refrigerant-gauges.jpg"
+              alt="TAFM senior engineering technician conducting chiller plant inspection with calibrated diagnostic tools"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover object-center"
@@ -127,7 +127,7 @@ export function PhysicalToDigitalBridge() {
               Real engineers. Real plantrooms. Verified statutory governance.
             </h3>
             <p className="text-xs sm:text-sm text-slate-600 font-light leading-relaxed">
-              When a chiller fails at 02:00 or a statutory fire damper inspection is due, software alone cannot fix the problem. EntireFM provides the certified technicians, Gas Safe engineers, NICEIC electricians, and emergency response vehicles required to keep buildings operational.
+              When a chiller fails at 02:00 or a statutory fire damper inspection is due, software alone cannot fix the problem. TAFM provides the certified technicians, Gas Safe engineers, NICEIC electricians, and emergency response vehicles required to keep buildings operational.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">

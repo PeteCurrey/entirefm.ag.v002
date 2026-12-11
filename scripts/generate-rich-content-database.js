@@ -56,11 +56,11 @@ function generateRouteContent(route) {
   const name = p === '/' ? 'Home' : p.replace(/^\//, '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
 
   // Base defaults (will be fully overridden by route matches)
-  let title = `${name} | Entire FM`;
-  let metaDescription = `Entire FM delivers professional facilities management services across the UK. Single-source delivery, statutory compliance, and dedicated client management.`;
+  let title = `${name} | TAFM`;
+  let metaDescription = `TAFM delivers professional facilities management services across the UK. Single-source delivery, statutory compliance, and dedicated client management.`;
   let h1 = name;
   let eyebrow = 'Facilities Management & Building Engineering';
-  let heroIntro = `Entire Facilities Management provides professional, single-source facilities services for commercial, industrial, and multi-site estates across the UK.`;
+  let heroIntro = `Total Assured Facilities Management provides professional, single-source facilities services for commercial, industrial, and multi-site estates across the UK.`;
   let heroDescription = `Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.`;
   
   let capabilities = [];
@@ -78,7 +78,7 @@ function generateRouteContent(route) {
   // 1. CORE HARD FM & SPECIALIST SERVICES
   // ═══════════════════════════════════════════════════════════════════════════
   if (p === '/mechanical-electrical') {
-    title = 'Mechanical & Electrical Engineering Contractors | M&E Services | Entire FM';
+    title = 'Mechanical & Electrical Engineering Contractors | M&E Services | TAFM';
     metaDescription = 'Specialist commercial Mechanical & Electrical (M&E) engineering contractors. Power distribution, switchgear, HVAC, lighting compliance, and reactive support.';
     h1 = 'Mechanical & Electrical (M&E) Engineering Contractors';
     eyebrow = 'Hard FM & Building Engineering';
@@ -94,7 +94,7 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Total Mechanical & Electrical Asset Lifecycle Care',
-        body: 'EntireFM acts as the primary M&E contractor for commercial property owners, managing agents, and facility directors. Our multi-skilled engineering teams take complete responsibility for building services, ensuring continuous operational availability, statutory safety certification, and optimized energy efficiency.',
+        body: 'TAFM acts as the primary M&E contractor for commercial property owners, managing agents, and facility directors. Our multi-skilled engineering teams take complete responsibility for building services, ensuring continuous operational availability, statutory safety certification, and optimized energy efficiency.',
         bullets: [
           'Full statutory compliance management with digital certification via our CAFM portal',
           'Direct engineering delivery model reducing sub-contractor markups and response delays',
@@ -104,16 +104,16 @@ function generateRouteContent(route) {
       },
       {
         heading: 'Reactive Engineering & Breakdown Support',
-        body: 'When critical plant fails, building operations stop. EntireFM operates a central technical operations desk coordinating engineer dispatch for power outages, HVAC failures, boiler breakdowns, and water leaks across all UK operational regions.'
+        body: 'When critical plant fails, building operations stop. TAFM operates a central technical operations desk coordinating engineer dispatch for power outages, HVAC failures, boiler breakdowns, and water leaks across all UK operational regions.'
       }
     ];
     faqs = [
-      { question: 'What is included in an EntireFM Mechanical & Electrical contract?', answer: 'Our M&E contracts cover electrical distribution, emergency lighting, commercial gas, heating plant, air conditioning, ventilation, water hygiene, access control, and reactive callout support.' },
+      { question: 'What is included in a TAFM Mechanical & Electrical contract?', answer: 'Our M&E contracts cover electrical distribution, emergency lighting, commercial gas, heating plant, air conditioning, ventilation, water hygiene, access control, and reactive callout support.' },
       { question: 'How do you ensure our building complies with UK statutory regulations?', answer: 'Our engineers conduct required periodic inspections (EICR, gas safety certificates, emergency lighting discharge audits) and log digital compliance records directly into your portal.' },
       { question: 'Do you offer emergency response for critical M&E asset failures?', answer: 'Yes. Our central helpdesk coordinates engineer dispatch for contracted sites nationwide.' }
     ];
   } else if (p === '/hvac-contractor') {
-    title = 'Commercial HVAC Contractor | Heating, Ventilation & Air Conditioning | Entire FM';
+    title = 'Commercial HVAC Contractor | Heating, Ventilation & Air Conditioning | TAFM';
     metaDescription = 'Specialist commercial HVAC contractor providing heating, ventilation, VRV/VRF air conditioning maintenance, F-Gas compliance, and TM44 inspections nationwide.';
     h1 = 'Commercial HVAC Contractor — Heating, Ventilation & Air Conditioning';
     eyebrow = 'Climate & Environmental Engineering';
@@ -129,7 +129,7 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Specialist Climate Engineering for Commercial Estates',
-        body: 'Maintaining optimal indoor environmental quality, temperature stability, and energy efficiency requires specialist HVAC expertise. EntireFM provides planned preventative maintenance and reactive engineering for offices, retail centres, healthcare facilities, and industrial manufacturing plants.',
+        body: 'Maintaining optimal indoor environmental quality, temperature stability, and energy efficiency requires specialist HVAC expertise. TAFM provides planned preventative maintenance and reactive engineering for offices, retail centres, healthcare facilities, and industrial manufacturing plants.',
         bullets: [
           'Engineers equipped with electronic refrigerant recovery and leak detection equipment',
           'Planned filter and belt maintenance schedules preventing premature compressor and motor burnouts',
@@ -143,7 +143,7 @@ function generateRouteContent(route) {
       { question: 'How frequently should commercial air handling units (AHUs) be serviced?', answer: 'We recommend quarterly inspections for commercial AHUs to change filters, inspect drive belts, sanitize coils, and verify airflow volumes to ensure healthy indoor air quality.' }
     ];
   } else if (p === '/ppm') {
-    title = 'Planned Preventative Maintenance (PPM) | Structured Building Care | Entire FM';
+    title = 'Planned Preventative Maintenance (PPM) | Structured Building Care | TAFM';
     metaDescription = 'Strategic Planned Preventative Maintenance (PPM) contracts. Protect building assets, ensure statutory compliance, and eliminate breakdown costs across UK commercial portfolios.';
     h1 = 'Planned Preventative Maintenance (PPM) Contracts';
     eyebrow = 'Strategic Asset Management';
@@ -157,14 +157,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Preventative Maintenance vs Costly Reactive Failure',
-        body: 'Unplanned plant breakdowns disrupt business operations, alienate tenants, and cost significantly more than structured maintenance. EntireFM builds bespoke PPM schedules tailored to your building usage, equipment age, and statutory obligations.'
+        body: 'Unplanned plant breakdowns disrupt business operations, alienate tenants, and cost significantly more than structured maintenance. TAFM builds bespoke PPM schedules tailored to your building usage, equipment age, and statutory obligations.'
       }
     ];
     faqs = [
       { question: 'What assets should be included in a commercial PPM schedule?', answer: 'A comprehensive PPM schedule covers HVAC, heating, electrical switchboards, emergency lighting, fire safety, water hygiene, automated doors, drainage pumps, and external roof/gutter fabric.' }
     ];
   } else if (p === '/plumbing-gas') {
-    title = 'Commercial Plumbing & Gas Services | Plant Room Maintenance | Entire FM';
+    title = 'Commercial Plumbing & Gas Services | Plant Room Maintenance | TAFM';
     metaDescription = 'Commercial plumbing and gas engineering services across the UK. Boiler room maintenance, gas safety certification, water heaters, and pipework distribution.';
     h1 = 'Commercial Plumbing & Gas Engineering Services';
     eyebrow = 'Building Services Engineering';
@@ -179,14 +179,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Reliable Gas & Water Infrastructure for Commercial Premises',
-        body: 'Commercial plumbing and gas systems require strict regulatory compliance and preventative maintenance to prevent business disruption, flooding, and health hazards. EntireFM manages all commercial pipework, heating plant, and sanitary infrastructure with qualified engineers.'
+        body: 'Commercial plumbing and gas systems require strict regulatory compliance and preventative maintenance to prevent business disruption, flooding, and health hazards. TAFM manages all commercial pipework, heating plant, and sanitary infrastructure with qualified engineers.'
       }
     ];
     faqs = [
       { question: 'Do commercial boilers require annual statutory gas safety checks?', answer: 'Yes. All non-domestic gas appliances and pipework must undergo annual safety checks and soundness testing by certified engineers to comply with the Gas Safety (Installation and Use) Regulations.' }
     ];
   } else if (p === '/fire-emergency-systems' || p === '/safety-critical-emergency-systems') {
-    title = 'Fire & Emergency Safety Systems | Life Safety Maintenance | Entire FM';
+    title = 'Fire & Emergency Safety Systems | Life Safety Maintenance | TAFM';
     metaDescription = 'Statutory maintenance for commercial fire alarm systems, emergency lighting, smoke vents, and safety-critical infrastructure across UK properties.';
     h1 = 'Fire & Life Safety Emergency Systems Maintenance';
     eyebrow = 'Life Safety & Compliance';
@@ -200,14 +200,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Uncompromising Life Safety Compliance',
-        body: 'Building safety legislation places strict legal duties on dutyholders to maintain fire and life safety systems in working order. EntireFM coordinates all required testing regimes, records digital logbooks, and provides immediate rectification for detected faults.'
+        body: 'Building safety legislation places strict legal duties on dutyholders to maintain fire and life safety systems in working order. TAFM coordinates all required testing regimes, records digital logbooks, and provides immediate rectification for detected faults.'
       }
     ];
     faqs = [
       { question: 'How often must commercial fire alarms be inspected?', answer: 'Commercial fire alarms require weekly user testing by building staff and periodic quarterly/bi-annual inspection by qualified engineers under BS 5839 standards.' }
     ];
   } else if (p === '/gates-barriers') {
-    title = 'Automated Gates & Vehicle Barriers | Perimeter Access | Entire FM';
+    title = 'Automated Gates & Vehicle Barriers | Perimeter Access | TAFM';
     metaDescription = 'Planned maintenance and force testing for automated gates, rising arm barriers, turnstiles, and bollards. Statutory safety compliance across commercial premises.';
     h1 = 'Automated Gates, Barriers & Perimeter Access Control';
     eyebrow = 'Perimeter Security & Automation';
@@ -221,14 +221,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Safety Regulations for Powered Gates and Vehicle Barriers',
-        body: 'Automated gates and barriers are classified as machinery and carry strict legal maintenance requirements under the Supply of Machinery (Safety) Regulations. EntireFM ensures all safety sensors, anti-crush devices, and physical mechanisms remain compliant and safe.'
+        body: 'Automated gates and barriers are classified as machinery and carry strict legal maintenance requirements under the Supply of Machinery (Safety) Regulations. TAFM ensures all safety sensors, anti-crush devices, and physical mechanisms remain compliant and safe.'
       }
     ];
     faqs = [
       { question: 'Are automated gate safety inspections a legal requirement?', answer: 'Yes. Commercial property owners have a statutory duty under the Health and Safety at Work Act to ensure automated gates undergo regular maintenance and force testing by competent engineers.' }
     ];
   } else if (p === '/building-maintenance') {
-    title = 'Commercial Building Fabric Maintenance | Property Repairs | Entire FM';
+    title = 'Commercial Building Fabric Maintenance | Property Repairs | TAFM';
     metaDescription = 'Comprehensive commercial building fabric maintenance. Internal and external property repairs, roofing, carpentry, glazing, ceilings, and multi-trade works.';
     h1 = 'Commercial Building Fabric Maintenance & Repairs';
     eyebrow = 'Building Fabric Services';
@@ -242,14 +242,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Preserving Asset Quality Through Proactive Fabric Care',
-        body: 'Neglected building fabric leads to water ingress, accelerated wear, and higher dilapidation liabilities. EntireFM provides multi-trade fabric maintenance that keeps commercial properties secure, weather-tight, and visually pristine.'
+        body: 'Neglected building fabric leads to water ingress, accelerated wear, and higher dilapidation liabilities. TAFM provides multi-trade fabric maintenance that keeps commercial properties secure, weather-tight, and visually pristine.'
       }
     ];
     faqs = [
       { question: 'Do you offer multi-trade reactive maintenance for commercial buildings?', answer: 'Yes. Our fabric maintenance fleet handles joinery, plumbing, plastering, glazing, roofing, and painting under a single service desk.' }
     ];
   } else if (p === '/drainage-services') {
-    title = 'Commercial Drainage Services | CCTV Surveys & Jetting | Entire FM';
+    title = 'Commercial Drainage Services | CCTV Surveys & Jetting | TAFM';
     metaDescription = 'Commercial drainage maintenance across the UK. CCTV drain surveys, high-pressure water jetting, grease trap emptying, pump station servicing, and blockage clearance.';
     h1 = 'Commercial Drainage Services & CCTV Surveys';
     eyebrow = 'Drainage Engineering';
@@ -263,14 +263,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Proactive Commercial Drainage Management',
-        body: 'Drainage failures cause immediate operational stoppage, foul smells, and environmental health penalties. EntireFM keeps commercial drainage networks flowing freely with scheduled preventative servicing and rapid emergency clearance.'
+        body: 'Drainage failures cause immediate operational stoppage, foul smells, and environmental health penalties. TAFM keeps commercial drainage networks flowing freely with scheduled preventative servicing and rapid emergency clearance.'
       }
     ];
     faqs = [
       { question: 'What is included in a commercial CCTV drain survey report?', answer: 'Our CCTV survey reports include high-definition video footage, structural defect logs, pipe gradient analysis, and prioritized repair recommendations.' }
     ];
   } else if (p === '/water-treatment-chlorination') {
-    title = 'Water Treatment & Legionella Control | Tank Chlorination | Entire FM';
+    title = 'Water Treatment & Legionella Control | Tank Chlorination | TAFM';
     metaDescription = 'Commercial water hygiene and Legionella compliance services. ACoP L8 risk assessments, water tank chlorination, temperature monitoring, and sampling.';
     h1 = 'Water Hygiene, Treatment & Legionella Compliance';
     eyebrow = 'Water Safety Compliance';
@@ -284,14 +284,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Ensuring Safe Water Systems Across Commercial Estates',
-        body: 'Building operators have legal obligations under the Health and Safety at Work Act to control the risk of Legionella bacteria in water systems. EntireFM delivers complete water management programs with full digital compliance audit trails.'
+        body: 'Building operators have legal obligations under the Health and Safety at Work Act to control the risk of Legionella bacteria in water systems. TAFM delivers complete water management programs with full digital compliance audit trails.'
       }
     ];
     faqs = [
       { question: 'How frequently must cold water storage tanks be inspected?', answer: 'Cold water storage tanks must undergo annual visual inspection for sediment, biofilm, and thermal stratification under ACoP L8 guidelines, with cleaning required if contamination is found.' }
     ];
   } else if (p === '/waste-management') {
-    title = 'Commercial Waste Management & Recycling Services | Entire FM';
+    title = 'Commercial Waste Management & Recycling Services | TAFM';
     metaDescription = 'Sustainable commercial waste management solutions across the UK. General waste, dry mixed recycling, hazardous waste, and compactor maintenance.';
     h1 = 'Commercial Waste Management & Recycling Services';
     eyebrow = 'Environmental & Waste Services';
@@ -305,14 +305,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Streamlined Waste Logistics for Business Estates',
-        body: 'Effective waste management reduces service charge costs, improves site tidiness, and fulfills environmental obligations. EntireFM audits your waste streams and implements efficient collection schedules that optimize recycling rates.'
+        body: 'Effective waste management reduces service charge costs, improves site tidiness, and fulfills environmental obligations. TAFM audits your waste streams and implements efficient collection schedules that optimize recycling rates.'
       }
     ];
     faqs = [
       { question: 'What is a Waste Duty of Care document?', answer: 'Under the Environmental Protection Act, businesses must produce Waste Transfer Notes documenting that their waste is transferred to licensed carriers and disposed of legally.' }
     ];
   } else if (p === '/aerial-drone-building-inspection') {
-    title = 'Aerial Drone Building Inspections | High-Level Surveys | Entire FM';
+    title = 'Aerial Drone Building Inspections | High-Level Surveys | TAFM';
     metaDescription = 'Commercial drone building inspections and roof surveys across the UK. High-resolution imaging, thermal anomaly detection, and safe high-reach assessments.';
     h1 = 'Aerial Drone Building Inspections & Roof Surveys';
     eyebrow = 'Specialist High-Reach Surveys';
@@ -326,14 +326,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Safe, Cost-Effective High-Level Building Assessments',
-        body: 'Inspecting commercial roofs traditionally requires expensive access equipment, road permits, and working at height risks. EntireFM uses drone surveys to capture comprehensive structural imagery in hours rather than days.'
+        body: 'Inspecting commercial roofs traditionally requires expensive access equipment, road permits, and working at height risks. TAFM uses drone surveys to capture comprehensive structural imagery in hours rather than days.'
       }
     ];
     faqs = [
       { question: 'Are drone building inspections compliant with UK aviation regulations?', answer: 'Yes. All our drone operations are carried out under CAA-compliant operational risk assessments with licensed commercial operators.' }
     ];
   } else if (p === '/hot-tub-relocation') {
-    title = 'Commercial Spa & Hot Tub Relocation Services | Entire FM';
+    title = 'Commercial Spa & Hot Tub Relocation Services | TAFM';
     metaDescription = 'Specialist commercial hot tub and spa relocation services. Precision crane lifts, transport, disconnection, and reconnection across the UK.';
     h1 = 'Commercial Spa & Hot Tub Relocation Services';
     eyebrow = 'Specialist Plant Relocation';
@@ -347,14 +347,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Expert Handling for Heavy Commercial Spa Assets',
-        body: 'Moving large hot tubs and commercial swim spas requires specialist lifting equipment, heavy transport, and qualified electrical disconnection. EntireFM provides complete turnkey relocation services with full insurance coverage.'
+        body: 'Moving large hot tubs and commercial swim spas requires specialist lifting equipment, heavy transport, and qualified electrical disconnection. TAFM provides complete turnkey relocation services with full insurance coverage.'
       }
     ];
     faqs = [
       { question: 'Can a hot tub be lifted over a building with a crane?', answer: 'Yes. We utilize compact truck-mounted cranes and mobile cranes to lift hot tubs over rooftops, boundary walls, and into courtyard gardens safely.' }
     ];
   } else if (p === '/concierge-services' || p === '/caretaker') {
-    title = 'Corporate Concierge & On-Site Caretaker Services | Entire FM';
+    title = 'Corporate Concierge & On-Site Caretaker Services | TAFM';
     metaDescription = 'Professional corporate concierge and dedicated on-site caretakers for commercial offices, residential developments, and business parks.';
     h1 = 'Corporate Concierge & On-Site Caretaking Services';
     eyebrow = 'Workplace & Facility Support';
@@ -368,7 +368,7 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Elevating Tenant Experience and Building Management',
-        body: 'Having a dependable on-site presence ensures that minor building issues are resolved before they escalate, visitors receive a premium welcome, and contractors are supervised effectively. EntireFM delivers vetted, trained concierge and caretaking personnel.'
+        body: 'Having a dependable on-site presence ensures that minor building issues are resolved before they escalate, visitors receive a premium welcome, and contractors are supervised effectively. TAFM delivers vetted, trained concierge and caretaking personnel.'
       }
     ];
     faqs = [
@@ -380,7 +380,7 @@ function generateRouteContent(route) {
   // 2. SECTOR-SPECIFIC BESPOKE MODULES (ALL 37 SECTORS COVERED)
   // ═══════════════════════════════════════════════════════════════════════════
   else if (p.includes('retail') || p === '/retail-facilities-management') {
-    title = 'Retail Facilities Management | High-Footfall FM Services | Entire FM';
+    title = 'Retail Facilities Management | High-Footfall FM Services | TAFM';
     metaDescription = 'Specialist retail facilities management for shopping centres, high-street chains, and retail parks. Out-of-hours maintenance, customer hygiene, and HVAC care.';
     h1 = 'Retail Facilities Management & Store Maintenance';
     eyebrow = 'Sector Specialist Scope';
@@ -394,14 +394,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Protecting Footfall, Brand Presentation & Trading Continuity',
-        body: 'Retail environments demand high uptime and immaculate visual standards. A failure in climate control or washroom plumbing directly harms customer dwell time and sales. EntireFM provides multi-site retail maintenance with dedicated account managers and rapid reactive support.'
+        body: 'Retail environments demand high uptime and immaculate visual standards. A failure in climate control or washroom plumbing directly harms customer dwell time and sales. TAFM provides multi-site retail maintenance with dedicated account managers and rapid reactive support.'
       }
     ];
     faqs = [
       { question: 'Can retail maintenance works be scheduled outside store trading hours?', answer: 'Yes. The vast majority of our retail engineering and deep cleaning works are carried out early morning or overnight to ensure zero impact on shoppers.' }
     ];
   } else if (p.includes('industrial') || p === '/industrial-facilities-management') {
-    title = 'Industrial Facilities Management | Factory & Plant Maintenance | Entire FM';
+    title = 'Industrial Facilities Management | Factory & Plant Maintenance | TAFM';
     metaDescription = 'Specialist industrial facilities management for manufacturing plants, factories, and engineering works. High-bay maintenance, power distribution, and shutdown services.';
     h1 = 'Industrial Facilities Management & Manufacturing Plant Maintenance';
     eyebrow = 'Industrial Sector Scope';
@@ -415,14 +415,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Engineered for Heavy Manufacturing and Continuous Production',
-        body: 'Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. EntireFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards.'
+        body: 'Industrial environments present unique health, safety, and operational challenges. Unplanned plant stoppages result in massive financial losses. TAFM provides rigorous PPM schedules, machinery interface maintenance, and strict adherence to industrial safety standards.'
       }
     ];
     faqs = [
       { question: 'Do your engineers have experience working in active manufacturing environments?', answer: 'Yes. Our industrial engineering teams are fully trained in lock-out/tag-out (LOTO) procedures, permit-to-work systems, and working around active automated production lines.' }
     ];
   } else if (p.includes('logistics') || p.includes('warehouse') || p === '/logistics-facilities-management' || p === '/warehouse-facilities-management') {
-    title = 'Logistics & Warehouse Facilities Management | Distribution FM | Entire FM';
+    title = 'Logistics & Warehouse Facilities Management | Distribution FM | TAFM';
     metaDescription = 'Total facilities management for distribution centres, warehouses, and logistics hubs. Dock levellers, high-bay lighting, slab maintenance, and roller shutters.';
     h1 = 'Logistics & Warehouse Facilities Management';
     eyebrow = 'Distribution & Logistics Scope';
@@ -436,14 +436,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Supporting 24/7 Logistics Throughput and Supply Chain Continuity',
-        body: 'Modern distribution networks operate around the clock. When a dock leveller fails or a shutter jams, lorries queue and delivery windows are missed. EntireFM delivers dependable planned maintenance and fast reactive repairs to keep logistics hubs operating.'
+        body: 'Modern distribution networks operate around the clock. When a dock leveller fails or a shutter jams, lorries queue and delivery windows are missed. TAFM delivers dependable planned maintenance and fast reactive repairs to keep logistics hubs operating.'
       }
     ];
     faqs = [
       { question: 'How frequently should warehouse dock levellers and doors be serviced?', answer: 'We recommend bi-annual safety servicing for loading bay equipment and roller shutters to maintain compliance with the Workplace (Health, Safety and Welfare) Regulations.' }
     ];
   } else if (p.includes('education') || p === '/education-facilities-management') {
-    title = 'Education Facilities Management | School & University FM | Entire FM';
+    title = 'Education Facilities Management | School & University FM | TAFM';
     metaDescription = 'Specialist facilities management for schools, colleges, and universities across the UK. DBS-vetted staff, term-time compliance, and holiday overhaul works.';
     h1 = 'Education Facilities Management & Campus Maintenance';
     eyebrow = 'Education Sector Scope';
@@ -457,14 +457,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Safe, Compliant Learning Environments for Students and Staff',
-        body: 'Educational institutions require absolute rigor in safeguarding, statutory compliance, and budget accountability. EntireFM works closely with school business leaders and estate directors to maintain safe, inspiring learning environments.'
+        body: 'Educational institutions require absolute rigor in safeguarding, statutory compliance, and budget accountability. TAFM works closely with school business leaders and estate directors to maintain safe, inspiring learning environments.'
       }
     ];
     faqs = [
       { question: 'Are your engineers and cleaning operatives DBS-checked?', answer: 'Yes. All personnel assigned to educational sites undergo Enhanced DBS screening and receive explicit safeguarding briefings prior to attending site.' }
     ];
   } else if (p.includes('healthcare') || p === '/healthcare-facilities-management') {
-    title = 'Healthcare Facilities Management | Medical & Clinic FM | Entire FM';
+    title = 'Healthcare Facilities Management | Medical & Clinic FM | TAFM';
     metaDescription = 'Specialist non-clinical facilities management for medical centres, private clinics, dental practices, and healthcare offices across the UK.';
     h1 = 'Healthcare Facilities Management & Clinic Maintenance';
     eyebrow = 'Healthcare Estate Scope';
@@ -478,14 +478,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Maintaining Safe, Hygienic Environments for Patient Care',
-        body: 'Healthcare buildings require heightened hygiene, clean indoor air, and flawless compliance documentation. EntireFM provides specialized non-clinical estate support tailored to medical practices and health centres.'
+        body: 'Healthcare buildings require heightened hygiene, clean indoor air, and flawless compliance documentation. TAFM provides specialized non-clinical estate support tailored to medical practices and health centres.'
       }
     ];
     faqs = [
       { question: 'Do you provide water safety compliance tailored to medical clinics?', answer: 'Yes. We deliver full ACoP L8 and HTM-aligned water hygiene monitoring, including temperature testing, scalding protection (TMVs), and microbiological sampling.' }
     ];
   } else if (p.includes('hotel') || p.includes('resort') || p === '/hotel-facilities-management') {
-    title = 'Hotel & Hospitality Facilities Management | Guest Experience FM | Entire FM';
+    title = 'Hotel & Hospitality Facilities Management | Guest Experience FM | TAFM';
     metaDescription = 'Discreet facilities management for hotels, resorts, and hospitality venues. 24/7 guest comfort maintenance, kitchen extraction, HVAC, and front-of-house care.';
     h1 = 'Hotel & Hospitality Facilities Management';
     eyebrow = 'Hospitality Sector Scope';
@@ -499,14 +499,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Flawless Guest Experiences Powered by Invisible Engineering',
-        body: 'In hospitality, maintenance issues directly affect online reviews and revenue. EntireFM operates around the clock to ensure plant runs quietly, public spaces look immaculate, and guest rooms remain comfortable.'
+        body: 'In hospitality, maintenance issues directly affect online reviews and revenue. TAFM operates around the clock to ensure plant runs quietly, public spaces look immaculate, and guest rooms remain comfortable.'
       }
     ];
     faqs = [
       { question: 'How do your engineers operate in live guest areas?', answer: 'Our hospitality teams work discreetly, adhering to strict noise curfews, smart dress standards, and service corridor routing to protect guest privacy.' }
     ];
   } else if (p.includes('arena') || p.includes('stadium') || p.includes('sport') || p === '/arena-facilities-management' || p === '/sport-centre-facilities-management') {
-    title = 'Arena & Stadium Facilities Management | Sports Venue FM | Entire FM';
+    title = 'Arena & Stadium Facilities Management | Sports Venue FM | TAFM';
     metaDescription = 'Total facilities management for sports stadiums, concert arenas, and leisure complexes. High-capacity cleaning, crowd safety systems, turnstiles, and pitch lighting.';
     h1 = 'Arena, Stadium & Sports Venue Facilities Management';
     eyebrow = 'Sports & Entertainment Scope';
@@ -520,14 +520,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Built for High-Capacity Crowds and High-Stakes Events',
-        body: 'Large venues require meticulous pre-event safety testing and rapid post-event turnaround. EntireFM coordinates engineering and cleaning armies that ensure stadiums are compliant before doors open and immaculate after the crowds depart.'
+        body: 'Large venues require meticulous pre-event safety testing and rapid post-event turnaround. TAFM coordinates engineering and cleaning armies that ensure stadiums are compliant before doors open and immaculate after the crowds depart.'
       }
     ];
     faqs = [
-      { question: 'Can EntireFM handle multi-day festival and tournament turnarounds?', answer: 'Yes. We deploy rotating 24-hour cleaning and engineering crews to maintain venue standards across multi-day sporting events and concerts.' }
+      { question: 'Can TAFM handle multi-day festival and tournament turnarounds?', answer: 'Yes. We deploy rotating 24-hour cleaning and engineering crews to maintain venue standards across multi-day sporting events and concerts.' }
     ];
   } else if (p.includes('managing-agent') || p.includes('property-manager') || p === '/property-manager-fm-services') {
-    title = 'Facilities Management for Managing Agents | Property Portfolios | Entire FM';
+    title = 'Facilities Management for Managing Agents | Property Portfolios | TAFM';
     metaDescription = 'Integrated facilities management tailored for commercial managing agents and institutional landlords. Digital compliance dashboards, service charge control, and tenant liaison.';
     h1 = 'Facilities Management for Commercial Managing Agents';
     eyebrow = 'Managing Agent Scope';
@@ -541,14 +541,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Empowering Managing Agents with Total Compliance Visibility',
-        body: 'Managing agents face constant pressure to protect asset value, reduce service charges, and satisfy tenant demands. EntireFM acts as your reliable delivery partner, taking direct responsibility for statutory compliance across your entire commercial portfolio.'
+        body: 'Managing agents face constant pressure to protect asset value, reduce service charges, and satisfy tenant demands. TAFM acts as your reliable delivery partner, taking direct responsibility for statutory compliance across your entire commercial portfolio.'
       }
     ];
     faqs = [
       { question: 'How do managing agents access compliance certificates and service records?', answer: 'All certificates, inspection sheets, and PPM records are instantly uploaded to our secure client CAFM portal for property managers to download 24/7.' }
     ];
   } else if (p.includes('residential') || p === '/residential-facilities-management') {
-    title = 'Residential Block Facilities Management | BTR & Estate FM | Entire FM';
+    title = 'Residential Block Facilities Management | BTR & Estate FM | TAFM';
     metaDescription = 'Facilities management for residential apartment blocks, Build-to-Rent (BTR) communities, and gated estates across the UK. Communal M&E, fire doors, and cleaning.';
     h1 = 'Residential Block & BTR Estate Facilities Management';
     eyebrow = 'Residential Sector Scope';
@@ -562,14 +562,14 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Protecting Resident Wellbeing and Estate Standards',
-        body: 'Residential estates require respectful, proactive care to maintain leaseholder satisfaction and building safety. EntireFM manages communal mechanical services, fire safety, and daily cleaning across modern residential portfolios.'
+        body: 'Residential estates require respectful, proactive care to maintain leaseholder satisfaction and building safety. TAFM manages communal mechanical services, fire safety, and daily cleaning across modern residential portfolios.'
       }
     ];
     faqs = [
       { question: 'How do you assist residential blocks with the Building Safety Act?', answer: 'We conduct required periodic checks on fire doors, smoke vents, emergency lighting, and maintain digital safety case files required under recent building safety regulations.' }
     ];
   } else if (p.includes('airport') || p.includes('transport') || p === '/airport-facilities-management' || p === '/transport-facilities-management') {
-    title = 'Airport & Transport Facilities Management | Transport Hubs | Entire FM';
+    title = 'Airport & Transport Facilities Management | Transport Hubs | TAFM';
     metaDescription = 'Specialist facilities management for airports, train stations, and transport hubs. Security-vetted engineering, passenger flow cleaning, and critical power.';
     h1 = 'Airport & Transport Hub Facilities Management';
     eyebrow = 'Transport Sector Scope';
@@ -583,11 +583,11 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'High-Security Operational Discipline for Transport Infrastructure',
-        body: 'Transport hubs must maintain uninterrupted passenger flow and adhere to strict aviation and rail safety regulations. EntireFM provides security-cleared personnel and rapid engineering support to maintain terminal operations.'
+        body: 'Transport hubs must maintain uninterrupted passenger flow and adhere to strict aviation and rail safety regulations. TAFM provides security-cleared personnel and rapid engineering support to maintain terminal operations.'
       }
     ];
     faqs = [
-      { question: 'Can EntireFM provide airside-cleared facilities staff for UK airports?', answer: 'Yes. We supply fully airside-badged and vetted engineering technicians and cleaning operatives for airport estate operations.' }
+      { question: 'Can TAFM provide airside-cleared facilities staff for UK airports?', answer: 'Yes. We supply fully airside-badged and vetted engineering technicians and cleaning operatives for airport estate operations.' }
     ];
   }
 
@@ -607,7 +607,7 @@ function generateRouteContent(route) {
     const cityName = isLondon ? 'London' : isManchester ? 'Manchester' : isBham ? 'Birmingham' : isLeeds ? 'Leeds' : isSheffield ? 'Sheffield' : isLincoln ? 'Lincoln' : isChesterfield ? 'Chesterfield' : isNottingham ? 'Nottingham' : 'Regional UK';
     const serviceType = p.includes('industrial-cleaning') ? 'Industrial Cleaning' : p.includes('commercial-cleaning') ? 'Commercial Cleaning' : p.includes('office-cleaning') ? 'Office Cleaning' : p.includes('pressure-washing') ? 'Pressure Washing & External Surface Care' : 'Contract Cleaning';
 
-    title = `${serviceType} ${cityName} | Commercial Specialist Services | Entire FM`;
+    title = `${serviceType} ${cityName} | Commercial Specialist Services | TAFM`;
     metaDescription = `Professional ${serviceType.toLowerCase()} across ${cityName} and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.`;
     h1 = `${serviceType} in ${cityName} & Surrounding Districts`;
     eyebrow = `${cityName} Regional Service Area`;
@@ -621,7 +621,7 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: `Reliable ${serviceType} Solutions Across ${cityName}`,
-        body: `Maintaining high workplace presentation and hygiene standards in ${cityName} requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers.`
+        body: `Maintaining high workplace presentation and hygiene standards in ${cityName} requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers.`
       }
     ];
     faqs = [
@@ -633,11 +633,11 @@ function generateRouteContent(route) {
   // 4. FALLBACK FOR OTHER SITES / ARTICLES / LEGAL
   // ═══════════════════════════════════════════════════════════════════════════
   else if (rt === 'legal') {
-    title = `${name} | Entire FM`;
-    metaDescription = `Official ${name.toLowerCase()} documentation and legal governance for EntireFM.`;
+    title = `${name} | TAFM`;
+    metaDescription = `Official ${name.toLowerCase()} documentation and legal governance for TAFM.`;
     h1 = name;
     eyebrow = 'Legal & Corporate Governance';
-    heroIntro = `Official statutory and corporate policies governing EntireFM operations, data privacy, and service delivery standards.`;
+    heroIntro = `Official statutory and corporate policies governing TAFM operations, data privacy, and service delivery standards.`;
     capabilities = [
       { name: 'Statutory Data Protection & GDPR', description: 'Strict compliance with UK GDPR and Data Protection Act 2018 standards.', tag: 'GDPR' },
       { name: 'Digital Service Accessibility', description: 'Ensuring digital portals and web documents meet WCAG 2.1 AA accessibility guidelines.', tag: 'Accessibility' },
@@ -645,19 +645,19 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: 'Corporate Transparency & Governance',
-        body: 'EntireFM operates under rigorous legal compliance frameworks ensuring transparent customer service and high ethical standards.'
+        body: 'TAFM operates under rigorous legal compliance frameworks ensuring transparent customer service and high ethical standards.'
       }
     ];
     faqs = [
-      { question: 'Who is the Data Protection Officer for EntireFM?', answer: 'Our Data Protection compliance team can be contacted directly at privacy@entirefm.com for any subject access or data inquiries.' }
+      { question: 'Who is the Data Protection Officer for TAFM?', answer: 'Our Data Protection compliance team can be contacted directly at privacy@tafm.co.uk for any subject access or data inquiries.' }
     ];
   } else {
     // High-quality contextual fallback
-    title = `${name} | Facilities Management & Engineering | Entire FM`;
+    title = `${name} | Facilities Management & Engineering | TAFM`;
     metaDescription = `Specialist commercial ${name.toLowerCase()} across the UK. Proactive maintenance, building engineering, statutory compliance, and dedicated client management.`;
     h1 = `${name} — Facilities Management & Engineering`;
     eyebrow = 'Commercial Estate Operations';
-    heroIntro = `Entire Facilities Management provides single-source ${name.toLowerCase()} for commercial property owners, managing agents, and industrial estates nationwide.`;
+    heroIntro = `Total Assured Facilities Management provides single-source ${name.toLowerCase()} for commercial property owners, managing agents, and industrial estates nationwide.`;
     capabilities = [
       { name: 'Planned Preventative Asset Care', description: `Structured maintenance schedules tailored to ${name.toLowerCase()} preserving building assets and preventing breakdowns.`, tag: 'Preventative Care' },
       { name: 'Statutory Compliance Record Keeping', description: 'Comprehensive digital logbooks, certificate management, and regular safety auditing across building services.', tag: 'Statutory Compliance' },
@@ -667,11 +667,11 @@ function generateRouteContent(route) {
     sections = [
       {
         heading: `Delivering Excellence in ${name}`,
-        body: `EntireFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability.`
+        body: `TAFM acts as the single-source facilities partner for clients requiring high standards, transparent delivery, and absolute compliance reliability.`
       }
     ];
     faqs = [
-      { question: `How does EntireFM deliver ${name.toLowerCase()} contracts?`, answer: `We assign dedicated contract managers, schedule proactive maintenance visits, and provide 24/7 helpdesk support for all contracted sites.` }
+      { question: `How does TAFM deliver ${name.toLowerCase()} contracts?`, answer: `We assign dedicated contract managers, schedule proactive maintenance visits, and provide 24/7 helpdesk support for all contracted sites.` }
     ];
   }
 
@@ -680,207 +680,207 @@ function generateRouteContent(route) {
   // Exact Route Specializations for 100% Title & H1 Uniqueness
   const uniqueMetadataMap = {
     '/arena-facilities-management': {
-      title: 'Arena Facilities Management | Entertainment Complex FM | Entire FM',
+      title: 'Arena Facilities Management | Entertainment Complex FM | TAFM',
       h1: 'Arena & Large Entertainment Complex Facilities Management'
     },
     '/sport-centre-facilities-management': {
-      title: 'Sports Centre & Leisure Facilities Management | Leisure FM | Entire FM',
+      title: 'Sports Centre & Leisure Facilities Management | Leisure FM | TAFM',
       h1: 'Sports Centre & Leisure Facilities Management'
     },
     '/facilities-management-for/sports-venue-facilities-management': {
-      title: 'Sports Venue Facilities Management | Athletics & Stadium FM | Entire FM',
+      title: 'Sports Venue Facilities Management | Athletics & Stadium FM | TAFM',
       h1: 'Sports Venue & Athletics Facilities Management'
     },
     '/facilities-management-for/stadium-%26-arena-facilities-management': {
-      title: 'Stadium & Arena Facilities Management | High-Capacity Venue FM | Entire FM',
+      title: 'Stadium & Arena Facilities Management | High-Capacity Venue FM | TAFM',
       h1: 'Stadium & Major Arena Facilities Management'
     },
     '/transport-facilities-management': {
-      title: 'Transport Facilities Management | Transit Hubs & Rail Terminals | Entire FM',
+      title: 'Transport Facilities Management | Transit Hubs & Rail Terminals | TAFM',
       h1: 'Transport Network & Interchange Facilities Management'
     },
     '/airport-facilities-management': {
-      title: 'Airport Facilities Management | Terminal & Airside Engineering | Entire FM',
+      title: 'Airport Facilities Management | Terminal & Airside Engineering | TAFM',
       h1: 'Airport & Aviation Terminal Facilities Management'
     },
     '/caretaker': {
-      title: 'On-Site Caretaker & Building Warden Services | Entire FM',
+      title: 'On-Site Caretaker & Building Warden Services | TAFM',
       h1: 'On-Site Caretaking & Building Warden Services'
     },
     '/concierge-services': {
-      title: 'Corporate Concierge & Front-of-House Reception Services | Entire FM',
+      title: 'Corporate Concierge & Front-of-House Reception Services | TAFM',
       h1: 'Corporate Concierge & Front-of-House Reception Services'
     },
     '/contract-cleaning-lincoln': {
-      title: 'Contract Cleaning Lincoln | Commercial Cleaning Contractors | Entire FM',
+      title: 'Contract Cleaning Lincoln | Commercial Cleaning Contractors | TAFM',
       h1: 'Contract Commercial Cleaning in Lincoln'
     },
     '/external-cleaning-lincoln': {
-      title: 'External Cleaning Lincoln | Cladding & Grounds Jet Washing | Entire FM',
+      title: 'External Cleaning Lincoln | Cladding & Grounds Jet Washing | TAFM',
       h1: 'External Grounds, Cladding & Pressure Cleaning in Lincoln'
     },
     '/contract-cleaning-london': {
-      title: 'Contract Cleaning London | Commercial Office & Estate Cleaning | Entire FM',
+      title: 'Contract Cleaning London | Commercial Office & Estate Cleaning | TAFM',
       h1: 'Contract Commercial Cleaning in London'
     },
     '/external-cleaning-london': {
-      title: 'External Cleaning London | Facade & Cladding Jet Washing | Entire FM',
+      title: 'External Cleaning London | Facade & Cladding Jet Washing | TAFM',
       h1: 'External Facade, Cladding & Grounds Cleaning in London'
     },
     '/contract-cleaning-manchester': {
-      title: 'Contract Cleaning Manchester | Commercial Cleaning Services | Entire FM',
+      title: 'Contract Cleaning Manchester | Commercial Cleaning Services | TAFM',
       h1: 'Contract Commercial Cleaning in Manchester'
     },
     '/external-cleaning-manchester': {
-      title: 'External Cleaning Manchester | Cladding & Grounds Jet Wash | Entire FM',
+      title: 'External Cleaning Manchester | Cladding & Grounds Jet Wash | TAFM',
       h1: 'External Grounds, Cladding & Jet Washing in Manchester'
     },
     '/industrial-facilities-management': {
-      title: 'Industrial Facilities Management | Factory & Plant Maintenance | Entire FM',
+      title: 'Industrial Facilities Management | Factory & Plant Maintenance | TAFM',
       h1: 'Industrial Facilities Management & Manufacturing Plant Maintenance'
     },
     '/facilities-management-for/industrial-facilities-management': {
-      title: 'Industrial Estate Facilities Management | Heavy Plant FM | Entire FM',
+      title: 'Industrial Estate Facilities Management | Heavy Plant FM | TAFM',
       h1: 'Industrial Estate & Factory Facilities Management'
     },
     '/industrial-fm-lincoln': {
-      title: 'Industrial FM Lincoln | Manufacturing & Plant Maintenance | Entire FM',
+      title: 'Industrial FM Lincoln | Manufacturing & Plant Maintenance | TAFM',
       h1: 'Industrial Facilities Management & Factory Maintenance in Lincoln'
     },
     '/industrial-cleaning': {
-      title: 'Industrial Cleaning Contractors | Plant & Warehouse Decontamination | Entire FM',
+      title: 'Industrial Cleaning Contractors | Plant & Warehouse Decontamination | TAFM',
       h1: 'Industrial Cleaning & Factory Decontamination Services'
     },
     '/copy-of-industrial-cleaning': {
-      title: 'Specialist Industrial Cleaning Services | Factory Sanitisation | Entire FM',
+      title: 'Specialist Industrial Cleaning Services | Factory Sanitisation | TAFM',
       h1: 'Specialist Industrial & Heavy Plant Cleaning'
     },
     '/industrial-cleaning-birmingham': {
-      title: 'Industrial Cleaning Birmingham | Factory & Plant Jet Wash | Entire FM',
+      title: 'Industrial Cleaning Birmingham | Factory & Plant Jet Wash | TAFM',
       h1: 'Industrial Cleaning & Plant Decontamination in Birmingham'
     },
     '/industrial-cleaning-chesterfield': {
-      title: 'Industrial Cleaning Chesterfield | Factory & Workshop Cleaning | Entire FM',
+      title: 'Industrial Cleaning Chesterfield | Factory & Workshop Cleaning | TAFM',
       h1: 'Industrial Cleaning & Plant Decontamination in Chesterfield'
     },
     '/industrial-cleaning-derby': {
-      title: 'Industrial Cleaning Derby | Manufacturing Plant Cleaning | Entire FM',
+      title: 'Industrial Cleaning Derby | Manufacturing Plant Cleaning | TAFM',
       h1: 'Industrial Cleaning & Plant Decontamination in Derby'
     },
     '/industrial-cleaning-leeds': {
-      title: 'Industrial Cleaning Leeds | Factory & Logistics Cleaning | Entire FM',
+      title: 'Industrial Cleaning Leeds | Factory & Logistics Cleaning | TAFM',
       h1: 'Industrial Cleaning & Plant Decontamination in Leeds'
     },
     '/industrial-cleaning-lincoln': {
-      title: 'Industrial Cleaning Lincoln | Engineering & Workshop Cleaning | Entire FM',
+      title: 'Industrial Cleaning Lincoln | Engineering & Workshop Cleaning | TAFM',
       h1: 'Industrial Cleaning & Plant Decontamination in Lincoln'
     },
     '/industrial-cleaning-london': {
-      title: 'Industrial Cleaning London | Industrial Unit & Plant Cleaning | Entire FM',
+      title: 'Industrial Cleaning London | Industrial Unit & Plant Cleaning | TAFM',
       h1: 'Industrial Cleaning & Plant Decontamination in London'
     },
     '/industrial-cleaning-manchester': {
-      title: 'Industrial Cleaning Manchester | Manufacturing & Warehouse Cleaning | Entire FM',
+      title: 'Industrial Cleaning Manchester | Manufacturing & Warehouse Cleaning | TAFM',
       h1: 'Industrial Cleaning & Plant Decontamination in Manchester'
     },
     '/industrial-cleaning-nottingham': {
-      title: 'Industrial Cleaning Nottingham | Factory & Warehouse Cleaning | Entire FM',
+      title: 'Industrial Cleaning Nottingham | Factory & Warehouse Cleaning | TAFM',
       h1: 'Industrial Cleaning & Plant Decontamination in Nottingham'
     },
     '/industrial-cleaning-sheffield': {
-      title: 'Industrial Cleaning Sheffield | Steelworks & Manufacturing Cleaning | Entire FM',
+      title: 'Industrial Cleaning Sheffield | Steelworks & Manufacturing Cleaning | TAFM',
       h1: 'Industrial Cleaning & Plant Decontamination in Sheffield'
     },
     '/education-facilities-management': {
-      title: 'Education Facilities Management | School & University FM | Entire FM',
+      title: 'Education Facilities Management | School & University FM | TAFM',
       h1: 'Education Facilities Management & Campus Building Services'
     },
     '/facilities-management-for/education-%26-schools-facilities-management': {
-      title: 'Schools Facilities Management | Academy Trust Building Care | Entire FM',
+      title: 'Schools Facilities Management | Academy Trust Building Care | TAFM',
       h1: 'Schools & Multi-Academy Trust Facilities Management'
     },
     '/education-cleaning': {
-      title: 'Education Cleaning Services | School & College Contract Cleaning | Entire FM',
+      title: 'Education Cleaning Services | School & College Contract Cleaning | TAFM',
       h1: 'Educational Campus & School Term-Time Contract Cleaning'
     },
     '/healthcare-facilities-management': {
-      title: 'Healthcare Facilities Management | Medical & Clinic FM | Entire FM',
+      title: 'Healthcare Facilities Management | Medical & Clinic FM | TAFM',
       h1: 'Healthcare Facilities Management & Clinical Estate Maintenance'
     },
     '/facilities-management-for/healthcare-facilities-management': {
-      title: 'Medical Clinic Facilities Management | Healthcare Estate FM | Entire FM',
+      title: 'Medical Clinic Facilities Management | Healthcare Estate FM | TAFM',
       h1: 'Medical Clinic & Health Centre Facilities Management'
     },
     '/hotel-facilities-management': {
-      title: 'Hotel & Hospitality Facilities Management | Guest Experience FM | Entire FM',
+      title: 'Hotel & Hospitality Facilities Management | Guest Experience FM | TAFM',
       h1: 'Hotel & Hospitality Facilities Management'
     },
     '/facilities-management-for/hotels-%26-resort-facilities-management': {
-      title: 'Hotels & Resort Facilities Management | Luxury Estate FM | Entire FM',
+      title: 'Hotels & Resort Facilities Management | Luxury Estate FM | TAFM',
       h1: 'Resort & Luxury Hotel Facilities Management'
     },
     '/logistics-facilities-management': {
-      title: 'Logistics Facilities Management | Distribution Centre FM | Entire FM',
+      title: 'Logistics Facilities Management | Distribution Centre FM | TAFM',
       h1: 'Logistics Park & Distribution Centre Facilities Management'
     },
     '/warehouse-facilities-management': {
-      title: 'Warehouse Facilities Management | Industrial Storage Care | Entire FM',
+      title: 'Warehouse Facilities Management | Industrial Storage Care | TAFM',
       h1: 'Warehouse Facilities Management & Storage Depot Maintenance'
     },
     '/facilities-management-for/logistics-%26-distribution-facilities-management': {
-      title: 'Logistics & Distribution Facilities Management | Supply Hub FM | Entire FM',
+      title: 'Logistics & Distribution Facilities Management | Supply Hub FM | TAFM',
       h1: 'Distribution Hub & Supply Chain Facilities Management'
     },
     '/facilities-management-for/warehouse-%26-distribution': {
-      title: 'Warehouse & Distribution Facilities Management | Fulfilment FM | Entire FM',
+      title: 'Warehouse & Distribution Facilities Management | Fulfilment FM | TAFM',
       h1: 'High-Bay Warehouse & Fulfilment Centre Facilities Management'
     },
     '/property-manager-fm-services': {
-      title: 'Property Manager Facilities Management | Commercial Surveyors FM | Entire FM',
+      title: 'Property Manager Facilities Management | Commercial Surveyors FM | TAFM',
       h1: 'Facilities Management for Property Managers & Surveyors'
     },
     '/facilities-management-for/managing-agent-facilities-management': {
-      title: 'Managing Agent Facilities Management | Portfolio Compliance | Entire FM',
+      title: 'Managing Agent Facilities Management | Portfolio Compliance | TAFM',
       h1: 'Facilities Management for Commercial Managing Agents'
     },
     '/residential-facilities-management': {
-      title: 'Residential Block Facilities Management | BTR & Estate FM | Entire FM',
+      title: 'Residential Block Facilities Management | BTR & Estate FM | TAFM',
       h1: 'Residential Block & BTR Estate Facilities Management'
     },
     '/facilities-management-for/residential-facilities-management': {
-      title: 'Residential Estate Facilities Management | Gated Community FM | Entire FM',
+      title: 'Residential Estate Facilities Management | Gated Community FM | TAFM',
       h1: 'Private Residential Estate & Gated Community Facilities Management'
     },
     '/residential-fm-lincoln': {
-      title: 'Residential FM Lincoln | Apartment & Block Maintenance | Entire FM',
+      title: 'Residential FM Lincoln | Apartment & Block Maintenance | TAFM',
       h1: 'Residential Block Facilities Management in Lincoln'
     },
     '/residential-cleaning': {
-      title: 'Residential Block Cleaning | Communal Area Contract Cleaning | Entire FM',
+      title: 'Residential Block Cleaning | Communal Area Contract Cleaning | TAFM',
       h1: 'Residential Block Communal Area Contract Cleaning'
     },
     '/retail-facilities-management': {
-      title: 'Retail Facilities Management | High-Footfall FM Services | Entire FM',
+      title: 'Retail Facilities Management | High-Footfall FM Services | TAFM',
       h1: 'Retail Facilities Management & Store Building Services'
     },
     '/facilities-management-for/retail-%26-shopping-centre-facilities-management': {
-      title: 'Shopping Centre Facilities Management | Retail Park FM | Entire FM',
+      title: 'Shopping Centre Facilities Management | Retail Park FM | TAFM',
       h1: 'Shopping Centre & Retail Park Facilities Management'
     },
     '/retail-fm-lincoln': {
-      title: 'Retail FM Lincoln | Store & Shopping Park Maintenance | Entire FM',
+      title: 'Retail FM Lincoln | Store & Shopping Park Maintenance | TAFM',
       h1: 'Retail Facilities Management in Lincoln & Surrounding Retail Parks'
     },
     '/retail-cleaning': {
-      title: 'Retail Cleaning Services | High-Footfall Store Cleaning | Entire FM',
+      title: 'Retail Cleaning Services | High-Footfall Store Cleaning | TAFM',
       h1: 'Retail Store & Commercial Shopping Concourse Cleaning'
     },
     '/fire-emergency-systems': {
-      title: 'Fire & Life Safety Emergency Systems | Alarm & Detection FM | Entire FM',
+      title: 'Fire & Life Safety Emergency Systems | Alarm & Detection FM | TAFM',
       h1: 'Fire Alarm & Emergency Life Safety Systems Maintenance'
     },
     '/safety-critical-emergency-systems': {
-      title: 'Safety-Critical Emergency Systems | Compliance Engineering | Entire FM',
+      title: 'Safety-Critical Emergency Systems | Compliance Engineering | TAFM',
       h1: 'Safety-Critical & Emergency Compliance Engineering'
     }
   };

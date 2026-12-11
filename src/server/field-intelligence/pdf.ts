@@ -1,8 +1,8 @@
 /**
- * ENTIRECAFM BRANDED QUOTATION PDF GENERATOR
+ * TAFM CAFM BRANDED QUOTATION PDF GENERATOR
  * ==========================================
  * Generates vector-ready, printable, executive commercial quotation documents
- * compliant with EntireFM brand guidelines.
+ * compliant with TAFM brand guidelines.
  */
 
 import { Quote } from '../commercial';
@@ -49,7 +49,7 @@ export function buildQuoteHtml(data: QuotePdfData): string {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>EntireCAFM Quotation — ${quoteNumber}</title>
+  <title>TAFM CAFM Quotation — ${quoteNumber}</title>
   <style>
     @page {
       size: A4 portrait;
@@ -74,7 +74,7 @@ export function buildQuoteHtml(data: QuotePdfData): string {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      border-bottom: 3px solid #0B1220;
+      border-bottom: 3px solid #0B132B;
       padding-bottom: 16px;
       margin-bottom: 20px;
     }
@@ -82,7 +82,7 @@ export function buildQuoteHtml(data: QuotePdfData): string {
       font-size: 24px;
       font-weight: 900;
       letter-spacing: -0.02em;
-      color: #0B1220;
+      color: #0B132B;
     }
     .logo-accent {
       color: #0284C7;
@@ -98,12 +98,12 @@ export function buildQuoteHtml(data: QuotePdfData): string {
     .meta-box {
       text-align: right;
       font-size: 10px;
-      color: #475569;
+      color: #566378;
       line-height: 1.5;
     }
     .quote-badge {
       display: inline-block;
-      background: #0B1220;
+      background: #0B132B;
       color: #FFFFFF;
       font-weight: 700;
       font-size: 10px;
@@ -139,9 +139,9 @@ export function buildQuoteHtml(data: QuotePdfData): string {
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      color: #0B1220;
+      color: #0B132B;
       margin: 18px 0 8px 0;
-      border-bottom: 1.5px solid #CBD5E1;
+      border-bottom: 1.5px solid #C4CCD8;
       padding-bottom: 4px;
     }
     .scope-list {
@@ -168,7 +168,7 @@ export function buildQuoteHtml(data: QuotePdfData): string {
       font-size: 10.5px;
     }
     th {
-      background: #0B1220;
+      background: #0B132B;
       color: #FFFFFF;
       font-weight: 700;
       text-transform: uppercase;
@@ -183,7 +183,7 @@ export function buildQuoteHtml(data: QuotePdfData): string {
     td {
       padding: 8px 10px;
       border-bottom: 1px solid #E2E8F0;
-      color: #1E293B;
+      color: #1C2541;
     }
     tr:nth-child(even) td {
       background: #F8FAFC;
@@ -192,7 +192,7 @@ export function buildQuoteHtml(data: QuotePdfData): string {
       margin-left: auto;
       width: 280px;
       background: #F8FAFC;
-      border: 1px solid #CBD5E1;
+      border: 1px solid #C4CCD8;
       border-radius: 6px;
       padding: 12px 14px;
       margin-top: 10px;
@@ -202,22 +202,22 @@ export function buildQuoteHtml(data: QuotePdfData): string {
       justify-content: space-between;
       padding: 3px 0;
       font-size: 11px;
-      color: #475569;
+      color: #566378;
     }
     .fin-total {
       display: flex;
       justify-content: space-between;
       padding: 8px 0 0 0;
       margin-top: 6px;
-      border-top: 2px solid #0B1220;
+      border-top: 2px solid #0B132B;
       font-size: 14px;
       font-weight: 800;
-      color: #0B1220;
+      color: #0B132B;
     }
     .footer {
       margin-top: 28px;
       padding-top: 14px;
-      border-top: 1px solid #CBD5E1;
+      border-top: 1px solid #C4CCD8;
       font-size: 9px;
       color: #64748B;
       line-height: 1.5;
@@ -227,7 +227,7 @@ export function buildQuoteHtml(data: QuotePdfData): string {
 <body>
   <div class="header">
     <div>
-      <div class="logo-text">Entire<span class="logo-accent">FM</span></div>
+      <div class="logo-text">T<span class="logo-accent">A</span>FM</div>
       <div class="tagline">Facilities Management Intelligence &amp; Technical Services</div>
     </div>
     <div class="meta-box">
@@ -242,12 +242,12 @@ export function buildQuoteHtml(data: QuotePdfData): string {
   <div class="grid-2">
     <div class="card">
       <div class="card-title">Client Details</div>
-      <div style="font-size: 12px; font-weight: 700; color: #0B1220;">${clientName || 'Valued Client'}</div>
-      <div style="color: #64748B; margin-top: 2px;">EntireCAFM Managed Account</div>
+      <div style="font-size: 12px; font-weight: 700; color: #0B132B;">${clientName || 'Valued Client'}</div>
+      <div style="color: #64748B; margin-top: 2px;">TAFM CAFM Managed Account</div>
     </div>
     <div class="card">
       <div class="card-title">Site &amp; Asset Location</div>
-      <div style="font-size: 12px; font-weight: 700; color: #0B1220;">${siteName || 'Commercial Estate'}</div>
+      <div style="font-size: 12px; font-weight: 700; color: #0B132B;">${siteName || 'Commercial Estate'}</div>
       ${siteAddress ? `<div style="color: #64748B; margin-top: 2px;">${siteAddress}</div>` : ''}
       ${assetReference || assetName ? `<div style="color: #0284C7; font-weight: 600; margin-top: 4px;">Asset: ${assetReference ? assetReference + ' — ' : ''}${assetName || ''}</div>` : ''}
     </div>
@@ -283,7 +283,7 @@ export function buildQuoteHtml(data: QuotePdfData): string {
     <tbody>
       ${lines.length > 0 ? lines.map(line => `
         <tr>
-          <td><span style="font-weight: 600; font-size: 9.5px; color: #475569;">${line.line_type}</span></td>
+          <td><span style="font-weight: 600; font-size: 9.5px; color: #566378;">${line.line_type}</span></td>
           <td>
             ${line.description}
             ${line.pricing_notes ? `<div style="font-size: 9px; color: #64748B; margin-top: 2px;">${line.pricing_notes}</div>` : ''}
@@ -318,22 +318,22 @@ export function buildQuoteHtml(data: QuotePdfData): string {
   <div class="grid-2" style="margin-top: 20px;">
     <div class="card">
       <div class="card-title">Commercial Assumptions</div>
-      <ul style="margin: 0; padding-left: 14px; font-size: 9.5px; color: #475569;">
+      <ul style="margin: 0; padding-left: 14px; font-size: 9.5px; color: #566378;">
         ${assumptions.map(a => `<li style="margin-bottom: 2px;">${a}</li>`).join('')}
       </ul>
     </div>
     <div class="card">
       <div class="card-title">Standard Exclusions</div>
-      <ul style="margin: 0; padding-left: 14px; font-size: 9.5px; color: #475569;">
+      <ul style="margin: 0; padding-left: 14px; font-size: 9.5px; color: #566378;">
         ${exclusions.map(e => `<li style="margin-bottom: 2px;">${e}</li>`).join('')}
       </ul>
     </div>
   </div>
 
   <div class="footer">
-    <div style="font-weight: 700; color: #0B1220; margin-bottom: 2px;">Entire Facilities Management Ltd</div>
-    <div>Registered in England &amp; Wales · Head Office: 020 4617 0228 · commercial@entirefm.com · www.entirefm.com</div>
-    <div style="margin-top: 4px;">Standard payment terms: 30 days from date of invoice upon client sign-off. Work guaranteed under EntireFM Quality Assurance.</div>
+    <div style="font-weight: 700; color: #0B132B; margin-bottom: 2px;">Total Assured Facilities Management Ltd</div>
+    <div>Registered in England &amp; Wales · Head Office: 020 4617 0228 · commercial@tafm.co.uk · www.tafm.co.uk</div>
+    <div style="margin-top: 4px;">Standard payment terms: 30 days from date of invoice upon client sign-off. Work guaranteed under TAFM Quality Assurance.</div>
   </div>
 </body>
 </html>`;

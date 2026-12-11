@@ -1,12 +1,12 @@
 # PRODUCTION SITEMAP HEALTH REPORT
-**Audited Domain:** `https://www.entirefm.com`  
+**Audited Domain:** `https://www.tafm.co.uk`  
 **Timestamp:** 2026-08-25T19:17:14.002Z  
 **Authority:** Real HTTP Crawl of `/sitemap.xml` and all descendant URLs  
 
 ---
 
 ## 1. TOP-LEVEL SITEMAP INDEX
-- **Top Sitemap URL:** `https://www.entirefm.com/sitemap.xml`
+- **Top Sitemap URL:** `https://www.tafm.co.uk/sitemap.xml`
 - **HTTP Status:** `0`
 - **Content-Type:** ``
 - **X-Robots-Tag:** `None (Clean)`
@@ -53,15 +53,15 @@
 - **Wrong Hostname URLs in Sitemap:** `0`
 - **Vercel Preview URLs in Sitemap:** `0`
 - **Wix URLs in Sitemap:** `0`
-- **Canonical Production Host Enforced:** `https://www.entirefm.com`
+- **Canonical Production Host Enforced:** `https://www.tafm.co.uk`
 
 ---
 
 ## 6. ROBOTS.TXT INTEGRATION
 
-- **Robots.txt URL:** `https://www.entirefm.com/robots.txt`
+- **Robots.txt URL:** `https://www.tafm.co.uk/robots.txt`
 - **HTTP Status:** `0`
-- **Sitemap Declaration:** `Sitemap: https://www.entirefm.com/sitemap.xml`
+- **Sitemap Declaration:** `Sitemap: https://www.tafm.co.uk/sitemap.xml`
 - **Global Disallow:** `NO (Allow: / active)`
 
 ---

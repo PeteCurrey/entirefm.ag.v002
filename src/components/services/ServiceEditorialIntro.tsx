@@ -98,7 +98,7 @@ export function ServiceEditorialIntro({
                       </p>
                     )}
                     <span className="text-[11px] text-slate-400 block mt-0.5">
-                      EntireFM On-Site Engineering Operations
+                      TAFM On-Site Engineering Operations
                     </span>
                   </div>
 

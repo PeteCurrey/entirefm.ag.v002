@@ -1,5 +1,5 @@
 # ROUTE PARITY REPORT
-## EntireFM SEO Rebuild — Phase 02
+## TAFM SEO Rebuild — Phase 02
 **Generated:** 2026-08-22
 **Source:** /config/route-registry.json
 

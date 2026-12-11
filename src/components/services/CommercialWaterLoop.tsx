@@ -26,8 +26,8 @@ const WATER_STAGES: WaterStage[] = [
     category: 'POTABLE INTAKE & COMPLIANCE',
     tagline: 'Isolating incoming municipal supply from contamination hazards.',
     description: 'Incoming commercial water supply entering the estate requires certified RPZ (Reduced Pressure Zone) backflow prevention valves, isolation valves, and upstream strainers to protect the public water main.',
-    imageSrc: '/images/editorial/entirefm-plumbing-pressure-test-2000w.webp',
-    imageAlt: 'EntireFM commercial plumber conducting pressure testing on pipework',
+    imageSrc: '/images/tafm/tafm-potable-water-booster-pump.jpg',
+    imageAlt: 'TAFM commercial plumber conducting pressure testing on pipework',
     components: [
       'Type BA RPZ Backflow Preventer Valves',
       'WRAS Approved Main Isolation Valves',
@@ -44,8 +44,8 @@ const WATER_STAGES: WaterStage[] = [
     category: 'HYDRAULIC PRESSURE & DISTRIBUTION',
     tagline: 'Maintaining constant static head across multi-storey risers.',
     description: 'Twin and triple-pump variable speed inverter booster sets lift potable water to upper floors, ensuring consistent static dynamic pressure even during peak tenant demand periods.',
-    imageSrc: '/images/editorial/entirefm-plumbing-booster-set-2000w.webp',
-    imageAlt: 'EntireFM commercial plumbing engineer servicing multi-stage booster pump set',
+    imageSrc: '/images/tafm/tafm-potable-water-booster-pump.jpg',
+    imageAlt: 'TAFM commercial plumbing engineer servicing multi-stage booster pump set',
     components: [
       'Inverter-Driven Vertical Multistage Pumps',
       'Pre-Charged Membrane Expansion Vessels',
@@ -62,8 +62,8 @@ const WATER_STAGES: WaterStage[] = [
     category: 'THERMAL GENERATION & HOT WATER',
     tagline: 'High-efficiency condensing gas plant & 60°C thermal pasteurization.',
     description: 'High-output condensing commercial boiler cascades paired with direct/indirect calorifiers maintain hot water generation at a strict 60°C core temperature to suppress microbiological proliferation.',
-    imageSrc: '/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp',
-    imageAlt: 'EntireFM engineers maintaining commercial plantroom heating pumps and calorifiers',
+    imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+    imageAlt: 'TAFM engineers maintaining commercial plantroom heating pumps and calorifiers',
     components: [
       'Modulating Gas Condensing Boilers (>96% efficiency)',
       'Stainless Steel Indirect Domestic Hot Water (DHW) Calorifiers',
@@ -80,8 +80,8 @@ const WATER_STAGES: WaterStage[] = [
     category: 'DISTRIBUTION & SCALD PREVENTION',
     tagline: 'Continuous 50°C return circulation with point-of-use thermostatic blending.',
     description: 'Dedicated secondary return pumps circulate domestic hot water continuously, ensuring return water arrives back at plant at ≥50°C while thermostatic mixing valves (TMVs) deliver safe 41°C user discharge.',
-    imageSrc: '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
-    imageAlt: 'EntireFM technical engineer testing plumbing circulation valves',
+    imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
+    imageAlt: 'TAFM technical engineer testing plumbing circulation valves',
     components: [
       'Bronze Secondary Return Circulators',
       'Thermostatic Mixing Valves (TMV2 / TMV3 Type)',
@@ -97,14 +97,14 @@ const WATER_STAGES: WaterStage[] = [
     name: 'L8 Legionella & Sentinel Monitoring',
     category: 'STATUTORY WATER HYGIENE',
     tagline: 'Contemporaneous digital temperature logging and biological sampling.',
-    description: 'Systematic monthly sentinel tap testing, quarterly showerhead descaling, bi-annual cold water storage tank inspections, and UKAS-accredited microbiological sampling archived directly in EntireCAFM.',
-    imageSrc: '/images/editorial/entirefm-engineers-office-testing-2000w.webp',
-    imageAlt: 'EntireFM engineer conducting digital water hygiene temperature logging',
+    description: 'Systematic monthly sentinel tap testing, quarterly showerhead descaling, bi-annual cold water storage tank inspections, and UKAS-accredited microbiological sampling archived directly in TAFM CAFM.',
+    imageSrc: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    imageAlt: 'TAFM engineer conducting digital water hygiene temperature logging',
     components: [
       'Calibrated Digital Immersion Probes',
       'Cold Water Storage Tank (CWST) Inspection Hatches',
       'UKAS-Accredited Legionella & TVC Dipslide Kits',
-      'EntireCAFM Real-Time Compliance Logbooks',
+      'TAFM CAFM Real-Time Compliance Logbooks',
     ],
     statutoryMandate: 'HSE Approved Code of Practice L8 & HSG274 Technical Guidance',
     maintenanceFrequency: 'Monthly temperature profiling & bi-annual water tank inspections',
@@ -184,7 +184,7 @@ export function CommercialWaterLoop() {
                   {activeStage.category}
                 </span>
                 <span className="text-[10px] font-light text-brand-mist/70">
-                  EntireFM Engineering Standard
+                  TAFM Engineering Standard
                 </span>
               </div>
             </div>

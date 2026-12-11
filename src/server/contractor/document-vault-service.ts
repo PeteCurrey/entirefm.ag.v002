@@ -1,5 +1,5 @@
 /**
- * ENTIREFM DOCUMENT VAULT 2.0 SERVICE (CP-03)
+ * TAFM DOCUMENT VAULT 2.0 SERVICE (CP-03)
  * ============================================
  * Enterprise-grade multi-version document repository for FM supply chains.
  *
@@ -8,7 +8,7 @@
  * 2. Automatic migration & classification of existing supplier & compliance documents
  * 3. Multi-version document vault (replacements create version N+1 under review without destroying active policy)
  * 4. Verification lifecycle (Not Required, Pending, Verified, Rejected, Superseded)
- * 5. Strict note isolation (Contractor-visible feedback vs EntireFM internal audit notes)
+ * 5. Strict note isolation (Contractor-visible feedback vs TAFM internal audit notes)
  * 6. Audit trail & tenant isolation enforcement
  */
 
@@ -104,7 +104,7 @@ export interface DocumentSearchFilter {
 
 /**
  * Lists documents belonging to a contractor organisation with filtering and tenant isolation.
- * Automatically sanitises output based on user role (strips internal EntireFM notes for contractors).
+ * Automatically sanitises output based on user role (strips internal TAFM notes for contractors).
  */
 export async function listVaultDocuments(
   filter: DocumentSearchFilter,
@@ -355,7 +355,7 @@ export async function uploadReplacementDocument(
 }
 
 /**
- * EntireFM Admin Verification / Rejection Workflow
+ * TAFM Admin Verification / Rejection Workflow
  * Updates document verification status and promotes replacement to CURRENT when approved.
  */
 export async function reviewDocumentVerification(
@@ -370,7 +370,7 @@ export async function reviewDocumentVerification(
   session: UserSession
 ): Promise<{ success: boolean; error?: string }> {
   if (!session || (session.orgType !== 'ENTIREFM' && !session.viewAsContext)) {
-    return { success: false, error: 'FORBIDDEN: EntireFM compliance officer role required' };
+    return { success: false, error: 'FORBIDDEN: TAFM compliance officer role required' };
   }
 
   const now = new Date().toISOString();
@@ -379,7 +379,7 @@ export async function reviewDocumentVerification(
   const updatePayload: Record<string, any> = {
     status: newStatus,
     updated_at: now,
-    notes: params.contractorVisibleNote || params.rejectionReason || (params.decision === 'VERIFY' ? 'Verified by EntireFM' : 'Rejected'),
+    notes: params.contractorVisibleNote || params.rejectionReason || (params.decision === 'VERIFY' ? 'Verified by TAFM' : 'Rejected'),
   };
 
   const { error } = await dbQuery(

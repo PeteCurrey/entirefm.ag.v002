@@ -21,18 +21,18 @@ export interface ToolShellProps {
 export function ToolShell({
   breadcrumbs,
   title,
-  eyebrow = 'ENTIREFM / FM INTELLIGENCE',
+  eyebrow = 'TAFM / FM INTELLIGENCE',
   purpose,
   timeEstimate,
   outputs,
-  heroImage = '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
+  heroImage = '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
   heroImageAlt,
   children,
 }: ToolShellProps) {
   return (
     <div className="relative w-full min-h-screen bg-[#F8FAFC] text-slate-900 flex flex-col selection:bg-brand-electric/15 selection:text-brand-graphite">
       {/* 1. BRANDED CORPORATE DARK HERO FRAMING */}
-      <header className="relative z-20 bg-[#0B1220] border-b border-brand-edge-dark overflow-hidden">
+      <header className="relative z-20 bg-[#0B132B] border-b border-brand-edge-dark overflow-hidden">
         {/* Hero Photographic Background */}
         <div className="absolute inset-0 -z-10 overflow-hidden">
           <Image
@@ -45,7 +45,7 @@ export function ToolShell({
           />
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-b from-[#0B1220]/60 via-[#0B1220]/80 to-[#0B1220]"
+            className="absolute inset-0 bg-gradient-to-b from-[#0B132B]/60 via-[#0B132B]/80 to-[#0B132B]"
           />
         </div>
 

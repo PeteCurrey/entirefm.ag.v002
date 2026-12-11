@@ -182,7 +182,7 @@ function SignInForm() {
           <button
             type="submit"
             disabled={isSubmitting || !formData.email || !formData.password}
-            className="w-full bg-[#0B1220] hover:bg-[#1E293B] text-white py-3.5 px-6 rounded-[6px] text-sm font-light tracking-wide flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-sm group"
+            className="w-full bg-[#0B132B] hover:bg-[#1C2541] text-white py-3.5 px-6 rounded-[6px] text-sm font-light tracking-wide flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed shadow-sm group"
           >
             {isSubmitting ? (
               <>
@@ -212,7 +212,7 @@ function SignInForm() {
         </p>
 
         <p className="text-[11px] font-extralight text-neutral-500 leading-relaxed max-w-sm mx-auto">
-          Holding an operational Client, Engineer, or Contractor account? EntireFM uses a unified identity model—sign in with your existing work credentials.
+          Holding an operational Client, Engineer, or Contractor account? TAFM uses a unified identity model—sign in with your existing work credentials.
         </p>
       </div>
     </div>
@@ -223,8 +223,8 @@ export function TemplateMemberSignIn() {
   return (
     <AuthSplitLayout
       activeRoute="sign-in"
-      imageSrc="/images/auth/entirefm-signin-bg.webp"
-      imageAlt="EntireFM corporate headquarters reception and architectural entrance lobby"
+      imageSrc="/images/tafm/tafm-commercial-reception-cleaning.jpg"
+      imageAlt="TAFM corporate headquarters reception and architectural entrance lobby"
       badgeText="THE LOBBY · MEMBER ENTRANCE"
       headline="A professional intelligence network for the people running Britain's buildings."
       subheadline="Stay ahead of statutory compliance, research with citations, and connect with commercial facilities leaders."

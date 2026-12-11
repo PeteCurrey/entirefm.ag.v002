@@ -22,9 +22,9 @@ import {
 import { generateRouteMetadata } from '@/lib/metadata/generate-metadata';
 
 export const metadata: Metadata = generateRouteMetadata('/suppliers/standards', {
-  title: 'Supplier Standards & Code of Conduct | Governance & Quality | EntireFM',
+  title: 'Supplier Standards & Code of Conduct | Governance & Quality | TAFM',
   description:
-    'The EntireFM Supplier Standard defines the six operational principles—Safe, Competent, Responsive, Transparent, Evidence-Led, Professional—and ethical Code of Conduct governing our supply chain.',
+    'The TAFM Supplier Standard defines the six operational principles—Safe, Competent, Responsive, Transparent, Evidence-Led, Professional—and ethical Code of Conduct governing our supply chain.',
 });
 
 export default function StandardsPage() {
@@ -42,11 +42,11 @@ export default function StandardsPage() {
         {/* 1. HERO */}
         <SupplierHero
           eyebrow="OPERATING CHARTER // GOVERNANCE BENCHMARK"
-          title="The EntireFM Supplier Standard"
+          title="The TAFM Supplier Standard"
           subtitle="Corporate governance &amp; operational precision."
           intro="We hold our supply chain to the identical engineering precision, statutory safety, and ethical standards that we deliver directly to UK commercial property owners and managing agents."
-          imageSrc="/images/editorial/entirefm-hero-headquarters-2560w.webp"
-          imageAlt="EntireFM corporate headquarters and operational governance hub"
+          imageSrc="/images/tafm/tafm-hero-building.jpg"
+          imageAlt="TAFM corporate headquarters and operational governance hub"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Apply to Approved Network', href: '/suppliers/apply' }}
           secondaryCta={{ label: 'Review Compliance Matrix', href: '/suppliers/compliance' }}
@@ -148,7 +148,7 @@ export default function StandardsPage() {
                   Independent Quality Auditing on Live Estates
                 </h2>
                 <p className="text-sm sm:text-base text-slate-300 font-light leading-relaxed">
-                  EntireFM maintains an independent technical auditing regime. Our regional compliance managers conduct random on-site inspections and photographic evidence reviews to maintain standard integrity.
+                  TAFM maintains an independent technical auditing regime. Our regional compliance managers conduct random on-site inspections and photographic evidence reviews to maintain standard integrity.
                 </p>
 
                 <div className="space-y-3 pt-2">
@@ -176,11 +176,11 @@ export default function StandardsPage() {
                 </span>
                 <h3 className="text-xl font-light text-white mb-4">Whistleblowing &amp; Safety First Guarantee</h3>
                 <p className="text-xs text-slate-300 font-light leading-relaxed mb-6">
-                  Any contractor, operative, or subcontractor who observes unsafe working conditions, commercial corruption, or modern slavery concerns on an EntireFM managed estate has direct access to our independent confidential reporting line with zero fear of reprisal.
+                  Any contractor, operative, or subcontractor who observes unsafe working conditions, commercial corruption, or modern slavery concerns on a TAFM managed estate has direct access to our independent confidential reporting line with zero fear of reprisal.
                 </p>
                 <div className="p-4 bg-slate-900 border border-slate-800 rounded-sm space-y-1 text-xs text-slate-300 font-light">
-                  <div className="text-white font-medium">EntireFM Confidential Compliance Hotline:</div>
-                  <div>Email: <a href="mailto:compliance@entirefm.com" className="text-brand-pink hover:underline">compliance@entirefm.com</a></div>
+                  <div className="text-white font-medium">TAFM Confidential Compliance Hotline:</div>
+                  <div>Email: <a href="mailto:compliance@tafm.co.uk" className="text-brand-pink hover:underline">compliance@tafm.co.uk</a></div>
                   <div>Direct Desk: 0800 048 5858 (Option 4 - Compliance & Safety)</div>
                 </div>
               </div>
@@ -193,7 +193,7 @@ export default function StandardsPage() {
           <div className="container-custom max-w-3xl space-y-6">
             <span className="eyebrow eyebrow-light">ALIGNMENT &amp; QUALIFICATION</span>
             <h2 className="text-3xl sm:text-4xl font-extralight text-slate-900">
-              Align Your Business with the EntireFM Standard
+              Align Your Business with the TAFM Standard
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 max-w-xl mx-auto leading-relaxed font-light">
               If your business shares our commitment to safety, technical competence, and transparent delivery, we invite you to begin supplier qualification.

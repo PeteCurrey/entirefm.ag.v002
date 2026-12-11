@@ -47,7 +47,7 @@ export interface BriefingStripItem {
   sector: string;
   impactLevel: 'Direct Duty' | 'Operational' | 'Market Shift';
   timestamp: string;
-  /** EntireFM editorial image relevant to this story topic (from /public/images/editorial/) */
+  /** TAFM editorial image relevant to this story topic (from /public/images/editorial/) */
   topicImage?: string;
   topicImageAlt?: string;
   /** External source-authorised image URL (only if publisher feed explicitly provides it) */

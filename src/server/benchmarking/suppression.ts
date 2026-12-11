@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PULSE BENCHMARKING — SUPPRESSION UTILITY
+ * TAFM PULSE BENCHMARKING — SUPPRESSION UTILITY
  * ==================================================
  * Every aggregated statistic in the benchmarking pipeline MUST pass through
  * this module before being surfaced in any report or API response.

@@ -45,15 +45,15 @@ export default function CommercialMaintenanceContractorPage() {
               serviceType: 'Commercial Property Maintenance & Engineering Services Panel',
               provider: {
                 '@type': 'Organization',
-                name: 'EntireFM',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM',
+                url: 'https://www.tafm.co.uk',
               },
               offers: {
                 '@type': 'Offer',
                 price: '95',
                 priceCurrency: 'GBP',
                 description: 'Annual Contractor Network Membership (£95+VAT/year)',
-                url: 'https://www.entirefm.com/contractors/join',
+                url: 'https://www.tafm.co.uk/contractors/join',
               },
             }),
           }}
@@ -86,12 +86,12 @@ export default function CommercialMaintenanceContractorPage() {
                 Specialist Building Services Across UK Commercial Estates
               </h2>
               <p className="text-sm font-light text-slate-600 leading-relaxed">
-                Commercial maintenance encompasses the entire lifecycle of physical plant, electrical systems, and building fabric. EntireFM delivers structured planned maintenance and emergency reactive cover through our approved contractor panel.
+                Commercial maintenance encompasses the entire lifecycle of physical plant, electrical systems, and building fabric. TAFM delivers structured planned maintenance and emergency reactive cover through our approved contractor panel.
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-xs">
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
                   <Wind className="w-5 h-5 text-blue-600" />
                   <span>HVAC &amp; Chiller Maintenance</span>
@@ -104,9 +104,9 @@ export default function CommercialMaintenanceContractorPage() {
                 </div>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
-                  <Zap className="w-5 h-5 text-[#EA580C]" />
+                  <Zap className="w-5 h-5 text-[#FF7A00]" />
                   <span>Commercial Electrical &amp; Compliance</span>
                 </div>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -117,7 +117,7 @@ export default function CommercialMaintenanceContractorPage() {
                 </div>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
                   <Cog className="w-5 h-5 text-slate-800" />
                   <span>Mechanical &amp; Plantroom Services</span>
@@ -130,7 +130,7 @@ export default function CommercialMaintenanceContractorPage() {
                 </div>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
                   <Droplets className="w-5 h-5 text-cyan-600" />
                   <span>Commercial Plumbing &amp; Water Hygiene</span>
@@ -143,7 +143,7 @@ export default function CommercialMaintenanceContractorPage() {
                 </div>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
                   <Shield className="w-5 h-5 text-emerald-600" />
                   <span>Roofing &amp; High-Level Building Fabric</span>
@@ -156,9 +156,9 @@ export default function CommercialMaintenanceContractorPage() {
                 </div>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3">
                 <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm">
-                  <Wrench className="w-5 h-5 text-purple-600" />
+                  <Wrench className="w-5 h-5 text-brand-electric-ink" />
                   <span>Building Fabric &amp; Fire Doors</span>
                 </div>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -181,13 +181,13 @@ export default function CommercialMaintenanceContractorPage() {
                 Delivering Planned Care and Responsive Repairs
               </h2>
               <p className="text-sm font-light text-slate-600 leading-relaxed">
-                Approved EntireFM contractors are engaged across both structured planned maintenance regimes and urgent reactive repairs.
+                Approved TAFM contractors are engaged across both structured planned maintenance regimes and urgent reactive repairs.
               </p>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 text-xs">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
-                <span className="text-[10px] font-mono text-[#EA580C] uppercase font-semibold">PLANNED PREVENTATIVE MAINTENANCE</span>
+                <span className="text-[10px] font-mono text-[#FF7A00] uppercase font-semibold">PLANNED PREVENTATIVE MAINTENANCE</span>
                 <h3 className="text-base font-semibold text-slate-900">Scheduled Annual Service Visits</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
                   PPM packages provide predictable, scheduled service dates booked weeks in advance. Contractors follow standardized SFG20 task checklists, inspect asset condition, lubricate components, test safety cut-offs, and generate statutory compliance certificates.
@@ -239,7 +239,7 @@ export default function CommercialMaintenanceContractorPage() {
             <ContractorFaqAccordion
               eyebrow="COMMERCIAL MAINTENANCE FAQS"
               title="Common Questions About Commercial Maintenance"
-              subtitle="Everything you need to know about working on commercial property contracts with EntireFM."
+              subtitle="Everything you need to know about working on commercial property contracts with TAFM."
               faqs={config.faqs}
             />
           </div>
@@ -249,7 +249,7 @@ export default function CommercialMaintenanceContractorPage() {
         <div className="container-custom">
           <ContractorConversionBanner
             eyebrow="PUT YOUR BUSINESS FORWARD"
-            title="Join the EntireFM Commercial Maintenance Network"
+            title="Join the TAFM Commercial Maintenance Network"
             description="Connect your engineering business with commercial property maintenance opportunities. £95+VAT annual membership payable upon application submission."
             primaryCtaLabel="Apply to Join Network"
             primaryCtaHref="/contractors/join"

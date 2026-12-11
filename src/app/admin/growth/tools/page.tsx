@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { getToolsPerformance } from '@/server/growth/store';
 import { Wrench, ArrowRight } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Tools & Resources Commercial Impact | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Tools & Resources Commercial Impact | TAFM Admin' };
 
 export default async function ToolsPerformancePage() {
   const tools = await getToolsPerformance();
@@ -12,7 +12,7 @@ export default async function ToolsPerformancePage() {
     <main className="p-6 max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
             INTERACTIVE CALCULATORS &amp; ASSISTED CONVERSIONS
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Tools &amp; Resources Performance</h1>
@@ -45,8 +45,8 @@ export default async function ToolsPerformancePage() {
                   <Wrench className="h-3.5 w-3.5 text-emerald-400" />
                   {t.label}
                 </td>
-                <td className="py-3.5 px-4 text-pink-400 font-light">{t.leadsCount}</td>
-                <td className="py-3.5 px-4 text-purple-400 font-light">{t.assistedCount}</td>
+                <td className="py-3.5 px-4 text-brand-electric-bright font-light">{t.leadsCount}</td>
+                <td className="py-3.5 px-4 text-brand-electric-bright font-light">{t.assistedCount}</td>
                 <td className="py-3.5 px-4 font-normal text-emerald-400">TRACKING ACTIVE</td>
               </tr>
             ))}

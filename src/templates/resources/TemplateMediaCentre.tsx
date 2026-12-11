@@ -30,25 +30,25 @@ export function TemplateMediaCentre({ route, content }: TemplateMediaCentreProps
   ];
 
   return (
-    <div className="bg-[#060A14] text-white min-h-screen flex flex-col font-sans selection:bg-brand-electric selection:text-white">
+    <div className="bg-[#050A16] text-white min-h-screen flex flex-col font-sans selection:bg-brand-electric selection:text-white">
       <Header />
 
       <main id="main" className="flex-grow">
         {/* ========================================================================= */}
         {/* 1. CINEMATIC HERO (85svh)                                                 */}
         {/* ========================================================================= */}
-        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#060A14] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
+        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#050A16] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
           <div className="absolute inset-0 z-0">
             <Image
-              src="/images/editorial/entirefm-hero-headquarters-2560w.webp"
-              alt="EntireFM Media and Press Centre"
+              src="/images/tafm/tafm-hero-building.jpg"
+              alt="TAFM Media and Press Centre"
               fill
               priority
               className="w-full h-full object-cover object-center filter brightness-[0.32] contrast-[1.1]"
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#060A14] via-[#060A14]/80 to-[#060A14]/40" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#060A14] via-[#060A14]/90 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#050A16] via-[#050A16]/80 to-[#050A16]/40" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#050A16] via-[#050A16]/90 to-transparent" />
           </div>
 
           <div className="container-custom relative z-10 w-full">
@@ -116,10 +116,10 @@ export function TemplateMediaCentre({ route, content }: TemplateMediaCentreProps
                   </div>
                 </div>
                 <p className="text-sm text-slate-600 font-light leading-relaxed">
-                  For journalist enquiries, interview requests with EntireFM technical leadership, or citations from our research reports:
+                  For journalist enquiries, interview requests with TAFM technical leadership, or citations from our research reports:
                 </p>
                 <div className="p-4 bg-white border border-slate-200 rounded-sm text-sm text-brand-pink font-medium">
-                  media@entirefm.com
+                  media@tafm.co.uk
                 </div>
                 <div className="text-xs text-slate-500 font-light">
                   Response SLA: Within 2 hours for active deadline requests during UK business hours.
@@ -140,7 +140,7 @@ export function TemplateMediaCentre({ route, content }: TemplateMediaCentreProps
                 <ul className="text-xs sm:text-sm text-slate-700 space-y-3 divide-y divide-slate-200 font-light">
                   <li className="pt-2 flex justify-between">
                     <span className="text-slate-500 font-medium">Operating Entity</span>
-                    <strong className="text-slate-900 text-right">EntireFM (trading name of Alkota Group Limited)</strong>
+                    <strong className="text-slate-900 text-right">TAFM (trading name of Alkota Group Limited)</strong>
                   </li>
                   <li className="pt-2 flex justify-between">
                     <span className="text-slate-500 font-medium">Core Capabilities</span>
@@ -152,7 +152,7 @@ export function TemplateMediaCentre({ route, content }: TemplateMediaCentreProps
                   </li>
                   <li className="pt-2 flex justify-between">
                     <span className="text-slate-500 font-medium">Proprietary Tech</span>
-                    <span className="text-right text-slate-700">EntireCAFM &amp; Building Performance Telemetry</span>
+                    <span className="text-right text-slate-700">TAFM CAFM &amp; Building Performance Telemetry</span>
                   </li>
                 </ul>
               </div>
@@ -164,7 +164,7 @@ export function TemplateMediaCentre({ route, content }: TemplateMediaCentreProps
         {/* ========================================================================= */}
         {/* 3. APPROVED LINKABLE RESEARCH & EVERGREEN ASSETS                          */}
         {/* ========================================================================= */}
-        <section className="py-24 bg-[#0B1220] text-white border-b border-brand-edge-dark">
+        <section className="py-24 bg-[#0B132B] text-white border-b border-brand-edge-dark">
           <div className="container-custom space-y-12">
             <div className="border-b border-white/10 pb-6 flex items-center justify-between">
               <div className="space-y-1">
@@ -226,7 +226,7 @@ export function TemplateMediaCentre({ route, content }: TemplateMediaCentreProps
                 className="group bg-brand-carbon border border-brand-edge-dark rounded-sm p-8 hover:border-brand-pink transition-all flex flex-col justify-between space-y-6 shadow-elevated"
               >
                 <div className="space-y-3">
-                  <span className="text-[10px] uppercase px-2.5 py-1 rounded-sm bg-purple-950/60 text-purple-400 border border-purple-800/40 font-medium tracking-wider">
+                  <span className="text-[10px] uppercase px-2.5 py-1 rounded-sm bg-brand-carbon/60 text-brand-electric-bright border border-brand-indigo/40 font-medium tracking-wider">
                     Evergreen Guide
                   </span>
                   <h4 className="text-xl font-light text-white group-hover:text-brand-pink transition-colors leading-snug">

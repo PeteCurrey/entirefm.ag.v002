@@ -34,7 +34,7 @@ export async function POST(
   if (notes !== undefined) patch.notes = notes;
   if (status === 'COMPLETED') patch.completed_at = new Date().toISOString();
 
-  const { error } = await dbQuery<any>(`work_order_tasks?id=eq.${id}`, {
+  const { error } = await dbQuery<any>(`work_order_tasks?id=eq.${encodeURIComponent(id)}`, {
     method: 'PATCH',
     body: JSON.stringify(patch),
   });

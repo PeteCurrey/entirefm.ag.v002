@@ -36,7 +36,7 @@ export function JobDetailPageClient({ vacancy }: JobDetailPageClientProps) {
   const handleShare = () => {
     if (navigator.share) {
       navigator.share({
-        title: `${vacancy.title} | Careers at EntireFM`,
+        title: `${vacancy.title} | Careers at TAFM`,
         url: window.location.href,
       });
     } else {

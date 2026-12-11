@@ -12,14 +12,14 @@
 ## 1. Historic Wix SEO Baseline
 
 ### Generation 1 (Wix Classic)
-* **Historic Title:** Industrial Facilities Management | EntireFM
-* **Historic Meta Description:** Industry Facilities Management. EntireFM supply facilities management services to logistics , manufacturing and industry clients. Bespoke industrial facilities managment from EntireFM
+* **Historic Title:** Industrial Facilities Management | TAFM
+* **Historic Meta Description:** Industry Facilities Management. TAFM supply facilities management services to logistics , manufacturing and industry clients. Bespoke industrial facilities managment from TAFM
 * **Historic H1:** Industrial Facilities Management
 * **Historic Search Intent:** Target primary commercial and local queries around .
 
 ### Generation 2 (Wix Studio)
-* **Historic Title:** Industrial & Manufacturing Facilities Management | EntireFM
-* **Historic Meta Description:** EntireFM works closely with industrial & manufacturing clients to provide expert facilities management services. Industrial FM & support to ensure safety and compliance.
+* **Historic Title:** Industrial & Manufacturing Facilities Management | TAFM
+* **Historic Meta Description:** TAFM works closely with industrial & manufacturing clients to provide expert facilities management services. Industrial FM & support to ensure safety and compliance.
 * **Historic H1:** Industrial & Manufacturing Sector Facilities Management Warehouse FM Construction FM Aviation FM
 
 ---

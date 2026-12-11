@@ -12,16 +12,16 @@ import { ArrowRight, CheckCircle2, TrendingUp, Building2, Wrench, Cpu, Users, Aw
 import { generateRouteMetadata } from '@/lib/metadata/generate-metadata';
 
 export const metadata: Metadata = generateRouteMetadata('/suppliers/partner-with-entirefm', {
-  title: 'Partner with EntireFM | Contractor & Supplier Opportunities | EntireFM',
+  title: 'Partner with TAFM | Contractor & Supplier Opportunities | TAFM',
   description:
-    'Discover commercial opportunities for contractors, regional SMEs, OEMs, and technology providers with EntireFM. Access recurring planned maintenance and transparent digital workflows.',
+    'Discover commercial opportunities for contractors, regional SMEs, OEMs, and technology providers with TAFM. Access recurring planned maintenance and transparent digital workflows.',
 });
 
 export default function PartnerWithEntireFMPage() {
   const breadcrumbs = [
     { name: 'Home', url: '/' },
     { name: 'Suppliers', url: '/suppliers' },
-    { name: 'Partner with EntireFM', url: '/suppliers/partner-with-entirefm' },
+    { name: 'Partner with TAFM', url: '/suppliers/partner-with-entirefm' },
   ];
 
   return (
@@ -34,9 +34,9 @@ export default function PartnerWithEntireFMPage() {
           eyebrow="SUPPLIER RECRUITMENT // COMMERCIAL OPPORTUNITIES"
           title="Better suppliers deserve"
           subtitle="better partnerships."
-          intro="EntireFM provides high-calibre contractors, regional SMEs, manufacturers, and technology innovators with consistent commercial volume, structured digital instructions, and transparent operational relationships."
-          imageSrc="/images/editorial/entirefm-client-review-2000w.webp"
-          imageAlt="EntireFM commercial directors discussing supplier partnership agreements"
+          intro="TAFM provides high-calibre contractors, regional SMEs, manufacturers, and technology innovators with consistent commercial volume, structured digital instructions, and transparent operational relationships."
+          imageSrc="/images/tafm/tafm-ppm-asset-survey.jpg"
+          imageAlt="TAFM commercial directors discussing supplier partnership agreements"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Start Supplier Application', href: '/suppliers/apply' }}
           secondaryCta={{ label: 'How We Work', href: '/suppliers/how-we-work' }}
@@ -133,7 +133,7 @@ export default function PartnerWithEntireFMPage() {
               APPLICATION INTAKE // PARTNER NETWORK
             </span>
             <h2 className="text-3xl sm:text-4xl font-extralight tracking-tight text-white">
-              Join the EntireFM Partner Network Today
+              Join the TAFM Partner Network Today
             </h2>
             <p className="text-sm sm:text-base text-brand-mist/80 font-light max-w-2xl mx-auto leading-relaxed">
               Complete our initial online qualification in under 15 minutes. Our supply chain governance team will review your trade scope and issue your document vault access.

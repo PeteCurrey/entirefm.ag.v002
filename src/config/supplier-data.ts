@@ -5,7 +5,7 @@
  * commercial transparency FAQ dataset, and product catalogue.
  *
  * COMMERCIAL MODEL:
- *   EntireFM Supplier Membership — £95 + VAT / year. One membership. No tiers.
+ *   TAFM Supplier Membership — £95 + VAT / year. One membership. No tiers.
  *   Pricing is owned by @/config/supplier-membership. References below are
  *   kept for backwards-compatibility while legacy imports are migrated.
  */
@@ -61,13 +61,13 @@ export const CONTRACTOR_MEMBERSHIP_TIERS: Record<'TIER_1', {
     id: 'prod-mem-v3',
     code: 'TIER_1',
     internalId: 'MEM-SUPPLIER-ANNUAL-V3',
-    name: 'EntireFM Supplier Membership',
+    name: 'TAFM Supplier Membership',
     shortName: 'Supplier Membership',
     priceGbp: 95,
     vatRate: 0.20,
     billingFrequency: 'ANNUAL',
     displayPrice: '£95 + VAT / year',
-    description: 'Full access to the EntireFM supplier platform, compliance infrastructure, operational tools, business tools, and Partner Network.',
+    description: 'Full access to the TAFM supplier platform, compliance infrastructure, operational tools, business tools, and Partner Network.',
     features: [
       'Supplier Platform & Contractor Control Centre',
       'Compliance Centre & Document Vault',
@@ -77,7 +77,7 @@ export const CONTRACTOR_MEMBERSHIP_TIERS: Record<'TIER_1', {
       'Business tools & calculators',
       'Contractor Intelligence alerts',
       'Events & Technical engagement',
-      'EntireFM Partner Network participation',
+      'TAFM Partner Network participation',
     ],
   },
 };
@@ -85,12 +85,12 @@ export const CONTRACTOR_MEMBERSHIP_TIERS: Record<'TIER_1', {
 export const CANONICAL_PUBLIC_PRICING: Record<string, CanonicalPublicProduct> = {
   SUPPLIER_MEMBERSHIP: {
     id: 'prod-mem-v3',
-    name: 'EntireFM Supplier Membership',
+    name: 'TAFM Supplier Membership',
     priceGbp: 95,
     vatRate: 0.20,
     billingFrequency: 'ANNUAL',
     displayPrice: '£95 + VAT / year',
-    description: 'Full access to the EntireFM supplier platform, compliance infrastructure, operational tools, business tools, and Partner Network.',
+    description: 'Full access to the TAFM supplier platform, compliance infrastructure, operational tools, business tools, and Partner Network.',
   },
   INITIAL_ASSURANCE_REVIEW: {
     id: 'prod-fee-assurance',
@@ -217,20 +217,20 @@ export const SUPPLIER_FAQS: SupplierFaqItem[] = [
   {
     id: 'faq-01',
     category: 'onboarding',
-    question: 'Who can join the EntireFM Supplier Network?',
+    question: 'Who can join the TAFM Supplier Network?',
     answer: 'We welcome capable local SMEs, regional contractors, national service providers, specialist engineering firms, equipment manufacturers, OEMs, and technology businesses who share our commitment to safety, competence, responsiveness, and operational transparency.',
   },
   {
     id: 'faq-02',
     category: 'onboarding',
     question: 'Do you work with SMEs?',
-    answer: 'Yes, extensively. High-quality local and regional SMEs form a vital part of EntireFM’s service delivery across the UK. We do not design our network exclusively for giant national contractors.',
+    answer: 'Yes, extensively. High-quality local and regional SMEs form a vital part of TAFM’s service delivery across the UK. We do not design our network exclusively for giant national contractors.',
   },
   {
     id: 'faq-03',
     category: 'onboarding',
     question: 'Do I need national coverage to apply?',
-    answer: 'No. EntireFM operates on a scoped approval model. If you are an exceptional commercial contractor covering a single city, postcode cluster, or county, we value and approve your regional expertise.',
+    answer: 'No. TAFM operates on a scoped approval model. If you are an exceptional commercial contractor covering a single city, postcode cluster, or county, we value and approve your regional expertise.',
   },
   {
     id: 'faq-04',
@@ -241,8 +241,8 @@ export const SUPPLIER_FAQS: SupplierFaqItem[] = [
   {
     id: 'faq-05',
     category: 'onboarding',
-    question: 'What is the EntireFM Partner Network?',
-    answer: 'The EntireFM Partner Network is a professionally managed facilities management ecosystem that connects verified contractors, specialists, OEMs, and technology companies with structured commercial opportunities, digital job management tools, and collaborative industry events.',
+    question: 'What is the TAFM Partner Network?',
+    answer: 'The TAFM Partner Network is a professionally managed facilities management ecosystem that connects verified contractors, specialists, OEMs, and technology companies with structured commercial opportunities, digital job management tools, and collaborative industry events.',
   },
 
   // 2. ASSURANCE & SCOPED APPROVALS
@@ -250,13 +250,13 @@ export const SUPPLIER_FAQS: SupplierFaqItem[] = [
     id: 'faq-06',
     category: 'compliance',
     question: 'What is an Approved or Verified Supplier?',
-    answer: 'A Verified or Approved Supplier is an organisation that has successfully completed the applicable EntireFM supplier assurance process for defined services and, where relevant, defined geographies. Verification is an assurance outcome and cannot be purchased.',
+    answer: 'A Verified or Approved Supplier is an organisation that has successfully completed the applicable TAFM supplier assurance process for defined services and, where relevant, defined geographies. Verification is an assurance outcome and cannot be purchased.',
   },
   {
     id: 'faq-07',
     category: 'compliance',
     question: 'What is scoped supplier approval?',
-    answer: 'Approval at EntireFM is specific, not blanket. A supplier is approved for defined service disciplines (e.g. HVAC & Chillers) and defined geographic areas (e.g. Greater Manchester) where their competency and capacity are verified, rather than an unverified open pass.',
+    answer: 'Approval at TAFM is specific, not blanket. A supplier is approved for defined service disciplines (e.g. HVAC & Chillers) and defined geographic areas (e.g. Greater Manchester) where their competency and capacity are verified, rather than an unverified open pass.',
   },
   {
     id: 'faq-08',
@@ -304,7 +304,7 @@ export const SUPPLIER_FAQS: SupplierFaqItem[] = [
     id: 'faq-15',
     category: 'compliance',
     question: 'Can I subcontract work?',
-    answer: 'Second-tier subcontracting is restricted unless explicitly declared and approved during technical assurance. EntireFM enforces strict supply chain traceability for client security and health & safety.',
+    answer: 'Second-tier subcontracting is restricted unless explicitly declared and approved during technical assurance. TAFM enforces strict supply chain traceability for client security and health & safety.',
   },
 
   // 3. PARTNER NETWORK & ASSURANCE STANDARDS
@@ -317,14 +317,14 @@ export const SUPPLIER_FAQS: SupplierFaqItem[] = [
   {
     id: 'faq-17',
     category: 'commercial',
-    question: 'What is the EntireFM Partner Network?',
-    answer: 'The EntireFM Partner Network is our framework for managing verified supplier relationships, technical qualifications, digital document compliance, and communication across our regional operating hubs.',
+    question: 'What is the TAFM Partner Network?',
+    answer: 'The TAFM Partner Network is our framework for managing verified supplier relationships, technical qualifications, digital document compliance, and communication across our regional operating hubs.',
   },
   {
     id: 'faq-18',
     category: 'commercial',
-    question: 'How does EntireFM maintain supply chain quality?',
-    answer: 'EntireFM maintains a secure, auditable, and continuously monitored supply chain through dedicated technical review desks, digital compliance vaults, and automated insurance and accreditation renewal tracking.',
+    question: 'How does TAFM maintain supply chain quality?',
+    answer: 'TAFM maintains a secure, auditable, and continuously monitored supply chain through dedicated technical review desks, digital compliance vaults, and automated insurance and accreditation renewal tracking.',
   },
   {
     id: 'faq-19',
@@ -353,8 +353,8 @@ export const SUPPLIER_FAQS: SupplierFaqItem[] = [
   {
     id: 'faq-23',
     category: 'commercial',
-    question: 'Does EntireFM operate a procurement firewall?',
-    answer: 'Yes. EntireFM operates a non-negotiable procurement firewall. Work allocation algorithms evaluate only verified operational metrics, engineer location, and technical competence.',
+    question: 'Does TAFM operate a procurement firewall?',
+    answer: 'Yes. TAFM operates a non-negotiable procurement firewall. Work allocation algorithms evaluate only verified operational metrics, engineer location, and technical competence.',
   },
   {
     id: 'faq-24',
@@ -372,7 +372,7 @@ export const SUPPLIER_FAQS: SupplierFaqItem[] = [
     id: 'faq-26',
     category: 'commercial',
     question: 'What is the difference between registration and approval?',
-    answer: 'Registration is the initial application and submission of company credentials. Approval is the formal outcome of technical due diligence, authorising your organisation to perform operational works on EntireFM managed properties.',
+    answer: 'Registration is the initial application and submission of company credentials. Approval is the formal outcome of technical due diligence, authorising your organisation to perform operational works on TAFM managed properties.',
   },
 
   // 4. CONTRACTOR REMITTANCES & COMMERCIAL TERMS
@@ -380,12 +380,12 @@ export const SUPPLIER_FAQS: SupplierFaqItem[] = [
     id: 'faq-27',
     category: 'commercial',
     question: 'How are suppliers paid for completed operational work?',
-    answer: 'Work completed for EntireFM is managed through the applicable work order, purchase order, approval and invoicing process. Remittances are paid directly by BACS under agreed commercial payment terms.',
+    answer: 'Work completed for TAFM is managed through the applicable work order, purchase order, approval and invoicing process. Remittances are paid directly by BACS under agreed commercial payment terms.',
   },
   {
     id: 'faq-28',
     category: 'commercial',
-    question: 'What are EntireFM\'s payment terms for contractor invoices?',
+    question: 'What are TAFM\'s payment terms for contractor invoices?',
     answer: 'Approved contractor invoices matched against valid purchase orders and completed service reports are settled by BACS according to standard commercial payment terms agreed in your supplier schedule.',
   },
   {
@@ -400,7 +400,7 @@ export const SUPPLIER_FAQS: SupplierFaqItem[] = [
     id: 'faq-31',
     category: 'delivery',
     question: 'How are suppliers considered for work once approved?',
-    answer: 'When a work order arises, our allocation engine evaluates hard compliance gates (scoped service, region, active status) and calculates suitability based on performance history, engineer availability, and travel distance. Authorised EntireFM controllers review candidates and make the award decision.',
+    answer: 'When a work order arises, our allocation engine evaluates hard compliance gates (scoped service, region, active status) and calculates suitability based on performance history, engineer availability, and travel distance. Authorised TAFM controllers review candidates and make the award decision.',
   },
   {
     id: 'faq-32',
@@ -420,25 +420,25 @@ export const SUPPLIER_FAQS: SupplierFaqItem[] = [
     id: 'faq-34',
     category: 'delivery',
     question: 'Can equipment manufacturers and OEMs join?',
-    answer: 'Yes. Equipment manufacturers and OEMs partner with EntireFM for technical training, warranty-backed maintenance ecosystems, product demonstrations, and asset intelligence collaboration.',
+    answer: 'Yes. Equipment manufacturers and OEMs partner with TAFM for technical training, warranty-backed maintenance ecosystems, product demonstrations, and asset intelligence collaboration.',
   },
   {
     id: 'faq-35',
     category: 'delivery',
     question: 'Can technology companies participate in live property pilots?',
-    answer: 'EntireFM may explore appropriate technology trials or pilots with industry partners where there is a genuine operational use case and the required technical, contractual, and client approvals are in place. Participation in the Industry Partner programme does not guarantee a pilot.',
+    answer: 'TAFM may explore appropriate technology trials or pilots with industry partners where there is a genuine operational use case and the required technical, contractual, and client approvals are in place. Participation in the Industry Partner programme does not guarantee a pilot.',
   },
   {
     id: 'faq-36',
     category: 'commercial',
-    question: 'Can I sponsor an EntireFM supplier event?',
+    question: 'Can I sponsor a TAFM supplier event?',
     answer: 'Yes. We offer commercial sponsorship packages for Meet the Manufacturer sessions, technical roundtables, and regional supplier forums.',
   },
   {
     id: 'faq-37',
     category: 'onboarding',
     question: 'What are "Meet the Buyer" sessions?',
-    answer: 'Meet the Buyer events allow suppliers to understand EntireFM’s upcoming procurement themes, client property challenges, and standards in a transparent forum. Attendance does not constitute an automatic contract award.',
+    answer: 'Meet the Buyer events allow suppliers to understand TAFM’s upcoming procurement themes, client property challenges, and standards in a transparent forum. Attendance does not constitute an automatic contract award.',
   }
 ];
 
@@ -773,7 +773,7 @@ export const SUPPLIER_SERVICE_TAXONOMY: TaxonomyCategory[] = [
 ];
 
 // ============================================================================
-// ENTIREFM SUPPLIER CODE OF CONDUCT (v2026.1)
+// TAFM SUPPLIER CODE OF CONDUCT (v2026.1)
 // ============================================================================
 
 export interface CodeOfConductSection {
@@ -794,7 +794,7 @@ export const SUPPLIER_CODE_OF_CONDUCT_V2026_1: CodeOfConductSection[] = [
     title: "2. Health, Safety & Environmental Protection",
     points: [
       "The health, safety, and welfare of building occupants, client personnel, the public, and our workforce is paramount.",
-      "Suppliers must produce site-specific and task-specific Risk Assessments and Method Statements (RAMS) before commencing work on any EntireFM managed site.",
+      "Suppliers must produce site-specific and task-specific Risk Assessments and Method Statements (RAMS) before commencing work on any TAFM managed site.",
       "Operatives must be fully briefed on and formally sign onto RAMS before starting work.",
       "All work at height, hot works, electrical isolation (LOTO), confined space entry, and asbestos disturbance must be governed by authorized permits-to-work.",
       "Suppliers must maintain a zero-tolerance approach to unsafe work practices. Any operative or supervisor has the absolute right and obligation to stop unsafe work immediately.",
@@ -804,18 +804,18 @@ export const SUPPLIER_CODE_OF_CONDUCT_V2026_1: CodeOfConductSection[] = [
   {
     title: "3. Workforce Competence & Subcontractor Responsibility",
     points: [
-      "All engineers and operatives deployed on EntireFM work must hold relevant, verified statutory trade qualifications (e.g. Gas Safe, F-Gas, NICEIC, ECS/CSCS, IRATA).",
+      "All engineers and operatives deployed on TAFM work must hold relevant, verified statutory trade qualifications (e.g. Gas Safe, F-Gas, NICEIC, ECS/CSCS, IRATA).",
       "Suppliers must ensure regular toolbox talks, site inductions, and ongoing competency refreshers are conducted and recorded in an auditable matrix.",
-      "Second-tier subcontracting without prior written authorization from EntireFM is prohibited.",
-      "Where authorized subcontractors are used, the primary supplier accepts full legal, technical, and operational liability for ensuring the subcontractor meets all EntireFM standards.",
+      "Second-tier subcontracting without prior written authorization from TAFM is prohibited.",
+      "Where authorized subcontractors are used, the primary supplier accepts full legal, technical, and operational liability for ensuring the subcontractor meets all TAFM standards.",
     ],
   },
   {
     title: "4. Anti-Bribery, Gifts & Conflicts of Interest",
     points: [
-      "EntireFM enforces a strict zero-tolerance policy towards bribery, corruption, extortion, and facilitation payments in accordance with the Bribery Act 2010.",
-      "Suppliers must never offer, promise, give, or accept gifts, hospitality, or commercial inducements to EntireFM staff, clients, or agents to gain an unfair business advantage.",
-      "Any actual, potential, or perceived conflicts of interest must be disclosed in writing to the EntireFM compliance desk immediately.",
+      "TAFM enforces a strict zero-tolerance policy towards bribery, corruption, extortion, and facilitation payments in accordance with the Bribery Act 2010.",
+      "Suppliers must never offer, promise, give, or accept gifts, hospitality, or commercial inducements to TAFM staff, clients, or agents to gain an unfair business advantage.",
+      "Any actual, potential, or perceived conflicts of interest must be disclosed in writing to the TAFM compliance desk immediately.",
     ],
   },
   {
@@ -832,8 +832,8 @@ export const SUPPLIER_CODE_OF_CONDUCT_V2026_1: CodeOfConductSection[] = [
     points: [
       "Suppliers must protect confidential client property information, access credentials, building layouts, and security telemetry.",
       "Personal data must be processed in strict compliance with the UK GDPR, Data Protection Act 2018, and Data (Use and Access) Act 2025.",
-      "Multi-factor authentication (MFA), endpoint encryption, and regular software patching must be enforced on systems processing EntireFM data.",
-      "Any material cyber security incident or personal data breach must be notified to EntireFM within 24 hours of discovery.",
+      "Multi-factor authentication (MFA), endpoint encryption, and regular software patching must be enforced on systems processing TAFM data.",
+      "Any material cyber security incident or personal data breach must be notified to TAFM within 24 hours of discovery.",
     ],
   },
   {
@@ -841,7 +841,7 @@ export const SUPPLIER_CODE_OF_CONDUCT_V2026_1: CodeOfConductSection[] = [
     points: [
       "Suppliers must display company photographic identification at all times while on client property.",
       "Clean, professional, branded workwear and appropriate PPE must be worn by all attending personnel.",
-      "Substance misuse, including alcohol and illegal drugs, is strictly prohibited. EntireFM and our clients operate random drug and alcohol testing policies.",
+      "Substance misuse, including alcohol and illegal drugs, is strictly prohibited. TAFM and our clients operate random drug and alcohol testing policies.",
       "Smoking and vaping are prohibited on all client premises except within designated external zones.",
       "Suppliers must treat building occupants, clients, and fellow contractors with dignity, courtesy, and respect at all times.",
     ],
@@ -849,7 +849,7 @@ export const SUPPLIER_CODE_OF_CONDUCT_V2026_1: CodeOfConductSection[] = [
   {
     title: "8. Digital Job Management & Evidence Quality",
     points: [
-      "Suppliers must utilize EntireCAFM or designated digital portals to receive job dispatches, log arrival times, capture photographic proof of work, obtain client digital sign-offs, and submit worksheets.",
+      "Suppliers must utilize TAFM CAFM or designated digital portals to receive job dispatches, log arrival times, capture photographic proof of work, obtain client digital sign-offs, and submit worksheets.",
       "Clear before-and-after photographic evidence must accompany all completion reports for maintenance and reactive work orders.",
       "Accurate, transparent asset condition notes and statutory certification documents must be uploaded within 24 hours of job completion.",
     ],
@@ -857,16 +857,16 @@ export const SUPPLIER_CODE_OF_CONDUCT_V2026_1: CodeOfConductSection[] = [
   {
     title: "9. Regulatory Disclosures & Material Changes",
     points: [
-      "Suppliers have an ongoing affirmative duty to notify EntireFM within 5 business days of any material change in business status, loss of trade accreditation, insurance cancellation/lapse, HSE enforcement notice, RIDDOR prosecution, or regulatory sanction.",
+      "Suppliers have an ongoing affirmative duty to notify TAFM within 5 business days of any material change in business status, loss of trade accreditation, insurance cancellation/lapse, HSE enforcement notice, RIDDOR prosecution, or regulatory sanction.",
       "Failure to maintain mandatory insurances or qualifications will result in an immediate automated hold on work allocation.",
     ],
   },
   {
     title: "10. Compliance Audits & Breach Termination",
     points: [
-      "EntireFM reserves the right to conduct announced and unannounced safety and quality audits of supplier operations, paperwork, vehicles, and active site works.",
-      "Suppliers must cooperate fully with all EntireFM quality assurance officers and audit requests.",
-      "Material or persistent breach of this Supplier Code of Conduct will result in immediate suspension or permanent removal from the EntireFM Supplier Network.",
+      "TAFM reserves the right to conduct announced and unannounced safety and quality audits of supplier operations, paperwork, vehicles, and active site works.",
+      "Suppliers must cooperate fully with all TAFM quality assurance officers and audit requests.",
+      "Material or persistent breach of this Supplier Code of Conduct will result in immediate suspension or permanent removal from the TAFM Supplier Network.",
     ],
   },
 ];

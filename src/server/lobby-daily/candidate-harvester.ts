@@ -1,5 +1,5 @@
 /**
- * ENTIREFM THE LOBBY DAILY — CANDIDATE HARVESTER & DEDUPLICATION ENGINE
+ * TAFM THE LOBBY DAILY — CANDIDATE HARVESTER & DEDUPLICATION ENGINE
  * =====================================================================
  * Gathers, scores, deduplicates, and validates genuine FM developments
  * from Tier 1–3 statutory feeds and verified industry sources.
@@ -152,7 +152,7 @@ export async function harvestCandidateStories(
 
   // Ingest from verified sources
   for (const article of sourceArticles) {
-    const rawUrl = article.sourceUrl || `https://www.entirefm.com/lobby/news/${article.slug}`;
+    const rawUrl = article.sourceUrl || `https://www.tafm.co.uk/lobby/news/${article.slug}`;
     const canonicalUrl = normaliseCanonicalUrl(rawUrl);
     const normalizedH = normaliseHeadline(article.title);
 
@@ -212,7 +212,7 @@ export async function harvestCandidateStories(
         : article.provenance?.imageType === 'licensed'
         ? 'LICENSED'
         : 'UNKNOWN') as ImageRightsStatus,
-      rightsBasis: article.provenance?.copyrightOwner || 'EntireFM Editorial Asset Registry',
+      rightsBasis: article.provenance?.copyrightOwner || 'TAFM Editorial Asset Registry',
       credit: article.provenance?.credit || article.sourceName,
       altText: article.provenance?.altText || article.title,
       category: article.category,
@@ -245,7 +245,7 @@ export async function harvestCandidateStories(
     const candidate: CandidateStory = {
       id: `cand-${article.id}-${Date.now()}`,
       sourceId: article.id,
-      publisherName: article.sourceName || 'EntireFM Intelligence Desk',
+      publisherName: article.sourceName || 'TAFM Intelligence Desk',
       authorityTier: tier,
       sourceUrl: rawUrl,
       canonicalUrl,

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM ASK THE LOBBY — ENGINE TEST SUITE
+ * TAFM ASK THE LOBBY — ENGINE TEST SUITE
  * ===========================================
  * Unit tests verifying intent classification, time-awareness,
  * jurisdiction handling, citation assembly, Deep Research mode,
@@ -113,11 +113,11 @@ describe('Saved Research Store & PDF Document Generation', () => {
     assert.equal(deleted, true);
   });
 
-  it('builds a high-fidelity EntireFM-branded PDF document definition from answer snapshot', async () => {
+  it('builds a high-fidelity TAFM-branded PDF document definition from answer snapshot', async () => {
     const answer = await engine.answerQuestion('What is the standard testing interval for commercial EICRs?');
     const { doc, filename } = buildAskLobbyPdfDefinition(answer);
 
-    assert.ok(filename.startsWith('EntireFM_Ask_The_Lobby_'));
+    assert.ok(filename.startsWith('TAFM_Ask_The_Lobby_'));
     assert.ok(filename.endsWith('.pdf'));
     assert.equal(doc.title, 'THE LOBBY · RESEARCH BRIEF');
     assert.ok(doc.sections.length >= 4);

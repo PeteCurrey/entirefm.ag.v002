@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CEO COMMAND — TYPE DEFINITIONS (Phase 0I)
+ * TAFM CEO COMMAND — TYPE DEFINITIONS (Phase 0I)
  * =====================================================
  * All interfaces for the Enterprise Intelligence layer.
  * These types are read-only; CEO Command never mutates canonical data.

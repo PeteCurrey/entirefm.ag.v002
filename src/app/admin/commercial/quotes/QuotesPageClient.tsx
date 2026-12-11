@@ -21,7 +21,7 @@ const STATUS_BADGE: Record<string, string> = {
   DRAFT: 'bg-zinc-100 text-zinc-700 border-zinc-200',
   INTERNAL_REVIEW: 'bg-amber-50 text-amber-700 border-amber-200',
   READY_TO_ISSUE: 'bg-blue-50 text-blue-700 border-blue-200',
-  ISSUED: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+  ISSUED: 'bg-brand-tint-50 text-brand-electric-ink border-brand-tint-200',
   APPROVED: 'bg-emerald-50 text-emerald-700 border-emerald-200',
   REJECTED: 'bg-rose-50 text-rose-700 border-rose-200',
   EXPIRED: 'bg-zinc-100 text-zinc-500 border-zinc-200',
@@ -158,13 +158,13 @@ export function QuotesPageClient({ initialQuotes, clientAccounts, sites, current
             </Button>
             <Link
               href="/admin/commercial/talk-to-quote"
-              className="rounded-lg bg-white px-3 py-1.5 text-xs font-normal text-[#111111] border border-[#E8E8E5] hover:bg-[#F5F5F3] transition-colors"
+              className="rounded-lg bg-white px-3 py-1.5 text-xs font-normal text-[#0b132b] border border-[#E4E7ED] hover:bg-[#F7F7F6] transition-colors"
             >
               🎤 Talk-to-Quote
             </Link>
             <Link
               href="/admin/commercial/wip"
-              className="rounded-lg bg-white px-3 py-1.5 text-xs font-normal text-[#111111] border border-[#E8E8E5] hover:bg-[#F5F5F3] transition-colors"
+              className="rounded-lg bg-white px-3 py-1.5 text-xs font-normal text-[#0b132b] border border-[#E4E7ED] hover:bg-[#F7F7F6] transition-colors"
             >
               📊 Commercial WIP
             </Link>
@@ -173,7 +173,7 @@ export function QuotesPageClient({ initialQuotes, clientAccounts, sites, current
       />
 
       {/* Tabs Filter Bar */}
-      <div className="flex items-center gap-2 border-b border-[#E8E8E5] pb-2 overflow-x-auto">
+      <div className="flex items-center gap-2 border-b border-[#E4E7ED] pb-2 overflow-x-auto">
         {tabs.map((tab) => {
           const isActive = currentStatus === tab.value || (!currentStatus && !tab.value);
           const href = tab.value ? `/admin/commercial/quotes?status=${tab.value}` : '/admin/commercial/quotes';
@@ -183,8 +183,8 @@ export function QuotesPageClient({ initialQuotes, clientAccounts, sites, current
               href={href}
               className={`rounded-lg px-3 py-1 text-xs font-medium transition-colors ${
                 isActive
-                  ? 'bg-[#111111] text-white shadow-2xs'
-                  : 'text-[#6D6D68] hover:text-[#111111] hover:bg-[#F5F5F3]'
+                  ? 'bg-[#0b132b] text-white shadow-2xs'
+                  : 'text-[#566378] hover:text-[#0b132b] hover:bg-[#F7F7F6]'
               }`}
             >
               {tab.label}
@@ -194,10 +194,10 @@ export function QuotesPageClient({ initialQuotes, clientAccounts, sites, current
       </div>
 
       {quotes.length > 0 ? (
-        <div className="overflow-x-auto rounded-xl border border-[#E8E8E5] bg-white shadow-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#E4E7ED] bg-white shadow-sm">
           <table className="w-full min-w-[70rem] border-collapse text-left text-[12.5px]">
             <thead>
-              <tr className="border-b border-[#E8E8E5] bg-[#FAFAF8] font-medium text-[11px] uppercase tracking-wider text-[#6D6D68]">
+              <tr className="border-b border-[#E4E7ED] bg-[#FBFBFA] font-medium text-[11px] uppercase tracking-wider text-[#566378]">
                 <th className="px-5 py-3">Quote Ref</th>
                 <th className="px-5 py-3">Ver</th>
                 <th className="px-5 py-3">Description / Scope</th>
@@ -208,23 +208,23 @@ export function QuotesPageClient({ initialQuotes, clientAccounts, sites, current
                 <th className="px-5 py-3 text-right">Actions</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E8E8E5]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {quotes.map((q) => {
                 const marginPct = q.expected_margin_pct ?? 0;
                 const isHealthyMargin = marginPct >= 20;
 
                 return (
-                  <tr key={q.id} className="text-[#6D6D68] hover:bg-[#FAFAF8] transition-colors">
-                    <td className="px-5 py-4 text-xs text-[#111111] font-medium">
+                  <tr key={q.id} className="text-[#566378] hover:bg-[#FBFBFA] transition-colors">
+                    <td className="px-5 py-4 text-xs text-[#0b132b] font-medium">
                       {q.quote_number}
                     </td>
                     <td className="px-5 py-4 font-normal text-xs text-[#9A9A95]">
                       v{q.version || 1}
                     </td>
-                    <td className="px-5 py-4 max-w-xs truncate text-xs text-[#111111]">
+                    <td className="px-5 py-4 max-w-xs truncate text-xs text-[#0b132b]">
                       {q.title || 'Standard Service Delivery'}
                     </td>
-                    <td className="px-5 py-4 font-medium text-xs text-[#111111]">
+                    <td className="px-5 py-4 font-medium text-xs text-[#0b132b]">
                       £{(Number(q.total_sell_gbp) || 0).toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
                     </td>
                     <td className="px-5 py-4 text-xs font-normal">
@@ -243,7 +243,7 @@ export function QuotesPageClient({ initialQuotes, clientAccounts, sites, current
                     <td className="px-5 py-4 text-right">
                       <Link
                         href={`/admin/commercial/quotes/${q.id}`}
-                        className="inline-flex items-center gap-1 text-xs font-medium text-[#EA580C] hover:text-[#C2410C]"
+                        className="inline-flex items-center gap-1 text-xs font-medium text-[#FF7A00] hover:text-[#E86A00]"
                       >
                         Review
                         <ArrowRight className="h-3 w-3" />
@@ -267,16 +267,16 @@ export function QuotesPageClient({ initialQuotes, clientAccounts, sites, current
       {/* CREATE QUOTE MODAL */}
       {isModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white border border-[#E8E8E5] rounded-2xl max-w-lg w-full p-6 space-y-5 shadow-2xl animate-in zoom-in-95 duration-150">
-            <div className="flex items-center justify-between border-b border-[#E8E8E5] pb-3">
+          <div className="bg-white border border-[#E4E7ED] rounded-2xl max-w-lg w-full p-6 space-y-5 shadow-2xl animate-in zoom-in-95 duration-150">
+            <div className="flex items-center justify-between border-b border-[#E4E7ED] pb-3">
               <div className="flex items-center gap-2">
-                <FileText className="h-5 w-5 text-[#EA580C]" />
-                <h3 className="text-sm font-semibold text-[#111111]">Create New Quote</h3>
+                <FileText className="h-5 w-5 text-[#FF7A00]" />
+                <h3 className="text-sm font-semibold text-[#0b132b]">Create New Quote</h3>
               </div>
               <button
                 type="button"
                 onClick={() => setIsModalOpen(false)}
-                className="p-1 rounded-md text-[#9A9A95] hover:text-[#111111] hover:bg-[#F5F5F3]"
+                className="p-1 rounded-md text-[#9A9A95] hover:text-[#0b132b] hover:bg-[#F7F7F6]"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -297,24 +297,24 @@ export function QuotesPageClient({ initialQuotes, clientAccounts, sites, current
 
             <form onSubmit={handleCreateSubmit} className="space-y-4 text-xs">
               <div>
-                <label className="block text-[11.5px] font-medium text-[#111111] mb-1">Quote Title / Scope Summary *</label>
+                <label className="block text-[11.5px] font-medium text-[#0b132b] mb-1">Quote Title / Scope Summary *</label>
                 <input
                   type="text"
                   required
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
                   placeholder="e.g. AHU Fan Motor Replacement"
-                  className="w-full rounded-lg border border-[#E8E8E5] bg-white px-3 py-2 text-xs text-[#111111] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full rounded-lg border border-[#E4E7ED] bg-white px-3 py-2 text-xs text-[#0b132b] focus:border-[#FF7A00] focus:outline-none"
                 />
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-[11.5px] font-medium text-[#111111] mb-1">Client Account</label>
+                  <label className="block text-[11.5px] font-medium text-[#0b132b] mb-1">Client Account</label>
                   <select
                     value={clientId}
                     onChange={(e) => setClientId(e.target.value)}
-                    className="w-full rounded-lg border border-[#E8E8E5] bg-white px-3 py-2 text-xs text-[#111111] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full rounded-lg border border-[#E4E7ED] bg-white px-3 py-2 text-xs text-[#0b132b] focus:border-[#FF7A00] focus:outline-none"
                   >
                     <option value="">Select Client (Optional)...</option>
                     {clientAccounts.map((c) => (
@@ -326,11 +326,11 @@ export function QuotesPageClient({ initialQuotes, clientAccounts, sites, current
                 </div>
 
                 <div>
-                  <label className="block text-[11.5px] font-medium text-[#111111] mb-1">Site / Property</label>
+                  <label className="block text-[11.5px] font-medium text-[#0b132b] mb-1">Site / Property</label>
                   <select
                     value={siteId}
                     onChange={(e) => setSiteId(e.target.value)}
-                    className="w-full rounded-lg border border-[#E8E8E5] bg-white px-3 py-2 text-xs text-[#111111] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full rounded-lg border border-[#E4E7ED] bg-white px-3 py-2 text-xs text-[#0b132b] focus:border-[#FF7A00] focus:outline-none"
                   >
                     <option value="">Select Site (Optional)...</option>
                     {sites.map((s) => (
@@ -343,65 +343,65 @@ export function QuotesPageClient({ initialQuotes, clientAccounts, sites, current
               </div>
 
               <div>
-                <label className="block text-[11.5px] font-medium text-[#111111] mb-1">Detailed Scope</label>
+                <label className="block text-[11.5px] font-medium text-[#0b132b] mb-1">Detailed Scope</label>
                 <textarea
                   rows={2}
                   value={description}
                   onChange={(e) => setDescription(e.target.value)}
                   placeholder="Scope of works, required parts, access considerations..."
-                  className="w-full rounded-lg border border-[#E8E8E5] bg-white px-3 py-2 text-xs text-[#111111] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full rounded-lg border border-[#E4E7ED] bg-white px-3 py-2 text-xs text-[#0b132b] focus:border-[#FF7A00] focus:outline-none"
                 />
               </div>
 
-              <div className="grid grid-cols-3 gap-3 bg-[#FAFAF8] p-3 rounded-xl border border-[#E8E8E5]">
+              <div className="grid grid-cols-3 gap-3 bg-[#FBFBFA] p-3 rounded-xl border border-[#E4E7ED]">
                 <div>
-                  <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">Estimated Cost (£)</label>
+                  <label className="block text-[11px] font-medium text-[#566378] mb-1">Estimated Cost (£)</label>
                   <input
                     type="number"
                     step="0.01"
                     min="0"
                     value={costGbp}
                     onChange={(e) => handleCostChange(e.target.value)}
-                    className="w-full rounded-lg border border-[#E8E8E5] bg-white px-2.5 py-1.5 text-xs text-[#111111] font-medium focus:border-[#EA580C] focus:outline-none"
+                    className="w-full rounded-lg border border-[#E4E7ED] bg-white px-2.5 py-1.5 text-xs text-[#0b132b] font-medium focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
                 <div>
-                  <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">Markup (%)</label>
+                  <label className="block text-[11px] font-medium text-[#566378] mb-1">Markup (%)</label>
                   <input
                     type="number"
                     step="0.1"
                     min="0"
                     value={markupPct}
                     onChange={(e) => handleMarkupChange(e.target.value)}
-                    className="w-full rounded-lg border border-[#E8E8E5] bg-white px-2.5 py-1.5 text-xs text-[#111111] font-medium focus:border-[#EA580C] focus:outline-none"
+                    className="w-full rounded-lg border border-[#E4E7ED] bg-white px-2.5 py-1.5 text-xs text-[#0b132b] font-medium focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
                 <div>
-                  <label className="block text-[11px] font-medium text-[#6D6D68] mb-1">Total Sell (£)</label>
+                  <label className="block text-[11px] font-medium text-[#566378] mb-1">Total Sell (£)</label>
                   <input
                     type="number"
                     step="0.01"
                     min="0"
                     value={sellGbp}
                     onChange={(e) => handleSellChange(e.target.value)}
-                    className="w-full rounded-lg border border-[#E8E8E5] bg-white px-2.5 py-1.5 text-xs text-[#EA580C] font-semibold focus:border-[#EA580C] focus:outline-none"
+                    className="w-full rounded-lg border border-[#E4E7ED] bg-white px-2.5 py-1.5 text-xs text-[#FF7A00] font-semibold focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
               </div>
 
-              <div className="flex justify-end gap-2 pt-3 border-t border-[#E8E8E5]">
+              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4E7ED]">
                 <button
                   type="button"
                   disabled={isSubmitting}
                   onClick={() => setIsModalOpen(false)}
-                  className="px-3.5 py-2 rounded-lg text-xs font-normal text-[#6D6D68] hover:bg-[#F5F5F3]"
+                  className="px-3.5 py-2 rounded-lg text-xs font-normal text-[#566378] hover:bg-[#F7F7F6]"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-medium text-white bg-[#EA580C] hover:bg-[#C2410C] shadow-2xs disabled:opacity-50"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-medium text-white bg-[#FF7A00] hover:bg-[#E86A00] shadow-2xs disabled:opacity-50"
                 >
                   {isSubmitting ? (
                     <>

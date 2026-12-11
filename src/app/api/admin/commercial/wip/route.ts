@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { dbQuery } from '@/server/db/client';
 import { calculateCommercialWip } from '@/server/commercial';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export async function GET(request: NextRequest) {
   const session = await getCurrentSession();
@@ -9,7 +10,10 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
   }
 
-  // Aggregate WIP metrics across active work orders
+  const permissionDenied = denyWithoutPermission(session, 'commercial:read');
+  if (permissionDenied) return permissionDenied;
+
+    // Aggregate WIP metrics across active work orders
   const { data: wos } = await dbQuery<any[]>('work_orders?select=*');
   const { data: commitments } = await dbQuery<any[]>('cost_commitments?select=*');
   const { data: quotes } = await dbQuery<any[]>('quotes?status=eq.APPROVED&select=*');

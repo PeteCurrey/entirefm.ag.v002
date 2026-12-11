@@ -1,5 +1,5 @@
 /**
- * ENTIREFM SECTOR ARCHETYPES REGISTRY
+ * TAFM SECTOR ARCHETYPES REGISTRY
  * =====================================
  * Single source of truth for tailored sector operating priorities,
  * systems groupings, challenges, operational models, KPIs, and imagery.
@@ -107,8 +107,8 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     heroBadge: 'INDUSTRIAL & HEAVY PLANT FM',
     heroHeadline: 'Plant reliability where unplanned downtime is never an option.',
     heroSubline: 'Engineering-led facilities management built around factory shift patterns, statutory HSE governance, and high-voltage electrical resilience.',
-    heroImage: '/images/editorial/entirefm-switchroom-survey-2000w.webp',
-    heroImageAlt: 'EntireFM certified engineer conducting industrial switchroom survey in heavy manufacturing plant',
+    heroImage: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
+    heroImageAlt: 'TAFM certified engineer conducting industrial switchroom survey in heavy manufacturing plant',
     heroHighlightedTitle: 'Plant Reliability & Uptime',
     heroFacts: [
       { label: 'PPM Discipline', value: 'Shift-Aligned PPM' },
@@ -117,7 +117,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     operationalStatement: "A production plant doesn't stop because maintenance is due.",
     operationalLead: 'Industrial environments operate under continuous commercial and safety pressure. Plant availability directly dictates revenue.',
-    realityImage: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
+    realityImage: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
     realityImageAlt: 'Industrial main switchgear inspection and thermographic testing',
     realityImageCaption: 'High-voltage panelboard maintenance executed during planned factory changeover window',
     operationalRealities: [
@@ -143,13 +143,13 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
         number: '04',
         title: 'Rigorous LOTO & Permit-to-Work Administration',
         description: 'Uncontrolled contractor access in heavy mechanical environments introduces catastrophic safety liability. Every intervention requires formal Lock-Out / Tag-Out isolation.',
-        detail: 'Digital permit authorization and RAMS verification in EntireCAFM before site access.',
+        detail: 'Digital permit authorization and RAMS verification in TAFM CAFM before site access.',
       },
     ],
     anatomy: {
       headline: 'The Physical Anatomy of an Industrial Facility',
       subline: 'Critical plant zones and building services engineered for continuous manufacturing uptime:',
-      imageSrc: '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
+      imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
       imageAlt: 'Industrial plant deck and process cooling infrastructure',
       callouts: [
         { area: 'High-Voltage Plant', title: 'Main HV/LV Switchrooms', description: 'Transformers, panelboards, power factor correction, and harmonic filtration banks.' },
@@ -166,12 +166,12 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       { title: 'Strict LOTO Governance', subtitle: 'Formal Lock-Out / Tag-Out and hot work permit administration', iconName: 'complianceAudit' },
     ],
     challengesHeadline: 'Where industrial plant maintenance usually fails.',
-    challengesSubline: 'Industrial environments operate under intense commercial pressure. Here is how EntireFM engineers resolve core plant vulnerabilities:',
+    challengesSubline: 'Industrial environments operate under intense commercial pressure. Here is how TAFM engineers resolve core plant vulnerabilities:',
     challenges: [
       {
         title: 'Production Schedule Clashes with Statutory Servicing',
         problem: 'Stopping active assembly or processing lines for routine mechanical/electrical maintenance incurs heavy throughput losses.',
-        solution: 'EntireFM structures all major plant overhauls, boiler servicing, and distribution board tests into planned night-shift windows or bank holiday tooling shutdowns.',
+        solution: 'TAFM structures all major plant overhauls, boiler servicing, and distribution board tests into planned night-shift windows or bank holiday tooling shutdowns.',
         statutoryStandard: 'SFG20 Industrial Task Frequency & Machinery Directives',
       },
       {
@@ -189,7 +189,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       {
         title: 'Complex Multi-Contractor Permit-to-Work Oversight',
         problem: 'Uncontrolled contractor access in hazardous areas creates severe liability and plant safety risks.',
-        solution: 'EntireCAFM enforces digital permit-to-work verification, RAMS pre-authorisation, and contractor competence checks before site access.',
+        solution: 'TAFM CAFM enforces digital permit-to-work verification, RAMS pre-authorisation, and contractor competence checks before site access.',
         statutoryStandard: 'Health & Safety at Work etc. Act 1974 & CDM Regulations 2015',
       },
     ],
@@ -242,7 +242,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       },
     ],
     operatingModelHeadline: 'Industrial Facilities Operating Framework',
-    operatingModelSubline: 'How EntireFM delivers structured, audit-ready engineering across high-stakes industrial facilities:',
+    operatingModelSubline: 'How TAFM delivers structured, audit-ready engineering across high-stakes industrial facilities:',
     operatingSteps: [
       { step: '01', title: 'Asset Tagging & Baseline Survey', desc: 'Every switchboard, AHU, boiler, and pump is barcoded and logged with condition grading and SFG20 maintenance routines.' },
       { step: '02', title: 'Shutdown & Access Alignment', desc: 'Maintenance frequencies are synchronized with factory shift patterns and planned retooling shutdown periods.' },
@@ -268,7 +268,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     conversionCta: {
       headline: 'Need a More Reliable FM & Engineering Model for Your Plant?',
-      subheadline: 'Consult directly with EntireFM technical directors. We develop custom PPM schedules and engineering support structured around your production shift patterns.',
+      subheadline: 'Consult directly with TAFM technical directors. We develop custom PPM schedules and engineering support structured around your production shift patterns.',
       badgeText: 'INDUSTRIAL CONSULTATION',
     },
     relatedServiceSlugs: [
@@ -287,7 +287,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     heroBadge: 'LOGISTICS & DISTRIBUTION FM',
     heroHeadline: 'Keep every loading bay moving and every vehicle turning.',
     heroSubline: 'Full-estate facilities management for high-throughput distribution centres, freight hubs, and multi-acre logistics parks.',
-    heroImage: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
+    heroImage: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     heroImageAlt: 'Large modern distribution centre at dusk with illuminated loading bays and heavy transport activity',
     heroHighlightedTitle: 'High-Throughput Distribution Logistics',
     heroFacts: [
@@ -297,8 +297,8 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     operationalStatement: 'A logistics hub is more than a shed.',
     operationalLead: 'When a single dock leveller or fast-action shutter fails, an entire loading lane halts. Logistics FM requires instantaneous technical response and total estate resilience.',
-    realityImage: '/images/editorial/entirefm-site-arrival-2000w.webp',
-    realityImageAlt: 'EntireFM engineering response vehicle arriving at major UK logistics park',
+    realityImage: '/images/tafm/tafm-fleet-van.jpg',
+    realityImageAlt: 'TAFM engineering response vehicle arriving at major UK logistics park',
     realityImageCaption: 'Rapid engineer attendance across multi-bay distribution centre',
     operationalRealities: [
       {
@@ -329,7 +329,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     anatomy: {
       headline: 'The Operational Anatomy of a Modern Logistics Hub',
       subline: 'Comprehensive asset and infrastructure care across the internal facility and external yard:',
-      imageSrc: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
+      imageSrc: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
       imageAlt: 'Logistics facility loading bays and perimeter yard',
       callouts: [
         { area: 'Loading Operations', title: 'Hydraulic Dock Levellers', description: 'Pinch-point servicing, hydraulic fluid tests, dock shelters, and vehicle wheel guides.' },
@@ -346,7 +346,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       { title: 'Winter Gritting & Resilience', subtitle: 'Weather-triggered salt gritting keeping vehicle lanes clear', iconName: 'twentyFourSevenOps' },
     ],
     challengesHeadline: 'Where logistics estate maintenance usually fails.',
-    challengesSubline: 'High-velocity freight environments cannot afford maintenance bottlenecks. Here is how EntireFM engineers protect logistics throughput:',
+    challengesSubline: 'High-velocity freight environments cannot afford maintenance bottlenecks. Here is how TAFM engineers protect logistics throughput:',
     challenges: [
       {
         title: 'Dock Leveller Hydraulic Stoppages During Peak Cross-Docking',
@@ -422,9 +422,9 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       },
     ],
     operatingModelHeadline: 'Logistics Operating Model',
-    operatingModelSubline: 'How EntireFM protects warehouse throughput through structured, proactive engineering:',
+    operatingModelSubline: 'How TAFM protects warehouse throughput through structured, proactive engineering:',
     operatingSteps: [
-      { step: '01', title: 'Estate Asset Condition Survey', desc: 'Barcode-tagging every dock leveller, fast-action door, high-bay panel, and interceptor into EntireCAFM.' },
+      { step: '01', title: 'Estate Asset Condition Survey', desc: 'Barcode-tagging every dock leveller, fast-action door, high-bay panel, and interceptor into TAFM CAFM.' },
       { step: '02', title: 'Shift-Window Scheduling', desc: 'PPM tasks aligned strictly with freight intake peaks, dispatch waves, and quiet turnaround windows.' },
       { step: '03', title: 'Dedicated Spares Staging', desc: 'Pre-stocking critical dock fuses, door drive belts, and hydraulic valves on-site for rapid MTTR.' },
       { step: '04', title: 'Real-Time Compliance Vault', desc: 'PUWER certificates, EICR reports, and interceptor waste transfer notes archived digitally.' },
@@ -448,7 +448,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     conversionCta: {
       headline: 'Need More Reliable Facilities Management Across Your Logistics Estate?',
-      subheadline: 'Connect with EntireFM logistics operations leads. We provide comprehensive Hard FM, dock maintenance, and yard infrastructure management built around your distribution schedule.',
+      subheadline: 'Connect with TAFM logistics operations leads. We provide comprehensive Hard FM, dock maintenance, and yard infrastructure management built around your distribution schedule.',
       badgeText: 'LOGISTICS ESTATE CONSULTATION',
     },
     relatedServiceSlugs: [
@@ -477,8 +477,8 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     operationalStatement: "Retail buildings don't operate like offices.",
     operationalLead: 'Customer dwell time, store sales, and brand equity depend directly on seamless entrance access, fresh indoor climate, and immaculate amenities.',
-    realityImage: '/images/editorial/entirefm-totem-headquarters-2000w.webp',
-    realityImageAlt: 'EntireFM commercial building facade and retail access infrastructure',
+    realityImage: '/images/tafm/tafm-facade-detail.jpg',
+    realityImageAlt: 'TAFM commercial building facade and retail access infrastructure',
     realityImageCaption: 'Storefront and entrance engineering completed prior to opening hours',
 
     operationalRealities: [
@@ -510,7 +510,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     anatomy: {
       headline: 'The Customer Experience Anatomy of a Retail Estate',
       subline: 'The invisible building services maintaining trading floor comfort and public realm safety:',
-      imageSrc: '/images/editorial/entirefm-reception-2000w.webp',
+      imageSrc: '/images/tafm/tafm-commercial-reception-cleaning.jpg',
       imageAlt: 'Modern commercial reception and retail front-of-house environment',
       callouts: [
         { area: 'Store Entrances', title: 'Automatic Doors & Air Curtains', description: 'BS EN 16005 safety sensors, over-door heaters, and rapid security shutter motors.' },
@@ -527,7 +527,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       { title: 'Multi-Site National Delivery', subtitle: 'Centrally coordinated mobile engineering teams across UK chains', iconName: 'operationalExcellence' },
     ],
     challengesHeadline: 'Where retail estate maintenance usually fails.',
-    challengesSubline: 'Retail operators face intense footfall pressure and tight trading margins. Here is how EntireFM engineers protect store trading:',
+    challengesSubline: 'Retail operators face intense footfall pressure and tight trading margins. Here is how TAFM engineers protect store trading:',
     challenges: [
       {
         title: 'Peak-Day HVAC Failure & Overheated Trading Floors',
@@ -550,7 +550,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       {
         title: 'Multi-Store Compliance Inconsistencies Across National Chains',
         problem: 'Fragmented local contractors create gaps in statutory EICR and fire alarm certification across regional store branches.',
-        solution: 'EntireFM acts as the single-source national provider, standardising SFG20 PPM schedules and archiving certificates in EntireCAFM.',
+        solution: 'TAFM acts as the single-source national provider, standardising SFG20 PPM schedules and archiving certificates in TAFM CAFM.',
         statutoryStandard: 'Regulatory Reform (Fire Safety) Order 2005 & Electricity at Work Regs',
       },
     ],
@@ -603,9 +603,9 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       },
     ],
     operatingModelHeadline: 'Retail Operating Model',
-    operatingModelSubline: 'How EntireFM delivers flawless facilities care around your trading hours:',
+    operatingModelSubline: 'How TAFM delivers flawless facilities care around your trading hours:',
     operatingSteps: [
-      { step: '01', title: 'Estate Asset Baseline Survey', desc: 'Cataloguing every retail unit HVAC asset, automatic door, and switchboard into EntireCAFM.' },
+      { step: '01', title: 'Estate Asset Baseline Survey', desc: 'Cataloguing every retail unit HVAC asset, automatic door, and switchboard into TAFM CAFM.' },
       { step: '02', title: 'Trading Window Harmonisation', desc: 'Scheduling all servicing before store opening or after customer closing to guarantee zero trading friction.' },
       { step: '03', title: 'Direct Mobile Engineering', desc: 'Qualified local mobile engineers dispatched with common retail spares on-van for high first-time fix rates.' },
       { step: '04', title: 'Unified Digital Certification', desc: 'Live compliance dashboard displaying audit-ready certificates for every store in the portfolio.' },
@@ -629,7 +629,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     conversionCta: {
       headline: 'Looking for a Single-Source FM Partner for Your Retail Estate?',
-      subheadline: 'Speak directly with EntireFM retail operations leads. We self-deliver comprehensive Hard FM, HVAC, electrical, and fabric maintenance designed around your store trading hours.',
+      subheadline: 'Speak directly with TAFM retail operations leads. We self-deliver comprehensive Hard FM, HVAC, electrical, and fabric maintenance designed around your store trading hours.',
       badgeText: 'RETAIL ESTATE CONSULTATION',
     },
     relatedServiceSlugs: [
@@ -648,7 +648,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     heroBadge: 'COMMERCIAL OFFICES & CORPORATE HQ',
     heroHeadline: 'Workplace environments engineered for performance and comfort.',
     heroSubline: 'Integrated facilities management engineered for prime corporate headquarters, multi-tenant commercial office towers, and high-spec co-working campuses.',
-    heroImage: '/images/editorial/entirefm-reception-2000w.webp',
+    heroImage: '/images/tafm/tafm-commercial-reception-cleaning.jpg',
     heroImageAlt: 'Grade-A corporate office reception and building entrance with seamless tenant access control',
     heroHighlightedTitle: 'Workplace Experience & Asset Performance',
     heroFacts: [
@@ -658,8 +658,8 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     operationalStatement: 'Office FM must balance tenant comfort with landlord asset protection.',
     operationalLead: 'Modern commercial occupiers expect flawless climate control, pristine common areas, and rapid fault resolution without disruptive daytime noise.',
-    realityImage: '/images/editorial/entirefm-engineers-office-testing-2000w.webp',
-    realityImageAlt: 'EntireFM engineers conducting electrical testing in corporate office suite',
+    realityImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    realityImageAlt: 'TAFM engineers conducting electrical testing in corporate office suite',
     realityImageCaption: 'Scheduled office compliance testing executed outside standard core working hours',
     operationalRealities: [
       {
@@ -690,7 +690,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     anatomy: {
       headline: 'The Infrastructure Anatomy of a Prime Corporate Office',
       subline: 'The essential building services maintaining occupant comfort and statutory compliance:',
-      imageSrc: '/images/editorial/entirefm-hvac-rooftop-condensers-1920w.webp',
+      imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
       imageAlt: 'Corporate rooftop condenser bank and chiller installation',
       callouts: [
         { area: 'Plant Rooftop', title: 'Chillers & Rooftop Condensers', description: 'Central base-build cooling, primary pump skids, and TM44 energy inspections.' },
@@ -707,7 +707,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       { title: 'Transparent Service Charge Audit', subtitle: 'Clear digital reporting partitioned by tenant and landlord demises', iconName: 'dataInsights' },
     ],
     challengesHeadline: 'Where commercial office maintenance usually fails.',
-    challengesSubline: 'Modern office occupiers expect perfect climate control and rapid fault resolution. Here is how EntireFM manages corporate real estate:',
+    challengesSubline: 'Modern office occupiers expect perfect climate control and rapid fault resolution. Here is how TAFM manages corporate real estate:',
     challenges: [
       {
         title: 'Thermal Discomfort & HVAC Zoning Complaints',
@@ -718,7 +718,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       {
         title: 'Disruptive Daytime Maintenance in Occupied Floors',
         problem: 'Drilling, power shutdowns, or noisy vacuuming during working hours severely impacts productivity and calls.',
-        solution: 'EntireFM schedules all heavy engineering, emergency lighting discharge tests, and deep extraction out-of-hours or over weekends.',
+        solution: 'TAFM schedules all heavy engineering, emergency lighting discharge tests, and deep extraction out-of-hours or over weekends.',
         statutoryStandard: 'Contracted Access Window Governance',
       },
       {
@@ -783,9 +783,9 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       },
     ],
     operatingModelHeadline: 'Corporate Operating Model',
-    operatingModelSubline: 'How EntireFM delivers five-star facilities management for corporate real estate:',
+    operatingModelSubline: 'How TAFM delivers five-star facilities management for corporate real estate:',
     operatingSteps: [
-      { step: '01', title: 'Asset Demarcation & Survey', desc: 'Cataloguing base-build vs tenant demise equipment into EntireCAFM with clear service charge tagging.' },
+      { step: '01', title: 'Asset Demarcation & Survey', desc: 'Cataloguing base-build vs tenant demise equipment into TAFM CAFM with clear service charge tagging.' },
       { step: '02', title: 'Occupancy-Aware Scheduling', desc: 'Executing all heavy plant servicing and statutory tests outside standard office working hours.' },
       { step: '03', title: 'Direct Engineer Deployment', desc: 'Assigned mobile technical engineers familiar with your building layout, BMS setpoints, and plant rooms.' },
       { step: '04', title: 'Live Compliance Transparency', desc: 'Online portal providing property managers with immediate certificate access and SLA performance.' },
@@ -809,7 +809,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     conversionCta: {
       headline: 'Seeking a Higher Standard of Facilities Management for Your Office Estate?',
-      subheadline: 'Speak directly with EntireFM commercial operations leaders. We provide comprehensive Hard & Soft FM designed to enhance workplace comfort and preserve building asset value.',
+      subheadline: 'Speak directly with TAFM commercial operations leaders. We provide comprehensive Hard & Soft FM designed to enhance workplace comfort and preserve building asset value.',
       badgeText: 'OFFICE ESTATE CONSULTATION',
     },
     relatedServiceSlugs: [
@@ -828,8 +828,8 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     heroBadge: 'HEALTHCARE & CLINICAL FM',
     heroHeadline: 'Clinical continuity and air quality assurance.',
     heroSubline: 'Specialist facilities management engineered for private hospitals, outpatient clinics, diagnostic centres, and medical facilities.',
-    heroImage: '/images/editorial/entirefm-engineers-office-testing-2000w.webp',
-    heroImageAlt: 'EntireFM specialist engineers conducting precision testing and calibration in clinical healthcare facility',
+    heroImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    heroImageAlt: 'TAFM specialist engineers conducting precision testing and calibration in clinical healthcare facility',
     heroHighlightedTitle: 'Clinical Infection Control & Compliance',
 
     heroFacts: [
@@ -839,8 +839,8 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     operationalStatement: 'Healthcare facilities demand non-negotiable hygiene and plant continuity.',
     operationalLead: 'In clinical environments, air change rates, water temperature regimes, and standby power are directly tied to patient safety and CQC compliance.',
-    realityImage: '/images/editorial/entirefm-hvac-thermal-survey-2000w.webp',
-    realityImageAlt: 'EntireFM clinical HVAC thermographic inspection and air filtration testing',
+    realityImage: '/images/tafm/tafm-plant-engineering.jpg',
+    realityImageAlt: 'TAFM clinical HVAC thermographic inspection and air filtration testing',
     realityImageCaption: 'Specialist ventilation and air filtration testing in medical facility',
     operationalRealities: [
       {
@@ -871,7 +871,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     anatomy: {
       headline: 'The Clinical Infrastructure of a Healthcare Facility',
       subline: 'Critical building services engineered to support medical operations and statutory hygiene:',
-      imageSrc: '/images/editorial/entirefm-plumbing-pressure-test-2000w.webp',
+      imageSrc: '/images/tafm/tafm-potable-water-booster-pump.jpg',
       imageAlt: 'Clinical water heating and pressure testing installation',
       callouts: [
         { area: 'Air Quality', title: 'Specialist AHU & HEPA Filtration', description: 'HEPA filter banks, pressure differential gauges, and UV-C sterilization.' },
@@ -888,7 +888,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       { title: 'CQC Audit-Ready Records', subtitle: 'Timestamped digital certification for statutory health inspectors', iconName: 'complianceAudit' },
     ],
     challengesHeadline: 'Where healthcare estate maintenance usually fails.',
-    challengesSubline: 'Clinical environments cannot tolerate compliance gaps or temperature deviations. Here is how EntireFM delivers medical facilities support:',
+    challengesSubline: 'Clinical environments cannot tolerate compliance gaps or temperature deviations. Here is how TAFM delivers medical facilities support:',
     challenges: [
       {
         title: 'Inadequate Ventilation Rates in Clinical Treatment Rooms',
@@ -911,7 +911,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       {
         title: 'Dispersed Paper Records During CQC Regulatory Audits',
         problem: 'Missing hard-copy maintenance certificates during unannounced CQC or local authority inspections lead to warning notices.',
-        solution: 'EntireCAFM centralises every water test, EICR, fire log, and ventilation report in a dedicated digital compliance vault.',
+        solution: 'TAFM CAFM centralises every water test, EICR, fire log, and ventilation report in a dedicated digital compliance vault.',
         statutoryStandard: 'Care Quality Commission (CQC) Regulation 15 Premises Governance',
       },
     ],
@@ -964,12 +964,12 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       },
     ],
     operatingModelHeadline: 'Healthcare Operating Model',
-    operatingModelSubline: 'How EntireFM delivers audit-ready clinical engineering with zero patient disruption:',
+    operatingModelSubline: 'How TAFM delivers audit-ready clinical engineering with zero patient disruption:',
     operatingSteps: [
       { step: '01', title: 'HTM Baseline Audit & Tagging', desc: 'Conducting a rigorous technical survey of all ventilation, water, and electrical assets against HTM standards.' },
       { step: '02', title: 'Clinical Window Scheduling', desc: 'Aligning plant servicing with clinic operating hours and diagnostic scheduling.' },
       { step: '03', title: 'Infection Control Protocol', desc: 'Engineers wear medical-grade PPE and execute formal dust-containment procedures during maintenance.' },
-      { step: '04', title: 'Digital CQC Compliance Vault', desc: 'Uploading water temperatures, filter certificates, and EICR tests instantly into EntireCAFM.' },
+      { step: '04', title: 'Digital CQC Compliance Vault', desc: 'Uploading water temperatures, filter certificates, and EICR tests instantly into TAFM CAFM.' },
       { step: '05', title: 'Quarterly Governance Review', desc: 'Presenting formal compliance evidence packs to clinical directors and health & safety committees.' },
     ],
     technologyFocus: {
@@ -990,7 +990,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     conversionCta: {
       headline: 'Require HTM-Compliant Facilities Management for Your Healthcare Estate?',
-      subheadline: 'Speak directly with EntireFM healthcare engineering directors. We provide specialized Hard FM, clinical ventilation, water hygiene, and compliance management.',
+      subheadline: 'Speak directly with TAFM healthcare engineering directors. We provide specialized Hard FM, clinical ventilation, water hygiene, and compliance management.',
       badgeText: 'HEALTHCARE CONSULTATION',
     },
     relatedServiceSlugs: [
@@ -1010,7 +1010,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     heroHeadline: 'Campus estates maintained around academic terms.',
     heroSubline: 'Full-spectrum facilities management engineered for universities, multi-academy trusts, independent colleges, and school campuses.',
     heroImage: '/images/locations/birmingham/facilities-management-birmingham-library-of-birmingham-1600w.webp',
-    heroImageAlt: 'Modern university and higher education campus architecture maintained by EntireFM',
+    heroImageAlt: 'Modern university and higher education campus architecture maintained by TAFM',
     heroHighlightedTitle: 'Safeguarding & Term-Time Continuity',
     heroFacts: [
       { label: 'Security Vetting', value: 'Enhanced DBS Clearance' },
@@ -1019,8 +1019,8 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     operationalStatement: "Campus estates must balance safeguarding with intense term-time demands.",
     operationalLead: 'Educational buildings require heightened safeguarding governance, term-time quiet periods, and rapid summer holiday overhaul execution.',
-    realityImage: '/images/editorial/entirefm-distribution-board-testing-2000w.webp',
-    realityImageAlt: 'EntireFM engineer conducting campus distribution board testing during school holiday',
+    realityImage: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
+    realityImageAlt: 'TAFM engineer conducting campus distribution board testing during school holiday',
     realityImageCaption: 'Comprehensive electrical testing completed during scheduled half-term break',
     operationalRealities: [
       {
@@ -1045,13 +1045,13 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
         number: '04',
         title: 'Multi-Building Campus Compliance Management',
         description: 'Sprawling multi-academy trust estates feature buildings of varying ages. Centralising compliance records prevents statutory certification gaps.',
-        detail: 'Single digital dashboard across all campus properties in EntireCAFM.',
+        detail: 'Single digital dashboard across all campus properties in TAFM CAFM.',
       },
     ],
     anatomy: {
       headline: 'The Campus Anatomy of an Educational Estate',
       subline: 'Critical building systems supporting teaching, research, and campus life:',
-      imageSrc: '/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp',
+      imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
       imageAlt: 'University campus boiler plant and central circulation pumps',
       callouts: [
         { area: 'Central Plant', title: 'Boiler Plantrooms & Heating', description: 'Commercial gas boilers, pressurisation units, and automated BMS climate scheduling.' },
@@ -1068,7 +1068,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       { title: 'Multi-Site MAT Reporting', subtitle: 'Consolidated compliance oversight across all schools in the trust', iconName: 'dataInsights' },
     ],
     challengesHeadline: 'Where educational estate maintenance usually fails.',
-    challengesSubline: 'School and university estates face intense regulatory scrutiny and strict term dates. Here is how EntireFM delivers education facilities care:',
+    challengesSubline: 'School and university estates face intense regulatory scrutiny and strict term dates. Here is how TAFM delivers education facilities care:',
     challenges: [
       {
         title: 'Winter Boiler Breakdowns Triggering School Closures',
@@ -1079,7 +1079,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       {
         title: 'Safeguarding Breaches from Unvetted Subcontractors',
         problem: 'Unchecked trade contractors roaming school grounds create serious child protection and regulatory safeguarding breaches.',
-        solution: 'EntireFM deploys only directly vetted, Enhanced DBS-checked mobile staff with strict electronic badge check-in protocols.',
+        solution: 'TAFM deploys only directly vetted, Enhanced DBS-checked mobile staff with strict electronic badge check-in protocols.',
         statutoryStandard: 'Keeping Children Safe in Education (KCSIE) Statutory Guidance',
       },
       {
@@ -1091,7 +1091,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       {
         title: 'Fragmented Asset Registers Across Multi-Academy Trusts',
         problem: 'Different schools maintain separate paper logbooks, leaving trust directors exposed to statutory non-compliance.',
-        solution: 'EntireCAFM unifies asset registers, EICR certificates, fire alarm logs, and gas safety CP12s into one centralized online portal.',
+        solution: 'TAFM CAFM unifies asset registers, EICR certificates, fire alarm logs, and gas safety CP12s into one centralized online portal.',
         statutoryStandard: 'Good Estate Management for Schools (GEMS) Guidance',
       },
     ],
@@ -1144,9 +1144,9 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       },
     ],
     operatingModelHeadline: 'Education Operating Model',
-    operatingModelSubline: 'How EntireFM delivers structured facilities care aligned with academic terms:',
+    operatingModelSubline: 'How TAFM delivers structured facilities care aligned with academic terms:',
     operatingSteps: [
-      { step: '01', title: 'Estate Asset Condition Survey', desc: 'Barcoding every boiler, distribution board, and fire panel across your school buildings into EntireCAFM.' },
+      { step: '01', title: 'Estate Asset Condition Survey', desc: 'Barcoding every boiler, distribution board, and fire panel across your school buildings into TAFM CAFM.' },
       { step: '02', title: 'Academic Term Harmonisation', desc: 'Structuring heavy maintenance, fixed-wire tests, and deep cleans into half-terms and summer breaks.' },
       { step: '03', title: 'DBS-Vetted Engineering', desc: 'Deploying dedicated, safeguarding-trained mobile engineers with assigned security badges.' },
       { step: '04', title: 'Trust-Wide Compliance Vault', desc: 'Live digital transparency allowing school business managers and MAT executives to audit safety records.' },
@@ -1170,7 +1170,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     conversionCta: {
       headline: 'Looking to Elevate Facilities Management Across Your School or Trust?',
-      subheadline: 'Speak with EntireFM education specialists. We provide tailored Hard and Soft FM with Enhanced DBS-vetted engineers and term-aligned maintenance scheduling.',
+      subheadline: 'Speak with TAFM education specialists. We provide tailored Hard and Soft FM with Enhanced DBS-vetted engineers and term-aligned maintenance scheduling.',
       badgeText: 'EDUCATION ESTATE CONSULTATION',
     },
     relatedServiceSlugs: [
@@ -1199,7 +1199,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     operationalStatement: 'In hospitality, maintenance must be completely invisible to guests.',
     operationalLead: 'Hotels operate 24 hours a day, 365 days a year. Unplanned boiler failures, air conditioning noise, or kitchen extraction issues immediately trigger guest complaints and lost revenue.',
-    realityImage: '/images/editorial/entirefm-plumbing-booster-set-2000w.webp',
+    realityImage: '/images/tafm/tafm-potable-water-booster-pump.jpg',
     realityImageAlt: 'Commercial hotel domestic hot water booster set and pump maintenance',
     realityImageCaption: 'Commercial domestic hot water booster pumps serviced during low-occupancy midday window',
     operationalRealities: [
@@ -1231,7 +1231,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     anatomy: {
       headline: 'The 24/7 Anatomy of a Luxury Hotel Estate',
       subline: 'The hidden mechanical, thermal, and electrical systems supporting five-star guest hospitality:',
-      imageSrc: '/images/editorial/entirefm-hvac-cassette-service-2000w.webp',
+      imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
       imageAlt: 'Hotel guest suite air conditioning cassette maintenance',
       callouts: [
         { area: 'Guest Rooms', title: 'Silent VRV/VRF Fan Coil Units', description: 'Acoustically isolated fans, digital thermostats, and condensate drain lines.' },
@@ -1248,7 +1248,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       { title: '24/7 Rapid Emergency Response', subtitle: 'Priority callout SLAs for guest room leaks, power trips & lift faults', iconName: 'operationalExcellence' },
     ],
     challengesHeadline: 'Where hospitality facilities maintenance usually fails.',
-    challengesSubline: 'Hotels cannot afford guest disruptions or negative reviews. Here is how EntireFM engineers protect hotel operations:',
+    challengesSubline: 'Hotels cannot afford guest disruptions or negative reviews. Here is how TAFM engineers protect hotel operations:',
     challenges: [
       {
         title: 'Morning Domestic Hot Water Pressure Drops',
@@ -1324,9 +1324,9 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       },
     ],
     operatingModelHeadline: 'Hospitality Operating Model',
-    operatingModelSubline: 'How EntireFM delivers five-star facilities care without disrupting the guest journey:',
+    operatingModelSubline: 'How TAFM delivers five-star facilities care without disrupting the guest journey:',
     operatingSteps: [
-      { step: '01', title: 'Estate Asset Baseline Survey', desc: 'Tagging every boiler, FCU, booster pump, and kitchen canopy into EntireCAFM.' },
+      { step: '01', title: 'Estate Asset Baseline Survey', desc: 'Tagging every boiler, FCU, booster pump, and kitchen canopy into TAFM CAFM.' },
       { step: '02', title: 'Midday Window Scheduling', desc: 'Executing all in-room and corridor engineering strictly between checkout and check-in (11am-3pm).' },
       { step: '03', title: 'White-Glove Engineer Protocols', desc: 'Deploying smartly presented, customer-trained technicians who maintain total discretion.' },
       { step: '04', title: '24/7 Priority Emergency Attendance', desc: 'Rapid mobile engineer callout for urgent guest room water leaks, electrical faults, or lift stoppages.' },
@@ -1350,7 +1350,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     conversionCta: {
       headline: 'Looking to Upgrade Facilities Management Across Your Hotel Estate?',
-      subheadline: 'Speak directly with EntireFM hospitality engineering directors. We self-deliver comprehensive Hard FM, boiler plant care, HVAC, and kitchen compliance built around your guest operations.',
+      subheadline: 'Speak directly with TAFM hospitality engineering directors. We self-deliver comprehensive Hard FM, boiler plant care, HVAC, and kitchen compliance built around your guest operations.',
       badgeText: 'HOTEL ESTATE CONSULTATION',
     },
     relatedServiceSlugs: [
@@ -1370,7 +1370,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     heroHeadline: 'Event readiness and crowd safety on a national scale.',
     heroSubline: 'High-capacity facilities management engineered for major entertainment arenas, sports stadiums, convention centres, and public leisure complexes.',
     heroImage: '/images/locations/sheffield/facilities-management-sheffield-winter-garden-1600w.webp',
-    heroImageAlt: 'Public arena and major leisure destination maintained by EntireFM',
+    heroImageAlt: 'Public arena and major leisure destination maintained by TAFM',
     heroHighlightedTitle: 'Event Readiness & Crowd Safety',
     heroFacts: [
       { label: 'Event Protocol', value: 'Pre-Event Handover Audits' },
@@ -1379,8 +1379,8 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     operationalStatement: 'A venue must operate at 100% capacity the moment doors open.',
     operationalLead: 'Stadiums and arenas host tens of thousands of visitors at once. Life safety systems, high-volume washrooms, pitch floodlighting, and turnstiles must be verified before every single event.',
-    realityImage: '/images/editorial/entirefm-switchroom-survey-2000w.webp',
-    realityImageAlt: 'EntireFM engineer conducting switchgear and emergency power testing in stadium plantroom',
+    realityImage: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
+    realityImageAlt: 'TAFM engineer conducting switchgear and emergency power testing in stadium plantroom',
     realityImageCaption: 'High-voltage event power testing executed during scheduled non-event dark days',
     operationalRealities: [
       {
@@ -1428,7 +1428,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       { title: 'On-Site Event Standby Care', subtitle: 'Assigned M&E engineers on-site during live fixtures for immediate fix', iconName: 'operationalExcellence' },
     ],
     challengesHeadline: 'Where venue facilities maintenance usually fails.',
-    challengesSubline: 'Arenas and stadiums face extreme event pressure. Here is how EntireFM engineers protect venue operations:',
+    challengesSubline: 'Arenas and stadiums face extreme event pressure. Here is how TAFM engineers protect venue operations:',
     challenges: [
       {
         title: 'Turnstile & Egress Gate Failures at Peak Ingress',
@@ -1504,9 +1504,9 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       },
     ],
     operatingModelHeadline: 'Venue Operating Model',
-    operatingModelSubline: 'How EntireFM delivers flawless event engineering across national venues:',
+    operatingModelSubline: 'How TAFM delivers flawless event engineering across national venues:',
     operatingSteps: [
-      { step: '01', title: 'Estate Asset Baseline Survey', desc: 'Cataloguing every turnstile, floodlight, generator, and water booster into EntireCAFM.' },
+      { step: '01', title: 'Estate Asset Baseline Survey', desc: 'Cataloguing every turnstile, floodlight, generator, and water booster into TAFM CAFM.' },
       { step: '02', title: 'Dark-Day Sprint Scheduling', desc: 'Executing all heavy engineering and statutory tests during non-event windows.' },
       { step: '03', title: 'Pre-Event Sign-Off Handover', desc: 'Conducting formal life safety, PA/VA, and turnstile functional checks before doors open.' },
       { step: '04', title: 'Live Event Standby Engineering', desc: 'Stationing qualified M&E engineers on-site during live fixtures for immediate fault triage.' },
@@ -1530,7 +1530,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     conversionCta: {
       headline: 'Require Higher-Calibre Facilities Management for Your Stadium or Venue?',
-      subheadline: 'Speak directly with EntireFM venue operations leaders. We provide comprehensive Hard FM, dark-day engineering sprints, and pre-event safety handover governance.',
+      subheadline: 'Speak directly with TAFM venue operations leaders. We provide comprehensive Hard FM, dark-day engineering sprints, and pre-event safety handover governance.',
       badgeText: 'VENUE ESTATE CONSULTATION',
     },
     relatedServiceSlugs: [
@@ -1550,7 +1550,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     heroHeadline: 'Resident comfort and statutory building safety.',
     heroSubline: 'Comprehensive facilities management engineered for Build to Rent (BTR/PRS) developments, residential block portfolios, and mixed-use luxury estates.',
     heroImage: '/images/locations/manchester/facilities-management-manchester-castlefield-viaduct-1600w.webp',
-    heroImageAlt: 'Modern Build to Rent residential apartment estate maintained by EntireFM',
+    heroImageAlt: 'Modern Build to Rent residential apartment estate maintained by TAFM',
     heroHighlightedTitle: 'Building Safety Act & Resident Care',
 
     heroFacts: [
@@ -1560,15 +1560,15 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     operationalStatement: 'Residential block FM must balance building safety with resident retention.',
     operationalLead: 'Modern Build-to-Rent and residential block management demands flawless communal heating, strict fire safety compliance, and spotless common areas to protect asset value and lease renewals.',
-    realityImage: '/images/editorial/entirefm-plumbing-callout-arrival-2000w.webp',
-    realityImageAlt: 'EntireFM engineer arriving at prime residential block development',
+    realityImage: '/images/tafm/tafm-fleet-van.jpg',
+    realityImageAlt: 'TAFM engineer arriving at prime residential block development',
     realityImageCaption: 'Rapid engineer callout attending residential communal energy centre',
     operationalRealities: [
       {
         number: '01',
         title: 'Building Safety Act 2022 & Golden Thread Records',
         description: 'Higher-Risk Buildings (HRBs) require an indisputable digital Golden Thread of building information, fire safety audits, and mandatory occurrence reporting.',
-        detail: 'Digital compliance archiving and compartmentation inspection in EntireCAFM.',
+        detail: 'Digital compliance archiving and compartmentation inspection in TAFM CAFM.',
       },
       {
         number: '02',
@@ -1592,7 +1592,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     anatomy: {
       headline: 'The Infrastructure Anatomy of a Modern Residential Block',
       subline: 'The core building services powering communal heating, life safety, and resident comfort:',
-      imageSrc: '/images/editorial/entirefm-plumbing-booster-set-2000w.webp',
+      imageSrc: '/images/tafm/tafm-potable-water-booster-pump.jpg',
       imageAlt: 'Residential building central plant and booster pumps',
       callouts: [
         { area: 'Central Energy', title: 'Energy Centre & District Heating', description: 'Commercial gas boilers, CHP units, buffer vessels, and secondary distribution pumps.' },
@@ -1609,7 +1609,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       { title: '24/7 Resident Emergency Helpdesk', subtitle: 'Rapid response for communal leaks, lift faults & gate failures', iconName: 'twentyFourSevenOps' },
     ],
     challengesHeadline: 'Where residential block maintenance usually fails.',
-    challengesSubline: 'Residential properties operate under intense resident scrutiny and strict statutory legislation. Here is how EntireFM manages residential real estate:',
+    challengesSubline: 'Residential properties operate under intense resident scrutiny and strict statutory legislation. Here is how TAFM manages residential real estate:',
     challenges: [
       {
         title: 'Communal Heating Stoppages in District Energy Centres',
@@ -1685,9 +1685,9 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       },
     ],
     operatingModelHeadline: 'Residential Operating Model',
-    operatingModelSubline: 'How EntireFM delivers five-star block management and total safety compliance:',
+    operatingModelSubline: 'How TAFM delivers five-star block management and total safety compliance:',
     operatingSteps: [
-      { step: '01', title: 'Building Safety Audit & Asset Tagging', desc: 'Cataloguing every communal plant item, fire door, and AOV vent into EntireCAFM to establish the Golden Thread.' },
+      { step: '01', title: 'Building Safety Audit & Asset Tagging', desc: 'Cataloguing every communal plant item, fire door, and AOV vent into TAFM CAFM to establish the Golden Thread.' },
       { step: '02', title: 'Predictive PPM Scheduling', desc: 'Executing SFG20 maintenance routines on energy centres, booster sets, and life safety systems.' },
       { step: '03', title: 'Resident-Centric Engineering', desc: 'Deploying courteous, uniformed mobile engineers trained in residential communication and quiet working.' },
       { step: '04', title: 'Live Compliance Transparency', desc: 'Providing property managers with an audit-ready compliance dashboard for Building Safety Regulator inspections.' },
@@ -1711,7 +1711,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     conversionCta: {
       headline: 'Seeking a Higher Standard of FM for Your Residential or BTR Estate?',
-      subheadline: 'Speak directly with EntireFM residential operations leaders. We provide comprehensive Hard & Soft FM, energy centre management, and Building Safety Act governance.',
+      subheadline: 'Speak directly with TAFM residential operations leaders. We provide comprehensive Hard & Soft FM, energy centre management, and Building Safety Act governance.',
       badgeText: 'RESIDENTIAL ESTATE CONSULTATION',
     },
     relatedServiceSlugs: [
@@ -1730,8 +1730,8 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     heroBadge: 'MANAGING AGENTS & PROPERTY PORTFOLIOS',
     heroHeadline: 'Single-source FM accountability across multi-site portfolios.',
     heroSubline: 'Institutional-grade facilities management engineered for commercial managing agents, property asset managers, and national investment portfolios.',
-    heroImage: '/images/editorial/entirefm-client-review-2000w.webp',
-    heroImageAlt: 'EntireFM commercial directors conducting annual facilities review with corporate managing agent team',
+    heroImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    heroImageAlt: 'TAFM commercial directors conducting annual facilities review with corporate managing agent team',
     heroHighlightedTitle: 'Service Charge Transparency & Multi-Site Governance',
     heroFacts: [
       { label: 'Accountability', value: 'Single-Source Delivery' },
@@ -1740,15 +1740,15 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     operationalStatement: 'Managing agents need unified governance, not dozens of local contractor headaches.',
     operationalLead: 'Managing commercial property portfolios requires single-point accountability, rigorous statutory compliance, transparent service charge accounting, and fast tenant satisfaction.',
-    realityImage: '/images/editorial/entirefm-headquarters-exterior-2000w.webp',
-    realityImageAlt: 'EntireFM national operations centre supporting UK property portfolios',
+    realityImage: '/images/tafm/tafm-hero-building.jpg',
+    realityImageAlt: 'TAFM national operations centre supporting UK property portfolios',
     realityImageCaption: 'Centralised portfolio coordination across multi-site commercial estates',
     operationalRealities: [
       {
         number: '01',
         title: 'Consolidated Single-Source Contract Structure',
         description: 'Managing separate local contractors for HVAC, electrical, fire, cleaning, and security creates massive administrative drag and fragmented compliance records.',
-        detail: 'EntireFM self-delivers Hard and Soft FM under one master agreement and monthly invoice.',
+        detail: 'TAFM self-delivers Hard and Soft FM under one master agreement and monthly invoice.',
       },
       {
         number: '02',
@@ -1766,13 +1766,13 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
         number: '04',
         title: 'Audit-Ready Landlord Compliance Reporting',
         description: 'Missing fixed-wire EICRs, fire risk assessments, or F-Gas logs during property sales or lease regears delay transactions and devalue assets.',
-        detail: 'Instant digital portfolio compliance export via EntireCAFM.',
+        detail: 'Instant digital portfolio compliance export via TAFM CAFM.',
       },
     ],
     anatomy: {
       headline: 'The Portfolio Governance Anatomy of Commercial Real Estate',
       subline: 'How unified facilities management protects property values and simplifies managing agent oversight:',
-      imageSrc: '/images/editorial/entirefm-corporate-corridor-2000w.webp',
+      imageSrc: '/images/tafm/tafm-atrium-corridor.jpg',
       imageAlt: 'Modern commercial corporate office corridor and multi-tenant common parts',
       callouts: [
         { area: 'Base-Build M&E', title: 'Central Plantrooms & HVAC', description: 'Chillers, boilers, distribution boards, and TM44 energy inspections.' },
@@ -1789,18 +1789,18 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       { title: 'Digital Compliance Vault', subtitle: 'Centralised online access to all statutory certificates and PPM schedules', iconName: 'complianceAudit' },
     ],
     challengesHeadline: 'Where property portfolio facilities management usually fails.',
-    challengesSubline: 'Managing agents operate between demanding tenants and yield-focused landlords. Here is how EntireFM delivers portfolio support:',
+    challengesSubline: 'Managing agents operate between demanding tenants and yield-focused landlords. Here is how TAFM delivers portfolio support:',
     challenges: [
       {
         title: 'Fragmented Contractor Supply Chains Creating Administrative Drag',
         problem: 'Coordinating 15 separate regional subcontractors across 20 commercial properties causes missed compliance visits and billing disputes.',
-        solution: 'EntireFM acts as the single-source partner, self-delivering core Hard and Soft FM under one consolidated SLA and single monthly invoice.',
+        solution: 'TAFM acts as the single-source partner, self-delivering core Hard and Soft FM under one consolidated SLA and single monthly invoice.',
         statutoryStandard: 'RICS Commercial Real Estate Management Professional Standards',
       },
       {
         title: 'Unverifiable Invoices Causing Service Charge Disputes',
         problem: 'Tenants dispute vague contractor invoices, delaying service charge reconciliation and creating cash flow bottlenecks.',
-        solution: 'Every EntireFM work order includes GPS-timestamped engineer sign-off, before/after photos, and detailed parts breakdowns in EntireCAFM.',
+        solution: 'Every TAFM work order includes GPS-timestamped engineer sign-off, before/after photos, and detailed parts breakdowns in TAFM CAFM.',
         statutoryStandard: 'RICS Service Charges in Commercial Property (1st Edition)',
       },
       {
@@ -1865,9 +1865,9 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       },
     ],
     operatingModelHeadline: 'Managing Agent Operating Model',
-    operatingModelSubline: 'How EntireFM delivers seamless multi-site governance and service charge transparency:',
+    operatingModelSubline: 'How TAFM delivers seamless multi-site governance and service charge transparency:',
     operatingSteps: [
-      { step: '01', title: 'Portfolio Baseline Audit & Onboarding', desc: 'Conducting comprehensive asset condition surveys and barcoding all plant items across every building into EntireCAFM.' },
+      { step: '01', title: 'Portfolio Baseline Audit & Onboarding', desc: 'Conducting comprehensive asset condition surveys and barcoding all plant items across every building into TAFM CAFM.' },
       { step: '02', title: 'Unified SFG20 PPM Formulation', desc: 'Establishing 52-week preventative maintenance schedules aligned strictly with RICS service charge budgets.' },
       { step: '03', title: 'Regional Mobile Delivery', desc: 'Deploying dedicated mobile engineering teams across UK regions for consistent service quality.' },
       { step: '04', title: 'Live Client Compliance Portal', desc: 'Providing managing agents with 24/7 web access to certificates, open work orders, and SLA performance.' },
@@ -1891,7 +1891,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     conversionCta: {
       headline: 'Looking to Consolidate Facilities Management Across Your Property Portfolio?',
-      subheadline: 'Connect with EntireFM portfolio directors. We provide single-source Hard and Soft FM, transparent service charge reporting, and national engineering coverage.',
+      subheadline: 'Connect with TAFM portfolio directors. We provide single-source Hard and Soft FM, transparent service charge reporting, and national engineering coverage.',
       badgeText: 'PORTFOLIO ESTATE CONSULTATION',
     },
     relatedServiceSlugs: [
@@ -1910,8 +1910,8 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     heroBadge: 'CONSTRUCTION HANDOVER & DAY-ONE FM',
     heroHeadline: 'Bridging practical completion into operational FM.',
     heroSubline: 'Specialist facilities management engineered to transition newly completed commercial developments from contractor handover to live operational occupation.',
-    heroImage: '/images/editorial/entirefm-site-arrival-2000w.webp',
-    heroImageAlt: 'EntireFM mobile engineering unit arriving at newly constructed commercial development for handover onboarding',
+    heroImage: '/images/tafm/tafm-fleet-van.jpg',
+    heroImageAlt: 'TAFM mobile engineering unit arriving at newly constructed commercial development for handover onboarding',
     heroHighlightedTitle: 'Practical Completion & Asset Onboarding',
     heroFacts: [
       { label: 'Handover Framework', value: 'BSRIA Soft Landings' },
@@ -1920,8 +1920,8 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     operationalStatement: 'The gap between construction completion and live occupation is where buildings fail.',
     operationalLead: 'Practical completion is not the end of a project. Incoming tenants need immediate Day-One operational support, asset warranty protection, and clear defects logging.',
-    realityImage: '/images/editorial/entirefm-engineers-office-testing-2000w.webp',
-    realityImageAlt: 'EntireFM engineers conducting initial commissioning and asset verification',
+    realityImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
+    realityImageAlt: 'TAFM engineers conducting initial commissioning and asset verification',
     realityImageCaption: 'Pre-handover asset walkthrough and digital CAFM configuration',
     operationalRealities: [
       {
@@ -1952,8 +1952,8 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     anatomy: {
       headline: 'The Handover Infrastructure of a New Development',
       subline: 'Key milestones and building services transitioning from construction to live management:',
-      imageSrc: '/images/editorial/entirefm-entirefm-premises-vans-2000w.webp',
-      imageAlt: 'EntireFM fleet and engineering mobilisation team',
+      imageSrc: '/images/tafm/tafm-fleet-van.jpg',
+      imageAlt: 'TAFM fleet and engineering mobilisation team',
       callouts: [
         { area: 'Plant Commissioning', title: 'M&E Commissioning Records', description: 'Balancing certificates, pressure test logs, and electrical commissioning sign-offs.' },
         { area: 'Digital Asset Register', title: 'Barcode Asset Onboarding', description: 'Every plant item barcoded and mapped to SFG20 statutory maintenance routines.' },
@@ -1969,12 +1969,12 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       { title: 'Day-One On-Site Engineering', subtitle: 'Technical presence ensuring smooth tenant occupation and BMS tuning', iconName: 'operationalExcellence' },
     ],
     challengesHeadline: 'Where construction handovers usually fail.',
-    challengesSubline: 'The transition from construction to live building operation is fraught with friction. Here is how EntireFM guarantees a smooth handover:',
+    challengesSubline: 'The transition from construction to live building operation is fraught with friction. Here is how TAFM guarantees a smooth handover:',
     challenges: [
       {
         title: 'Unindexed O&M Manuals & Delayed Asset Handover',
         problem: 'Disorganized paper manuals mean incoming facilities teams have no clear register of plant assets or statutory test dates.',
-        solution: 'EntireFM conducts physical barcode asset surveys prior to practical completion, building a live digital asset register in EntireCAFM.',
+        solution: 'TAFM conducts physical barcode asset surveys prior to practical completion, building a live digital asset register in TAFM CAFM.',
         statutoryStandard: 'BSRIA BG 54/2018 Soft Landings Framework & O&M Standards',
       },
       {
@@ -1992,7 +1992,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
       {
         title: 'Lapsed Statutory Certificates in the Handover Gap',
         problem: 'Commissioning certificates expire shortly after handover, leaving the building owner legally non-compliant on Day 1.',
-        solution: 'EntireFM schedules immediate 52-week SFG20 PPM routines from Day 1 of occupation, ensuring seamless statutory compliance continuity.',
+        solution: 'TAFM schedules immediate 52-week SFG20 PPM routines from Day 1 of occupation, ensuring seamless statutory compliance continuity.',
         statutoryStandard: 'Building Regulations Part L, Electricity at Work Regs & Fire Safety Order',
       },
     ],
@@ -2005,7 +2005,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
         items: [
           'Pre-handover physical asset survey & barcode tagging',
           'O&M manual verification and digital document archiving',
-          'Asset warranty start/end date mapping in EntireCAFM',
+          'Asset warranty start/end date mapping in TAFM CAFM',
           'SFG20 maintenance routine formulation for all plant items',
           'Energy metering verification & baseline utility readings',
         ],
@@ -2071,7 +2071,7 @@ export const SECTOR_ARCHETYPES: Record<string, SectorArchetype> = {
     ],
     conversionCta: {
       headline: 'Approaching Practical Completion on a Commercial or Fit-Out Project?',
-      subheadline: 'Speak with EntireFM handover specialists. We provide sparkle cleans, asset onboarding, defect management, and seamless transition to live FM.',
+      subheadline: 'Speak with TAFM handover specialists. We provide sparkle cleans, asset onboarding, defect management, and seamless transition to live FM.',
       badgeText: 'CONSTRUCTION HANDOVER CONSULTATION',
     },
     relatedServiceSlugs: [

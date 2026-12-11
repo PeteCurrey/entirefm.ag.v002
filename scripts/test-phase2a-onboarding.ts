@@ -13,7 +13,7 @@ import {
 
 async function runPhase2aOnboardingTestSuite() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER ONBOARDING & PROFILE (PHASE 2A) SUITE     ');
+  console.log('  TAFM SUPPLIER ONBOARDING & PROFILE (PHASE 2A) SUITE     ');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   // Test 1: Create & Retrieve Onboarding Draft

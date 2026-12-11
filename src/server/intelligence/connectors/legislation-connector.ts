@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — LEGISLATION.GOV.UK CONNECTOR
+ * TAFM LIVE INTELLIGENCE PLATFORM — LEGISLATION.GOV.UK CONNECTOR
  * ===================================================================
  * Ingests live statutory instruments, acts, and commencement regulations
  * from the canonical UK statutory repository (Tier 1 Authority).
@@ -33,7 +33,7 @@ export class LegislationConnector {
     try {
       const res = await fetch(this.feedUrl, {
         headers: {
-          'User-Agent': 'EntireFM-Intelligence-Statutory-Bot/1.0 (+https://entirefm.com/lobby)',
+          'User-Agent': 'TAFM-Intelligence-Statutory-Bot/1.0 (+https://tafm.co.uk/lobby)',
           Accept: 'application/atom+xml, text/xml;q=0.9, */*;q=0.8',
         },
         signal: AbortSignal.timeout(7000),

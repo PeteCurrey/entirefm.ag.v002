@@ -1,7 +1,7 @@
-# EntireFM Content Intelligence & Growth Engine
+# TAFM Content Intelligence & Growth Engine
 
 ## 1. System Architecture
-The Content Intelligence Engine provides closed-loop analytics and search performance feedback into the EntireFM editorial system.
+The Content Intelligence Engine provides closed-loop analytics and search performance feedback into the TAFM editorial system.
 
 ```
 Search Demand + Regulatory Watch + Existing Page Performance + Competitor Gaps
@@ -18,7 +18,7 @@ Search Demand + Regulatory Watch + Existing Page Performance + Competitor Gaps
 ```
 
 ## 2. Existing URL First Policy
-If an existing URL has historical ranking or authority for an intent, EntireFM updates and expands the existing page rather than creating duplicate content.
+If an existing URL has historical ranking or authority for an intent, TAFM updates and expands the existing page rather than creating duplicate content.
 - Example: Update `/ppm` rather than creating a new redundant guide `/ppm-guide-2026`.
 - Historic Wix URLs are permanently protected against automated redirection, deletion, or de-indexing.
 

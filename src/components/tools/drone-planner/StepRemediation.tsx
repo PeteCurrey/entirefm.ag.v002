@@ -15,13 +15,13 @@ export function StepRemediation({ remediation, onChange }: StepRemediationProps)
       <div className="space-y-2">
         <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/10 border border-white/15 text-brand-pink text-[10px] font-normal uppercase">
           <Wrench className="w-3 h-3" />
-          <span>EntireFM Direct Trade Capability</span>
+          <span>TAFM Direct Trade Capability</span>
         </div>
         <h2 className="text-2xl sm:text-3xl font-light text-white tracking-tight">
-          If defects are identified, would you like EntireFM to help with the remedial work?
+          If defects are identified, would you like TAFM to help with the remedial work?
         </h2>
         <p className="text-sm text-slate-300">
-          EntireFM operates in-house industrial rope access, BMU maintenance, roofing, M&amp;E, and drainage divisions.
+          TAFM operates in-house industrial rope access, BMU maintenance, roofing, M&amp;E, and drainage divisions.
         </p>
       </div>
 

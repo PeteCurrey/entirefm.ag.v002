@@ -1,5 +1,5 @@
 /**
- * ENTIREFM DATA SUBJECT RIGHTS CLOCK & LIFECYCLE ENGINE
+ * TAFM DATA SUBJECT RIGHTS CLOCK & LIFECYCLE ENGINE
  * =======================================================
  * Statutory UK GDPR (Articles 12-22) & Data Protection Act 2018
  * Rights Management Engine.

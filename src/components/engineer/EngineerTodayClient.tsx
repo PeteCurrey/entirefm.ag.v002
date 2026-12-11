@@ -204,7 +204,7 @@ export function EngineerTodayClient({ initialVisits, operativeId, engineerName }
                           : activeOrNextJob.status === 'TRAVELLING'
                           ? 'bg-amber-500 text-slate-950'
                           : activeOrNextJob.status === 'ARRIVED'
-                          ? 'bg-purple-600 text-white'
+                          ? 'bg-brand-electric text-white'
                           : 'bg-brand-void text-brand-mist border border-brand-edge-dark'
                       }`}
                     >
@@ -308,7 +308,7 @@ export function EngineerTodayClient({ initialVisits, operativeId, engineerName }
                             { method: 'GEOFENCE' }
                           )
                         }
-                        className="bg-purple-600 hover:bg-purple-500 text-white rounded-xl py-3 px-3 text-xs font-bold flex items-center justify-center gap-1.5 shadow-lg shadow-purple-900/30 transition-all active:scale-98"
+                        className="bg-brand-electric hover:bg-brand-electric text-white rounded-xl py-3 px-3 text-xs font-bold flex items-center justify-center gap-1.5 shadow-lg shadow-brand-carbon/30 transition-all active:scale-98"
                         style={{ minHeight: '52px' }}
                       >
                         <CheckCircle2 className="w-4 h-4" />
@@ -426,7 +426,7 @@ export function EngineerTodayClient({ initialVisits, operativeId, engineerName }
             <div className="space-y-1">
               <h3 className="text-sm font-bold text-white">Decline Work Order Assignment</h3>
               <p className="text-xs text-brand-mist/70 leading-relaxed">
-                Provide an operational justification for declining attendance. EntireFM Helpdesk will be notified immediately.
+                Provide an operational justification for declining attendance. TAFM Helpdesk will be notified immediately.
               </p>
             </div>
 

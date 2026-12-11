@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LIVE INTELLIGENCE PLATFORM — GOV.UK SEARCH & CONTENT API CONNECTOR
+ * TAFM LIVE INTELLIGENCE PLATFORM — GOV.UK SEARCH & CONTENT API CONNECTOR
  * ===========================================================================
  * Integrates with official public UK Government APIs without requiring API keys.
  * Ingests statutory policy papers, Building Safety Regulator guidance,
@@ -55,7 +55,7 @@ export class GovUkConnector {
 
         const res = await fetch(url.toString(), {
           headers: {
-            'User-Agent': 'EntireFM-Intelligence-Ingestion-Bot/1.0 (+https://entirefm.com/lobby)',
+            'User-Agent': 'TAFM-Intelligence-Ingestion-Bot/1.0 (+https://tafm.co.uk/lobby)',
             Accept: 'application/json',
           },
           signal: AbortSignal.timeout(6000),

@@ -7,13 +7,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/bms-maintenance-london",
-  "title": "BMS Maintenance London | Building Controls & Energy Optimisation | EntireFM",
+  "title": "BMS Maintenance London | Building Controls & Energy Optimisation | TAFM",
   "metaDescription": "Building Management System (BMS) maintenance, sensor calibration, HVAC optimisation, and telemetry monitoring for London commercial buildings.",
   "h1": "BMS Maintenance & Building Controls in London",
   "eyebrow": "Smart Building Technology & Controls",
-  "heroIntro": "EntireFM delivers specialist Building Management System (BMS) maintenance, controls optimisation, and remote monitoring for commercial properties across London.",
+  "heroIntro": "TAFM delivers specialist Building Management System (BMS) maintenance, controls optimisation, and remote monitoring for commercial properties across London.",
   "heroDescription": "From Trend, Tridium, and Siemens control architectures to sensor calibration, plant sequencing, and energy reduction audits, our controls engineers ensure your BMS keeps commercial buildings comfortable, efficient, and cost-effective.",
-  "heroImage": "/images/editorial/entirefm-hvac-thermal-survey-2000w.webp",
+  "heroImage": "/images/tafm/tafm-plant-engineering.jpg",
   "historicIntent": "Commercial search intent for BMS maintenance in London",
   "primaryIntent": "bms maintenance london",
   "secondaryIntents": [
@@ -42,11 +42,11 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Optimising BMS Performance & Eliminating Energy Waste",
-      "body": "A poorly configured BMS causes fighting between heating and cooling systems, erratic zone temperatures, and inflated energy bills. EntireFM conducts seasonal fine-tuning, sensor calibration, and setpoint optimisation to restore peak operational efficiency."
+      "body": "A poorly configured BMS causes fighting between heating and cooling systems, erratic zone temperatures, and inflated energy bills. TAFM conducts seasonal fine-tuning, sensor calibration, and setpoint optimisation to restore peak operational efficiency."
     },
     {
-      "heading": "Integration with EntireCAFM & Predictive Diagnostics",
-      "body": "We connect BMS telemetry with our EntireCAFM portal to monitor critical plant run-hours, generate automated alarm alerts, and shift from reactive callouts to predictive condition-based maintenance."
+      "heading": "Integration with TAFM CAFM & Predictive Diagnostics",
+      "body": "We connect BMS telemetry with our TAFM CAFM portal to monitor critical plant run-hours, generate automated alarm alerts, and shift from reactive callouts to predictive condition-based maintenance."
     }
   ],
   "capabilities": [
@@ -82,7 +82,7 @@ const record: ContentRecord = {
       "answer": "Optimising setpoints, fixing stuck damper actuators, adjusting occupancy schedules, and calibrating temperature sensors typically reduces HVAC energy consumption by 15% to 25%."
     },
     {
-      "question": "Can BMS alarms automatically trigger service tickets in EntireCAFM?",
+      "question": "Can BMS alarms automatically trigger service tickets in TAFM CAFM?",
       "answer": "Yes. Integrated building telemetry can generate automated work orders when plant trips or out-of-tolerance temperatures occur, speeding up resolution."
     }
   ],

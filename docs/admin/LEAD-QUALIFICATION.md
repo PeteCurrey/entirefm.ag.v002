@@ -1,10 +1,10 @@
-# EntireFM Lead Qualification Methodology
+# TAFM Lead Qualification Methodology
 
 ## 1. Multi-Dimensional Qualification Fit
 
 Qualification does not use opaque AI scores. Commercial reviewers evaluate 5 clear dimensions:
 
-1. **Service Capability Fit**: Is the requirement within EntireFM core delivery (PPM, M&E, HVAC, Total FM, Cleaning)?
+1. **Service Capability Fit**: Is the requirement within TAFM core delivery (PPM, M&E, HVAC, Total FM, Cleaning)?
 2. **Geographic Coverage**: Is the site located within our national regional delivery network?
 3. **Estate Scale**: Property type, asset criticality, single vs multi-site estate.
 4. **Procurement Timeline**: Desired contract commencement date or tender deadline.

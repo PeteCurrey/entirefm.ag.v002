@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CONTRACTOR SUITABILITY & RANKING ENGINE (Phase 0M)
+ * TAFM CONTRACTOR SUITABILITY & RANKING ENGINE (Phase 0M)
  * ============================================================
  * Transparent, Explainable Deterministic Ranking for Eligible Providers.
  *

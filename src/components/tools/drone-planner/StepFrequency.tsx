@@ -59,7 +59,7 @@ export function StepFrequency({ frequency, onChange }: StepFrequencyProps) {
               Drone PPM Advantage
             </strong>
             <p>
-              By embedding recurring drone audits into your planned maintenance programme (e.g. quarterly box gutter sweeps, biannual roof fabric checks, and annual thermal scans), facilities teams track multi-year condition trends in EntireCAFM and avoid emergency reactive interventions.
+              By embedding recurring drone audits into your planned maintenance programme (e.g. quarterly box gutter sweeps, biannual roof fabric checks, and annual thermal scans), facilities teams track multi-year condition trends in TAFM CAFM and avoid emergency reactive interventions.
             </p>
           </div>
         </div>

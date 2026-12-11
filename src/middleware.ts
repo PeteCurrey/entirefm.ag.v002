@@ -1,16 +1,16 @@
 import { NextResponse, type NextRequest } from 'next/server';
 
-const PRODUCTION_HOSTNAME = 'www.entirefm.com';
+const PRODUCTION_HOSTNAME = 'www.tafm.co.uk';
 
 /**
- * ENTIREFM UNIFIED EDGE PROXY & MIDDLEWARE (Next.js 16)
+ * TAFM UNIFIED EDGE PROXY & MIDDLEWARE (Next.js 16)
  * ====================================================
  * Combines:
  * 1. Non-WWW Canonical 301 Redirect:
- *    Permanently redirects all traffic on 'entirefm.com' to 'www.entirefm.com'.
+ *    Permanently redirects all traffic on 'tafm.co.uk' to 'www.tafm.co.uk'.
  * 2. Legacy /client to /clients 308 Redirect.
  * 3. Strict Context Separation:
- *    - Internal Admin Control Plane (/admin/*): Gated to internal EntireFM staff only.
+ *    - Internal Admin Control Plane (/admin/*): Gated to internal TAFM staff only.
  *      Unauthenticated -> /admin/login. Authenticated non-admin -> /admin/access-denied.
  *    - Supplier Portal (/supplier-portal/*): Gated to SUPPLIER orgType.
  *    - Client Portal (/clients/*): Gated to CLIENT orgType.
@@ -25,7 +25,7 @@ export function middleware(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
 
   // 1. Non-WWW to WWW 308 Permanent Redirect (Preserves HTTP Method & Body on API / Form submissions)
-  if (hostname === 'entirefm.com') {
+  if (hostname === 'tafm.co.uk') {
     const destination = `https://${PRODUCTION_HOSTNAME}${pathname}${search}`;
     return NextResponse.redirect(destination, {
       status: 308,
@@ -111,6 +111,70 @@ export function middleware(request: NextRequest) {
   requestHeaders.set('x-pathname', pathname);
 
   // ─────────────────────────────────────────────────────────────────────────────
+  // 4A-API. INTERNAL ADMIN API GATING (/api/admin/*)
+  // ─────────────────────────────────────────────────────────────────────────────
+  // The page gate below only matches /admin/* — it never covered the admin API
+  // surface, which left every /api/admin/* handler without an inline session
+  // check publicly callable. Gate it here and answer with JSON (never a
+  // redirect) so fetch() callers receive a usable status code.
+  const PUBLIC_ADMIN_API_ROUTES = ['/api/admin/login', '/api/admin/logout'];
+  const isAdminApiRoute = pathname.startsWith('/api/admin/') || pathname === '/api/admin';
+
+  if (isAdminApiRoute && !PUBLIC_ADMIN_API_ROUTES.includes(pathname)) {
+    if (!session) {
+      return NextResponse.json(
+        { success: false, error: 'Unauthorized: sign in required' },
+        { status: 401, headers: { 'X-Robots-Tag': 'noindex, nofollow, noarchive' } }
+      );
+    }
+    if (session.orgType !== 'ENTIREFM') {
+      return NextResponse.json(
+        { success: false, error: 'Forbidden: TAFM internal operations staff only' },
+        { status: 403, headers: { 'X-Robots-Tag': 'noindex, nofollow, noarchive' } }
+      );
+    }
+    const res = NextResponse.next({ request: { headers: requestHeaders } });
+    res.headers.set('X-Robots-Tag', 'noindex, nofollow, noarchive');
+    return res;
+  }
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // 4A-API2. PRIVATE PORTAL API GATING (/api/<portal>/*)
+  // ─────────────────────────────────────────────────────────────────────────────
+  // The same gap as /api/admin/*: the page gates below never matched /api/*,
+  // so the engineer, contractor, client and field API surfaces were reachable
+  // without a session. This is an edge gate only — it decodes the cookie but
+  // does NOT verify its HMAC, so a forged cookie passes here. Real enforcement
+  // lives in the route guards (src/server/identity/api-guard.ts), which verify
+  // the signature; this layer exists to refuse anonymous traffic early.
+  const PRIVATE_API_PREFIXES = [
+    '/api/engineer/',
+    '/api/contractor/',
+    '/api/clients/',
+    '/api/client/',
+    '/api/field/',
+    '/api/import/',
+    '/api/asset-intelligence/',
+    '/api/work-orders/',
+  ];
+  // Endpoints on those prefixes that must stay reachable without a session.
+  const PUBLIC_API_EXCEPTIONS = [
+    '/api/clients/jobs/log',    // public "log a job" intake
+    '/api/clients/jobs/analyze',
+  ];
+
+  const isPrivateApiRoute =
+    PRIVATE_API_PREFIXES.some((prefix) => pathname.startsWith(prefix)) &&
+    !PUBLIC_API_EXCEPTIONS.some((p) => pathname === p || pathname.startsWith(p + '/'));
+
+  if (isPrivateApiRoute && !session) {
+    return NextResponse.json(
+      { success: false, error: 'Unauthorized: sign in required' },
+      { status: 401, headers: { 'X-Robots-Tag': 'noindex, nofollow, noarchive' } }
+    );
+  }
+
+  // ─────────────────────────────────────────────────────────────────────────────
   // 4A. INTERNAL ADMIN CONTROL PLANE GATING (/admin/*)
   // ─────────────────────────────────────────────────────────────────────────────
   const isAdminRoute = pathname === '/admin' || pathname.startsWith('/admin/');
@@ -141,7 +205,7 @@ export function middleware(request: NextRequest) {
       return res;
     }
 
-    // Authenticated user exists: verify internal EntireFM authorization
+    // Authenticated user exists: verify internal TAFM authorization
     if (session.orgType !== 'ENTIREFM') {
       // Authenticated as Client, Supplier, Engineer, Contractor -> show explicit access denied screen
       // Do NOT destroy their session and do NOT redirect to public /login role cards
@@ -151,7 +215,7 @@ export function middleware(request: NextRequest) {
       return res;
     }
 
-    // Valid internal EntireFM admin session -> allow access
+    // Valid internal TAFM admin session -> allow access
     const res = NextResponse.next({ request: { headers: requestHeaders } });
     res.headers.set('X-Robots-Tag', 'noindex, nofollow, noarchive');
     return res;

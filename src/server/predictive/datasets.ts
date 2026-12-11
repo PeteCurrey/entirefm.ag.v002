@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PREDICTIVE — TRAINING DATASET GOVERNANCE (Phase 0L)
+ * TAFM PREDICTIVE — TRAINING DATASET GOVERNANCE (Phase 0L)
  * =============================================================
  * Versioned, reproducible training dataset management.
  */
@@ -28,7 +28,7 @@ export async function createTrainingDataset(
   );
 
   const { data: failures } = await dbQuery<any[]>(
-    `asset_failure_events?failed_at=gte.${config.date_range_from}&failed_at=lte.${config.date_range_to}&select=id`
+    `asset_failure_events?failed_at=gte.${encodeURIComponent(config.date_range_from)}&failed_at=lte.${encodeURIComponent(config.date_range_to)}&select=id`
   );
   const failureCount = failures?.length ?? 0;
   const totalAssets = assetCount?.length ?? 0;
@@ -66,7 +66,7 @@ export async function getTrainingDataset(
   datasetId: string
 ): Promise<TrainingDataset | null> {
   const { data } = await dbQuery<TrainingDataset[]>(
-    `predictive_training_datasets?id=eq.${datasetId}`
+    `predictive_training_datasets?id=eq.${encodeURIComponent(datasetId)}`
   );
   return data?.[0] ?? null;
 }
@@ -85,7 +85,7 @@ export async function validateTemporalIsolation(datasetId: string): Promise<{
   const isPast = cutoff < new Date();
 
   const { data: futureObs } = await dbQuery<any[]>(
-    `telemetry_observations?observed_at=gt.${dataset.date_range_to}&select=id&limit=1`
+    `telemetry_observations?observed_at=gt.${encodeURIComponent(dataset.date_range_to)}&select=id&limit=1`
   );
   const futureCount = futureObs?.length ?? 0;
   const isolated = isPast;

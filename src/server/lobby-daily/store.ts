@@ -1,5 +1,5 @@
 /**
- * ENTIREFM THE LOBBY DAILY — DATABASE STORE & MEMORY FALLBACK
+ * TAFM THE LOBBY DAILY — DATABASE STORE & MEMORY FALLBACK
  * =============================================================
  * Handles Supabase DB persistence for daily editions, candidate audit logs,
  * delivery logs, settings, and subscriber preferences.
@@ -25,9 +25,9 @@ export const DEFAULT_LOBBY_DAILY_SETTINGS: LobbyDailySettings = {
   autoSendEnabled: false,
   manualApprovalRequired: true,
   emergencyKillSwitch: false,
-  senderName: 'The Lobby by EntireFM',
-  senderEmail: 'briefing@entirefm.com',
-  replyToEmail: 'editorial@entirefm.com',
+  senderName: 'The Lobby by TAFM',
+  senderEmail: 'briefing@tafm.co.uk',
+  replyToEmail: 'editorial@tafm.co.uk',
   sponsorEnabled: false,
   sponsorConfig: {},
   sourceAllowlist: [],
@@ -107,7 +107,7 @@ export async function getEditionById(id: string): Promise<LobbyDailyEdition | nu
   if (mem) return mem;
 
   if (isDbConfigured()) {
-    const { data } = await dbQuery<any[]>(`lobby_daily_editions?id=eq.${id}&limit=1`);
+    const { data } = await dbQuery<any[]>(`lobby_daily_editions?id=eq.${encodeURIComponent(id)}&limit=1`);
     if (data && data[0]) {
       const row = data[0];
       const edition: LobbyDailyEdition = {
@@ -164,7 +164,7 @@ export async function getEditionBySlug(slug: string): Promise<LobbyDailyEdition 
   }
 
   if (isDbConfigured()) {
-    const { data } = await dbQuery<any[]>(`lobby_daily_editions?slug=eq.${slug}&limit=1`);
+    const { data } = await dbQuery<any[]>(`lobby_daily_editions?slug=eq.${encodeURIComponent(slug)}&limit=1`);
     if (data && data[0]) {
       return getEditionById(data[0].id);
     }
@@ -187,7 +187,7 @@ export async function listEditions(options: {
   list.sort((a, b) => new Date(b.editionDate).getTime() - new Date(a.editionDate).getTime());
 
   if (isDbConfigured()) {
-    const filter = options.status ? `&status=eq.${options.status}` : '';
+    const filter = options.status ? `&status=eq.${encodeURIComponent(options.status)}` : '';
     const { data } = await dbQuery<any[]>(
       `lobby_daily_editions?order=edition_date.desc&limit=${options.limit || 50}&offset=${options.offset || 0}${filter}`
     );
@@ -341,9 +341,9 @@ export async function getLobbyDailySettings(): Promise<LobbyDailySettings> {
         autoSendEnabled: row.auto_send_enabled || false,
         manualApprovalRequired: row.manual_approval_required !== false,
         emergencyKillSwitch: row.emergency_kill_switch || false,
-        senderName: row.sender_name || 'The Lobby by EntireFM',
-        senderEmail: row.sender_email || 'briefing@entirefm.com',
-        replyToEmail: row.reply_to_email || 'editorial@entirefm.com',
+        senderName: row.sender_name || 'The Lobby by TAFM',
+        senderEmail: row.sender_email || 'briefing@tafm.co.uk',
+        replyToEmail: row.reply_to_email || 'editorial@tafm.co.uk',
         sponsorEnabled: row.sponsor_enabled || false,
         sponsorConfig: row.sponsor_config || {},
         sourceAllowlist: row.source_allowlist || [],

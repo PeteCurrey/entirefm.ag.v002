@@ -2,7 +2,7 @@
  * RESOURCES & TOOLS CONTENT RECORDS
  * =================================
  * Single source of truth for metadata and content specs across the restored
- * and upgraded EntireFM interactive tools, resource hubs, Academy, Document Vault,
+ * and upgraded TAFM interactive tools, resource hubs, Academy, Document Vault,
  * FM Intelligence and Building Walk.
  */
 
@@ -11,13 +11,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
   '/case-studies': {
     path: '/case-studies',
-    title: 'Facilities Management Case Studies & Project Proof | EntireFM',
-    metaDescription: 'Explore verified commercial facilities management case studies and engineering project reviews from EntireFM across UK commercial property and industrial estates.',
+    title: 'Facilities Management Case Studies & Project Proof | TAFM',
+    metaDescription: 'Explore verified commercial facilities management case studies and engineering project reviews from TAFM across UK commercial property and industrial estates.',
     h1: 'Real Estates. Real Engineering Challenges. Real FM Delivery.',
     eyebrow: 'Proven Operational Delivery',
-    heroIntro: 'Explore how EntireFM solves complex commercial maintenance, statutory compliance, and building engineering challenges across UK commercial, retail, and industrial estates.',
+    heroIntro: 'Explore how TAFM solves complex commercial maintenance, statutory compliance, and building engineering challenges across UK commercial, retail, and industrial estates.',
     heroDescription: 'Verifiable project reviews detailing asset surveys, PPM restructuring, mechanical remedials, and statutory compliance management.',
-    heroImage: '/images/editorial/entirefm-client-review-2000w.webp',
+    heroImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
     historicIntent: 'Commercial FM case studies and project proof search intent',
     primaryIntent: 'facilities management case studies',
     secondaryIntents: ['fm project reviews', 'commercial maintenance proof', 'm&e case studies uk'],
@@ -44,23 +44,23 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
   },
   '/media': {
     path: '/media',
-    title: 'Media Centre & Press Enquiries | EntireFM',
-    metaDescription: 'Official media centre for EntireFM: press enquiries, verified company facts, brand assets, and expert commentary on UK facilities management.',
-    h1: 'EntireFM Press & Media Centre',
+    title: 'Media Centre & Press Enquiries | TAFM',
+    metaDescription: 'Official media centre for TAFM: press enquiries, verified company facts, brand assets, and expert commentary on UK facilities management.',
+    h1: 'TAFM Press & Media Centre',
     eyebrow: 'News & Media Resources',
     heroIntro: 'Official company facts, media contact pathways, approved brand assets, and practical facilities management commentary for journalists and editors.',
-    heroDescription: 'Access verified company background, interview requests with EntireFM technical leadership, and citations from our research library.',
-    heroImage: '/images/editorial/entirefm-client-review-2000w.webp',
+    heroDescription: 'Access verified company background, interview requests with TAFM technical leadership, and citations from our research library.',
+    heroImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
     historicIntent: 'Media and press enquiries search intent',
     primaryIntent: 'facilities management media centre',
-    secondaryIntents: ['entirefm press office', 'fm media enquiries', 'facilities management press kit'],
+    secondaryIntents: ['tafm press office', 'fm media enquiries', 'facilities management press kit'],
     pageType: 'company',
     historicTopics: ['Media centre', 'Press office', 'Company facts', 'Brand assets'],
     requiredSections: ['hero', 'contact', 'company-facts', 'linkable-assets', 'cta'],
     sections: [
       {
         heading: 'Official Press & Media Enquiries',
-        body: 'EntireFM provides fast-turnaround technical commentary, data citations, and expert perspectives across commercial maintenance, statutory compliance, energy, and AI in building operations.'
+        body: 'TAFM provides fast-turnaround technical commentary, data citations, and expert perspectives across commercial maintenance, statutory compliance, energy, and AI in building operations.'
       }
     ],
     breadcrumbs: [
@@ -70,20 +70,20 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
     relatedRoutes: ['/about-entire-facilities-management', '/resources', '/resources/guides', '/contact'],
     conversionGoal: 'Provide clear, credible media contact and fact sheet for UK property and trade journalists.',
     verificationRequirements: [
-      'Verified media@entirefm.com contact routing',
+      'Verified media@tafm.co.uk contact routing',
       'Fact sheet verified against registered company profile'
     ],
     contentStatus: 'COMPLETE'
   },
   '/resources/guides': {
     path: '/resources/guides',
-    title: 'Practical Facilities Management Guides & Knowledge Library | EntireFM',
+    title: 'Practical Facilities Management Guides & Knowledge Library | TAFM',
     metaDescription: 'Authoritative, practical FM guides covering Hard vs Soft FM, planned maintenance, asset registers, commercial tendering, and statutory compliance.',
     h1: 'Practical Facilities Management Guides',
     eyebrow: 'Knowledge & Guidance Library',
     heroIntro: 'Detailed, practical guidance engineered for people responsible for commercial buildings, statutory maintenance, asset compliance, procurement, and FM strategy.',
     heroDescription: 'From asset registers to tender procurement and planned maintenance frameworks, explore evergreen resources written by practicing FM engineers.',
-    heroImage: '/images/editorial/entirefm-client-review-2000w.webp',
+    heroImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
     historicIntent: 'Educational search intent for facilities management guides and best practices',
     primaryIntent: 'facilities management guides',
     secondaryIntents: ['FM guides UK', 'commercial maintenance guide', 'facilities management best practices'],
@@ -111,13 +111,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
   },
   '/resources/guides/facilities-management-guide': {
     path: '/resources/guides/facilities-management-guide',
-    title: 'The Complete Guide to Facilities Management (2026) | EntireFM',
+    title: 'The Complete Guide to Facilities Management (2026) | TAFM',
     metaDescription: 'The definitive guide to UK facilities management: Hard FM engineering, Soft FM services, Total FM delivery, statutory compliance, and CAFM operations.',
     h1: 'The Complete Guide to Facilities Management',
     eyebrow: 'FM Fundamentals & Strategy',
     heroIntro: 'An exhaustive, practical guide to commercial facilities management in the UK: Hard vs Soft FM, delivery models, statutory compliance baselines, and CAFM architecture.',
     heroDescription: 'Explore the full spectrum of modern facilities management, from building engineering and plant maintenance to contractor governance and service SLAs.',
-    heroImage: '/images/editorial/entirefm-client-review-2000w.webp',
+    heroImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
     historicIntent: 'Broad educational intent for what is facilities management and how FM works',
     primaryIntent: 'facilities management guide',
     secondaryIntents: ['what is facilities management', 'hard vs soft fm', 'total facilities management guide', 'commercial fm overview'],
@@ -154,13 +154,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
   },
   '/resources/guides/ppm-guide': {
     path: '/resources/guides/ppm-guide',
-    title: 'The Complete Guide to Planned Preventative Maintenance (PPM) | EntireFM',
+    title: 'The Complete Guide to Planned Preventative Maintenance (PPM) | TAFM',
     metaDescription: 'How to structure an asset-led planned preventative maintenance (PPM) programme, balance legal vs manufacturer tasks, and eliminate reactive plant failure.',
     h1: 'The Complete Guide to Planned Preventative Maintenance (PPM)',
     eyebrow: 'Maintenance Strategy & Execution',
     heroIntro: 'A comprehensive engineering guide to planned preventative maintenance (PPM): asset registers, statutory intervals, SFG20 task schedules, and remedial workflows.',
     heroDescription: 'Learn how to transition from reactive firefighting to a structured, asset-led maintenance strategy that protects asset life, ensures compliance, and lowers lifecycle costs.',
-    heroImage: '/images/editorial/entirefm-hvac-rooftop-condensers-1280w.webp',
+    heroImage: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     historicIntent: 'Educational search intent for planned preventative maintenance guide and PPM planning',
     primaryIntent: 'planned preventative maintenance guide',
     secondaryIntents: ['ppm guide', 'ppm maintenance schedules', 'planned maintenance best practices', 'ppm vs reactive maintenance'],
@@ -188,7 +188,7 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
       { name: 'PPM Guide', url: '/resources/guides/ppm-guide' }
     ],
     relatedRoutes: ['/ppm', '/tools/ppm-schedule-builder', '/compliance', '/hvac-contractor'],
-    conversionGoal: 'Drive qualified commercial engagement towards EntireFM PPM services and interactive schedule builder tool.',
+    conversionGoal: 'Drive qualified commercial engagement towards TAFM PPM services and interactive schedule builder tool.',
     verificationRequirements: [
       'SFG20 & CIBSE Guide M referenced accurately',
       'Direct link to PPM Schedule Builder tool'
@@ -197,13 +197,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
   },
   '/resources/guides/asset-register-guide': {
     path: '/resources/guides/asset-register-guide',
-    title: 'How to Build an FM Asset Register (ISO 55000 / Uniclass) | EntireFM',
+    title: 'How to Build an FM Asset Register (ISO 55000 / Uniclass) | TAFM',
     metaDescription: 'Step-by-step guidance on establishing an ISO 55000 / Uniclass 2015 asset hierarchy, field tagging, condition scoring, and CAFM data hygiene.',
     h1: 'How to Build a Facilities Management Asset Register',
     eyebrow: 'Engineering Data & Asset Governance',
     heroIntro: 'Step-by-step guidance on creating a structured, auditable commercial asset register: spatial hierarchy, Uniclass classification, criticality scoring, and field verification.',
     heroDescription: 'Understand how accurate asset data underpins successful maintenance planning, statutory compliance tracking, lifecycle budgeting, and AI-assisted CAFM operations.',
-    heroImage: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
+    heroImage: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
     historicIntent: 'Educational search intent for building an asset register in facilities management',
     primaryIntent: 'how to build asset register',
     secondaryIntents: ['fm asset register guide', 'asset register template', 'uniclass asset tagging', 'cafm asset hierarchy'],
@@ -231,7 +231,7 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
       { name: 'Asset Register Guide', url: '/resources/guides/asset-register-guide' }
     ],
     relatedRoutes: ['/mechanical-electrical', '/ppm', '/tools/fm-health-check', '/resources/document-vault'],
-    conversionGoal: 'Demonstrate EntireFM engineering rigour and drive interest in asset discovery surveys and CAFM onboarding.',
+    conversionGoal: 'Demonstrate TAFM engineering rigour and drive interest in asset discovery surveys and CAFM onboarding.',
     verificationRequirements: [
       'ISO 55000 and Uniclass standards referenced correctly',
       'Downloadable asset template available in Document Vault'
@@ -240,13 +240,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
   },
   '/resources/guides/fm-tender-guide': {
     path: '/resources/guides/fm-tender-guide',
-    title: 'Facilities Management Tender & RFP Procurement Guide | EntireFM',
+    title: 'Facilities Management Tender & RFP Procurement Guide | TAFM',
     metaDescription: 'How to structure an FM tender: drafting output specifications, establishing estate baselines, evaluating pricing models, and scoring bidder proposals.',
     h1: 'Facilities Management Tender & RFP Procurement Guide',
     eyebrow: 'Procurement & Commercial Strategy',
     heroIntro: 'How to specify, tender, and evaluate commercial facilities management contracts: defining scope, asset baselines, SLA frameworks, pricing mechanisms, and bidder evaluation.',
     heroDescription: 'A practical, objective procurement guide for property directors, procurement managers, and estate custodians preparing an FM request for proposal (RFP).',
-    heroImage: '/images/editorial/entirefm-client-review-1200w.webp',
+    heroImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
     historicIntent: 'Commercial and educational intent for tendering facilities management contracts',
     primaryIntent: 'facilities management tender guide',
     secondaryIntents: ['fm rfp guide', 'how to tender facilities management', 'fm procurement toolkit', 'fm tender questions'],
@@ -274,7 +274,7 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
       { name: 'FM Tender Guide', url: '/resources/guides/fm-tender-guide' }
     ],
     relatedRoutes: ['/tools', '/services', '/ppm', '/tools/fm-roi-calculator'],
-    conversionGoal: 'Position EntireFM as a transparent, high-capability bidder and drive adoption of interactive FM tools.',
+    conversionGoal: 'Position TAFM as a transparent, high-capability bidder and drive adoption of interactive FM tools.',
     verificationRequirements: [
       'Grounded in Crown Commercial Service & IWFM procurement best practices',
       'Direct link to interactive FM tools'
@@ -283,13 +283,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
   },
   '/resources': {
     path: '/resources',
-    title: 'FM Resources, Tools & Guides | Facilities Management Hub | Entire FM',
+    title: 'FM Resources, Tools & Guides | Facilities Management Hub | TAFM',
     metaDescription: 'Free practical facilities management tools, statutory compliance guides, glossary, downloadable templates, Academy learning, and 2026 FM market intelligence.',
     h1: 'Resources for People Responsible for Buildings',
     eyebrow: 'Knowledge & Tools Ecosystem',
     heroIntro: 'Practical engineering tools, statutory compliance guidance, plain-English terminology, and operational templates designed for facilities managers, property directors, and estate teams.',
     heroDescription: 'From asset-led PPM schedule builders to compliance calendars and downloadable document templates, explore resources engineered for commercial estate decision-makers.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-facade-detail.jpg',
     historicIntent: 'Historic commercial search intent for facilities management resources and guides',
     primaryIntent: 'facilities management resources',
     secondaryIntents: ['FM guides', 'building compliance resources', 'facilities management tools', 'FM document templates'],
@@ -299,7 +299,7 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
     sections: [
       {
         heading: 'An Authoritative FM Resource Centre Without the Paywall',
-        body: 'EntireFM provides free access to structured scheduling logic, legal duty baselines, downloadable spreadsheets, and market intelligence for commercial building custodians across the UK.'
+        body: 'TAFM provides free access to structured scheduling logic, legal duty baselines, downloadable spreadsheets, and market intelligence for commercial building custodians across the UK.'
       }
     ],
     capabilities: [
@@ -325,7 +325,7 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
         answer: 'Yes. All interactive calculators, PPM schedule builders, glossary definitions, Academy modules, and document vault downloads are 100% free and ungated.'
       },
       {
-        question: 'What technical standards underpin EntireFM guidance?',
+        question: 'What technical standards underpin TAFM guidance?',
         answer: 'Our resources reference current UK statutory legislation (RRO 2005, Electricity at Work Regs 1989, COSHH, LOLER) and technical standards including BS 7671, BS 5266, BS 5839, and HSE Approved Codes of Practice such as ACOP L8.'
       }
     ],
@@ -351,13 +351,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
   },
   '/tools': {
     path: '/tools',
-    title: 'FM Tools & Calculators | Facilities Management Planning | Entire FM',
+    title: 'FM Tools & Calculators | Facilities Management Planning | TAFM',
     metaDescription: 'Free practical tools for maintenance planning, statutory compliance schedules, cost estimation, TCO analysis and FM tender generation.',
     h1: 'Practical Facilities Management Tools & Calculators',
     eyebrow: 'Interactive FM Planning Toolkit',
     heroIntro: 'Practical tools engineered for property managers, estates directors and facilities teams to plan maintenance, verify compliance obligations and structure commercial procurement.',
     heroDescription: 'From asset-led PPM schedule generation to compliance calendar builders and tender brief creators, every tool uses verified UK technical standards and transparent calculation models.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-atrium-corridor.jpg',
     historicIntent: 'Historic commercial search intent for facilities management tools and calculators',
     primaryIntent: 'facilities management tools',
     secondaryIntents: ['FM calculators UK', 'PPM schedule builder', 'FM building health check', 'FM tender brief generator'],
@@ -367,7 +367,7 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
     sections: [
       {
         heading: 'Asset-Led Tools Without the Sales Wall',
-        body: 'Every tool in the EntireFM suite provides transparent, immediate value without forcing an enquiry simply to view your output. Export your schedules to CSV, download formatted tender briefs, and build statutory maintenance calendars aligned with current UK legislation and Approved Codes of Practice.'
+        body: 'Every tool in the TAFM suite provides transparent, immediate value without forcing an enquiry simply to view your output. Export your schedules to CSV, download formatted tender briefs, and build statutory maintenance calendars aligned with current UK legislation and Approved Codes of Practice.'
       }
     ],
     capabilities: [
@@ -389,7 +389,7 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
     ],
     faqs: [
       {
-        question: 'Are the EntireFM planning tools free to use?',
+        question: 'Are the TAFM planning tools free to use?',
         answer: 'Yes. All interactive tools provide full outputs including on-screen results, print views, CSV data and document downloads without requiring an account or sales consultation.'
       },
       {
@@ -427,13 +427,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/tools/compliance-checker': {
     path: '/tools/compliance-checker',
-    title: 'FM Statutory Compliance Checker | Commercial Estate Audit | EntireFM',
+    title: 'FM Statutory Compliance Checker | Commercial Estate Audit | TAFM',
     metaDescription: 'Audit your commercial building statutory compliance across 10 core UK legal regimes. Receive instant risk scoring, priority actions, and a downloadable report.',
     h1: 'Commercial FM Statutory Compliance Checker',
     eyebrow: 'Statutory Screening Audit',
     heroIntro: 'Evaluate your building compliance across 10 statutory regimes: fire safety, electrical systems, commercial gas, water hygiene, lifting equipment, working at height, and digital record retention.',
     heroDescription: 'An authoritative, 3-minute screening instrument designed for property directors, building managers, and duty holders to identify statutory liabilities and generate prioritised remedial roadmaps.',
-    heroImage: '/branding/EntireFM Branding 002.png',
+    heroImage: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     historicIntent: 'Historic search intent for building compliance checker and statutory facilities audit tool',
     primaryIntent: 'FM compliance checker',
     secondaryIntents: ['building compliance audit tool', 'statutory maintenance checker', 'commercial property compliance audit'],
@@ -467,13 +467,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/tools/fm-health-check': {
     path: '/tools/fm-health-check',
-    title: 'FM Building Health Check | Facilities Compliance Diagnostic | Entire FM',
+    title: 'FM Building Health Check | Facilities Compliance Diagnostic | TAFM',
     metaDescription: 'Interactive diagnostic helping estates teams identify potential maintenance and compliance evidence gaps across HVAC, electrical, fire and water systems.',
     h1: 'FM Building Health Check & Compliance Diagnostic',
     eyebrow: 'Interactive Estate Review',
     heroIntro: 'Evaluate your estate against core UK statutory maintenance baselines, identify potential record-keeping gaps, and receive targeted operational recommendations.',
     heroDescription: 'A practical, 3-minute diagnostic covering electrical systems, fire safety, water hygiene, HVAC maintenance, gas safety, building fabric and supply chain governance.',
-    heroImage: '/branding/EntireFM Branding 002.png',
+    heroImage: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
     historicIntent: 'Historic search intent for building maintenance diagnostic and compliance audit check',
     primaryIntent: 'FM building health check',
     secondaryIntents: ['facilities management audit tool', 'compliance gap analysis', 'building maintenance checklist'],
@@ -519,13 +519,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/tools/ppm-schedule-builder': {
     path: '/tools/ppm-schedule-builder',
-    title: 'PPM Schedule Builder | Planned Maintenance Planner | Entire FM',
+    title: 'PPM Schedule Builder | Planned Maintenance Planner | TAFM',
     metaDescription: 'Build an asset-led planned preventative maintenance schedule across HVAC, electrical, fire, water and fabric systems with clear statutory and standard basis.',
     h1: 'Asset-Led PPM Schedule Builder',
     eyebrow: 'Preventative Maintenance Planner',
     heroIntro: 'Select your installed building assets to generate a comprehensive, structured PPM task matrix with verified statutory and technical frequency classifications.',
     heroDescription: 'Distinguishes clearly between legal requirements (statute), recognised standards (BS/ACOP), common industry practice, and risk-based intervals across 8 asset categories.',
-    heroImage: '/branding/EntireFM Branding 003.png',
+    heroImage: '/images/tafm/tafm-security-access-control.jpg',
     historicIntent: 'Historic search intent for PPM schedule generator and planned maintenance planner',
     primaryIntent: 'PPM schedule builder',
     secondaryIntents: ['planned preventative maintenance schedule', 'building maintenance matrix', 'SFG20 maintenance schedule planner'],
@@ -535,7 +535,7 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
     sections: [
       {
         heading: 'Why Technical Basis Matters in Maintenance Planning',
-        body: 'Many generic maintenance templates label every annual task as statutory. EntireFM separates genuine legal mandates (such as LOLER 6-month passenger lift thorough examinations) from standard recommendations (such as BS 5266-1 emergency lighting discharge tests) and risk-based intervals, ensuring your budget is deployed effectively.'
+        body: 'Many generic maintenance templates label every annual task as statutory. TAFM separates genuine legal mandates (such as LOLER 6-month passenger lift thorough examinations) from standard recommendations (such as BS 5266-1 emergency lighting discharge tests) and risk-based intervals, ensuring your budget is deployed effectively.'
       }
     ],
     faqs: [
@@ -571,13 +571,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/tools/asset-scanner': {
     path: '/tools/asset-scanner',
-    title: 'Asset Scanner | Plant Recognition & SFG20 Regime Matcher | Entire FM',
+    title: 'Asset Scanner | Plant Recognition & SFG20 Regime Matcher | TAFM',
     metaDescription: 'Scan plant nameplates and compliance certificates to identify equipment, verify technical details, and match against SFG20 maintenance regimes.',
     h1: 'Asset Scanner & Plant Recognition',
     eyebrow: 'Interactive Engineering Tool',
     heroIntro: 'Upload a plant nameplate photo or compliance document to identify equipment and match against verified SFG20 maintenance regimes.',
     heroDescription: 'Instant multimodal plant identification with strict zero-fabrication standards, linking detected equipment directly to statutory and planned preventative maintenance regimes.',
-    heroImage: '/branding/EntireFM Branding 003.png',
+    heroImage: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     historicIntent: 'Asset recognition and PPM regime matcher',
     primaryIntent: 'Asset scanner',
     secondaryIntents: ['plant nameplate scanner', 'SFG20 asset matcher', 'equipment maintenance regime lookup'],
@@ -622,13 +622,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/tools/compliance-calendar': {
     path: '/tools/compliance-calendar',
-    title: 'FM Compliance Calendar Builder | Statutory Testing Schedule | Entire FM',
+    title: 'FM Compliance Calendar Builder | Statutory Testing Schedule | TAFM',
     metaDescription: 'Generate an interactive annual compliance and statutory testing calendar for your building with ICS calendar export and legal duty breakdowns.',
     h1: 'FM Statutory Compliance Calendar Builder',
     eyebrow: 'Annual Inspection & Testing Planner',
     heroIntro: 'Build a customised 12-month calendar of statutory inspections, periodic testing and risk assessment review milestones tailored to your building systems.',
     heroDescription: 'Includes fire safety, fixed wire testing, emergency lighting, water hygiene, commercial gas, LOLER lift examinations, and pressure systems with exportable calendar reminders.',
-    heroImage: '/branding/EntireFM Branding 004.png',
+    heroImage: '/images/tafm/tafm-ppm-asset-survey.jpg',
     historicIntent: 'Historic search intent for FM compliance calendar and statutory maintenance schedule',
     primaryIntent: 'FM compliance calendar',
     secondaryIntents: ['statutory compliance calendar', 'building compliance checklist calendar', 'FM testing schedule'],
@@ -674,13 +674,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/tools/ppm-estimator': {
     path: '/tools/ppm-estimator',
-    title: 'PPM Cost Estimator | Maintenance Budget Calculator | Entire FM',
+    title: 'PPM Cost Estimator | Maintenance Budget Calculator | TAFM',
     metaDescription: 'Calculate an indicative planned maintenance budget range based on estate square footage, building type, sector complexity and service scope.',
     h1: 'PPM Cost Estimator & Maintenance Budget Calculator',
     eyebrow: 'Indicative Planning Tool',
     heroIntro: 'Model an indicative annual planned maintenance cost range for your commercial property based on gross internal area, sector profile, and service intensity.',
     heroDescription: 'Provides transparent budget benchmarks for M&E maintenance, statutory compliance servicing, fabric care, and HVAC management with visible planning assumptions.',
-    heroImage: '/branding/EntireFM Branding 005.png',
+    heroImage: '/images/tafm/tafm-potable-water-booster-pump.jpg',
     historicIntent: 'Historic search intent for PPM cost calculator and maintenance budget estimator',
     primaryIntent: 'PPM cost estimator',
     secondaryIntents: ['facilities management cost calculator', 'maintenance cost per sq ft UK', 'commercial PPM pricing estimator'],
@@ -725,13 +725,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/tools/contractor-audit': {
     path: '/tools/contractor-audit',
-    title: 'Contractor Consolidation Audit | Renewal Timeline & Overlap Analysis | Entire FM',
+    title: 'Contractor Consolidation Audit | Renewal Timeline & Overlap Analysis | TAFM',
     metaDescription: 'Audit fragmented facilities contractors, map notice-period deadlines across 24 months, identify rollover risks, and plan estate supplier consolidation.',
     h1: 'Contractor Consolidation Audit & Timeline',
     eyebrow: 'Commercial Procurement Intelligence',
     heroIntro: 'Audit fragmented facilities contractors, track contractual notice trigger deadlines, and identify strategic consolidation windows.',
     heroDescription: 'Map supplier contract end dates and notice periods across your commercial property portfolio to uncover supplier overlap, rollover risks, and negotiation leverage points.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-atrium-corridor.jpg',
     historicIntent: 'Audit commercial FM suppliers, contract renewals and consolidation timeline',
     primaryIntent: 'Contractor consolidation audit',
     secondaryIntents: ['facilities contractor renewal timeline', 'supplier fragmentation audit', 'FM contract notice periods'],
@@ -777,13 +777,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/tools/sla-benchmark': {
     path: '/tools/sla-benchmark',
-    title: 'Commercial FM SLA & Response Benchmark Tool | Entire FM',
+    title: 'Commercial FM SLA & Response Benchmark Tool | TAFM',
     metaDescription: 'Benchmark your current contractor response and fix times against typical UK commercial FM SLA bands across HVAC, electrical, fire, and plumbing.',
     h1: 'Commercial FM SLA & Response Benchmark Tool',
     eyebrow: 'Service Standards Benchmark',
     heroIntro: 'Compare your estate’s reactive attendance and resolution times against typical UK commercial FM contract standards.',
     heroDescription: 'Analyse service level performance across 7 critical hard FM disciplines, identify operational exposure areas, and evaluate real statutory obligations versus typical commercial Helpdesk SLAs.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-building-safety-facade.jpg',
     historicIntent: 'Historic search intent for FM SLA benchmark and contractor response times',
     primaryIntent: 'FM SLA benchmark tool',
     secondaryIntents: ['facilities management response times', 'commercial FM SLA bands', 'contractor attendance benchmark'],
@@ -828,13 +828,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/tools/fm-roi-calculator': {
     path: '/tools/fm-roi-calculator',
-    title: 'FM ROI & TCO Calculator | Maintenance Cost Comparison | Entire FM',
+    title: 'FM ROI & TCO Calculator | Maintenance Cost Comparison | TAFM',
     metaDescription: 'Compare your current reactive FM model with planned, consolidated facilities management to analyse total cost of ownership and avoidable callout spend.',
     h1: 'FM Total Cost of Ownership & ROI Calculator',
     eyebrow: 'Commercial Model Comparison',
     heroIntro: 'Compare your current facilities spend across multiple suppliers with a structured, planned preventative maintenance approach.',
     heroDescription: 'Analyse the total cost of ownership (TCO) across emergency reactive premiums, internal administration overhead, asset downtime, and planned maintenance investment.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-potable-water-booster-pump.jpg',
     historicIntent: 'Historic search intent for FM ROI calculator and maintenance savings comparison',
     primaryIntent: 'FM ROI calculator',
     secondaryIntents: ['facilities management TCO calculator', 'reactive vs planned maintenance ROI', 'FM consolidation model'],
@@ -879,13 +879,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/tools/capex-planner': {
     path: '/tools/capex-planner',
-    title: 'Asset Lifecycle & CAPEX Planner | 10-Year Replacement Forecast | Entire FM',
+    title: 'Asset Lifecycle & CAPEX Planner | 10-Year Replacement Forecast | TAFM',
     metaDescription: 'Model commercial plant expected service life, flag at-risk equipment operating past useful life, and forecast rolling 10-year capital expenditure replacement spend.',
     h1: 'Commercial Asset Lifecycle & 10-Year CAPEX Replacement Planner',
     eyebrow: 'Forward Capital Planning Tool',
     heroIntro: 'Forecast rolling commercial plant replacement spend, identify critical at-risk equipment, and model 10-year forward capital cash flows.',
     heroDescription: 'Evaluate remaining useful life across major mechanical, electrical, lifting, and building fabric assets based on age, condition, and UK commercial maintenance benchmarks.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
     historicIntent: 'Historic search intent for plant lifecycle planner, asset replacement calculator, and commercial FM capital forecast',
     primaryIntent: 'asset lifecycle planner',
     secondaryIntents: ['commercial capex forecast', 'plant replacement planner', '10 year maintenance capex model'],
@@ -895,13 +895,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
     sections: [
       {
         heading: 'Strategic Forward Capital Planning in Facilities Management',
-        body: 'Allowing critical commercial plant to run to catastrophic failure incurs severe emergency hire premiums, tenant disruption, and unbudgeted capital volatility. EntireFM’s 10-year rolling capital replacement model replaces emergency procurement with disciplined forward budgeting.'
+        body: 'Allowing critical commercial plant to run to catastrophic failure incurs severe emergency hire premiums, tenant disruption, and unbudgeted capital volatility. TAFM’s 10-year rolling capital replacement model replaces emergency procurement with disciplined forward budgeting.'
       }
     ],
     faqs: [
       {
         question: 'How are equipment service lives calculated?',
-        answer: 'The planner applies EntireFM indicative lifecycle benchmarks informed by industry-standard UK commercial maintenance guidance, adjusted dynamically by declared plant condition (Good, Fair, or Poor).'
+        answer: 'The planner applies TAFM indicative lifecycle benchmarks informed by industry-standard UK commercial maintenance guidance, adjusted dynamically by declared plant condition (Good, Fair, or Poor).'
       },
       {
         question: 'Can I export the 10-year forecast into Excel or CSV?',
@@ -932,13 +932,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/fm-intelligence': {
     path: '/fm-intelligence',
-    title: 'FM Intelligence & Market Analysis 2026 | Industry Benchmarks | Entire FM',
+    title: 'FM Intelligence & Market Analysis 2026 | Industry Benchmarks | TAFM',
     metaDescription: 'Curated 2026 UK facilities management market intelligence, statutory regulation updates, labour trends, energy benchmarks and operational insights.',
     h1: 'UK Facilities Management Intelligence & Market Trends 2026',
     eyebrow: 'Market Analysis & Industry Benchmarks',
     heroIntro: 'Verified commercial intelligence, regulatory updates, engineering wage trends, and operational benchmark data for UK property and estate leaders.',
     heroDescription: 'Curated and published quarterly with verified methodology, transparent sourcing, and rigorous distinction between statutory mandates and commercial trends.',
-    heroImage: '/branding/EntireFM Branding 003.png',
+    heroImage: '/images/tafm/tafm-commercial-reception-cleaning.jpg',
     historicIntent: 'Historic search intent for FM market report and facilities management industry intelligence',
     primaryIntent: 'FM intelligence',
     secondaryIntents: ['UK FM market report 2026', 'facilities management industry benchmarks', 'FM market trends and data'],
@@ -977,7 +977,7 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
       '/tools',
       '/blog'
     ],
-    conversionGoal: 'Position EntireFM as a knowledgeable, data-grounded engineering leader.',
+    conversionGoal: 'Position TAFM as a knowledgeable, data-grounded engineering leader.',
     verificationRequirements: [
       'All statistics must cite publication source, date, and scope',
       'No stale 2024/2025 data presented as current 2026 metrics',
@@ -988,13 +988,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/academy': {
     path: '/academy',
-    title: 'EntireFM Academy | Professional Facilities Management Learning | Entire FM',
+    title: 'TAFM Academy | Professional Facilities Management Learning | TAFM',
     metaDescription: 'Practical facilities management learning modules, technical engineering fundamentals, statutory compliance training and operational best practice.',
-    h1: 'EntireFM Academy: Practical Facilities Learning',
+    h1: 'TAFM Academy: Practical Facilities Learning',
     eyebrow: 'Knowledge & Professional Training',
     heroIntro: 'Free operational learning modules covering statutory maintenance compliance, building services engineering fundamentals, and estate contract management.',
     heroDescription: 'Structured for property managers, junior facilities coordinators, and duty holders wanting plain-English technical grounding without academic fluff.',
-    heroImage: '/branding/EntireFM Branding 004.png',
+    heroImage: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     historicIntent: 'Historic search intent for FM academy and facilities management training courses',
     primaryIntent: 'FM academy',
     secondaryIntents: ['facilities management learning modules', 'building services engineering training', 'statutory compliance training FM'],
@@ -1004,17 +1004,17 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
     sections: [
       {
         heading: 'Engineering Grounding for Property Decision Makers',
-        body: 'Understanding how building services operate, why statutory maintenance exists, and how to read an engineering certificate is essential for managing property risk. EntireFM Academy distills field engineering expertise into accessible, actionable learning paths.'
+        body: 'Understanding how building services operate, why statutory maintenance exists, and how to read an engineering certificate is essential for managing property risk. TAFM Academy distills field engineering expertise into accessible, actionable learning paths.'
       }
     ],
     faqs: [
       {
-        question: 'Are EntireFM Academy modules free of charge?',
+        question: 'Are TAFM Academy modules free of charge?',
         answer: 'Yes. All learning modules, technical guides, and self-assessment knowledge checks are open-access resources.'
       },
       {
         question: 'Do these courses provide formal accredited certifications?',
-        answer: 'No. EntireFM Academy provides practical operational knowledge and technical education. It does not issue accredited qualifications or NVQ certificates.'
+        answer: 'No. TAFM Academy provides practical operational knowledge and technical education. It does not issue accredited qualifications or NVQ certificates.'
       }
     ],
     breadcrumbs: [
@@ -1039,13 +1039,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/resources/document-vault': {
     path: '/resources/document-vault',
-    title: 'FM Document Vault | Downloadable Templates & Checklists | Entire FM',
+    title: 'FM Document Vault | Downloadable Templates & Checklists | TAFM',
     metaDescription: 'Free downloadable facilities management templates, asset registers, compliance logbooks, PPM matrix spreadsheets and contractor evaluation forms.',
     h1: 'FM Document Vault: Operational Templates & Tools',
     eyebrow: 'Downloadable Estate Resources',
     heroIntro: 'Practical, verified FM templates, asset registers, compliance audit checklists, and logbook sheets designed for immediate operational use.',
     heroDescription: 'Every document in the vault is a real, functional template available in CSV, spreadsheet or printable formats, with zero fake download counters or gated forms.',
-    heroImage: '/branding/EntireFM Branding 005.png',
+    heroImage: '/images/tafm/tafm-london-commercial-estates.jpg',
     historicIntent: 'Historic search intent for FM document vault and facilities management templates download',
     primaryIntent: 'FM document vault',
     secondaryIntents: ['facilities management templates download', 'PPM template CSV', 'asset register template UK', 'compliance audit checklist FM'],
@@ -1090,13 +1090,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
 
   '/building-walk': {
     path: '/building-walk',
-    title: 'The Building Walk | Visual Site & Plantroom Inspection Series | Entire FM',
+    title: 'The Building Walk | Visual Site & Plantroom Inspection Series | TAFM',
     metaDescription: 'Explore real-world commercial estate inspection walkthroughs, plantroom surveys, common maintenance defects, and practical engineering solutions.',
     h1: 'The Building Walk: Engineering & Site Inspection Series',
     eyebrow: 'Practical Plantroom & Estate Walkthroughs',
     heroIntro: 'Step-by-step technical walkthroughs of commercial offices, industrial estates, retail parks, and plantrooms, highlighting common defects, statutory risks, and engineering solutions.',
     heroDescription: 'From distribution boards and chiller decks to boiler houses and emergency lighting routes, The Building Walk takes you on site with certified facilities engineers.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-facade-detail.jpg',
     historicIntent: 'Historic search intent for building walk site survey and facilities walkthrough',
     primaryIntent: 'The Building Walk',
     secondaryIntents: ['building inspection walkthrough', 'plantroom audit guide', 'commercial FM site survey series'],
@@ -1115,7 +1115,7 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
         answer: 'The series covers multi-tenant commercial offices, manufacturing plants, logistics distribution centres, and mixed-use commercial developments.'
       },
       {
-        question: 'Can EntireFM perform a bespoke Building Walk on my estate?',
+        question: 'Can TAFM perform a bespoke Building Walk on my estate?',
         answer: 'Yes. Our senior engineering team provides comprehensive initial asset surveys and condition appraisals for commercial property managers across the UK.'
       }
     ],
@@ -1140,13 +1140,13 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
   },
   '/fm-briefing': {
     path: '/fm-briefing',
-    title: 'The FM Briefing | Practical Facilities Management Intelligence | EntireFM',
+    title: 'The FM Briefing | Practical Facilities Management Intelligence | TAFM',
     metaDescription: 'Get The FM Briefing: a concise weekly facilities management publication covering maintenance, compliance, engineering, and building technology.',
     h1: 'THE FM BRIEFING: Practical Intelligence for People Responsible for Buildings',
     eyebrow: 'Recurring FM Publication',
     heroIntro: 'A concise weekly editorial briefing on maintenance, statutory compliance, engineering, AI & technology, and property operations. No marketing noise.',
     heroDescription: 'Delivered every Tuesday: the week that matters in UK facilities management, practical compliance guidance, and useful operational tools.',
-    heroImage: '/branding/EntireFM Branding 001.png',
+    heroImage: '/images/tafm/tafm-washroom-hygiene.jpg',
     historicIntent: 'FM briefing newsletter subscription intent',
     primaryIntent: 'the fm briefing newsletter',
     secondaryIntents: ['facilities management newsletter', 'FM industry briefing UK', 'building maintenance intelligence'],
@@ -1171,7 +1171,7 @@ export const RESOURCES_CONTENT: Record<string, ContentRecord> = {
   },
   '/fm-briefing/unsubscribe': {
     path: '/fm-briefing/unsubscribe',
-    title: 'Unsubscribe | The FM Briefing | EntireFM',
+    title: 'Unsubscribe | The FM Briefing | TAFM',
     metaDescription: 'Manage your subscription preferences or unsubscribe from The FM Briefing.',
     h1: 'Unsubscribe & Preference Centre',
     eyebrow: 'Subscription Preferences',

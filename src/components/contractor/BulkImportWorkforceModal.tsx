@@ -91,17 +91,17 @@ Sarah,Jones,sarah.j@apex.co.uk,+447700900124,Commercial Gas Engineer,Commercial 
 James,Taylor,james.t@apex.co.uk,+447700900125,Qualified Electrician,Electrical & Testing`;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#FAFAF8] backdrop-blur-sm animate-in fade-in duration-150">
-      <div className="bg-white border border-[#E8E8E5] rounded-xl w-full max-w-2xl overflow-hidden shadow-2xl animate-in zoom-in-95 duration-150 flex flex-col max-h-[85vh]">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#FBFBFA] backdrop-blur-sm animate-in fade-in duration-150">
+      <div className="bg-white border border-[#E4E7ED] rounded-xl w-full max-w-2xl overflow-hidden shadow-2xl animate-in zoom-in-95 duration-150 flex flex-col max-h-[85vh]">
         {/* Header */}
-        <div className="flex items-center justify-between px-6 py-4 border-b border-[#E8E8E5] bg-[#FAFAF8]">
+        <div className="flex items-center justify-between px-6 py-4 border-b border-[#E4E7ED] bg-[#FBFBFA]">
           <div>
             <span className="text-[10px] uppercase tracking-widest text-brand-electric-bright font-bold">
               BULK WORKFORCE IMPORT
             </span>
-            <h2 className="text-base font-light text-[#111111]">Import Engineers &amp; Operatives via CSV</h2>
+            <h2 className="text-base font-light text-[#0b132b]">Import Engineers &amp; Operatives via CSV</h2>
           </div>
-          <button onClick={onClose} className="text-[#6D6D68] hover:text-white p-1 rounded-lg hover:bg-[#F5F5F3]">
+          <button onClick={onClose} className="text-[#566378] hover:text-white p-1 rounded-lg hover:bg-[#F7F7F6]">
             <X className="w-5 h-5" />
           </button>
         </div>
@@ -118,11 +118,11 @@ James,Taylor,james.t@apex.co.uk,+447700900125,Qualified Electrician,Electrical &
           {result ? (
             <div className="space-y-4">
               <div className="p-4 rounded-xl border border-emerald-500/30 bg-emerald-950/20 text-emerald-300 space-y-2">
-                <div className="flex items-center gap-2 font-semibold text-sm text-[#111111]">
+                <div className="flex items-center gap-2 font-semibold text-sm text-[#0b132b]">
                   <CheckCircle2 className="w-5 h-5 text-emerald-400" />
                   <span>Bulk Import Completed</span>
                 </div>
-                <p className="text-xs text-[#111111] font-sans">
+                <p className="text-xs text-[#0b132b] font-sans">
                   Successfully imported {result.importedCount} operatives. Skipped {result.duplicateCount} duplicate records.
                 </p>
               </div>
@@ -141,7 +141,7 @@ James,Taylor,james.t@apex.co.uk,+447700900125,Qualified Electrician,Electrical &
           ) : (
             <div className="space-y-4">
               <div className="flex items-center justify-between">
-                <label className="text-[#6D6D68] block font-sans text-xs">
+                <label className="text-[#566378] block font-sans text-xs">
                   Paste CSV Records or Load Template
                 </label>
                 <button
@@ -158,14 +158,14 @@ James,Taylor,james.t@apex.co.uk,+447700900125,Qualified Electrician,Electrical &
                 value={csvText}
                 onChange={(e) => setCsvText(e.target.value)}
                 placeholder="FirstName,LastName,Email,Phone,JobTitle,PrimaryTrade"
-                className="w-full p-3 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] text-white font-normal text-xs focus:border-brand-electric focus:outline-none"
+                className="w-full p-3 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] text-white font-normal text-xs focus:border-brand-electric focus:outline-none"
               />
 
               <div className="flex justify-end">
                 <button
                   type="button"
                   onClick={handleParseCsv}
-                  className="px-4 py-2 rounded-lg bg-[#FAFAF8] border border-[#E8E8E5] text-white hover:border-brand-electric text-xs transition-colors"
+                  className="px-4 py-2 rounded-lg bg-[#FBFBFA] border border-[#E4E7ED] text-white hover:border-brand-electric text-xs transition-colors"
                 >
                   Preview Parsed Data ({parsedRows.length > 0 ? `${parsedRows.length} Rows` : 'Parse CSV'})
                 </button>
@@ -173,17 +173,17 @@ James,Taylor,james.t@apex.co.uk,+447700900125,Qualified Electrician,Electrical &
 
               {parsedRows.length > 0 && (
                 <div className="space-y-2">
-                  <span className="text-[#6D6D68] text-[11px] block font-sans">
+                  <span className="text-[#566378] text-[11px] block font-sans">
                     Parsed {parsedRows.length} Operative Records Ready for Import:
                   </span>
-                  <div className="max-h-48 overflow-y-auto divide-y divide-[#E8E8E5] border border-[#E8E8E5] rounded-lg bg-[#FAFAF8]">
+                  <div className="max-h-48 overflow-y-auto divide-y divide-[#E4E7ED] border border-[#E4E7ED] rounded-lg bg-[#FBFBFA]">
                     {parsedRows.map((r, idx) => (
                       <div key={idx} className="p-2.5 flex items-center justify-between text-[11px]">
                         <div>
-                          <span className="text-[#111111] font-medium">{r.firstName} {r.lastName}</span>
+                          <span className="text-[#0b132b] font-medium">{r.firstName} {r.lastName}</span>
                           <span className="text-[#9A9A95] block">{r.email} &bull; {r.jobTitle}</span>
                         </div>
-                        <span className="px-2 py-0.5 rounded bg-white text-[#111111] border border-[#E8E8E5] text-[10px]">
+                        <span className="px-2 py-0.5 rounded bg-white text-[#0b132b] border border-[#E4E7ED] text-[10px]">
                           {r.primaryTrade}
                         </span>
                       </div>
@@ -196,10 +196,10 @@ James,Taylor,james.t@apex.co.uk,+447700900125,Qualified Electrician,Electrical &
         </div>
 
         {/* Footer */}
-        <div className="p-4 border-t border-[#E8E8E5] bg-[#FAFAF8] flex justify-end gap-2">
+        <div className="p-4 border-t border-[#E4E7ED] bg-[#FBFBFA] flex justify-end gap-2">
           <button
             onClick={onClose}
-            className="px-4 py-2 rounded-lg border border-[#E8E8E5] text-xs text-[#111111] hover:text-white"
+            className="px-4 py-2 rounded-lg border border-[#E4E7ED] text-xs text-[#0b132b] hover:text-white"
           >
             {result ? 'Close' : 'Cancel'}
           </button>

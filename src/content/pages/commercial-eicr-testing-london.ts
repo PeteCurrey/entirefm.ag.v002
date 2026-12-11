@@ -7,13 +7,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/commercial-eicr-testing-london",
-  "title": "Commercial EICR Testing London | Fixed Wire Inspection | EntireFM",
+  "title": "Commercial EICR Testing London | Fixed Wire Inspection | TAFM",
   "metaDescription": "Accredited commercial EICR testing and fixed wire electrical inspections across London. BS 7671 compliance, defect coding, remedials, and digital certificate vault.",
   "h1": "Commercial EICR & Fixed Wire Testing in London",
   "eyebrow": "Statutory Electrical Inspection",
-  "heroIntro": "EntireFM provides accredited commercial Electrical Installation Condition Reports (EICR) and fixed wire testing for commercial properties throughout London.",
-  "heroDescription": "Our certified electrical testing engineers inspect distribution panels, sub-mains, and final circuits to BS 7671 (18th Edition) standards, delivering transparent defect reporting, remedial rectification, and digital certificate archiving in EntireCAFM.",
-  "heroImage": "/images/editorial/entirefm-switchroom-survey-2000w.webp",
+  "heroIntro": "TAFM provides accredited commercial Electrical Installation Condition Reports (EICR) and fixed wire testing for commercial properties throughout London.",
+  "heroDescription": "Our certified electrical testing engineers inspect distribution panels, sub-mains, and final circuits to BS 7671 (18th Edition) standards, delivering transparent defect reporting, remedial rectification, and digital certificate archiving in TAFM CAFM.",
+  "heroImage": "/images/tafm/tafm-electrical-engineer-switchboard.jpg",
   "historicIntent": "Commercial search intent for EICR and electrical testing in London",
   "primaryIntent": "commercial eicr testing london",
   "secondaryIntents": [
@@ -67,7 +67,7 @@ const record: ContentRecord = {
     },
     {
       "name": "Digital Certification Archive",
-      "description": "Instant access to full EICR schedules and test data via EntireCAFM.",
+      "description": "Instant access to full EICR schedules and test data via TAFM CAFM.",
       "tag": "Compliance Vault"
     }
   ],

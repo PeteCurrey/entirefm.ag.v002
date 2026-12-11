@@ -232,13 +232,13 @@ export function TemplateRoiCalculator({ route, content }: TemplateProps) {
       whyThisWorksSource: whyItWorksSource || undefined,
     };
 
-    downloadFmRoiPack(reportData, `EntireFM-TCO-Appraisal-${portfolioSites}-sites.pdf`);
+    downloadFmRoiPack(reportData, `TAFM-TCO-Appraisal-${portfolioSites}-sites.pdf`);
   };
 
   // CSV Export (100% ungated)
   const handleDownloadCsv = () => {
     const rows = [
-      ['EntireFM Commercial TCO & ROI Financial Appraisal'],
+      ['TAFM Commercial TCO & ROI Financial Appraisal'],
       ['Generated Date', new Date().toLocaleDateString('en-GB')],
       ['Portfolio Buildings / Sites', portfolioSites.toString()],
       ['Current Contractors', supplierCount.toString()],
@@ -287,7 +287,7 @@ export function TemplateRoiCalculator({ route, content }: TemplateProps) {
     const encodedUri = encodeURI(csvContent);
     const link = document.createElement('a');
     link.setAttribute('href', encodedUri);
-    link.setAttribute('download', `EntireFM-TCO-Appraisal-${portfolioSites}-sites.csv`);
+    link.setAttribute('download', `TAFM-TCO-Appraisal-${portfolioSites}-sites.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -317,7 +317,7 @@ export function TemplateRoiCalculator({ route, content }: TemplateProps) {
       name: 'Outage Risk',
       current: calculation.annualOutageCost,
       projected: calculation.projectedOutageCost,
-      color: 'bg-purple-500',
+      color: 'bg-brand-electric',
     },
   ];
 
@@ -599,7 +599,7 @@ export function TemplateRoiCalculator({ route, content }: TemplateProps) {
                 </div>
 
                 {/* Primary Financial Benefit Card */}
-                <div className="rounded-sm bg-[#0B1220] p-6 text-white space-y-2 relative overflow-hidden shadow-sm">
+                <div className="rounded-sm bg-[#0B132B] p-6 text-white space-y-2 relative overflow-hidden shadow-sm">
                   <div
                     aria-hidden="true"
                     className="pointer-events-none absolute inset-0 opacity-20"
@@ -706,15 +706,15 @@ export function TemplateRoiCalculator({ route, content }: TemplateProps) {
                       <svg viewBox="0 0 320 120" className="w-full h-full overflow-visible">
                         <defs>
                           <linearGradient id="valueGrad" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0%" stopColor="#2563eb" stopOpacity="0.35" />
-                            <stop offset="100%" stopColor="#2563eb" stopOpacity="0.02" />
+                            <stop offset="0%" stopColor="#ff7a00" stopOpacity="0.35" />
+                            <stop offset="100%" stopColor="#ff7a00" stopOpacity="0.02" />
                           </linearGradient>
                         </defs>
 
                         {/* Grid lines */}
                         <line x1="20" y1="20" x2="300" y2="20" stroke="#e2e8f0" strokeDasharray="3 3" />
                         <line x1="20" y1="60" x2="300" y2="60" stroke="#e2e8f0" strokeDasharray="3 3" />
-                        <line x1="20" y1="100" x2="300" y2="100" stroke="#cbd5e1" strokeWidth="1" />
+                        <line x1="20" y1="100" x2="300" y2="100" stroke="#c4ccd8" strokeWidth="1" />
 
                         {/* Area Fill */}
                         <polygon
@@ -726,7 +726,7 @@ export function TemplateRoiCalculator({ route, content }: TemplateProps) {
                         <polyline
                           points="20,84 90,68 160,52 230,36 300,20"
                           fill="none"
-                          stroke="#2563eb"
+                          stroke="#ff7a00"
                           strokeWidth="2.5"
                           strokeLinecap="round"
                         />
@@ -740,7 +740,7 @@ export function TemplateRoiCalculator({ route, content }: TemplateProps) {
                           { cx: 300, cy: 20, val: calculation.fiveYearCumulative[4].cumulative },
                         ].map((pt, i) => (
                           <g key={i}>
-                            <circle cx={pt.cx} cy={pt.cy} r="4" fill="#ffffff" stroke="#2563eb" strokeWidth="2" />
+                            <circle cx={pt.cx} cy={pt.cy} r="4" fill="#ffffff" stroke="#ff7a00" strokeWidth="2" />
                           </g>
                         ))}
                       </svg>
@@ -800,7 +800,7 @@ export function TemplateRoiCalculator({ route, content }: TemplateProps) {
           <ToolConversionCTA
             toolName="FM ROI / TCO Calculator"
             heading="Explore a consolidated FM contract tender?"
-            subheading="EntireFM delivers consolidated Hard FM, compliance tracking, and Helpdesk operations with guaranteed SLA performance across commercial estates."
+            subheading="TAFM delivers consolidated Hard FM, compliance tracking, and Helpdesk operations with guaranteed SLA performance across commercial estates."
             primaryActionLabel="Request Contract Benchmark"
             primaryActionHref="/contact-us#enquiry"
           />

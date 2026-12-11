@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CEO COMMAND — ENTERPRISE SIGNALS ENGINE (Phase 0I)
+ * TAFM CEO COMMAND — ENTERPRISE SIGNALS ENGINE (Phase 0I)
  * =============================================================
  * Deterministic signal evaluation. Signals are derived from
  * real-time operational data via canonical services.
@@ -11,6 +11,7 @@ import { dbQuery } from '../db/client';
 import { listActiveSLARisks } from '../work';
 import { getOverdueObligations, listComplianceExceptions, getExpiringCertificates } from '../compliance';
 import { detectBillingLeakage, getFinanceKPISummary } from '../finance';
+import { SYSTEM_SCOPE } from '@/server/identity/scope';
 
 export async function evaluateEnterpriseSignals(): Promise<EnterpriseSignal[]> {
   const signals: EnterpriseSignal[] = [];
@@ -18,7 +19,7 @@ export async function evaluateEnterpriseSignals(): Promise<EnterpriseSignal[]> {
 
   try {
     // ─── SLA Risk Signals ────────────────────────────────────
-    const slaRisks = await listActiveSLARisks();
+    const slaRisks = await listActiveSLARisks(SYSTEM_SCOPE);
     for (const wo of slaRisks.slice(0, 20)) {
       const slaField = (wo as any).sla_resolution_target_at || (wo as any).sla_attendance_target_at;
       const targetAt = slaField ? new Date(slaField) : null;
@@ -114,7 +115,7 @@ export async function evaluateEnterpriseSignals(): Promise<EnterpriseSignal[]> {
         metric_code: 'BILLING_LEAKAGE_COUNT',
         source_rule: 'finance.billing_leakage:ageing_days>=14',
         state: 'OPEN',
-        href: `/admin/finance/billing`,
+        href: `/admin/finance/billing-ready`,
       });
     }
   } catch (_) { /* finance data empty */ }
@@ -154,7 +155,7 @@ export async function evaluateEnterpriseSignals(): Promise<EnterpriseSignal[]> {
   try {
     // ─── Overdue PPM Signals ─────────────────────────────────
     const { data: overduePpm } = await dbQuery<any[]>(
-      `maintenance_occurrences?status=eq.SCHEDULED&scheduled_date=lt.${new Date().toISOString().split('T')[0]}&select=id,scheduled_date,site_id&limit=200`
+      `maintenance_occurrences?status=eq.SCHEDULED&scheduled_date=lt.${encodeURIComponent(new Date().toISOString().split('T')[0])}&select=id,scheduled_date,site_id&limit=200`
     );
     if (overduePpm && overduePpm.length > 0) {
       signals.push({

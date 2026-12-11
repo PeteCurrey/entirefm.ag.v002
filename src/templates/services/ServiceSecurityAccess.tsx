@@ -46,7 +46,7 @@ export function ServiceSecurityAccess({ route, content }: TemplateProps) {
       iconName: 'twentyFourSevenOps' as const,
     },
     {
-      label: 'ENTIRECAFM',
+      label: 'TAFM CAFM',
       sublabel: 'Digital Access & Visitor Logs',
       iconName: 'dataInsights' as const,
     },
@@ -57,7 +57,7 @@ export function ServiceSecurityAccess({ route, content }: TemplateProps) {
       name: 'Access Control & Biometric Speedlanes',
       description: 'Design, installation, commissioning, and maintenance of optical turnstiles, encrypted contactless card readers, QR visitor kiosks, and facial biometric terminals.',
       tag: 'Access Control',
-      imageSrc: '/images/editorial/entirefm-reception-2000w.webp',
+      imageSrc: '/images/tafm/tafm-commercial-reception-cleaning.jpg',
       imageAlt: 'Corporate Grade-A office reception with access control speedlanes and turnstiles',
       keyPoints: [
         'High-throughput optical glass speedlanes and barrier turnstiles',
@@ -72,8 +72,8 @@ export function ServiceSecurityAccess({ route, content }: TemplateProps) {
       name: 'Automated Security Gates, Rising Barriers & ANPR',
       description: 'Heavy-duty hydraulic and electromechanical vehicle barrier gates, sliding perimeter security gates, and automatic number plate recognition systems.',
       tag: 'Perimeter Gates & Barriers',
-      imageSrc: '/images/editorial/entirefm-site-arrival-2000w.webp',
-      imageAlt: 'EntireFM automated vehicle barrier and commercial security gates',
+      imageSrc: '/images/tafm/tafm-fleet-van.jpg',
+      imageAlt: 'TAFM automated vehicle barrier and commercial security gates',
       keyPoints: [
         'Commercial rising arm barriers with high-intensity LED boom lights',
         'Cantilever automated sliding and swing gates to BS EN 12453',
@@ -100,8 +100,8 @@ export function ServiceSecurityAccess({ route, content }: TemplateProps) {
       name: 'SIA Keyholding, Concierge & Mobile Patrol Response',
       description: 'SIA-licensed security officers, front-of-house corporate concierge, dedicated premises caretaking, and rapid mobile alarm response patrol vehicles.',
       tag: 'SIA Physical Security',
-      imageSrc: '/images/editorial/entirefm-entirefm-premises-vans-2000w.webp',
-      imageAlt: 'EntireFM security response vehicle fleet positioned for rapid response',
+      imageSrc: '/images/tafm/tafm-fleet-van.jpg',
+      imageAlt: 'TAFM security response vehicle fleet positioned for rapid response',
       keyPoints: [
         'Dedicated 24/7 keyholding and rapid emergency alarm response',
         'SIA-licensed corporate concierge and reception management',
@@ -160,7 +160,7 @@ export function ServiceSecurityAccess({ route, content }: TemplateProps) {
     {
       number: '02',
       title: 'Custom Protocol & CAFM Integration',
-      description: 'Configuring access levels, ANPR whitelists, visitor badge workflows, and 24/7 ARC alarm escalation matrix inside EntireCAFM.',
+      description: 'Configuring access levels, ANPR whitelists, visitor badge workflows, and 24/7 ARC alarm escalation matrix inside TAFM CAFM.',
     },
     {
       number: '03',
@@ -180,12 +180,12 @@ export function ServiceSecurityAccess({ route, content }: TemplateProps) {
       answer: 'Under the Machinery Directive and BS EN 12453, all powered gates and barriers must undergo semi-annual safety audits including calibrated impact force testing, photo-beam and safety edge verification, and maintenance logbook recording to prevent crushing injuries.',
     },
     {
-      question: 'Are EntireFM security personnel and keyholding operatives SIA licensed?',
-      answer: 'Yes. All EntireFM security officers, concierge staff, and mobile keyholding response operatives are directly employed, background vetted, and hold active Security Industry Authority (SIA) licences.',
+      question: 'Are TAFM security personnel and keyholding operatives SIA licensed?',
+      answer: 'Yes. All TAFM security officers, concierge staff, and mobile keyholding response operatives are directly employed, background vetted, and hold active Security Industry Authority (SIA) licences.',
     },
     {
       question: 'Can your access control systems integrate with fire alarm evacuation systems?',
-      answer: 'Yes. All EntireFM access control installations include fail-safe integration with the estate fire alarm control panel, automatically releasing magnetic locks and dropping speedlane barriers upon alarm activation to ensure unobstructed evacuation.',
+      answer: 'Yes. All TAFM access control installations include fail-safe integration with the estate fire alarm control panel, automatically releasing magnetic locks and dropping speedlane barriers upon alarm activation to ensure unobstructed evacuation.',
     },
   ];
 
@@ -222,16 +222,16 @@ export function ServiceSecurityAccess({ route, content }: TemplateProps) {
         <ServiceEditorialIntro
           eyebrow="INTEGRATED PHYSICAL & ELECTRONIC SECURITY"
           heading="Uncompromising Estate Protection, Seamless Tenant Access & Absolute Safety Compliance"
-          subheading="Modern commercial property demands security that is simultaneously robust and frictionless. EntireFM provides end-to-end security engineering that safeguards your assets, verifies visitor compliance, and ensures full statutory alignment with gate safety standards and SIA regulations."
+          subheading="Modern commercial property demands security that is simultaneously robust and frictionless. TAFM provides end-to-end security engineering that safeguards your assets, verifies visitor compliance, and ensures full statutory alignment with gate safety standards and SIA regulations."
           paragraphs={[
             'Our integrated model bridges physical barrier engineering, electronic access control, high-definition video analytics, and front-of-house concierge management.',
-            'Every maintenance visit, force test result, and alarm attendance is recorded digitally in EntireCAFM, giving property managers real-time visibility over estate security status.',
+            'Every maintenance visit, force test result, and alarm attendance is recorded digitally in TAFM CAFM, giving property managers real-time visibility over estate security status.',
           ]}
           bullets={[
             'Calibrated gate impact force testing to BS EN 12453 preventing entrapment',
             '100% directly employed, background-vetted, SIA-licensed security personnel',
             '24/7 national operations desk coordinating mobile keyholding response fleet',
-            'Digital access logs and gate force certificates accessible in EntireCAFM',
+            'Digital access logs and gate force certificates accessible in TAFM CAFM',
           ]}
           imageSrc="/images/locations/manchester/facilities-management-manchester-reception-front-of-house-1600w.webp"
           imageAlt="Corporate security concierge and access control speedlanes"
@@ -292,10 +292,10 @@ export function ServiceSecurityAccess({ route, content }: TemplateProps) {
           subtitle="Tailored access control, gate automation, and security solutions for Grade-A offices, logistics parks, retail centres, and industrial estates."
         />
 
-        {/* 11. ENTIRECAFM DIGITAL PORTAL SHOWCASE */}
+        {/* 11. TAFM CAFM DIGITAL PORTAL SHOWCASE */}
         <TechnologyCafmSection
           eyebrow="DIGITAL SECURITY GOVERNANCE"
-          title="Real-Time Security Records & Logs in EntireCAFM"
+          title="Real-Time Security Records & Logs in TAFM CAFM"
           subtitle="Manage your entire estate security posture from one digital interface—from gate safety certificates to live visitor headcounts."
         />
 

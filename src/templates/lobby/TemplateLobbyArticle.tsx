@@ -231,8 +231,8 @@ export function TemplateLobbyArticle({ article }: TemplateLobbyArticleProps) {
                       </p>
                     </div>
 
-                    <div className="border-l-2 border-purple-400 pl-3.5 py-1 bg-brand-void/50 p-3 rounded-r-sm">
-                      <span className="text-[10px] font-medium uppercase tracking-wider text-purple-300 block mb-1">
+                    <div className="border-l-2 border-brand-electric-bright pl-3.5 py-1 bg-brand-void/50 p-3 rounded-r-sm">
+                      <span className="text-[10px] font-medium uppercase tracking-wider text-brand-electric-bright block mb-1">
                         04 · When It Matters
                       </span>
                       <p className="text-xs sm:text-[13px] font-light text-brand-mist/90 leading-relaxed">
@@ -270,7 +270,7 @@ export function TemplateLobbyArticle({ article }: TemplateLobbyArticleProps) {
               )}
 
               {/* ───────────────────────────────────────────────────────────── */}
-              {/* SPECIALIST FRANCHISE: ASK ENTIREFM ANSWER SUMMARY             */}
+              {/* SPECIALIST FRANCHISE: ASK TAFM ANSWER SUMMARY             */}
               {/* ───────────────────────────────────────────────────────────── */}
               {article.askEntireFMData && (
                 <div className="rounded-sm border border-brand-edge bg-brand-surface p-6 space-y-4">

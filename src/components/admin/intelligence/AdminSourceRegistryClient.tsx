@@ -44,7 +44,7 @@ export function AdminSourceRegistryClient({
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2 mb-1">
-            <span className="text-xs font-bold uppercase tracking-wider text-purple-600 bg-purple-50 px-2.5 py-1 rounded border border-purple-200">
+            <span className="text-xs font-bold uppercase tracking-wider text-brand-electric-ink bg-brand-tint-50 px-2.5 py-1 rounded border border-brand-tint-200">
               External Data Feeds Register
             </span>
           </div>

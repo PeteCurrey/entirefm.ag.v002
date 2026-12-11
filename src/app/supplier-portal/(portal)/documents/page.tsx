@@ -5,7 +5,7 @@ import { listSupplierVaultDocuments } from '@/server/suppliers/store';
 import { FileText, Upload, CheckCircle2, AlertCircle, Clock, ArrowUpRight } from 'lucide-react';
 
 export const metadata = {
-  title: 'Supplier Document Vault | EntireFM Partner Network',
+  title: { absolute: 'Supplier Document Vault | TAFM Partner Network' },
   description: 'Manage verified insurance schedules, trade accreditations, and health & safety documentation.',
 };
 

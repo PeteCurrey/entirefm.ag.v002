@@ -13,7 +13,7 @@ import { redirect } from 'next/navigation';
 import { ShieldCheck, AlertTriangle, Clock, CheckCircle2, Download } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Compliance | Client Portal — EntireFM',
+  title: { absolute: 'Compliance | Client Portal — TAFM' },
   description: 'Statutory inspection records, certificates, and compliance status for your managed properties.',
   robots: { index: false, follow: false, nocache: true },
 };
@@ -34,7 +34,7 @@ function statusBadge(status: string) {
   if (s === 'EXPIRING_SOON') {
     return <span className="rounded border border-orange-500/20 bg-orange-500/10 px-2 py-0.5 text-[10px] font-normal text-orange-300">Attention Required</span>;
   }
-  return <span className="rounded border border-[#E8E8E5] px-2 py-0.5 text-[10px] font-normal text-[#6D6D68]">{status}</span>;
+  return <span className="rounded border border-[#E4E7ED] px-2 py-0.5 text-[10px] font-normal text-[#566378]">{status}</span>;
 }
 
 export default async function ClientCompliancePage() {
@@ -59,29 +59,29 @@ export default async function ClientCompliancePage() {
   return (
     <div className="space-y-8">
       <div>
-        <h1 className="text-2xl font-light text-[#111111] tracking-tight">Compliance</h1>
-        <p className="mt-1 text-[13px] text-[#6D6D68]">
+        <h1 className="text-2xl font-light text-[#0b132b] tracking-tight">Compliance</h1>
+        <p className="mt-1 text-[13px] text-[#566378]">
           Statutory inspection schedules and certification records across your managed estate.
-          EntireFM manages planned inspection programmes on your behalf.
+          TAFM manages planned inspection programmes on your behalf.
         </p>
       </div>
 
       {/* Status Summary */}
       {obligations.length > 0 && (
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-          <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-4">
+          <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-4">
             <div className="text-[11px] font-normal uppercase text-[#9A9A95]">Total Obligations</div>
-            <div className="mt-1.5 text-2xl font-light text-[#111111]">{obligations.length}</div>
+            <div className="mt-1.5 text-2xl font-light text-[#0b132b]">{obligations.length}</div>
           </div>
           <div className="rounded-xl border border-emerald-500/20 bg-emerald-500/5 p-4">
             <div className="text-[11px] font-normal uppercase text-emerald-400">Current</div>
             <div className="mt-1.5 text-2xl font-light text-emerald-400">{currentCount}</div>
           </div>
-          <div className={`rounded-xl border p-4 ${dueSoonCount > 0 ? 'border-amber-500/20 bg-amber-500/5' : 'border-[#E8E8E5] bg-white'}`}>
+          <div className={`rounded-xl border p-4 ${dueSoonCount > 0 ? 'border-amber-500/20 bg-amber-500/5' : 'border-[#E4E7ED] bg-white'}`}>
             <div className={`text-[11px] font-normal uppercase ${dueSoonCount > 0 ? 'text-amber-400' : 'text-[#9A9A95]'}`}>Due Soon</div>
             <div className={`mt-1.5 text-2xl font-light ${dueSoonCount > 0 ? 'text-amber-400' : 'text-[#9A9A95]'}`}>{dueSoonCount}</div>
           </div>
-          <div className={`rounded-xl border p-4 ${overdueCount > 0 ? 'border-rose-500/20 bg-rose-500/5' : 'border-[#E8E8E5] bg-white'}`}>
+          <div className={`rounded-xl border p-4 ${overdueCount > 0 ? 'border-rose-500/20 bg-rose-500/5' : 'border-[#E4E7ED] bg-white'}`}>
             <div className={`text-[11px] font-normal uppercase ${overdueCount > 0 ? 'text-rose-400' : 'text-[#9A9A95]'}`}>Expired</div>
             <div className={`mt-1.5 text-2xl font-light ${overdueCount > 0 ? 'text-rose-400' : 'text-[#9A9A95]'}`}>{overdueCount}</div>
           </div>
@@ -89,23 +89,23 @@ export default async function ClientCompliancePage() {
       )}
 
       {/* Obligation Register */}
-      <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm overflow-hidden">
-        <div className="border-b border-[#E8E8E5] bg-[#FAFAF8] px-6 py-4 flex items-center gap-2">
+      <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm overflow-hidden">
+        <div className="border-b border-[#E4E7ED] bg-[#FBFBFA] px-6 py-4 flex items-center gap-2">
           <ShieldCheck className="w-4 h-4 text-brand-electric-bright" />
-          <h2 className="text-sm font-normal text-[#111111]">Statutory Obligation Register</h2>
+          <h2 className="text-sm font-normal text-[#0b132b]">Statutory Obligation Register</h2>
         </div>
         {obligations.length === 0 ? (
           <div className="px-6 py-12 text-center">
             <CheckCircle2 className="w-7 h-7 text-[#9A9A95] mx-auto mb-3" />
-            <p className="text-sm text-[#6D6D68]">No compliance obligations are currently configured for your estate.</p>
+            <p className="text-sm text-[#566378]">No compliance obligations are currently configured for your estate.</p>
             <p className="text-xs text-[#9A9A95] mt-1">
-              Contact your EntireFM account manager to set up your compliance programme.
+              Contact your TAFM account manager to set up your compliance programme.
             </p>
           </div>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-left text-[13px]">
-              <thead className="border-b border-[#E8E8E5] bg-[#FAFAF8] text-[#6D6D68] font-medium text-[11px] uppercase">
+              <thead className="border-b border-[#E4E7ED] bg-[#FBFBFA] text-[#566378] font-medium text-[11px] uppercase">
                 <tr>
                   <th className="px-6 py-3">Property</th>
                   <th className="px-6 py-3">Inspection Type</th>
@@ -114,9 +114,9 @@ export default async function ClientCompliancePage() {
                   <th className="px-6 py-3">Status</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#E8E8E5] text-[#111111]">
+              <tbody className="divide-y divide-[#E4E7ED] text-[#0b132b]">
                 {obligations.map((ob: any) => (
-                  <tr key={ob.id} className="hover:bg-[#FAFAF8] transition-colors">
+                  <tr key={ob.id} className="hover:bg-[#FBFBFA] transition-colors">
                     <td className="px-6 py-3.5 font-normal text-white">
                       {ob.site?.name || 'Estate Site'}
                       {ob.asset?.name && (
@@ -124,13 +124,13 @@ export default async function ClientCompliancePage() {
                       )}
                     </td>
                     <td className="px-6 py-3.5">
-                      <div className="text-[#111111]">{ob.rule_version?.rule?.title || ob.title || 'Statutory Inspection'}</div>
+                      <div className="text-[#0b132b]">{ob.rule_version?.rule?.title || ob.title || 'Statutory Inspection'}</div>
                       {ob.rule_version?.rule?.code && (
                         <div className="font-normal text-[11px] text-[#9A9A95] mt-0.5">{ob.rule_version.rule.code}</div>
                       )}
                     </td>
-                    <td className="px-6 py-3.5 text-[#6D6D68]">
-                      {ob.responsible_party === 'CLIENT' ? 'Client' : 'EntireFM'}
+                    <td className="px-6 py-3.5 text-[#566378]">
+                      {ob.responsible_party === 'CLIENT' ? 'Client' : 'TAFM'}
                     </td>
                     <td className="px-6 py-3.5 font-normal text-[12px] text-white">
                       {ob.next_due_at
@@ -148,14 +148,14 @@ export default async function ClientCompliancePage() {
 
       {/* Certificates */}
       {certs.length > 0 && (
-        <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm overflow-hidden">
-          <div className="border-b border-[#E8E8E5] bg-[#FAFAF8] px-6 py-4">
-            <h2 className="text-sm font-normal text-[#111111]">Certificates & Inspection Records</h2>
-            <p className="text-[12px] text-[#9A9A95] mt-0.5">Certificates filed by EntireFM on completion of statutory inspections.</p>
+        <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm overflow-hidden">
+          <div className="border-b border-[#E4E7ED] bg-[#FBFBFA] px-6 py-4">
+            <h2 className="text-sm font-normal text-[#0b132b]">Certificates & Inspection Records</h2>
+            <p className="text-[12px] text-[#9A9A95] mt-0.5">Certificates filed by TAFM on completion of statutory inspections.</p>
           </div>
           <div className="overflow-x-auto">
             <table className="w-full text-left text-[13px]">
-              <thead className="border-b border-[#E8E8E5] bg-[#FAFAF8] text-[#6D6D68] font-medium text-[11px] uppercase">
+              <thead className="border-b border-[#E4E7ED] bg-[#FBFBFA] text-[#566378] font-medium text-[11px] uppercase">
                 <tr>
                   <th className="px-6 py-3">Certificate Type</th>
                   <th className="px-6 py-3">Property</th>
@@ -165,11 +165,11 @@ export default async function ClientCompliancePage() {
                   <th className="px-6 py-3 text-right">View</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#E8E8E5] text-[#111111]">
+              <tbody className="divide-y divide-[#E4E7ED] text-[#0b132b]">
                 {certs.filter((c: any) => c.client_visible !== false).map((cert: any) => (
-                  <tr key={cert.id} className="hover:bg-[#FAFAF8] transition-colors">
+                  <tr key={cert.id} className="hover:bg-[#FBFBFA] transition-colors">
                     <td className="px-6 py-3.5 font-normal text-white">{cert.certificate_type || 'Certificate'}</td>
-                    <td className="px-6 py-3.5 text-[#6D6D68]">{cert.site?.name || '—'}</td>
+                    <td className="px-6 py-3.5 text-[#566378]">{cert.site?.name || '—'}</td>
                     <td className="px-6 py-3.5 text-[12px]">
                       {cert.issued_date
                         ? new Date(cert.issued_date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
@@ -177,7 +177,7 @@ export default async function ClientCompliancePage() {
                     </td>
                     <td className="px-6 py-3.5 text-[12px]">
                       {cert.expiry_date ? (
-                        <span className={new Date(cert.expiry_date) < new Date() ? 'text-rose-400' : 'text-[#6D6D68]'}>
+                        <span className={new Date(cert.expiry_date) < new Date() ? 'text-rose-400' : 'text-[#566378]'}>
                           {new Date(cert.expiry_date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}
                         </span>
                       ) : '—'}
@@ -221,14 +221,14 @@ export default async function ClientCompliancePage() {
         <div className="rounded-xl border border-amber-500/20 bg-amber-500/5 overflow-hidden">
           <div className="border-b border-amber-500/20 px-6 py-4 flex items-center gap-2">
             <AlertTriangle className="w-4 h-4 text-amber-400" />
-            <h2 className="text-sm font-normal text-[#111111]">Compliance Notes</h2>
+            <h2 className="text-sm font-normal text-[#0b132b]">Compliance Notes</h2>
           </div>
           <div className="divide-y divide-amber-500/10">
             {exceptions.map((ex: any) => (
               <div key={ex.id} className="px-6 py-4">
-                <p className="text-sm text-[#111111] font-normal">{ex.description || 'Compliance exception noted.'}</p>
+                <p className="text-sm text-[#0b132b] font-normal">{ex.description || 'Compliance exception noted.'}</p>
                 {ex.mitigation_actions && (
-                  <p className="text-xs text-[#6D6D68] mt-1">{ex.mitigation_actions}</p>
+                  <p className="text-xs text-[#566378] mt-1">{ex.mitigation_actions}</p>
                 )}
               </div>
             ))}

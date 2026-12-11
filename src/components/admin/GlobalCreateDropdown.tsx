@@ -109,7 +109,7 @@ export function GlobalCreateDropdown({ session }: Props) {
       <div className="inline-flex rounded-[6px] shadow-xs">
         <Link
           href="/admin/operations/work-orders?create=true"
-          className="inline-flex items-center gap-1.5 rounded-l-[6px] bg-[#EA580C] px-3 py-1.5 text-[12px] font-medium text-white hover:bg-[#C2410C] transition-all"
+          className="inline-flex items-center gap-1.5 rounded-l-[6px] bg-[#FF7A00] px-3 py-1.5 text-[12px] font-medium text-white hover:bg-[#E86A00] transition-all"
         >
           <Plus className="h-3.5 w-3.5" />
           <span>Create</span>
@@ -117,7 +117,7 @@ export function GlobalCreateDropdown({ session }: Props) {
         <button
           type="button"
           onClick={() => setIsOpen((prev) => !prev)}
-          className="inline-flex items-center rounded-r-[6px] bg-[#EA580C] px-1.5 py-1.5 text-white border-l border-white/20 hover:bg-[#C2410C] transition-all"
+          className="inline-flex items-center rounded-r-[6px] bg-[#FF7A00] px-1.5 py-1.5 text-white border-l border-white/20 hover:bg-[#E86A00] transition-all"
           title="Open creation menu"
         >
           <ChevronDown className="h-3.5 w-3.5" />
@@ -125,8 +125,8 @@ export function GlobalCreateDropdown({ session }: Props) {
       </div>
 
       {isOpen && (
-        <div className="absolute right-0 mt-2 w-72 origin-top-right rounded-xl border border-[#E8E8E5] bg-white p-1.5 shadow-2xl z-50 animate-in fade-in zoom-in-95 duration-100">
-          <div className="px-2.5 py-1.5 text-[10.5px] font-semibold uppercase tracking-wider text-[#9A9A95] border-b border-[#E8E8E5]">
+        <div className="absolute right-0 mt-2 w-72 origin-top-right rounded-xl border border-[#E4E7ED] bg-white p-1.5 shadow-2xl z-50 animate-in fade-in zoom-in-95 duration-100">
+          <div className="px-2.5 py-1.5 text-[10.5px] font-semibold uppercase tracking-wider text-[#9A9A95] border-b border-[#E4E7ED]">
             Quick Actions
           </div>
           <div className="py-1 space-y-0.5">
@@ -137,16 +137,16 @@ export function GlobalCreateDropdown({ session }: Props) {
                   key={item.label}
                   href={item.href}
                   onClick={() => setIsOpen(false)}
-                  className="group flex items-start gap-2.5 rounded-lg px-2.5 py-2 text-left hover:bg-[#F5F5F3] transition-colors"
+                  className="group flex items-start gap-2.5 rounded-lg px-2.5 py-2 text-left hover:bg-[#F7F7F6] transition-colors"
                 >
-                  <div className="mt-0.5 rounded-md p-1 bg-[#FAFAF8] border border-[#E8E8E5] text-[#111111] group-hover:border-[#EA580C] group-hover:text-[#EA580C] transition-colors">
+                  <div className="mt-0.5 rounded-md p-1 bg-[#FBFBFA] border border-[#E4E7ED] text-[#0b132b] group-hover:border-[#FF7A00] group-hover:text-[#FF7A00] transition-colors">
                     <Icon className="h-3.5 w-3.5" />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <div className="text-xs font-medium text-[#111111] group-hover:text-[#EA580C] transition-colors">
+                    <div className="text-xs font-medium text-[#0b132b] group-hover:text-[#FF7A00] transition-colors">
                       {item.label}
                     </div>
-                    <div className="text-[11px] text-[#6D6D68] truncate">
+                    <div className="text-[11px] text-[#566378] truncate">
                       {item.description}
                     </div>
                   </div>

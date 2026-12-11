@@ -158,7 +158,7 @@ export function EstatePerformanceClient({
         {/* Estate Spend */}
         <div className="rounded-2xl border border-brand-edge-dark bg-brand-carbon/60 p-4 space-y-1">
           <span className="text-[10px] uppercase font-bold text-brand-mist/50">Estate Spend</span>
-          <p className="text-2xl font-light text-purple-300">£{Math.round(report.totalEstateSpendGbp)}</p>
+          <p className="text-2xl font-light text-brand-electric-bright">£{Math.round(report.totalEstateSpendGbp)}</p>
           <span className="text-[10.5px] text-brand-mist/40 block">
             £{Math.round(report.reactiveSpendGbp)} React &bull; £{Math.round(report.ppmSpendGbp)} PPM
           </span>

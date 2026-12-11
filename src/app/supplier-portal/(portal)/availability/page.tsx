@@ -15,7 +15,7 @@ export default async function SupplierPortalAvailabilityPage() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-200">
         <div>
           <span className="text-[10.5px] font-light uppercase tracking-wider text-slate-400">
-            ENTIRECAFM // DISPATCH CAPACITY
+            TAFM CAFM // DISPATCH CAPACITY
           </span>
           <h1 className="text-2xl font-extralight tracking-tight text-slate-900 mt-1">
             Operational Availability &amp; Slots

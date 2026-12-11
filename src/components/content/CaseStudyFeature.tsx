@@ -86,7 +86,7 @@ export function CaseStudyFeature(props: Partial<CaseStudyProps>) {
               </div>
 
               <div>
-                <strong className="text-brand-electric uppercase tracking-wider font-medium block text-[10px] mb-0.5">EntireFM Solution</strong>
+                <strong className="text-brand-electric uppercase tracking-wider font-medium block text-[10px] mb-0.5">TAFM Solution</strong>
                 <p className="leading-relaxed">{solution}</p>
               </div>
             </div>

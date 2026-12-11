@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CONTRACTOR ELIGIBILITY ENGINE (Phase 0M)
+ * TAFM CONTRACTOR ELIGIBILITY ENGINE (Phase 0M)
  * =================================================
  * Deterministic Hard Eligibility Gate Evaluator.
  *

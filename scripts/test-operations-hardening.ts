@@ -1,5 +1,5 @@
 /**
- * ENTIREFM PHASE 0B-R OPERATIONAL HARDENING TEST SUITE
+ * TAFM PHASE 0B-R OPERATIONAL HARDENING TEST SUITE
  * ====================================================
  * Comprehensive automated verification covering:
  * 1. Work Order Lifecycle & Dispositions (Completed vs Closed)
@@ -48,7 +48,7 @@ function assert(condition: boolean, message: string) {
 }
 
 console.log('\n================================================================');
-console.log('  ENTIREFM PHASE 0B-R OPERATIONAL HARDENING TEST SUITE');
+console.log('  TAFM PHASE 0B-R OPERATIONAL HARDENING TEST SUITE');
 console.log('================================================================\n');
 
 // --------------------------------------------------------------------------

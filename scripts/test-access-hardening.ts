@@ -60,7 +60,7 @@ function makeSession(overrides: Partial<UserSession>): UserSession {
 // ─── TEST SUITE ───────────────────────────────────────────────────────────────
 
 console.log('\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
-console.log(' EntireFM Access Architecture & Portal Routing Hardening');
+console.log(' TAFM Access Architecture & Portal Routing Hardening');
 console.log(' Verification Suite — 19 Test Scenarios');
 console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n');
 
@@ -213,7 +213,7 @@ console.log('\nTEST 13 — evaluateEffectiveAccess with audited View-As context'
     viewAsContext: {
       isViewAs: true,
       operatorPersonId: 'operator-001',
-      operatorEmail: 'operator@entirefm.com',
+      operatorEmail: 'operator@tafm.co.uk',
       operatorName: 'Support Operator',
       originalRole: 'SUPER_ADMIN',
       startedAt: new Date().toISOString(),
@@ -274,7 +274,7 @@ console.log('\nTEST 17 — Multi-context availableContexts persisted in session 
   const session = makeSession({
     role: 'SUPER_ADMIN',
     availableContexts: [
-      { membershipId: 'mem-1', orgId: 'org-001', orgName: 'EntireFM HQ', orgType: 'ENTIREFM', role: 'SUPER_ADMIN', portal: 'ADMIN' },
+      { membershipId: 'mem-1', orgId: 'org-001', orgName: 'TAFM HQ', orgType: 'ENTIREFM', role: 'SUPER_ADMIN', portal: 'ADMIN' },
       { membershipId: 'mem-2', orgId: 'org-002', orgName: 'Client A', orgType: 'CLIENT', role: 'CLIENT_ADMIN', portal: 'CLIENT' },
     ],
   });

@@ -6,8 +6,8 @@ import { getApplicationDraft } from '@/server/suppliers/supplier-auth-store';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Geographical Coverage & Bases | EntireFM Supplier Portal',
-  description: 'Manage declared operating regions, verified EntireFM coverage authorizations, and operating depots.',
+  title: { absolute: 'Geographical Coverage & Bases | TAFM Supplier Portal' },
+  description: 'Manage declared operating regions, verified TAFM coverage authorizations, and operating depots.',
 };
 
 export default async function SupplierCoveragePage() {
@@ -46,7 +46,7 @@ export default async function SupplierCoveragePage() {
                 <tr>
                   <th className="p-3.5">Region / Area</th>
                   <th className="p-3.5">Declared</th>
-                  <th className="p-3.5">EntireFM Approval</th>
+                  <th className="p-3.5">TAFM Approval</th>
                   <th className="p-3.5">Operating Base</th>
                 </tr>
               </thead>

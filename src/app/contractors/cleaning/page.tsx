@@ -68,7 +68,7 @@ const CLEANING_STEPS = [
     step: 5,
     title: 'Technical Desk Review',
     description:
-      'EntireFM conducts due diligence on your colour-coded cross-contamination controls, mobile audit formats, and operative health & safety vetting.',
+      'TAFM conducts due diligence on your colour-coded cross-contamination controls, mobile audit formats, and operative health & safety vetting.',
     badge: 'Step 5',
   },
   {
@@ -86,14 +86,14 @@ export default function CleaningContractorPage() {
     '@graph': [
       {
         '@type': 'Service',
-        '@id': 'https://www.entirefm.com/contractors/cleaning#service',
+        '@id': 'https://www.tafm.co.uk/contractors/cleaning#service',
         name: 'Commercial Cleaning Contractor Network',
         serviceType: 'Facilities Management Commercial Cleaning Contractor Onboarding & Contract Allocation',
         description: config.metaDescription,
         provider: {
           '@type': 'Organization',
-          name: 'EntireFM',
-          url: 'https://www.entirefm.com',
+          name: 'TAFM',
+          url: 'https://www.tafm.co.uk',
         },
         areaServed: {
           '@type': 'Country',
@@ -104,22 +104,22 @@ export default function CleaningContractorPage() {
           price: '95',
           priceCurrency: 'GBP',
           description: 'Annual Contractor Network Membership (£95+VAT/year)',
-          url: 'https://www.entirefm.com/contractors/join',
+          url: 'https://www.tafm.co.uk/contractors/join',
         },
       },
       {
         '@type': 'BreadcrumbList',
-        '@id': 'https://www.entirefm.com/contractors/cleaning#breadcrumb',
+        '@id': 'https://www.tafm.co.uk/contractors/cleaning#breadcrumb',
         itemListElement: config.breadcrumbs.map((crumb, idx) => ({
           '@type': 'ListItem',
           position: idx + 1,
           name: crumb.name,
-          item: `https://www.entirefm.com${crumb.url}`,
+          item: `https://www.tafm.co.uk${crumb.url}`,
         })),
       },
       {
         '@type': 'FAQPage',
-        '@id': 'https://www.entirefm.com/contractors/cleaning#faq',
+        '@id': 'https://www.tafm.co.uk/contractors/cleaning#faq',
         mainEntity: config.faqs.map((faq) => ({
           '@type': 'Question',
           name: faq.question,
@@ -163,7 +163,7 @@ export default function CleaningContractorPage() {
 
         {/* 2. QUICK ANSWER */}
         {config.quickSummary && (
-          <section className="py-12 bg-[#FAFAF8] border-b border-slate-200">
+          <section className="py-12 bg-[#FBFBFA] border-b border-slate-200">
             <div className="container-custom">
               <ContractorQuickAnswer
                 question={config.quickSummary.question}
@@ -189,9 +189,9 @@ export default function CleaningContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-xs">
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Building2 className="w-5 h-5 text-[#EA580C]" />
+                  <Building2 className="w-5 h-5 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">Daily Corporate Office Contract Cleaning</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -199,7 +199,7 @@ export default function CleaningContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Sparkles className="w-5 h-5 text-blue-500" />
                 </div>
@@ -209,7 +209,7 @@ export default function CleaningContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Layers className="w-5 h-5 text-emerald-500" />
                 </div>
@@ -219,7 +219,7 @@ export default function CleaningContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Eye className="w-5 h-5 text-amber-500" />
                 </div>
@@ -229,9 +229,9 @@ export default function CleaningContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Wrench className="w-5 h-5 text-purple-500" />
+                  <Wrench className="w-5 h-5 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">Industrial Warehouse Degreasing &amp; Decontamination</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -239,7 +239,7 @@ export default function CleaningContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 hover:border-[#EA580C]/40 transition-all">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 hover:border-[#FF7A00]/40 transition-all">
                 <div className="w-9 h-9 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <FlaskConical className="w-5 h-5 text-rose-500" />
                 </div>
@@ -268,7 +268,7 @@ export default function CleaningContractorPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-xs">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Building2 className="w-4 h-4 text-[#EA580C]" />
+                  <Building2 className="w-4 h-4 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Grade-A Corporate Headquarters</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -298,7 +298,7 @@ export default function CleaningContractorPage() {
 
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <ShieldCheck className="w-4 h-4 text-purple-500" />
+                  <ShieldCheck className="w-4 h-4 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Educational Campuses &amp; Schools</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
@@ -322,7 +322,7 @@ export default function CleaningContractorPage() {
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Multi-Tenanted Commercial Business Parks</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
-                  Shared entrance foyers, communal stairwells, passenger lift lobbies, and central core washrooms, coordinating cleanly with our <Link href="/contractors/grounds-maintenance" className="text-[#EA580C] underline font-medium">commercial grounds maintenance contractors</Link> for total estate upkeep.
+                  Shared entrance foyers, communal stairwells, passenger lift lobbies, and central core washrooms, coordinating cleanly with our <Link href="/contractors/grounds-maintenance" className="text-[#FF7A00] underline font-medium">commercial grounds maintenance contractors</Link> for total estate upkeep.
                 </p>
               </div>
             </div>
@@ -343,7 +343,7 @@ export default function CleaningContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs font-light">
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
                     <ClipboardCheck className="w-5 h-5 text-emerald-400" />
@@ -354,7 +354,7 @@ export default function CleaningContractorPage() {
                   </div>
                 </div>
                 <p className="text-slate-700 leading-relaxed">
-                  Programmed systematically in accordance with <Link href="/contractor-resources/facilities-management/what-is-ppm" className="text-[#EA580C] underline font-medium">SFG20 specifications</Link> and agreed site cleaning schedules to ensure continuous hygiene, asset protection, and statutory compliance.
+                  Programmed systematically in accordance with <Link href="/contractor-resources/facilities-management/what-is-ppm" className="text-[#FF7A00] underline font-medium">SFG20 specifications</Link> and agreed site cleaning schedules to ensure continuous hygiene, asset protection, and statutory compliance.
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-2">
@@ -372,10 +372,10 @@ export default function CleaningContractorPage() {
                 </ul>
               </div>
 
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
-                    <AlertTriangle className="w-5 h-5 text-[#EA580C]" />
+                    <AlertTriangle className="w-5 h-5 text-[#FF7A00]" />
                   </span>
                   <div>
                     <h3 className="text-lg font-semibold text-slate-900">Reactive Emergency Sanitisation</h3>
@@ -387,15 +387,15 @@ export default function CleaningContractorPage() {
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Urgent reactive attendance aligned with individual work order priority targets to isolate contaminated areas and restore operational use.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Deployment of specialist biocidal chemical solutions, industrial wet-vacuum extractors, and electrostatic disinfectant sprayers.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Post-clean ATP surface swab testing and verified digital sign-off documentation certifying site hygiene and safety.</span>
                   </li>
                 </ul>
@@ -435,8 +435,8 @@ export default function CleaningContractorPage() {
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 text-xs font-light">
               <div className="space-y-6">
-                <div className="border-l-2 border-[#EA580C] pl-5 space-y-1.5">
-                  <span className="text-[11px] font-mono font-semibold text-[#EA580C] uppercase tracking-wider">
+                <div className="border-l-2 border-[#FF7A00] pl-5 space-y-1.5">
+                  <span className="text-[11px] font-mono font-semibold text-[#FF7A00] uppercase tracking-wider">
                     SPECIFICATION 01 // CHEMICAL SAFETY
                   </span>
                   <h3 className="text-base font-semibold text-slate-900">COSHH &amp; Chemical Management</h3>
@@ -516,24 +516,24 @@ export default function CleaningContractorPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs font-light">
               <div className="p-6 bg-white border border-slate-200 rounded-sm space-y-3">
-                <div className="flex items-center gap-2 text-[#EA580C] font-semibold text-sm">
+                <div className="flex items-center gap-2 text-[#FF7A00] font-semibold text-sm">
                   <ShieldCheck className="w-5 h-5" />
                   <span>Insurance Cover Expectations</span>
                 </div>
                 <p className="text-slate-500 text-[11px]">
-                  EntireFM&apos;s network admission requirements include £5m Public Liability and £10m Employers&apos; Liability cover. Individual client frameworks or estates may specify additional or different insurance requirements depending on the nature and scale of the work:
+                  TAFM&apos;s network admission requirements include £5m Public Liability and £10m Employers&apos; Liability cover. Individual client frameworks or estates may specify additional or different insurance requirements depending on the nature and scale of the work:
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Public Liability:</strong> £5,000,000 network admission baseline; £10,000,000 frequently specified by clients for Grade-A corporate towers or high-footfall public venues.</span>
                   </li>
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Employers Liability:</strong> £10,000,000 statutory minimum for all contractors employing cleaning personnel.</span>
                   </li>
                   <li className="flex items-start gap-1.5">
-                    <span className="text-[#EA580C] font-bold">&bull;</span>
+                    <span className="text-[#FF7A00] font-bold">&bull;</span>
                     <span><strong>Treatment Risk / Key Cover:</strong> Policy extensions covering accidental chemical damage to client surfaces and loss of master keys where applicable.</span>
                   </li>
                 </ul>
@@ -604,10 +604,10 @@ export default function CleaningContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs font-light">
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
-                    <FileCheck className="w-5 h-5 text-[#EA580C]" />
+                    <FileCheck className="w-5 h-5 text-[#FF7A00]" />
                   </span>
                   <div>
                     <h3 className="text-lg font-semibold text-slate-900">Task-Specific Method Statements &amp; Safe Systems</h3>
@@ -615,25 +615,25 @@ export default function CleaningContractorPage() {
                   </div>
                 </div>
                 <p className="text-slate-700 leading-relaxed">
-                  Every commercial cleaning specification requires clear method statements detailing machine operation, wet-floor warning signage deployment, and chemical mixing sequences. Review our comprehensive guide on <Link href="/contractor-resources/rams/what-are-rams" className="text-[#EA580C] underline font-medium">what commercial RAMS are</Link>.
+                  Every commercial cleaning specification requires clear method statements detailing machine operation, wet-floor warning signage deployment, and chemical mixing sequences. Review our comprehensive guide on <Link href="/contractor-resources/rams/what-are-rams" className="text-[#FF7A00] underline font-medium">what commercial RAMS are</Link>.
                 </p>
                 <ul className="space-y-2 text-slate-600">
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Detailed sequence of work for mechanical floor stripping, warning cone perimeter placement, and slip-mitigation dry-buffing.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Safe systems of work for high-reach telescopic window cleaning, wind-speed monitoring, and overhead line avoidance.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
-                    <span>Learn more in our guide on <Link href="/contractor-resources/rams/how-to-write-rams" className="text-[#EA580C] underline font-medium">how to write compliant commercial RAMS</Link>.</span>
+                    <CheckCircle2 className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
+                    <span>Learn more in our guide on <Link href="/contractor-resources/rams/how-to-write-rams" className="text-[#FF7A00] underline font-medium">how to write compliant commercial RAMS</Link>.</span>
                   </li>
                 </ul>
               </div>
 
-              <div className="p-8 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-4">
+              <div className="p-8 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-4">
                 <div className="flex items-center gap-3">
                   <span className="p-2 bg-slate-900 text-white rounded-sm">
                     <ShieldCheck className="w-5 h-5 text-blue-500" />
@@ -653,7 +653,7 @@ export default function CleaningContractorPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
-                    <span>Full compliance with <Link href="/contractor-resources/risk-assessments/what-is-a-risk-assessment" className="text-[#EA580C] underline font-medium">commercial risk assessment standards</Link>, documenting eyewash station access and emergency spillage procedures.</span>
+                    <span>Full compliance with <Link href="/contractor-resources/risk-assessments/what-is-a-risk-assessment" className="text-[#FF7A00] underline font-medium">commercial risk assessment standards</Link>, documenting eyewash station access and emergency spillage procedures.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
@@ -664,7 +664,7 @@ export default function CleaningContractorPage() {
             </div>
 
             {/* Professional Responsibility Note */}
-            <div className="rounded-sm border border-slate-200 bg-[#FAFAF8] p-5 text-xs text-slate-500 font-light leading-relaxed max-w-4xl mx-auto text-center">
+            <div className="rounded-sm border border-slate-200 bg-[#FBFBFA] p-5 text-xs text-slate-500 font-light leading-relaxed max-w-4xl mx-auto text-center">
               <strong className="text-slate-800 font-semibold">Professional Competency Notice:</strong> Site-specific RAMS, COSHH assessments, and lone-worker procedures must always be prepared, reviewed, and signed off by the contractor&apos;s own qualified competent persons to reflect the specific site layout, chemical inventory, and operational risks.
             </div>
           </div>
@@ -675,7 +675,7 @@ export default function CleaningContractorPage() {
           <div className="container-custom space-y-12">
             <ContractorStepByStep
               eyebrow="ONBOARDING ROADMAP"
-              title="How EntireFM's Contractor Network Works"
+              title="How TAFM's Contractor Network Works"
               subtitle="A clear, structured, and transparent process for putting your commercial cleaning business forward."
               steps={CLEANING_STEPS}
               columns={2}
@@ -687,7 +687,7 @@ export default function CleaningContractorPage() {
                 Transparent Operating Proposition
               </p>
               <p>
-                Membership provides access to EntireFM&apos;s approved supplier framework, compliance management tools, and consideration for relevant commercial work orders. Membership does not guarantee contract awards or minimum work volumes.
+                Membership provides access to TAFM&apos;s approved supplier framework, compliance management tools, and consideration for relevant commercial work orders. Membership does not guarantee contract awards or minimum work volumes.
               </p>
             </div>
           </div>
@@ -699,17 +699,17 @@ export default function CleaningContractorPage() {
             <div className="max-w-3xl space-y-3">
               <span className="eyebrow eyebrow-light">BUSINESS VALUE</span>
               <h2 className="text-3xl sm:text-4xl font-extralight text-slate-900 tracking-tight leading-tight">
-                Why Cleaning Contractors Join EntireFM
+                Why Cleaning Contractors Join TAFM
               </h2>
               <p className="text-sm font-light text-slate-600 leading-relaxed">
-                Joining the EntireFM Contractor Network positions your commercial cleaning company as an approved supplier for commercial facilities management requirements:
+                Joining the TAFM Contractor Network positions your commercial cleaning company as an approved supplier for commercial facilities management requirements:
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-xs font-light">
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2.5">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <Building2 className="w-4 h-4 text-[#EA580C]" />
+                  <Building2 className="w-4 h-4 text-[#FF7A00]" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Commercial Frameworks</h3>
                 <p className="text-slate-600 leading-relaxed">
@@ -717,7 +717,7 @@ export default function CleaningContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2.5">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <ShieldCheck className="w-4 h-4 text-emerald-500" />
                 </div>
@@ -727,7 +727,7 @@ export default function CleaningContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2.5">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
                   <Clock className="w-4 h-4 text-blue-500" />
                 </div>
@@ -737,9 +737,9 @@ export default function CleaningContractorPage() {
                 </p>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2.5">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2.5">
                 <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center">
-                  <FileCheck className="w-4 h-4 text-purple-500" />
+                  <FileCheck className="w-4 h-4 text-brand-electric-ink" />
                 </div>
                 <h3 className="text-sm font-semibold text-slate-900">Streamlined Admin</h3>
                 <p className="text-slate-600 leading-relaxed">
@@ -779,7 +779,7 @@ export default function CleaningContractorPage() {
           <ContractorConversionBanner
             eyebrow="APPLY TO JOIN"
             title="Put Your Cleaning Business Forward for Commercial FM Work"
-            description="Join the EntireFM Contractor Network. Complete the online intake, submit your compliance details, and access commercial facilities management opportunities across the UK. £95+VAT annual membership payable upon application submission."
+            description="Join the TAFM Contractor Network. Complete the online intake, submit your compliance details, and access commercial facilities management opportunities across the UK. £95+VAT annual membership payable upon application submission."
             primaryCtaLabel="Join Contractor Network (£95/yr)"
             primaryCtaHref="/contractors/join"
             secondaryCtaLabel="Find Out How FM Work Works"

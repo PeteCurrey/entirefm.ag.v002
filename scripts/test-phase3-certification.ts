@@ -1,5 +1,5 @@
 /**
- * ENTIRECAFM TALK TO QUOTE — PHASE 3 PRODUCTION CERTIFICATION TEST SUITE
+ * TAFM CAFM TALK TO QUOTE — PHASE 3 PRODUCTION CERTIFICATION TEST SUITE
  * =======================================================================
  * Validates:
  * 1. Commercial Safety & Missing Catalogue Rate Guardrails (Deploy blocked on unpriced lines)
@@ -18,7 +18,7 @@ import { Quote, QuoteLine, roundMoney, applyTax } from '../src/server/commercial
 
 async function runPhase3Tests() {
   console.log('═══════════════════════════════════════════════════════════════════');
-  console.log('  ENTIRECAFM TALK TO QUOTE — PHASE 3 PRODUCTION CERTIFICATION');
+  console.log('  TAFM CAFM TALK TO QUOTE — PHASE 3 PRODUCTION CERTIFICATION');
   console.log('═══════════════════════════════════════════════════════════════════\n');
 
   let passed = 0;
@@ -43,7 +43,7 @@ async function runPhase3Tests() {
     role: 'ENGINEER',
     permissions: ['quote:create', 'operations:read'],
     scopes: [],
-    email: 'dave.smith@entirefm.com',
+    email: 'dave.smith@tafm.co.uk',
   };
 
   // ──────────────────────────────────────────────────────────────────────────
@@ -393,7 +393,7 @@ async function runPhase3Tests() {
       ],
     });
 
-    assert(complexHtml.includes('EntireFM'), 'Test 7.1: Branded PDF header present');
+    assert(complexHtml.includes('TAFM'), 'Test 7.1: Branded PDF header present');
     assert(complexHtml.includes('QT-2026-COMPLEX'), 'Test 7.2: Quote number present');
     assert(complexHtml.includes('PUMP-BST-01'), 'Test 7.3: Asset reference present');
     assert(complexHtml.includes('Remedial activity 12'), 'Test 7.4: High-density line items rendered completely');

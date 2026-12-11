@@ -1,5 +1,5 @@
 /**
- * EntireFM Phase 0C-R Comprehensive Integration Test Suite:
+ * TAFM Phase 0C-R Comprehensive Integration Test Suite:
  * Field Intelligence & End-to-End Operational Verification
  *
  * Scenarios:
@@ -57,9 +57,9 @@ const dbAvailable = isDbConfigured();
 const engineerSession: UserSession = {
   personId: 'a1111111-1111-1111-1111-111111111111',
   orgId: 'b1111111-1111-1111-1111-111111111111',
-  orgName: 'EntireFM',
+  orgName: 'TAFM',
   orgType: 'ENTIREFM',
-  email: 'engineer@entirefm.com',
+  email: 'engineer@tafm.co.uk',
   role: 'HELP_DESK_OPERATOR',
   name: 'Alex Engineer',
   permissions: getRolePermissions('HELP_DESK_OPERATOR'),
@@ -110,7 +110,7 @@ import { Client } from 'pg';
 
 async function runFieldIntelligenceTests() {
   console.log('\n================================================================');
-  console.log('⚡ ENTIREFM PHASE 0C-R: FIELD INTELLIGENCE INTEGRATION TEST SUITE');
+  console.log('⚡ TAFM PHASE 0C-R: FIELD INTELLIGENCE INTEGRATION TEST SUITE');
   console.log(`   Database Connection: ${dbAvailable ? 'ONLINE' : 'OFFLINE (Local Unit/Policy Mode)'}`);
   console.log('================================================================\n');
 

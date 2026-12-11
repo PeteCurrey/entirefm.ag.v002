@@ -127,32 +127,32 @@ export function TemplateAcademy({ route, content }: TemplateProps) {
   const breadcrumbs = [
     { name: 'Home', url: '/' },
     { name: 'Resources', url: '/resources' },
-    { name: 'EntireFM Academy', url: '/academy' },
+    { name: 'TAFM Academy', url: '/academy' },
   ];
 
   const totalModules = ACADEMY_MODULES.length;
   const completedCount = completedModules.length;
 
   return (
-    <div className="bg-[#060A14] text-white min-h-screen font-sans selection:bg-brand-pink selection:text-white">
+    <div className="bg-[#050A16] text-white min-h-screen font-sans selection:bg-brand-pink selection:text-white">
       <Header />
 
       <main id="main" className="flex-grow">
         {/* ========================================================================= */}
         {/* 1. CINEMATIC HERO (85svh)                                                 */}
         {/* ========================================================================= */}
-        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#060A14] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
+        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#050A16] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
           <div className="absolute inset-0 z-0">
             <Image
-              src="/images/editorial/entirefm-client-review-2000w.webp"
-              alt="EntireFM Academy — Professional Facilities Management Learning"
+              src="/images/tafm/tafm-ppm-asset-survey.jpg"
+              alt="TAFM Academy — Professional Facilities Management Learning"
               fill
               priority
               className="w-full h-full object-cover object-center filter brightness-[0.32] contrast-[1.1]"
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#060A14] via-[#060A14]/80 to-[#060A14]/40" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#060A14] via-[#060A14]/90 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#050A16] via-[#050A16]/80 to-[#050A16]/40" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#050A16] via-[#050A16]/90 to-transparent" />
           </div>
 
           <div className="container-custom relative z-10 w-full">
@@ -170,7 +170,7 @@ export function TemplateAcademy({ route, content }: TemplateProps) {
               </div>
 
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extralight tracking-tight text-white leading-[1.06]">
-                EntireFM Academy.
+                TAFM Academy.
               </h1>
 
               <p className="text-base sm:text-xl text-slate-200 font-light leading-relaxed max-w-3xl">
@@ -321,9 +321,9 @@ export function TemplateAcademy({ route, content }: TemplateProps) {
 
             {/* Honest Accreditation Notice */}
             <div className="rounded-sm bg-slate-50 border border-slate-200 p-8 text-xs text-slate-600 leading-relaxed space-y-2">
-              <h4 className="font-medium text-slate-900 uppercase tracking-wider text-xs">About EntireFM Academy</h4>
+              <h4 className="font-medium text-slate-900 uppercase tracking-wider text-xs">About TAFM Academy</h4>
               <p className="font-light">
-                EntireFM Academy is created and maintained by EntireFM's senior engineering and compliance personnel to elevate facilities management standards across UK commercial property. These modules are practical operational guides and do not confer academic degree credits or formal NVQ accreditations.
+                TAFM Academy is created and maintained by TAFM's senior engineering and compliance personnel to elevate facilities management standards across UK commercial property. These modules are practical operational guides and do not confer academic degree credits or formal NVQ accreditations.
               </p>
             </div>
 

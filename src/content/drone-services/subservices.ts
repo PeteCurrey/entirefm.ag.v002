@@ -2,7 +2,7 @@
  * CONTENT RECORDS: DRONE SERVICES SUBSERVICES (11 ROUTES)
  * ========================================================
  * High-authority, technically literate records for each specialized aerial service.
- * Includes scope matrices, defect taxonomies, deliverables, EntireFM remediation bridges, and bespoke FAQs.
+ * Includes scope matrices, defect taxonomies, deliverables, TAFM remediation bridges, and bespoke FAQs.
  */
 
 import type { ContentRecord } from '@/lib/routes/route-schema';
@@ -29,13 +29,13 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
   // ─────────────────────────────────────────────────────────────────────────────
   '/services/drone-services/drone-inspections': {
     path: '/services/drone-services/drone-inspections',
-    title: 'Commercial Drone Building Inspections | High-Level Surveys | EntireFM',
+    title: 'Commercial Drone Building Inspections | High-Level Surveys | TAFM',
     metaDescription: 'High-level visual drone inspections for commercial buildings, industrial structures, and inaccessible assets across the UK. Safe, rapid condition reporting.',
     h1: 'Commercial Drone Building & Asset Inspections',
     eyebrow: 'AERIAL VISUAL INSPECTION',
     heroIntro: 'Ultra-high-resolution optical inspections of high-level building fabric, rooftop plant, industrial chimneys, and structural towers without scaffolding, cranes, or MEWPs.',
-    heroDescription: 'EntireFM deploys industrial inspection UAVs equipped with high-resolution mechanical zoom optics to capture millimeter-level structural detail. Every flight converts raw aerial visual evidence into structured condition reports and actionable maintenance orders.',
-    heroImage: '/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp',
+    heroDescription: 'TAFM deploys industrial inspection UAVs equipped with high-resolution mechanical zoom optics to capture millimeter-level structural detail. Every flight converts raw aerial visual evidence into structured condition reports and actionable maintenance orders.',
+    heroImage: '/images/tafm/tafm-building-safety-facade.jpg',
     historicIntent: 'Commercial drone building inspection and structural condition surveys UK',
     primaryIntent: 'commercial drone building inspection',
     secondaryIntents: [
@@ -65,7 +65,7 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
     faqs: [
       {
         question: 'What types of commercial buildings can be inspected by drone?',
-        answer: 'EntireFM inspects a comprehensive spectrum of commercial property across the UK, including multi-storey office towers, distribution centres, logistics hubs, retail parks, manufacturing facilities, hospitals, and educational campuses. Inaccessible architectural spires, high-level plant decks, and industrial stacks are surveyed with zero operational downtime.',
+        answer: 'TAFM inspects a comprehensive spectrum of commercial property across the UK, including multi-storey office towers, distribution centres, logistics hubs, retail parks, manufacturing facilities, hospitals, and educational campuses. Inaccessible architectural spires, high-level plant decks, and industrial stacks are surveyed with zero operational downtime.',
       },
       {
         question: 'What defects can a visual drone inspection identify?',
@@ -77,11 +77,11 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
       },
       {
         question: 'What deliverables does the client receive after an inspection?',
-        answer: 'Clients receive a structured, surveyor-annotated PDF inspection report featuring defect severity grading (RAG scoring), high-resolution geotagged stills, and direct import links into EntireCAFM to track maintenance work orders.',
+        answer: 'Clients receive a structured, surveyor-annotated PDF inspection report featuring defect severity grading (RAG scoring), high-resolution geotagged stills, and direct import links into TAFM CAFM to track maintenance work orders.',
       },
       {
         question: 'What happens if the survey identifies a critical defect?',
-        answer: 'When a high-risk structural or weatherproofing failure is discovered, our flight team immediately alerts your facilities manager. As a Total FM provider, EntireFM can quickly formulate a repair scope, dispatch self-delivered trade teams, and verify completion within EntireCAFM.',
+        answer: 'When a high-risk structural or weatherproofing failure is discovered, our flight team immediately alerts your facilities manager. As a Total FM provider, TAFM can quickly formulate a repair scope, dispatch self-delivered trade teams, and verify completion within TAFM CAFM.',
       },
     ],
     breadcrumbs: [
@@ -108,13 +108,13 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
   // ─────────────────────────────────────────────────────────────────────────────
   '/services/drone-services/roof-inspections': {
     path: '/services/drone-services/roof-inspections',
-    title: 'Commercial Roof & Gutter Drone Inspections | EntireFM',
+    title: 'Commercial Roof & Gutter Drone Inspections | TAFM',
     metaDescription: 'Specialist commercial roof surveys and gutter condition audits via drone. Identify leaks, ponding, single-ply tears, and drainage blockages without scaffolding.',
     h1: 'Commercial Roof & Gutter Drone Surveys',
     eyebrow: 'WATERPROOFING & DRAINAGE AUDITS',
     heroIntro: 'Detailed aerial condition surveys of commercial flat roofs, industrial profile metal decking, internal valley gutters, and rooftop plant decks across the UK.',
-    heroDescription: 'Commercial roofs and rainwater systems degrade silently. EntireFM provides safe, rapid aerial condition appraisals that locate split seams, failed flashings, and saturated valley gutters before internal water ingress disrupts business operations.',
-    heroImage: '/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp',
+    heroDescription: 'Commercial roofs and rainwater systems degrade silently. TAFM provides safe, rapid aerial condition appraisals that locate split seams, failed flashings, and saturated valley gutters before internal water ingress disrupts business operations.',
+    heroImage: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
     historicIntent: 'Commercial roof drone surveys and gutter inspection UK',
     primaryIntent: 'commercial roof drone inspection',
     secondaryIntents: [
@@ -160,11 +160,11 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
       },
       {
         question: 'What survey outputs are provided?',
-        answer: 'Deliverables include a high-resolution 2D orthomosaic map of the entire roof deck, categorised photo defect schedules, and a prioritised remedial schedule with fixed pricing for EntireFM in-house roofing repairs.',
+        answer: 'Deliverables include a high-resolution 2D orthomosaic map of the entire roof deck, categorised photo defect schedules, and a prioritised remedial schedule with fixed pricing for TAFM in-house roofing repairs.',
       },
       {
-        question: 'Can EntireFM complete the identified roof repairs?',
-        answer: 'Yes. EntireFM operates dedicated commercial roofing divisions. Our qualified roofers execute single-ply heat-welding, liquid coating patch repairs, gutter vacuum clearance, and lead replacement, with all work certified in EntireCAFM.',
+        question: 'Can TAFM complete the identified roof repairs?',
+        answer: 'Yes. TAFM operates dedicated commercial roofing divisions. Our qualified roofers execute single-ply heat-welding, liquid coating patch repairs, gutter vacuum clearance, and lead replacement, with all work certified in TAFM CAFM.',
       },
     ],
     breadcrumbs: [
@@ -191,12 +191,12 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
   // ─────────────────────────────────────────────────────────────────────────────
   '/services/drone-services/building-envelope-inspections': {
     path: '/services/drone-services/building-envelope-inspections',
-    title: 'Façade & Building Envelope Drone Inspections | EntireFM',
+    title: 'Façade & Building Envelope Drone Inspections | TAFM',
     metaDescription: 'Multi-storey commercial façade inspections, curtain wall audits, and cladding surveys via drone. Pinpoint gasket failures, loose fixings, and masonry spalling.',
     h1: 'Commercial Façade & Envelope Drone Surveys',
     eyebrow: 'VERTICAL FABRIC INTEGRITY',
     heroIntro: 'Comprehensive vertical elevation inspections of glazed curtain walling, rain-screen cladding panels, precast concrete, and high-rise masonry envelopes.',
-    heroDescription: 'Inspecting tall building facades traditionally requires expensive BMU cradles, mast climbers, or disruptive scaffolding. EntireFM conducts rapid close-proximity UAV flights that inspect every joint, pressure plate, and panel fixing from ground floor to penthouse.',
+    heroDescription: 'Inspecting tall building facades traditionally requires expensive BMU cradles, mast climbers, or disruptive scaffolding. TAFM conducts rapid close-proximity UAV flights that inspect every joint, pressure plate, and panel fixing from ground floor to penthouse.',
     heroImage: '/images/editorial/building-safety-facade-inspection.jpg',
     historicIntent: 'Commercial facade drone inspection and building envelope surveys UK',
     primaryIntent: 'commercial facade drone inspection',
@@ -243,11 +243,11 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
       },
       {
         question: 'When might physical rope access still be required?',
-        answer: 'Drones perform the non-destructive inspection and diagnostic mapping. When physical tactile testing (e.g., torque checks or core sampling) or repair work is required, EntireFM deploys IRATA-certified rope access technicians directly to the mapped defect coordinates.',
+        answer: 'Drones perform the non-destructive inspection and diagnostic mapping. When physical tactile testing (e.g., torque checks or core sampling) or repair work is required, TAFM deploys IRATA-certified rope access technicians directly to the mapped defect coordinates.',
       },
       {
-        question: 'Can EntireFM complete subsequent façade repairs?',
-        answer: 'Yes. EntireFM self-delivers high-level abseil mastic resealing, cladding panel refastening, glass replacement, and masonry repairs, eliminating third-party contractor markups.',
+        question: 'Can TAFM complete subsequent façade repairs?',
+        answer: 'Yes. TAFM self-delivers high-level abseil mastic resealing, cladding panel refastening, glass replacement, and masonry repairs, eliminating third-party contractor markups.',
       },
     ],
     breadcrumbs: [
@@ -274,13 +274,13 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
   // ─────────────────────────────────────────────────────────────────────────────
   '/services/drone-services/thermal-imaging': {
     path: '/services/drone-services/thermal-imaging',
-    title: 'Radiometric Thermal Drone Surveys | Roof & Envelope Thermography | EntireFM',
+    title: 'Radiometric Thermal Drone Surveys | Roof & Envelope Thermography | TAFM',
     metaDescription: 'Calibrated FLIR radiometric thermal drone surveys across the UK. Detect sub-membrane roof moisture, insulation voids, and building heat loss non-destructively.',
     h1: 'Radiometric Thermal Drone Surveys',
     eyebrow: 'INFRARED DIAGNOSTICS',
     heroIntro: 'Calibrated aerial thermography pinpointing trapped moisture in flat roof insulation cores, building envelope heat loss, and electrical anomalies without invasive core sampling.',
-    heroDescription: 'Water trapped beneath waterproof membranes degrades structural decks and destroys insulation R-values. EntireFM deploys calibrated radiometric thermal cameras during evening cooling windows to reveal exact moisture boundaries and energy loss patterns.',
-    heroImage: '/images/editorial/entirefm-hvac-thermal-survey-2000w.webp',
+    heroDescription: 'Water trapped beneath waterproof membranes degrades structural decks and destroys insulation R-values. TAFM deploys calibrated radiometric thermal cameras during evening cooling windows to reveal exact moisture boundaries and energy loss patterns.',
+    heroImage: '/images/tafm/tafm-plant-engineering.jpg',
     historicIntent: 'Thermal drone surveys and roof moisture thermography UK',
     primaryIntent: 'thermal drone survey',
     secondaryIntents: [
@@ -330,7 +330,7 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
       },
       {
         question: 'What happens if an anomaly is identified?',
-        answer: 'EntireFM compiles an anomaly report with thermal-to-optical overlays. Our roofing and mechanical engineers can perform targeted core sampling to verify findings and execute localized remedial repairs.',
+        answer: 'TAFM compiles an anomaly report with thermal-to-optical overlays. Our roofing and mechanical engineers can perform targeted core sampling to verify findings and execute localized remedial repairs.',
       },
     ],
     breadcrumbs: [
@@ -357,12 +357,12 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
   // ─────────────────────────────────────────────────────────────────────────────
   '/services/drone-services/solar-pv-inspections': {
     path: '/services/drone-services/solar-pv-inspections',
-    title: 'Solar PV Drone Thermographic Inspections | EntireFM',
+    title: 'Solar PV Drone Thermographic Inspections | TAFM',
     metaDescription: 'IEC 62446-3 compliant solar PV drone thermal surveys across the UK. Detect cell hotspots, failed bypass diodes, and string faults on rooftop and ground-mount arrays.',
     h1: 'Commercial Solar PV Thermographic Surveys',
     eyebrow: 'RENEWABLE ASSET AUDITS',
     heroIntro: 'Rapid aerial thermography and optical scanning of commercial rooftop solar arrays and utility solar farms, identifying yield-degrading electrical faults in minutes.',
-    heroDescription: 'Defective solar cells create resistive hotspots that reduce generation yield and pose serious fire hazards. EntireFM inspects thousands of modules per hour using high-resolution radiometric thermal cameras to pinpoint failing bypass diodes, hot cells, and string imbalances.',
+    heroDescription: 'Defective solar cells create resistive hotspots that reduce generation yield and pose serious fire hazards. TAFM inspects thousands of modules per hour using high-resolution radiometric thermal cameras to pinpoint failing bypass diodes, hot cells, and string imbalances.',
     heroImage: '/images/drone/nav/thermal.png',
     historicIntent: 'Solar PV drone inspection and thermal thermography UK',
     primaryIntent: 'solar pv drone inspection',
@@ -412,8 +412,8 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
         answer: 'Deliverables include an IEC 62446-3 compliant thermographic defect schedule, visual-thermal comparison cards, string-by-string anomaly logs, and estimated yield loss recovery figures.',
       },
       {
-        question: 'Can EntireFM complete electrical solar repairs?',
-        answer: 'Yes. EntireFM’s commercial electrical engineering teams isolate strings, replace damaged modules and bypass diodes, and conduct full remedial testing to restore maximum generation capacity.',
+        question: 'Can TAFM complete electrical solar repairs?',
+        answer: 'Yes. TAFM’s commercial electrical engineering teams isolate strings, replace damaged modules and bypass diodes, and conduct full remedial testing to restore maximum generation capacity.',
       },
     ],
     breadcrumbs: [
@@ -440,12 +440,12 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
   // ─────────────────────────────────────────────────────────────────────────────
   '/services/drone-services/surveying-mapping': {
     path: '/services/drone-services/surveying-mapping',
-    title: 'Drone Surveying & Topographic Mapping | Orthomosaics | EntireFM',
+    title: 'Drone Surveying & Topographic Mapping | Orthomosaics | TAFM',
     metaDescription: 'Survey-grade drone mapping, 2D orthomosaics, and digital terrain modelling across the UK. RTK positioning, CAD/GIS integration, and topographic datasets.',
     h1: 'Drone Surveying & Geospatial Mapping',
     eyebrow: 'GEOSPATIAL ORTHOMOSAICS & GIS',
     heroIntro: 'Millimeter-accurate 2D orthomosaic maps, Digital Elevation Models (DEM), and CAD/GIS vectors captured with RTK satellite precision for estate masterplanning.',
-    heroDescription: 'Traditional land surveys are slow and labour-intensive. EntireFM flies automated photogrammetric grid missions to generate high-density spatial datasets aligned with the British National Grid (OSGB36), delivering ready-to-use layers for civil engineers and estate managers.',
+    heroDescription: 'Traditional land surveys are slow and labour-intensive. TAFM flies automated photogrammetric grid missions to generate high-density spatial datasets aligned with the British National Grid (OSGB36), delivering ready-to-use layers for civil engineers and estate managers.',
     heroImage: '/images/drone/surveying_poster.png',
     historicIntent: 'Drone surveying topographic mapping and orthomosaic contractor UK',
     primaryIntent: 'drone surveying and mapping',
@@ -492,7 +492,7 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
       },
       {
         question: 'Can drone mapping data integrate directly with CAD and GIS software?',
-        answer: 'Yes. All delivered spatial layers are formatted for direct import into Autodesk AutoCAD, Revit, ArcGIS, QGIS, and EntireCAFM estate management workspaces.',
+        answer: 'Yes. All delivered spatial layers are formatted for direct import into Autodesk AutoCAD, Revit, ArcGIS, QGIS, and TAFM CAFM estate management workspaces.',
       },
       {
         question: 'How do commercial clients use mapping data for estate planning?',
@@ -523,12 +523,12 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
   // ─────────────────────────────────────────────────────────────────────────────
   '/services/drone-services/construction-monitoring': {
     path: '/services/drone-services/construction-monitoring',
-    title: 'Construction Progress Drone Monitoring | Milestone Tracking | EntireFM',
+    title: 'Construction Progress Drone Monitoring | Milestone Tracking | TAFM',
     metaDescription: 'Autonomous waypoint drone construction monitoring across the UK. Track earthworks, structural steel, envelope milestones, and subcontractor progress.',
     h1: 'Construction Progress Drone Monitoring',
     eyebrow: 'DEVELOPMENT MILESTONE TRACKING',
     heroIntro: 'Scheduled, GPS-locked repeat waypoint drone flights tracking construction progress, site logistics, contractor milestones, and quality snags from groundworks to handover.',
-    heroDescription: 'Managing complex developments requires indisputable visual records. EntireFM programs automated repeat flights that capture identical aerial perspectives across weekly or monthly cadences, providing executive reporting packs and permanent as-built archives.',
+    heroDescription: 'Managing complex developments requires indisputable visual records. TAFM programs automated repeat flights that capture identical aerial perspectives across weekly or monthly cadences, providing executive reporting packs and permanent as-built archives.',
     heroImage: '/images/drone/construction_poster.png',
     historicIntent: 'Construction progress drone monitoring and milestone photography UK',
     primaryIntent: 'construction progress drone monitoring',
@@ -606,15 +606,15 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
   // ─────────────────────────────────────────────────────────────────────────────
   '/services/drone-services/digital-twin-3d-capture': {
     path: '/services/drone-services/digital-twin-3d-capture',
-    title: 'EntireFM 3D & Digital Twin Capture | BIM Point Clouds | EntireFM',
-    metaDescription: 'Interactive EntireFM 3D digital twins and dense BIM point clouds. Reconstruct commercial property into navigable 3D models for remote inspection.',
-    h1: 'EntireFM 3D & Digital Twin Spatial Capture',
+    title: 'TAFM 3D & Digital Twin Capture | BIM Point Clouds | TAFM',
+    metaDescription: 'Interactive TAFM 3D digital twins and dense BIM point clouds. Reconstruct commercial property into navigable 3D models for remote inspection.',
+    h1: 'TAFM 3D & Digital Twin Spatial Capture',
     eyebrow: 'INTERACTIVE REALITY TWIN',
-    heroIntro: 'Transform physical commercial buildings into immersive, navigable EntireFM 3D spatial models and dense point clouds for remote inspection and BIM integration.',
-    heroDescription: 'Revisiting high-level assets in person is costly and dangerous. EntireFM combines dense multi-angle drone photogrammetry and radiance field synthesis to create photorealistic EntireFM 3D models that facilities teams can orbit, measure, and inspect from any browser.',
+    heroIntro: 'Transform physical commercial buildings into immersive, navigable TAFM 3D spatial models and dense point clouds for remote inspection and BIM integration.',
+    heroDescription: 'Revisiting high-level assets in person is costly and dangerous. TAFM combines dense multi-angle drone photogrammetry and radiance field synthesis to create photorealistic TAFM 3D models that facilities teams can orbit, measure, and inspect from any browser.',
     heroImage: '/images/drone/gaussian-splat/casa-hotel.jpg',
     historicIntent: 'Digital twin drone capture 3D gaussian splat and BIM reality mesh UK',
-    primaryIntent: 'entirefm 3d digital twin capture',
+    primaryIntent: 'tafm 3d digital twin capture',
     secondaryIntents: [
       'drone 3d digital twin contractor',
       'point cloud drone photogrammetry',
@@ -626,30 +626,30 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
     sector: null,
     location: null,
     historicTopics: [
-      'EntireFM 3D radiance fields',
+      'TAFM 3D radiance fields',
       'Dense georeferenced point clouds',
       'Autodesk Revit and Navisworks import',
       'Remote stakeholder asset navigation',
-      'EntireCAFM 3D workspace integration',
+      'TAFM CAFM 3D workspace integration',
     ],
     requiredSections: ['hero', 'scope', 'applications', 'defects', 'deliverables', 'remediation', 'visualizer', 'faq', 'conversion'],
     capabilities: [
-      { name: 'EntireFM 3D Spatial Models', description: 'Photorealistic, directly navigable 3D models accessible in web browsers with orbital and zoom controls.', tag: 'ENTIREFM 3D' },
+      { name: 'TAFM 3D Spatial Models', description: 'Photorealistic, directly navigable 3D models accessible in web browsers with orbital and zoom controls.', tag: 'TAFM 3D' },
       { name: 'Dense BIM Point Clouds', description: 'Millions of georeferenced spatial coordinate points formatted for Autodesk Revit, AutoCAD, and Navisworks.', tag: 'POINT CLOUD' },
       { name: 'Virtual Measurement Tools', description: 'Accurately measuring facade heights, roof areas, plant footprints, and access clearances remotely.', tag: 'CAD MEASURE' },
       { name: 'Historic Baseline Archive', description: 'Creating immutable 3D visual baselines at lease inception, pre-refurbishment, or post-construction handover.', tag: 'ARCHIVE BASELINE' },
     ],
     faqs: [
       {
-        question: 'What is EntireFM 3D?',
-        answer: 'EntireFM 3D is a photorealistic, browser-accessible digital twin platform that transforms thousands of aerial drone images into an interactive 3D spatial model, allowing stakeholders to orbit, zoom, and inspect commercial assets remotely.',
+        question: 'What is TAFM 3D?',
+        answer: 'TAFM 3D is a photorealistic, browser-accessible digital twin platform that transforms thousands of aerial drone images into an interactive 3D spatial model, allowing stakeholders to orbit, zoom, and inspect commercial assets remotely.',
       },
       {
         question: 'How is a navigable 3D model created?',
         answer: 'Industrial drones fly structured orbital and oblique flight paths around the building, capturing overlapping high-resolution imagery. Advanced photogrammetry and radiance field synthesis reconstruct the physical geometry and surface textures into a web-optimised 3D spatial asset.',
       },
       {
-        question: 'What can the EntireFM 3D model be used for?',
+        question: 'What can the TAFM 3D model be used for?',
         answer: 'Estate directors, surveyors, and project engineers use the model for remote asset inspection, virtual contractor inductions, dimensional measurement, space planning, plant replacement logistics, and dilapidations baselines.',
       },
       {
@@ -658,7 +658,7 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
       },
       {
         question: 'How is sensitive building data protected?',
-        answer: 'All 3D spatial assets are processed on secure UK/EU servers with strict enterprise access controls, encrypted streaming protocols, and options for private client portal hosting within EntireCAFM.',
+        answer: 'All 3D spatial assets are processed on secure UK/EU servers with strict enterprise access controls, encrypted streaming protocols, and options for private client portal hosting within TAFM CAFM.',
       },
       {
         question: 'Can a building be recaptured later for condition comparison?',
@@ -669,7 +669,7 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
       { name: 'Home', url: '/' },
       { name: 'Services', url: '/services' },
       { name: 'Drone Services', url: '/services/drone-services' },
-      { name: 'EntireFM 3D & Digital Twin', url: '/services/drone-services/digital-twin-3d-capture' },
+      { name: 'TAFM 3D & Digital Twin', url: '/services/drone-services/digital-twin-3d-capture' },
     ],
     relatedRoutes: [
       '/services/drone-services',
@@ -679,7 +679,7 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
       '/building-maintenance',
       '/entirecafm',
     ],
-    conversionGoal: 'Commission a photorealistic EntireFM 3D digital twin of your commercial building.',
+    conversionGoal: 'Commission a photorealistic TAFM 3D digital twin of your commercial building.',
     verificationRequirements: ['Claims match commercial FM capabilities', 'Cross-links verified'],
     contentStatus: 'CONTENT_COMPLETE',
   },
@@ -689,12 +689,12 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
   // ─────────────────────────────────────────────────────────────────────────────
   '/services/drone-services/volumetric-surveys': {
     path: '/services/drone-services/volumetric-surveys',
-    title: 'Volumetric & Earthworks Drone Surveys | Stockpile Calculations | EntireFM',
+    title: 'Volumetric & Earthworks Drone Surveys | Stockpile Calculations | TAFM',
     metaDescription: 'Precise 3D stockpile volume calculations, quarry extraction audits, and civil earthworks cut/fill analysis via drone across the UK. Certified tonnage reporting.',
     h1: 'Volumetric & Earthworks Drone Surveys',
     eyebrow: 'CIVIL & STOCKPILE PRECISION',
     heroIntro: 'Millimeter-accurate 3D stockpile volume calculations, earthworks cut/fill differential mapping, and quarry void space auditing without hazardous manual walking.',
-    heroDescription: 'Climbing shifting aggregate stockpiles or manual land surveying across active civil sites is slow and hazardous. EntireFM deploys photogrammetric UAVs to calculate certified cubic meter volumes (m³) and tonnages across vast material yards in hours.',
+    heroDescription: 'Climbing shifting aggregate stockpiles or manual land surveying across active civil sites is slow and hazardous. TAFM deploys photogrammetric UAVs to calculate certified cubic meter volumes (m³) and tonnages across vast material yards in hours.',
     heroImage: '/images/drone/nav/surveying.png',
     historicIntent: 'Volumetric drone survey stockpile measurement and cut fill analysis UK',
     primaryIntent: 'volumetric drone surveys',
@@ -772,12 +772,12 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
   // ─────────────────────────────────────────────────────────────────────────────
   '/services/drone-services/aerial-photography-video': {
     path: '/services/drone-services/aerial-photography-video',
-    title: 'Commercial Aerial Photography & 6K Video Production | EntireFM',
+    title: 'Commercial Aerial Photography & 6K Video Production | TAFM',
     metaDescription: 'Broadcast-quality 6K aerial cinematography, commercial real estate marketing films, and high-resolution stills suites for portfolios across the UK.',
     h1: 'High-Level Aerial Photography & 6K Cinematography',
     eyebrow: 'ARCHITECTURAL MEDIA',
     heroIntro: 'Broadcast-standard 6K aerial cinematography, golden-hour architectural photography, and marketing media for commercial property portfolios and developers.',
-    heroDescription: 'Showcasing commercial real estate requires cinematography-grade aerial production. EntireFM captures stabilised ProRes 4K/6K video reels and 48MP+ optical stills tailored for investment presentations, ESG reports, and commercial leasing brochures.',
+    heroDescription: 'Showcasing commercial real estate requires cinematography-grade aerial production. TAFM captures stabilised ProRes 4K/6K video reels and 48MP+ optical stills tailored for investment presentations, ESG reports, and commercial leasing brochures.',
     heroImage: '/images/drone/photography_poster.png',
     historicIntent: 'Commercial aerial photography and 6K video drone production UK',
     primaryIntent: 'commercial aerial photography video',
@@ -811,12 +811,12 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
         answer: 'We film commercial office parks, landmark skyscrapers, industrial distribution centres, retail developments, infrastructure assets, and residential development schemes across the UK.',
       },
       {
-        question: 'Can EntireFM produce footage for commercial portfolio marketing?',
+        question: 'Can TAFM produce footage for commercial portfolio marketing?',
         answer: 'Yes. We produce broadcast-ready 4K and 6K video reels, stabilised tracking shots, golden-hour stills, and branded motion graphics tailored for commercial real estate marketing, investor presentations, and leasing brochures.',
       },
       {
         question: 'Can aerial production cover multiple sites nationwide?',
-        answer: 'Yes. With flight operations across the UK, EntireFM coordinates multi-asset filming campaigns for property funds, asset management portfolios, and national retail chains under unified corporate styling.',
+        answer: 'Yes. With flight operations across the UK, TAFM coordinates multi-asset filming campaigns for property funds, asset management portfolios, and national retail chains under unified corporate styling.',
       },
       {
         question: 'What video resolutions and camera payloads are available?',
@@ -855,13 +855,13 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
   // ─────────────────────────────────────────────────────────────────────────────
   '/services/drone-services/emergency-insurance-surveys': {
     path: '/services/drone-services/emergency-insurance-surveys',
-    title: 'Emergency Storm Damage & Insurance Drone Surveys | EntireFM',
+    title: 'Emergency Storm Damage & Insurance Drone Surveys | TAFM',
     metaDescription: 'Rapid emergency drone inspections following storm events, fires, and structural damage. Geotagged evidence bundles for loss adjusters and insurers.',
     h1: 'Emergency Storm & Insurance Claim Drone Surveys',
     eyebrow: 'RAPID INCIDENT RESPONSE',
     heroIntro: 'Rapid aerial damage assessment and geotagged evidence bundles following storm events, fire, impact, or structural failure, with direct 24/7 make-safe mobilisation.',
-    heroDescription: 'Following severe weather or structural incidents, inspecting damaged roofs on foot is life-threatening. EntireFM deploys rapid-response drone crews to survey unstable structures from a safe standoff distance, providing loss-adjuster evidence packs and dispatching make-safe trade teams.',
-    heroImage: '/images/editorial/entirefm-external-distribution-dusk-2000w.webp',
+    heroDescription: 'Following severe weather or structural incidents, inspecting damaged roofs on foot is life-threatening. TAFM deploys rapid-response drone crews to survey unstable structures from a safe standoff distance, providing loss-adjuster evidence packs and dispatching make-safe trade teams.',
+    heroImage: '/images/tafm/tafm-electrical-engineer-switchboard.jpg',
     historicIntent: 'Emergency drone inspection storm damage and insurance loss adjuster survey UK',
     primaryIntent: 'emergency drone survey',
     secondaryIntents: [
@@ -891,7 +891,7 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
     faqs: [
       {
         question: 'How quickly can an emergency drone survey be mobilised?',
-        answer: 'EntireFM maintains rapid-response flight teams across the UK capable of deploying to commercial sites following storm events, fires, structural collapses, or severe impact damage, subject to local weather and airspace clearances.',
+        answer: 'TAFM maintains rapid-response flight teams across the UK capable of deploying to commercial sites following storm events, fires, structural collapses, or severe impact damage, subject to local weather and airspace clearances.',
       },
       {
         question: 'Can unsafe or structurally compromised areas be inspected remotely?',
@@ -906,8 +906,8 @@ export const droneSubservicesRecords: Record<string, ContentRecord> = {
         answer: 'Yes. We supply comprehensive photographic evidence dossiers with embedded GPS coordinates, flight timestamps, and surveyor condition notes formatted specifically for commercial insurers and loss adjusters.',
       },
       {
-        question: 'Can EntireFM execute emergency make-safe works?',
-        answer: 'Yes. EntireFM operates 24/7 helpdesks and mobile trade engineering teams to immediately deploy temporary weatherproofing tarpaulins, boarding, debris removal, and subsequent permanent structural repairs.',
+        question: 'Can TAFM execute emergency make-safe works?',
+        answer: 'Yes. TAFM operates 24/7 helpdesks and mobile trade engineering teams to immediately deploy temporary weatherproofing tarpaulins, boarding, debris removal, and subsequent permanent structural repairs.',
       },
       {
         question: 'Can repaired areas be re-inspected by drone after work completion?',

@@ -1,7 +1,7 @@
 /**
  * POSTCODE COVERAGE ENGINE & DIRECTORY
  * =====================================
- * Structured UK postcode area mapping to EntireFM regional operational corridors,
+ * Structured UK postcode area mapping to TAFM regional operational corridors,
  * primary city hubs, and relevant local service routes.
  */
 

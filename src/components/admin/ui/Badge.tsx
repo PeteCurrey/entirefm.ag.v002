@@ -20,17 +20,17 @@ export function Badge({
     amber: 'bg-[#FFFBEB] text-[#B45309] border-[#FDE68A]',
     red: 'bg-[#FEF2F2] text-[#B91C1C] border-[#FECACA]',
     blue: 'bg-[#EFF6FF] text-[#1D4ED8] border-[#BFDBFE]',
-    orange: 'bg-[#FFF7ED] text-[#C2410C] border-[#FED7AA]',
-    neutral: 'bg-[#FAFAF8] text-[#6D6D68] border-[#E8E8E5]',
-    dark: 'bg-[#111111] text-[#FFFFFF] border-[#111111]',
+    orange: 'bg-[#FFF7ED] text-[#E86A00] border-[#FFD6AD]',
+    neutral: 'bg-[#FBFBFA] text-[#566378] border-[#E4E7ED]',
+    dark: 'bg-[#0b132b] text-[#FFFFFF] border-[#0b132b]',
   };
 
   const dotStyles = {
     green: 'bg-[#16A34A]',
     amber: 'bg-[#D97706]',
     red: 'bg-[#DC2626]',
-    blue: 'bg-[#2563EB]',
-    orange: 'bg-[#EA580C]',
+    blue: 'bg-[#FF7A00]',
+    orange: 'bg-[#FF7A00]',
     neutral: 'bg-[#9A9A95]',
     dark: 'bg-[#FFFFFF]',
   };

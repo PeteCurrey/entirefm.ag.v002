@@ -45,25 +45,25 @@ export default function WhatAreRamsPage() {
               '@type': 'TechArticle',
               headline: config.h1,
               description: config.metaDescription,
-              image: `https://www.entirefm.com${config.heroImage.src}`,
+              image: `https://www.tafm.co.uk${config.heroImage.src}`,
               author: {
                 '@type': 'Organization',
-                name: 'EntireFM Technical Compliance Desk',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM Technical Compliance Desk',
+                url: 'https://www.tafm.co.uk',
               },
               publisher: {
                 '@type': 'Organization',
-                name: 'EntireFM',
+                name: 'TAFM',
                 logo: {
                   '@type': 'ImageObject',
-                  url: 'https://www.entirefm.com/logos/06-crystalline-colour-mark.webp',
+                  url: 'https://www.tafm.co.uk/logos/tafm-lockup-navy.svg',
                 },
               },
               datePublished: '2026-01-15T08:00:00+00:00',
               dateModified: '2026-08-20T10:00:00+00:00',
               mainEntityOfPage: {
                 '@type': 'WebPage',
-                '@id': 'https://www.entirefm.com/contractor-resources/rams/what-are-rams',
+                '@id': 'https://www.tafm.co.uk/contractor-resources/rams/what-are-rams',
               },
             }),
           }}
@@ -118,8 +118,8 @@ export default function WhatAreRamsPage() {
                   While often compiled into a single document, a RAMS package comprises two distinct, complementary parts:
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
-                  <div className="p-5 rounded-sm bg-[#FAFAF8] border border-slate-200 space-y-2">
-                    <span className="text-[10px] font-bold text-[#EA580C] uppercase tracking-wider block">
+                  <div className="p-5 rounded-sm bg-[#FBFBFA] border border-slate-200 space-y-2">
+                    <span className="text-[10px] font-bold text-[#FF7A00] uppercase tracking-wider block">
                       PART 1: RISK ASSESSMENT (RA)
                     </span>
                     <h3 className="text-base font-semibold text-slate-900">What Could Go Wrong?</h3>
@@ -128,7 +128,7 @@ export default function WhatAreRamsPage() {
                     </p>
                   </div>
 
-                  <div className="p-5 rounded-sm bg-[#FAFAF8] border border-slate-200 space-y-2">
+                  <div className="p-5 rounded-sm bg-[#FBFBFA] border border-slate-200 space-y-2">
                     <span className="text-[10px] font-bold text-blue-600 uppercase tracking-wider block">
                       PART 2: METHOD STATEMENT (MS)
                     </span>
@@ -168,7 +168,7 @@ export default function WhatAreRamsPage() {
                 <div className="space-y-3 pt-2 text-xs">
                   <div className="p-4 bg-[#FAF9FB] border border-slate-200 rounded-sm space-y-1.5">
                     <div className="flex items-center gap-2 font-semibold text-slate-900 text-sm">
-                      <Scale className="w-4 h-4 text-[#EA580C]" />
+                      <Scale className="w-4 h-4 text-[#FF7A00]" />
                       <span>Management of Health and Safety at Work Regulations 1999 (MHSWR)</span>
                     </div>
                     <p className="text-slate-600 font-light leading-relaxed">
@@ -188,7 +188,7 @@ export default function WhatAreRamsPage() {
 
                   <div className="p-4 bg-[#FAF9FB] border border-slate-200 rounded-sm space-y-1.5">
                     <div className="flex items-center gap-2 font-semibold text-slate-900 text-sm">
-                      <Scale className="w-4 h-4 text-purple-600" />
+                      <Scale className="w-4 h-4 text-brand-electric-ink" />
                       <span>Construction (Design and Management) Regulations 2015 (CDM)</span>
                     </div>
                     <p className="text-slate-600 font-light leading-relaxed">
@@ -213,20 +213,20 @@ export default function WhatAreRamsPage() {
                   A generic template might state "wear hard hats and work safely," but fails to account for:
                 </p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700 font-light pt-2">
-                  <li className="flex items-start gap-2 p-3 bg-[#FAFAF8] border border-slate-200 rounded-sm">
-                    <AlertTriangle className="w-3.5 h-3.5 text-[#EA580C] shrink-0 mt-0.5" />
+                  <li className="flex items-start gap-2 p-3 bg-[#FBFBFA] border border-slate-200 rounded-sm">
+                    <AlertTriangle className="w-3.5 h-3.5 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>The physical location of asbestos containing materials (ACM)</span>
                   </li>
-                  <li className="flex items-start gap-2 p-3 bg-[#FAFAF8] border border-slate-200 rounded-sm">
-                    <AlertTriangle className="w-3.5 h-3.5 text-[#EA580C] shrink-0 mt-0.5" />
+                  <li className="flex items-start gap-2 p-3 bg-[#FBFBFA] border border-slate-200 rounded-sm">
+                    <AlertTriangle className="w-3.5 h-3.5 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Fragile roof lights or edge protection limitations</span>
                   </li>
-                  <li className="flex items-start gap-2 p-3 bg-[#FAFAF8] border border-slate-200 rounded-sm">
-                    <AlertTriangle className="w-3.5 h-3.5 text-[#EA580C] shrink-0 mt-0.5" />
+                  <li className="flex items-start gap-2 p-3 bg-[#FBFBFA] border border-slate-200 rounded-sm">
+                    <AlertTriangle className="w-3.5 h-3.5 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Occupied office tenant movements and noise restrictions</span>
                   </li>
-                  <li className="flex items-start gap-2 p-3 bg-[#FAFAF8] border border-slate-200 rounded-sm">
-                    <AlertTriangle className="w-3.5 h-3.5 text-[#EA580C] shrink-0 mt-0.5" />
+                  <li className="flex items-start gap-2 p-3 bg-[#FBFBFA] border border-slate-200 rounded-sm">
+                    <AlertTriangle className="w-3.5 h-3.5 text-[#FF7A00] shrink-0 mt-0.5" />
                     <span>Specific building isolation points (gas shutoffs, main breaker panels)</span>
                   </li>
                 </ul>
@@ -255,7 +255,7 @@ export default function WhatAreRamsPage() {
           <ContractorConversionBanner
             eyebrow="JOIN OUR APPROVED PANEL"
             title="Put Your Compliance Standards to Work"
-            description="EntireFM works with professional trade contractors who understand the value of robust RAMS. Join our network for commercial FM opportunities. £95+VAT annual membership payable on submission."
+            description="TAFM works with professional trade contractors who understand the value of robust RAMS. Join our network for commercial FM opportunities. £95+VAT annual membership payable on submission."
             primaryCtaLabel="Apply to Join Network"
             primaryCtaHref="/contractors/join"
             secondaryCtaLabel="How to Write RAMS Guide"

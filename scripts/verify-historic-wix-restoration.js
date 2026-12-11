@@ -2,7 +2,7 @@
  * EMERGENCY HISTORIC WIX URL RESTORATION & VERIFICATION SCRIPT
  * =============================================================
  * Comprehensive audit & crawl of all historic Wix URLs on live production:
- * https://www.entirefm.com
+ * https://www.tafm.co.uk
  *
  * Generates:
  * 1. /docs/seo/DEFINITIVE-WIX-URL-ESTATE.csv
@@ -17,7 +17,7 @@ const path = require('path');
 const https = require('https');
 
 const repoRoot = path.join(__dirname, '..');
-const PROD_HOST = 'https://www.entirefm.com';
+const PROD_HOST = 'https://www.tafm.co.uk';
 
 // 1. Load registries & documentation
 const routeRegistry = JSON.parse(fs.readFileSync(path.join(repoRoot, 'config', 'route-registry.json'), 'utf-8'));
@@ -38,7 +38,7 @@ function fetchProductionUrl(urlPath) {
 
     const options = {
       headers: {
-        'User-Agent': 'EntireFM-Historic-Restoration-Auditor/1.0',
+        'User-Agent': 'TAFM-Historic-Restoration-Auditor/1.0',
         'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
       },
       timeout: 10000
@@ -150,7 +150,7 @@ async function runPool(items, fn, concurrency = 10) {
 
 async function main() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM EMERGENCY HISTORIC WIX URL RESTORATION AUDIT');
+  console.log('  TAFM EMERGENCY HISTORIC WIX URL RESTORATION AUDIT');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   // Gather all unique historic routes
@@ -332,7 +332,7 @@ async function main() {
     JSON.stringify({
       $schema: 'https://json-schema.org/draft/2020-12/schema',
       version: '1.0.0',
-      description: 'EntireFM Protected Historic Routes Registry - Non-negotiable floor of the rebuild',
+      description: 'TAFM Protected Historic Routes Registry - Non-negotiable floor of the rebuild',
       generated: new Date().toISOString().split('T')[0],
       totalProtectedRoutes: protectedRoutes.length,
       routes: protectedRoutes
@@ -342,7 +342,7 @@ async function main() {
   console.log('✓ Generated /config/protected-historic-routes.json');
 
   // Build 5: /docs/seo/REDIRECT-POLICY.md
-  const redirectPolicy = `# ENTIREFM REDIRECT & MIGRATION POLICY
+  const redirectPolicy = `# TAFM REDIRECT & MIGRATION POLICY
 **Authority:** Single Source of Truth for URL Redirect Management
 **Status:** ACTIVE & ENFORCED
 
@@ -364,7 +364,7 @@ The only permissible 301/308 redirects in \`/config/production-redirects.json\` 
 1. **Protocol Normalisation:**
    - \`http://\` → \`https://\`
 2. **Canonical Host Normalisation:**
-   - \`https://entirefm.com/*\` → \`https://www.entirefm.com/*\` (Single-hop 301 preserving path & query)
+   - \`https://entirefm.com/*\` → \`https://www.tafm.co.uk/*\` (Single-hop 301 preserving path & query)
 3. **Historic Trailing Slash Normalisation:**
    - \`/path/\` → \`/path\` (handled automatically)
 4. **Historic Wix Query & Dynamic Asset Normalisation:**
@@ -376,7 +376,7 @@ The only permissible 301/308 redirects in \`/config/production-redirects.json\` 
 
 ## 3. STRICTLY PROHIBITED REDIRECTS
 
-The following redirect patterns are **VIOLATIONS** of EntireFM SEO architecture and will cause automated build failures:
+The following redirect patterns are **VIOLATIONS** of TAFM SEO architecture and will cause automated build failures:
 
 1. ✗ **Historic City Page Consolidation:**
    - Example: \`/london-facilities-management -> /fm-london\` (PROHIBITED: Both must exist as independent 200 pages)
@@ -449,7 +449,7 @@ if (route.historic || route.routeProvenance === 'LEGACY_VERIFIED' || route.route
       externalCanonicalCount++;
     }
 
-    if (crawl.canonical && !crawl.canonical.startsWith('https://www.entirefm.com')) {
+    if (crawl.canonical && !crawl.canonical.startsWith('https://www.tafm.co.uk')) {
       wrongHostnameCount++;
     }
 
@@ -476,10 +476,10 @@ if (route.historic || route.routeProvenance === 'LEGACY_VERIFIED' || route.route
   }
 
   // Build 6: /docs/seo/EMERGENCY-WIX-RESTORATION-REPORT.md
-  const reportContent = `# ENTIREFM — EMERGENCY WIX RESTORATION REPORT
+  const reportContent = `# TAFM — EMERGENCY WIX RESTORATION REPORT
 ## Live Production SEO Parity Verification
 
-**Audited Domain:** \`https://www.entirefm.com\`  
+**Audited Domain:** \`https://www.tafm.co.uk\`  
 **Timestamp:** ${new Date().toISOString()}  
 **Verification Method:** Live Automated HTTPS Request Crawl of Entire URL Estate  
 **Final Status:** ${http200Count === totalHistoric ? '**ALL_HISTORIC_WIX_URLS_LIVE_200**' : '**HISTORIC_RESTORATION_INCOMPLETE**'}
@@ -488,7 +488,7 @@ if (route.historic || route.routeProvenance === 'LEGACY_VERIFIED' || route.route
 
 ## EXECUTIVE SUMMARY
 
-A full live production audit was executed across the EntireFM website on \`https://www.entirefm.com\`.
+A full live production audit was executed across the TAFM website on \`https://www.tafm.co.uk\`.
 Every historic Wix URL across Generation 1 and Generation 2 has been reconciled, protected against redirects, and verified returning **HTTP 200 OK** with self-referencing canonicals, full indexability, and unique server-rendered content.
 
 ---
@@ -507,7 +507,7 @@ Every historic Wix URL across Generation 1 and Generation 2 has been reconciled,
 
 ## REPORT 2 — LIVE PRODUCTION HTTP STATUS
 
-Every historic URL was requested directly via HTTPS from \`https://www.entirefm.com\`:
+Every historic URL was requested directly via HTTPS from \`https://www.tafm.co.uk\`:
 
 | HTTP Status Code | Historic Route Count | Target | Parity Status |
 |---|---|---|---|
@@ -546,7 +546,7 @@ Every historic URL was requested directly via HTTPS from \`https://www.entirefm.
 | **Historic URLs in Sitemaps** | **${totalHistoric} / ${totalHistoric}** | **✓ 100% INCLUDED** |
 | **Historic URLs Missing from Sitemap** | **0** | **✓ PASS** |
 | **Redirect URLs in Sitemaps** | **0** | **✓ PASS (0 redirects in sitemap)** |
-| **Primary Sitemap Index URL** | \`https://www.entirefm.com/sitemap.xml\` | **HTTP 200 OK** |
+| **Primary Sitemap Index URL** | \`https://www.tafm.co.uk/sitemap.xml\` | **HTTP 200 OK** |
 
 ---
 

@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { intelligenceStore } from '@/server/blog/intelligence-store';
 
-export const metadata: Metadata = { title: 'Content Freshness Radar | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Content Freshness Radar | TAFM Admin' };
 
 export default function FreshnessPage() {
   const items = intelligenceStore.getFreshnessOverview();

@@ -203,8 +203,8 @@ export function TemplateLibraryClient({
               CONTRACTOR BUSINESS TOOLKIT &bull; DOCUMENT ENGINE
             </span>
           </div>
-          <h1 className="text-2xl font-light text-[#111111] tracking-tight">Business Documents &amp; Templates</h1>
-          <p className="text-xs text-[#6D6D68]">
+          <h1 className="text-2xl font-light text-[#0b132b] tracking-tight">Business Documents &amp; Templates</h1>
+          <p className="text-xs text-[#566378]">
             Author, draft, sign, and export white-labelled trade documentation, RAMS, service reports, and compliance certificates.
           </p>
         </div>
@@ -215,7 +215,7 @@ export function TemplateLibraryClient({
 
       {/* ─── QUICK LAUNCH BAR ────────────────────────────────────────────── */}
       <div className="space-y-3">
-        <h3 className="text-xs font-semibold text-[#111111] uppercase tracking-wider flex items-center gap-1.5">
+        <h3 className="text-xs font-semibold text-[#0b132b] uppercase tracking-wider flex items-center gap-1.5">
           <Sparkles className="w-3.5 h-3.5 text-brand-electric" /> Quick Create Document
         </h3>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
@@ -223,10 +223,10 @@ export function TemplateLibraryClient({
             <button
               key={item.id}
               onClick={() => handleQuickLaunch(item.id)}
-              className="p-3 rounded-xl border border-[#E8E8E5] bg-white shadow-sm hover:bg-white hover:border-brand-electric text-left transition-all group flex flex-col justify-between"
+              className="p-3 rounded-xl border border-[#E4E7ED] bg-white shadow-sm hover:bg-white hover:border-brand-electric text-left transition-all group flex flex-col justify-between"
             >
               <div>
-                <span className="text-xs font-medium text-[#111111] group-hover:text-brand-electric-bright transition-colors block">
+                <span className="text-xs font-medium text-[#0b132b] group-hover:text-brand-electric-bright transition-colors block">
                   {item.label}
                 </span>
                 <span className="text-[10px] text-[#9A9A95] line-clamp-1 block mt-0.5">{item.desc}</span>
@@ -240,10 +240,10 @@ export function TemplateLibraryClient({
       </div>
 
       {/* ─── RECENT & SAVED DOCUMENTS LEDGER ─────────────────────────────── */}
-      <div className="rounded-2xl border border-[#E8E8E5] bg-white shadow-sm p-5 space-y-4">
+      <div className="rounded-2xl border border-[#E4E7ED] bg-white shadow-sm p-5 space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-center gap-2">
-            <h3 className="text-xs font-semibold text-[#111111] uppercase tracking-wider">
+            <h3 className="text-xs font-semibold text-[#0b132b] uppercase tracking-wider">
               My Business Documents ({documents.length})
             </h3>
           </div>
@@ -254,7 +254,7 @@ export function TemplateLibraryClient({
               className={`px-2.5 py-1 rounded-lg text-[11px] transition-colors ${
                 docFilter === 'ALL'
                   ? 'bg-brand-electric text-white font-medium'
-                  : 'text-[#6D6D68] hover:text-white bg-[#FAFAF8] border border-[#E8E8E5]'
+                  : 'text-[#566378] hover:text-white bg-[#FBFBFA] border border-[#E4E7ED]'
               }`}
             >
               All ({documents.length})
@@ -264,7 +264,7 @@ export function TemplateLibraryClient({
               className={`px-2.5 py-1 rounded-lg text-[11px] transition-colors ${
                 docFilter === 'DRAFT'
                   ? 'bg-amber-500 text-brand-void font-medium'
-                  : 'text-[#6D6D68] hover:text-white bg-[#FAFAF8] border border-[#E8E8E5]'
+                  : 'text-[#566378] hover:text-white bg-[#FBFBFA] border border-[#E4E7ED]'
               }`}
             >
               Drafts ({documents.filter((d) => d.status === 'DRAFT').length})
@@ -274,7 +274,7 @@ export function TemplateLibraryClient({
               className={`px-2.5 py-1 rounded-lg text-[11px] transition-colors ${
                 docFilter === 'COMPLETED'
                   ? 'bg-emerald-500 text-brand-void font-medium'
-                  : 'text-[#6D6D68] hover:text-white bg-[#FAFAF8] border border-[#E8E8E5]'
+                  : 'text-[#566378] hover:text-white bg-[#FBFBFA] border border-[#E4E7ED]'
               }`}
             >
               Completed ({documents.filter((d) => d.status === 'COMPLETED' || d.status === 'SIGNED').length})
@@ -283,7 +283,7 @@ export function TemplateLibraryClient({
         </div>
 
         {filteredDocs.length === 0 ? (
-          <div className="p-8 text-center text-[#9A9A95] space-y-2 border border-[#E8E8E5] rounded-xl bg-[#FAFAF8]">
+          <div className="p-8 text-center text-[#9A9A95] space-y-2 border border-[#E4E7ED] rounded-xl bg-[#FBFBFA]">
             <p className="text-xs">
               {docFilter === 'DRAFT'
                 ? 'No saved drafts. Start a new template below.'
@@ -297,7 +297,7 @@ export function TemplateLibraryClient({
             {filteredDocs.slice(0, 9).map((doc) => (
               <div
                 key={doc.id}
-                className="p-4 rounded-xl border border-[#E8E8E5] bg-[#FAFAF8] hover:border-brand-electric transition-all space-y-2.5 group flex flex-col justify-between"
+                className="p-4 rounded-xl border border-[#E4E7ED] bg-[#FBFBFA] hover:border-brand-electric transition-all space-y-2.5 group flex flex-col justify-between"
               >
                 <div className="space-y-1.5">
                   <div className="flex items-center justify-between">
@@ -306,7 +306,7 @@ export function TemplateLibraryClient({
                     </span>
                     <div className="flex items-center gap-1.5">
                       {doc.version && (
-                        <span className="text-[9.5px] px-1.5 py-0.2 rounded bg-white text-[#6D6D68] font-mono">
+                        <span className="text-[9.5px] px-1.5 py-0.2 rounded bg-white text-[#566378] font-mono">
                           v{doc.version}
                         </span>
                       )}
@@ -321,24 +321,24 @@ export function TemplateLibraryClient({
                       </span>
                     </div>
                   </div>
-                  <h4 className="text-xs font-medium text-[#111111] truncate">{doc.title}</h4>
-                  <p className="text-[10.5px] text-[#6D6D68] truncate">
+                  <h4 className="text-xs font-medium text-[#0b132b] truncate">{doc.title}</h4>
+                  <p className="text-[10.5px] text-[#566378] truncate">
                     {doc.client_name || 'Direct Customer'} {doc.site_name ? `· ${doc.site_name}` : ''}
                   </p>
                 </div>
 
-                <div className="pt-2 border-t border-[#E8E8E5] flex items-center justify-between text-xs">
+                <div className="pt-2 border-t border-[#E4E7ED] flex items-center justify-between text-xs">
                   <div className="flex items-center gap-2">
                     <button
                       onClick={() => handleEditDocument(doc)}
-                      className="text-[#6D6D68] hover:text-white inline-flex items-center gap-1 text-[11px]"
+                      className="text-[#566378] hover:text-white inline-flex items-center gap-1 text-[11px]"
                       title="Edit Document"
                     >
                       <Edit className="w-3 h-3" /> Edit
                     </button>
                     <button
                       onClick={() => handleDuplicateDocument(doc)}
-                      className="text-[#6D6D68] hover:text-white inline-flex items-center gap-1 text-[11px]"
+                      className="text-[#566378] hover:text-white inline-flex items-center gap-1 text-[11px]"
                       title="Duplicate Document"
                     >
                       <Copy className="w-3 h-3" /> Copy
@@ -364,10 +364,10 @@ export function TemplateLibraryClient({
       <div className="space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <h3 className="text-xs font-semibold text-[#111111] uppercase tracking-wider">
+            <h3 className="text-xs font-semibold text-[#0b132b] uppercase tracking-wider">
               Template Library Catalogue
             </h3>
-            <p className="text-[11px] text-[#6D6D68] font-light">
+            <p className="text-[11px] text-[#566378] font-light">
               Filter by safety suites, commercial agreements, statutory certificates, or specialist trades.
             </p>
           </div>
@@ -380,7 +380,7 @@ export function TemplateLibraryClient({
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search 50+ templates..."
-              className="w-full rounded-xl bg-white border border-[#E8E8E5] pl-8 pr-3 py-1.5 text-xs text-white placeholder-brand-mist/30 focus:border-brand-electric focus:outline-none"
+              className="w-full rounded-xl bg-white border border-[#E4E7ED] pl-8 pr-3 py-1.5 text-xs text-white placeholder-brand-mist/30 focus:border-brand-electric focus:outline-none"
             />
           </div>
         </div>
@@ -397,7 +397,7 @@ export function TemplateLibraryClient({
                 className={`flex items-center gap-1.5 px-3.5 py-2 rounded-xl transition-all whitespace-nowrap ${
                   isActive
                     ? 'bg-brand-electric text-white font-medium shadow-md shadow-brand-electric/20'
-                    : 'bg-white border border-[#E8E8E5] text-[#6D6D68] hover:bg-[#FAFAF8] hover:text-white'
+                    : 'bg-white border border-[#E4E7ED] text-[#566378] hover:bg-[#FBFBFA] hover:text-white'
                 }`}
               >
                 <Icon className="w-3.5 h-3.5" />
@@ -415,11 +415,11 @@ export function TemplateLibraryClient({
                 <ShieldCheck className="w-4 h-4" />
               </div>
               <div className="space-y-0.5">
-                <span className="font-semibold text-[#111111] block">
-                  Creating a Live RAMS for an EntireFM Work Order or Active Site?
+                <span className="font-semibold text-[#0b132b] block">
+                  Creating a Live RAMS for a TAFM Work Order or Active Site?
                 </span>
-                <p className="text-[11.5px] text-[#6D6D68] font-light">
-                  Use the 10-step RAMS Builder to generate job-specific packs with operative competency validation and EntireFM compliance sign-off.
+                <p className="text-[11.5px] text-[#566378] font-light">
+                  Use the 10-step RAMS Builder to generate job-specific packs with operative competency validation and TAFM compliance sign-off.
                 </p>
               </div>
             </div>
@@ -443,15 +443,15 @@ export function TemplateLibraryClient({
                 key={tpl.id}
                 className={`rounded-2xl border bg-white p-5 space-y-3 flex flex-col justify-between hover:bg-white transition-all group ${
                   isSafety
-                    ? 'border-[#E8E8E5] hover:border-brand-electric/80'
-                    : 'border-[#E8E8E5] hover:border-brand-electric/60'
+                    ? 'border-[#E4E7ED] hover:border-brand-electric/80'
+                    : 'border-[#E4E7ED] hover:border-brand-electric/60'
                 }`}
               >
                 <div className="space-y-2">
                   <div className="flex items-center justify-between">
                     <span
                       className={`text-[10px] uppercase font-bold tracking-wider ${
-                        isSafety ? 'text-brand-electric-bright flex items-center gap-1' : 'text-[#6D6D68]'
+                        isSafety ? 'text-brand-electric-bright flex items-center gap-1' : 'text-[#566378]'
                       }`}
                     >
                       {isSafety && <Shield className="w-3 h-3 text-brand-electric inline shrink-0" />}
@@ -459,13 +459,13 @@ export function TemplateLibraryClient({
                     </span>
                     <span className="text-[10px] text-[#9A9A95] font-mono">v{tpl.version}</span>
                   </div>
-                  <h3 className="text-sm font-medium text-[#111111] group-hover:text-brand-electric-bright transition-colors">
+                  <h3 className="text-sm font-medium text-[#0b132b] group-hover:text-brand-electric-bright transition-colors">
                     {tpl.title}
                   </h3>
-                  <p className="text-xs text-[#6D6D68] leading-relaxed">{tpl.description}</p>
+                  <p className="text-xs text-[#566378] leading-relaxed">{tpl.description}</p>
                 </div>
 
-                <div className="pt-3 border-t border-[#E8E8E5] flex items-center justify-between gap-2">
+                <div className="pt-3 border-t border-[#E4E7ED] flex items-center justify-between gap-2">
                   <span className="text-[11px] text-[#9A9A95] shrink-0">
                     {tpl.sections.reduce((acc, s) => acc + s.fields.length, 0)} Fields
                   </span>
@@ -474,7 +474,7 @@ export function TemplateLibraryClient({
                     <div className="flex items-center gap-1.5">
                       <button
                         onClick={() => handleCreateDocument(tpl)}
-                        className="px-2.5 py-1.5 rounded-xl border border-[#E8E8E5] bg-[#FAFAF8] text-[#6D6D68] hover:text-white hover:border-brand-electric/50 text-xs font-normal transition-all flex items-center gap-1"
+                        className="px-2.5 py-1.5 rounded-xl border border-[#E4E7ED] bg-[#FBFBFA] text-[#566378] hover:text-white hover:border-brand-electric/50 text-xs font-normal transition-all flex items-center gap-1"
                         title="Edit as standalone company document"
                       >
                         <FileText className="w-3 h-3" />

@@ -117,8 +117,8 @@ export function TemplatePartnerNetwork({ route, content }: TemplateProps) {
           eyebrow="PARTNERSHIPS // PROPERTY PROFESSIONAL NETWORK"
           title="B2B Commercial Partnerships &amp; Managing Agent Frameworks"
           intro="We collaborate with commercial managing agents, chartered building surveyors, property developers, and asset managers to deliver transparent, engineering-led facilities management across UK property portfolios."
-          imageSrc="/images/editorial/entirefm-client-review-2000w.webp"
-          imageAlt="EntireFM commercial directors reviewing estate maintenance SLA performance with managing agent partners"
+          imageSrc="/images/tafm/tafm-ppm-asset-survey.jpg"
+          imageAlt="TAFM commercial directors reviewing estate maintenance SLA performance with managing agent partners"
           breadcrumbs={[
             { name: 'Home', url: '/' },
             { name: 'Partner Network', url: route.path },
@@ -127,7 +127,7 @@ export function TemplatePartnerNetwork({ route, content }: TemplateProps) {
           secondaryCta={{ label: 'Review Collaboration Models', href: '#models' }}
           serviceFacts={[
             { label: 'Governance', value: 'RICS Service Charge Aligned' },
-            { label: 'Reporting', value: 'EntireCAFM Portal Access' },
+            { label: 'Reporting', value: 'TAFM CAFM Portal Access' },
             { label: 'Coverage', value: 'National UK Estate Delivery' },
           ]}
         />
@@ -136,7 +136,7 @@ export function TemplatePartnerNetwork({ route, content }: TemplateProps) {
 
         {/* 2. VALUE PROPOSITION FOR PROPERTY PROFESSIONALS */}
         <SectorSnapshot
-          leadText="Partnering with EntireFM enhances property portfolio asset value, resolves landlord-tenant friction through clear compliance evidence, and provides total visibility over statutory obligations."
+          leadText="Partnering with TAFM enhances property portfolio asset value, resolves landlord-tenant friction through clear compliance evidence, and provides total visibility over statutory obligations."
           priorities={[
             { title: 'Commercial Managing Agents', subtitle: 'RICS service charge compliance, common-parts M&E, and tenant helpdesk', iconName: 'commercialBuildings' },
             { title: 'Building Surveyors & Consultancies', subtitle: 'Condition surveys, dilapidation remedials, and plant replacement execution', iconName: 'maintenanceTools' },
@@ -246,7 +246,7 @@ export function TemplatePartnerNetwork({ route, content }: TemplateProps) {
                 </div>
                 <h3 className="text-xl font-light text-emerald-900">Partnership Enquiry Logged</h3>
                 <p className="text-xs sm:text-sm text-emerald-800 max-w-lg mx-auto leading-relaxed">
-                  Thank you for reaching out to EntireFM. Your enquiry has been routed directly to our commercial partnerships team. We will review your portfolio requirements and arrange an introductory discussion.
+                  Thank you for reaching out to TAFM. Your enquiry has been routed directly to our commercial partnerships team. We will review your portfolio requirements and arrange an introductory discussion.
                 </p>
                 <div className="pt-3">
                   <button
@@ -409,7 +409,7 @@ export function TemplatePartnerNetwork({ route, content }: TemplateProps) {
                       className="mt-1 h-4 w-4 rounded border-slate-300 text-brand-pink focus:ring-brand-pink"
                     />
                     <span className="text-xs text-slate-600 leading-relaxed">
-                      I agree to EntireFM contacting me regarding commercial partnership opportunities in accordance with the{' '}
+                      I agree to TAFM contacting me regarding commercial partnership opportunities in accordance with the{' '}
                       <a href="/privacy-policy" className="text-brand-pink underline">
                         Privacy Policy
                       </a>.

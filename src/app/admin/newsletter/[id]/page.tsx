@@ -34,8 +34,8 @@ export default function CampaignComposerPage() {
     name: 'The FM Briefing — New Edition',
     subject: 'The FM Briefing: Maintenance & Compliance Intelligence',
     previewText: 'Practical facilities management intelligence without the noise.',
-    senderName: 'EntireFM Editorial Team',
-    replyTo: 'editorial@entirefm.com',
+    senderName: 'TAFM Editorial Team',
+    replyTo: 'editorial@tafm.co.uk',
     status: 'DRAFT',
     utmCampaign: '2026-briefing-custom',
     contentBlocks: [
@@ -44,7 +44,7 @@ export default function CampaignComposerPage() {
         type: 'OPENING_NOTE',
         eyebrow: 'EDITORIAL OVERVIEW',
         body: 'Welcome to this edition of The FM Briefing. Practical intelligence covering statutory testing obligations, mechanical plant care, and building technology.',
-        authorNote: 'EntireFM Technical Desk',
+        authorNote: 'TAFM Technical Desk',
       },
       {
         id: 'block-2',
@@ -197,7 +197,7 @@ export default function CampaignComposerPage() {
   }
 
   // Inline renderers — full template engine extracted to server module in future phase
-  const unsubUrl = 'https://www.entirefm.com/fm-briefing/unsubscribe?token=preview';
+  const unsubUrl = 'https://www.tafm.co.uk/fm-briefing/unsubscribe?token=preview';
   const blocks: any[] = campaign.contentBlocks || [];
   const renderedText = [
     campaign.name,
@@ -216,7 +216,7 @@ export default function CampaignComposerPage() {
   const renderBlock = (b: any): string => {
     if (b.type === 'heading' || b.heading) return `<h2 style="font-size:16px;font-weight:700;margin-top:16px">${b.heading || b.content || ''}</h2>`;
     if (b.type === 'body' || b.body) return `<p style="line-height:1.6;color:#374151">${(b.body || b.content || '').replace(/\n/g, '<br>')}</p>`;
-    if (b.type === 'cta' || b.linkUrl) return `<a href="${b.linkUrl || b.url || '#'}" style="display:inline-block;padding:10px 20px;background:#db2777;color:#fff;text-decoration:none;border-radius:4px;font-weight:600">${b.linkText || b.label || 'Read more'}</a>`;
+    if (b.type === 'cta' || b.linkUrl) return `<a href="${b.linkUrl || b.url || '#'}" style="display:inline-block;padding:10px 20px;background:#FF7A00;color:#fff;text-decoration:none;border-radius:4px;font-weight:600">${b.linkText || b.label || 'Read more'}</a>`;
     if (b.type === 'divider') return `<hr style="border:none;border-top:1px solid #e5e7eb;margin:16px 0">`;
     return `<p style="line-height:1.6;color:#374151">${b.body || b.content || ''}</p>`;
   };
@@ -233,7 +233,7 @@ export default function CampaignComposerPage() {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
             CAMPAIGN COMPOSER · THE FM BRIEFING
           </span>
           <h1 className="text-2xl font-extralight text-white mt-0.5">{campaign.name}</h1>
@@ -249,7 +249,7 @@ export default function CampaignComposerPage() {
           <button
             onClick={handleSave}
             disabled={saving}
-            className="text-xs bg-pink-600 hover:bg-pink-500 text-white px-4 py-2 rounded-lg font-light flex items-center gap-1.5 shadow-sm"
+            className="text-xs bg-brand-indigo hover:bg-brand-electric text-white px-4 py-2 rounded-lg font-light flex items-center gap-1.5 shadow-sm"
           >
             <Save className="h-3.5 w-3.5" /> {saving ? 'Saving...' : 'Save Draft'}
           </button>
@@ -352,7 +352,7 @@ export default function CampaignComposerPage() {
                   type="text"
                   value={campaign.utmCampaign}
                   onChange={(e) => setCampaign({ ...campaign, utmCampaign: e.target.value })}
-                  className="w-full bg-zinc-950 border border-zinc-800 rounded px-3 py-2 text-xs font-normal text-pink-400"
+                  className="w-full bg-zinc-950 border border-zinc-800 rounded px-3 py-2 text-xs font-normal text-brand-electric-bright"
                 />
               </div>
             </div>
@@ -367,7 +367,7 @@ export default function CampaignComposerPage() {
               </p>
               <input
                 type="email"
-                placeholder="test-recipient@entirefm.com"
+                placeholder="test-recipient@tafm.co.uk"
                 value={testEmail}
                 onChange={(e) => setTestEmail(e.target.value)}
                 className="w-full bg-zinc-950 border border-zinc-800 rounded px-3 py-2 text-xs text-white"
@@ -377,7 +377,7 @@ export default function CampaignComposerPage() {
                 disabled={testSending || !testEmail}
                 className="w-full bg-zinc-800 hover:bg-zinc-700 text-white text-xs font-normal py-2 px-3 rounded border border-zinc-700 flex items-center justify-center gap-1.5 disabled:opacity-50"
               >
-                <Send className="h-3.5 w-3.5 text-pink-400" />
+                <Send className="h-3.5 w-3.5 text-brand-electric-bright" />
                 {testSending ? 'Sending...' : 'Send Test'}
               </button>
             </div>
@@ -424,7 +424,7 @@ export default function CampaignComposerPage() {
                   className="bg-zinc-900 border border-zinc-800 rounded-xl p-5 space-y-3 relative group"
                 >
                   <div className="flex items-center justify-between border-b border-zinc-800 pb-2.5">
-                    <span className="text-[10px] uppercase px-2 py-0.5 rounded bg-zinc-800 text-pink-400 font-light">
+                    <span className="text-[10px] uppercase px-2 py-0.5 rounded bg-zinc-800 text-brand-electric-bright font-light">
                       {block.type}
                     </span>
                     <button
@@ -517,7 +517,7 @@ export default function CampaignComposerPage() {
               <button
                 onClick={() => setPreviewMode('desktop')}
                 className={`text-xs font-normal px-3 py-1 rounded ${
-                  previewMode === 'desktop' ? 'bg-pink-600 text-white' : 'text-zinc-400 hover:text-white'
+                  previewMode === 'desktop' ? 'bg-brand-indigo text-white' : 'text-zinc-400 hover:text-white'
                 }`}
               >
                 Desktop (600px)
@@ -525,7 +525,7 @@ export default function CampaignComposerPage() {
               <button
                 onClick={() => setPreviewMode('mobile')}
                 className={`text-xs font-normal px-3 py-1 rounded ${
-                  previewMode === 'mobile' ? 'bg-pink-600 text-white' : 'text-zinc-400 hover:text-white'
+                  previewMode === 'mobile' ? 'bg-brand-indigo text-white' : 'text-zinc-400 hover:text-white'
                 }`}
               >
                 Mobile (375px)
@@ -533,14 +533,14 @@ export default function CampaignComposerPage() {
               <button
                 onClick={() => setPreviewMode('text')}
                 className={`text-xs font-normal px-3 py-1 rounded ${
-                  previewMode === 'text' ? 'bg-pink-600 text-white' : 'text-zinc-400 hover:text-white'
+                  previewMode === 'text' ? 'bg-brand-indigo text-white' : 'text-zinc-400 hover:text-white'
                 }`}
               >
                 Plain Text
               </button>
             </div>
             <span className="text-xs text-zinc-500 font-normal">
-              Rendered with EntireFM Responsive Email Engine
+              Rendered with TAFM Responsive Email Engine
             </span>
           </div>
 

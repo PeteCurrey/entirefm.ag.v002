@@ -29,7 +29,7 @@ export default async function ImportHistoryPage() {
         </div>
         <Link
           href="/admin/platform/imports/new"
-          className="inline-flex items-center gap-2 rounded-[10px] bg-[#FF6B24] px-4 py-2 text-[13px] font-normal text-white hover:bg-[#E9540F] transition-colors shadow-sm shrink-0"
+          className="inline-flex items-center gap-2 rounded-[10px] bg-[#FF9440] px-4 py-2 text-[13px] font-normal text-white hover:bg-[#E9540F] transition-colors shadow-sm shrink-0"
         >
           <FileUp className="h-4 w-4" />
           New Import

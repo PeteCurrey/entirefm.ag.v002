@@ -44,15 +44,15 @@ export default function FindWorkContractorPage() {
               serviceType: 'Contractor Commercial Work Procurement & Network Integration',
               provider: {
                 '@type': 'Organization',
-                name: 'EntireFM',
-                url: 'https://www.entirefm.com',
+                name: 'TAFM',
+                url: 'https://www.tafm.co.uk',
               },
               offers: {
                 '@type': 'Offer',
                 price: '95',
                 priceCurrency: 'GBP',
                 description: 'Annual Contractor Network Membership (£95+VAT/year)',
-                url: 'https://www.entirefm.com/contractors/join',
+                url: 'https://www.tafm.co.uk/contractors/join',
               },
             }),
           }}
@@ -90,7 +90,7 @@ export default function FindWorkContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs">
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 flex flex-col justify-between">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 flex flex-col justify-between">
                 <div className="space-y-2.5">
                   <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold font-mono">
                     01
@@ -105,7 +105,7 @@ export default function FindWorkContractorPage() {
                 </div>
               </div>
 
-              <div className="p-6 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-3 flex flex-col justify-between">
+              <div className="p-6 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-3 flex flex-col justify-between">
                 <div className="space-y-2.5">
                   <div className="w-8 h-8 rounded-sm bg-slate-900 text-white flex items-center justify-center font-bold font-mono">
                     02
@@ -120,17 +120,17 @@ export default function FindWorkContractorPage() {
                 </div>
               </div>
 
-              <div className="p-6 bg-white border-2 border-[#EA580C] rounded-sm space-y-3 flex flex-col justify-between shadow-xs">
+              <div className="p-6 bg-white border-2 border-[#FF7A00] rounded-sm space-y-3 flex flex-col justify-between shadow-xs">
                 <div className="space-y-2.5">
-                  <div className="w-8 h-8 rounded-sm bg-[#EA580C] text-white flex items-center justify-center font-bold font-mono">
+                  <div className="w-8 h-8 rounded-sm bg-[#FF7A00] text-white flex items-center justify-center font-bold font-mono">
                     03
                   </div>
                   <h3 className="text-base font-semibold text-slate-900">Approved FM Contractor Networks</h3>
                   <p className="text-slate-600 font-light leading-relaxed">
-                    Joining managed supplier panels like EntireFM. Undergo one pre-qualification process, activate your compliance vault, and be considered for ongoing planned maintenance packages and reactive call-outs across pre-scoped regional commercial estates.
+                    Joining managed supplier panels like TAFM. Undergo one pre-qualification process, activate your compliance vault, and be considered for ongoing planned maintenance packages and reactive call-outs across pre-scoped regional commercial estates.
                   </p>
                 </div>
-                <div className="pt-3 border-t border-slate-200 text-[#EA580C] font-semibold text-[11px]">
+                <div className="pt-3 border-t border-slate-200 text-[#FF7A00] font-semibold text-[11px]">
                   Recommended for regional trade SMEs
                 </div>
               </div>
@@ -145,7 +145,7 @@ export default function FindWorkContractorPage() {
               eyebrow="STRATEGY COMPARISON"
               title="Direct Tendering vs Joining an Approved Contractor Network"
               subtitle="Evaluate the commercial reality of how contractors secure facilities management work."
-              colAName="Approved Network (EntireFM)"
+              colAName="Approved Network (TAFM)"
               colBName="Traditional Direct Tendering"
               rows={[
                 {
@@ -179,7 +179,7 @@ export default function FindWorkContractorPage() {
           </div>
         </section>
 
-        {/* 4. HOW ENTIREFM MATCHES WORK */}
+        {/* 4. HOW TAFM MATCHES WORK */}
         <section className="py-20 sm:py-24 bg-white border-b border-slate-200">
           <div className="container-custom space-y-10">
             <div className="max-w-3xl space-y-3">
@@ -193,32 +193,32 @@ export default function FindWorkContractorPage() {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
-              <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
-                <span className="text-[10px] font-mono text-[#EA580C] font-semibold uppercase">CRITERION 1</span>
+              <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
+                <span className="text-[10px] font-mono text-[#FF7A00] font-semibold uppercase">CRITERION 1</span>
                 <h3 className="text-sm font-semibold text-slate-900">Trade Competence</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
                   Engineers must hold certified qualifications for the specific technical asset (e.g. F-Gas Cat 1 for chillers, 18th Edition for switchgear).
                 </p>
               </div>
 
-              <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
-                <span className="text-[10px] font-mono text-[#EA580C] font-semibold uppercase">CRITERION 2</span>
+              <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
+                <span className="text-[10px] font-mono text-[#FF7A00] font-semibold uppercase">CRITERION 2</span>
                 <h3 className="text-sm font-semibold text-slate-900">Geographic Proximity</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
                   Jobs are routed to contractors whose declared operating base and travel radius cover the client building, reducing travel costs.
                 </p>
               </div>
 
-              <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
-                <span className="text-[10px] font-mono text-[#EA580C] font-semibold uppercase">CRITERION 3</span>
+              <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
+                <span className="text-[10px] font-mono text-[#FF7A00] font-semibold uppercase">CRITERION 3</span>
                 <h3 className="text-sm font-semibold text-slate-900">Active Compliance</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
                   Only contractors with active, unexpired Public Liability insurances and current SSIP certificates in their Document Vault are dispatched.
                 </p>
               </div>
 
-              <div className="p-5 bg-[#FAFAF8] border border-slate-200 rounded-sm space-y-2">
-                <span className="text-[10px] font-mono text-[#EA580C] font-semibold uppercase">CRITERION 4</span>
+              <div className="p-5 bg-[#FBFBFA] border border-slate-200 rounded-sm space-y-2">
+                <span className="text-[10px] font-mono text-[#FF7A00] font-semibold uppercase">CRITERION 4</span>
                 <h3 className="text-sm font-semibold text-slate-900">SLA Track Record</h3>
                 <p className="text-slate-600 font-light leading-relaxed">
                   Contractors who consistently deliver punctual attendance, high-quality RAMS, and rapid digital closeout reports earn preferred status.
@@ -244,7 +244,7 @@ export default function FindWorkContractorPage() {
         <div className="container-custom">
           <ContractorConversionBanner
             eyebrow="READY TO ACCESS OPPORTUNITIES?"
-            title="Join the EntireFM Contractor Network"
+            title="Join the TAFM Contractor Network"
             description="Put your business forward for commercial facilities management contracts across your operating area. £95+VAT annual membership payable upon application submission."
             primaryCtaLabel="Apply to Join Network"
             primaryCtaHref="/contractors/join"

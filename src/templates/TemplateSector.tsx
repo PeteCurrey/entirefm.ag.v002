@@ -41,8 +41,8 @@ export function TemplateSector({ route, content }: TemplateProps) {
   // Sector content components with fallbacks preserving existing SEO data
   const faqs = content.faqs && content.faqs.length > 0 ? content.faqs : [
     {
-      question: `How does EntireFM structure facilities management for ${archetype.name} estates?`,
-      answer: `We deliver dedicated Hard and Soft FM structured around site-specific access windows, production schedules, or trading hours, backed by SFG20 preventative maintenance routines and complete digital compliance certification in EntireCAFM.`,
+      question: `How does TAFM structure facilities management for ${archetype.name} estates?`,
+      answer: `We deliver dedicated Hard and Soft FM structured around site-specific access windows, production schedules, or trading hours, backed by SFG20 preventative maintenance routines and complete digital compliance certification in TAFM CAFM.`,
     },
     {
       question: 'How do you handle out-of-hours or emergency breakdowns?',
@@ -50,7 +50,7 @@ export function TemplateSector({ route, content }: TemplateProps) {
     },
     {
       question: 'Can you consolidate existing multi-supplier contracts into a single agreement?',
-      answer: 'Yes. EntireFM acts as a single-source facilities management partner, self-delivering core M&E, HVAC, building maintenance, and cleaning under one consolidated SLA and transparent monthly reporting framework.',
+      answer: 'Yes. TAFM acts as a single-source facilities management partner, self-delivering core M&E, HVAC, building maintenance, and cleaning under one consolidated SLA and transparent monthly reporting framework.',
     },
   ];
 
@@ -121,7 +121,7 @@ export function TemplateSector({ route, content }: TemplateProps) {
           steps={archetype.operatingSteps}
         />
 
-        {/* 8. ENTIRECAFM DIGITAL PLATFORM SHOWCASE (Real Product Interface) */}
+        {/* 8. TAFM CAFM DIGITAL PLATFORM SHOWCASE (Real Product Interface) */}
         <SectorCAFMShowcase
           eyebrow={archetype.technologyFocus.badge}
           headline={archetype.technologyFocus.title}

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM REAL-WORLD EVENT PRESENCE & NETWORKING STORE
+ * TAFM REAL-WORLD EVENT PRESENCE & NETWORKING STORE
  * ========================================================
  * Manages authentic member RSVPs and peer-to-peer networking
  * for industry conferences, exhibitions, and symposia.
@@ -51,10 +51,10 @@ export const CANONICAL_FEATURED_EVENTS: Record<string, EventDetails> = {
     description:
       'The UK’s premier autumn operational facilities and estates management exhibition. Covering statutory building safety, Golden Thread duty holder compliance, HVAC decarbonisation, and commercial CAFM automation.',
     officialUrl: 'https://www.businessdesigncentre.co.uk',
-    standNumber: 'EntireFM Operational Stand B14',
+    standNumber: 'TAFM Operational Stand B14',
     topics: ['Building Safety Act', 'Golden Thread', 'Hard FM & M&E', 'Decarbonisation', 'CAFM Telemetry'],
     entireFmPresenceNote:
-      'EntireFM engineering leads will be attending and hosting practitioner coffee meetups across both days.',
+      'TAFM engineering leads will be attending and hosting practitioner coffee meetups across both days.',
   },
 };
 

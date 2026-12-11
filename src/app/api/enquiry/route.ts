@@ -196,7 +196,7 @@ export async function POST(request: Request) {
             'Content-Type': 'application/json',
           },
           body: JSON.stringify({
-            from: 'EntireFM Commercial Portal <enquiries@entirefm.com>',
+            from: 'TAFM Commercial Portal <enquiries@tafm.co.uk>',
             to: [leadDeliveryEmail],
             reply_to: safeReplyTo,
             subject: data.drone_brief
@@ -205,7 +205,7 @@ export async function POST(request: Request) {
             html: `
               <h2>${data.drone_brief ? 'New Drone Inspection Brief Received' : 'New Commercial Enquiry / Proposal Request'}</h2>
               <p><strong>Enquiry ID:</strong> ${enquiryId}</p>
-              ${data.drone_brief ? `<p><strong>Drone Brief Ref:</strong> ${data.drone_brief.referenceNumber || 'N/A'} (Priority: <span style="color:#d946ef;font-weight:bold;">${data.drone_brief.leadPriority || 'HIGH'}</span>)</p>` : ''}
+              ${data.drone_brief ? `<p><strong>Drone Brief Ref:</strong> ${data.drone_brief.referenceNumber || 'N/A'} (Priority: <span style="color:#B35000;font-weight:bold;">${data.drone_brief.leadPriority || 'HIGH'}</span>)</p>` : ''}
               <hr />
               <h3>Contact Details</h3>
               <p><strong>Name:</strong> ${cleanName}</p>
@@ -217,7 +217,7 @@ export async function POST(request: Request) {
               <p><strong>Service:</strong> ${cleanService}</p>
               <p><strong>Location:</strong> ${cleanLocation}</p>
               <p><strong>Message / Scope:</strong></p>
-              <blockquote style="background:#f4f4f4;padding:12px;border-left:4px solid #2563eb;white-space:pre-wrap;">
+              <blockquote style="background:#f4f4f4;padding:12px;border-left:4px solid #ff7a00;white-space:pre-wrap;">
                 ${cleanMessage}
               </blockquote>
               <hr />

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CAFM FIELD OPERATIONS & MOBILE EXECUTION DOMAIN (PHASE 6 & 6R)
+ * TAFM CAFM FIELD OPERATIONS & MOBILE EXECUTION DOMAIN (PHASE 6 & 6R)
  * =======================================================================
  * Production-hardened field operations store connecting awarded supplier organisations
  * to mobile field operatives attending client sites.
@@ -494,7 +494,7 @@ class MemoryFieldOperationsStore {
           coordinates: { lat: 52.4862, lng: -1.8904 },
           parking_instructions: 'Contractor bays 4-6 at rear of building. Code 4892#.',
           loading_instructions: 'Goods lift available via basement entrance B.',
-          reception_procedure: 'Present EntireFM digital credentials at main security desk.',
+          reception_procedure: 'Present TAFM digital credentials at main security desk.',
           access_telephone: '0121 496 0192',
           opening_hours: '07:00 - 19:00 Mon-Fri',
           known_hazards: [
@@ -521,9 +521,9 @@ class MemoryFieldOperationsStore {
         rams: {
           required: true,
           rams_id: 'RAMS-HVAC-2026-01',
-          title: 'EntireFM Standard HVAC Chiller & AHU Maintenance Method Statement',
+          title: 'TAFM Standard HVAC Chiller & AHU Maintenance Method Statement',
           version: 'v3.2',
-          approved_by: 'EntireFM H&S Director',
+          approved_by: 'TAFM H&S Director',
           must_acknowledge: true,
           acknowledged: false,
         },
@@ -891,7 +891,7 @@ export async function acknowledgeVisit(
   }
 
   if (visit.is_cancelled) {
-    return { success: false, error: 'This work order has been cancelled by EntireFM Operations.' };
+    return { success: false, error: 'This work order has been cancelled by TAFM Operations.' };
   }
 
   if (decision === 'ACCEPT') {
@@ -949,7 +949,7 @@ export async function startJourney(
   }
 
   if (visit.is_cancelled) {
-    return { success: false, error: 'This work order has been cancelled by EntireFM Operations.' };
+    return { success: false, error: 'This work order has been cancelled by TAFM Operations.' };
   }
 
   const now = new Date().toISOString();
@@ -997,7 +997,7 @@ export async function recordVisitArrival(
   }
 
   if (visit.is_cancelled) {
-    return { success: false, error: 'This work order has been cancelled by EntireFM Operations.' };
+    return { success: false, error: 'This work order has been cancelled by TAFM Operations.' };
   }
 
   // Idempotency: If already arrived, do not overwrite timestamp or generate duplicate events
@@ -1060,7 +1060,7 @@ export async function startWork(
   if (visit.is_cancelled) {
     return {
       success: false,
-      error: 'This work order has been cancelled by EntireFM Operations. Contact Helpdesk if work has already commenced.',
+      error: 'This work order has been cancelled by TAFM Operations. Contact Helpdesk if work has already commenced.',
     };
   }
 
@@ -1128,7 +1128,7 @@ export async function updatePpmTask(
   }
 
   if (visit.is_cancelled) {
-    return { success: false, error: 'This work order has been cancelled by EntireFM Operations.' };
+    return { success: false, error: 'This work order has been cancelled by TAFM Operations.' };
   }
 
   const taskIndex = visit.ppm_tasks.findIndex((t) => t.id === taskId);
@@ -1523,7 +1523,7 @@ export async function submitDigitalServiceReport(
 }
 
 /**
- * EntireFM Operations: Validates Service Report or Requests Correction
+ * TAFM Operations: Validates Service Report or Requests Correction
  */
 export async function validateServiceReport(
   visitId: string,
@@ -1635,12 +1635,12 @@ export async function recordVisitNoAccess(
 }
 
 /**
- * EntireFM Operations: Cancels a Work Order / Visit
+ * TAFM Operations: Cancels a Work Order / Visit
  */
 export async function cancelVisit(
   visitId: string,
   reason: string,
-  cancelledBy: string = 'EntireFM Operations Controller'
+  cancelledBy: string = 'TAFM Operations Controller'
 ): Promise<{ success: boolean; visit?: FieldVisitRecord; error?: string }> {
   const visit = fieldOperationsStore.visits.get(visitId);
   if (!visit) return { success: false, error: 'Visit not found' };
@@ -1667,7 +1667,7 @@ export async function cancelVisit(
 
 /**
  * Client-Safe Milestone Mapper
- * Strips internal contractor margins, buy rates, dispute notes, and internal EntireFM chatter.
+ * Strips internal contractor margins, buy rates, dispute notes, and internal TAFM chatter.
  */
 export function mapToClientSafeMilestone(visit: FieldVisitRecord): {
   work_order_number: string;
@@ -1710,11 +1710,11 @@ export function mapToClientSafeMilestone(visit: FieldVisitRecord): {
       break;
     case 'CORRECTION_REQUIRED':
       client_milestone = 'Work Completed — In Review';
-      public_status_notes = 'Under technical review with EntireFM operations team.';
+      public_status_notes = 'Under technical review with TAFM operations team.';
       break;
     case 'VALIDATED':
       client_milestone = 'Completed & Validated';
-      public_status_notes = 'Service report verified and signed off by EntireFM Operations.';
+      public_status_notes = 'Service report verified and signed off by TAFM Operations.';
       break;
     case 'CANCELLED':
       client_milestone = 'Cancelled';
@@ -1768,13 +1768,13 @@ export async function generateServiceReportDocument(
 
   const report = visit.service_report;
   const document = {
-    document_title: 'EntireFM Digital Field Service Report',
+    document_title: 'TAFM Digital Field Service Report',
     report_reference: report.report_number,
     revision: report.revision_number,
     generated_at: new Date().toISOString(),
     status: report.validation_status,
     header: {
-      brand: 'EntireFM Facilities Management',
+      brand: 'TAFM Facilities Management',
       client_name: report.client_name,
       contract_ref: visit.job_pack.client.contract_ref,
       supplier_organisation: 'Apex Thermal & Climate Engineering Ltd',

@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { listBlogPosts, saveBlogPost } from '@/server/blog/posts';
+import { getCurrentSession, requireAdminSession } from '@/server/identity';
 
 export async function GET(req: Request) {
   try {
@@ -18,6 +19,17 @@ export async function GET(req: Request) {
 }
 
 export async function POST(req: Request) {
+  // Defence in depth: this endpoint performs outward-facing / publishing actions.
+  // The middleware gates /api/admin/*, but never rely on that alone here.
+  try {
+    requireAdminSession(await getCurrentSession());
+  } catch {
+    return NextResponse.json(
+      { error: 'Forbidden: TAFM internal operations staff only' },
+      { status: 403 }
+    );
+  }
+
   try {
     const body = await req.json();
     const post = await saveBlogPost(body, 'admin');

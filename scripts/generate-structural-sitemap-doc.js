@@ -50,7 +50,7 @@ for (const r of registry.routes) {
   }
 }
 
-let doc = `# ENTIREFM — FINAL STRUCTURAL SITEMAP
+let doc = `# TAFM — FINAL STRUCTURAL SITEMAP
 ## Complete Unified Estate Architecture (233 Retained 200 Routes + ${redirects.totalRedirects} Approved 301 Redirects)
 
 **Generated:** 2026-08-22 19:18:00 UTC  
@@ -100,7 +100,7 @@ for (const r of redirects.redirects.slice(0, 30)) {
   doc += `| \`${r.source}\` | \`${r.destination}\` | \`${r.statusCode}\` | ${r.reason} |\n`;
 }
 
-doc += `\n*Full manifest containing all ${redirects.totalRedirects} redirects recorded in [\`/config/production-redirects.json\`](file:///Users/petercurrey/Desktop/Websites/EntireFM.AG.V002/config/production-redirects.json).*\n`;
+doc += `\n*Full manifest containing all ${redirects.totalRedirects} redirects recorded in [\`/config/production-redirects.json\`](file:///Users/petercurrey/Desktop/Websites/TAFM.AG.V002/config/production-redirects.json).*\n`;
 
 const outPath = path.join(repoRoot, 'docs', 'seo-rebuild', 'FINAL-STRUCTURAL-SITEMAP.md');
 fs.writeFileSync(outPath, doc);

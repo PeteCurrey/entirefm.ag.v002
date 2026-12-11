@@ -181,7 +181,7 @@ export function TemplateRoomLive({ slug }: { slug: string }) {
                         <span className="text-xs font-bold text-white">{msg.authorName}</span>
                         {msg.isEntireFMOfficial && (
                           <span className="px-1.5 py-0.2 rounded bg-brand-electric/20 text-brand-electric text-[9px] font-bold border border-brand-electric/40">
-                            EntireFM
+                            TAFM
                           </span>
                         )}
                         {msg.authorBadge && !msg.isEntireFMOfficial && (

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { listServiceRequests, createServiceRequest } from '@/server/work';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export async function GET(request: NextRequest) {
   try {
@@ -8,11 +9,15 @@ export async function GET(request: NextRequest) {
     if (!session) {
       return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'operations:read');
+    if (permissionDenied) return permissionDenied;
+
     const { searchParams } = new URL(request.url);
     const status = (searchParams.get('status') as any) || undefined;
     const priority = (searchParams.get('priority') as any) || undefined;
     const siteId = searchParams.get('siteId') || undefined;
-    const requests = await listServiceRequests({ status, priority, siteId });
+    const requests = await listServiceRequests({ scope: session, status, priority, siteId });
     return NextResponse.json({ success: true, requests });
   } catch (error: any) {
     return NextResponse.json({ success: false, error: error.message }, { status: 500 });
@@ -25,6 +30,9 @@ export async function POST(request: NextRequest) {
     if (!session) {
       return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'service_request:update');
+    if (permissionDenied) return permissionDenied;
 
     const body = await request.json();
     const {
@@ -54,7 +62,7 @@ export async function POST(request: NextRequest) {
     let resolvedSiteId = site_id;
     if (!resolvedSiteId) {
       const { listSites } = await import('@/server/estate');
-      const sites = await listSites({ limit: 1 } as any);
+      const sites = await listSites({ scope: session, limit: 1 } as any);
       resolvedSiteId = sites[0]?.id;
     }
 

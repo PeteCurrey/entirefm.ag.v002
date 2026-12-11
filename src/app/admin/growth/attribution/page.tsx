@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { listExtendedLeads } from '@/server/growth/store';
 import { Layers, ArrowRight, CheckCircle2, TrendingUp } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Attribution Models | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Attribution Models | TAFM Admin' };
 
 export default async function AttributionModelsPage() {
   const { leads } = await listExtendedLeads({ limit: 200, excludeSpam: true });
@@ -31,7 +31,7 @@ export default async function AttributionModelsPage() {
     <main className="p-6 max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <span className="text-[10px] uppercase text-pink-400 font-light">
+          <span className="text-[10px] uppercase text-brand-electric-bright font-light">
             MULTI-TOUCH ATTRIBUTION · NO SINGLE-TOUCH BIAS
           </span>
           <h1 className="text-2xl font-extralight text-white mt-1">Multi-Touch Attribution Intelligence</h1>
@@ -51,11 +51,11 @@ export default async function AttributionModelsPage() {
         {/* Model 1: First Touch */}
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5 space-y-4">
           <div>
-            <h3 className="text-sm font-normal text-pink-400 uppercase tracking-wider">
+            <h3 className="text-sm font-normal text-brand-electric-bright uppercase tracking-wider">
               1. First Touch (Acquisition)
             </h3>
             <p className="text-[11px] text-zinc-400 mt-0.5">
-              Initial landing pages that brought prospects into the EntireFM ecosystem.
+              Initial landing pages that brought prospects into the TAFM ecosystem.
             </p>
           </div>
 
@@ -66,7 +66,7 @@ export default async function AttributionModelsPage() {
               {topFirst.map(([path, count]) => (
                 <div key={path} className="p-2.5 bg-zinc-950 border border-zinc-800 rounded text-xs flex justify-between">
                   <span className="font-normal text-zinc-300 truncate max-w-[200px]">{path}</span>
-                  <span className="font-light text-pink-400">{count} leads</span>
+                  <span className="font-light text-brand-electric-bright">{count} leads</span>
                 </div>
               ))}
             </div>
@@ -76,7 +76,7 @@ export default async function AttributionModelsPage() {
         {/* Model 2: Assisted Content */}
         <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5 space-y-4">
           <div>
-            <h3 className="text-sm font-normal text-purple-400 uppercase tracking-wider">
+            <h3 className="text-sm font-normal text-brand-electric-bright uppercase tracking-wider">
               2. Assisted Content (Influence)
             </h3>
             <p className="text-[11px] text-zinc-400 mt-0.5">
@@ -91,7 +91,7 @@ export default async function AttributionModelsPage() {
               {topAssisted.map(([path, count]) => (
                 <div key={path} className="p-2.5 bg-zinc-950 border border-zinc-800 rounded text-xs flex justify-between">
                   <span className="font-normal text-zinc-300 truncate max-w-[200px]">{path}</span>
-                  <span className="font-light text-purple-400">{count} assists</span>
+                  <span className="font-light text-brand-electric-bright">{count} assists</span>
                 </div>
               ))}
             </div>

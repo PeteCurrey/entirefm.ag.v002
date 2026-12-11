@@ -1,7 +1,7 @@
-# ENTIREFM — SEO ESTATE STRENGTHENING & GEO REBUILD REPORT
+# TAFM — SEO ESTATE STRENGTHENING & GEO REBUILD REPORT
 ## Production Quality Audit & Technical SEO Scorecard
 
-**Audited Domain:** `https://www.entirefm.com`  
+**Audited Domain:** `https://www.tafm.co.uk`  
 **Timestamp:** 2026-08-23T17:52:31.908Z  
 **Scope:** Complete Rebuild of Geographic Landing Pages to Homepage Visual Quality & Site-wide Technical Parity  
 **Governing Principle:** The historic Wix URL estate is the non-negotiable floor of the rebuild.
@@ -35,7 +35,7 @@
 
 ## GEO LANDING PAGE ARCHITECTURE & SECTIONAL UPGRADE
 
-Every geographic landing page has been elevated from a basic text page to a commercial landing page matching the visual quality, spacing, and rhythm of the EntireFM homepage.
+Every geographic landing page has been elevated from a basic text page to a commercial landing page matching the visual quality, spacing, and rhythm of the TAFM homepage.
 
 ### 13 Standard Sections on Every Geographic Landing Page:
 1. **Location-Specific Hero (`PageHero`):** Branded city photography, breadcrumbs, pink/magenta accents, and 3 bespoke facts.
@@ -47,10 +47,10 @@ Every geographic landing page has been elevated from a basic text page to a comm
 7. **Specialist Services (`HorizontalRail`):** Sideways-scrolling capability rail featuring M&E, HVAC, fixed wire testing, and asset surveys.
 8. **Nearby Areas / Service Coverage (`LocationCoverageGrid`):** Commercial districts grid with regional connectivity corridors.
 9. **Accreditations & Compliance (`AccreditationRail`):** Statutory compliance standards (SFG20, CIBSE, BS 5839, L8 Legionella).
-10. **Why Businesses in [Location] Use EntireFM (`WhyChooseLocationGrid`):** 4 glass value-proposition cards.
+10. **Why Businesses in [Location] Use TAFM (`WhyChooseLocationGrid`):** 4 glass value-proposition cards.
 11. **Location-Specific FAQ (`FAQAccordion`):** Server-rendered bespoke questions and answers.
 12. **Location-Specific Conversion Section (`ProposalSection`):** Customized B2B proposal form and phone contact.
-13. **Related Location / Service Directory (`RelatedLinks`):** Contextual internal links across the EntireFM estate.
+13. **Related Location / Service Directory (`RelatedLinks`):** Contextual internal links across the TAFM estate.
 
 ---
 
@@ -93,8 +93,8 @@ Every city card features an active status badge, commercial description, and dir
 
 1. **Robots.txt:** Clean `Allow: /` for Googlebot; no global crawl blocks.
 2. **Meta Robots:** 100% `index, follow` across all 260 production routes.
-3. **Canonicals:** 100% self-referencing on `https://www.entirefm.com{path}` with zero wrong-host derivations.
-4. **Sitemaps:** `https://www.entirefm.com/sitemap.xml` index linking to 11 child sitemaps containing all 260 routes.
+3. **Canonicals:** 100% self-referencing on `https://www.tafm.co.uk{path}` with zero wrong-host derivations.
+4. **Sitemaps:** `https://www.tafm.co.uk/sitemap.xml` index linking to 11 child sitemaps containing all 260 routes.
 5. **Schema:** Server-rendered JSON-LD structured data on all pages.
 
 ---

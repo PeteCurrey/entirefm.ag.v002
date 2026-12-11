@@ -177,7 +177,7 @@ export function VisualCapabilityExperience({
                     </Link>
                   ) : (
                     <div className="text-[11px] font-normal text-slate-400">
-                      EntireFM Certified Delivery
+                      TAFM Certified Delivery
                     </div>
                   )}
                 </div>

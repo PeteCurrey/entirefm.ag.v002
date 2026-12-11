@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CEO COMMAND — PHASE 0I SEAL TEST SUITE
+ * TAFM CEO COMMAND — PHASE 0I SEAL TEST SUITE
  * ================================================
  * Covers all 37-item completion gate from the Phase 0I hardening spec.
  *

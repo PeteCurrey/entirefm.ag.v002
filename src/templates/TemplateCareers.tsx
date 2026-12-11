@@ -91,11 +91,11 @@ export function TemplateCareers({ route, content }: TemplateProps) {
       <main id="main" className="flex-grow">
         {/* 1. CINEMATIC HERO */}
         <ServiceHero
-          eyebrow="CAREERS // ENTIREFM ENGINEERING"
+          eyebrow="CAREERS // TAFM ENGINEERING"
           title="Engineering Careers Built on High Standards &amp; Professional Pride"
           intro="Join a national facilities engineering company that values technical competence, direct delivery, modern vehicle tooling, and continuous certified development."
-          imageSrc="/images/editorial/entirefm-engineers-office-testing-2000w.webp"
-          imageAlt="EntireFM certified mobile engineers reviewing electrical test telemetry"
+          imageSrc="/images/tafm/tafm-ppm-asset-survey.jpg"
+          imageAlt="TAFM certified mobile engineers reviewing electrical test telemetry"
           breadcrumbs={[
             { name: 'Home', url: '/' },
             { name: 'Careers & Vacancies', url: route.path },
@@ -113,11 +113,11 @@ export function TemplateCareers({ route, content }: TemplateProps) {
 
         {/* 2. CULTURE & VALUES STRIP */}
         <SectorSnapshot
-          leadText="EntireFM empowers qualified technicians and facilities managers with the autonomy, technology, and career support required to deliver true engineering excellence."
+          leadText="TAFM empowers qualified technicians and facilities managers with the autonomy, technology, and career support required to deliver true engineering excellence."
           priorities={[
             { title: 'Modern Fleet & Tooling', subtitle: 'Fully equipped vehicles, high-spec diagnostic gear, and quality PPE', iconName: 'maintenanceTools' },
             { title: 'Funded Industry CPD', subtitle: 'Company-sponsored Gas Safe, NICEIC, F-Gas Category 1 & IOSH training', iconName: 'operationalExcellence' },
-            { title: 'EntireCAFM Digital App', subtitle: 'Clean mobile workflows removing paper bureaucracy and duplicate admin', iconName: 'dataInsights' },
+            { title: 'TAFM CAFM Digital App', subtitle: 'Clean mobile workflows removing paper bureaucracy and duplicate admin', iconName: 'dataInsights' },
             { title: 'Fair Roster & Overtime', subtitle: 'Agreed standby allowances, transparent overtime, and work-life balance', iconName: 'twentyFourSevenOps' },
           ]}
         />
@@ -238,7 +238,7 @@ export function TemplateCareers({ route, content }: TemplateProps) {
                 </div>
                 <h3 className="text-lg font-light text-emerald-900">Application Received</h3>
                 <p className="text-xs sm:text-sm text-emerald-800 max-w-md mx-auto leading-relaxed">
-                  Thank you for applying to EntireFM. Our operations and recruitment team will review your qualifications and contact you regarding the next stage.
+                  Thank you for applying to TAFM. Our operations and recruitment team will review your qualifications and contact you regarding the next stage.
                 </p>
                 <div className="pt-2">
                   <button
@@ -391,7 +391,7 @@ export function TemplateCareers({ route, content }: TemplateProps) {
                       className="mt-1 h-4 w-4 rounded border-slate-300 text-brand-pink focus:ring-brand-pink"
                     />
                     <span className="text-xs text-slate-600 leading-relaxed">
-                      I consent to EntireFM holding my contact details and application details for recruitment purposes in accordance with the{' '}
+                      I consent to TAFM holding my contact details and application details for recruitment purposes in accordance with the{' '}
                       <a href="/privacy-policy" className="text-brand-pink underline">
                         Privacy Policy
                       </a>.

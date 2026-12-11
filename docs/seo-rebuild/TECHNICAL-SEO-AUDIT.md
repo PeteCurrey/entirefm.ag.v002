@@ -1,5 +1,5 @@
 # TECHNICAL SEO AUDIT & QUALITY SCORECARD
-## EntireFM SEO Recovery Rebuild — Phase 05
+## TAFM SEO Recovery Rebuild — Phase 05
 **Generated:** 2026-08-22  
 **Status:** 100% Technical Audit Pass (Staging Pre-flight)
 

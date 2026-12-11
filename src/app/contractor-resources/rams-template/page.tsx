@@ -11,7 +11,7 @@ import { generateRouteMetadata } from "@/lib/metadata/generate-metadata";
 import { Download, FileText, CheckCircle2, ShieldCheck, ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = generateRouteMetadata("/contractor-resources/rams-template", {
-  title: "Free RAMS Template UK: Risk Assessment & Method Statement | EntireFM",
+  title: "Free RAMS Template UK: Risk Assessment & Method Statement | TAFM",
   description:
     "Free, professional 11-section RAMS template for UK contractors. Structured for commercial facilities management, M&E, and building services work.",
 });
@@ -22,7 +22,7 @@ const RAMS_SECTIONS: TemplateSection[] = [
     title: "Project, Client & Site Information",
     purpose: "Establishes the administrative boundary, location, and key points of contact for the task.",
     fields: [
-      { label: "Principal Client / FM Provider", description: "Name of client or managing FM company (e.g. EntireFM Facilities Management)." },
+      { label: "Principal Client / FM Provider", description: "Name of client or managing FM company (e.g. TAFM Facilities Management)." },
       { label: "Site Address & Specific Location", description: "Exact physical building, floor, room, or plant area (e.g. 100 St Peter's Square, 4th Floor Plant Deck)." },
       { label: "Contractor Company Details", description: "Trading name, company registration number, address, and lead contact number." },
       { label: "Dates & Operating Hours", description: "Scheduled start date, completion date, and permitted working hours." },
@@ -142,9 +142,9 @@ const TEMPLATE_FAQS = [
       "Customise Sections 04 (Hazards), 05 (Controls), 07 (Plant/Equipment) and 08 (Method Sequence) for your specific trade discipline — for instance, adding LOTO and arc flash protocols for electrical work, or F-Gas cylinder handling and pressure testing for HVAC work.",
   },
   {
-    question: "Is it better to create Word RAMS or use the EntireFM Contractor Portal?",
+    question: "Is it better to create Word RAMS or use the TAFM Contractor Portal?",
     answer:
-      "While Word documents are common, they quickly become scattered, out-of-date, and difficult to cross-reference with operative qualifications and insurance expiries. The EntireFM Contractor Portal allows members to build RAMS directly inside their workspace, automatically linking valid insurance, trade cards, and work orders in one connected platform.",
+      "While Word documents are common, they quickly become scattered, out-of-date, and difficult to cross-reference with operative qualifications and insurance expiries. The TAFM Contractor Portal allows members to build RAMS directly inside their workspace, automatically linking valid insurance, trade cards, and work orders in one connected platform.",
   },
 ];
 
@@ -188,7 +188,7 @@ export default function RamsTemplatePage() {
             </div>
 
             <ContractorTemplateViewer
-              templateName="EntireFM Commercial Contractor RAMS Template"
+              templateName="TAFM Commercial Contractor RAMS Template"
               description="Standard Risk Assessment & Method Statement structure for commercial building maintenance, engineering, and specialist subcontractor delivery."
               version="2026.1 UK Commercial Standard"
               sections={RAMS_SECTIONS}
@@ -200,7 +200,7 @@ export default function RamsTemplatePage() {
         <div className="container-wide">
           <ContractorPortalCtaCard
             headline="Need more than a Word document?"
-            description="Keep your contractor documentation, compliance information, operative competency records, and live job work orders connected in one place with the EntireFM Contractor Platform (£95/yr)."
+            description="Keep your contractor documentation, compliance information, operative competency records, and live job work orders connected in one place with the TAFM Contractor Platform (£95/yr)."
             bulletPoints={[
               "Cloud RAMS builder with pre-configured risk controls and method steps",
               "Automated expiry tracking across public liability, Gas Safe, NICEIC and Refcom",

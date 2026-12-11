@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession, requireAdminSession } from '@/server/identity';
 import { listComplianceSources } from '@/server/compliance';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -13,6 +14,9 @@ export async function GET(req: NextRequest) {
   } catch (err: any) {
     return NextResponse.json({ error: err.message }, { status: 403 });
   }
+
+  const permissionDenied = denyWithoutPermission(session, 'compliance:rule_view');
+  if (permissionDenied) return permissionDenied;
 
   const { searchParams } = new URL(req.url);
   const status = searchParams.get('status') || undefined;

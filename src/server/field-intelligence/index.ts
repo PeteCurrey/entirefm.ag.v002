@@ -1,5 +1,5 @@
 /**
- * ENTIRECAFM FIELD INTELLIGENCE ENGINE (Phase 0G / Talk to Quote)
+ * TAFM CAFM FIELD INTELLIGENCE ENGINE (Phase 0G / Talk to Quote)
  * ===============================================================
  * Master AI orchestration layer for voice/text field survey,
  * multi-turn site dialogue, asset identification, scope structuring,
@@ -434,7 +434,7 @@ export class EntireCAFMFieldIntelligenceEngine {
     // Check if OpenAI key exists
     if (process.env.OPENAI_API_KEY) {
       try {
-        const systemPrompt = `You are the EntireCAFM Field Intelligence Engine.
+        const systemPrompt = `You are the TAFM CAFM Field Intelligence Engine.
 Your task is to extract structured FM entities from an on-site engineer's spoken notes.
 Extract:
 - clientName: string

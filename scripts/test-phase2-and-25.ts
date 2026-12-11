@@ -19,7 +19,7 @@ import { evaluateCandidateProvider } from '../src/server/supply-chain/index';
 
 async function runVerificationSuite() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM SUPPLIER LANDSCAPE & PARTNER NETWORK TEST SUITE    ');
+  console.log('  TAFM SUPPLIER LANDSCAPE & PARTNER NETWORK TEST SUITE    ');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   // Test 1: Save Supplier with duplicate check

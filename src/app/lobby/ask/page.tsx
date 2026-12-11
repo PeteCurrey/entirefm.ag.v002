@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import { TemplateAskLobby } from '@/templates/ask/TemplateAskLobby';
 
 export const metadata: Metadata = {
-  title: 'Ask The Lobby | Grounded FM Research Desk · EntireFM',
+  title: { absolute: 'Ask The Lobby | Grounded FM Research Desk · TAFM' },
   description: 'Grounded facilities management intelligence research desk: query UK building safety, statutory compliance, procurement tenders, and technical guidance with transparent citations.',
 };
 

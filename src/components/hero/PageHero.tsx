@@ -138,13 +138,13 @@ export function PageHero({
         className="absolute inset-0 -z-10"
         style={{
           background:
-            'linear-gradient(96deg, rgba(11,18,32,.95) 0%, rgba(11,18,32,.88) 34%, rgba(11,18,32,.58) 66%, rgba(11,18,32,.40) 100%)',
+            'linear-gradient(96deg, rgba(11,19,43,.95) 0%, rgba(11,19,43,.88) 34%, rgba(11,19,43,.58) 66%, rgba(11,19,43,.40) 100%)',
         }}
       />
       <div
         aria-hidden="true"
         className="absolute inset-x-0 bottom-0 -z-10 h-48"
-        style={{ background: 'linear-gradient(to top, rgba(11,18,32,.94), transparent)' }}
+        style={{ background: 'linear-gradient(to top, rgba(11,19,43,.94), transparent)' }}
       />
       <div aria-hidden="true" className="facet-rule pointer-events-none absolute inset-0 -z-10 opacity-40" />
 

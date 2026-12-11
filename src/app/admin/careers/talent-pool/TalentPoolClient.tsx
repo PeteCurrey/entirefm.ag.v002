@@ -88,7 +88,7 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
     const newNote = {
       id: `note-${Date.now()}`,
       authorName: 'Admin Recruiter',
-      authorEmail: 'admin@entirefm.com',
+      authorEmail: 'admin@tafm.co.uk',
       createdAt: new Date().toISOString(),
       content: noteContent.trim(),
     };
@@ -127,8 +127,8 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
               onClick={() => setInterestFilter(area)}
               className={`px-3 py-1.5 text-xs rounded transition-colors whitespace-nowrap ${
                 interestFilter === area
-                  ? 'bg-[#111111] text-white font-normal'
-                  : 'bg-white text-[#6D6D68] hover:text-[#111111] border border-[#E8E8E5]'
+                  ? 'bg-[#0b132b] text-white font-normal'
+                  : 'bg-white text-[#566378] hover:text-[#0b132b] border border-[#E4E7ED]'
               }`}
             >
               {area === 'ALL' ? 'All Disciplines' : area}
@@ -138,13 +138,13 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
 
         {/* Search */}
         <div className="w-full sm:w-72 relative">
-          <Search className="w-3.5 h-3.5 text-[#6D6D68] absolute left-3 top-1/2 -translate-y-1/2" />
+          <Search className="w-3.5 h-3.5 text-[#566378] absolute left-3 top-1/2 -translate-y-1/2" />
           <input
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search by skill, name, location..."
-            className="w-full pl-9 pr-3 py-1.5 text-xs bg-white border border-[#E8E8E5] rounded text-[#111111] focus:outline-none focus:border-[#111111]"
+            className="w-full pl-9 pr-3 py-1.5 text-xs bg-white border border-[#E4E7ED] rounded text-[#0b132b] focus:outline-none focus:border-[#0b132b]"
           />
         </div>
       </div>
@@ -152,10 +152,10 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
       {/* 2-Column Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left Column: Talent List (7 cols) */}
-        <div className="lg:col-span-7 border border-[#E8E8E5] rounded bg-white overflow-hidden shadow-xs">
-          <div className="divide-y divide-[#E8E8E5]">
+        <div className="lg:col-span-7 border border-[#E4E7ED] rounded bg-white overflow-hidden shadow-xs">
+          <div className="divide-y divide-[#E4E7ED]">
             {filtered.length === 0 ? (
-              <div className="p-8 text-center text-xs text-[#6D6D68]">
+              <div className="p-8 text-center text-xs text-[#566378]">
                 No talent pool candidates matching search criteria.
               </div>
             ) : (
@@ -166,16 +166,16 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
                     key={c.id}
                     onClick={() => setSelectedCandidate(c)}
                     className={`p-4 transition-colors cursor-pointer flex items-center justify-between gap-4 ${
-                      isSelected ? 'bg-[#F4F4F2] border-l-2 border-l-[#111111]' : 'hover:bg-[#F9F9F8]'
+                      isSelected ? 'bg-[#F4F4F2] border-l-2 border-l-[#0b132b]' : 'hover:bg-[#F9F9F8]'
                     }`}
                   >
                     <div className="space-y-1.5 min-w-0">
                       <div className="flex items-center gap-2">
-                        <span className="text-sm font-normal text-[#111111]">
+                        <span className="text-sm font-normal text-[#0b132b]">
                           {c.firstName} {c.lastName}
                         </span>
                         {c.currentRole && (
-                          <span className="text-xs text-[#6D6D68] truncate">
+                          <span className="text-xs text-[#566378] truncate">
                             · {c.currentRole}
                           </span>
                         )}
@@ -206,7 +206,7 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
                             e.stopPropagation();
                             handleDownloadCv(c);
                           }}
-                          className="p-1.5 rounded hover:bg-white text-[#6D6D68] hover:text-[#111111] border border-transparent hover:border-[#E8E8E5]"
+                          className="p-1.5 rounded hover:bg-[#FBFBFA] text-[#566378] hover:text-[#0b132b] border border-transparent hover:border-[#E4E7ED]"
                           title="Download CV"
                         >
                           <Download className="w-3.5 h-3.5" />
@@ -223,11 +223,11 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
         {/* Right Column: Candidate Profile & Skills Tagging (5 cols) */}
         <div className="lg:col-span-5">
           {selectedCandidate ? (
-            <div className="border border-[#E8E8E5] rounded bg-white p-6 space-y-6 shadow-xs sticky top-6">
+            <div className="border border-[#E4E7ED] rounded bg-white p-6 space-y-6 shadow-xs sticky top-6">
               {/* Header */}
-              <div className="pb-4 border-b border-[#E8E8E5] space-y-1">
+              <div className="pb-4 border-b border-[#E4E7ED] space-y-1">
                 <div className="flex items-center justify-between">
-                  <h2 className="text-lg font-light text-[#111111]">
+                  <h2 className="text-lg font-light text-[#0b132b]">
                     {selectedCandidate.firstName} {selectedCandidate.lastName}
                   </h2>
                   <span className="text-[10px] px-2 py-0.5 rounded bg-[#ECFDF5] text-[#065F46] uppercase font-normal">
@@ -235,7 +235,7 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
                   </span>
                 </div>
                 {selectedCandidate.currentRole && (
-                  <p className="text-xs text-[#6D6D68]">
+                  <p className="text-xs text-[#566378]">
                     {selectedCandidate.currentRole} {selectedCandidate.currentEmployer ? `at ${selectedCandidate.currentEmployer}` : ''}
                   </p>
                 )}
@@ -244,37 +244,37 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
               {/* Contact Info */}
               <div className="space-y-2 text-xs">
                 <div className="flex items-center justify-between">
-                  <span className="text-[#6D6D68]">Email</span>
-                  <a href={`mailto:${selectedCandidate.email}`} className="text-[#2563EB] hover:underline font-normal">
+                  <span className="text-[#566378]">Email</span>
+                  <a href={`mailto:${selectedCandidate.email}`} className="text-[#FF7A00] hover:underline font-normal">
                     {selectedCandidate.email}
                   </a>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-[#6D6D68]">Phone</span>
-                  <span className="text-[#111111]">{selectedCandidate.phone}</span>
+                  <span className="text-[#566378]">Phone</span>
+                  <span className="text-[#0b132b]">{selectedCandidate.phone}</span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-[#6D6D68]">Preferred Location</span>
-                  <span className="text-[#111111]">{selectedCandidate.preferredLocation}</span>
+                  <span className="text-[#566378]">Preferred Location</span>
+                  <span className="text-[#0b132b]">{selectedCandidate.preferredLocation}</span>
                 </div>
                 {selectedCandidate.salaryExpectation && (
                   <div className="flex items-center justify-between">
-                    <span className="text-[#6D6D68]">Salary Guide</span>
-                    <span className="text-[#111111]">{selectedCandidate.salaryExpectation}</span>
+                    <span className="text-[#566378]">Salary Guide</span>
+                    <span className="text-[#0b132b]">{selectedCandidate.salaryExpectation}</span>
                   </div>
                 )}
                 <div className="flex items-center justify-between">
-                  <span className="text-[#6D6D68]">Notice Period</span>
-                  <span className="text-[#111111]">{selectedCandidate.availability || 'Not specified'}</span>
+                  <span className="text-[#566378]">Notice Period</span>
+                  <span className="text-[#0b132b]">{selectedCandidate.availability || 'Not specified'}</span>
                 </div>
                 {selectedCandidate.linkedInUrl && (
                   <div className="flex items-center justify-between">
-                    <span className="text-[#6D6D68]">LinkedIn</span>
+                    <span className="text-[#566378]">LinkedIn</span>
                     <a
                       href={selectedCandidate.linkedInUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-[#2563EB] hover:underline inline-flex items-center gap-1"
+                      className="text-[#FF7A00] hover:underline inline-flex items-center gap-1"
                     >
                       <span>Profile</span>
                       <ExternalLink className="w-3 h-3" />
@@ -285,14 +285,14 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
 
               {/* CV Card */}
               {selectedCandidate.cvFileName && (
-                <div className="p-3.5 rounded bg-[#F9F9F8] border border-[#E8E8E5] flex items-center justify-between">
-                  <div className="flex items-center gap-2.5 text-xs text-[#111111]">
-                    <FileText className="w-4 h-4 text-[#2563EB]" />
+                <div className="p-3.5 rounded bg-[#F9F9F8] border border-[#E4E7ED] flex items-center justify-between">
+                  <div className="flex items-center gap-2.5 text-xs text-[#0b132b]">
+                    <FileText className="w-4 h-4 text-[#FF7A00]" />
                     <span className="font-normal truncate max-w-[200px]">{selectedCandidate.cvFileName}</span>
                   </div>
                   <button
                     onClick={() => handleDownloadCv(selectedCandidate)}
-                    className="px-3 py-1 bg-white border border-[#E8E8E5] hover:border-[#CCCCCC] text-xs font-normal text-[#111111] rounded flex items-center gap-1"
+                    className="px-3 py-1 bg-white border border-[#E4E7ED] hover:border-[#CCCCCC] text-xs font-normal text-[#0b132b] rounded flex items-center gap-1"
                   >
                     <Download className="w-3 h-3" />
                     <span>Download</span>
@@ -303,25 +303,25 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
               {/* Candidate Summary */}
               {selectedCandidate.introduction && (
                 <div className="space-y-1.5">
-                  <span className="text-[11px] font-medium text-[#6D6D68] uppercase tracking-wider">
+                  <span className="text-[11px] font-medium text-[#566378] uppercase tracking-wider">
                     Candidate Summary
                   </span>
-                  <p className="p-3 bg-[#F9F9F8] rounded text-xs text-[#111111] leading-relaxed border border-[#E8E8E5]">
+                  <p className="p-3 bg-[#F9F9F8] rounded text-xs text-[#0b132b] leading-relaxed border border-[#E4E7ED]">
                     {selectedCandidate.introduction}
                   </p>
                 </div>
               )}
 
               {/* Skills & Tags Builder */}
-              <div className="space-y-2 pt-4 border-t border-[#E8E8E5]">
-                <span className="text-[11px] font-medium text-[#6D6D68] uppercase tracking-wider block">
+              <div className="space-y-2 pt-4 border-t border-[#E4E7ED]">
+                <span className="text-[11px] font-medium text-[#566378] uppercase tracking-wider block">
                   Skills &amp; Match Tags
                 </span>
                 <div className="flex flex-wrap gap-1.5">
                   {selectedCandidate.skillsTags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-2 py-1 rounded bg-[#F4F4F2] border border-[#E8E8E5] text-xs text-[#111111]"
+                      className="px-2 py-1 rounded bg-[#F4F4F2] border border-[#E4E7ED] text-xs text-[#0b132b]"
                     >
                       {tag}
                     </span>
@@ -333,12 +333,12 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
                     value={newSkillTag}
                     onChange={(e) => setNewSkillTag(e.target.value)}
                     placeholder="Add a skill or trade tag..."
-                    className="flex-1 px-3 py-1 text-xs border border-[#E8E8E5] rounded text-[#111111]"
+                    className="flex-1 px-3 py-1 text-xs border border-[#E4E7ED] rounded text-[#0b132b]"
                   />
                   <button
                     type="button"
                     onClick={() => handleAddSkill(newSkillTag)}
-                    className="px-3 py-1 bg-[#111111] text-white rounded text-xs"
+                    className="px-3 py-1 bg-[#0b132b] text-white rounded text-xs"
                   >
                     Add
                   </button>
@@ -346,16 +346,16 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
               </div>
 
               {/* Internal Notes */}
-              <div className="space-y-3 pt-4 border-t border-[#E8E8E5]">
-                <span className="text-[11px] font-medium text-[#6D6D68] uppercase tracking-wider block">
+              <div className="space-y-3 pt-4 border-t border-[#E4E7ED]">
+                <span className="text-[11px] font-medium text-[#566378] uppercase tracking-wider block">
                   Recruiter Notes ({selectedCandidate.notes.length})
                 </span>
                 {selectedCandidate.notes.length > 0 && (
                   <div className="space-y-2 max-h-36 overflow-y-auto">
                     {selectedCandidate.notes.map((note) => (
-                      <div key={note.id} className="p-2.5 rounded bg-[#F9F9F8] border border-[#E8E8E5] text-xs space-y-1">
+                      <div key={note.id} className="p-2.5 rounded bg-[#F9F9F8] border border-[#E4E7ED] text-xs space-y-1">
                         <div className="flex items-center justify-between text-[10.5px] text-[#8C8C85]">
-                          <span className="font-medium text-[#111111]">{note.authorName}</span>
+                          <span className="font-medium text-[#0b132b]">{note.authorName}</span>
                           <span>{note.createdAt.split('T')[0]}</span>
                         </div>
                         <p className="text-[#555550]">{note.content}</p>
@@ -369,12 +369,12 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
                     value={noteContent}
                     onChange={(e) => setNoteContent(e.target.value)}
                     placeholder="Add recruiter note..."
-                    className="flex-1 px-3 py-1.5 text-xs border border-[#E8E8E5] rounded text-[#111111]"
+                    className="flex-1 px-3 py-1.5 text-xs border border-[#E4E7ED] rounded text-[#0b132b]"
                   />
                   <button
                     type="submit"
                     disabled={!noteContent.trim()}
-                    className="px-3 py-1.5 bg-[#111111] text-white rounded text-xs disabled:opacity-50"
+                    className="px-3 py-1.5 bg-[#0b132b] text-white rounded text-xs disabled:opacity-50"
                   >
                     Add
                   </button>
@@ -388,7 +388,7 @@ export function TalentPoolClient({ initialCandidates, vacancies }: TalentPoolCli
               </div>
             </div>
           ) : (
-            <div className="border border-[#E8E8E5] rounded bg-white p-8 text-center text-xs text-[#6D6D68]">
+            <div className="border border-[#E4E7ED] rounded bg-white p-8 text-center text-xs text-[#566378]">
               Select a candidate to view details.
             </div>
           )}

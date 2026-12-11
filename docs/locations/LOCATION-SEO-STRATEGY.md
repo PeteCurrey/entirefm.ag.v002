@@ -1,7 +1,7 @@
-# EntireFM Location Authority & Geographic SEO Strategy
+# TAFM Location Authority & Geographic SEO Strategy
 
 ## 1. Executive Summary & Core Rules
-EntireFM's geographic estate is built on genuine historic URL authority, verified regional mobile engineering coverage, and high-value buyer decision tools.
+TAFM's geographic estate is built on genuine historic URL authority, verified regional mobile engineering coverage, and high-value buyer decision tools.
 
 ### Core Historic URL Protection
 - **Zero URL Consolidations**: Parallel historic city variants (e.g. `/fm-london`, `/facilities-management-london`, `/london-facilities-management`) are preserved as independent HTTP 200 URLs.

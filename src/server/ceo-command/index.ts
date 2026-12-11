@@ -1,5 +1,5 @@
 /**
- * ENTIREFM CEO COMMAND — DOMAIN INDEX (Phase 0I — Hardened)
+ * TAFM CEO COMMAND — DOMAIN INDEX (Phase 0I — Hardened)
  * ==========================================================
  * Primary execution service for CEO Command + Enterprise Intelligence.
  * All access goes through this module.
@@ -38,6 +38,7 @@ import { getFinanceKPISummary, detectBillingLeakage, listClientInvoices, listSup
 import { listProviders, listAllProviderPerformances } from '../supply-chain';
 import { listAIAgents, listAIRuns, listAIActions, listAIEscalations } from '../ai';
 import type { ExecutiveBrief } from './executive-brief';
+import { SYSTEM_SCOPE } from '@/server/identity/scope';
 
 export { generateExecutiveBrief } from './executive-brief';
 export { evaluateEnterpriseSignals } from './signals';
@@ -237,7 +238,7 @@ export async function executeCeoQuery(params: {
       const components = decomp.components;
       const driverText = components.map(c => `${c.component}: ${c.value !== null && c.value !== undefined ? `£${typeof c.value === 'number' ? c.value.toFixed(2) : c.value}` : 'N/A'} — ${c.explanation}`);
       const directAnswer = decomp.data_status === 'NO_DATA'
-        ? 'There are currently no financial records in EntireCAFM. Gross margin cannot be calculated.'
+        ? 'There are currently no financial records in TAFM CAFM. Gross margin cannot be calculated.'
         : `Estimated gross margin from invoiced revenue minus approved supplier cost: £${decomp.gross_margin_estimated_gbp?.toFixed(2) ?? 'N/A'}. Attribution coverage: ${decomp.attribution_coverage_pct}%. ${decomp.attribution_coverage_note}`;
       return { question, direct_answer: directAnswer, key_drivers: driverText, evidence, data_status: decomp.data_status, possible_actions: [{ label: 'Finance Command Centre', href: '/admin/finance', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: [`Client invoiced: £${decomp.total_client_invoiced_gbp?.toFixed(2) ?? 'N/A'}`, `Approved supplier cost: £${decomp.total_supplier_cost_gbp?.toFixed(2) ?? 'N/A'}`, `Attribution coverage: ${decomp.attribution_coverage_pct}%`], calculations: ['Gross Margin = Invoiced Revenue − Approved Supplier Cost'], interpretations: [], recommendations: decomp.attribution_coverage_pct < 80 ? ['Improve cost attribution by matching supplier invoices to work orders to improve margin accuracy.'] : [] }, tool_runs: [{ tool_id: 'finance.kpi_summary', domain: 'FINANCE', status: decomp.data_status === 'NO_DATA' ? 'EMPTY' : 'SUCCESS', required_permission: 'finance:read', permission_granted: true, executed_at: computedAt }], computed_at };
     }
@@ -259,7 +260,7 @@ export async function executeCeoQuery(params: {
     const kpi = await getFinanceKPISummary().catch(() => null);
     const hasFinanceData = kpi && (kpi.billingReadyCount > 0 || kpi.supplierInvoicesAwaitingReview > 0 || kpi.clientOutstandingValue > 0 || kpi.financeExceptionCount > 0);
     if (!kpi || !hasFinanceData) {
-      return { question, direct_answer: 'No financial records exist in EntireCAFM. Financial metrics cannot be calculated.', key_drivers: [], evidence: [], data_status: 'NO_DATA', possible_actions: [{ label: 'Finance Command Centre', href: '/admin/finance', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: ['No financial data loaded.'], calculations: [], interpretations: [], recommendations: [] }, tool_runs: [{ tool_id: 'finance.kpi_summary', domain: 'FINANCE', status: 'EMPTY', required_permission: 'finance:read', permission_granted: true, executed_at: computedAt }], computed_at };
+      return { question, direct_answer: 'No financial records exist in TAFM CAFM. Financial metrics cannot be calculated.', key_drivers: [], evidence: [], data_status: 'NO_DATA', possible_actions: [{ label: 'Finance Command Centre', href: '/admin/finance', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: ['No financial data loaded.'], calculations: [], interpretations: [], recommendations: [] }, tool_runs: [{ tool_id: 'finance.kpi_summary', domain: 'FINANCE', status: 'EMPTY', required_permission: 'finance:read', permission_granted: true, executed_at: computedAt }], computed_at };
     }
     evidence.push({ label: 'Billing Ready', value: kpi.billingReadyCount, data_status: kpi.billingReadyCount > 0 ? 'LIVE' : 'ZERO', source_service: 'finance.getFinanceKPISummary', computed_at });
     evidence.push({ label: 'Supplier Invoices Awaiting Review', value: kpi.supplierInvoicesAwaitingReview, data_status: kpi.supplierInvoicesAwaitingReview > 0 ? 'LIVE' : 'ZERO', source_service: 'finance.getFinanceKPISummary', computed_at });
@@ -274,7 +275,7 @@ export async function executeCeoQuery(params: {
     }
     const q = question.toLowerCase();
     if (q.includes('sfg20')) {
-      return { question, direct_answer: 'SFG20 maintenance schedules require a valid SFG20 licence (Building Engineering Services Association). EntireFM does not hold a platform-wide SFG20 licence. Access requires an active per-client or platform licence. No SFG20 schedules can be generated or retrieved without a valid licence.', key_drivers: ['SFG20 is a commercial licensed standard.', 'No schedule data available without licence.'], evidence: [{ label: 'SFG20 Status', value: 'LICENSE_REQUIRED', data_status: 'LICENSE_REQUIRED', source_service: 'CEO_TOOL_REGISTRY.compliance.sfg20' }], data_status: 'LICENSE_REQUIRED', possible_actions: [], fact_vs_interpretation: { facts: ['SFG20: LICENSE_REQUIRED'], calculations: [], interpretations: [], recommendations: ['Obtain SFG20 licence through BESA to access schedule data.'] }, tool_runs: [{ tool_id: 'compliance.sfg20', domain: 'COMPLIANCE', status: 'LICENSE_REQUIRED', required_permission: 'compliance:read', permission_granted: true, executed_at: computedAt, restriction_reason: 'SFG20 licence not held.' }], computed_at };
+      return { question, direct_answer: 'SFG20 maintenance schedules require a valid SFG20 licence (Building Engineering Services Association). TAFM does not hold a platform-wide SFG20 licence. Access requires an active per-client or platform licence. No SFG20 schedules can be generated or retrieved without a valid licence.', key_drivers: ['SFG20 is a commercial licensed standard.', 'No schedule data available without licence.'], evidence: [{ label: 'SFG20 Status', value: 'LICENSE_REQUIRED', data_status: 'LICENSE_REQUIRED', source_service: 'CEO_TOOL_REGISTRY.compliance.sfg20' }], data_status: 'LICENSE_REQUIRED', possible_actions: [], fact_vs_interpretation: { facts: ['SFG20: LICENSE_REQUIRED'], calculations: [], interpretations: [], recommendations: ['Obtain SFG20 licence through BESA to access schedule data.'] }, tool_runs: [{ tool_id: 'compliance.sfg20', domain: 'COMPLIANCE', status: 'LICENSE_REQUIRED', required_permission: 'compliance:read', permission_granted: true, executed_at: computedAt, restriction_reason: 'SFG20 licence not held.' }], computed_at };
     }
     const [kpis, overdue, exceptions, expiring] = await Promise.all([
       getComplianceKPIs().catch(() => null),
@@ -305,12 +306,12 @@ export async function executeCeoQuery(params: {
     if (q.includes('sla') && (q.includes('why') || q.includes('root cause') || q.includes('worsen'))) {
       const slaResult = await analyseSlaRootCause();
       evidence.push({ label: 'SLA risks at risk', value: slaResult.total_at_risk, data_status: slaResult.data_status, source_service: 'work.listActiveSLARisks', computed_at });
-      return { question, direct_answer: slaResult.data_status === 'NO_DATA' ? 'No SLA risk data found. No work orders at risk of SLA breach.' : `${slaResult.total_at_risk} work order${slaResult.total_at_risk === 1 ? '' : 's'} at risk. Breakdown by dimension:`, key_drivers: slaResult.dimensions.map(d => `${d.dimension}: ${d.value} — ${d.count} affected`), evidence, data_status: slaResult.data_status, possible_actions: [{ label: 'SLA Control', href: '/admin/operations/sla', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: slaResult.dimensions.map(d => `${d.dimension} = ${d.value}: ${d.count} SLA risk${d.count === 1 ? '' : 's'}`), calculations: ['SLA risk = work order within breach threshold per canonical CANONICAL_PRIORITIES definition.'], interpretations: [], recommendations: [] }, tool_runs: [{ tool_id: 'ops.sla.active_risks', domain: 'OPERATIONS', status: slaResult.data_status === 'NO_DATA' ? 'EMPTY' : 'SUCCESS', required_permission: 'operations:read', permission_granted: true, executed_at: computedAt }], computed_at };
+      return { question, direct_answer: slaResult.data_status === 'NO_DATA' ? 'No SLA risk data found. No work orders at risk of SLA breach.' : `${slaResult.total_at_risk} work order${slaResult.total_at_risk === 1 ? '' : 's'} at risk. Breakdown by dimension:`, key_drivers: slaResult.dimensions.map(d => `${d.dimension}: ${d.value} — ${d.count} affected`), evidence, data_status: slaResult.data_status, possible_actions: [{ label: 'SLA Control', href: '/admin/operations/sla-control', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: slaResult.dimensions.map(d => `${d.dimension} = ${d.value}: ${d.count} SLA risk${d.count === 1 ? '' : 's'}`), calculations: ['SLA risk = work order within breach threshold per canonical CANONICAL_PRIORITIES definition.'], interpretations: [], recommendations: [] }, tool_runs: [{ tool_id: 'ops.sla.active_risks', domain: 'OPERATIONS', status: slaResult.data_status === 'NO_DATA' ? 'EMPTY' : 'SUCCESS', required_permission: 'operations:read', permission_granted: true, executed_at: computedAt }], computed_at };
     }
-    const wos = await listWorkOrders({ limit: 200 } as any).catch(() => []);
+    const wos = await listWorkOrders({ scope: SYSTEM_SCOPE, limit: 200 } as any).catch(() => []);
     const openWOs = (wos as any[]).filter((w: any) => ['OPEN', 'IN_PROGRESS', 'ASSIGNED'].includes(w.status));
     evidence.push({ label: 'Open Work Orders', value: openWOs.length, data_status: openWOs.length > 0 ? 'LIVE' : 'ZERO', source_service: 'work.listWorkOrders', computed_at });
-    return { question, direct_answer: openWOs.length === 0 ? 'No open work orders in EntireCAFM.' : `${openWOs.length} open work order${openWOs.length === 1 ? '' : 's'} currently active.`, key_drivers: [], evidence, data_status: openWOs.length > 0 ? 'LIVE' : 'ZERO', possible_actions: [{ label: 'Operations Control Centre', href: '/admin/operations', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: [`${openWOs.length} open work orders (OPEN, IN_PROGRESS, ASSIGNED)`], calculations: [], interpretations: [], recommendations: [] }, tool_runs: [{ tool_id: 'ops.work_orders.list', domain: 'OPERATIONS', status: openWOs.length > 0 ? 'SUCCESS' : 'EMPTY', required_permission: 'operations:read', permission_granted: true, executed_at: computedAt }], computed_at };
+    return { question, direct_answer: openWOs.length === 0 ? 'No open work orders in TAFM CAFM.' : `${openWOs.length} open work order${openWOs.length === 1 ? '' : 's'} currently active.`, key_drivers: [], evidence, data_status: openWOs.length > 0 ? 'LIVE' : 'ZERO', possible_actions: [{ label: 'Operations Control Centre', href: '/admin/operations', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: [`${openWOs.length} open work orders (OPEN, IN_PROGRESS, ASSIGNED)`], calculations: [], interpretations: [], recommendations: [] }, tool_runs: [{ tool_id: 'ops.work_orders.list', domain: 'OPERATIONS', status: openWOs.length > 0 ? 'SUCCESS' : 'EMPTY', required_permission: 'operations:read', permission_granted: true, executed_at: computedAt }], computed_at };
   }
 
   // ─── PPM Queries ─────────────────────────────────────────
@@ -321,8 +322,8 @@ export async function executeCeoQuery(params: {
     try {
       const today = new Date().toISOString().split('T')[0];
       const in30 = new Date(Date.now() + 30 * 86400000).toISOString().split('T')[0];
-      const { data: dueSoon } = await dbQuery<any[]>(`maintenance_occurrences?status=eq.SCHEDULED&scheduled_date=gte.${today}&scheduled_date=lte.${in30}&select=id,scheduled_date,site_id&order=scheduled_date.asc&limit=200`);
-      const { data: overdue } = await dbQuery<any[]>(`maintenance_occurrences?status=eq.SCHEDULED&scheduled_date=lt.${today}&select=id,scheduled_date,site_id&order=scheduled_date.asc&limit=200`);
+      const { data: dueSoon } = await dbQuery<any[]>(`maintenance_occurrences?status=eq.SCHEDULED&scheduled_date=gte.${encodeURIComponent(today)}&scheduled_date=lte.${encodeURIComponent(in30)}&select=id,scheduled_date,site_id&order=scheduled_date.asc&limit=200`);
+      const { data: overdue } = await dbQuery<any[]>(`maintenance_occurrences?status=eq.SCHEDULED&scheduled_date=lt.${encodeURIComponent(today)}&select=id,scheduled_date,site_id&order=scheduled_date.asc&limit=200`);
       const dueCount = dueSoon?.length || 0;
       const overdueCount = overdue?.length || 0;
       evidence.push(
@@ -345,10 +346,10 @@ export async function executeCeoQuery(params: {
     }
     const perfRes = await listAllProviderPerformances(session).catch(() => ({ success: false, providers: [] }));
     const performances = (perfRes.providers || []).filter(Boolean);
-    if (performances.length === 0) return { question, direct_answer: 'No provider performance data available. No contractors registered or no work order data to compute performance against.', key_drivers: [], evidence: [], data_status: 'NO_DATA', possible_actions: [{ label: 'Supply Chain', href: '/admin/supply-chain', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: ['No contractor records in EntireCAFM.'], calculations: [], interpretations: [], recommendations: [] }, tool_runs: [], computed_at };
+    if (performances.length === 0) return { question, direct_answer: 'No provider performance data available. No contractors registered or no work order data to compute performance against.', key_drivers: [], evidence: [], data_status: 'NO_DATA', possible_actions: [{ label: 'Supply Chain', href: '/admin/suppliers', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: ['No contractor records in TAFM CAFM.'], calculations: [], interpretations: [], recommendations: [] }, tool_runs: [], computed_at };
     const worst = [...performances].sort((a: any, b: any) => (a.attendanceSlaPct || 100) - (b.attendanceSlaPct || 100)).slice(0, 5);
     evidence.push(...worst.map((p: any) => ({ label: p.providerName || p.providerOrgId, value: `${p.attendanceSlaPct ?? 'N/A'}%`, unit: 'attendance SLA', data_status: 'LIVE' as DataStatus, source_service: 'supply-chain.listAllProviderPerformances', computed_at })));
-    return { question, direct_answer: `${performances.length} provider${performances.length === 1 ? '' : 's'} with performance data. Worst attendance SLA: ${worst[0] ? `${worst[0].providerName || worst[0].providerOrgId} at ${worst[0].attendanceSlaPct ?? 'N/A'}%` : 'N/A'}.`, key_drivers: worst.map((p: any) => `${p.providerName || p.providerOrgId}: ${p.attendanceSlaPct ?? 'N/A'}% attendance SLA, ${p.totalAssignments || 0} total assignments`), evidence, data_status: 'LIVE', possible_actions: [{ label: 'Supply Chain', href: '/admin/supply-chain', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: worst.map((p: any) => `${p.providerName || p.providerOrgId}: ${p.attendanceSlaPct ?? 'N/A'}% SLA, ${p.totalAssignments || 0} total assignments`), calculations: ['Attendance SLA % from canonical provider performance records.'], interpretations: [], recommendations: [] }, tool_runs: [{ tool_id: 'supply_chain.providers.performance', domain: 'SUPPLY_CHAIN', status: 'SUCCESS', required_permission: 'supply_chain:read', permission_granted: true, executed_at: computedAt }], computed_at };
+    return { question, direct_answer: `${performances.length} provider${performances.length === 1 ? '' : 's'} with performance data. Worst attendance SLA: ${worst[0] ? `${worst[0].providerName || worst[0].providerOrgId} at ${worst[0].attendanceSlaPct ?? 'N/A'}%` : 'N/A'}.`, key_drivers: worst.map((p: any) => `${p.providerName || p.providerOrgId}: ${p.attendanceSlaPct ?? 'N/A'}% attendance SLA, ${p.totalAssignments || 0} total assignments`), evidence, data_status: 'LIVE', possible_actions: [{ label: 'Supply Chain', href: '/admin/suppliers', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: worst.map((p: any) => `${p.providerName || p.providerOrgId}: ${p.attendanceSlaPct ?? 'N/A'}% SLA, ${p.totalAssignments || 0} total assignments`), calculations: ['Attendance SLA % from canonical provider performance records.'], interpretations: [], recommendations: [] }, tool_runs: [{ tool_id: 'supply_chain.providers.performance', domain: 'SUPPLY_CHAIN', status: 'SUCCESS', required_permission: 'supply_chain:read', permission_granted: true, executed_at: computedAt }], computed_at };
 
   }
 
@@ -393,11 +394,11 @@ export async function executeCeoQuery(params: {
     }
     const { data: clients } = await dbQuery<any[]>('client_accounts?select=id,name,status&order=name.asc&limit=200');
     if (!clients || clients.length === 0) {
-      return { question, direct_answer: 'There are currently no client records in EntireCAFM, so client analysis cannot yet be performed.', key_drivers: [], evidence: [{ label: 'Client Accounts', value: 0, data_status: 'ZERO', source_service: 'client_accounts', computed_at }], data_status: 'ZERO', possible_actions: [{ label: 'Import Clients', href: '/admin/platform/imports', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: ['0 client accounts in EntireCAFM.'], calculations: [], interpretations: [], recommendations: ['Use the Migration Centre to import client records from SimPRO or another source system.'] }, tool_runs: [], computed_at };
+      return { question, direct_answer: 'There are currently no client records in TAFM CAFM, so client analysis cannot yet be performed.', key_drivers: [], evidence: [{ label: 'Client Accounts', value: 0, data_status: 'ZERO', source_service: 'client_accounts', computed_at }], data_status: 'ZERO', possible_actions: [{ label: 'Import Clients', href: '/admin/platform/imports', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: ['0 client accounts in TAFM CAFM.'], calculations: [], interpretations: [], recommendations: ['Use the Migration Centre to import client records from SimPRO or another source system.'] }, tool_runs: [], computed_at };
     }
     const active = clients.filter((c: any) => c.status === 'ACTIVE').length;
     evidence.push({ label: 'Client Accounts', value: clients.length, data_status: 'LIVE', source_service: 'client_accounts', computed_at });
-    return { question, direct_answer: `${clients.length} client account${clients.length === 1 ? '' : 's'} in EntireCAFM (${active} active).`, key_drivers: [], evidence, data_status: 'LIVE', possible_actions: [{ label: 'Clients', href: '/admin/estate/clients', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: [`${clients.length} client accounts. ${active} active.`], calculations: [], interpretations: [], recommendations: [] }, tool_runs: [], computed_at };
+    return { question, direct_answer: `${clients.length} client account${clients.length === 1 ? '' : 's'} in TAFM CAFM (${active} active).`, key_drivers: [], evidence, data_status: 'LIVE', possible_actions: [{ label: 'Clients', href: '/admin/estate/clients', type: 'NAVIGATE' }], fact_vs_interpretation: { facts: [`${clients.length} client accounts. ${active} active.`], calculations: [], interpretations: [], recommendations: [] }, tool_runs: [], computed_at };
   }
 
   // ─── Assets & Lifecycle Queries (Phase 0K) ───────────────
@@ -416,10 +417,10 @@ export async function executeCeoQuery(params: {
 
       return {
         question,
-        direct_answer: 'EntireCAFM does not currently run a validated asset failure-prediction model. Rather than guessing, deterministic indicators (repeat failures, condition assessments, and design life elapsed) provide actionable maintenance guidance.',
+        direct_answer: 'TAFM CAFM does not currently run a validated asset failure-prediction model. Rather than guessing, deterministic indicators (repeat failures, condition assessments, and design life elapsed) provide actionable maintenance guidance.',
         key_drivers: [
           'No validated predictive model is currently active.',
-          hasAssets ? 'Deterministic risk indicators (repeat failures, poor condition, ageing) are available instead.' : '0 active assets in EntireCAFM.',
+          hasAssets ? 'Deterministic risk indicators (repeat failures, poor condition, ageing) are available instead.' : '0 active assets in TAFM CAFM.',
         ],
         evidence: hasAssets ? [] : [{ label: 'Active Assets', value: 0, data_status: 'ZERO', source_service: 'assets', computed_at }],
         data_status: hasAssets ? 'LIVE' : 'NO_DATA',
@@ -449,8 +450,8 @@ export async function executeCeoQuery(params: {
       evidence.push({ label: 'Active Assets', value: 0, data_status: 'ZERO', source_service: 'assets', computed_at });
       return {
         question,
-        direct_answer: 'There are currently no assets loaded in EntireCAFM. Asset intelligence and lifecycle analysis require an asset register.',
-        key_drivers: ['0 active assets in EntireCAFM.'],
+        direct_answer: 'There are currently no assets loaded in TAFM CAFM. Asset intelligence and lifecycle analysis require an asset register.',
+        key_drivers: ['0 active assets in TAFM CAFM.'],
         evidence,
         data_status: 'NO_DATA',
         possible_actions: [{ label: 'Import Asset Register', href: '/admin/platform/imports', type: 'NAVIGATE' }],
@@ -518,7 +519,7 @@ export async function executeCeoQuery(params: {
   }
 
   const deterministicAnswer = noOp
-    ? 'EntireCAFM has no operational data loaded yet. Please import your operational data using the Migration Centre to enable CEO Command analytics.'
+    ? 'TAFM CAFM has no operational data loaded yet. Please import your operational data using the Migration Centre to enable CEO Command analytics.'
     : 'I was not able to classify this question clearly. Please try rephrasing or use a more specific question from the suggested examples.';
 
   // Governed model explanation over canonical evidence

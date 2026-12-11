@@ -47,9 +47,9 @@ const PAST_EVENTS_ARCHIVE: PastEventRecord[] = [
     period: '2026',
     year: '2026',
     location: 'Midlands Commercial Hub',
-    hostPartner: 'EntireFM Operations Leadership & Supply Chain Desk',
+    hostPartner: 'TAFM Operations Leadership & Supply Chain Desk',
     audience: 'Regional Approved Contractors, Specialists, Facilities Leads',
-    summary: 'A practical morning session focused on relationships, service quality, communication and the evolving standards expected within the EntireFM supply chain.',
+    summary: 'A practical morning session focused on relationships, service quality, communication and the evolving standards expected within the TAFM supply chain.',
     practicalContext: 'Morning relationship forum sharing estate performance data, client feedback themes, and upcoming regional maintenance programmes.',
     keyTopics: [
       'Supply Chain Communication Channels & CAFM Dispatch Improvements',
@@ -87,7 +87,7 @@ const PAST_EVENTS_ARCHIVE: PastEventRecord[] = [
     period: '2026',
     year: '2026',
     location: 'Northern Engineering Centre',
-    hostPartner: 'EntireFM Technical Compliance Desk',
+    hostPartner: 'TAFM Technical Compliance Desk',
     audience: 'Front-Line Technicians, Qualified Trades, Service Supervisors',
     summary: 'A development-focused training session supporting supplier capability, technical knowledge and stronger field delivery outcomes.',
     practicalContext: 'Practical engineering workshop reinforcing statutory testing standards, gas safety protocols, and mechanical equipment servicing checklists.',
@@ -107,7 +107,7 @@ const PAST_EVENTS_ARCHIVE: PastEventRecord[] = [
     period: '2026',
     year: '2026',
     location: 'Manchester Technology Suite',
-    hostPartner: 'EntireFM Innovation Team & Technology Partners',
+    hostPartner: 'TAFM Innovation Team & Technology Partners',
     audience: 'PropTech Providers, Asset Managers, Specialist Engineering Contractors',
     summary: 'A collaborative session around operational improvement, innovation and practical technology relevance within FM service delivery.',
     practicalContext: 'Collaborative forum evaluating how live sensor telemetry, mobile CAFM features, and automated job dispatch reduce client downtime.',
@@ -129,7 +129,7 @@ const PAST_EVENTS_ARCHIVE: PastEventRecord[] = [
     period: 'Spring 2025',
     year: '2025',
     location: 'London (Central Venue)',
-    hostPartner: 'EntireFM Southern Operations & Trade Network',
+    hostPartner: 'TAFM Southern Operations & Trade Network',
     audience: 'Supplier Contacts, Technical Specialists, Commercial Property Leads',
     summary: 'An informal evening session bringing together supplier contacts, technical specialists and wider property-industry relationships for discussion around FM delivery, market trends and future collaboration.',
     practicalContext: 'Organised to discuss regional commercial property trends, tenant service levels, and out-of-hours project coordination across London and the South East.',
@@ -169,7 +169,7 @@ const PAST_EVENTS_ARCHIVE: PastEventRecord[] = [
     period: 'Autumn 2025',
     year: '2025',
     location: 'Yorkshire & Humber Regional Hub',
-    hostPartner: 'EntireFM Northern Operations Team',
+    hostPartner: 'TAFM Northern Operations Team',
     audience: 'Regional Trade Contractors, M&E Specialists, Fabric Teams',
     summary: 'A breakfast session with regional trade contractors discussing service expectations, operational standards, supply-chain capability and future opportunities.',
     practicalContext: 'Face-to-face breakfast briefing held to align regional trade contractors with newly secured industrial and logistics estate contracts across the region.',
@@ -189,7 +189,7 @@ const PAST_EVENTS_ARCHIVE: PastEventRecord[] = [
     period: 'Late 2025',
     year: '2025',
     location: 'Regional Specialist Training Facility',
-    hostPartner: 'EntireFM Compliance Desk & Technical Safety Partners',
+    hostPartner: 'TAFM Compliance Desk & Technical Safety Partners',
     audience: 'Subcontractor Supervisors, Trade Engineers, Safety Leads',
     summary: 'A supplier-development session focused on practical competence, technical understanding and safe operational delivery across specialist FM services.',
     practicalContext: 'Organised to support supplier development, ensuring front-line operatives adhere to strict safe isolation, working at height, and RAMS procedures.',
@@ -212,7 +212,7 @@ const PAST_EVENTS_ARCHIVE: PastEventRecord[] = [
     year: '2024',
     location: 'Manchester Engineering Centre',
     hostPartner: 'Jointly attended with OEM Technical Specialists',
-    audience: 'HVAC Contractors, Chiller Engineers, EntireFM Technical Leads',
+    audience: 'HVAC Contractors, Chiller Engineers, TAFM Technical Leads',
     summary: 'Practical hands-on technical workshop covering the operational transition to A2L lower-GWP refrigerants (R32 and R454B), compressor overhaul diagnostics, and F-Gas containment protocols across commercial estates.',
     practicalContext: 'Organised as an engineering training session to align regional sub-contractor teams with emerging F-Gas Phase-Down milestones and commercial chiller overhaul best practice.',
     keyTopics: [
@@ -221,7 +221,7 @@ const PAST_EVENTS_ARCHIVE: PastEventRecord[] = [
       'Electronic Expansion Valve (EEV) Tuning for Energy Reduction',
       'F-Gas Logbook Compliance & Automated Leak-Check Records in CAFM'
     ],
-    formalisationNote: 'Now formalised into the quarterly "Meet the Manufacturer" OEM series within the EntireFM Partner Network.'
+    formalisationNote: 'Now formalised into the quarterly "Meet the Manufacturer" OEM series within the TAFM Partner Network.'
   },
   {
     id: 'past-sheffield-breakfast-2024',
@@ -231,12 +231,12 @@ const PAST_EVENTS_ARCHIVE: PastEventRecord[] = [
     period: 'Summer 2024',
     year: '2024',
     location: 'Sheffield Central Hub',
-    hostPartner: 'EntireFM Operations Team & Regional Supply Chain',
+    hostPartner: 'TAFM Operations Team & Regional Supply Chain',
     audience: 'Mechanical, Electrical, Fabric & Roofing Contractors (Yorkshire Region)',
-    summary: 'Informal breakfast session bringing together local Yorkshire trade specialists to review EntireFM property portfolio expansion, transparent 30-day payment processes, and mobile job sheet standards.',
+    summary: 'Informal breakfast session bringing together local Yorkshire trade specialists to review TAFM property portfolio expansion, transparent 30-day payment processes, and mobile job sheet standards.',
     practicalContext: 'Initiated to replace email ping-pong with a face-to-face briefing on local estate allocations, response SLAs, and clear expectations for trade sign-offs.',
     keyTopics: [
-      'EntireFM Commercial Estate Pipeline across South & West Yorkshire',
+      'TAFM Commercial Estate Pipeline across South & West Yorkshire',
       'First-Time-Fix SLA Expectations for Reactive Maintenance',
       'Digital Job Sign-Off & Evidence Photo Standards',
       'Open Q&A on Rate Cards, Emergency Standby & Out-of-Hours Works'
@@ -273,9 +273,9 @@ const PAST_EVENTS_ARCHIVE: PastEventRecord[] = [
     period: 'Autumn 2023',
     year: '2023',
     location: 'City of London (Meeting Facility)',
-    hostPartner: 'EntireFM Southern Operations',
+    hostPartner: 'TAFM Southern Operations',
     audience: 'M&E Specialists, Fabric Contractors, Specialist Cleaning Partners',
-    summary: 'Informal evening gathering of key London contractor partners and EntireFM operations managers to review commercial office trends, out-of-hours access protocols, and 2024 estate growth.',
+    summary: 'Informal evening gathering of key London contractor partners and TAFM operations managers to review commercial office trends, out-of-hours access protocols, and 2024 estate growth.',
     practicalContext: 'An informal evening to thank dependable supplier partners, gather direct feedback on contract terms, and discuss upcoming portfolio tenders face-to-face.',
     keyTopics: [
       'City of London & Docklands Estate Maintenance Requirements',
@@ -315,10 +315,10 @@ const PAST_EVENTS_ARCHIVE: PastEventRecord[] = [
     period: 'Autumn 2022',
     year: '2022',
     location: 'Sheffield Technical Training Room',
-    hostPartner: 'Water Treatment Specialist & EntireFM Compliance Team',
+    hostPartner: 'Water Treatment Specialist & TAFM Compliance Team',
     audience: 'Plumbing Contractors, Water Hygiene Technicians, Building Managers',
     summary: 'Practical supplier development session covering legionella risk assessment execution, cold water storage tank inspection criteria, sentinel temperature logging, and microbiological sampling.',
-    practicalContext: 'Organised to bring regional plumbing sub-contractors onto a single standardised logbook and sampling methodology across all EntireFM managed properties.',
+    practicalContext: 'Organised to bring regional plumbing sub-contractors onto a single standardised logbook and sampling methodology across all TAFM managed properties.',
     keyTopics: [
       'HSE ACOP L8 & HSG274 Part 2 / Part 3 Practical Application',
       'Calorifier Blowdown & Inspection Port Inspection Procedures',
@@ -357,10 +357,10 @@ const PAST_EVENTS_ARCHIVE: PastEventRecord[] = [
     period: 'Winter 2021',
     year: '2021',
     location: 'London Technology Suite',
-    hostPartner: 'EntireFM Innovation Working Group & IoT Sensor Partners',
+    hostPartner: 'TAFM Innovation Working Group & IoT Sensor Partners',
     audience: 'Sensor Manufacturers, CAFM Architects, Maintenance Directors',
     summary: 'Industry roundtable discussing the practical realities of deploying wireless vibration and temperature sensors on plantroom machinery to move away from purely reactive callouts.',
-    practicalContext: 'An exploratory industry forum that directly influenced EntireFM’s development of automated sensor work orders within the EntireCAFM platform.',
+    practicalContext: 'An exploratory industry forum that directly influenced TAFM’s development of automated sensor work orders within the TAFM CAFM platform.',
     keyTopics: [
       'LoRaWAN vs Cellular Gateways in Heavy Concrete Plantrooms',
       'Vibration FFT Analysis for Early Bearing Failure Detection',
@@ -399,32 +399,32 @@ export function PastEventsArchiveSection() {
   }, [selectedCategory, selectedYear]);
 
   return (
-    <section id="past-events" className="py-20 lg:py-28 bg-[#FAFAF8] border-b border-[#E8E8E5]">
+    <section id="past-events" className="py-20 lg:py-28 bg-[#FBFBFA] border-b border-[#E4E7ED]">
       <div className="container-custom">
         {/* Section Header */}
         <div className="max-w-3xl mb-12 space-y-3">
           <div className="inline-flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C]" />
-            <span className="text-[11px] font-bold uppercase tracking-wider text-[#EA580C]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00]" />
+            <span className="text-[11px] font-bold uppercase tracking-wider text-[#FF7A00]">
               HISTORICAL PARTNER ACTIVITY &amp; COLLABORATION
             </span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[#111111]">
+          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[#0b132b]">
             A network built through years of industry relationships.
           </h2>
 
-          <p className="text-sm sm:text-base text-[#6D6D68] font-light leading-relaxed">
-            The EntireFM Partner Network formalises and builds on years of supplier breakfasts, technical sessions, manufacturer engagement, and training activity across the UK.
+          <p className="text-sm sm:text-base text-[#566378] font-light leading-relaxed">
+            The TAFM Partner Network formalises and builds on years of supplier breakfasts, technical sessions, manufacturer engagement, and training activity across the UK.
           </p>
         </div>
 
         {/* Narrative Box */}
-        <div className="mb-10 p-6 sm:p-7 rounded-[8px] bg-white border border-[#E8E8E5] shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div className="mb-10 p-6 sm:p-7 rounded-[8px] bg-white border border-[#E4E7ED] shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="space-y-1.5 max-w-3xl">
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#EA580C]">
+            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#FF7A00]">
               <History className="w-4 h-4" />
-              <span>Evolution into the EntireFM Partner Network</span>
+              <span>Evolution into the TAFM Partner Network</span>
             </div>
             <p className="text-xs sm:text-sm text-[#2D2D2D] font-light leading-relaxed">
               What began as practical supplier breakfasts and equipment training has grown into a structured programme connecting hundreds of trade contractors, OEMs, and property leaders across the country.
@@ -433,7 +433,7 @@ export function PastEventsArchiveSection() {
 
           <a
             href="/suppliers/partner-network"
-            className="px-4 py-2.5 rounded-[4px] bg-[#111111] hover:bg-[#222222] text-white text-xs font-semibold uppercase tracking-wider shrink-0 inline-flex items-center gap-2 transition-colors"
+            className="px-4 py-2.5 rounded-[4px] bg-[#0b132b] hover:bg-[#222222] text-white text-xs font-semibold uppercase tracking-wider shrink-0 inline-flex items-center gap-2 transition-colors"
           >
             <span>Explore Partner Network</span>
             <ArrowRight className="w-3.5 h-3.5" />
@@ -452,8 +452,8 @@ export function PastEventsArchiveSection() {
                   onClick={() => setSelectedCategory(tab.id as PastEventCategory)}
                   className={`whitespace-nowrap px-3 py-1.5 text-xs font-medium rounded-[4px] transition-all duration-200 ${
                     isActive
-                      ? 'bg-[#111111] text-white shadow-2xs'
-                      : 'bg-white text-[#6D6D68] border border-[#E8E8E5] hover:bg-[#FAFAF8] hover:text-[#111111]'
+                      ? 'bg-[#0b132b] text-white shadow-2xs'
+                      : 'bg-white text-[#566378] border border-[#E4E7ED] hover:bg-[#FBFBFA] hover:text-[#0b132b]'
                   }`}
                 >
                   {tab.label}
@@ -465,15 +465,15 @@ export function PastEventsArchiveSection() {
           {/* Year Select Filter */}
           <div className="flex items-center gap-2 shrink-0 self-start lg:self-auto">
             <span className="text-[11px] font-bold uppercase tracking-wider text-[#9A9A95]">Filter Year:</span>
-            <div className="flex items-center gap-1 bg-white p-1 rounded-[4px] border border-[#E8E8E5]">
+            <div className="flex items-center gap-1 bg-white p-1 rounded-[4px] border border-[#E4E7ED]">
               {years.map((yr) => (
                 <button
                   key={yr}
                   onClick={() => setSelectedYear(yr)}
                   className={`px-2.5 py-1 text-xs rounded-[3px] font-medium transition-all ${
                     selectedYear === yr
-                      ? 'bg-[#111111] text-white'
-                      : 'text-[#6D6D68] hover:text-[#111111]'
+                      ? 'bg-[#0b132b] text-white'
+                      : 'text-[#566378] hover:text-[#0b132b]'
                   }`}
                 >
                   {yr === 'all' ? 'All' : yr}
@@ -486,7 +486,7 @@ export function PastEventsArchiveSection() {
         {/* Event Cards Grid */}
         <div className="space-y-4">
           {filteredEvents.length === 0 ? (
-            <div className="bg-white border border-[#E8E8E5] rounded-[8px] p-12 text-center text-[#6D6D68] font-light text-sm">
+            <div className="bg-white border border-[#E4E7ED] rounded-[8px] p-12 text-center text-[#566378] font-light text-sm">
               No historical records found for this category and year combination.
             </div>
           ) : (
@@ -495,16 +495,16 @@ export function PastEventsArchiveSection() {
               return (
                 <div
                   key={evt.id}
-                  className="bg-white border border-[#E8E8E5] rounded-[8px] p-6 sm:p-7 hover:border-[#EA580C]/30 transition-all duration-200 shadow-2xs space-y-4"
+                  className="bg-white border border-[#E4E7ED] rounded-[8px] p-6 sm:p-7 hover:border-[#FF7A00]/30 transition-all duration-200 shadow-2xs space-y-4"
                 >
                   {/* Card Header Row */}
                   <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-4">
                     <div className="space-y-2">
                       <div className="flex flex-wrap items-center gap-2">
-                        <span className="text-[10px] font-bold uppercase tracking-wider bg-[#111111] text-white px-2 py-0.5 rounded-[3px]">
+                        <span className="text-[10px] font-bold uppercase tracking-wider bg-[#0b132b] text-white px-2 py-0.5 rounded-[3px]">
                           {evt.categoryLabel}
                         </span>
-                        <span className="text-[10px] font-bold uppercase tracking-wider bg-[#FAFAF8] text-[#6D6D68] border border-[#E8E8E5] px-2 py-0.5 rounded-[3px]">
+                        <span className="text-[10px] font-bold uppercase tracking-wider bg-[#FBFBFA] text-[#566378] border border-[#E4E7ED] px-2 py-0.5 rounded-[3px]">
                           {evt.period}
                         </span>
                         <span className="text-xs text-[#9A9A95] font-light">
@@ -512,11 +512,11 @@ export function PastEventsArchiveSection() {
                         </span>
                       </div>
 
-                      <h3 className="text-lg sm:text-xl font-semibold text-[#111111] leading-snug">
+                      <h3 className="text-lg sm:text-xl font-semibold text-[#0b132b] leading-snug">
                         {evt.title}
                       </h3>
 
-                      <p className="text-xs sm:text-sm text-[#6D6D68] font-light max-w-4xl leading-relaxed">
+                      <p className="text-xs sm:text-sm text-[#566378] font-light max-w-4xl leading-relaxed">
                         {evt.summary}
                       </p>
                     </div>
@@ -524,7 +524,7 @@ export function PastEventsArchiveSection() {
                     <div className="shrink-0 pt-1">
                       <button
                         onClick={() => setExpandedId(isExpanded ? null : evt.id)}
-                        className="px-3.5 py-2 rounded-[4px] bg-[#FAFAF8] hover:bg-white border border-[#E8E8E5] text-xs font-semibold text-[#111111] inline-flex items-center gap-1 transition-all"
+                        className="px-3.5 py-2 rounded-[4px] bg-[#FBFBFA] hover:bg-white border border-[#E4E7ED] text-xs font-semibold text-[#0b132b] inline-flex items-center gap-1 transition-all"
                       >
                         <span>{isExpanded ? 'Hide Details' : 'View Full Details & Topics'}</span>
                         <ChevronRight className={`w-3.5 h-3.5 transition-transform duration-200 ${isExpanded ? 'rotate-90' : ''}`} />
@@ -533,20 +533,20 @@ export function PastEventsArchiveSection() {
                   </div>
 
                   {/* Metadata Row */}
-                  <div className="pt-3 border-t border-[#E8E8E5] flex flex-wrap items-center gap-y-2 gap-x-6 text-xs text-[#6D6D68] font-light">
+                  <div className="pt-3 border-t border-[#E4E7ED] flex flex-wrap items-center gap-y-2 gap-x-6 text-xs text-[#566378] font-light">
                     <div className="flex items-center gap-1.5">
-                      <MapPin className="w-3.5 h-3.5 text-[#EA580C] shrink-0" />
+                      <MapPin className="w-3.5 h-3.5 text-[#FF7A00] shrink-0" />
                       <span>{evt.location}</span>
                     </div>
                     <div className="flex items-center gap-1.5">
                       <Users className="w-3.5 h-3.5 text-[#9A9A95] shrink-0" />
-                      <span>Participants: <strong className="font-medium text-[#111111]">{evt.audience}</strong></span>
+                      <span>Participants: <strong className="font-medium text-[#0b132b]">{evt.audience}</strong></span>
                     </div>
                   </div>
 
                   {/* Expandable Technical Context & Key Topics */}
                   {isExpanded && (
-                    <div className="mt-4 pt-5 border-t border-[#E8E8E5] grid grid-cols-1 lg:grid-cols-2 gap-6 bg-[#FAFAF8] p-5 sm:p-6 rounded-[6px] border border-[#E8E8E5]">
+                    <div className="mt-4 pt-5 border-t border-[#E4E7ED] grid grid-cols-1 lg:grid-cols-2 gap-6 bg-[#FBFBFA] p-5 sm:p-6 rounded-[6px] border border-[#E4E7ED]">
                       <div className="space-y-4">
                         <div>
                           <span className="text-[10px] font-bold uppercase tracking-wider text-[#9A9A95] block mb-1.5">
@@ -557,8 +557,8 @@ export function PastEventsArchiveSection() {
                           </p>
                         </div>
 
-                        <div className="p-3.5 bg-white rounded-[6px] border border-[#EA580C]/20">
-                          <span className="text-[10px] font-bold uppercase tracking-wider text-[#EA580C] block mb-1">
+                        <div className="p-3.5 bg-white rounded-[6px] border border-[#FF7A00]/20">
+                          <span className="text-[10px] font-bold uppercase tracking-wider text-[#FF7A00] block mb-1">
                             HOW THIS IS NOW FORMALISED:
                           </span>
                           <p className="text-xs text-[#2D2D2D] font-light leading-relaxed">
@@ -574,7 +574,7 @@ export function PastEventsArchiveSection() {
                         <div className="space-y-2">
                           {evt.keyTopics.map((topic, idx) => (
                             <div key={idx} className="flex items-start gap-2.5 text-xs text-[#2D2D2D]">
-                              <CheckCircle2 className="w-3.5 h-3.5 text-[#EA580C] shrink-0 mt-0.5" />
+                              <CheckCircle2 className="w-3.5 h-3.5 text-[#FF7A00] shrink-0 mt-0.5" />
                               <span className="font-light">{topic}</span>
                             </div>
                           ))}
@@ -589,16 +589,16 @@ export function PastEventsArchiveSection() {
         </div>
 
         {/* Closing Note on Historical Records */}
-        <div className="mt-12 p-6 rounded-[8px] bg-white border border-[#E8E8E5] text-center max-w-3xl mx-auto space-y-2">
-          <p className="text-xs text-[#6D6D68] font-light">
-            Have you participated in a previous supplier breakfast, training session or technical demonstration with EntireFM?
+        <div className="mt-12 p-6 rounded-[8px] bg-white border border-[#E4E7ED] text-center max-w-3xl mx-auto space-y-2">
+          <p className="text-xs text-[#566378] font-light">
+            Have you participated in a previous supplier breakfast, training session or technical demonstration with TAFM?
           </p>
           <div className="flex items-center justify-center gap-4 text-xs font-semibold">
-            <a href="/suppliers/partner-network" className="text-[#EA580C] hover:underline">
+            <a href="/suppliers/partner-network" className="text-[#FF7A00] hover:underline">
               Join the formal Partner Network →
             </a>
-            <span className="text-[#E8E8E5]">|</span>
-            <a href="/suppliers/apply" className="text-[#111111] hover:underline">
+            <span className="text-[#E4E7ED]">|</span>
+            <a href="/suppliers/apply" className="text-[#0b132b] hover:underline">
               Apply as an Approved Supplier →
             </a>
           </div>

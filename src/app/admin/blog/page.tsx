@@ -2,14 +2,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { memoryStore } from '@/server/blog/store';
 
-export const metadata: Metadata = { title: 'Editorial Dashboard | Blog | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Editorial Dashboard | Blog | TAFM Admin' };
 
 const statusBadge = (s: string) => {
   const m: Record<string, string> = {
     PUBLISHED: 'bg-emerald-900/40 text-emerald-300',
     SCHEDULED: 'bg-blue-900/40 text-blue-300',
     DRAFT: 'bg-zinc-800 text-zinc-300',
-    AI_DRAFT: 'bg-purple-900/40 text-purple-300',
+    AI_DRAFT: 'bg-brand-carbon/40 text-brand-electric-bright',
     NEEDS_REVIEW: 'bg-orange-900/40 text-orange-300',
     READY: 'bg-cyan-900/40 text-cyan-300',
     ARCHIVED: 'bg-zinc-900 text-zinc-500',
@@ -32,7 +32,7 @@ export default function BlogDashboard() {
     { label: 'Scheduled', value: scheduled.length, href: '/admin/blog/posts?status=SCHEDULED', colour: 'text-blue-400' },
     { label: 'Drafts', value: drafts.length, href: '/admin/blog/posts?status=DRAFT', colour: 'text-yellow-400' },
     { label: 'Needs Review', value: needsReview.length, href: '/admin/blog/ai-queue', colour: 'text-orange-400' },
-    { label: 'Topic Opps', value: topics.length, href: '/admin/blog/topics', colour: 'text-purple-400' },
+    { label: 'Topic Opps', value: topics.length, href: '/admin/blog/topics', colour: 'text-brand-electric-bright' },
   ];
 
   const recentPosts = [...posts]
@@ -76,7 +76,7 @@ export default function BlogDashboard() {
           Publication Pipeline
         </h2>
         <div className="flex items-center gap-2 text-xs text-zinc-400 flex-wrap">
-          <span className="px-3 py-1 bg-purple-900/30 text-purple-300 rounded-full">
+          <span className="px-3 py-1 bg-brand-carbon/30 text-brand-electric-bright rounded-full">
             Topics ({topics.length})
           </span>
           <span className="text-zinc-600">→</span>

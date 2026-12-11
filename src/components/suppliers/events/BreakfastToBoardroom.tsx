@@ -32,7 +32,7 @@ const TIERS = [
     icon: Landmark,
     role: 'FM & Property Leaders',
     description: 'Procurement, asset management, and senior FM leads responsible for supply chain development, service specification, and strategic supplier partnerships.',
-    accent: '#EA580C',
+    accent: '#FF7A00',
     width: 'w-full',
     justify: 'justify-start',
   },
@@ -40,14 +40,14 @@ const TIERS = [
 
 export function BreakfastToBoardroom() {
   return (
-    <section className="py-20 lg:py-28 bg-[#0B1220] text-white border-b border-[#1E2A3A]">
+    <section className="py-20 lg:py-28 bg-[#0B132B] text-white border-b border-[#1E2A3A]">
       <div className="container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
           {/* Left — Text */}
           <div className="space-y-5">
             <div className="inline-flex items-center gap-2">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C]" />
-              <span className="text-[11px] font-bold uppercase tracking-wider text-[#EA580C]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00]" />
+              <span className="text-[11px] font-bold uppercase tracking-wider text-[#FF7A00]">
                 THE FM ECOSYSTEM
               </span>
             </div>
@@ -57,7 +57,7 @@ export function BreakfastToBoardroom() {
             </h2>
 
             <p className="text-sm sm:text-base text-[#9A9A95] font-light leading-relaxed">
-              EntireFM events bring together all levels of the FM supply chain — from the engineers installing and maintaining systems, to the procurement leads designing the contracts those engineers will deliver.
+              TAFM events bring together all levels of the FM supply chain — from the engineers installing and maintaining systems, to the procurement leads designing the contracts those engineers will deliver.
             </p>
 
             <p className="text-sm text-[#9A9A95] font-light leading-relaxed">
@@ -67,7 +67,7 @@ export function BreakfastToBoardroom() {
             <div className="pt-4">
               <a
                 href="/suppliers/partner-network"
-                className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#FFEDD5] hover:text-[#EA580C] transition-colors"
+                className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#FFF4E8] hover:text-[#FF7A00] transition-colors"
               >
                 <span>View the Partner Network</span>
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM LOBBY COMMUNITY & KNOWLEDGE ENGINE DATA MODELS
+ * TAFM LOBBY COMMUNITY & KNOWLEDGE ENGINE DATA MODELS
  * ========================================================
  * Strictly segregated from CAFM database models.
  */

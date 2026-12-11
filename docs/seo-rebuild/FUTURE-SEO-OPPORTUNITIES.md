@@ -1,5 +1,5 @@
 # FUTURE SEO OPPORTUNITIES & NEW GROWTH BACKLOG
-## EntireFM SEO Recovery Rebuild — Phase 04 Archive
+## TAFM SEO Recovery Rebuild — Phase 04 Archive
 **Generated:** 2026-08-22  
 **Status:** Backlog Catalogued (Implementation held strictly for Phase 06)  
 **Rule:** No routes in this document may be built until the historic estate restoration (Phase 04) and ranking recovery enhancement (Phase 05) are complete.

@@ -20,12 +20,12 @@ export default async function AdminCommandCentrePage() {
   const [metrics, allSites, complianceKpis, leadsData, unreadNotifications, analyticsData, workOrders] =
     await Promise.all([
       getOperationalMetrics(),
-      listSites(),
+      listSites({ scope: session }),
       getComplianceKPIs(undefined, undefined, session ?? undefined).catch(() => ({})),
       listExtendedLeads({ limit: 15 }).catch(() => ({ leads: [], total: 0 })),
       listNotifications({ unreadOnly: true, limit: 10 }).catch(() => []),
       getWebsiteAnalytics('30d').catch(() => null),
-      listWorkOrders().catch(() => []),
+      listWorkOrders({ scope: session }).catch(() => []),
     ]);
 
   // Aggregate active live work orders per site

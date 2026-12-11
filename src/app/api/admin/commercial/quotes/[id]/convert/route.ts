@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentSession } from '@/server/identity';
 import { convertQuoteToWorkOrder } from '@/server/commercial';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export const dynamic = 'force-dynamic';
 
@@ -14,7 +15,10 @@ export async function POST(request: NextRequest, context: RouteContext) {
     return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
   }
 
-  try {
+  const permissionDenied = denyWithoutPermission(session, 'quote:create');
+  if (permissionDenied) return permissionDenied;
+
+    try {
     const { id } = await context.params;
     let overrideStatus = false;
     try {

@@ -107,11 +107,11 @@ export function ContractorIntelligenceClient({
   return (
     <div className="space-y-6">
       {/* Header Banner */}
-      <div className="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 rounded-2xl p-6 text-white shadow-xl">
+      <div className="bg-gradient-to-r from-slate-900 via-brand-carbon to-slate-900 rounded-2xl p-6 text-white shadow-xl">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
             <div className="flex items-center gap-2 mb-1">
-              <span className="text-xs font-semibold uppercase tracking-wider text-indigo-400 bg-indigo-950/60 px-2.5 py-1 rounded-md border border-indigo-800/50">
+              <span className="text-xs font-semibold uppercase tracking-wider text-brand-electric-bright bg-brand-carbon/60 px-2.5 py-1 rounded-md border border-brand-indigo/50">
                 CP-09 Intelligence Centre
               </span>
               <span className="text-xs text-slate-400">Personalised to {feed.contractorName}</span>
@@ -143,7 +143,7 @@ export function ContractorIntelligenceClient({
           ))}
           <span className="text-slate-500">•</span>
           {feed.jurisdictions.map((j) => (
-            <span key={j} className="bg-indigo-950/80 text-indigo-300 px-2.5 py-0.5 rounded-full border border-indigo-800/50">
+            <span key={j} className="bg-brand-carbon/80 text-brand-electric-bright px-2.5 py-0.5 rounded-full border border-brand-indigo/50">
               {j}
             </span>
           ))}
@@ -407,9 +407,9 @@ function IntelligenceItemCard({
           {/* Why You're Seeing This */}
           {whyYoureSeeing.length > 0 && (
             <div className="mt-3 flex flex-wrap gap-1.5 items-center">
-              <span className="text-[10px] font-semibold text-indigo-700 uppercase tracking-wider">Matched:</span>
+              <span className="text-[10px] font-semibold text-brand-electric-ink uppercase tracking-wider">Matched:</span>
               {whyYoureSeeing.map((w, idx) => (
-                <span key={idx} className="text-[11px] text-indigo-800 bg-indigo-50 border border-indigo-100 px-2 py-0.5 rounded-md">
+                <span key={idx} className="text-[11px] text-brand-electric-ink bg-brand-tint-50 border border-brand-tint-100 px-2 py-0.5 rounded-md">
                   {w}
                 </span>
               ))}
@@ -440,7 +440,7 @@ function IntelligenceItemCard({
             href={item.canonicalUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[11px] text-indigo-600 hover:underline inline-flex items-center gap-1"
+            className="text-[11px] text-brand-electric-ink hover:underline inline-flex items-center gap-1"
           >
             Official Source ↗
           </a>
@@ -529,7 +529,7 @@ function CredentialWatchView({ credentialWatch }: { credentialWatch: CredentialW
                   <div className="flex items-center gap-2">
                     <span className="text-sm font-bold text-gray-900">{cred.credentialType}</span>
                     {cred.isClosedRegister && (
-                      <span className="text-[10px] bg-purple-100 text-purple-800 font-semibold px-2 py-0.5 rounded">
+                      <span className="text-[10px] bg-brand-tint-100 text-brand-electric-ink font-semibold px-2 py-0.5 rounded">
                         Closed Register
                       </span>
                     )}
@@ -557,7 +557,7 @@ function CredentialWatchView({ credentialWatch }: { credentialWatch: CredentialW
                       href={cred.officialRegisterUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-xs font-medium text-indigo-600 hover:text-indigo-800 border border-indigo-200 bg-indigo-50/50 px-2.5 py-1 rounded-md"
+                      className="text-xs font-medium text-brand-electric-ink hover:text-brand-electric-ink border border-brand-tint-200 bg-brand-tint-50/50 px-2.5 py-1 rounded-md"
                     >
                       Verify on Register ↗
                     </a>

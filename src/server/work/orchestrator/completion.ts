@@ -1,5 +1,5 @@
 /**
- * ENTIREFM COMPLETION READINESS EVALUATOR (Phase 0M Addendum)
+ * TAFM COMPLETION READINESS EVALUATOR (Phase 0M Addendum)
  * ============================================================
  * Deterministic gate preventing premature completion and billing handoff.
  *

@@ -37,9 +37,9 @@ import {
 import { generateRouteMetadata } from '@/lib/metadata/generate-metadata';
 
 export const metadata: Metadata = generateRouteMetadata('/suppliers/partner-network', {
-  title: 'EntireFM Partner Network | Contractor Operating Platform & Supply Chain',
+  title: 'TAFM Partner Network | Contractor Operating Platform & Supply Chain',
   description:
-    'Join the EntireFM Partner Network. A professional digital operating environment, compliance infrastructure, business tools, and managed FM supply chain for trade contractors.',
+    'Join the TAFM Partner Network. A professional digital operating environment, compliance infrastructure, business tools, and managed FM supply chain for trade contractors.',
 });
 
 export default function PartnerNetworkPublicPage() {
@@ -56,12 +56,12 @@ export default function PartnerNetworkPublicPage() {
       <main id="main" className="flex-grow">
         {/* 1. HERO */}
         <SupplierHero
-          eyebrow="ENTIREFM PARTNER NETWORK // MANAGED SUPPLY CHAIN &amp; CONTRACTOR PLATFORM"
+          eyebrow="TAFM PARTNER NETWORK // MANAGED SUPPLY CHAIN &amp; CONTRACTOR PLATFORM"
           title="More than a supplier list."
           subtitle="A complete contractor operating platform."
-          intro="EntireFM Partner Network gives trade contractors a professional operating environment designed specifically for commercial FM delivery—combining compliance infrastructure, workforce management, RAMS, job delivery tools, business intelligence, and verified supply chain participation."
-          imageSrc="/images/editorial/entirefm-client-review-2000w.webp"
-          imageAlt="EntireFM Partner Network directors meeting with regional engineering contractors"
+          intro="TAFM Partner Network gives trade contractors a professional operating environment designed specifically for commercial FM delivery—combining compliance infrastructure, workforce management, RAMS, job delivery tools, business intelligence, and verified supply chain participation."
+          imageSrc="/images/tafm/tafm-ppm-asset-survey.jpg"
+          imageAlt="TAFM Partner Network directors meeting with regional engineering contractors"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Apply to Join the Network', href: '/suppliers/apply' }}
           secondaryCta={{ label: 'Explore the Contractor Platform', href: '#platform-preview' }}
@@ -83,7 +83,7 @@ export default function PartnerNetworkPublicPage() {
                 More than access to work.
               </h2>
               <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-                EntireFM Partner Network membership gives contractors access to a professional operating environment designed specifically around commercial FM delivery. Your business gains structured technology, compliance safeguards, and productivity tools that operate every day—not just when a work order arrives.
+                TAFM Partner Network membership gives contractors access to a professional operating environment designed specifically around commercial FM delivery. Your business gains structured technology, compliance safeguards, and productivity tools that operate every day—not just when a work order arrives.
               </p>
             </div>
 
@@ -92,7 +92,7 @@ export default function PartnerNetworkPublicPage() {
               {/* 01 OPERATE */}
               <div className="p-7 bg-[#FAF9FB] border border-slate-200 rounded-sm space-y-4 flex flex-col justify-between">
                 <div className="space-y-3">
-                  <div className="flex items-center gap-2 text-[#EA580C]">
+                  <div className="flex items-center gap-2 text-[#FF7A00]">
                     <Sliders className="h-5 w-5 shrink-0" />
                     <span className="text-xs font-bold uppercase tracking-wider">01 &bull; OPERATE</span>
                   </div>
@@ -143,7 +143,7 @@ export default function PartnerNetworkPublicPage() {
               {/* 04 STAY INFORMED */}
               <div className="p-7 bg-[#FAF9FB] border border-slate-200 rounded-sm space-y-4 flex flex-col justify-between">
                 <div className="space-y-3">
-                  <div className="flex items-center gap-2 text-purple-600">
+                  <div className="flex items-center gap-2 text-brand-electric-ink">
                     <Compass className="h-5 w-5 shrink-0" />
                     <span className="text-xs font-bold uppercase tracking-wider">04 &bull; STAY INFORMED</span>
                   </div>
@@ -164,9 +164,9 @@ export default function PartnerNetworkPublicPage() {
                     <Users className="h-5 w-5 shrink-0" />
                     <span className="text-xs font-bold uppercase tracking-wider">05 &bull; CONNECT</span>
                   </div>
-                  <h3 className="text-lg font-normal text-slate-900">EntireFM Supply Chain &amp; OEM Network</h3>
+                  <h3 className="text-lg font-normal text-slate-900">TAFM Supply Chain &amp; OEM Network</h3>
                   <p className="text-xs text-slate-600 font-light leading-relaxed">
-                    Direct access to EntireFM procurement teams, regional technical breakfasts, manufacturer product sessions, OEM alliances, and continuing professional development (CPD) forums.
+                    Direct access to TAFM procurement teams, regional technical breakfasts, manufacturer product sessions, OEM alliances, and continuing professional development (CPD) forums.
                   </p>
                 </div>
                 <div className="pt-3 border-t border-slate-200 text-[11px] text-slate-500 font-light">
@@ -177,13 +177,13 @@ export default function PartnerNetworkPublicPage() {
               {/* 06 WORK */}
               <div className="p-7 bg-[#FAF9FB] border border-slate-200 rounded-sm space-y-4 flex flex-col justify-between">
                 <div className="space-y-3">
-                  <div className="flex items-center gap-2 text-[#EA580C]">
+                  <div className="flex items-center gap-2 text-[#FF7A00]">
                     <Briefcase className="h-5 w-5 shrink-0" />
                     <span className="text-xs font-bold uppercase tracking-wider">06 &bull; WORK</span>
                   </div>
                   <h3 className="text-lg font-normal text-slate-900">Managed Supply Chain Allocation</h3>
                   <p className="text-xs text-slate-600 font-light leading-relaxed">
-                    Potential work opportunities across EntireFM client estates where declared capabilities, trade competencies, regional coverage, and live client demand align.
+                    Potential work opportunities across TAFM client estates where declared capabilities, trade competencies, regional coverage, and live client demand align.
                   </p>
                 </div>
                 <div className="pt-3 border-t border-slate-200 text-[11px] text-slate-500 font-light">
@@ -203,7 +203,7 @@ export default function PartnerNetworkPublicPage() {
                 This is what you&apos;re actually getting for your membership.
               </h2>
               <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-                Your EntireFM membership gives your business a professional operating environment for compliance, workforce management, RAMS, job delivery, documentation, and business productivity.
+                Your TAFM membership gives your business a professional operating environment for compliance, workforce management, RAMS, job delivery, documentation, and business productivity.
               </p>
             </div>
 
@@ -230,14 +230,14 @@ export default function PartnerNetworkPublicPage() {
                 Everything you need to operate as a modern FM contractor.
               </h2>
               <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-                EntireFM membership brings the tools contractors normally have to assemble across separate third-party systems into one professional operating environment.
+                TAFM membership brings the tools contractors normally have to assemble across separate third-party systems into one professional operating environment.
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {/* Feature 01 */}
               <div className="space-y-3 p-6 rounded-sm border border-slate-200 bg-[#FAF9FB]">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">
                   01 &bull; Contractor Control Centre
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">
@@ -255,7 +255,7 @@ export default function PartnerNetworkPublicPage() {
 
               {/* Feature 02 */}
               <div className="space-y-3 p-6 rounded-sm border border-slate-200 bg-[#FAF9FB]">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">
                   02 &bull; Compliance &amp; Document Vault
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">
@@ -273,7 +273,7 @@ export default function PartnerNetworkPublicPage() {
 
               {/* Feature 03 */}
               <div className="space-y-3 p-6 rounded-sm border border-slate-200 bg-[#FAF9FB]">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">
                   03 &bull; RAMS &amp; Job Packs
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">
@@ -291,7 +291,7 @@ export default function PartnerNetworkPublicPage() {
 
               {/* Feature 04 */}
               <div className="space-y-3 p-6 rounded-sm border border-slate-200 bg-[#FAF9FB]">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">
                   04 &bull; Workforce &amp; Competency
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">
@@ -309,7 +309,7 @@ export default function PartnerNetworkPublicPage() {
 
               {/* Feature 05 */}
               <div className="space-y-3 p-6 rounded-sm border border-slate-200 bg-[#FAF9FB]">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">
                   05 &bull; Business Tools
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">
@@ -327,7 +327,7 @@ export default function PartnerNetworkPublicPage() {
 
               {/* Feature 06 */}
               <div className="space-y-3 p-6 rounded-sm border border-slate-200 bg-[#FAF9FB]">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">
                   06 &bull; Contractor Intelligence
                 </div>
                 <h3 className="text-base font-semibold text-slate-900">
@@ -358,23 +358,23 @@ export default function PartnerNetworkPublicPage() {
                 </h2>
                 <div className="space-y-4 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
                   <p>
-                    EntireFM operates a managed, professionally governed supply chain rather than an open contractor directory. Membership helps fund and support the secure technology platform, compliance infrastructure, document verification processes, and operational toolsets that sit behind the network.
+                    TAFM operates a managed, professionally governed supply chain rather than an open contractor directory. Membership helps fund and support the secure technology platform, compliance infrastructure, document verification processes, and operational toolsets that sit behind the network.
                   </p>
                   <p>
-                    Contractors receive ongoing business value every day—from statutory document storage and risk assessments to labour calculators and regulatory surveillance—independently of whether an EntireFM work order arrives tomorrow.
+                    Contractors receive ongoing business value every day—from statutory document storage and risk assessments to labour calculators and regulatory surveillance—independently of whether a TAFM work order arrives tomorrow.
                   </p>
                 </div>
 
                 {/* Restrained Trust Statement */}
                 <div className="p-6 bg-white border-l-4 border-slate-900 rounded-sm border border-slate-200 shadow-xs space-y-2">
                   <div className="flex items-center gap-2 text-slate-900">
-                    <ShieldCheck className="h-4 w-4 text-[#EA580C]" />
+                    <ShieldCheck className="h-4 w-4 text-[#FF7A00]" />
                     <h3 className="text-sm font-bold uppercase tracking-wider">
                       Membership does not buy work.
                     </h3>
                   </div>
                   <p className="text-xs text-slate-600 font-light leading-relaxed">
-                    EntireFM does not guarantee a volume of work, minimum spend, or priority allocation simply because a contractor holds membership. Work is allocated strictly according to operational requirements, capability, geography, compliance status, workforce competency, availability, and client/site specifications.
+                    TAFM does not guarantee a volume of work, minimum spend, or priority allocation simply because a contractor holds membership. Work is allocated strictly according to operational requirements, capability, geography, compliance status, workforce competency, availability, and client/site specifications.
                   </p>
                 </div>
               </div>
@@ -382,7 +382,7 @@ export default function PartnerNetworkPublicPage() {
               {/* Right column: Membership Value Stack */}
               <div className="lg:col-span-5 bg-white border border-slate-200 p-8 rounded-sm shadow-xs space-y-6">
                 <div className="space-y-1">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-[#EA580C]">
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-[#FF7A00]">
                     INFRASTRUCTURE &amp; SERVICE SUPPORT
                   </span>
                   <h3 className="text-lg font-bold text-slate-900">
@@ -401,11 +401,11 @@ export default function PartnerNetworkPublicPage() {
                     { num: '04', title: 'RAMS & Job Pack Technology', desc: 'FM risk assessment generator and site packs' },
                     { num: '05', title: 'Business Productivity Tools', desc: 'Labour rate, margin, and call-out calculators' },
                     { num: '06', title: 'Regulatory & Technical Intelligence', desc: 'Company Watch, Credential Watch, and safety bulletins' },
-                    { num: '07', title: 'Managed Network Participation', desc: 'Verified status across EntireFM regional hubs' },
+                    { num: '07', title: 'Managed Network Participation', desc: 'Verified status across TAFM regional hubs' },
                     { num: '08', title: 'Technical Events & Industry Access', desc: 'OEM alliances, manufacturer days, and technical breakfasts' },
                   ].map((item) => (
                     <div key={item.num} className="p-2.5 rounded bg-[#FAF9FB] border border-slate-100 flex items-start gap-3">
-                      <span className="text-xs font-mono font-bold text-[#EA580C] shrink-0 mt-0.5">
+                      <span className="text-xs font-mono font-bold text-[#FF7A00] shrink-0 mt-0.5">
                         {item.num}
                       </span>
                       <div>
@@ -429,7 +429,7 @@ export default function PartnerNetworkPublicPage() {
                 A contractor operating platform, not another supplier directory.
               </h2>
               <p className="text-sm sm:text-base text-slate-600 font-light leading-relaxed max-w-2xl mx-auto">
-                EntireFM is not simply collecting contractor names and phone numbers to sell leads. Approved partners operate within a structured digital environment covering compliance, documents, workforce competencies, risk, work execution, and operational intelligence.
+                TAFM is not simply collecting contractor names and phone numbers to sell leads. Approved partners operate within a structured digital environment covering compliance, documents, workforce competencies, risk, work execution, and operational intelligence.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-6 text-left">
@@ -455,8 +455,8 @@ export default function PartnerNetworkPublicPage() {
 
                 <div className="p-5 rounded-sm bg-white border-2 border-slate-900 space-y-2 shadow-xs">
                   <div className="text-xs font-bold text-slate-900 flex items-center gap-1.5">
-                    <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C]" />
-                    EntireFM Partner Network
+                    <span className="h-1.5 w-1.5 rounded-full bg-[#FF7A00]" />
+                    TAFM Partner Network
                   </div>
                   <p className="text-xs text-slate-600 font-light leading-relaxed">
                     Integrated operating environment, verified supply chain status, statutory surveillance, and commercial FM tools.
@@ -490,7 +490,7 @@ export default function PartnerNetworkPublicPage() {
                 {
                   step: '02',
                   title: 'Verify',
-                  desc: 'EntireFM due diligence team reviews your statutory evidence, insurance levels, and trade qualifications.',
+                  desc: 'TAFM due diligence team reviews your statutory evidence, insurance levels, and trade qualifications.',
                 },
                 {
                   step: '03',
@@ -515,7 +515,7 @@ export default function PartnerNetworkPublicPage() {
               ].map((stage) => (
                 <div key={stage.step} className="p-6 bg-white border border-slate-200 rounded-sm space-y-3 shadow-xs">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-mono font-bold text-[#EA580C] px-2 py-0.5 rounded bg-orange-50 border border-orange-200">
+                    <span className="text-xs font-mono font-bold text-[#FF7A00] px-2 py-0.5 rounded bg-orange-50 border border-orange-200">
                       STAGE {stage.step}
                     </span>
                     <span className="text-xs font-medium text-slate-400">Lifecycle</span>
@@ -537,7 +537,7 @@ export default function PartnerNetworkPublicPage() {
                 Local capability. National standards.
               </h2>
               <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-                EntireFM builds its contractor network around regional coverage, response capability, and specialist expertise. Contractors can declare the trades and geographical areas they genuinely operate within, allowing EntireFM to build an accurate picture of supply-chain capability.
+                TAFM builds its contractor network around regional coverage, response capability, and specialist expertise. Contractors can declare the trades and geographical areas they genuinely operate within, allowing TAFM to build an accurate picture of supply-chain capability.
               </p>
             </div>
 
@@ -570,7 +570,7 @@ export default function PartnerNetworkPublicPage() {
               ].map((hub, idx) => (
                 <div key={idx} className="p-7 bg-[#FAF9FB] border border-slate-200 rounded-sm space-y-4 flex flex-col justify-between">
                   <div className="space-y-3">
-                    <div className="flex items-center gap-2 text-[#EA580C]">
+                    <div className="flex items-center gap-2 text-[#FF7A00]">
                       <MapPin className="h-4 w-4 shrink-0" />
                       <span className="text-xs font-medium uppercase tracking-wider">{hub.region}</span>
                     </div>
@@ -596,7 +596,7 @@ export default function PartnerNetworkPublicPage() {
 
             {/* Non-restrictive trade clarification notice */}
             <div className="mt-8 p-4 bg-[#FAF9FB] border border-slate-200 rounded-sm text-xs text-slate-600 font-light flex items-start gap-3">
-              <Sparkles className="w-4 h-4 text-[#EA580C] shrink-0 mt-0.5" />
+              <Sparkles className="w-4 h-4 text-[#FF7A00] shrink-0 mt-0.5" />
               <div>
                 <strong>Non-Exhaustive Scope:</strong> Examples shown are illustrative rather than an exhaustive list of trades or current work requirements. The network is not restricted to the disciplines listed above. Contractors are encouraged to declare all genuine service capabilities and regional coverage during application.
               </div>
@@ -620,7 +620,7 @@ export default function PartnerNetworkPublicPage() {
                 Transparent Partner Network Tiers
               </h2>
               <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-                Choose the participation tier that matches your operational scale, team size, and business requirements. EntireFM Invitation Codes are accepted across all tiers.
+                Choose the participation tier that matches your operational scale, team size, and business requirements. TAFM Invitation Codes are accepted across all tiers.
               </p>
             </div>
 
@@ -634,7 +634,7 @@ export default function PartnerNetworkPublicPage() {
             <div className="max-w-3xl mb-12">
               <span className="eyebrow eyebrow-light">WORK ALLOCATION PRINCIPLES</span>
               <h2 className="text-3xl sm:text-4xl font-extralight text-slate-900 tracking-tight leading-tight">
-                Become part of the supply chain that delivers EntireFM work.
+                Become part of the supply chain that delivers TAFM work.
               </h2>
               <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
                 Once approved and active on the platform, contractors may be considered for work order assignments matching their operational profile. Work allocation remains strictly operationally driven:
@@ -710,11 +710,11 @@ export default function PartnerNetworkPublicPage() {
           <div className="container-wide relative z-10">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-6 space-y-6">
-                <span className="text-[11px] font-normal uppercase tracking-wider text-[#EA580C] block font-medium">
+                <span className="text-[11px] font-normal uppercase tracking-wider text-[#FF7A00] block font-medium">
                   TECHNICAL COLLABORATION // EVENTS HUB
                 </span>
                 <h2 className="text-3xl sm:text-4xl font-extralight tracking-tight text-white leading-tight">
-                  Connect at EntireFM Partner Forums &amp; Technical Sessions
+                  Connect at TAFM Partner Forums &amp; Technical Sessions
                 </h2>
                 <p className="text-sm sm:text-base text-slate-300 font-light leading-relaxed">
                   We host technical breakfasts, manufacturer product demonstrations, and supply chain summits where contractors, OEMs, and property leaders meet to discuss statutory updates and new technology.
@@ -731,7 +731,7 @@ export default function PartnerNetworkPublicPage() {
               </div>
 
               <div className="lg:col-span-6 bg-slate-950/90 border border-slate-800 rounded-sm p-8 sm:p-10 shadow-2xl space-y-4">
-                <div className="flex items-center gap-3 text-[#EA580C]">
+                <div className="flex items-center gap-3 text-[#FF7A00]">
                   <Calendar className="h-5 w-5 shrink-0" />
                   <span className="text-xs uppercase tracking-wider font-medium">UPCOMING FORUMS</span>
                 </div>
@@ -743,7 +743,7 @@ export default function PartnerNetworkPublicPage() {
                 </p>
                 <div className="pt-4 border-t border-slate-800 flex items-center justify-between">
                   <span className="text-xs text-slate-400 font-light">Included for registered network partners</span>
-                  <Link href="/suppliers/events" className="text-xs text-[#EA580C] hover:underline flex items-center gap-1 font-light">
+                  <Link href="/suppliers/events" className="text-xs text-[#FF7A00] hover:underline flex items-center gap-1 font-light">
                     Register Interest <ArrowRight className="h-3 w-3" />
                   </Link>
                 </div>
@@ -757,7 +757,7 @@ export default function PartnerNetworkPublicPage() {
           <div className="container-custom max-w-3xl space-y-6">
             <span className="eyebrow eyebrow-light">JOIN THE NETWORK</span>
             <h2 className="text-3xl sm:text-4xl font-extralight text-slate-900">
-              Apply to the EntireFM Partner Network
+              Apply to the TAFM Partner Network
             </h2>
             <p className="text-sm text-slate-600 max-w-xl mx-auto font-light leading-relaxed">
               Equip your business with a professional contractor operating environment, statutory compliance vault, business calculators, and managed FM supply chain participation.

@@ -24,17 +24,17 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
         )}
         <div className="relative flex items-center">
           {icon && (
-            <div className="pointer-events-none absolute left-3 flex items-center text-[#9B9B97]">
+            <div className="pointer-events-none absolute left-3 flex items-center text-[#8B96A7]">
               {icon}
             </div>
           )}
           <input
             id={inputId}
             ref={ref}
-            className={`w-full rounded-[8px] border bg-[#FFFFFF] px-3 py-1.5 text-[13px] text-[#101010] placeholder-[#9B9B97] transition-all duration-150 focus:border-[#FF6B24] focus:outline-none focus:ring-2 focus:ring-[#FF6B24]/10 disabled:bg-[#F0F0EE] disabled:text-[#9B9B97] ${
+            className={`w-full rounded-[8px] border bg-[#FFFFFF] px-3 py-1.5 text-[13px] text-[#101010] placeholder-[#8B96A7] transition-all duration-150 focus:border-[#FF9440] focus:outline-none focus:ring-2 focus:ring-[#FF9440]/10 disabled:bg-[#EFF0F3] disabled:text-[#8B96A7] ${
               icon ? 'pl-9' : ''
             } ${rightElement ? 'pr-9' : ''} ${
-              error ? 'border-[#B91C1C] focus:border-[#B91C1C] focus:ring-[#B91C1C]/10' : 'border-[#E4E4E1]'
+              error ? 'border-[#B91C1C] focus:border-[#B91C1C] focus:ring-[#B91C1C]/10' : 'border-[#E4E7ED]'
             } ${className}`}
             {...props}
           />

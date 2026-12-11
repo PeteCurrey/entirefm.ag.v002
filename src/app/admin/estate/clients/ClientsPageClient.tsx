@@ -203,7 +203,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
           <div className="flex items-center gap-2">
             <Link href="/admin/estate/team">
               <Button variant="secondary" size="sm" icon={<Users className="h-3.5 w-3.5" />}>
-                Manage EntireFM Team
+                Manage TAFM Team
               </Button>
             </Link>
             <Button
@@ -242,7 +242,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
 
       {/* KPI Metric Summary Strip */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-        <div className="rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] p-4 shadow-xs">
+        <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 shadow-xs">
           <div className="flex items-center justify-between">
             <span className="text-[11.5px] font-medium uppercase tracking-wider text-[#686866]">
               Total Client Accounts
@@ -255,7 +255,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
           </div>
         </div>
 
-        <div className="rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] p-4 shadow-xs">
+        <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 shadow-xs">
           <div className="flex items-center justify-between">
             <span className="text-[11.5px] font-medium uppercase tracking-wider text-[#686866]">
               Active FM Contracts
@@ -268,12 +268,12 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
           </div>
         </div>
 
-        <div className="rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] p-4 shadow-xs">
+        <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 shadow-xs">
           <div className="flex items-center justify-between">
             <span className="text-[11.5px] font-medium uppercase tracking-wider text-[#686866]">
               Enterprise Tier
             </span>
-            <Building2 className="h-4 w-4 text-[#EA580C]" />
+            <Building2 className="h-4 w-4 text-[#FF7A00]" />
           </div>
           <div className="mt-2 flex items-baseline gap-2">
             <span className="text-2xl font-light text-[#101010]">{metrics.enterprise}</span>
@@ -281,7 +281,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
           </div>
         </div>
 
-        <div className="rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] p-4 shadow-xs">
+        <div className="rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] p-4 shadow-xs">
           <div className="flex items-center justify-between">
             <span className="text-[11.5px] font-medium uppercase tracking-wider text-[#686866]">
               Onboarding / Inflight
@@ -296,30 +296,30 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
       </div>
 
       {/* Filter and Search Bar */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#FFFFFF] p-3 rounded-[10px] border border-[#E4E4E1]">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#FFFFFF] p-3 rounded-[10px] border border-[#E4E7ED]">
         {/* Search */}
         <div className="relative w-full sm:max-w-md">
-          <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-[#9B9B97]" />
+          <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-[#8B96A7]" />
           <input
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search client accounts, codes, contacts, or managers..."
-            className="w-full rounded-[6px] border border-[#E4E4E1] bg-[#FAFAF8] pl-9 pr-3 py-1.5 text-[12.5px] text-[#101010] placeholder-[#9B9B97] focus:border-[#EA580C] focus:bg-[#FFFFFF] focus:outline-none"
+            className="w-full rounded-[6px] border border-[#E4E7ED] bg-[#FBFBFA] pl-9 pr-3 py-1.5 text-[12.5px] text-[#101010] placeholder-[#8B96A7] focus:border-[#FF7A00] focus:bg-[#FFFFFF] focus:outline-none"
           />
         </div>
 
         {/* Tier & Status Pills */}
         <div className="flex flex-wrap items-center gap-2">
-          <div className="flex items-center gap-1 bg-[#FAFAF8] p-1 rounded-[6px] border border-[#E4E4E1] text-[11.5px]">
-            <span className="text-[#9B9B97] px-1 text-[11px] uppercase font-medium">Tier:</span>
+          <div className="flex items-center gap-1 bg-[#FBFBFA] p-1 rounded-[6px] border border-[#E4E7ED] text-[11.5px]">
+            <span className="text-[#8B96A7] px-1 text-[11px] uppercase font-medium">Tier:</span>
             {['ALL', 'ENTERPRISE', 'CORPORATE', 'REGIONAL', 'SME'].map((tier) => (
               <button
                 key={tier}
                 onClick={() => setSelectedTier(tier)}
                 className={`px-2 py-0.5 rounded-[4px] font-medium transition-all ${
                   selectedTier === tier
-                    ? 'bg-[#FFFFFF] text-[#101010] shadow-xs border border-[#E4E4E1]'
+                    ? 'bg-[#FFFFFF] text-[#101010] shadow-xs border border-[#E4E7ED]'
                     : 'text-[#686866] hover:text-[#101010]'
                 }`}
               >
@@ -328,15 +328,15 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
             ))}
           </div>
 
-          <div className="flex items-center gap-1 bg-[#FAFAF8] p-1 rounded-[6px] border border-[#E4E4E1] text-[11.5px]">
-            <span className="text-[#9B9B97] px-1 text-[11px] uppercase font-medium">Status:</span>
+          <div className="flex items-center gap-1 bg-[#FBFBFA] p-1 rounded-[6px] border border-[#E4E7ED] text-[11.5px]">
+            <span className="text-[#8B96A7] px-1 text-[11px] uppercase font-medium">Status:</span>
             {['ALL', 'ACTIVE', 'ONBOARDING', 'PROSPECT'].map((status) => (
               <button
                 key={status}
                 onClick={() => setSelectedStatus(status)}
                 className={`px-2 py-0.5 rounded-[4px] font-medium transition-all ${
                   selectedStatus === status
-                    ? 'bg-[#FFFFFF] text-[#101010] shadow-xs border border-[#E4E4E1]'
+                    ? 'bg-[#FFFFFF] text-[#101010] shadow-xs border border-[#E4E7ED]'
                     : 'text-[#686866] hover:text-[#101010]'
                 }`}
               >
@@ -349,8 +349,8 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
 
       {/* Main Client Table */}
       {filteredClients.length === 0 ? (
-        <div className="rounded-[10px] border border-dashed border-[#E4E4E1] bg-[#FFFFFF] p-12 text-center space-y-3">
-          <Building2 className="h-10 w-10 text-[#9B9B97] mx-auto" />
+        <div className="rounded-[10px] border border-dashed border-[#E4E7ED] bg-[#FFFFFF] p-12 text-center space-y-3">
+          <Building2 className="h-10 w-10 text-[#8B96A7] mx-auto" />
           <h3 className="text-base font-light text-[#101010]">No client accounts found</h3>
           <p className="text-xs text-[#686866] max-w-sm mx-auto">
             No client records match your current search criteria. Clear filters or create a new client account.
@@ -368,10 +368,10 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
           </Button>
         </div>
       ) : (
-        <div className="overflow-x-auto rounded-[10px] border border-[#E4E4E1] bg-[#FFFFFF] shadow-xs">
+        <div className="overflow-x-auto rounded-[10px] border border-[#E4E7ED] bg-[#FFFFFF] shadow-xs">
           <table className="w-full min-w-[55rem] border-collapse text-left text-[12.5px]">
             <thead>
-              <tr className="border-b border-[#E4E4E1] bg-[#FAFAF8] text-[11px] font-normal uppercase tracking-wider text-[#686866]">
+              <tr className="border-b border-[#E4E7ED] bg-[#FBFBFA] text-[11px] font-normal uppercase tracking-wider text-[#686866]">
                 <th className="px-4 py-3">Client Account / Entity</th>
                 <th className="px-4 py-3">Account Ref</th>
                 <th className="px-4 py-3">Tier</th>
@@ -381,7 +381,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
                 <th className="px-4 py-3 text-right">Actions</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E4E4E1]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {filteredClients.map((c) => (
                 <tr
                   key={c.id}
@@ -390,11 +390,11 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
                     setIsReassigning(false);
                     setReassignManagerId(c.account_manager_id || '');
                   }}
-                  className="group hover:bg-[#FAFAF8] transition-colors cursor-pointer"
+                  className="group hover:bg-[#FBFBFA] transition-colors cursor-pointer"
                 >
                   {/* Name & Org */}
                   <td className="px-4 py-3.5">
-                    <div className="font-medium text-[#101010] group-hover:text-[#EA580C] transition-colors">
+                    <div className="font-medium text-[#101010] group-hover:text-[#FF7A00] transition-colors">
                       {c.name}
                     </div>
                     <div className="font-normal text-[11px] text-[#686866]">
@@ -404,7 +404,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
 
                   {/* Account Ref */}
                   <td className="px-4 py-3.5">
-                    <span className="text-[11.5px] font-medium text-[#101010] bg-[#FAFAF8] px-2 py-0.5 rounded border border-[#E4E4E1]">
+                    <span className="text-[11.5px] font-medium text-[#101010] bg-[#FBFBFA] px-2 py-0.5 rounded border border-[#E4E7ED]">
                       {c.account_number || c.id.substring(0, 8)}
                     </span>
                   </td>
@@ -414,7 +414,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
                     <span
                       className={`text-[10px] px-2 py-0.5 rounded uppercase font-bold ${
                         c.account_tier === 'ENTERPRISE'
-                          ? 'bg-purple-100 text-purple-800 border border-purple-200'
+                          ? 'bg-brand-tint-100 text-brand-electric-ink border border-brand-tint-200'
                           : c.account_tier === 'CORPORATE'
                           ? 'bg-blue-100 text-blue-800 border border-blue-200'
                           : c.account_tier === 'REGIONAL'
@@ -459,7 +459,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
                     <div className="text-[12.5px] text-[#101010] font-medium">
                       {c.account_manager
                         ? `${c.account_manager.first_name} ${c.account_manager.last_name}`
-                        : <span className="text-[#9B9B97] font-normal italic">Unassigned</span>}
+                        : <span className="text-[#8B96A7] font-normal italic">Unassigned</span>}
                     </div>
                     {c.account_manager?.email && (
                       <div className="font-normal text-[10.5px] text-[#686866]">
@@ -489,7 +489,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
                         setIsReassigning(false);
                         setReassignManagerId(c.account_manager_id || '');
                       }}
-                      className="inline-flex items-center gap-1 text-[11.5px] font-medium text-[#EA580C] hover:underline"
+                      className="inline-flex items-center gap-1 text-[11.5px] font-medium text-[#FF7A00] hover:underline"
                     >
                       <span>View Account</span>
                       <ChevronRight className="h-3.5 w-3.5" />
@@ -507,14 +507,14 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
         <div className="fixed inset-0 z-50 overflow-hidden bg-black/40 backdrop-blur-xs flex justify-end">
           <div className="relative w-full max-w-xl bg-[#FFFFFF] shadow-2xl h-full flex flex-col justify-between overflow-y-auto animate-in slide-in-from-right duration-200">
             {/* Drawer Header */}
-            <div className="p-6 border-b border-[#E4E4E1] flex items-start justify-between">
+            <div className="p-6 border-b border-[#E4E7ED] flex items-start justify-between">
               <div>
-                <span className="text-[10.5px] uppercase font-medium text-[#EA580C]">
+                <span className="text-[10.5px] uppercase font-medium text-[#FF7A00]">
                   Client Account Profile
                 </span>
                 <h2 className="text-xl font-light text-[#101010] mt-1">{selectedClient.name}</h2>
                 <div className="flex items-center gap-2 mt-1.5">
-                  <span className="font-normal text-[11px] bg-[#FAFAF8] px-2 py-0.5 rounded border border-[#E4E4E1]">
+                  <span className="font-normal text-[11px] bg-[#FBFBFA] px-2 py-0.5 rounded border border-[#E4E7ED]">
                     {selectedClient.account_number || selectedClient.id.substring(0, 8)}
                   </span>
                   <span className="text-[11px] text-[#686866]">
@@ -534,7 +534,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
               </div>
               <button
                 onClick={() => setSelectedClient(null)}
-                className="text-[#9B9B97] hover:text-[#101010] p-1"
+                className="text-[#8B96A7] hover:text-[#101010] p-1"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -544,33 +544,33 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
             <div className="p-6 space-y-6 flex-1 text-xs">
               {/* Org Details */}
               <div className="space-y-3">
-                <h3 className="text-[11px] uppercase tracking-wider text-[#686866] font-medium border-b border-[#E4E4E1] pb-1">
+                <h3 className="text-[11px] uppercase tracking-wider text-[#686866] font-medium border-b border-[#E4E7ED] pb-1">
                   Organisation Information
                 </h3>
                 <div className="grid grid-cols-2 gap-3">
                   <div>
-                    <span className="text-[#9B9B97] block text-[11px]">Organisation Code</span>
+                    <span className="text-[#8B96A7] block text-[11px]">Organisation Code</span>
                     <span className="font-medium text-[#101010]">
                       {selectedClient.organisation?.code || '—'}
                     </span>
                   </div>
                   <div>
-                    <span className="text-[#9B9B97] block text-[11px]">Established / Registered</span>
+                    <span className="text-[#8B96A7] block text-[11px]">Established / Registered</span>
                     <span className="font-normal text-[#101010]">
                       {new Date(selectedClient.created_at).toLocaleDateString('en-GB')}
                     </span>
                   </div>
                   <div>
-                    <span className="text-[#9B9B97] block text-[11px]">Primary Email</span>
+                    <span className="text-[#8B96A7] block text-[11px]">Primary Email</span>
                     <span className="font-normal text-[#101010] flex items-center gap-1 mt-0.5">
-                      <Mail className="h-3 w-3 text-[#9B9B97]" />
+                      <Mail className="h-3 w-3 text-[#8B96A7]" />
                       {selectedClient.organisation?.email || '—'}
                     </span>
                   </div>
                   <div>
-                    <span className="text-[#9B9B97] block text-[11px]">Primary Phone</span>
+                    <span className="text-[#8B96A7] block text-[11px]">Primary Phone</span>
                     <span className="font-normal text-[#101010] flex items-center gap-1 mt-0.5">
-                      <Phone className="h-3 w-3 text-[#9B9B97]" />
+                      <Phone className="h-3 w-3 text-[#8B96A7]" />
                       {selectedClient.organisation?.phone || '—'}
                     </span>
                   </div>
@@ -579,13 +579,13 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
 
               {/* Account Management with Interactive Reassignment */}
               <div className="space-y-3">
-                <h3 className="text-[11px] uppercase tracking-wider text-[#686866] font-medium border-b border-[#E4E4E1] pb-1">
-                  EntireFM Account Team
+                <h3 className="text-[11px] uppercase tracking-wider text-[#686866] font-medium border-b border-[#E4E7ED] pb-1">
+                  TAFM Account Team
                 </h3>
-                <div className="p-3 bg-[#FAFAF8] rounded-[8px] border border-[#E4E4E1] space-y-3">
+                <div className="p-3 bg-[#FBFBFA] rounded-[8px] border border-[#E4E7ED] space-y-3">
                   <div className="flex items-center justify-between">
                     <div>
-                      <span className="text-[11px] text-[#9B9B97] block">Dedicated Account Manager</span>
+                      <span className="text-[11px] text-[#8B96A7] block">Dedicated Account Manager</span>
                       <span className="font-medium text-[#101010] text-[13px]">
                         {selectedClient.account_manager
                           ? `${selectedClient.account_manager.first_name} ${selectedClient.account_manager.last_name}`
@@ -613,14 +613,14 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
 
                   {/* Inline Reassignment Form */}
                   {isReassigning && (
-                    <div className="pt-3 border-t border-[#E4E4E1] space-y-2">
+                    <div className="pt-3 border-t border-[#E4E7ED] space-y-2">
                       <label className="block text-[11px] font-medium text-[#101010]">
                         Select New Account Manager
                       </label>
                       <select
                         value={reassignManagerId}
                         onChange={(e) => setReassignManagerId(e.target.value)}
-                        className="w-full p-1.5 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12px] focus:border-[#EA580C] focus:outline-none"
+                        className="w-full p-1.5 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12px] focus:border-[#FF7A00] focus:outline-none"
                       >
                         <option value="">-- Remove Account Manager (Unassigned) --</option>
                         {accountManagers.map((mgr) => (
@@ -659,68 +659,68 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
 
               {/* Connected Estate Hub Links */}
               <div className="space-y-3">
-                <h3 className="text-[11px] uppercase tracking-wider text-[#686866] font-medium border-b border-[#E4E4E1] pb-1">
+                <h3 className="text-[11px] uppercase tracking-wider text-[#686866] font-medium border-b border-[#E4E7ED] pb-1">
                   Connected CAFM Workspaces
                 </h3>
                 <div className="grid grid-cols-2 gap-2">
                   <Link
                     href={`/admin/estate/sites?clientAccountId=${selectedClient.id}`}
-                    className="p-3 rounded-[8px] border border-[#E4E4E1] hover:border-[#EA580C] transition-all bg-[#FFFFFF] flex items-center justify-between group"
+                    className="p-3 rounded-[8px] border border-[#E4E7ED] hover:border-[#FF7A00] transition-all bg-[#FFFFFF] flex items-center justify-between group"
                   >
                     <div>
-                      <span className="font-medium text-[#101010] block group-hover:text-[#EA580C]">
+                      <span className="font-medium text-[#101010] block group-hover:text-[#FF7A00]">
                         Managed Sites
                       </span>
                       <span className="text-[11px] text-[#686866]">Physical facilities</span>
                     </div>
-                    <ArrowUpRight className="h-4 w-4 text-[#9B9B97] group-hover:text-[#EA580C]" />
+                    <ArrowUpRight className="h-4 w-4 text-[#8B96A7] group-hover:text-[#FF7A00]" />
                   </Link>
 
                   <Link
                     href={`/admin/estate/contracts?clientAccountId=${selectedClient.id}`}
-                    className="p-3 rounded-[8px] border border-[#E4E4E1] hover:border-[#EA580C] transition-all bg-[#FFFFFF] flex items-center justify-between group"
+                    className="p-3 rounded-[8px] border border-[#E4E7ED] hover:border-[#FF7A00] transition-all bg-[#FFFFFF] flex items-center justify-between group"
                   >
                     <div>
-                      <span className="font-medium text-[#101010] block group-hover:text-[#EA580C]">
+                      <span className="font-medium text-[#101010] block group-hover:text-[#FF7A00]">
                         Active Contracts
                       </span>
                       <span className="text-[11px] text-[#686866]">Commercial SLAs</span>
                     </div>
-                    <ArrowUpRight className="h-4 w-4 text-[#9B9B97] group-hover:text-[#EA580C]" />
+                    <ArrowUpRight className="h-4 w-4 text-[#8B96A7] group-hover:text-[#FF7A00]" />
                   </Link>
 
                   <Link
                     href={`/admin/estate/portfolios?clientAccountId=${selectedClient.id}`}
-                    className="p-3 rounded-[8px] border border-[#E4E4E1] hover:border-[#EA580C] transition-all bg-[#FFFFFF] flex items-center justify-between group"
+                    className="p-3 rounded-[8px] border border-[#E4E7ED] hover:border-[#FF7A00] transition-all bg-[#FFFFFF] flex items-center justify-between group"
                   >
                     <div>
-                      <span className="font-medium text-[#101010] block group-hover:text-[#EA580C]">
+                      <span className="font-medium text-[#101010] block group-hover:text-[#FF7A00]">
                         Portfolios
                       </span>
                       <span className="text-[11px] text-[#686866]">Regional groupings</span>
                     </div>
-                    <ArrowUpRight className="h-4 w-4 text-[#9B9B97] group-hover:text-[#EA580C]" />
+                    <ArrowUpRight className="h-4 w-4 text-[#8B96A7] group-hover:text-[#FF7A00]" />
                   </Link>
 
                   <Link
                     href="/admin/finance/client-invoices"
-                    className="p-3 rounded-[8px] border border-[#E4E4E1] hover:border-[#EA580C] transition-all bg-[#FFFFFF] flex items-center justify-between group"
+                    className="p-3 rounded-[8px] border border-[#E4E7ED] hover:border-[#FF7A00] transition-all bg-[#FFFFFF] flex items-center justify-between group"
                   >
                     <div>
-                      <span className="font-medium text-[#101010] block group-hover:text-[#EA580C]">
+                      <span className="font-medium text-[#101010] block group-hover:text-[#FF7A00]">
                         Billing &amp; Ledger
                       </span>
                       <span className="text-[11px] text-[#686866]">Invoices &amp; statements</span>
                     </div>
-                    <ArrowUpRight className="h-4 w-4 text-[#9B9B97] group-hover:text-[#EA580C]" />
+                    <ArrowUpRight className="h-4 w-4 text-[#8B96A7] group-hover:text-[#FF7A00]" />
                   </Link>
                 </div>
               </div>
             </div>
 
             {/* Drawer Footer */}
-            <div className="p-4 border-t border-[#E4E4E1] bg-[#FAFAF8] flex items-center justify-between">
-              <span className="font-normal text-[11px] text-[#9B9B97]">ID: {selectedClient.id}</span>
+            <div className="p-4 border-t border-[#E4E7ED] bg-[#FBFBFA] flex items-center justify-between">
+              <span className="font-normal text-[11px] text-[#8B96A7]">ID: {selectedClient.id}</span>
               <Button variant="secondary" size="sm" onClick={() => setSelectedClient(null)}>
                 Close Drawer
               </Button>
@@ -732,17 +732,17 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
       {/* ── Create New Client Modal ── */}
       {isCreateModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/40 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-[#FFFFFF] rounded-[12px] border border-[#E4E4E1] max-w-lg w-full p-6 space-y-4 shadow-2xl animate-in zoom-in-95 duration-150">
-            <div className="flex items-center justify-between pb-3 border-b border-[#E4E4E1]">
+          <div className="bg-[#FFFFFF] rounded-[12px] border border-[#E4E7ED] max-w-lg w-full p-6 space-y-4 shadow-2xl animate-in zoom-in-95 duration-150">
+            <div className="flex items-center justify-between pb-3 border-b border-[#E4E7ED]">
               <div>
                 <h3 className="text-base font-light text-[#101010]">Register Client Account</h3>
                 <p className="text-xs text-[#686866]">
-                  Add a client corporate entity to the EntireFM estate hierarchy.
+                  Add a client corporate entity to the TAFM estate hierarchy.
                 </p>
               </div>
               <button
                 onClick={() => setIsCreateModalOpen(false)}
-                className="text-[#9B9B97] hover:text-[#101010]"
+                className="text-[#8B96A7] hover:text-[#101010]"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -766,7 +766,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
                   value={newName}
                   onChange={(e) => setNewName(e.target.value)}
                   placeholder="e.g. British Land Real Estate PLC"
-                  className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                  className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                 />
               </div>
 
@@ -778,7 +778,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
                     value={newOrgCode}
                     onChange={(e) => setNewOrgCode(e.target.value)}
                     placeholder="e.g. BL-PROP"
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] font-normal focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] font-normal focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
 
@@ -787,7 +787,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
                   <select
                     value={newTier}
                     onChange={(e) => setNewTier(e.target.value as any)}
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   >
                     <option value="ENTERPRISE">Enterprise (National)</option>
                     <option value="CORPORATE">Corporate (Multi-Site)</option>
@@ -805,7 +805,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
                     value={newEmail}
                     onChange={(e) => setNewEmail(e.target.value)}
                     placeholder="facilities@client.co.uk"
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
 
@@ -816,7 +816,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
                     value={newPhone}
                     onChange={(e) => setNewPhone(e.target.value)}
                     placeholder="+44 20 7946 0900"
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   />
                 </div>
               </div>
@@ -829,7 +829,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
                   <Link
                     href="/admin/estate/team"
                     target="_blank"
-                    className="text-[10.5px] text-[#EA580C] hover:underline flex items-center gap-0.5"
+                    className="text-[10.5px] text-[#FF7A00] hover:underline flex items-center gap-0.5"
                   >
                     <span>Add personnel</span>
                     <ArrowUpRight className="h-3 w-3" />
@@ -847,7 +847,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
                   <select
                     value={newAccountManagerId}
                     onChange={(e) => setNewAccountManagerId(e.target.value)}
-                    className="w-full p-2 rounded-[6px] border border-[#E4E4E1] bg-[#FFFFFF] text-[12.5px] focus:border-[#EA580C] focus:outline-none"
+                    className="w-full p-2 rounded-[6px] border border-[#E4E7ED] bg-[#FFFFFF] text-[12.5px] focus:border-[#FF7A00] focus:outline-none"
                   >
                     <option value="">-- Select Dedicated Account Manager (Optional) --</option>
                     {accountManagers.map((mgr) => (
@@ -859,7 +859,7 @@ export function ClientsPageClient({ initialClients, initialAccountManagers = [] 
                 )}
               </div>
 
-              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4E4E1]">
+              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4E7ED]">
                 <Button
                   variant="secondary"
                   size="sm"

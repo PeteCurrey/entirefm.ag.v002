@@ -6,7 +6,7 @@ import { evaluateContractorCompliance } from '@/server/contractor/compliance-eng
 import { ComplianceCentreClient } from '@/components/contractor/ComplianceCentreClient';
 
 export const metadata: Metadata = {
-  title: 'Compliance Control Centre | EntireFM Contractor Platform',
+  title: { absolute: 'Compliance Control Centre | TAFM Contractor Platform' },
   description: 'Proactive statutory compliance monitoring, document verification, and operational eligibility controls.',
 };
 

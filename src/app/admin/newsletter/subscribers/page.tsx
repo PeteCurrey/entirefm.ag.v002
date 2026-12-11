@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { listSubscribers } from '@/server/newsletter/store';
 import { Users, Download, Upload, ShieldCheck, Mail, Calendar } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Newsletter Subscribers | EntireFM Admin' };
+export const metadata: Metadata = { title: 'Newsletter Subscribers | TAFM Admin' };
 
 export default async function SubscribersPage() {
   const { subscribers, total } = await listSubscribers({ limit: 100 });
@@ -80,7 +80,7 @@ export default async function SubscribersPage() {
                     </span>
                   </td>
                   <td className="py-3 px-4 font-normal text-zinc-400">{s.signupPage}</td>
-                  <td className="py-3 px-4 font-normal text-pink-400">{s.consentTextVersion}</td>
+                  <td className="py-3 px-4 font-normal text-brand-electric-bright">{s.consentTextVersion}</td>
                   <td className="py-3 px-4 text-zinc-500 font-normal">
                     {new Date(s.createdAt).toLocaleDateString('en-GB')}
                   </td>

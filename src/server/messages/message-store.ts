@@ -1,5 +1,5 @@
 /**
- * ENTIREFM THE LOBBY — CANONICAL DIRECT MESSAGES STORE
+ * TAFM THE LOBBY — CANONICAL DIRECT MESSAGES STORE
  * ====================================================
  * Fully persistent messaging layer backed by Supabase PostgreSQL tables:
  * - public.lobby_conversations

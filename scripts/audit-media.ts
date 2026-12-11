@@ -6,9 +6,9 @@
  * service, sector, or hub pages.
  *
  * Excluded from duplication checks:
- * - EntireFM logos & brand marks
+ * - TAFM logos & brand marks
  * - Accreditation badges & ISO icons
- * - Deliberate UI product screenshots (EntireCAFM)
+ * - Deliberate UI product screenshots (TAFM CAFM)
  */
 
 import fs from 'fs';
@@ -17,7 +17,7 @@ import { SERVICE_MEDIA_REGISTRY, SECTOR_MEDIA_REGISTRY } from '../src/config/med
 import { SECTOR_ARCHETYPES } from '../src/data/sectors/archetypes';
 
 console.log('╔═══════════════════════════════════════════════════════════════════╗');
-console.log('║        EntireFM Media & Imagery Uniqueness Audit                  ║');
+console.log('║        TAFM Media & Imagery Uniqueness Audit                  ║');
 console.log('╚═══════════════════════════════════════════════════════════════════╝\n');
 
 let errorCount = 0;

@@ -54,8 +54,8 @@ export function ServiceMechanicalElectrical({ route, content }: TemplateProps) {
       name: 'Electrical Distribution & Switchgear',
       description: 'Periodic inspection, thermal imaging thermography, load balancing, and statutory testing of main LV switchboards, busbars, and sub-distribution panels.',
       tag: 'Power & Switchgear',
-      imageSrc: '/images/editorial/entirefm-switchgear-inspection-2000w.webp',
-      imageAlt: 'EntireFM engineer testing commercial switchgear',
+      imageSrc: '/images/tafm/tafm-commercial-switchgear-compliance.jpg',
+      imageAlt: 'TAFM engineer testing commercial switchgear',
       keyPoints: [
         'Main LV switchboard and panelboard servicing',
         'Infrared thermal imaging to detect hot spots before failure',
@@ -69,8 +69,8 @@ export function ServiceMechanicalElectrical({ route, content }: TemplateProps) {
       name: 'Commercial Boilers, Heating & Gas Plant',
       description: 'Comprehensive servicing of commercial condensing boilers, gas train interlocks, expansion vessels, calorifiers, and circulation pump sets.',
       tag: 'Heating Plant',
-      imageSrc: '/images/editorial/entirefm-hvac-plantroom-pumps-2000w.webp',
-      imageAlt: 'EntireFM engineers servicing plantroom pumps and boilers',
+      imageSrc: '/images/tafm/tafm-plant-engineering.jpg',
+      imageAlt: 'TAFM engineers servicing plantroom pumps and boilers',
       keyPoints: [
         'Commercial boiler descaling and burner tuning',
         'Pressurisation booster set and pump maintenance',
@@ -82,8 +82,8 @@ export function ServiceMechanicalElectrical({ route, content }: TemplateProps) {
       name: 'Commercial HVAC & Air Handling',
       description: 'Air handling unit (AHU) filter swaps, drive belt adjustments, DX chiller servicing, and VRV/VRF air conditioning diagnostics.',
       tag: 'HVAC & Cooling',
-      imageSrc: '/images/editorial/entirefm-hvac-plant-deck-2000w.webp',
-      imageAlt: 'EntireFM engineers on rooftop plant deck',
+      imageSrc: '/images/tafm/tafm-rooftop-condenser-plant-deck.jpg',
+      imageAlt: 'TAFM engineers on rooftop plant deck',
       keyPoints: [
         'Quarterly AHU filter and coil sanitisation',
         'F-Gas compliant refrigerant leak detection',
@@ -95,8 +95,8 @@ export function ServiceMechanicalElectrical({ route, content }: TemplateProps) {
       name: 'Emergency Lighting Testing & Audits',
       description: 'Monthly flick tests, statutory 3-hour annual battery discharge audits, luminaire replacements, and digital logbook records.',
       tag: 'Life Safety',
-      imageSrc: '/images/editorial/entirefm-distribution-board-testing-2000w.webp',
-      imageAlt: 'EntireFM engineer conducting emergency lighting tests',
+      imageSrc: '/images/tafm/tafm-three-phase-eicr-testing.jpg',
+      imageAlt: 'TAFM engineer conducting emergency lighting tests',
       keyPoints: [
         'BS 5266-1 compliant annual discharge auditing',
         'Battery replacement and luminaire repairs',
@@ -108,8 +108,8 @@ export function ServiceMechanicalElectrical({ route, content }: TemplateProps) {
       name: 'Access Control & Automation Systems',
       description: 'Maintenance and repair of electronic keycards, speedlanes, automated security gates, barriers, and intercom systems.',
       tag: 'Access & Security',
-      imageSrc: '/images/editorial/entirefm-access-control-install-2000w.webp',
-      imageAlt: 'EntireFM engineer installing access control system',
+      imageSrc: '/images/tafm/tafm-security-access-control.jpg',
+      imageAlt: 'TAFM engineer installing access control system',
       keyPoints: [
         'Contactless access reader maintenance',
         'Automated vehicle barrier safety checks',
@@ -121,8 +121,8 @@ export function ServiceMechanicalElectrical({ route, content }: TemplateProps) {
       name: 'EV Charging & Modern Infrastructure',
       description: 'Commercial workplace EV charging point installations, scheduled maintenance, cable testing, and energy load management.',
       tag: 'Infrastructure',
-      imageSrc: '/images/editorial/entirefm-ev-charging-2000w.webp',
-      imageAlt: 'EntireFM engineer servicing commercial EV charging point',
+      imageSrc: '/images/tafm/tafm-hero-building.jpg',
+      imageAlt: 'TAFM engineer servicing commercial EV charging point',
       keyPoints: [
         'Workplace charging station health checks',
         'Earth loop impedance and RCD trip testing',
@@ -174,14 +174,14 @@ export function ServiceMechanicalElectrical({ route, content }: TemplateProps) {
     title: r.replace(/^\//, '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
     path: r,
     category: 'Related M&E Discipline',
-    description: `Explore EntireFM's technical capabilities for ${r.replace(/^\//, '').replace(/-/g, ' ')}.`,
+    description: `Explore TAFM's technical capabilities for ${r.replace(/^\//, '').replace(/-/g, ' ')}.`,
   }));
 
   const faqs = (content.faqs && content.faqs.length > 0)
     ? content.faqs
     : [
         {
-          question: 'What is included in an EntireFM Mechanical & Electrical (M&E) contract?',
+          question: 'What is included in a TAFM Mechanical & Electrical (M&E) contract?',
           answer: 'Our M&E contracts cover electrical distribution, emergency lighting, commercial gas, heating plant, air conditioning, ventilation, water hygiene, access control, and dedicated reactive callout support.',
         },
         {
@@ -205,8 +205,8 @@ export function ServiceMechanicalElectrical({ route, content }: TemplateProps) {
           title="Mechanical & Electrical (M&E) Engineering"
           highlightedTitle="for Commercial Estates"
           intro="Complete M&E lifecycle management. We design, maintain, and certify mission-critical mechanical and electrical infrastructure across corporate offices, industrial plants, and multi-site portfolios nationwide."
-          imageSrc="/images/editorial/entirefm-switchgear-inspection-2000w.webp"
-          imageAlt="EntireFM engineer testing commercial electrical switchgear"
+          imageSrc="/images/tafm/tafm-commercial-switchgear-compliance.jpg"
+          imageAlt="TAFM engineer testing commercial electrical switchgear"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Request an M&E Proposal', href: '#enquiry' }}
           serviceFacts={[
@@ -225,7 +225,7 @@ export function ServiceMechanicalElectrical({ route, content }: TemplateProps) {
           heading="Total Mechanical & Electrical Asset Lifecycle Care"
           subheading="Protecting asset longevity, occupant comfort, and statutory safety through direct technical delivery."
           paragraphs={[
-            'EntireFM acts as the primary M&E contractor for commercial property owners, institutional landlords, and facilities directors. Our multi-skilled engineering teams take complete responsibility for building services, ensuring continuous operational availability, statutory safety certification, and optimized energy efficiency.',
+            'TAFM acts as the primary M&E contractor for commercial property owners, institutional landlords, and facilities directors. Our multi-skilled engineering teams take complete responsibility for building services, ensuring continuous operational availability, statutory safety certification, and optimized energy efficiency.',
             'From primary HV/LV electrical distribution boards and lighting controls to plantroom boilers, air handling units, and automated building access, we eliminate multi-contractor friction by holding the complete engineering scope under one clear service level agreement.',
           ]}
           bullets={[
@@ -234,8 +234,8 @@ export function ServiceMechanicalElectrical({ route, content }: TemplateProps) {
             'Dedicated contract managers and assigned mobile engineering fleet',
             'Comprehensive dilapidation surveys and asset condition registers for capital planning',
           ]}
-          imageSrc="/images/editorial/entirefm-switchroom-survey-2000w.webp"
-          imageAlt="EntireFM engineers surveying commercial plantroom switchgear"
+          imageSrc="/images/tafm/tafm-electrical-engineer-switchboard.jpg"
+          imageAlt="TAFM engineers surveying commercial plantroom switchgear"
           imageCaption="Multi-Trade Engineering Delivery & Plant Room Auditing"
           sideBadge={{ figure: 'BS 7671 & SFG20', label: 'Technical Standards' }}
         />

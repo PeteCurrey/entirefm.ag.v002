@@ -49,9 +49,9 @@ import {
 import { generateRouteMetadata } from '@/lib/metadata/generate-metadata';
 
 export const metadata: Metadata = generateRouteMetadata('/suppliers/membership', {
-  title: 'Supplier Platform & Membership (£95/yr) | EntireFM Supplier Network',
+  title: 'Supplier Platform & Membership (£95/yr) | TAFM Supplier Network',
   description:
-    'EntireFM Supplier Platform — compliance management, RAMS, work orders, job records and document vault for UK FM suppliers. £95+VAT/year. Part of the EntireFM supplier ecosystem.',
+    'TAFM Supplier Platform — compliance management, RAMS, work orders, job records and document vault for UK FM suppliers. £95+VAT/year. Part of the TAFM supplier ecosystem.',
 });
 
 export default function SupplierMembershipPublicPage() {
@@ -73,18 +73,18 @@ export default function SupplierMembershipPublicPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Product",
-            "name": "EntireFM Supplier Platform",
+            "name": "TAFM Supplier Platform",
             "description": "Professional contractor operating platform and supplier network gateway for UK facilities management contractors.",
             "brand": {
               "@type": "Brand",
-              "name": "EntireFM"
+              "name": "TAFM"
             },
             "offers": {
               "@type": "Offer",
               "price": "95",
               "priceCurrency": "GBP",
               "availability": "https://schema.org/InStock",
-              "url": "https://www.entirefm.com/suppliers/membership",
+              "url": "https://www.tafm.co.uk/suppliers/membership",
               "priceSpecification": {
                 "@type": "UnitPriceSpecification",
                 "price": "95",
@@ -98,12 +98,12 @@ export default function SupplierMembershipPublicPage() {
 
         {/* 1. HERO SECTION */}
         <SupplierHero
-          eyebrow="ENTIREFM SUPPLIER NETWORK // PLATFORM & ECOSYSTEM"
+          eyebrow="TAFM SUPPLIER NETWORK // PLATFORM & ECOSYSTEM"
           title="Run your contracting business"
           subtitle="with the tools behind the work."
           intro="A professional operating platform and network gateway for UK contractors — combining compliance management, RAMS, digital job records, workforce competency and business tools in one connected environment."
-          imageSrc="/images/editorial/entirefm-sheffield-rooftop-survey-2560w.webp"
-          imageAlt="EntireFM commercial operations and contractor platform control centre"
+          imageSrc="/images/tafm/tafm-building-safety-facade.jpg"
+          imageAlt="TAFM commercial operations and contractor platform control centre"
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Join the Supplier Network', href: '/suppliers/apply' }}
           secondaryCta={{ label: 'Explore the Platform', href: '#platform-overview' }}
@@ -121,7 +121,7 @@ export default function SupplierMembershipPublicPage() {
           <div className="container-wide">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-xs">
               <div className="p-3 bg-slate-800/60 rounded-sm border border-slate-700/60">
-                <div className="text-[10px] font-bold uppercase tracking-widest text-[#EA580C]">OPERATE</div>
+                <div className="text-[10px] font-bold uppercase tracking-widest text-[#FF7A00]">OPERATE</div>
                 <div className="font-medium text-white mt-0.5">Jobs, RAMS &amp; Field Execution</div>
               </div>
               <div className="p-3 bg-slate-800/60 rounded-sm border border-slate-700/60">
@@ -133,7 +133,7 @@ export default function SupplierMembershipPublicPage() {
                 <div className="font-medium text-white mt-0.5">Calculators, Margins &amp; Profile</div>
               </div>
               <div className="p-3 bg-slate-800/60 rounded-sm border border-slate-700/60">
-                <div className="text-[10px] font-bold uppercase tracking-widest text-purple-400">CONNECT</div>
+                <div className="text-[10px] font-bold uppercase tracking-widest text-brand-electric-bright">CONNECT</div>
                 <div className="font-medium text-white mt-0.5">Supply Chain &amp; Technical Forums</div>
               </div>
             </div>
@@ -152,7 +152,7 @@ export default function SupplierMembershipPublicPage() {
                 More than a supplier network. A better way to operate your contracting business.
               </h2>
               <p className="mt-4 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-                EntireFM gives contractors the digital tools, compliance infrastructure, and operational systems needed to run professional FM work — while connecting capable businesses to a governed facilities management supply chain.
+                TAFM gives contractors the digital tools, compliance infrastructure, and operational systems needed to run professional FM work — while connecting capable businesses to a governed facilities management supply chain.
               </p>
             </div>
 
@@ -160,7 +160,7 @@ export default function SupplierMembershipPublicPage() {
             <div className="p-8 sm:p-10 rounded-sm bg-[#FAF9FB] border border-slate-200 shadow-xs space-y-8">
               <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 border-b border-slate-200 pb-6">
                 <div>
-                  <span className="text-[10.5px] font-bold uppercase tracking-wider text-[#EA580C]">
+                  <span className="text-[10.5px] font-bold uppercase tracking-wider text-[#FF7A00]">
                     COMMERCIAL ECONOMICS // THE £95 QUESTION
                   </span>
                   <h3 className="text-2xl font-light text-slate-900 mt-1">
@@ -215,7 +215,7 @@ export default function SupplierMembershipPublicPage() {
             <div className="max-w-3xl">
               <span className="eyebrow eyebrow-light">THE CONTRACTOR OPERATING PLATFORM</span>
               <h2 className="mt-3 text-3xl sm:text-4xl font-extralight tracking-tight text-slate-900 leading-tight">
-                Your EntireFM Contractor Platform
+                Your TAFM Contractor Platform
               </h2>
               <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
                 Your membership gives your business a dedicated operating environment built around the realities of commercial FM delivery. Inspect the real platform tools below:
@@ -280,12 +280,12 @@ export default function SupplierMembershipPublicPage() {
                 </div>
               </div>
 
-              {/* Right: The EntireFM Way */}
+              {/* Right: The TAFM Way */}
               <div className="p-8 rounded-sm bg-white border-2 border-slate-900 space-y-6 shadow-sm flex flex-col justify-between">
                 <div className="space-y-4">
-                  <div className="flex items-center gap-2 text-[#EA580C] text-xs font-bold uppercase tracking-wider">
+                  <div className="flex items-center gap-2 text-[#FF7A00] text-xs font-bold uppercase tracking-wider">
                     <CheckCircle2 className="h-4 w-4 shrink-0" />
-                    <span>EntireFM Contractor Platform</span>
+                    <span>TAFM Contractor Platform</span>
                   </div>
                   <h3 className="text-xl font-light text-slate-900">
                     One Connected Operating Environment
@@ -301,7 +301,7 @@ export default function SupplierMembershipPublicPage() {
                       'FM-specific RAMS builder & digital Job Pack generator',
                       'Complete Workforce Matrix & operative card tracking',
                       'Business calculators for labour recovery, margin & call-outs',
-                      'Verified status in the managed EntireFM supply chain',
+                      'Verified status in the managed TAFM supply chain',
                     ].map((item, idx) => (
                       <div key={idx} className="flex items-center gap-2 text-xs text-slate-800 font-normal">
                         <Check className="h-4 w-4 text-emerald-600 shrink-0" />
@@ -335,7 +335,7 @@ export default function SupplierMembershipPublicPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {/* OPERATE */}
               <div className="p-7 bg-white border border-slate-200 rounded-sm space-y-4">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">
                   01 &bull; OPERATE
                 </div>
                 <h3 className="text-lg font-light text-slate-900">
@@ -383,7 +383,7 @@ export default function SupplierMembershipPublicPage() {
 
               {/* GROW */}
               <div className="p-7 bg-white border border-slate-200 rounded-sm space-y-4">
-                <div className="text-xs font-bold text-purple-600 uppercase tracking-wider">
+                <div className="text-xs font-bold text-brand-electric-ink uppercase tracking-wider">
                   04 &bull; GROW
                 </div>
                 <h3 className="text-lg font-light text-slate-900">
@@ -415,11 +415,11 @@ export default function SupplierMembershipPublicPage() {
 
               {/* CONNECT */}
               <div className="p-7 bg-white border border-slate-200 rounded-sm space-y-4">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">
                   06 &bull; CONNECT
                 </div>
                 <h3 className="text-lg font-light text-slate-900">
-                  Be part of the EntireFM supply chain.
+                  Be part of the TAFM supply chain.
                 </h3>
                 <p className="text-xs text-slate-600 font-light leading-relaxed">
                   Supplier profile, network participation, technical forums, OEM manufacturer sessions, and consideration for work orders where capabilities align.
@@ -447,7 +447,7 @@ export default function SupplierMembershipPublicPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
               <div className="p-5 bg-[#FAF9FB] border border-slate-200 rounded-sm space-y-3">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">
                   Digital Operations
                 </div>
                 <ul className="space-y-1.5 text-xs text-slate-600 font-light">
@@ -461,7 +461,7 @@ export default function SupplierMembershipPublicPage() {
               </div>
 
               <div className="p-5 bg-[#FAF9FB] border border-slate-200 rounded-sm space-y-3">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">
                   Compliance Vault
                 </div>
                 <ul className="space-y-1.5 text-xs text-slate-600 font-light">
@@ -475,7 +475,7 @@ export default function SupplierMembershipPublicPage() {
               </div>
 
               <div className="p-5 bg-[#FAF9FB] border border-slate-200 rounded-sm space-y-3">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">
                   Workforce &amp; Matrix
                 </div>
                 <ul className="space-y-1.5 text-xs text-slate-600 font-light">
@@ -489,7 +489,7 @@ export default function SupplierMembershipPublicPage() {
               </div>
 
               <div className="p-5 bg-[#FAF9FB] border border-slate-200 rounded-sm space-y-3">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">
                   Business Calculators
                 </div>
                 <ul className="space-y-1.5 text-xs text-slate-600 font-light">
@@ -503,14 +503,14 @@ export default function SupplierMembershipPublicPage() {
               </div>
 
               <div className="p-5 bg-[#FAF9FB] border border-slate-200 rounded-sm space-y-3">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">
                   Intelligence &amp; Network
                 </div>
                 <ul className="space-y-1.5 text-xs text-slate-600 font-light">
                   <li>&bull; Company Watch Radar</li>
                   <li>&bull; Statutory Regulatory Alerts</li>
                   <li>&bull; Verified Partner Profile</li>
-                  <li>&bull; EntireFM Network Eligibility</li>
+                  <li>&bull; TAFM Network Eligibility</li>
                   <li>&bull; Technical Forum Access</li>
                   <li>&bull; Event Programme Priority</li>
                 </ul>
@@ -537,7 +537,7 @@ export default function SupplierMembershipPublicPage() {
                 <thead className="bg-slate-900 text-white font-light uppercase tracking-wider text-[10.5px]">
                   <tr>
                     <th className="p-4 w-1/3">Operating Capability</th>
-                    <th className="p-4 w-1/3 text-[#EA580C] font-semibold">EntireFM Supplier Platform (£95/yr)</th>
+                    <th className="p-4 w-1/3 text-[#FF7A00] font-semibold">TAFM Supplier Platform (£95/yr)</th>
                     <th className="p-4 w-1/3 text-slate-400">Typical Alternative</th>
                   </tr>
                 </thead>
@@ -570,7 +570,7 @@ export default function SupplierMembershipPublicPage() {
                     },
                     {
                       cap: 'Supply Chain Relationship',
-                      entire: 'Verified partner status and digital work dispatch connection to EntireFM client estates',
+                      entire: 'Verified partner status and digital work dispatch connection to TAFM client estates',
                       alt: 'Open directories with no operating tools or pay-per-lead charges',
                     },
                   ].map((row, idx) => (
@@ -588,7 +588,7 @@ export default function SupplierMembershipPublicPage() {
             </div>
 
             <p className="text-xs text-slate-500 font-light italic">
-              * Note: EntireFM does not require you to abandon existing specialist engineering software. The platform integrates seamlessly alongside your current operations.
+              * Note: TAFM does not require you to abandon existing specialist engineering software. The platform integrates seamlessly alongside your current operations.
             </p>
           </div>
         </section>
@@ -623,16 +623,16 @@ export default function SupplierMembershipPublicPage() {
             <div className="p-8 sm:p-10 rounded-sm bg-white border-2 border-slate-900 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-xs">
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
-                  <Sparkles className="h-5 w-5 text-[#EA580C]" />
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#EA580C]">
-                    INVITED BY ENTIREFM?
+                  <Sparkles className="h-5 w-5 text-[#FF7A00]" />
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#FF7A00]">
+                    INVITED BY TAFM?
                   </span>
                 </div>
                 <h3 className="text-xl font-bold text-slate-900">
                   Your invitation code may reduce your membership fee to £0.
                 </h3>
                 <p className="text-xs text-slate-600 font-light max-w-xl leading-relaxed">
-                  If EntireFM has directly invited your organisation to join the supply chain for a specific client requirement or regional partnership, enter your unique invitation code during application to apply the full commercial waiver.
+                  If TAFM has directly invited your organisation to join the supply chain for a specific client requirement or regional partnership, enter your unique invitation code during application to apply the full commercial waiver.
                 </p>
               </div>
 
@@ -655,13 +655,13 @@ export default function SupplierMembershipPublicPage() {
                 Who is the Contractor Platform for?
               </h2>
               <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-                EntireFM is built for contractors of all sizes who want to operate with greater professional control.
+                TAFM is built for contractors of all sizes who want to operate with greater professional control.
               </p>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               <div className="p-6 rounded-sm bg-[#FAF9FB] border border-slate-200 space-y-2.5">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">Regional Specialists</div>
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">Regional Specialists</div>
                 <h3 className="text-base font-semibold text-slate-900">Niche Engineering Contractors</h3>
                 <p className="text-xs text-slate-600 font-light leading-relaxed">
                   Operate with corporate-grade governance, insurance tracking, and professional RAMS without needing a giant back-office administrative department.
@@ -669,7 +669,7 @@ export default function SupplierMembershipPublicPage() {
               </div>
 
               <div className="p-6 rounded-sm bg-[#FAF9FB] border border-slate-200 space-y-2.5">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">Engineering SMEs</div>
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">Engineering SMEs</div>
                 <h3 className="text-base font-semibold text-slate-900">Commercial M&amp;E Providers</h3>
                 <p className="text-xs text-slate-600 font-light leading-relaxed">
                   Manage compliance, workforce qualifications, job documentation, and field evidence in one connected environment.
@@ -677,7 +677,7 @@ export default function SupplierMembershipPublicPage() {
               </div>
 
               <div className="p-6 rounded-sm bg-[#FAF9FB] border border-slate-200 space-y-2.5">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">Growing Contractors</div>
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">Growing Contractors</div>
                 <h3 className="text-base font-semibold text-slate-900">Expanding Trade Businesses</h3>
                 <p className="text-xs text-slate-600 font-light leading-relaxed">
                   Replace fragmented spreadsheets and WhatsApp groups with structured systems as your engineer count and job volume scale.
@@ -685,7 +685,7 @@ export default function SupplierMembershipPublicPage() {
               </div>
 
               <div className="p-6 rounded-sm bg-[#FAF9FB] border border-slate-200 space-y-2.5">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">Multi-Discipline Contractors</div>
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">Multi-Discipline Contractors</div>
                 <h3 className="text-base font-semibold text-slate-900">Multi-Region Organisations</h3>
                 <p className="text-xs text-slate-600 font-light leading-relaxed">
                   Utilise the complete platform to manage multiple trades, administrative coordinators, and regional operational coverage.
@@ -693,7 +693,7 @@ export default function SupplierMembershipPublicPage() {
               </div>
 
               <div className="p-6 rounded-sm bg-[#FAF9FB] border border-slate-200 space-y-2.5">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">Specialists &amp; OEMs</div>
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">Specialists &amp; OEMs</div>
                 <h3 className="text-base font-semibold text-slate-900">Manufacturers &amp; Systems Partners</h3>
                 <p className="text-xs text-slate-600 font-light leading-relaxed">
                   Maintain structured technical information, support factory-backed maintenance ecosystems, and engage at industry forums.
@@ -701,7 +701,7 @@ export default function SupplierMembershipPublicPage() {
               </div>
 
               <div className="p-6 rounded-sm bg-[#FAF9FB] border border-slate-200 space-y-2.5">
-                <div className="text-xs font-bold text-[#EA580C] uppercase tracking-wider">Sole Practitioners</div>
+                <div className="text-xs font-bold text-[#FF7A00] uppercase tracking-wider">Sole Practitioners</div>
                 <h3 className="text-base font-semibold text-slate-900">Independent Specialists</h3>
                 <p className="text-xs text-slate-600 font-light leading-relaxed">
                   Gain instant access to commercial calculators, professional document storage, and verified partner credibility for just £7.92/mo.
@@ -730,12 +730,12 @@ export default function SupplierMembershipPublicPage() {
                 { step: '02', title: 'Capability', desc: 'Select trade disciplines & operating regions' },
                 { step: '03', title: 'Compliance', desc: 'Upload insurances, accreditations & policies' },
                 { step: '04', title: 'Workforce', desc: 'Register engineers, tickets & competency cards' },
-                { step: '05', title: 'Review & Pay', desc: 'EntireFM review and £95 + VAT membership' },
+                { step: '05', title: 'Review & Pay', desc: 'TAFM review and £95 + VAT membership' },
                 { step: '06', title: 'Verification', desc: 'Broker insurance checks & technical review' },
                 { step: '07', title: 'Active Partner', desc: 'Access platform tools & network consideration' },
               ].map((s, idx) => (
                 <div key={idx} className="p-4 bg-white border border-slate-200 rounded-sm space-y-2">
-                  <span className="text-[10px] font-mono text-[#EA580C] font-bold">{s.step}</span>
+                  <span className="text-[10px] font-mono text-[#FF7A00] font-bold">{s.step}</span>
                   <h3 className="text-xs font-bold text-slate-900">{s.title}</h3>
                   <p className="text-[11px] text-slate-500 font-light leading-snug">{s.desc}</p>
                 </div>
@@ -753,7 +753,7 @@ export default function SupplierMembershipPublicPage() {
                 Is £95 a sensible business decision?
               </h2>
               <p className="mt-3 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-                Consider the operational economics. If EntireFM helps your business achieve just one of the following:
+                Consider the operational economics. If TAFM helps your business achieve just one of the following:
               </p>
             </div>
 
@@ -808,7 +808,7 @@ export default function SupplierMembershipPublicPage() {
                 Where your membership supports the platform.
               </h2>
               <p className="mt-3 text-sm text-slate-600 font-light leading-relaxed">
-                EntireFM membership fees directly fund the technology, verification processes, and network infrastructure that power the platform:
+                TAFM membership fees directly fund the technology, verification processes, and network infrastructure that power the platform:
               </p>
             </div>
 
@@ -858,7 +858,7 @@ export default function SupplierMembershipPublicPage() {
               {[
                 {
                   q: 'What does the £95 membership include?',
-                  a: 'The £95 + VAT annual membership includes full access to the EntireFM Contractor Platform: Contractor Control Centre, Document Vault, automated insurance expiry radar, RAMS generator, Job Packs tool, Workforce Matrix, business productivity calculators, and contractor intelligence.',
+                  a: 'The £95 + VAT annual membership includes full access to the TAFM Contractor Platform: Contractor Control Centre, Document Vault, automated insurance expiry radar, RAMS generator, Job Packs tool, Workforce Matrix, business productivity calculators, and contractor intelligence.',
                 },
                 {
                   q: 'Is membership mandatory to apply as a supplier?',
@@ -866,15 +866,15 @@ export default function SupplierMembershipPublicPage() {
                 },
                 {
                   q: 'Does membership guarantee work?',
-                  a: 'No. EntireFM strictly separates commercial membership from operational work allocation. Work orders are awarded based on technical capability, geography, compliance status, workforce competency, availability, and client demand.',
+                  a: 'No. TAFM strictly separates commercial membership from operational work allocation. Work orders are awarded based on technical capability, geography, compliance status, workforce competency, availability, and client demand.',
                 },
                 {
                   q: 'Are there different membership tiers?',
-                  a: 'No. EntireFM has simplified to a single annual membership of £95 + VAT. Every member receives the complete platform proposition with no artificial feature tiering or upsells.',
+                  a: 'No. TAFM has simplified to a single annual membership of £95 + VAT. Every member receives the complete platform proposition with no artificial feature tiering or upsells.',
                 },
                 {
-                  q: 'Can I use the Contractor Platform if I do not currently have EntireFM work?',
-                  a: 'Yes. The Contractor Platform provides daily operating value for compliance storage, RAMS creation, engineer matrix tracking, and business calculators independently of EntireFM work order flow.',
+                  q: 'Can I use the Contractor Platform if I do not currently have TAFM work?',
+                  a: 'Yes. The Contractor Platform provides daily operating value for compliance storage, RAMS creation, engineer matrix tracking, and business calculators independently of TAFM work order flow.',
                 },
                 {
                   q: 'Can I upload my existing insurance and trade certificates?',
@@ -893,12 +893,12 @@ export default function SupplierMembershipPublicPage() {
                   a: 'Yes. The RAMS builder provides commercial FM risk controls, hazard selection, method statement creation, and digital operative sign-offs.',
                 },
                 {
-                  q: 'What happens if I have an EntireFM invitation code?',
-                  a: 'Valid EntireFM invitation codes apply a £0 fee waiver across membership during application checkout.',
+                  q: 'What happens if I have a TAFM invitation code?',
+                  a: 'Valid TAFM invitation codes apply a £0 fee waiver across membership during application checkout.',
                 },
                 {
                   q: 'Does technical approval come automatically after payment?',
-                  a: 'No. Payment provides platform access. Operational approval to perform work on EntireFM client properties requires satisfactory completion of technical due diligence and verification of mandatory insurances.',
+                  a: 'No. Payment provides platform access. Operational approval to perform work on TAFM client properties requires satisfactory completion of technical due diligence and verification of mandatory insurances.',
                 },
               ].map((faq, fIdx) => (
                 <div key={fIdx} className="p-6 bg-white border border-slate-200 rounded-sm space-y-2 shadow-xs">
@@ -938,7 +938,7 @@ export default function SupplierMembershipPublicPage() {
 
             <div className="pt-2 flex flex-wrap items-center justify-center gap-4">
               <Link href="/suppliers/apply" className="btn-primary">
-                Join the EntireFM Contractor Network <ArrowRight className="h-4 w-4" />
+                Join the TAFM Contractor Network <ArrowRight className="h-4 w-4" />
               </Link>
               <Link href="#platform-overview" className="btn-ghost-dark">
                 Explore the Contractor Platform

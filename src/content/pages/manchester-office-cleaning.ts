@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/manchester-office-cleaning",
-  "title": "Office Cleaning Manchester | Commercial Specialist Services | Entire FM",
+  "title": "Office Cleaning Manchester | Commercial Specialist Services | TAFM",
   "metaDescription": "Professional office cleaning across Manchester and surrounding districts. High-standard commercial premises care, scheduled contracts, and trained local teams.",
   "h1": "Office Cleaning in Manchester & Surrounding Districts",
   "eyebrow": "Manchester Regional Service Area",
   "heroIntro": "Professional, reliable office cleaning tailored to corporate offices, commercial facilities, and industrial premises throughout Manchester and surrounding business corridors.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-commercial-reception-cleaning.jpg",
   "historicIntent": "Historic commercial search intent for manchester office cleaning",
   "primaryIntent": "manchester office cleaning services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Reliable Office Cleaning Solutions Across Manchester",
-      "body": "Maintaining high workplace presentation and hygiene standards in Manchester requires dependable, well-managed cleaning teams. EntireFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
+      "body": "Maintaining high workplace presentation and hygiene standards in Manchester requires dependable, well-managed cleaning teams. TAFM provides tailored contracts backed by local supervision, modern machinery, and proactive account managers."
     }
   ],
   "capabilities": [

@@ -1,5 +1,5 @@
 /**
- * ENTIREFM — PROVIDER ELIGIBILITY MATRIX TEST SUITE
+ * TAFM — PROVIDER ELIGIBILITY MATRIX TEST SUITE
  * ===================================================
  * Validates the evaluateCandidateProvider function against 6 defined test cases (A–F)
  * plus architectural guarantees:
@@ -43,7 +43,7 @@ const APPROVED_PROVIDER: ProviderOrganisation = {
 };
 
 console.log('\n================================================================');
-console.log('ENTIREFM — PROVIDER ELIGIBILITY MATRIX TEST SUITE');
+console.log('TAFM — PROVIDER ELIGIBILITY MATRIX TEST SUITE');
 console.log('================================================================\n');
 
 // ============================================================================

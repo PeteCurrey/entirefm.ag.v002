@@ -6,7 +6,7 @@
 
 ---
 
-# EntireFM Master Sitemap V2 (Definitive Build Specification)
+# TAFM Master Sitemap V2 (Definitive Build Specification)
 
 > **Document:** `/docs/seo-rebuild/MASTER-SITEMAP-V2.md`  
 > **Phase:** 02O — Locked Production Sitemap & Build Prioritisation  
@@ -30,7 +30,7 @@
 
 ### Core Brand & Global Architecture (4 Pages)
 1. `/` — Homepage (Flagship Commercial & Technical Asset)
-2. `/about` — About EntireFM (Est. 2009, Leadership, Coverage, Operating Model)
+2. `/about` — About TAFM (Est. 2009, Leadership, Coverage, Operating Model)
 3. `/contact` — Global Contact & Regional Office Locator
 4. `/facilities-management-services` — Comprehensive Services Hub
 
@@ -77,7 +77,7 @@
 40. `/sectors` — Commercial Sector Overview Hub
 
 ### Core Platform, Technology & Support (8 Pages)
-41. `/entirecafm` — EntireCAFM Platform Overview & Feature Showcase
+41. `/entirecafm` — TAFM CAFM Platform Overview & Feature Showcase
 42. `/helpdesk` — 24/7 Client Helpdesk Portal
 43. `/helpdesk/register` — Helpdesk Account Registration
 44. `/client-login` — Client CAFM Portal Login
@@ -141,11 +141,11 @@
 90. `/tools/compliance-checker` — Commercial Property Statutory Compliance Audit Tool
 91. `/tools/fm-roi-calculator` — Facilities Management ROI & Cost-Reduction Calculator
 92. `/tools/fm-health-check` — Commercial Estate Facility Health Check Quiz
-93. `/about/team` — EntireFM Operational Leadership & Management Team
+93. `/about/team` — TAFM Operational Leadership & Management Team
 94. `/about/case-studies` — Master Case Studies & Project Portfolio
 95. `/fm-intelligence` — Facilities Management Intelligence Hub
 96. `/fm-market-report` — UK Commercial Property & FM Market Report
-97. `/academy` — EntireFM Training Academy
+97. `/academy` — TAFM Training Academy
 98. `/resources/document-vault` — Compliance Checklists & Whitepapers
 99. `/building-walk` — Commercial Building Walkthrough Series
 100. `/partners` — Supply Chain & Technology Partner Network

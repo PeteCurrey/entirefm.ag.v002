@@ -10,13 +10,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/hvac-contractor",
-  "title": "Commercial HVAC Contractor | Heating, Ventilation & Air Conditioning | Entire FM",
+  "title": "Commercial HVAC Contractor | Heating, Ventilation & Air Conditioning | TAFM",
   "metaDescription": "Specialist commercial HVAC contractor providing heating, ventilation, VRV/VRF air conditioning maintenance, F-Gas compliance, and TM44 inspections nationwide.",
   "h1": "Commercial HVAC Contractor: Heating, Ventilation & Air Conditioning",
   "eyebrow": "Climate & Environmental Engineering",
   "heroIntro": "Certified commercial HVAC contractor delivering installation, planned maintenance, and rapid emergency repairs for commercial heating, chillers, air handling units, and VRV/VRF air conditioning systems.",
   "heroDescription": "Our multi-disciplinary engineering fleet and dedicated operations desk ensure statutory compliance, asset availability, and proactive maintenance standards.",
-  "heroImage": "/branding/EntireFM Branding 001.png",
+  "heroImage": "/images/tafm/tafm-london-commercial-estates.jpg",
   "historicIntent": "Historic commercial search intent for hvac contractor",
   "primaryIntent": "hvac contractor services",
   "secondaryIntents": [
@@ -43,7 +43,7 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Specialist Climate Engineering for Commercial Estates",
-      "body": "Maintaining optimal indoor environmental quality, temperature stability, and energy efficiency requires specialist HVAC expertise. EntireFM provides planned preventative maintenance and reactive engineering for offices, retail centres, healthcare facilities, and industrial manufacturing plants.",
+      "body": "Maintaining optimal indoor environmental quality, temperature stability, and energy efficiency requires specialist HVAC expertise. TAFM provides planned preventative maintenance and reactive engineering for offices, retail centres, healthcare facilities, and industrial manufacturing plants.",
       "bullets": [
         "Engineers equipped with electronic refrigerant recovery and leak detection equipment",
         "Planned filter and belt maintenance schedules preventing premature compressor and motor burnouts",

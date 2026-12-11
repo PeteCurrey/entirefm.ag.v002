@@ -1,5 +1,5 @@
 /**
- * ENTIREFM — FIELD REPORTING ENGINE TEST SUITE (REV 4.0)
+ * TAFM — FIELD REPORTING ENGINE TEST SUITE (REV 4.0)
  * =======================================================
  * Validates complete field reporting engine across:
  *   1. Master Template Registry & Versioning (Rev 4.0 / MAR 2026)
@@ -46,7 +46,7 @@ function assert(condition: boolean, label: string, detail?: string) {
 }
 
 console.log('\n===============================================================');
-console.log('ENTIREFM — FIELD REPORTING ENGINE TEST SUITE (REV 4.0)');
+console.log('TAFM — FIELD REPORTING ENGINE TEST SUITE (REV 4.0)');
 console.log('===============================================================\n');
 
 async function runTests() {
@@ -82,12 +82,12 @@ async function runTests() {
 
   const internalSession: UserSession = {
     authUserId: 'u-admin-1',
-    email: 'ops@entirefm.com',
+    email: 'ops@tafm.co.uk',
     name: 'Ops Admin',
     role: 'ADMIN',
     orgId: 'org-entirefm',
     orgType: 'ENTIREFM',
-    orgName: 'EntireFM',
+    orgName: 'TAFM',
     permissions: [],
   };
 
@@ -125,7 +125,7 @@ async function runTests() {
     permissions: [],
   };
 
-  assert(canUserAccessReport(internalSession, testReport).allowed === true, 'Internal EntireFM staff can access report');
+  assert(canUserAccessReport(internalSession, testReport).allowed === true, 'Internal TAFM staff can access report');
   assert(canUserAccessReport(supplierASession, testReport).allowed === true, 'Assigned supplier engineer can access report');
   assert(canUserAccessReport(supplierBSession, testReport).allowed === false, 'Supplier B is BLOCKED from accessing Supplier A report');
   assert(canUserAccessReport(clientSession, testReport).allowed === false, 'Client is BLOCKED from seeing DRAFT in-progress report');
@@ -374,7 +374,7 @@ async function runTests() {
   const printHtml = generateRev4ReportHtml(issuedPack!);
   assert(printHtml.includes('REV: 4.0'), 'Rev 4.0 specification tag rendered in HTML');
   assert(printHtml.includes('MAR 2026'), 'MAR 2026 effective date rendered in HTML');
-  assert(printHtml.includes('EntireFM'), 'EntireFM brand lockup present');
+  assert(printHtml.includes('TAFM'), 'TAFM brand lockup present');
   assert(printHtml.includes(sessionInstance.report_number), 'Report reference rendered in document');
 
   const pdfBinary = generateRev4PdfBinary(issuedPack!);

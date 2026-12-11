@@ -7,13 +7,13 @@ import type { ContentRecord } from '@/lib/routes/route-schema';
 
 const record: ContentRecord = {
   "path": "/mechanical-electrical-london",
-  "title": "Mechanical & Electrical Maintenance London | Commercial M&E | EntireFM",
+  "title": "Mechanical & Electrical Maintenance London | Commercial M&E | TAFM",
   "metaDescription": "Direct commercial M&E engineering services across London. Plant room servicing, electrical distribution, HVAC, boilers, pumps, and 24/7 reactive cover.",
   "h1": "Mechanical & Electrical Maintenance in London",
   "eyebrow": "Direct Engineering Fleet",
-  "heroIntro": "EntireFM provides comprehensive Mechanical & Electrical (M&E) building maintenance for commercial facilities across Greater London and the M25 corridor.",
-  "heroDescription": "Our certified mobile engineering fleet maintains heating plant, electrical switchgear, ventilation, air conditioning, and emergency systems to defined SFG20 specifications, backed by live EntireCAFM portal reporting.",
-  "heroImage": "/images/editorial/entirefm-hvac-rooftop-condensers-2560w.webp",
+  "heroIntro": "TAFM provides comprehensive Mechanical & Electrical (M&E) building maintenance for commercial facilities across Greater London and the M25 corridor.",
+  "heroDescription": "Our certified mobile engineering fleet maintains heating plant, electrical switchgear, ventilation, air conditioning, and emergency systems to defined SFG20 specifications, backed by live TAFM CAFM portal reporting.",
+  "heroImage": "/images/tafm/tafm-rooftop-condenser-plant-deck.jpg",
   "historicIntent": "Commercial search intent for mechanical and electrical maintenance in London",
   "primaryIntent": "mechanical electrical maintenance london",
   "secondaryIntents": [
@@ -42,11 +42,11 @@ const record: ContentRecord = {
   "sections": [
     {
       "heading": "Integrated Building Engineering for London Commercial Property",
-      "body": "Modern London commercial buildings rely on interconnected mechanical and electrical services. EntireFM delivers unified technical maintenance, eliminating communication gaps between trade contractors."
+      "body": "Modern London commercial buildings rely on interconnected mechanical and electrical services. TAFM delivers unified technical maintenance, eliminating communication gaps between trade contractors."
     },
     {
       "heading": "Direct Engineers & SFG20 Compliance Schedules",
-      "body": "Work is delivered by directly employed, qualified technicians working to SFG20 maintenance standards. Digital job sheets and statutory certificates are archived in EntireCAFM."
+      "body": "Work is delivered by directly employed, qualified technicians working to SFG20 maintenance standards. Digital job sheets and statutory certificates are archived in TAFM CAFM."
     }
   ],
   "capabilities": [
@@ -74,12 +74,12 @@ const record: ContentRecord = {
   "assetTypes": [],
   "faqs": [
     {
-      "question": "What M&E services does EntireFM deliver across London?",
+      "question": "What M&E services does TAFM deliver across London?",
       "answer": "We deliver planned preventative maintenance, statutory testing, minor installations, and 24/7 reactive repairs for commercial electrical distribution, HVAC, heating, plumbing, and life safety plant."
     },
     {
       "question": "How are M&E contracts mobilised in London?",
-      "answer": "Mobilisation begins with a physical asset survey. Every item of plant is barcoded, registered in EntireCAFM, and assigned a defined SFG20 maintenance schedule."
+      "answer": "Mobilisation begins with a physical asset survey. Every item of plant is barcoded, registered in TAFM CAFM, and assigned a defined SFG20 maintenance schedule."
     },
     {
       "question": "Do you manage listed and conservation-area buildings in London?",

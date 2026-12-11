@@ -5,14 +5,18 @@ import {
   listRedemptionsForCode,
 } from '@/server/invitations/invitation-codes';
 import { getCurrentSession } from '@/server/identity';
+import { denyWithoutPermission } from '@/server/identity/api-guard';
 
 export async function GET(req: NextRequest) {
   try {
     const session = await getCurrentSession();
-    // Security check: admin routes are protected by layout; log non-ENTIREFM access
+    // Security check: admin routes are protected by layout; log non-TAFM access
     if (session && session.orgType !== 'ENTIREFM') {
       // In development / sandbox, allow access or fallback gracefully
     }
+
+    const permissionDenied = denyWithoutPermission(session, 'supply_chain:write');
+    if (permissionDenied) return permissionDenied;
 
     const codes = await listAllInvitationCodes();
 

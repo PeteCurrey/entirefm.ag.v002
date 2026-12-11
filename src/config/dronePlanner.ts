@@ -1,5 +1,5 @@
 /**
- * ENTIREFM DRONE INSPECTION PLANNER CONFIGURATION & RULE ENGINE
+ * TAFM DRONE INSPECTION PLANNER CONFIGURATION & RULE ENGINE
  * =============================================================
  * Deterministic recommendation engine and lead qualification configuration
  * for commercial drone asset surveys, roof inspections, and PPM programmes.
@@ -207,7 +207,7 @@ export const OUTPUT_OPTIONS = [
   { id: 'Construction Progress Report', label: 'Milestone Progress Comparison' },
   { id: 'Before / After Comparison', label: 'Before & After Repair Signoff' },
   { id: 'Insurance Evidence', label: 'Loss Adjuster Evidence Bundle' },
-  { id: 'CAFM / Asset Record Evidence', label: 'EntireCAFM Digital Logbook Sync' },
+  { id: 'CAFM / Asset Record Evidence', label: 'TAFM CAFM Digital Logbook Sync' },
   { id: 'Not Sure — Recommend for Me', label: 'Not Sure — Recommend suitable outputs' },
 ];
 
@@ -284,7 +284,7 @@ export function generateDroneRecommendation(
         'Urgent damage photographic log (48MP high-resolution)',
         'Geotagged loss adjuster evidence pack',
         'Immediate make-safe scope & temporary repair plan',
-        'EntireFM rapid trade dispatch quotation',
+        'TAFM rapid trade dispatch quotation',
       ],
       remedialServices: [
         { name: '24/7 Emergency Make-Safe Works', desc: 'Securing loose cladding sheets, temporary boarding, and industrial tarpaulin weatherproofing.' },
@@ -380,7 +380,7 @@ export function generateDroneRecommendation(
         'Subcontractor handover & defect verification records',
       ],
       remedialServices: [
-        { name: 'EntireFM Projects Mobilisation', desc: 'Seamless transition from construction monitoring into building handover and asset tagging.' },
+        { name: 'TAFM Projects Mobilisation', desc: 'Seamless transition from construction monitoring into building handover and asset tagging.' },
         { name: 'PPM Matrix Creation', desc: 'Establishing initial SFG20 planned maintenance schedules from the verified as-built condition.' },
       ],
       operationalCaveats: [
@@ -406,7 +406,7 @@ export function generateDroneRecommendation(
       inspectionPack: {
         title: 'Estate Condition Pack + Drone PPM Programme',
         badge: 'PORTFOLIO GOVERNANCE',
-        description: 'Standardized condition RAG scoring across all buildings, master GIS orthomosaic, and synchronized EntireCAFM asset history.',
+        description: 'Standardized condition RAG scoring across all buildings, master GIS orthomosaic, and synchronized TAFM CAFM asset history.',
       },
       additionalServices: [
         {
@@ -425,7 +425,7 @@ export function generateDroneRecommendation(
         'Georeferenced 2D orthomosaic of the full property boundary',
         'High-resolution roof & facade defect registers per building',
         '5-Year Capital Expenditure (CapEx) maintenance forecast',
-        'Direct synchronization with EntireCAFM asset logbooks',
+        'Direct synchronization with TAFM CAFM asset logbooks',
       ],
       remedialServices: [
         { name: 'Planned Preventative Maintenance (PPM)', desc: 'Scheduled quarterly and biannual maintenance contracts across all estate building fabric.' },
@@ -474,7 +474,7 @@ export function generateDroneRecommendation(
         'Millimetre-scale optical zoom imagery of cladding fixings & joints',
         'Mastic sealant degradation & expansion joint condition log',
         'Spalling masonry & concrete defect schedule',
-        'EntireFM rope access / cradle remedial execution quotation',
+        'TAFM rope access / cradle remedial execution quotation',
       ],
       remedialServices: [
         { name: 'Industrial Rope Access (IRATA)', desc: 'Abseil technicians deployed directly to defect coordinates for mastic renewal and panel refixing.' },
@@ -528,7 +528,7 @@ export function generateDroneRecommendation(
         'Valley gutter siltation & drainage hopper condition register',
         ...(isThermalCombined ? ['FLIR radiometric thermal anomaly map (Delta-T moisture analysis)'] : []),
         'Structured maintenance priorities (RAG graded)',
-        'Actionable EntireFM roofing & drainage remedial proposal',
+        'Actionable TAFM roofing & drainage remedial proposal',
       ],
       remedialServices: [
         { name: 'Commercial Roofing Maintenance', desc: 'Single-ply membrane hot-air welding, asphalt patch repairs, and lead flashing dressing.' },
@@ -572,11 +572,11 @@ export function generateDroneRecommendation(
       'High-resolution 48MP/8K visual photo log',
       'Classified defect schedule with high-resolution crops',
       'Executive summary report (PDF)',
-      'Actionable EntireFM maintenance recommendations',
+      'Actionable TAFM maintenance recommendations',
     ],
     remedialServices: [
       { name: 'Self-Delivered FM Remedials', desc: 'Direct trade coordination for rope access, roofing, fabric, and mechanical repairs.' },
-      { name: 'EntireCAFM Asset Sync', desc: 'Incorporating survey findings into your property digital logbook.' },
+      { name: 'TAFM CAFM Asset Sync', desc: 'Incorporating survey findings into your property digital logbook.' },
     ],
     operationalCaveats: [
       'Final flight methodology is subject to site risk assessment, airspace authorization, and weather planning.',

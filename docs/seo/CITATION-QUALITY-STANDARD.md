@@ -1,4 +1,4 @@
-# EntireFM Citation Quality Standard & Editorial Baseline
+# TAFM Citation Quality Standard & Editorial Baseline
 
 ## 1. Citation Criteria
 To ensure our content is worthy of citation by journalists, industry researchers, and AI answer engines:

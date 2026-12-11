@@ -1,5 +1,5 @@
 /**
- * ENTIREFM TELEMETRY — METRIC REGISTRY (Phase 0L)
+ * TAFM TELEMETRY — METRIC REGISTRY (Phase 0L)
  * ================================================
  * Canonical metric definitions and unit conversion registry.
  */

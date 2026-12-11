@@ -28,7 +28,7 @@ interface TemplateGlossaryLocationProps {
 export function TemplateGlossaryLocation({ data }: TemplateGlossaryLocationProps) {
   if (!data) {
     return (
-      <div className="bg-[#060A14] text-white min-h-screen flex flex-col font-sans">
+      <div className="bg-[#050A16] text-white min-h-screen flex flex-col font-sans">
         <Header />
         <main className="flex-grow container-custom py-32 text-center space-y-4">
           <h1 className="text-3xl font-light">Location Glossary Not Found</h1>
@@ -53,18 +53,18 @@ export function TemplateGlossaryLocation({ data }: TemplateGlossaryLocationProps
   const schemaData = {
     '@context': 'https://schema.org',
     '@type': 'DefinedTermSet',
-    name: `EntireFM Facilities Management Glossary — ${data.city}`,
+    name: `TAFM Facilities Management Glossary — ${data.city}`,
     description: `Plain-English explanations of facilities management, M&E engineering, and compliance terminology relevant to commercial estates in ${data.city}.`,
     hasDefinedTerm: data.localTerms.map((t: LocalTermItem) => ({
       '@type': 'DefinedTerm',
       name: t.term,
       description: t.definition,
-      inDefinedTermSet: `https://www.entirefm.com/facilities-management-glossary-${data.slug}`,
+      inDefinedTermSet: `https://www.tafm.co.uk/facilities-management-glossary-${data.slug}`,
     })),
   };
 
   return (
-    <div className="bg-[#060A14] text-white min-h-screen flex flex-col font-sans selection:bg-brand-pink selection:text-white">
+    <div className="bg-[#050A16] text-white min-h-screen flex flex-col font-sans selection:bg-brand-pink selection:text-white">
       <Header />
 
       <main id="main" className="flex-grow">
@@ -77,18 +77,18 @@ export function TemplateGlossaryLocation({ data }: TemplateGlossaryLocationProps
         {/* ========================================================================= */}
         {/* 1. CINEMATIC HERO (85svh)                                                 */}
         {/* ========================================================================= */}
-        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#060A14] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
+        <section className="relative min-h-[85svh] lg:min-h-[88svh] flex items-center justify-center bg-[#050A16] overflow-hidden pt-28 pb-16 sm:py-24 border-b border-brand-edge-dark">
           <div className="absolute inset-0 z-0">
             <Image
-              src="/images/editorial/entirefm-client-review-2000w.webp"
+              src="/images/tafm/tafm-ppm-asset-survey.jpg"
               alt={`${data.city} Facilities Management Glossary`}
               fill
               priority
               className="w-full h-full object-cover object-center filter brightness-[0.32] contrast-[1.1]"
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#060A14] via-[#060A14]/80 to-[#060A14]/40" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#060A14] via-[#060A14]/90 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#050A16] via-[#050A16]/80 to-[#050A16]/40" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#050A16] via-[#050A16]/90 to-transparent" />
           </div>
 
           <div className="container-custom relative z-10 w-full">
@@ -197,7 +197,7 @@ export function TemplateGlossaryLocation({ data }: TemplateGlossaryLocationProps
         {/* ========================================================================= */}
         {/* 3. LOCATION-SPECIFIC FM DEFINITIONS                                       */}
         {/* ========================================================================= */}
-        <section className="py-24 bg-[#0B1220] text-white border-b border-brand-edge-dark">
+        <section className="py-24 bg-[#0B132B] text-white border-b border-brand-edge-dark">
           <div className="container-custom space-y-12">
             <div className="max-w-3xl space-y-3">
               <div className="inline-flex items-center gap-2">
@@ -253,7 +253,7 @@ export function TemplateGlossaryLocation({ data }: TemplateGlossaryLocationProps
                   {data.city} Commercial Services
                 </h3>
                 <p className="text-sm text-slate-600 font-light leading-relaxed">
-                  Explore full commercial service specifications, engineering coverage, and contract models delivered by EntireFM in {data.city}:
+                  Explore full commercial service specifications, engineering coverage, and contract models delivered by TAFM in {data.city}:
                 </p>
                 <div className="divide-y divide-slate-200 border border-slate-200 rounded-sm bg-slate-50">
                   {data.primaryServiceLinks && data.primaryServiceLinks.map((link: { label: string; href: string }, idx: number) => (
@@ -301,7 +301,7 @@ export function TemplateGlossaryLocation({ data }: TemplateGlossaryLocationProps
 
         <ProposalSection
           headline={`Discuss Facilities Management for Your ${data.city} Estate`}
-          subheadline={`Speak directly with EntireFM's regional operations team about planned maintenance, statutory compliance, or single-source estate management across ${data.city}.`}
+          subheadline={`Speak directly with TAFM's regional operations team about planned maintenance, statutory compliance, or single-source estate management across ${data.city}.`}
         />
       </main>
 

@@ -5,8 +5,8 @@ import { listSupplierRfis } from '@/server/suppliers/rfi-store';
 import { SupplierRfiActionCentreClient } from '@/components/supplier-portal/SupplierRfiActionCentreClient';
 
 export const metadata: Metadata = {
-  title: 'Compliance Actions & Clarifications | EntireFM Supplier Portal',
-  description: 'Respond to EntireFM assurance clarification requests, upload requested evidence, and track review status.',
+  title: { absolute: 'Compliance Actions & Clarifications | TAFM Supplier Portal' },
+  description: 'Respond to TAFM assurance clarification requests, upload requested evidence, and track review status.',
 };
 
 export default async function SupplierPortalActionCentrePage() {
@@ -25,7 +25,7 @@ export default async function SupplierPortalActionCentrePage() {
             Requests For Information (RFI)
           </h1>
           <p className="text-xs text-slate-500 font-light mt-1">
-            Submit requested policy schedules, trade credentials, or operational clarifications directly to the EntireFM assurance desk.
+            Submit requested policy schedules, trade credentials, or operational clarifications directly to the TAFM assurance desk.
           </p>
         </div>
       </div>

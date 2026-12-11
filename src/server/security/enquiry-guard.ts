@@ -1,5 +1,5 @@
 /**
- * ENTIREFM COMMERCIAL & LEAD SECURITY — UNIFIED ENQUIRY GUARD
+ * TAFM COMMERCIAL & LEAD SECURITY — UNIFIED ENQUIRY GUARD
  * ===========================================================
  * Single authoritative anti-abuse orchestrator for public enquiries,
  * lead generation forms, quote requests, and partner/job applications.

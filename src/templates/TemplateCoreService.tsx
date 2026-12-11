@@ -84,7 +84,7 @@ export function TemplateCoreService({ route, content }: TemplateProps) {
       description: cap.description,
       tag: cap.tag || 'Specialist Scope',
       imageSrc: assignedCap?.imageSrc || serviceMedia.supporting01 || serviceMedia.card || serviceMedia.hero,
-      imageAlt: assignedCap?.imageAlt || `EntireFM ${cap.name} engineering delivery`,
+      imageAlt: assignedCap?.imageAlt || `TAFM ${cap.name} engineering delivery`,
       isFeatured: idx === 0,
     };
   });
@@ -132,12 +132,12 @@ export function TemplateCoreService({ route, content }: TemplateProps) {
     ? content.faqs
     : [
         {
-          question: `What is included in EntireFM’s ${content.h1} contract?`,
+          question: `What is included in TAFM’s ${content.h1} contract?`,
           answer: `Our ${content.h1} contracts cover planned maintenance, statutory inspections, dedicated account management, digital logbook records, and out-of-hours reactive callout support.`,
         },
         {
           question: 'How do you guarantee statutory compliance across our estate?',
-          answer: 'All periodic tests and inspections are scheduled in EntireCAFM. Digital certificates are archived in real-time, providing immediate audit readiness for health, safety, and insurance reviews.',
+          answer: 'All periodic tests and inspections are scheduled in TAFM CAFM. Digital certificates are archived in real-time, providing immediate audit readiness for health, safety, and insurance reviews.',
         },
       ];
 
@@ -145,14 +145,14 @@ export function TemplateCoreService({ route, content }: TemplateProps) {
     title: r.replace(/^\//, '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
     path: r,
     category: 'Related Solution',
-    description: `Explore EntireFM capabilities for ${r.replace(/^\//, '').replace(/-/g, ' ')}.`,
+    description: `Explore TAFM capabilities for ${r.replace(/^\//, '').replace(/-/g, ' ')}.`,
   }));
 
   const firstSection = content.sections && content.sections.length > 0 ? content.sections[0] : null;
   const introParagraphs = firstSection
     ? [firstSection.body]
     : [
-        `EntireFM delivers professional, self-delivered commercial ${content.h1.toLowerCase()} tailored to the operational demands of corporate offices, industrial facilities, and multi-site portfolios nationwide.`,
+        `TAFM delivers professional, self-delivered commercial ${content.h1.toLowerCase()} tailored to the operational demands of corporate offices, industrial facilities, and multi-site portfolios nationwide.`,
         'We combine certified mobile engineers, structured SFG20 preventative maintenance routines, and real-time digital CAFM reporting to guarantee complete asset availability and statutory compliance.',
       ];
 
@@ -167,7 +167,7 @@ export function TemplateCoreService({ route, content }: TemplateProps) {
           title={content.h1}
           intro={content.heroIntro || content.metaDescription}
           imageSrc={serviceMedia.hero}
-          imageAlt={serviceMedia.heroAlt || `EntireFM ${content.h1} engineering delivery`}
+          imageAlt={serviceMedia.heroAlt || `TAFM ${content.h1} engineering delivery`}
           breadcrumbs={breadcrumbs}
           primaryCta={{ label: 'Request a Proposal', href: '#enquiry' }}
           serviceFacts={[
@@ -187,13 +187,13 @@ export function TemplateCoreService({ route, content }: TemplateProps) {
           subheading="Preserving asset lifespan, tenant safety, and statutory compliance through direct engineering delivery."
           paragraphs={introParagraphs}
           bullets={firstSection?.bullets || [
-            'Full statutory compliance management with digital certification in EntireCAFM',
+            'Full statutory compliance management with digital certification in TAFM CAFM',
             'Direct engineering delivery model reducing sub-contractor markups',
             'Assigned mobile engineering fleet and dedicated technical contract manager',
             'Asset condition registers and forward lifecycle capital planning',
           ]}
-          imageSrc="/images/editorial/entirefm-switchroom-survey-2000w.webp"
-          imageAlt={`EntireFM ${content.h1} engineers on site`}
+          imageSrc="/images/tafm/tafm-electrical-engineer-switchboard.jpg"
+          imageAlt={`TAFM ${content.h1} engineers on site`}
           imageCaption="On-Site Asset Auditing & Technical Governance"
           // BESA membership is TO_VERIFY, so it cannot be rendered. SFG20 is the
           // standard we actually work to and BESA is merely its publisher, so
@@ -242,7 +242,7 @@ export function TemplateCoreService({ route, content }: TemplateProps) {
         <TechnologyCafmSection
           eyebrow="DIGITAL ASSET GOVERNANCE"
           title="Real-Time CAFM & Digital Compliance Reporting"
-          subtitle="Every inspection, test certificate, and reactive work order is archived in EntireCAFM."
+          subtitle="Every inspection, test certificate, and reactive work order is archived in TAFM CAFM."
         />
 
         {/* 10. TRUST BAR */}

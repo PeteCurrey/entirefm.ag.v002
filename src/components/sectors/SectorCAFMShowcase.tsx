@@ -12,7 +12,7 @@ export interface SectorCAFMShowcaseProps {
 }
 
 export function SectorCAFMShowcase({
-  eyebrow = 'ENTIRECAFM DIGITAL PLATFORM',
+  eyebrow = 'TAFM CAFM DIGITAL PLATFORM',
   headline = 'Every site. Every asset. One operational record.',
   subline = 'Statutory compliance, asset health, and work order dispatch visible in real time across your entire estate.',
   features = [
@@ -75,7 +75,7 @@ export function SectorCAFMShowcase({
           <div className="relative aspect-[16/9] sm:aspect-[21/10] w-full bg-slate-950">
             <Image
               src="/images/client-portal/entirecafm-dashboard-live.png"
-              alt="EntireCAFM live operational dashboard and compliance tracking"
+              alt="TAFM CAFM live operational dashboard and compliance tracking"
               fill
               sizes="100vw"
               className="object-cover object-top"

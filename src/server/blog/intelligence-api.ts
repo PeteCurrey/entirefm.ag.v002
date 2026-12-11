@@ -16,7 +16,7 @@ export async function verifyLiveUrl(urlOrPath: string): Promise<{
   const route = ALL_ROUTES.find(r => r.path === path);
 
   return {
-    url: `https://www.entirefm.com${path}`,
+    url: `https://www.tafm.co.uk${path}`,
     is200: Boolean(route),
     hasCanonical: true,
     isIndexable: route ? route.indexable : false,

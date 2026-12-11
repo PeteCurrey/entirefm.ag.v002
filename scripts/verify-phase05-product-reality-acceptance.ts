@@ -1,10 +1,10 @@
 /**
- * ENTIREFM PHASE 05 — PRODUCT REALITY & COMMERCIAL ACCEPTANCE AUDIT
+ * TAFM PHASE 05 — PRODUCT REALITY & COMMERCIAL ACCEPTANCE AUDIT
  * =================================================================
  * Deterministic multi-actor test harness verifying:
  *   1. Client CAFM Operational Journey (Dashboard -> Asset Register -> QR -> Triage -> Analytics)
  *   2. Mobile Engineer Field Attendance & QR Flow (Scan -> Check-in -> GPS/Device -> Evidence -> Sign-off)
- *   3. Standalone Contractor Commercial Journey (Zero EntireFM work -> CRM -> Private Job -> Branded RAMS/Reports -> Revisioning -> Segregated Performance)
+ *   3. Standalone Contractor Commercial Journey (Zero TAFM work -> CRM -> Private Job -> Branded RAMS/Reports -> Revisioning -> Segregated Performance)
  *   4. Contractor Dispatch & Operative Competency Gating (Eligible vs 4 Ineligible variants)
  *   5. AI Asset Register Import with Duplicate Reconciliation (Deterministic matches + Advisory confirmation)
  *   6. AI Work Order Evidence Intelligence (Observations, Recommendations, Safety Flags, Advisory Governance)
@@ -56,7 +56,7 @@ function logStep(step: JourneyStepLog) {
 
 async function runPhase05Acceptance() {
   console.log('╔════════════════════════════════════════════════════════════════════════════╗');
-  console.log('║   ENTIREFM PHASE 05 — PRODUCT REALITY & COMMERCIAL ACCEPTANCE AUDIT        ║');
+  console.log('║   TAFM PHASE 05 — PRODUCT REALITY & COMMERCIAL ACCEPTANCE AUDIT        ║');
   console.log('╚════════════════════════════════════════════════════════════════════════════╝\n');
 
   // ─── 0. TEST ACCOUNT DEFINITIONS ──────────────────────────────────────────
@@ -124,10 +124,10 @@ async function runPhase05Acceptance() {
     userId: 'usr-efm-dispatch',
     personId: 'per-efm-dispatch',
     name: 'Operations Dispatcher',
-    email: 'ops@entirefm.com',
+    email: 'ops@tafm.co.uk',
     role: 'ENTIREFM_ADMIN',
-    orgId: 'ENTIREFM-OPERATIONS',
-    orgName: 'EntireFM Operations Command',
+    orgId: 'TAFM-OPERATIONS',
+    orgName: 'TAFM Operations Command',
     app_metadata: { role: 'ENTIREFM_ADMIN' },
     user_metadata: {},
   };
@@ -293,7 +293,7 @@ async function runPhase05Acceptance() {
     status: 'PASS',
   });
 
-  // Step 9: Contractor Creates Independent Job (Non-EntireFM)
+  // Step 9: Contractor Creates Independent Job (Non-TAFM)
   const privateJobId = 'job-priv-4018';
   logStep({
     who: contractorAAdmin.name!,

@@ -42,19 +42,19 @@ export default async function CommercialWIPPage() {
 
       {/* KPI Cards Strip */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-4">
           <div className="font-medium text-[11px] uppercase tracking-wider text-[#9A9A95]">Approved WIP Revenue</div>
-          <div className="mt-1 text-[22px] font-normal text-[#111111]">
+          <div className="mt-1 text-[22px] font-normal text-[#0b132b]">
             £{summary.approvedRevenueGbp.toFixed(2)}
           </div>
-          <div className="mt-1 font-normal text-[11px] text-[#6D6D68]">
+          <div className="mt-1 font-normal text-[11px] text-[#566378]">
             Across {quotes?.length || 0} active approved quotes
           </div>
         </div>
 
-        <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-4">
           <div className="font-medium text-[11px] uppercase tracking-wider text-[#9A9A95]">Committed Direct Cost</div>
-          <div className="mt-1 text-[22px] font-normal text-[#6D6D68]">
+          <div className="mt-1 text-[22px] font-normal text-[#566378]">
             £{summary.committedCostGbp.toFixed(2)}
           </div>
           <div className="mt-1 font-normal text-[11px] text-[#9A9A95]">
@@ -62,7 +62,7 @@ export default async function CommercialWIPPage() {
           </div>
         </div>
 
-        <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-4">
           <div className="font-medium text-[11px] uppercase tracking-wider text-[#9A9A95]">Expected WIP Margin</div>
           <div className="mt-1 text-[22px] font-normal text-emerald-400">
             £{summary.expectedMarginGbp.toFixed(2)} ({summary.expectedMarginPct}%)
@@ -72,7 +72,7 @@ export default async function CommercialWIPPage() {
           </div>
         </div>
 
-        <div className="rounded-lg border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-lg border border-[#E4E7ED] bg-white shadow-sm p-4">
           <div className="font-medium text-[11px] uppercase tracking-wider text-[#9A9A95]">Unbilled Completed Work</div>
           <div className="mt-1 text-[22px] font-normal text-amber-400">
             {unbilled.length} Jobs
@@ -86,15 +86,15 @@ export default async function CommercialWIPPage() {
       {/* Unbilled Completed Jobs Desk */}
       <div className="space-y-4">
         <div className="flex items-center justify-between">
-          <h3 className="font-medium text-[12px] uppercase tracking-wider text-[#6D6D68]">
+          <h3 className="font-medium text-[12px] uppercase tracking-wider text-[#566378]">
             Completed Work Orders Pending Invoicing ({unbilled.length})
           </h3>
         </div>
 
-        <div className="overflow-x-auto rounded-lg border border-[#E8E8E5] bg-white shadow-sm">
+        <div className="overflow-x-auto rounded-lg border border-[#E4E7ED] bg-white shadow-sm">
           <table className="w-full min-w-[60rem] border-collapse text-left text-[12.5px]">
             <thead>
-              <tr className="border-b border-[#E8E8E5] font-medium text-[10.5px] uppercase tracking-wider text-[#9A9A95]">
+              <tr className="border-b border-[#E4E7ED] font-medium text-[10.5px] uppercase tracking-wider text-[#9A9A95]">
                 <th className="px-5 py-3">WO Number</th>
                 <th className="px-5 py-3">Title</th>
                 <th className="px-5 py-3">Completed On</th>
@@ -104,20 +104,20 @@ export default async function CommercialWIPPage() {
                 <th className="px-5 py-3 text-right">Actions</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E8E8E5]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {unbilled.length > 0 ? (
                 unbilled.map((w) => (
-                  <tr key={w.id} className="text-[#6D6D68] hover:bg-[#FAFAF8]">
+                  <tr key={w.id} className="text-[#566378] hover:bg-[#FBFBFA]">
                     <td className="px-5 py-4 text-[11px] text-white font-light">
                       {w.work_order_number}
                     </td>
-                    <td className="px-5 py-4 text-[12.5px] text-[#6D6D68] max-w-xs truncate">
+                    <td className="px-5 py-4 text-[12.5px] text-[#566378] max-w-xs truncate">
                       {w.title}
                     </td>
                     <td className="px-5 py-4 font-normal text-[11px] text-[#9A9A95]">
                       {w.actual_completion_at ? new Date(w.actual_completion_at).toLocaleDateString('en-GB') : '—'}
                     </td>
-                    <td className="px-5 py-4 font-normal text-[12px] text-[#6D6D68]">
+                    <td className="px-5 py-4 font-normal text-[12px] text-[#566378]">
                       £{Number(w.total_cost_gbp || 0).toFixed(2)}
                     </td>
                     <td className="px-5 py-4 text-[12px] text-emerald-400 font-normal">
@@ -129,7 +129,7 @@ export default async function CommercialWIPPage() {
                       </span>
                     </td>
                     <td className="px-5 py-4 text-right">
-                      <button className="rounded bg-[#F5F5F3] px-2.5 py-1 font-normal text-[11px] text-white hover:bg-brand-electric">
+                      <button className="rounded bg-[#F7F7F6] px-2.5 py-1 font-normal text-[11px] text-white hover:bg-brand-electric">
                         Stage to Invoice →
                       </button>
                     </td>

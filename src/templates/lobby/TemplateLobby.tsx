@@ -84,7 +84,7 @@ export async function TemplateLobby() {
     actionUrl: `/lobby/${data.usefulThing.slug}`,
     actionLabel: 'View & Download Handover Matrix',
     isExistingResource: true,
-    imageUrl: '/images/editorial/entirefm-corporate-corridor-1200w.webp',
+    imageUrl: '/images/tafm/tafm-atrium-corridor.jpg',
     imageAlt: 'Commercial estate mobilisation and incoming handover checklist',
   };
 
@@ -126,7 +126,7 @@ export async function TemplateLobby() {
       role: data.askEntireFM.author.role,
     },
     imageUrl: '/images/lobby/ask-entirefm-boardroom-advisory.jpg',
-    imageAlt: 'EntireFM commercial estates and compliance advisory consultation overlooking city skyline',
+    imageAlt: 'TAFM commercial estates and compliance advisory consultation overlooking city skyline',
   };
 
   const worthAttendingProps = {
@@ -275,7 +275,7 @@ export async function TemplateLobby() {
                         </div>
                         <div>
                           <p className="text-xs font-medium text-neutral-900 group-hover/author:text-brand-electric transition-colors">Peter Currey</p>
-                          <p className="text-[11px] text-neutral-500 font-light">CEO · EntireFM</p>
+                          <p className="text-[11px] text-neutral-500 font-light">CEO · TAFM</p>
                         </div>
                       </Link>
                       <span className="inline-flex items-center gap-1 text-[11px] font-normal text-emerald-600 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-sm">
@@ -387,7 +387,7 @@ export async function TemplateLobby() {
             </div>
           </section>
 
-          {/* 09. Ask EntireFM (Approved Design Benchmark — Clean Light Spread) */}
+          {/* 09. Ask TAFM (Approved Design Benchmark — Clean Light Spread) */}
           <section id="ask-entirefm" className="py-16 sm:py-24 bg-white text-neutral-900 scroll-mt-20 border-b border-neutral-200/80">
             <div className="container-wide">
               <AskEntireFM data={askEntireFMProps} />

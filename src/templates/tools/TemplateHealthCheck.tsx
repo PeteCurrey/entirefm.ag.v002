@@ -484,7 +484,7 @@ export function TemplateHealthCheck({ route, content }: TemplateProps) {
                 <ToolConversionCTA
                   toolName="FM Building Health Check"
                   heading="Require on-site statutory compliance verification?"
-                  subheading="EntireFM mobilises certified engineering teams to audit statutory logbooks, certify physical plant, and eliminate duty-holder liability across commercial estates."
+                  subheading="TAFM mobilises certified engineering teams to audit statutory logbooks, certify physical plant, and eliminate duty-holder liability across commercial estates."
                   primaryActionLabel="Request Engineering Audit"
                   primaryActionHref="/contact-us#enquiry"
                 />

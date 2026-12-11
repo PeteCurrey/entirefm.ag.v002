@@ -23,7 +23,7 @@ import {
 
 async function runPhase6FieldOperationsTestSuite() {
   console.log('══════════════════════════════════════════════════════════════');
-  console.log('  ENTIREFM CAFM PHASE 6 — FIELD OPERATIONS & EXECUTION SUITE ');
+  console.log('  TAFM CAFM PHASE 6 — FIELD OPERATIONS & EXECUTION SUITE ');
   console.log('══════════════════════════════════════════════════════════════\n');
 
   const providerOrgId = 'sup-test-01';
@@ -207,13 +207,13 @@ async function runPhase6FieldOperationsTestSuite() {
   console.log(`   ✓ Outcome: ${reportResult.report.completion_outcome}`);
   console.log(`   ✓ Status: ${reportResult.report.validation_status}`);
 
-  // 13. EntireFM Operations Validation & Correction Loop
-  console.log('\n13. Testing EntireFM Operations Review & Validation...');
+  // 13. TAFM Operations Validation & Correction Loop
+  console.log('\n13. Testing TAFM Operations Review & Validation...');
   const valResult = await validateServiceReport(visitId, 'VALIDATE', 'Head of Facilities Operations');
   if (!valResult.success || valResult.report?.validation_status !== 'VALIDATED') {
-    throw new Error('EntireFM report validation failed');
+    throw new Error('TAFM report validation failed');
   }
-  console.log(`   ✓ Report Validated by EntireFM: Status=${valResult.report?.validation_status}, Reviewer=${valResult.report?.validated_by}`);
+  console.log(`   ✓ Report Validated by TAFM: Status=${valResult.report?.validation_status}, Reviewer=${valResult.report?.validated_by}`);
 
   // 14. No Access Scenario on Separate Job
   console.log('\n14. Testing No Access Workflow & SLA Pause on Reactive Visit...');

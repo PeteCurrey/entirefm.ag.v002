@@ -4,7 +4,7 @@
  * CLIENT COMPONENT: JobPacksDashboardClient
  * =========================================
  * Unified pre-attendance packs with dual-mode creation:
- * Mode 1: EntireFM Network Jobs
+ * Mode 1: TAFM Network Jobs
  * Mode 2: Contractor Independent Customer Jobs
  */
 
@@ -144,19 +144,19 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
     <div className="space-y-6">
       {/* Metric Scorecard */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-        <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-4">
           <span className="text-[10px] font-normal text-[#9A9A95] uppercase">ACTIVE JOB PACKS</span>
-          <p className="text-2xl font-light text-[#111111] mt-1">{totalCount}</p>
-          <span className="text-[10.5px] text-[#9A9A95] mt-0.5 block">EntireFM + Private packs</span>
+          <p className="text-2xl font-light text-[#0b132b] mt-1">{totalCount}</p>
+          <span className="text-[10.5px] text-[#9A9A95] mt-0.5 block">TAFM + Private packs</span>
         </div>
 
-        <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-4">
           <span className="text-[10px] font-normal text-[#9A9A95] uppercase">READY FOR ATTENDANCE</span>
           <p className="text-2xl font-light text-emerald-400 mt-1">{readyCount}</p>
           <span className="text-[10.5px] text-[#9A9A95] mt-0.5 block">All safety gates cleared</span>
         </div>
 
-        <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-4">
           <span className="text-[10px] font-normal text-[#9A9A95] uppercase">ACTION REQUIRED</span>
           <p className={`text-2xl font-light mt-1 ${actionRequiredCount > 0 ? 'text-amber-400' : 'text-white'}`}>
             {actionRequiredCount}
@@ -164,7 +164,7 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
           <span className="text-[10.5px] text-[#9A9A95] mt-0.5 block">RAMS / Operative / Permits</span>
         </div>
 
-        <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm p-4">
+        <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm p-4">
           <span className="text-[10px] font-normal text-[#9A9A95] uppercase">READINESS RATE</span>
           <p className="text-2xl font-light text-cyan-400 mt-1">
             {totalCount > 0 ? `${Math.round((readyCount / totalCount) * 100)}%` : '100%'}
@@ -174,7 +174,7 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
       </div>
 
       {/* Action & Filter Bar */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E8E8E5] pb-3">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E4E7ED] pb-3">
         <div className="relative max-w-sm flex-1">
           <Search className="w-4 h-4 text-[#9A9A95] absolute left-3 top-1/2 -translate-y-1/2" />
           <input
@@ -182,7 +182,7 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search job packs by ID, site, operative..."
-            className="w-full pl-9 pr-3 py-2 rounded-lg bg-white border border-[#E8E8E5] text-white text-xs placeholder:text-[#9A9A95] focus:border-brand-electric focus:outline-none"
+            className="w-full pl-9 pr-3 py-2 rounded-lg bg-white border border-[#E4E7ED] text-white text-xs placeholder:text-[#9A9A95] focus:border-brand-electric focus:outline-none"
           />
         </div>
 
@@ -191,7 +191,7 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
           <select
             value={selectedStatus}
             onChange={(e) => setSelectedStatus(e.target.value)}
-            className="px-2.5 py-1.5 rounded-lg bg-white border border-[#E8E8E5] text-white text-xs focus:outline-none focus:border-brand-electric"
+            className="px-2.5 py-1.5 rounded-lg bg-white border border-[#E4E7ED] text-white text-xs focus:outline-none focus:border-brand-electric"
           >
             <option value="ALL">All States</option>
             <option value="READY">Ready for Attendance</option>
@@ -208,11 +208,11 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
       </div>
 
       {/* Table */}
-      <div className="rounded-xl border border-[#E8E8E5] bg-white shadow-sm overflow-hidden">
+      <div className="rounded-xl border border-[#E4E7ED] bg-white shadow-sm overflow-hidden">
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs font-normal border-collapse">
             <thead>
-              <tr className="bg-[#FAFAF8] border-b border-[#E8E8E5] text-[#6D6D68] uppercase text-[10px]">
+              <tr className="bg-[#FBFBFA] border-b border-[#E4E7ED] text-[#566378] uppercase text-[10px]">
                 <th className="py-3 px-4">Job Pack Ref</th>
                 <th className="py-3 px-4">Work Order / Customer</th>
                 <th className="py-3 px-4">Assigned Operative</th>
@@ -221,7 +221,7 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
                 <th className="py-3 px-4 text-right">Actions</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E8E8E5]">
+            <tbody className="divide-y divide-[#E4E7ED]">
               {filtered.length === 0 ? (
                 <tr>
                   <td colSpan={6} className="py-12 text-center text-[#9A9A95] font-sans text-xs">
@@ -230,7 +230,7 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
                 </tr>
               ) : (
                 filtered.map((jp) => (
-                  <tr key={jp.id} className="hover:bg-[#F5F5F3] transition-colors">
+                  <tr key={jp.id} className="hover:bg-[#F7F7F6] transition-colors">
                     <td className="py-3 px-4 font-bold text-white">
                       <Link
                         href={`/contractor/job-packs/${encodeURIComponent(jp.id)}`}
@@ -244,14 +244,14 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
                       <span className="font-medium block">{jp.workOrderNumber}</span>
                       <span className="text-[10px] text-[#9A9A95] block">{jp.clientName} · {jp.trade}</span>
                     </td>
-                    <td className="py-3 px-4 text-[#111111]">
-                      <span className="text-[#111111] block">{jp.assignedOperative?.fullName || 'Unassigned'}</span>
+                    <td className="py-3 px-4 text-[#0b132b]">
+                      <span className="text-[#0b132b] block">{jp.assignedOperative?.fullName || 'Unassigned'}</span>
                       <span className="text-[10.5px] text-[#9A9A95] block">
                         {jp.assignedOperative?.jobTitle || 'Field Team'}
                       </span>
                     </td>
-                    <td className="py-3 px-4 text-[#111111]">
-                      <span className="text-[#111111] block">{jp.siteName}</span>
+                    <td className="py-3 px-4 text-[#0b132b]">
+                      <span className="text-[#0b132b] block">{jp.siteName}</span>
                       <span className="text-[10.5px] text-[#9A9A95] block">
                         {jp.plannedAttendanceDate} ({jp.plannedAttendanceTime})
                       </span>
@@ -273,7 +273,7 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
                           href={`/api/contractor/job-packs/${encodeURIComponent(jp.id)}/pdf`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="p-1.5 rounded hover:bg-[#F5F5F3] text-[#111111] hover:text-white transition-colors"
+                          className="p-1.5 rounded hover:bg-[#F7F7F6] text-[#0b132b] hover:text-white transition-colors"
                           title="Print / View PDF"
                         >
                           <Download className="w-3.5 h-3.5" />
@@ -296,14 +296,14 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
 
       {/* Dual-Mode Job Pack Builder Modal */}
       {showBuildModal && (
-        <div className="fixed inset-0 bg-[#FAFAF8] backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <form onSubmit={handleCreateIndependentPack} className="max-w-lg w-full bg-white border border-[#E8E8E5] rounded-2xl p-6 space-y-4 shadow-2xl">
+        <div className="fixed inset-0 bg-[#FBFBFA] backdrop-blur-sm z-50 flex items-center justify-center p-4">
+          <form onSubmit={handleCreateIndependentPack} className="max-w-lg w-full bg-white border border-[#E4E7ED] rounded-2xl p-6 space-y-4 shadow-2xl">
             <div className="flex items-start justify-between">
               <div>
                 <span className="text-[10px] uppercase font-bold text-brand-electric-bright tracking-wider">
                   JOB PACK BUILDER
                 </span>
-                <h3 className="text-lg font-light text-[#111111]">Assemble Work-Ready Pack</h3>
+                <h3 className="text-lg font-light text-[#0b132b]">Assemble Work-Ready Pack</h3>
               </div>
               <button
                 type="button"
@@ -315,14 +315,14 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
             </div>
 
             {/* Mode Toggle */}
-            <div className="grid grid-cols-2 gap-2 p-1 rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] text-xs">
+            <div className="grid grid-cols-2 gap-2 p-1 rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] text-xs">
               <button
                 type="button"
                 onClick={() => setBuildMode('INDEPENDENT')}
                 className={`py-2 rounded-lg font-medium transition-all ${
                   buildMode === 'INDEPENDENT'
                     ? 'bg-brand-electric text-white shadow-sm'
-                    : 'text-[#6D6D68] hover:text-white'
+                    : 'text-[#566378] hover:text-white'
                 }`}
               >
                 Contractor Own Customer
@@ -333,17 +333,17 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
                 className={`py-2 rounded-lg font-medium transition-all ${
                   buildMode === 'ENTIREFM'
                     ? 'bg-brand-electric text-white shadow-sm'
-                    : 'text-[#6D6D68] hover:text-white'
+                    : 'text-[#566378] hover:text-white'
                 }`}
               >
-                EntireFM Network Job
+                TAFM Network Job
               </button>
             </div>
 
             <div className="space-y-3 text-xs">
               <div>
-                <label className="text-[#6D6D68] block mb-1">
-                  {buildMode === 'INDEPENDENT' ? 'Customer Name' : 'EntireFM Client Account'} *
+                <label className="text-[#566378] block mb-1">
+                  {buildMode === 'INDEPENDENT' ? 'Customer Name' : 'TAFM Client Account'} *
                 </label>
                 <input
                   type="text"
@@ -351,29 +351,29 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
                   value={custName}
                   onChange={(e) => setCustName(e.target.value)}
                   placeholder="e.g. Apex Industrial Estates"
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                 />
               </div>
 
               <div>
-                <label className="text-[#6D6D68] block mb-1">Site &amp; Location Address *</label>
+                <label className="text-[#566378] block mb-1">Site &amp; Location Address *</label>
                 <input
                   type="text"
                   required
                   value={siteLoc}
                   onChange={(e) => setSiteLoc(e.target.value)}
                   placeholder="e.g. Unit 12, Riverway Business Park"
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                 />
               </div>
 
               <div className="grid grid-cols-2 gap-2">
                 <div>
-                  <label className="text-[#6D6D68] block mb-1">Trade Suite</label>
+                  <label className="text-[#566378] block mb-1">Trade Suite</label>
                   <select
                     value={trade}
                     onChange={(e) => setTrade(e.target.value)}
-                    className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                    className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                   >
                     <option value="ELECTRICAL">Electrical &amp; Controls</option>
                     <option value="HVAC">HVAC &amp; Refrigeration</option>
@@ -383,34 +383,34 @@ export function JobPacksDashboardClient({ initialJobPacks, contractorOrgId }: Pr
                   </select>
                 </div>
                 <div>
-                  <label className="text-[#6D6D68] block mb-1">Lead Operative</label>
+                  <label className="text-[#566378] block mb-1">Lead Operative</label>
                   <input
                     type="text"
                     value={leadOperative}
                     onChange={(e) => setLeadOperative(e.target.value)}
                     placeholder="e.g. Dave Miller"
-                    className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white"
+                    className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="text-[#6D6D68] block mb-1">Scope of Work &amp; Instructions</label>
+                <label className="text-[#566378] block mb-1">Scope of Work &amp; Instructions</label>
                 <textarea
                   rows={2}
                   value={jobScope}
                   onChange={(e) => setJobScope(e.target.value)}
                   placeholder="Describe scope, safety protocols, required permits..."
-                  className="w-full rounded-xl bg-[#FAFAF8] border border-[#E8E8E5] px-3 py-2 text-white placeholder-brand-mist/30"
+                  className="w-full rounded-xl bg-[#FBFBFA] border border-[#E4E7ED] px-3 py-2 text-white placeholder-brand-mist/30"
                 />
               </div>
             </div>
 
-            <div className="flex justify-end gap-2 pt-2 border-t border-[#E8E8E5]">
+            <div className="flex justify-end gap-2 pt-2 border-t border-[#E4E7ED]">
               <button
                 type="button"
                 onClick={() => setShowBuildModal(false)}
-                className="px-4 py-2 rounded-xl border border-[#E8E8E5] text-xs text-[#111111] hover:text-white"
+                className="px-4 py-2 rounded-xl border border-[#E4E7ED] text-xs text-[#0b132b] hover:text-white"
               >
                 Cancel
               </button>
