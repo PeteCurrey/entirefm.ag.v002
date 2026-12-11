@@ -7,7 +7,7 @@
 
 import { dbQuery } from '../db/client';
 import { recordAuditEvent } from '../audit';
-import { UserSession } from '../identity';
+import type { UserSession } from '../identity';
 import { validateInternalEngineer } from './engineers';
 import {
   scopeToFilter,

@@ -12,6 +12,8 @@
 
 import { createHmac, timingSafeEqual } from 'node:crypto';
 import { cookies } from 'next/headers';
+import { getAuthorizedSiteIds } from './session-access';
+export { getAuthorizedSiteIds } from './session-access';
 import { dbQuery } from '../db/client';
 import { isProductionEnvironment } from '@/lib/env/production-guard';
 
@@ -879,19 +881,6 @@ export function requireEngineerSession(session: UserSession | null): UserSession
  * Returns '*' if the user has universal unconstrained access.
  * Returns string[] containing explicit authorized site UUIDs.
  */
-export function getAuthorizedSiteIds(session: UserSession): string[] | '*' {
-  if (session.orgType === 'ENTIREFM' && (session.role === 'SUPER_ADMIN' || session.role === 'CEO' || session.role === 'ADMINISTRATOR')) {
-    return '*';
-  }
-  // If user has organization-level universal scope
-  const hasOrgScope = session.scopes.some((s) => s.type === 'ORGANISATION' && s.id === session.orgId);
-  if (hasOrgScope) {
-    return '*';
-  }
-  // Otherwise collect explicitly scoped sites
-  const siteScopes = session.scopes.filter((s) => s.type === 'SITE').map((s) => s.id);
-  return siteScopes;
-}
 
 /**
  * Evaluates whether a session can access a specific Site

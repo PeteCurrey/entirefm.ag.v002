@@ -23,7 +23,8 @@
  */
 
 import { dbQuery } from '../db/client';
-import { getAuthorizedSiteIds, type UserSession } from './index';
+import type { UserSession } from './index';
+import { getAuthorizedSiteIds } from './session-access';
 
 export interface ScopeFilter {
   /** Append directly to a PostgREST query string (may be ''). */
